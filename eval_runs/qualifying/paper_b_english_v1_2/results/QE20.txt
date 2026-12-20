@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text prompt`).
+2. **Question Available:** Pass (`Reading Comprehension Q2, 5 sub-parts × 15M = 75M`).
+3. **Complete Submission:** Pass (`3a: Yes` — complete submission; `3b: Yes` — conclusion/all 5 sub-parts answered).
+4. **Topic Match:** Asked = Thomas Kuhn's philosophy of scientific revolutions (paradigm shifts) | Answer = Paradigm shifts, normal science, anomalies, and consensus factors | Match = **Yes**.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (5 sub-questions × 15M = `75 Marks` total).
+- **Candidate Submission:** All 5 sub-parts `(a)` to `(e)` fully answered in concise, independent prose blocks (`~35–55 words` per sub-question).
+- **Paraphrasing Audit:** Excellent utilization of synonyms and rephrased syntax (*"moving linearly"* vs *"straight line"*; *"routine problem-solving"* vs *"incremental puzzle-solving"*). Zero verbatim lifting detected.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = No` (Candidate successfully uses own words)
+  - `PervasiveGrammar = No` (Clean, error-free syntax)
+  - `OmittedSubPart = No` (All 5 answered)
+  - `Tier = Distinction`
+- **Active Cap:** None (Full eligibility up to `60.0 / 75`).
+- **Final Score:** **`56.5 / 75`** *(Distinction / Strong Pass)*
+- **Breakdown by Sub-Part (`15M` each):**
+  - **(a) Trajectory:** `11.5 / 15` — Crisp capture of non-linear progress, alternating phases of routine and revolution.
+  - **(b) Normal Science Paradigm:** `11.0 / 15` — Accurate definition of the framework setting valid questions and experimental standards.
+  - **(c) Scientific Crisis:** `11.5 / 15` — Clear identification of accumulated anomalies eroding confidence.
+  - **(d) New Paradigm:** `11.0 / 15` — Precise restatement of reorganizing observations under new premises.
+  - **(e) Consensus Factors:** `11.5 / 15` — Excellent substitution of generational turnover, institutional resistance, and aesthetic simplicity.
+- **Tags:** `[]` (Zero penalty tags; exemplary own-words paraphrasing).
+
+---
+
+### 3. Section-by-Section Critique
+- **Sub-Part (a):** Captures the core trajectory effectively. *Syntax is fluid and academic.*
+- **Sub-Part (b):** Accurately reflects the paradigm's role without copying the source text's exact phrasing ("accepted paradigm" -> "established paradigm").
+- **Sub-Part (c):** Strong vocabulary (*"stubborn, unexplainable irregularities"*, *"undermining trust"*). Completely faithful to the passage.
+- **Sub-Part (d):** Rephrases the structural reorganization cleanly (*"reinterprets known evidence by resting on a radically altered set of foundational premises"*).
+- **Sub-Part (e):** Outstanding handling of complex sociological factors (*"generational turnover"* -> *"younger cohorts replacing older scholars"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+*The candidate's answers are already near-model standard for UPSC Paper B. No corrections are necessary for grammar or register.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this exact word economy (~40 words per 15M answer) to prevent over-writing.
+  2. Continue avoiding verbatim patchworks by mapping passage concepts to fresh synonyms before writing.
+  3. Ensure every sub-question directly addresses the specific command word in the prompt.
+- **5-Min Drill:** `#ParaphraseMastery` — Practice taking dense theoretical paragraphs and rewriting them in 2 distinct, shorter sentences without losing any logical connectors.
+
+---
+JSON Math Check: Final_Score=56.5, Max=75 -> target_r=(56.5/75)*4 = 3.0133
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":3.01},{"criterion":"accuracy","weight":20,"rating":3.01},{"criterion":"analysis","weight":25,"rating":3.01},{"criterion":"evidence","weight":15,"rating":3.01},{"criterion":"clarity","weight":10,"rating":3.01},{"criterion":"synthesis","weight":5,"rating":3.01}]}
+```

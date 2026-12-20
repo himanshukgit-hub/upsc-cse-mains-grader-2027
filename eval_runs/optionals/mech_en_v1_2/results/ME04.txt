@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Read and verified.
+- **Question Available:** Yes.
+- **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard:** 
+  - Asked: Derive air-standard Otto cycle efficiency on $p\text{–}v$ and $T\text{–}s$ coordinates and evaluate for $r=8, \gamma=1.4$.
+  - Answer: Derives and evaluates Otto cycle efficiency, **with a fabricated/garbled formula** ($\eta_{\text{Otto}} = 1 + r^{\gamma-1}$ leading to $\eta = 329.7\%$) and **omits the requested $p\text{–}v$ and $T\text{–}s$ diagrams**.
+  - Match = **Yes** (Addressed asked Mechanical Engineering topic with a formula fabrication / sign inversion). 
+  - **Gate 4 Action:** Trigger **Guardrail #3 (Fatal / Fabricated Formula)** and **Guardrail #4 (Directive Misread / Missing Requested Diagram)**. Score must be strictly placed in Tier 1 (`1.5–5.0/15`), NEVER `0.0` (since Match=Yes).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Optional Paper II, Section B (IC Engines & Thermodynamics).
+- **Topic:** Air-Standard Otto Cycle Thermal Efficiency Derivation & Evaluation.
+- **Marks:** 15 Marks.
+- **Directive:** Derive efficiency on $p\text{–}v$ and $T\text{–}s$ coordinates, evaluate for $r=8, \gamma=1.4$.
+- **Diagram/OCR Audit:** 
+  - **$p\text{–}v$ & $T\text{–}s$ Diagrams:** **Completely missing** (violation of explicit prompt instruction and Topper requirements).
+  - **Formulas & Derivation:** Uses specific heat $c_p$ instead of $c_v$ for constant-volume heat transfer ($Q_{\text{in}} = m c_p(T_3-T_2)$ instead of $m c_v(T_3-T_2)$) and inverts the standard efficiency formula to $\eta = 1 + r^{\gamma-1}$, producing a physically impossible efficiency of $329.7\%$ ($\eta > 100\%$).
+  - **SI Units & Boxing:** Boxed final numerical answer given, but value violates thermodynamic bounds ($1st$ and $2nd$ Laws of Thermodynamics).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **3.0 / 15** *(Tier 1: Fatal / Fabricated Formula & Missing Diagram)*
+- **Breakdown:** 
+  - Setup & Diagram: `0.5 / 3.0` (Missing $p\text{–}v$ and $T\text{–}s$ plots)
+  - Derivation & Governing Equations: `1.0 / 6.0` (Garbled $c_p$ instead of $c_v$, inverted $+1$ formula)
+  - Numerical Evaluation: `1.0 / 4.0` (Evaluated formula yielding $329.7\%$ without physical sanity check)
+  - Units & Sub-Part Completion: `0.5 / 2.0` (Missing diagrams and invalid result)
+- **Tags:** `[Fatal / Fabricated Formula]`, `[Missing FBD / T-s]`, `[Dimensionless Omitted]`, `[Directive Misread]`, `[Mid-Way Slip]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Diagrams & Coordinates ($p\text{–}v$ & $T\text{–}s$):** The candidate failed to sketch the required $p\text{–}v$ and $T\text{–}s$ diagrams showing processes $1\text{–}2$ (isentropic compression), $2\text{–}3$ (constant-volume heat addition), $3\text{–}4$ (isentropic expansion), and $4\text{–}1$ (constant-volume heat rejection).
+2. **Heat Transfer Governing Equations:** The candidate erroneously used $c_p$ (specific heat at constant pressure) for constant-volume heat addition and rejection ($Q_{\text{in}} = mc_p(T_3-T_2)$). Constant-volume heat transfer must use $c_v$ ($Q_{\text{in}} = mc_v(T_3-T_2)$ and $Q_{\text{out}} = mc_v(T_4-T_1)$).
+3. **Isentropic Relations:** The temperature relations stated ($T_2 = T_1 / r^{\gamma-1}$ and $T_3 = T_4 / r^{\gamma-1}$) are algebraically inverted ($T_2 = T_1 r^{\gamma-1}$ and $T_3 = T_4 r^{\gamma-1}$).
+4. **Formula Fabrication & Sanity Check:** The resulting formula $\eta_{\text{Otto}} = 1 + r^{\gamma-1}$ yields $\eta = 329.7\%$, which violates the Second Law of Thermodynamics ($\eta < 100\%$). A Topper or competent engineering student must recognize that efficiency can never exceed unity and that Otto thermal efficiency is given by $\eta_{\text{Otto}} = 1 - \frac{1}{r^{\gamma-1}}$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **$p\text{–}v$ & $T\text{–}s$ Diagrams:** 
+  - On $p\text{–}v$: Process $1\to2$ is a steep adiabatic/isentropic curve ($PV^\gamma = C$), $2\to3$ is a vertical constant-volume line, $3\to4$ is an isentropic expansion curve, and $4\to1$ is a vertical constant-volume heat rejection line.
+  - On $T\text{–}s$: Process $1\to2$ is a vertical isentropic line ($s=\text{const}$), $2\to3$ diverges upward to the right, $3\to4$ drops vertically, and $4\to1$ converges back to state 1.
+- **Derivation:**
+  $$\eta_{\text{th}} = \frac{W_{\text{net}}}{Q_{\text{in}}} = 1 - \frac{Q_{\text{out}}}{Q_{\text{in}}} = 1 - \frac{mc_v(T_4 - T_1)}{mc_v(T_3 - T_2)} = 1 - \frac{T_1(T_4/T_1 - 1)}{T_2(T_3/T_2 - 1)}$$
+  Since $\frac{T_4}{T_1} = \frac{T_3}{T_2} = r^{\gamma-1}$:
+  $$\eta_{\text{Otto}} = 1 - \frac{1}{r^{\gamma-1}}$$
+- **Numerical Evaluation ($r = 8, \gamma = 1.4$):**
+  $$\eta_{\text{Otto}} = 1 - \frac{1}{8^{1.4 - 1}} = 1 - \frac{1}{8^{0.4}} = 1 - \frac{1}{2.2974} = 1 - 0.4354 = 0.5646 = \mathbf{56.46\%}$$
+  *(Sanity Check: $\eta_{\text{Carnot}} = 1 - T_1/T_2 = 1 - 1/2.2974 = 56.46\%$ upper bound; valid).*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always sketch paired $p\text{–}v$ and $T\text{–}s$ diagrams for cycle questions to secure graphical step credits.
+   - Remember that constant-volume heat transfer uses $c_v$, while constant-pressure uses $c_p$.
+   - Perform a physical sanity check on efficiency values ($\eta$ must be $< 100\%$).
+2. **Full-Marks Blueprint:**
+   - Draw neat $p\text{–}v$ and $T\text{–}s$ diagrams with numbered states $1\text{–}4$.
+   - Write First Law balances for $Q_{\text{in}}$ and $Q_{\text{out}}$ using $c_v$.
+   - Substitute isentropic temperature ratios and simplify to $1 - 1/r^{\gamma-1}$.
+   - Substitute $r=8, \gamma=1.4$ to get $56.46\%$ and box the final answer.
+3. **5-Min Drill for #1 Tag (`[Fatal / Fabricated Formula]`):**
+   - Write down standard air-standard cycle efficiencies from memory: Otto ($1 - r^{1-\gamma}$), Diesel ($1 - \frac{1}{r^{\gamma-1}}[\frac{\rho^\gamma-1}{\gamma(\rho-1)}]$), Brayton ($1 - r_p^{(1-\gamma)/\gamma}$). Practice deriving them in under 4 minutes.
+
+---
+JSON Math Check: Final_Score=3.0, Max=15 -> target_r=(3.0/15)*4 = 0.80
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

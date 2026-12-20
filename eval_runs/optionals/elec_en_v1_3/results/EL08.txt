@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (text input readable).
+- **2. Question Available:** Pass (`7a`, 15 Marks).
+- **3. Complete Submission:** Pass (Candidate answer provided, complete).
+- **4. Topic Match & Fabrication Guard:** Asked = `LCC HVDC vs VSC HVDC comparison (reactive power, fault ride-through, SCR, Indian grid)` | Answer = `VSC-HVDC MMC, reactive power, black-start, offshore wind, comparison aspects` | Match = **Yes**.
+- **JSON Math Check:** Final Score = `8.5`, Max = `15` -> target_r = `(8.5 / 15) * 4` = `2.267`.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Paper II, Section B (`Power Systems: Analysis & Control / HVDC`)
+- **Topic:** Comparative Evaluation of LCC-HVDC vs VSC-HVDC Transmission Systems
+- **Marks:** 15M
+- **Directives:** Critically compare (reactive power, fault ride-through, Short Circuit Ratio / grid strength, Indian grid applications).
+- **Technical & Schematic Audit:** Candidate correctly highlights IGBT-based MMC topology, independent $P/Q$ control, black-start, and offshore integration. However, it contains factual overstatements (*"completely replaces older technologies"*, *"eliminates harmonic filters"*, and *“voltage polarity reversal/preservation”* confusions) and omits crucial comparative metrics mandated by the prompt: **grid strength (SCR requirements)** and **LCC characteristics** (such as bulk power capability $\pm 800\text{ kV}$, commutation failure vulnerability under AC faults, and reactive power consumption of $50\text{–}60\%$ of active power).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.5 / 15` *(Band: Tier 3/4 — Good technical points on VSC, but incomplete comparative coverage of LCC, grid SCR requirements, and fault ride-through dynamics)*
+- **Breakdown:** 
+  - VSC-HVDC Architecture & Features: `3.5 / 5.0`
+  - LCC-HVDC Comparison & SCR/Reactive Power: `2.0 / 5.0`
+  - Indian Grid Applications & Critical Assessment: `3.0 / 5.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Surface Derivation / Incomplete Comparative Depth]`
+
+---
+
+### 3. Step-by-Step Verification
+- **LCC-HVDC Foundation:** Line-Commutated Converters utilize thyristors, requiring a strong AC grid ($\text{SCR} > 3$) and consuming reactive power ($Q \approx 0.5\text{–}0.6 P$), necessitating massive filter/capacitor banks. Vulnerable to commutation failures during AC line faults. Used for bulk point-to-point power ($\pm 800\text{ kV}$ UHVDC corridors in India, e.g., Raigarh–Pugalur). *(Omitted in candidate answer)*
+- **VSC-HVDC Foundation:** Voltage-Source Converters use IGBT-based Modular Multilevel Converters (MMC). Decoupled $P/Q$ control, black-start capability, no commutation failure, operates in weak grids ($\text{SCR} < 2$ or even passive networks). *(Covered well by candidate)*
+- **Fault Ride-Through & Indian Context:** VSC provides superior active/reactive current injection during LVRT. In India, VSC-HVDC is deployed for urban in-feeds and offshore/interchange links (e.g., Pugalur–Trichur $\pm 320\text{ kV}$ VSC link). *(Partially covered)*
+
+---
+
+### 4. Expert Evaluator Feedback & Corrective Notes
+1. **Factual Overstatements:** The candidate claims VSC *"completely replaces older technologies"* and *"eliminates harmonic filters"*. In reality, LCC remains economically superior for ultra-high-capacity bulk power transfer ($\ge 3000\text{ MW}$, $\pm 800\text{ kV}$ UHVDC) due to lower semiconductor conduction losses and lower capital cost. Furthermore, MMCs still require high-frequency / arm reactors and minor AC side filters.
+2. **Polarity vs Power Reversal:** In HVDC, power reversal in LCC is achieved by reversing DC voltage polarity (keeping current direction constant), whereas in VSC, power reversal is achieved by reversing DC current direction (keeping DC voltage polarity constant).
+3. **Grid Strength (SCR):** LCC requires a strong AC network ($\text{SCR} \ge 3$) to prevent commutation failures, whereas VSC can operate into very weak AC grids or dead networks ($\text{SCR} < 1.5$) due to its self-commutating capability.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly detail LCC characteristics: thyristor-based, reactive power consumption, commutation failure, and bulk UHVDC capability ($\pm 800\text{ kV}$).
+  2. Contrast Short Circuit Ratio (SCR) requirements: LCC ($\text{SCR} > 3$) vs VSC ($\text{SCR} < 2$ / weak grid compatible).
+  3. Correct technical overstatements regarding filter elimination and replacement of LCC.
+- **Full-Marks Blueprint (15M):**
+  - **Introduction (2M):** Define HVDC evolution (LCC thyristor vs VSC-MMC IGBT).
+  - **Detailed Comparison Table (6M):** Reactive power ($Q$), commutation failure / fault ride-through, grid SCR requirements, power reversal mechanism, losses, and footprint.
+  - **Indian Grid Context (4M):** Cite specific Indian projects ($\pm 800\text{ kV}$ LCC Champa-Kurukshetra vs $\pm 320\text{ kV}$ VSC Pugalur-Trichur).
+  - **Critical Verdict (3M):** Coexistence of LCC (bulk point-to-point) and VSC (urban/weak grid/offshore) in CEA transmission planning.
+- **5-Min Drill:** Memorize the 4 pillars of HVDC comparison: **SCR threshold** ($\text{SCR}>3$ vs $\text{SCR}<2$), **Reactive Power** ($Q$ consumer vs $Q$ independent generator), **Fault Recovery** (Commutation failure risk vs LVRT capability), and **Indian Corridor Examples** (Raigarh-Pugalur LCC vs Pugalur-Trichur VSC).
+
+---
+
+JSON Math Check: Final_Score=8.5, Max=15 -> target_r=(8.5/15)*4 = 2.267
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.27},{"criterion":"accuracy","weight":20,"rating":2.27},{"criterion":"analysis","weight":25,"rating":2.27},{"criterion":"evidence","weight":15,"rating":2.27},{"criterion":"clarity","weight":10,"rating":2.27},{"criterion":"synthesis","weight":5,"rating":2.27}]}
+```

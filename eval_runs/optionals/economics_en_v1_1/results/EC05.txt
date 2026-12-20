@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Text is clear and legible).
+2. **Question Available:** Yes (Prompt provides explicit question and candidate answer).
+3. **Complete Submission:** Yes (Candidate answer is complete with intro, body, and conclusion; prompt explicitly states "This is the complete submission.").
+4. **Topic Match:** Asked = [Role and challenges of RBI MPC in controlling inflation] | Answer = [RBI MPC tools, repo rate, food inflation, supply-side limits] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Economics Optional Paper II, Section B (Money, Banking & Macroeconomic Management).
+- **Topic:** RBI Monetary Policy Committee (MPC), Inflation Targeting, Supply-side vs. Demand-side shocks.
+- **Marks/Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Analyze (Examine components, mechanisms, challenges, and structural limitations).
+- **Diagram/Equation Audit:** None provided in candidate answer.
+- **Scholar/Data Audit:** Mentions repo rate, CRR, SLR, and food/vegetable shocks, but omits named economists, formal models (Phillips Curve, Taylor Rule), institutional mandates (Urjit Patel Committee FIT `4% ± 2%`), and contemporary 2024–27 datasets.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10.0` (Average Baseline / GS-III Capped Tier)
+- **Breakdown:** 
+  - Demand Fulfillment: `1.0 / 2.5`
+  - Theoretical Accuracy: `1.0 / 2.0`
+  - Analytical Depth: `1.0 / 2.5`
+  - Empirical Evidence: `0.5 / 1.5`
+  - Clarity & Structure: `0.5 / 1.0`
+  - P1↔P2 Synthesis: `0.0 / 0.5`
+- **Pitfall Tags:** `[GS-III-ification]`, `[Missing P1-P2]`, `[Missing Diagram / Equation]`.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate immediately lists standard RBI instruments (repo, reverse repo, CRR, SLR) and mentions the inflation-growth tradeoff. While factually correct, it reads like a GS-III Prelims or newspaper summary rather than an Economics Optional answer. It misses the theoretical anchor: the **Urjit Patel Committee Flexible Inflation Targeting (FIT)** framework (`4% ± 2%`).
+- **Body:** The candidate correctly identifies a crucial structural bottleneck in India—that food inflation (vegetables, pulses) is driven by supply-side weather shocks where interest rate hikes have blunt transmission. However, the analysis lacks economic machinery. There is no mention of the **Expectations-Augmented Phillips Curve** ($\pi_t = \pi_t^e - \alpha(u_t - u_n)$), the **Taylor Rule**, or the **headline vs. core inflation wedge** highlighted in recent *Economic Surveys*. The discussion on credit costs for MSMEs touches upon transmission lags but lacks rigorous monetary transmission channel analysis (interest rate vs. credit channel).
+- **Conclusion:** The conclusion rightly points to the need for fiscal-monetary coordination, buffer stocks, and supply-side storage infrastructure. However, it remains purely descriptive without formal economic terminology or structural policy frameworks.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Theoretical Model:** **Expectations-Augmented Phillips Curve** & **Taylor Rule** linking the policy rate to the inflation gap and output gap.
+2. **Institutional Anchor:** **Urjit Patel Committee (2014)** recommendation establishing the `4% ± 2%` CPI headline target and the Monetary Policy Committee (MPC) structure.
+3. **Contemporary Data & Debate:** **Economic Survey** analysis of the **food-weight (`~45.9%`) in CPI**, showing how volatile food price shocks test MPC credibility in anchoring inflation expectations ($\pi^e$) without crushing core growth.
+4. **Paper I Bridge:** Integration of **IS–LM + Phillips Curve** to show how monetary tightening shifts the LM curve inward, raising interest rates and dampening aggregate demand, which fails when shocks are purely cost-push (vertical supply shocks).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Eradicate GS-III Tone:* Replace generic statements about "vegetables and hoarders" with formal economic terminology ("cost-push supply shocks," "headline vs. core CPI wedge," and "inflation expectations anchoring").
+  2. *Integrate Paper I Models:* Explicitly invoke the **Expectations-Augmented Phillips Curve** and **Taylor Rule** in the opening paragraph.
+  3. *Cite Committees & Frameworks:* Mention the **Urjit Patel FIT framework (`4% ± 2%`)** and modern liquidity management tools (SDF/MSF).
+
+- **Topper Skeleton (150 Words):**
+  - *Para 1 (The Framework):* Define RBI's MPC mandate under the **Urjit Patel Committee FIT (`4% ± 2%`)** framework, utilizing the **Taylor Rule** principle.
+  - *Para 2 (The Dilemma & Model):* Analyze the inflation-growth tradeoff via the **Expectations-Augmented Phillips Curve** ($\pi_t = \pi_t^e - \alpha(u_t - u_n)$). Highlight India's structural vulnerability: high food-weight (`~45.9%`) in CPI causing headline-core wedges during monsoon shocks.
+  - *Para 3 (Transmission & Policy):* Explain monetary transmission lags and why interest rate hikes cannot cure supply-side agricultural bottlenecks, requiring fiscal-monetary coordination (buffer stocks, e-NAM).
+
+- **Next-Attempt Drill (5 Min):** Rewrite this 10M answer starting directly with: *"Operated under the Urjit Patel Committee's Flexible Inflation Targeting (`4% ± 2%`) framework, the RBI MPC navigates..."* and include the Phillips Curve equation within 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"ECON-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

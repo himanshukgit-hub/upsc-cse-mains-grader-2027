@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`No` — text is fully readable).
+2. **Question Available:** No (`No` — prompt provides the question explicitly).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes` — candidate answer is complete as provided, though note it cuts off slightly short of a full 150-word conclusion).
+4. **Topic Match:** Yes (`Yes` — candidate directly addresses the causes and socio-economic consequences of the Industrial Revolution in Britain).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** History Optional Paper II, Section B (World History — Industrial Revolution).
+- **Topic:** Causes and global socio-economic consequences of the Industrial Revolution in Britain.
+- **Marks / Word Limit:** `10 Marks` / `150 Words`.
+- **Directive:** `Analyze` (Requires unpacking structural causation and global socio-economic impacts).
+- **Sub-Parts:** Two explicit sub-parts: (1) Causes; (2) Global Socio-Economic Consequences.
+- **Density Audit:** High analytical quality in the opening and cause section, citing geographic, agrarian, financial, and technological factors (*Watt, Arkwright, Enclosure Acts*). However, **the second sub-part (global socio-economic consequences) is entirely missing** due to word limit / incomplete generation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` *(Average Baseline for Part 1, severely penalized for missing Part 2)*
+- **5-Dimension Breakdown:**
+  - Demand: `1.0 / 2.5`
+  - Accuracy: `1.0 / 2.0`
+  - Analysis: `1.0 / 2.5`
+  - Evidence: `1.0 / 1.5`
+  - Clarity: `0.5 / 1.0`
+  - Synthesis: `0.0 / 0.5`
+- **Tags:** `[Sub-Part Ignored / Imbalanced]`, `[Word-Limit / Time-Pressure Breach]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent, concise opening establishing the multi-causal framework (*geographic, agrarian, financial, imperial*) characteristic of high-scoring World History scripts.
+- **Body (Causes):** Strong analytical breakdown of British preconditions—**Agricultural Revolution & Enclosure Acts** (reminiscent of **E.P. Thompson** / **Eric Hobsbawm** frameworks), fossil-fuel endowments (*coal/iron logistics*), and colonial capital accumulation (*Atlantic trade & patent protection*). Naming Watt and Arkwright adds precision.
+- **Body (Consequences):** **Completely omitted.** The candidate stops abruptly after explaining causes, failing entirely to address the global socio-economic consequences (*working-class factory conditions, urbanization, "workshop of the world" imperialism, shift in global division of labour, and E.P. Thompson's moral economy*).
+- **Conclusion:** Absent.
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Historiographical Anchor:** **Eric Hobsbawm** (*The Age of Revolution*) on "take-off" into sustained economic growth, or **T.S. Ashton** / **Phyllis Deane** on capital formation.
+2. **Social Consequences:** **E.P. Thompson** (*The Making of the English Working Class*) regarding the transformation of labor into a disciplined commodity and the destruction of domestic artisan life.
+3. **Global Economic Impact:** The systematic restructuring of non-European economies (e.g., deindustrialization in India, cotton-slavery nexus in the American South).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave a major sub-part unaddressed:* In a 10M question with two explicit demands (Causes AND Consequences), split your word budget 50–50.
+  2. *Incorporate social/global impacts:* Mention urbanization, class polarization, and the imperial transition to raw-material exporters.
+  3. *Add a crisp concluding sentence* linking industrialization to 19th-century global imperialism (*Age of Empire*).
+- **Topper Skeleton (150 words):**
+  - *Causes (75w):* Enclosure movement, coal/iron resource endowment, Atlantic/slave trade capital, and scientific-technological nexus (*Watt, Arkwright*).
+  - *Consequences (60w):* Urban crowding, factory discipline (*Hobsbawm/Thompson*), rise of industrial capitalism, and global division of labor turning colonies into raw-material hinterlands.
+  - *Conclusion (15w):* Britain became the "workshop of the world," inaugurating modern global inequality.
+- **5-Min Drill:** Practice writing timed 10M answers enforcing strict sub-part parity. If causes take 75 words, deliberately cut off to ensure 75 words are dedicated to consequences.
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+
+```json
+{"status":"rated","paper":"HIST-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — Candidate text is fully typed and readable.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — Question text is fully provided.
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes (`Yes/No`), 3b: Yes (`Yes/No`) — Prompt explicitly states *"This is the complete submission."* and ends cleanly with boxed answers.
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = [Quantum Harmonic Oscillator ladder operators, energy eigenvalues, normalized ground-state wavefunction, minimum uncertainty product]
+   - Answer = [Ladder operator commutation, Hamiltonian in terms of $N$, energy spectrum $E_n$, first-order ODE for $\psi_0(x)$ with normalization, and expectation values yielding $\Delta x \Delta p = \hbar/2$]
+   - Match = **Yes** (Topic match is exact).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Optional Paper II, Section A
+- **Topic:** Quantum Mechanics — 1D Harmonic Oscillator (Ladder Operators & Uncertainty Principle)
+- **Marks:** 20M
+- **Sub-Parts:** 3 parts (1. Energy eigenvalues $E_n$, 2. Normalized ground-state wavefunction $\psi_0(x)$, 3. Minimum uncertainty proof $\Delta x \Delta p = \hbar/2$)
+- **Audit:** Clean algebraic setup, correct commutator evaluations, exact position-space differential equation solved for $\psi_0$, proper Gaussian normalization integral evaluated, and ladder operator expectation values used for uncertainty calculation. Final expressions boxed clearly.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.5 / 20` *(Band: Topper / Complete Rigor)*
+- **Step-Marking Breakdown:**
+  - Ladder operators, $[a, a^\dagger] = 1$, and $H = \hbar\omega(N + 1/2)$ derivation: `5.0 / 5.0`
+  - Ground-state energy $E_0$ and energy spectrum $E_n = (n + 1/2)\hbar\omega$: `4.0 / 4.0`
+  - Position-space differential equation & normalized ground-state wavefunction $\psi_0(x)$: `5.0 / 5.0`
+  - Minimum uncertainty state proof ($\Delta x \Delta p = \hbar/2$): `5.5 / 6.0` (Minor pedagogical note: explicitly noting that Gaussian wavepackets saturate the Robertson-Schrödinger uncertainty relation adds the final fractional step).
+- **Tags:** None (Exemplar script with complete mathematical rigor).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Commutator & Hamiltonian Setup:**
+   - The definitions of $a$ and $a^\dagger$ are dimensionally consistent and correct.
+   - $[x, p] = i\hbar$ correctly evaluated to yield $[a, a^\dagger] = 1$.
+   - Hamiltonian substitution correctly yields $H = \hbar\omega(a^\dagger a + 1/2)$, establishing the number operator $N = a^\dagger a$.
+2. **Energy Spectrum:**
+   - Commutators $[H, a] = -\hbar\omega a$ and $[H, a^\dagger] = +\hbar\omega a^\dagger$ correctly derived.
+   - Ground state defined by $a|0\rangle = 0$, giving $E_0 = \frac{1}{2}\hbar\omega$.
+   - Successive application of $a^\dagger$ yields $E_n = (n + \frac{1}{2})\hbar\omega$ for $n = 0, 1, 2, \dots$.
+3. **Normalized Ground-State Wavefunction:**
+   - Substituting $p = -i\hbar \frac{d}{dx}$ into $a\psi_0 = 0$ yields the correct homogeneous first-order ODE: $\frac{d\psi_0}{\psi_0} = -\frac{m\omega}{\hbar}x\,dx$.
+   - Solution $\psi_0(x) = C e^{-m\omega x^2 / 2\hbar}$ correctly identified as finite for $|x| \to \infty$.
+   - Normalization integral evaluated using standard Gaussian integral $\int_{-\infty}^{\infty} e^{-ax^2} dx = \sqrt{\frac{\pi}{a}}$, yielding $C = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4}$.
+4. **Minimum Uncertainty Verification:**
+   - Symmetry argument correctly establishes $\langle x \rangle = 0$ and $\langle p \rangle = 0$.
+   - Expressing $x$ and $p$ in terms of $a$ and $a^\dagger$ correctly yields $\langle x^2 \rangle = \frac{\hbar}{2m\omega}$ and $\langle p^2 \rangle = \frac{m\hbar\omega}{2}$.
+   - Product $\Delta x \Delta p = \sqrt{\langle x^2 \rangle}\sqrt{\langle p^2 \rangle} = \frac{\hbar}{2}$, exactly saturating the Heisenberg uncertainty principle.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+The candidate's derivation is exceptionally thorough and rigorous. For completeness, the Gaussian normalization integral evaluation is explicitly noted below:
+$$\int_{-\infty}^{\infty} |\psi_0(x)|^2 dx = |C|^2 \int_{-\infty}^{\infty} e^{-\frac{m\omega x^2}{\hbar}} dx = |C|^2 \sqrt{\frac{\pi\hbar}{m\omega}} = 1 \implies C = \left(\frac{m\omega}{\pi\hbar}\right)^{1/4}$$
+And the uncertainty product derivation:
+$$\Delta x = \sqrt{\langle x^2 \rangle - \langle x \rangle^2} = \sqrt{\frac{\hbar}{2m\omega}}, \quad \Delta p = \sqrt{\langle p^2 \rangle - \langle p \rangle^2} = \sqrt{\frac{m\hbar\omega}{2}}$$
+$$\Delta x \cdot \Delta p = \left(\frac{\hbar}{2m\omega}\right)^{1/2} \left(\frac{m\hbar\omega}{2}\right)^{1/2} = \frac{\hbar}{2}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state the physical meaning of $a$ and $a^\dagger$ as lowering and raising operators acting on energy eigenstates: $a|n\rangle = \sqrt{n}|n-1\rangle$ and $a^\dagger|n\rangle = \sqrt{n+1}|n+1\rangle$.
+  2. Mention explicitly that the harmonic oscillator ground state is non-degenerate and nodeless (consistent with Sturm-Liouville oscillation theorems).
+  3. Box each sub-result clearly to assist the examiner during rapid step-marking.
+- **Full-Marks Blueprint:**
+  1. Define ladder operators and verify $[a, a^\dagger] = 1$.
+  2. Express $H$ in terms of $N = a^\dagger a$ and derive $[H, a] = -\hbar\omega a$.
+  3. Define $a|0\rangle = 0$ to solve for $E_0$ and construct $E_n$.
+  4. Set up $a\psi_0 = 0$ in position representation, solve the ODE, and normalize $\psi_0(x)$.
+  5. Express $x$ and $p$ via $a, a^\dagger$ to compute $\langle x^2 \rangle$ and $\langle p^2 \rangle$, proving $\Delta x \Delta p = \hbar/2$.
+- **Next-Attempt Drill (5 Min):** Re-derive the position-space representation of the first excited state $\psi_1(x) = a^\dagger \psi_0(x)$ and verify its orthogonality to $\psi_0(x)$ and its node at $x = 0$.
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.9},{"criterion":"accuracy","weight":20,"rating":3.9},{"criterion":"analysis","weight":25,"rating":3.9},{"criterion":"evidence","weight":15,"rating":3.9},{"criterion":"clarity","weight":10,"rating":3.9},{"criterion":"synthesis","weight":5,"rating":3.9}]}
+```

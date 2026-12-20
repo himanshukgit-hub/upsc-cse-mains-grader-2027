@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission — `Pass`.
+2. **Question Available:** Prompt clearly states Question 6b (20 marks) on Neyman–Pearson Lemma and $\text{Exp}(\lambda)$ application — `Pass`.
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`) — `Pass`.
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked=[Neyman-Pearson Lemma & Exp(lambda) MP test & Exact Power] | Answer=[Neyman-Pearson Lemma proof & Exp(lambda) numerical solution] | Match=[Yes]`
+   - Rigorous mathematical proof and exact numerical evaluation — `Pass`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Paper I, Section B (Statistical Inference).
+- **Topic:** Neyman–Pearson Lemma, UMP / Most Powerful Tests, Exponential Distribution Likelihood Ratio, $\chi^2$ Pivot Distribution, Exact Power.
+- **Marks:** 20M.
+- **Sub-Parts:** (i) State & prove Neyman–Pearson Lemma (Sufficiency, Existence, Necessity); (ii) Apply to $\text{Exp}(\lambda)$ for $H_0: \lambda=1$ vs $H_1: \lambda=2$ ($n=4, \alpha=0.05$), finding MP critical region; (iii) Compute exact power at $H_1$.
+- **Audit:** All steps, probability transforms, $\chi^2_8$ pivot mappings, critical threshold ($c = 1.3665$), and exact power ($0.2932$) are fully detailed with a boxed final result.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`19.0 / 20`** (Topper / Full Rigor Tier)
+- **Breakdown:** 
+  - NP Lemma Statement & Proof (Sufficiency, Existence & Necessity): `9.5 / 10`
+  - $\text{Exp}(\lambda)$ Likelihood Ratio & Critical Region Setup: `4.5 / 5`
+  - $\chi^2_8$ Pivot Mapping & Exact Power Calculation: `5.0 / 5`
+- **Tags (`02`):** None (Flawless derivation and numerical execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **NP Lemma Statement & Proof:** The candidate correctly states both sufficiency and necessity parts. The proof properly uses the indicator/inequality decomposition $(\phi^* - \phi)(f_1 - k f_0) \ge 0$ across sample partition subsets ($f_1 > kf_0$, $f_1 < kf_0$, and $f_1 = kf_0$). Existence is addressed via the right-continuous tail probability function $G(k)$ and randomized boundary $\gamma$.
+2. **Exponential Distribution Likelihood Ratio:** The likelihood ratio simplifies to $2^n e^{-\sum X_i}$, leading correctly to $\sum X_i < c$.
+3. **Pivot Distribution & Critical Region:** Under $H_0: \lambda = 1$, $2\lambda \sum X_i = 2 \sum X_i \sim \chi^2_{2n} = \chi^2_8$. Using the given $5\%$ lower quantile $\chi^2_{8, 0.95} = 2.733$, the candidate correctly solves $2c = 2.733 \implies c = 1.3665$.
+4. **Exact Power Calculation:** Under $H_1: \lambda = 2$, $2\lambda_1 \sum X_i = 4 \sum X_i \sim \chi^2_8$. The power is evaluated as $P(\chi^2_8 < 4 \times 1.3665 = 5.466) = 0.2932$, matching the given auxiliary probability.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*The candidate's solution is complete, mathematically rigorous, and requires no corrections.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** *(None required; model answer standard achieved.)*
+- **Full-Marks Blueprint:**
+  1. **Statement:** Define simple hypotheses, level $\alpha$, and likelihood ratio test function $\phi^*$.
+  2. **Proof:** Establish sufficiency via joint integration, existence via infimum of tail probability $G(k)$, and necessity via equality condition $E_1[\phi^*] = E_1[\phi]$.
+  3. **Application:** Write joint PDF $L(\lambda) = \lambda^n e^{-\lambda \sum X_i}$, form ratio $\frac{L_2}{L_1}$, simplify to $\sum X_i < c$.
+  4. **Distribution:** Map $2\lambda \sum X_i \sim \chi^2_{2n}$, equate $2c$ to $\chi^2_{8, 0.95} = 2.733$, and evaluate power using $4 \sum X_i \sim \chi^2_8$.
+- **Next-Attempt Drill (5 Min):** Re-verify the tail probability direction for $\chi^2$ quantiles (lower tail vs upper tail) when dealing with inequality signs in exponential families.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

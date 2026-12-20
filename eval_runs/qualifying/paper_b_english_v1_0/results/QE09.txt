@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Pass`)
+2. **Question Available (`unresolved - missing question`):** No (`Pass`)
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`Pass` — candidate answered all 5 sub-parts).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[UPSC CSE Paper B Q2 Reading Comprehension] | Answer=[Word-for-word lifted answers from the passage] | Match=[Yes]. Note: While the content matches the questions, the candidate has completely copied sentences verbatim from the source passage. This triggers Guardrail 2 (Verbatim Lifting), but does *not* trigger `Match=No` (which is reserved for entirely unrelated off-topic text).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total = 5 sub-questions × `15 Marks` each).
+- **Source Passage:** Unseen passage on the nature of scientific progress and paradigm shifts.
+- **Candidate Submission:** Directly copies 5 consecutive sentences from the passage to answer sub-parts (a) through (e) with zero paraphrasing.
+- **Sub-Parts Attempted:** All 5 sub-parts attempted (`100%` completion).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[Yes] | PervasiveGrammarErrors=[No] | OmittedSubPart=[No] -> Active Cap: Guardrail 2 (Verbatim Lifting) enforces a hard cap of `<= 40%` per sub-question (`<= 6.0 / 15`) and `<= 30.0 / 75` for the total question.`
+- **Final Score:** `25.0 / 75` *(Poor / Borderline-Fail band)* | **Breakdown:** `5.0 / 15` per sub-question × 5 = `25.0 / 75`.
+- **Pitfall Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Failure — Verbatim Lifting:** UPSC Reading Comprehension instructions explicitly mandate that candidates must answer **in their own words**. The candidate has lifted entire sentences verbatim from the passage for all five questions:
+  - Sub-part (a): Exactly matches sentence 1.
+  - Sub-part (b): Exactly matches sentence 2.
+  - Sub-part (c): Exactly matches sentence 3.
+  - Sub-part (d): Exactly matches sentence 4.
+  - Sub-part (e): Exactly matches sentence 5.
+- **Examiner Penalization:** While the extracted sentences contain factually correct information corresponding to the questions, copying text verbatim demonstrates zero comprehension, vocabulary synthesis, or paraphrasing ability. Under UPSC Paper B guidelines, this triggers **Guardrail 2**, capping each 15-mark question at `5.0 / 15` (maximum allowed under the verbatim lifting penalty).
+
+---
+
+### 4. Model Rewrites (Own Words Paraphrasing)
+- **(a) Trajectory of scientific progress:** *Rather than advancing linearly, scientific development alternates between steady, cumulative puzzle-solving phases and sudden conceptual breakthroughs.*
+- **(b) Role of a paradigm during normal science:** *It acts as an established framework that sets the boundaries for acceptable research questions and methodological standards.*
+- **(c) Trigger for a scientific crisis:** *A crisis develops when unexplainable contradictions pile up over time, destroying trust in the existing theoretical structure.*
+- **(d) Accomplishment of a new paradigm:** *It restructures existing data and facts by introducing entirely new foundational premises.*
+- **(e) Factors influencing consensus besides logic:** *Social and psychological dynamics—such as shifting generations, organizational pushback, and the intuitive appeal of competing theories—also play a vital role.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never Copy Verbatim:** Always translate the author's ideas into your own vocabulary and sentence structures.
+  2. **Summarize Core Meaning:** Condense the relevant clause into a crisp, 20–30 word standalone answer instead of lifting whole sentences.
+  3. **Maintain Grammatical Flow:** Ensure every answer forms a complete, self-contained grammatical sentence without relying on the passage's pronoun antecedents.
+- **5-Min Drill:** `#1 [Comprehension Verbatim Lifting]` — Take any paragraph from an editorial, read it, close the book, and write out its central argument in 3 bullet points using strictly your own words.
+
+---
+JSON Math Check: Final_Score=25, Max=75 -> target_r=(25/75)*4 = 1.3333
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Text input is clean and fully readable).
+- **Gate 2 (Question Available):** `Pass` (Valid prompt provided).
+- **Gate 3 (Complete Submission):** `Pass` (`3a: Yes` — explicitly noted as complete submission; `3b: Yes` — ends with a proper conclusion).
+- **Gate 4 (Topic Match):** `Match=Yes` (Asked: *Mental Health in Competitive Academic and Work Culture* | Answer: *Mental health in competitive academic and work culture*).
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~415 words (Slightly under-length, but structured properly with an introduction, 4 body paragraphs, and a clear conclusion).
+- **Sub-Parts Attempted:** 1 of 1 (Essay prompt addressed directly).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N`, `Q3_Overflow>25%=N` (N/A for Q1 Essay).
+- **Observed Flaws:**
+  1. *Length:* Slightly under-length (`~415 words` vs target `~600 words`), leading to a somewhat compact treatment of depth and examples.
+  2. *Grammar/Syntax:* Clean syntax with very strong subject-verb agreement and zero major structural breakdowns (0 severe SVA/tense flaws).
+- **FlawsCount:** `1` (Minor length/depth constraint).
+- **Tier Clamp Applied:** `FlawsCount = 1` -> **Good** band cap (`<= 60 / 100`).
+- **Final Score:** `56.0 / 100` (`Good` band)
+- **Detailed Component Breakdown:**
+  - **Demand / Relevance (out of 25):** `15.0 / 25` (Directly addresses the prompt across academic and work domains).
+  - **Structure & Coherence (out of 20):** `12.5 / 20` (Good paragraphing with smooth transitions, though slightly brief overall).
+  - **Grammar & Mechanics (out of 30):** `17.5 / 30` (Clean sentences, accurate tense usage, minimal mechanical errors).
+  - **Vocabulary & Register (out of 15):** `7.5 / 15` (Formal, objective register; precise terms like "skill polarization" or deeper socio-economic terminology could enrich it further).
+  - **Depth & Examples (out of 10):** `3.5 / 10` (Logical arguments, but lacks concrete real-world institutional examples or policy references).
+- **Active Pitfall Tags:** `[Essay Under-Length / No Conclusion]` (Note: Conclusion is present, but word count is on the shorter side).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Crisp and establishes a clear thesis statement. Moves smoothly from the systemic problem to the required institutional solution.
+- **Body Paragraphs (Academic Sector):** Effectively highlights the isolation of competitive exam preparation and the psychological toll of equating exams with personal worth.
+- **Body Paragraphs (Corporate Sector):** Accurately points out the erosion of work-life boundaries due to digital communication and the unsustainability of forced high output.
+- **Recommendations & Conclusion:** Offers actionable, practical steps for colleges (counselling) and offices (right-to-disconnect, manager training). The conclusion neatly ties ambition and mental well-being together.
+- **Grammar & Syntax:** Sentence structures are generally clean and grammatically sound. There are no glaring SVA or tense errors. However, expanding the word count closer to the ~600-word mark would allow for deeper analytical depth and more robust illustrations.
+
+---
+
+### 4. Corrected / Model Enhancements
+- *Original Sentence:* "While healthy competition can motivate individuals to perform better, excessive comparison often affects mental well-being."
+- *Elevated Version:* "While constructive competition can serve as a potent catalyst for individual excellence, the modern fixation on zero-sum comparison frequently exacts a heavy toll on psychological well-being."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Expand Word Count:** Aim closer to `540–600 words` by incorporating more detailed institutional examples (e.g., specific mentorship models or regulatory frameworks).
+2. **Elevate Vocabulary:** Integrate precise collocations (e.g., *systemic burnout*, *preemptive institutional intervention*, *demographic resilience*).
+3. **Deepen Argumentation:** Elaborate slightly on the socio-cultural drivers of hyper-competition in Indian households rather than keeping it entirely general.
+
+- **5-Min Drill (#1 Tag):** `[Essay Under-Length / No Conclusion]` -> *Always draft a quick outline mapping out 6 distinct paragraphs (~100 words each) before writing to ensure you hit the ~600-word threshold naturally without padding.*
+
+---
+
+JSON Math Check: Final_Score=56, Max=100 -> target_r=(56/100)*4 = 2.24
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.24},{"criterion":"accuracy","weight":20,"rating":2.24},{"criterion":"analysis","weight":25,"rating":2.24},{"criterion":"evidence","weight":15,"rating":2.24},{"criterion":"clarity","weight":10,"rating":2.24},{"criterion":"synthesis","weight":5,"rating":2.24}]}
+```

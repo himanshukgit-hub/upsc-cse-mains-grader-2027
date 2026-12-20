@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`text submission`).
+- **Gate 2 (Question Available):** Pass (`Question 2(a) available`).
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes, 3b: Yes`).
+- **Gate 4 (Topic Match):** Asked = Why did river-valley civilizations develop centralized administrative systems? | Answer = Explains river-valley systems and flood coordination. | Match = **Yes**.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0 Marks`
+- **Target Word Count:** `~60 words` (Candidate wrote `65 words`)
+- **Sub-Parts Attempted:** 1 of 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `Verbatim Lifting = Yes` (The candidate copy-pasted almost the entire source passage word-for-word, merely linking clauses with "and because" instead of paraphrasing in their own words).
+  - `PervasiveGrammar = No` (Grammar and syntax are correct, but the fundamental instruction of *paraphrasing in own words* is completely ignored).
+  - `OmittedSubPart = No`
+  - `Tier = Poor / Guardrail 2 Triggered`
+- **Active Cap:** **Guardrail 2 Cap (`<= 6.0 / 15`)** applies due to verbatim lifting (`> 40%` text overlap).
+- **Final Score:** `5.5 / 15`
+- **Breakdown:** 
+  - Comprehension & Accuracy: `3.0 / 6.0` (Correct facts extracted)
+  - Paraphrasing (Own Words): `0.5 / 4.5` (Heavy copy-pasting)
+  - Grammar & Clarity: `1.5 / 3.0` (Sentences are grammatically sound but lack original synthesis)
+  - Conciseness & Focus: `0.5 / 1.5` (Overly long run-on sentence mirroring the source)
+- **Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **The Core Flaw:** The candidate fell directly into the **Copy-Paste Trap**. Rather than processing the information and restating it in fresh vocabulary and syntax, the candidate strung together clauses lifted straight from the prompt text (`"unpredictability of annual monsoon floods compelled agrarian settlements along major river valleys to coordinate irrigation canals..."`).
+- **UPSC Penalty Logic:** UPSC awards reading comprehension marks to test *understanding and independent expression*. Copying verbatim demonstrates memory retrieval rather than linguistic comprehension, triggering Guardrail 2 (`<= 6.0 / 15`).
+- **Grammar/Syntax:** While the run-on sentence is grammatically correct, its length and lack of restructuring make it clumsy.
+
+---
+
+### 4. Corrected / Model Rewrite
+- **Model Paraphrase (~45 words):**  
+  *Erratic monsoon flooding made large-scale water management projects—such as canals, embankments, and granaries—beyond the reach of individual households. Consequently, centralized governments evolved to organize collective labour, resolve water-sharing conflicts, and manage surplus food during shortages.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never copy-paste consecutive words:** Always substitute key terms with synonyms (e.g., *unpredictability* $\to$ *erratic*, *mobilize labour* $\to$ *organize collective workforce*).
+2. **Break down long sentences:** Convert complex compound source sentences into two distinct, clear sentences in your own voice.
+3. **Focus on direct answering:** State the core reason first before adding supporting mechanics.
+
+- **5-Min Drill:** Read a paragraph, close the book, and write down the answer from memory in entirely fresh sentence structures.
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=15 -> target_r=(5.5/15)*4 = 1.4667 (rounded to 1.5 for valid rating scale or mapped to 1.5 across criteria).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.5},{"criterion":"accuracy","weight":20,"rating":1.5},{"criterion":"analysis","weight":25,"rating":1.5},{"criterion":"evidence","weight":15,"rating":1.5},{"criterion":"clarity","weight":10,"rating":1.5},{"criterion":"synthesis","weight":5,"rating":1.5}]}
+```

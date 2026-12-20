@@ -1,0 +1,117 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (Text prompt provided).
+2. **Question Available (`unresolved - missing question`):** No (Question 4 parts a–e clearly present).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, candidate attempted all sub-parts a–e).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Q4 Usage & Vocabulary: Correction, Prepositions, Idioms, Antonyms, Transformation] | Answer=[Candidate attempted all Q4 sub-parts] | Match=Yes.
+
+---
+
+### 1. Classification & OCR / Volume Audit
+- **Section:** Q4 Usage & Vocabulary (50 Marks total, 5 sub-parts × 10 Marks each).
+- **Sub-Parts Attempted:** Q4(a) to Q4(e) fully attempted.
+- **Volume:** Single Question Set (`50M`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammarErrors=No | OmittedSubPart=No -> Active Cap: None (Max 50.0 / 50)`.
+- **Item-by-Item Evaluation (`50M` Total):**
+  - **Q4(a) Sentence Correction (`10M`, 5 items × 2M each / graded as 10M total):**
+    - (i) *Candidate:* "He prefers coffee more than tea." -> **Incorrect** (should be *to*). `0/2`
+    - (ii) *Candidate:* "No sooner he arrived than it rained." -> **Incorrect** (missing auxiliary *did*: *No sooner did he arrive...*). `0/2`
+    - (iii) *Candidate:* "She gave me many advice." -> **Incorrect** (*advice* is uncountable, cannot take *many*; should be *much advice* or *a piece of advice*). `0/2`
+    - (iv) *Candidate:* "If I was you, I would resign." -> **Incorrect** (subjunctive *were* required: *If I were you...*). `0/2`
+    - (v) *Candidate:* "The quality of these mangoes are poor." -> **Incorrect** (subject is singular *quality*, requires *is*). `0/2`
+    - *Q4(a) Sub-Total:* **`0.0 / 10`** (Multiple fundamental grammar errors missed or miscorrected).
+  - **Q4(b) Prepositions (`10M`, 5 items × 2M):**
+    - (i) oblivious *from* -> Incorrect (oblivious *of/to*). `0/2`
+    - (ii) abide *with* -> Incorrect (abide *by*). `0/2`
+    - (iii) acquitted *from* -> Incorrect (acquitted *of*). `0/2`
+    - (iv) indulge *into* -> Incorrect (indulge *in*). `0/2`
+    - (v) senior *than* -> Incorrect (senior *to*). `0/2`
+    - *Q4(b) Sub-Total:* **`0.0 / 10`** (All fixed preposition pairings incorrect).
+  - **Q4(c) Idioms in Sentences (`10M`, 5 items × 2M):**
+    - (i) "Bolt from the blue means sudden shock." -> **Definition only**, not used in an original sentence. `0/2`
+    - (ii) "Burn the midnight oil means study at night." -> **Definition only**. `0/2`
+    - (iii) "Nip in the bud means stop early." -> **Definition only**. `0/2`
+    - (iv) "At sixes and sevens means confused." -> **Definition only**. `0/2`
+    - (v) "Read between the lines means understand hidden meaning." -> **Definition only**. `0/2`
+    - *Q4(c) Sub-Total:* **`0.0 / 10`** (Candidate failed the explicit instruction to *use in sentences*; merely defined them).
+  - **Q4(d) Antonyms (`10M`, 5 items × 2M):**
+    - (i) Ephemeral -> "Short" (Too informal / adjective grade; *permanent/eternal* is exact). Partial/Weak. `1.0 / 2`
+    - (ii) Benevolent -> "Kind" (Synonym, not antonym! Antonym is *malevolent/cruel*). `0/2`
+    - (iii) Pragmatic -> "Practical" (Synonym! Antonym is *idealistic/impractical*). `0/2`
+    - (iv) Mitigate -> "Reduce" (Synonym! Antonym is *aggravate/intensify*). `0/2`
+    - (v) Candid -> "Honest" (Synonym! Antonym is *evasive/deceitful*). `0/2`
+    - *Q4(d) Sub-Total:* **`1.0 / 10`** (Confused antonyms with synonyms on 4 out of 5 items).
+  - **Q4(e) Rewrite as Directed (`10M`, 5 items × 2M):**
+    - (i) Passive: "The ledger is examined by the auditor." -> **Correct** (preserves simple past tense *was examined*? Original was *examined* [past], candidate wrote *is examined* [present]. Tense shift penalty!). `1.0 / 2`
+    - (ii) Indirect: "She said that she is leaving now." -> Incorrect (failed backshifting *is* -> *was*, *now* -> *then*). `0/2`
+    - (iii) Remove 'too': "He is so proud that he can apologize." -> Incorrect/Nonsensical meaning reversal (should be *he cannot apologize*). `0/2`
+    - (iv) Negative without changing meaning: "Nobody did not praise his honesty." -> Double negative (= everyone praised). Grammatically clumsy, but semantically passable. `1.0 / 2`
+    - (v) Question tag: "Let us go for a walk, isn't it?" -> Incorrect (*Let us / Let's* takes *shall we?*). `0/2`
+    - *Q4(e) Sub-Total:* **`3.0 / 10`**
+
+- **Final Score:** **`4.0 / 50`** (`Poor` / Fail band, triggering **`[Pervasive Grammar / SVA Failure]`** and **`[Idiom / Preposition Misuse]`**).
+- **Verdict:** **`DISQUALIFIED`** on this section (reflecting severe grammar and instruction-following breakdown).
+- **Breakdown:** `Q4(a): 0.0/10 | Q4(b): 0.0/10 | Q4(c): 0.0/10 | Q4(d): 1.0/10 | Q4(e): 3.0/10`
+- **Tags:** `[Pervasive Grammar / SVA Failure]`, `[Idiom / Preposition Misuse]`, `[Sub-Part Omitted]` (or instruction ignored in Q4c).
+
+---
+
+### 3. Section-by-Section Critique
+- **Q4(a):** Every single correction failed. *Prefer* takes *to*, not *more than*; *No sooner* requires *did... than*; *advice* is uncountable; conditional type 2 requires *were*; singular subject *quality* requires *is*.
+- **Q4(b):** Fixed prepositions are completely mistaken (*oblivious of/to*, *abide by*, *acquitted of*, *indulge in*, *senior to*).
+- **Q4(c):** Zero marks awarded because the candidate merely wrote dictionary definitions instead of constructing original sentences that demonstrate the idioms.
+- **Q4(d):** Candidate provided synonyms (*kind, practical, reduce, honest*) instead of antonyms for 4 out of 5 words.
+- **Q4(e):** Tense mismatch in voice conversion (*examined* -> *is examined*), failed reported speech backshifting, reversed meaning in sentence transformation (*can* instead of *cannot*), and used incorrect question tag (*isn't it* instead of *shall we* for *Let us*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Q4(a):** 
+  (i) He prefers coffee **to** tea. 
+  (ii) No sooner **did** he arrive **than** it rained. 
+  (iii) She gave me **much advice** (or *many pieces of advice*). 
+  (iv) If I **were** you, I would resign. 
+  (v) The quality of these mangoes **is** poor.
+- **Q4(b):** 
+  (i) He is oblivious **of / to** the danger. 
+  (ii) We must abide **by** the law. 
+  (iii) She was acquitted **of** all charges. 
+  (iv) Do not indulge **in** gossip. 
+  (v) He is senior **to** me.
+- **Q4(c):** 
+  (i) The sudden transfer order came as **a bolt from the blue** for the entire department. 
+  (ii) Aspirants must **burn the midnight oil** to clear the civil services examination. 
+  (iii) Corruption at the grassroots level must be **nipped in the bud**. 
+  (iv) After the sudden resignation of the CEO, the management was **at sixes and sevens**. 
+  (v) A careful diplomat knows how to **read between the lines** of international treaties.
+- **Q4(d):** 
+  (i) Ephemeral $\rightarrow$ **Permanent / Eternal** 
+  (ii) Benevolent $\rightarrow$ **Malevolent / Cruel** 
+  (iii) Pragmatic $\rightarrow$ **Idealistic / Impractical** 
+  (iv) Mitigate $\rightarrow$ **Aggravate / Intensify** 
+  (v) Candid $\rightarrow$ **Evasive / Deceitful**
+- **Q4(e):** 
+  (i) The ledger **was examined** by the auditor. 
+  (ii) She said that she **was leaving then**. 
+  (iii) He is **so** proud **that he cannot** apologize. 
+  (iv) **No one failed to praise** his honesty. (or *There was nobody who did not praise...*) 
+  (v) Let us go for a walk, **shall we?**
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never define idioms:** Always write a complete, contextual sentence that proves the meaning of the idiom.
+2. **Master fixed prepositions:** Memorize standard pairs (*abide by*, *senior to*, *oblivious of*, *acquitted of*).
+3. **Check grammar rules rigidly:** Remember uncountable nouns (*advice*), subjunctive mood (*If I were*), and correlative correlatives (*No sooner... than*).
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Re-test all fixed prepositions and practice writing 5 original sentences with idioms daily.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=50 -> target_r=(4.0/50)*4 = 0.32
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":0.32},{"criterion":"accuracy","weight":20,"rating":0.32},{"criterion":"analysis","weight":25,"rating":0.32},{"criterion":"evidence","weight":15,"rating":0.32},{"criterion":"clarity","weight":10,"rating":0.32},{"criterion":"synthesis","weight":5,"rating":0.32}]}
+```

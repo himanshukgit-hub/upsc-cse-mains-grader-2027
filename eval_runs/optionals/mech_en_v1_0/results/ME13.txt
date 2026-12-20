@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`pending - illegible`: No).
+2. **Question Available:** Prompt contains clear question and candidate solution (`unresolved - missing question`: No).
+3. **Complete Submission:** Marked as complete submission (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = [SOM - Principal Stresses & Mohr's Circle] | Answer = [SOM - Principal Stresses & Mohr's Circle] | Match = [Yes].
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Mechanics & Strength of Materials).
+- **Topic:** Principal Stresses, Maximum Shear Stress, and Principal Plane Orientation.
+- **Marks:** 10M.
+- **Directive:** Determine principal stresses, max shear stress, and principal plane orientation.
+- **Diagram/OCR Audit:** Candidate correctly sets up Mohr's circle parameters, calculates principal stresses, maximum shear stress, and principal plane orientations. Explicitly boxes final answer with units (`MPa`, `deg`), but omits a sketched Mohr's circle diagram and stress-invariant verification check ($\sigma_1 + \sigma_2 = \sigma_x + \sigma_y$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **8.5 / 10** *(Tier 4: Good — Guardrail #5)*
+- **Breakdown:** Setup & Radius (2.0/2.0), Principal Stresses & Max Shear (3.0/3.0), Orientation Calculation (2.5/3.0), Diagram & Invariant Check (1.0/2.0).
+- **Tags:** `[Missing Diagram / Sign / BC]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Radius:** Center $\sigma_{\text{avg}} = 50\text{ MPa}$ and radius $R = \sqrt{(30)^2 + (40)^2} = 50\text{ MPa}$ are correctly derived.
+- **Principal Stresses & $\tau_{\max}$:** $\sigma_1 = 50 + 50 = 100\text{ MPa}$ and $\sigma_2 = 50 - 50 = 0\text{ MPa}$ with $\tau_{\max} = 50\text{ MPa}$ are exact.
+- **Orientation:** $\tan 2\theta_p = \frac{80}{60} = \frac{4}{3} \implies 2\theta_p = 53.13^\circ \implies \theta_{p1} = 26.57^\circ$ and $\theta_{p2} = 116.57^\circ$ are correctly calculated.
+- **Deduction:** Minor deduction of `-1.5` marks for omitting the Mohr's circle sketch with pole/angle labels and failing to verify the stress invariant ($\sigma_1 + \sigma_2 = 80 + 20 = 100\text{ MPa}$).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Mohr's Circle Sketch Note:** Plot center $C(50,0)$ on the $\sigma$-axis, draw circle of radius $R=50$, locate reference point $A(80, 40)$, and measure angle $2\theta_p$ clockwise/counter-clockwise to principal planes.
+- **Invariant Check:** $\sigma_1 + \sigma_2 = 100 + 0 = 100\text{ MPa} = \sigma_x + \sigma_y = 80 + 20 = 100\text{ MPa}$ (Verified).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch a neat Mohr's circle showing pole and angle orientations.
+  2. Perform a quick stress invariant check ($\sigma_1 + \sigma_2 = \sigma_x + \sigma_y$) to guarantee arithmetic correctness.
+  3. Explicitly state the plane orientation sense (CCW or CW from $x$-plane).
+- **Full-Marks Blueprint:** FBD/Stress element sketch $\rightarrow$ Center & Radius formulation $\rightarrow$ Principal stress calculation $\rightarrow$ Mohr's circle plot $\rightarrow$ Principal plane angles $\rightarrow$ Boxed answers with SI units.
+- **5-Min Drill:** Practice rapid $2\times2$ Mohr's circle problems under timed conditions, ensuring invariant verification takes under 15 seconds.
+
+---
+
+### JSON Contract
+JSON Math Check: Final_Score=8.5, Max=10 -> target_r=(8.5/10)*4 = 3.40.
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.4},{"criterion":"accuracy","weight":20,"rating":3.4},{"criterion":"analysis","weight":25,"rating":3.4},{"criterion":"evidence","weight":15,"rating":3.4},{"criterion":"clarity","weight":10,"rating":3.4},{"criterion":"synthesis","weight":5,"rating":3.4}]}
+```

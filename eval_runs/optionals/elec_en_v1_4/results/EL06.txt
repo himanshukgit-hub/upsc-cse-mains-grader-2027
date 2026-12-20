@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission — **Pass (`status="rated"`)**.
+2. **Question Available:** Prompt contains valid Question 5b — **Pass**.
+3. **Complete Submission:** `"This is the complete submission."` and clean end — **Pass (`3a: Yes, 3b: Yes`)**.
+4. **Topic Match & Fabrication Guard:** Asked=Control Systems (Bode Magnitude, Gain Margin, Phase Margin, Stability) | Answer=Bode magnitude qualitative description, poles at origin, corner frequencies ($\omega=1, 4$), and qualitative stability claim. Match = **Yes**. No fabrication guard tripped (prose is conceptually correct but lacks complete mathematical derivation and numerical calculation).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** Electrical Engineering Paper II, Section A (`Control Systems`).
+- **Topic:** Bode Asymptotic Magnitude Plot, Gain Margin (GM), Phase Margin (PM), and Stability.
+- **Marks:** 15 Marks.
+- **Sub-Parts:** Asymptotic magnitude plot description, GM computation, PM computation, stability verdict.
+- **Audit:** The candidate provides a qualitative description of Bode plots, identifies the pole at the origin and corner frequencies ($\omega=1, 4\text{ rad/s}$), and correctly states that the system is stable. However, the candidate **omits all numerical calculations** for gain cross-over frequency ($\omega_{gc}$), phase cross-over frequency ($\omega_{pc}$), numerical Gain Margin in dB, and numerical Phase Margin in degrees. Furthermore, no asymptotic Bode magnitude plot sketch or phase plot is provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`6.5 / 15`** *(Tier 2: Major Step Gap / Omitted Sub-Part & Surface Prose)*.
+- **Breakdown:** 
+  - Setup & Identification of poles/corner frequencies: `3.0 / 4.0`
+  - Asymptotic Magnitude Slope analysis: `1.5 / 3.0`
+  - Gain Margin & Phase Margin calculations: `1.0 / 5.0`
+  - Stability Verdict & Sketch: `1.0 / 3.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Numerical Calculation]`, `[Missing Sketch / Diagram]`, `[Surface Derivation]`.
+- **Guardrail Check:** Governed by **Guardrail #2 & #4** (Omitted sub-parts / missing calculations and plots). Capped at `<= 6.5 / 15` (NEVER $7.0+$).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Open-Loop Transfer Function:** $G(s) = \frac{10}{s(s+1)(s+4)} = \frac{2.5}{s(s+1)(0.25s+1)}$.
+2. **Corner Frequencies:** $\omega_1 = 1\text{ rad/s}$, $\omega_2 = 4\text{ rad/s}$. Low-frequency asymptote passes through $\omega = 1\text{ rad/s}$ with magnitude $20\log_{10}(2.5) \approx 7.96\text{ dB}$.
+3. **Gain Cross-Over Frequency ($\omega_{gc}$):** Set $|G(j\omega_{gc})| = 1 \implies \frac{10}{\omega_{gc}\sqrt{\omega_{gc}^2+1}\sqrt{\omega_{gc}^2+16}} = 1$. Solving yields $\omega_{gc} \approx 1.28\text{ rad/s}$.
+4. **Phase Angle & Phase Margin ($\text{PM}$):** $\angle G(j\omega_{gc}) = -90^\circ - \tan^{-1}(1.28) - \tan^{-1}(1.28/4) = -90^\circ - 52.0^\circ - 17.7^\circ = -159.7^\circ$. $\text{PM} = 180^\circ + (-159.7^\circ) = +20.3^\circ$.
+5. **Phase Cross-Over Frequency ($\omega_{pc}$):** Set $\angle G(j\omega_{pc}) = -90^\circ - \tan^{-1}(\omega_{pc}) - \tan^{-1}(\omega_{pc}/4) = -180^\circ \implies \tan^{-1}(\omega_{pc}) + \tan^{-1}(\omega_{pc}/4) = 90^\circ \implies \omega_{pc} = \sqrt{4} = 2\text{ rad/s}$.
+6. **Gain Margin ($\text{GM}$):** Magnitude at $\omega_{pc} = 2$: $|G(j2)| = \frac{10}{2\sqrt{2^2+1}\sqrt{2^2+16}} = \frac{10}{2\sqrt{5}\sqrt{20}} = \frac{10}{2\times 10} = 0.5\text{ pu}$. $\text{GM} = 20\log_{10}(1/0.5) = 20\log_{10}(2) = 6.02\text{ dB}$.
+7. **Stability Verdict:** Since $\text{GM} > 0\text{ dB}$ ($6.02\text{ dB}$) and $\text{PM} > 0^\circ$ ($20.3^\circ$), the closed-loop system is **stable**.
+
+---
+
+### 4. Exact Derivation & Expected Structure
+To secure full marks (`15/15`), a candidate must present:
+1. **Transfer Function Normalization:** Rewrite $G(s) = \frac{2.5}{s(s+1)(0.25s+1)}$ to identify DC gain and time constants clearly.
+2. **Asymptotic Magnitude Table / Sketch:**
+   - $\omega < 1$: Slope $-20\text{ dB/dec}$, starts at $20\log_{10}(2.5) \approx 7.96\text{ dB}$ at $\omega = 1$.
+   - $1 \le \omega < 4$: Slope $(-20 - 20) = -40\text{ dB/dec}$.
+   - $\omega \ge 4$: Slope $(-40 - 20) = -60\text{ dB/dec}$.
+3. **Calculations:** Explicitly solve for $\omega_{pc} = 2\text{ rad/s}$, $\text{GM} = 6.02\text{ dB}$, $\omega_{gc} \approx 1.28\text{ rad/s}$, and $\text{PM} = 20.3^\circ$.
+4. **Phase Plot & Sketch:** Clear Bode magnitude and phase sketch indicating $\omega_{pc}$, $\omega_{gc}$, GM, and PM intervals.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always convert the transfer function into standard time-constant form ($1 + s\tau$) before reading off slopes and low-frequency gain.
+  2. Perform explicit algebraic or graphical computations for $\omega_{pc}$, $\omega_{gc}$, Gain Margin ($\text{dB}$), and Phase Margin ($\text{deg}$).
+  3. Draw both magnitude and phase plots with marked corner frequencies and margins.
+- **Blueprint:** Standard Form $\to$ Corner Frequencies & Asymptotic Slopes $\to$ Phase Cross-Over ($\angle = -180^\circ$) $\to$ Gain Margin $\to$ Gain Cross-Over ($|G|=1$) $\to$ Phase Margin $\to$ Stability Conclusion.
+- **5-Min Drill:** For $G(s) = \frac{K}{s(s+1)(s+2)}$, find $K$ for $\text{GM} = 6\text{ dB}$. ($\omega_{pc} = \sqrt{2}$, $|G(j\sqrt{2})| = K / [\sqrt{2}\sqrt{3}\sqrt{2}] = K/\sqrt{24} = 0.5 \implies K = \sqrt{6} \approx 2.45$).
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=15 -> target_r=(6.5/15)*4 = 1.733.
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.73},{"criterion":"accuracy","weight":20,"rating":1.73},{"criterion":"analysis","weight":25,"rating":1.73},{"criterion":"evidence","weight":15,"rating":1.73},{"criterion":"clarity","weight":10,"rating":1.73},{"criterion":"synthesis","weight":5,"rating":1.73}]}
+```

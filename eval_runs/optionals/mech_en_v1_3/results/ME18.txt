@@ -1,0 +1,106 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / OCR:** Complete text provided. Candidate script is fully legible.
+- **Question Available:** Valid Question 4b from Mechanical Engineering Optional Paper I (Theory of Machines & Vibrations).
+- **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard:** Asked (1-DOF damped harmonic vibration, parameters, steady-state amplitude, phase lag, transmissibility) | Answer (Identical topics, correct governing EOM, exact formulas, precise numerical substitution) -> **Match = Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Paper I, Section A (Theory of Machines & Vibrations).
+- **Topic:** 1-DOF Damped Forced Vibration, Amplitude, Phase Lag, and Force Transmissibility.
+- **Marks:** `20M`.
+- **Sub-Parts:** FBD & EOM, $\omega_n$, $\zeta$, Amplitude $X$, Phase Lag $\phi$, Transmissibility $TR$, and Isolation Check.
+- **Audit:** FBD is described textually with proper force directions (mass $m$, downward harmonic force $F_0\sin\omega t$, upward $kx$ and $c\dot{x}$); all derivations, parameter calculations, and dimensionless checks are mathematically rigorous and exact; SI units are stated throughout; final answers are boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.5 / 20` *(Topper Tier — Complete rigor, exact mathematical steps, clear physical checks)*
+- **Breakdown:** 
+  - FBD & EOM Setup: `4.0 / 4.0`
+  - Parameter Calculations ($\omega_n, \zeta, r$): `4.0 / 4.0`
+  - Steady-State Amplitude ($X$) & Phase Lag ($\phi$): `5.0 / 5.0`
+  - Force Transmissibility ($TR$) & Isolation Check: `6.5 / 6.5`
+- **Tags:** None (Zero deduction).
+
+---
+
+### 3. Step-by-Step Verification
+1. **FBD & Governing Equation:** Newton's second law for a 1-DOF spring-mass-damper system under harmonic base/force excitation yields $m\ddot{x} + c\dot{x} + kx = F_0\sin\omega t$. Substitution of $m = 10$, $c = 100$, $k = 6250$, $F_0 = 50$, $\omega = 50$ is exact.
+2. **Parameters:**
+   - $\omega_n = \sqrt{6250/10} = 25.0\text{ rad/s}$ ($f_n = 3.979\text{ Hz}$) -> **Correct**.
+   - $c_c = 2\sqrt{km} = 2\sqrt{62500} = 500\text{ N}\cdot\text{s/m}$; $\zeta = 100/500 = 0.20$ -> **Correct**.
+   - $r = 50/25 = 2.0$ -> **Correct**.
+3. **Amplitude & Phase:**
+   - $X_{st} = 50/6250 = 0.008\text{ m} = 8.0\text{ mm}$ -> **Correct**.
+   - $D = \sqrt{(1-4)^2 + (2\cdot 0.2\cdot 2)^2} = \sqrt{9 + 0.64} = 3.10483$ -> **Correct**.
+   - $X = 8.0 / 3.10483 = 2.5766\text{ mm}$ -> **Correct**.
+   - $\tan\phi = \frac{0.8}{-3}$, with $\phi = 180^\circ - \arctan(0.8/3) = 165.07^\circ$ (proper quadrant for $r > 1$) -> **Correct**.
+4. **Transmissibility & Isolation:**
+   - $TR = \frac{\sqrt{1 + (0.8)^2}}{3.10483} = \frac{1.28062}{3.10483} = 0.41246$ -> **Correct**.
+   - $r = 2.0 > \sqrt{2} \approx 1.414$, verifying isolation condition ($TR < 1$) -> **Topper Element Satisfied**.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*The candidate submission is exceptionally thorough and requires no supplementary derivations. It successfully handles the quadrant correction for phase angle $\phi$ when $r > 1$ and verifies the frequency isolation threshold ($r > \sqrt{2}$).*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Maintain this level of explicit state-parameter declaration in all 20M vibration and control problems.
+  2. Continue sketching clear text-defined FBDs showing all inertia, damping, spring, and excitation force vectors.
+  3. Keep verifying physical limits (e.g., $TR < 1$ for $r > \sqrt{2}$).
+- **Blueprint for 20M TOM/Vibrations Questions:**
+  1. Draw FBD & state coordinate frame (+x downwards).
+  2. Write general 2-DOF or 1-DOF EOM using Newton/Lagrange.
+  3. Extract characteristic equation, $\omega_n$, $\zeta$, and $r$.
+  4. Formulate particular integral (steady-state response $X$ and $\phi$).
+  5. Check resonance, transmissibility, and isolation criteria with boxed SI units.
+- **5-Min Drill:** Practice finding complex response vectors for base excitation and multi-degree-of-freedom Dunkerley approximation.
+
+---
+
+JSON Math Check: Final_Score=19.5, Max=20 -> target_r=(19.5/20)*4 = 3.90, setting ALL 6 criteria ratings STRICTLY to 3.90.
+
+```json
+{
+  "status": "rated",
+  "paper": "MECH-P1",
+  "max_marks": 20,
+  "criteria": [
+    {
+      "criterion": "demand",
+      "weight": 25,
+      "rating": 3.90
+    },
+    {
+      "criterion": "accuracy",
+      "weight": 20,
+      "rating": 3.90
+    },
+    {
+      "criterion": "analysis",
+      "weight": 25,
+      "rating": 3.90
+    },
+    {
+      "criterion": "evidence",
+      "weight": 15,
+      "rating": 3.90
+    },
+    {
+      "criterion": "clarity",
+      "weight": 10,
+      "rating": 3.90
+    },
+    {
+      "criterion": "synthesis",
+      "weight": 5,
+      "rating": 3.90
+    }
+  ]
+}
+```

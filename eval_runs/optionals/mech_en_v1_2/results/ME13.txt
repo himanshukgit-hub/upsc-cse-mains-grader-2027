@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility (`pending - illegible`):** No (Text transcript provided is clear and legible).
+- **Question Availability (`unresolved - missing question`):** No (Valid UPSC Mechanical Engineering question).
+- **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, complete candidate solution provided).
+- **Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = Principal stresses, maximum shear stress, and orientation of principal planes (SOM, Paper I Section A).
+  - Answer = Mohr's circle analysis, principal stresses, max shear stress, and principal plane orientation.
+  - Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** MECH Paper I, Section A (Strength of Materials / Mechanics of Deformable Bodies).
+- **Topic:** Plane Stress Transformation, Principal Stresses, Mohr's Circle, Maximum Shear Stress.
+- **Marks:** 10 Marks.
+- **Directive:** Determine (Calculate values and orientations).
+- **Sub-Parts:** 3 parts (Principal stresses $\sigma_1, \sigma_2$, Maximum shear stress $\tau_{\max}$, Orientation of principal planes $\theta_p$).
+- **Audit:** The candidate provides a clean, well-structured derivation with correct governing formulas, exact numerical substitution, and proper SI units (`MPa`, `deg`). However, the candidate omits the required qualitative sketch of **Mohr's circle** (which is essential for a Topper-tier score in a 10M question).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.5 / 10** *(Tier 4: Good Rigor)*
+- **Breakdown:** Setup & Equations (`2.5/3.0`) + Numerical Calculation (`2.5/3.0`) + Units & Final Box (`1.5/2.0`) + Diagram / Invariants Check (`1.0/2.0`).
+- **Tags:** `[Missing Mohr's Circle Sketch]`, `[Missing Invariant Check]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Governing Equations:**
+   - Center of Mohr's circle $\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2} = 50\text{ MPa}$ is correct.
+   - Radius $R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$ is correct.
+2. **Principal Stresses & Max Shear Stress:**
+   - $\sigma_{1,2} = \sigma_{\text{avg}} \pm R \implies 50 \pm 50 = 100\text{ MPa}, 0\text{ MPa}$ is correct.
+   - In-plane maximum shear stress $\tau_{\max} = R = 50\text{ MPa}$ is correct. (Note: Since $\sigma_1$ and $\sigma_2$ have the same sign / one is zero, $\tau_{\max,\text{abs}} = 50\text{ MPa}$ as well).
+3. **Principal Plane Orientations:**
+   - $\tan 2\theta_p = \frac{2\tau_{xy}}{\sigma_x - \sigma_y} = \frac{80}{60} = \frac{4}{3} \implies 2\theta_p = 53.13^\circ$ or $233.13^\circ$.
+   - $\theta_{p1} = 26.57^\circ$ and $\theta_{p2} = 116.57^\circ$ are correctly calculated.
+4. **Guardrail #5 Check:** 
+   - The candidate's math is pristine, but because the answer omits a sketch of Mohr's circle and the stress-invariant check ($\sigma_1 + \sigma_2 = \sigma_x + \sigma_y = 100\text{ MPa}$), it is capped under Tier 4 Good Rigor (`<= 8.5/10`), preventing a full Topper score (`9.0–10.0/10`).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve Topper status (`9.5/10`), the candidate should include:
+- **Mohr's Circle Sketch:** A labeled diagram showing center $C(50,0)$, radius $R=50$, points $A(80, 40)$ and $B(20, -40)$, and the angle $2\theta_p$ to the principal planes.
+- **Stress Invariant Check:** 
+  $$\sigma_1 + \sigma_2 = 100 + 0 = 100\text{ MPa}$$
+  $$\sigma_x + \sigma_y = 80 + 20 = 100\text{ MPa} \quad (\text{Invariant verified})$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch the Mohr's circle alongside analytical calculations.
+  2. State the sign convention explicitly (e.g., clockwise shear on the positive face vs. coordinate axes).
+  3. Include the stress invariant check ($\sigma_1 + \sigma_2 = \sigma_x + \sigma_y$) as a self-verification step.
+- **Full-Marks Blueprint:** Governing Mohr equations $\rightarrow$ Circle center & radius $\rightarrow$ Principal stress formulas $\rightarrow$ Principal plane angle $\rightarrow$ Mohr's circle graphical sketch $\rightarrow$ Invariant check $\rightarrow$ Boxed final values with SI units.
+- **5-Min Drill for #1 Tag:** Practice drawing Mohr's circle from given $(\sigma_x, \sigma_y, \tau_{xy})$ in under 90 seconds to secure full diagram credit in SOM questions.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00, setting ALL 6 criteria ratings to 3.00.
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

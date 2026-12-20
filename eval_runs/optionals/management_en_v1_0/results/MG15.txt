@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No` — clean markdown text input).
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No` — question text and candidate response are fully present).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes/No` — candidate explicitly states "This is the complete submission"; `3b: Yes/No` — candidate response contains complete table, calculations, Fisher Crossover, and conflict resolution).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked = `[Capital Budgeting, NPV, IRR, Fisher Crossover Rate, MIRR, Mutually Exclusive Projects]` | Answer = `[Exact Financial Management capital budgeting calculations, NPV, IRR, MIRR, Fisher Crossover Rate, Fisher's Separation Theorem]` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Paper I, Section B (Financial Management & Corporate Finance).
+- **Topic:** Capital Budgeting — Mutually Exclusive Projects, NPV, IRR, Fisher's Crossover Rate, MIRR, and Ranking Conflict Resolution.
+- **Marks / Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Evaluate two mutually exclusive projects, compute metric set, determine Fisher's Crossover, and resolve ranking conflict.
+- **Audit:** Exceptional mathematical precision. All cash flows, discounting factors, IRR quadratic roots, MIRR terminal value formulas, incremental cash flows for Fisher's crossover, and Fisher's Separation Theorem are correctly stated and rigorously evaluated.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 11.0` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand Fulfillment: `2.75 / 2.75` (All 4 metrics correctly computed and conflict resolved).
+  - Mathematical & Theoretical Accuracy: `2.75 / 2.75` (Flawless NPV, IRR, Fisher crossover, and MIRR derivations).
+  - Analytical Depth: `2.50 / 2.75` (Clear explanation of scale disparity, timing, and reinvestment rate assumptions).
+  - Professional Grounding & Structure: `2.50 / 2.75` (Structured markdown table, explicit formulas, and Fisher's Separation Theorem).
+- **Tags (`03`):** None (Clean, high-precision quantitative execution).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Working Table:** The candidate immediately constructs a rigorous DCF working schedule comparing Project X and Project Y at a 10% WACC. The NPV calculations ($\text{NPV}_X = \text{Rs } 13.22\text{ lakh}$, $\text{NPV}_Y = \text{Rs } 19.01\text{ lakh}$) and IRR derivations ($\text{IRR}_X = 20\%$, $\text{IRR}_Y = 15.73\%$) are exact and correctly formulated.
+- **MIRR & Fisher's Crossover:** MIRR values are correctly computed by compounding positive cash flows at the 10% WACC rate ($\text{MIRR}_X = 17.05\%$, $\text{MIRR}_Y = 15.11\%$). The incremental cash flow stream $(Y - X) = (-100, -20, +150)$ is established cleanly, yielding Fisher's Crossover Rate $r^* = 12.88\%$ (verified via $-100(1+r)^2 - 20(1+r) + 150 = 0 \implies 100r^2 + 220r - 30 = 0$).
+- **Conflict Resolution & Theory:** The candidate correctly identifies the root cause of the ranking conflict (scale disparity: Initial outlay $I_0$ of `Rs 200 L` vs `Rs 100 L`) and applies **Fisher's Separation Theorem** and the reinvestment rate assumption ($WACC$ vs $IRR$) to prove why **NPV is theoretically superior** to IRR and MIRR in maximizing absolute shareholder wealth.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Profitability Index (PI) Supplement:** Adding PI ($\text{PI}_X = 113.22/100 = 1.13$; $\text{PI}_Y = 219.01/200 = 1.095$) would have explicitly demonstrated that Project X is more efficient per rupee invested, reinforcing why PI and IRR favor X while NPV favors Y under capital rationing.
+2. **Reinvestment Assumption Contrast:** Explicitly contrasting IRR's unrealistic internal reinvestment rate assumption (`20%` / `15.73%`) against NPV's realistic $WACC$ reinvestment rate.
+3. **Indian Corporate Context:** Mentioning capital budgeting governance under **SEBI ICDR Regulations** and corporate capital allocation frameworks (e.g., `Tata/Reliance` hurdle-rate thresholds of $WACC + 2\text{--}3\%$ spread) for large capex projects.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add Profitability Index (PI) values to the comparative table to address capital rationing dimensions.
+  2. Include an explicit cash-flow timeline diagram for incremental cash flows $(Y - X)$.
+  3. Mention the reinvestment-rate trap of IRR more explicitly.
+- **Matrix / Quant Blueprint:** 
+  - *Table Columns:* `[Project | Outlay (I0) | CF1 | CF2 | NPV @ 10% | IRR | MIRR | PI]`
+  - *Fisher Crossover Incremental Stream:* $\Delta CF = (Y - X) = (-100, -20, +150) \implies \text{IRR}_{\Delta} = 12.88\%$.
+- **5-Min Drill:** In 250 words, reproducing this exact tabular layout with quadratic root solutions for IRR and incremental cash flow setup is the gold standard for securing full marks in Paper I Financial Management numericals.
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=11.0 -> target_r=(10.5/11.0)*4 = 3.818
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":11,"criteria":[{"criterion":"demand","weight":25,"rating":3.82},{"criterion":"accuracy","weight":20,"rating":3.82},{"criterion":"analysis","weight":25,"rating":3.82},{"criterion":"evidence","weight":15,"rating":3.82},{"criterion":"clarity","weight":10,"rating":3.82},{"criterion":"synthesis","weight":5,"rating":3.82}]}
+```

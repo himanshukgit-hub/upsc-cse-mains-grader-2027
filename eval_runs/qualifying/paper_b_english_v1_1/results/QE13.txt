@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` illegible? No — clean text submission).
+2. **Question Available (`unresolved - missing question`):** No (Question 4(c) Idioms & Phrases is fully specified).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a: Yes` (This is the complete submission as specified by the prompt).
+   - `3b: Yes` (All 5 sub-items answered).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Use 5 specific idioms in original sentences] | Answer=[5 sentences provided for the 5 idioms] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(c) Usage & Vocabulary — Idioms & Phrases (`10 Marks`, 5 sub-items × 2 Marks each)
+- **Max Marks:** `10.0 / 10`
+- **Candidate Submission Audit:** 5 sentences attempting the 5 mandated idioms.
+  - Item 1: *A bolt from the blue*
+  - Item 2: *To burn the midnight oil*
+  - Item 3: *To nip in the bud*
+  - Item 4: *At sixes and sevens*
+  - Item 5: *To read between the lines*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[No] | PervasiveGrammar=[No] | OmittedSubPart=[No] | Tier=[Good]`
+- **Active Cap:** None (Standard scoring out of 10M).
+- **Final Score:** **`7.0 / 10`** (Band: Good / Safe Margin)
+- **Breakdown:**
+  - Item 1 (`2.0 / 2`): Excellent, natural sentence demonstrating precise meaning.
+  - Item 2 (`2.0 / 2`): Accurate, clean, and grammatically correct.
+  - Item 3 (`1.0 / 2`): Vague and unidiomatic phrasing (*"all bad things"* lacks the specific contextual nuance required; standard idiom is *'to nip something in the bud'*).
+  - Item 4 (`1.0 / 2`): Merely states the office was in disorder without giving sufficient context or illustration to unmistakably prove the idiom's meaning (*"at sixes and sevens"*).
+  - Item 5 (`1.0 / 2`): Defines/advises on the habit rather than contextualizing or demonstrating the idiom's active use in a narrative or analytical scenario.
+- **Tags (`02`):** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Item 1 (*A bolt from the blue*):** **`2.0 / 2`** — Very well done. The context of a sudden resignation affecting a project team perfectly illustrates a sudden, unexpected shock.
+- **Item 2 (*To burn the midnight oil*):** **`2.0 / 2`** — Spot on. The sentence is grammatically sound and clearly demonstrates working late into the night for a deadline.
+- **Item 3 (*To nip in the bud*):** **`1.0 / 2`** — The object *"all bad things"* is overly vague and weak. Idiom sentences must show *what* is being stopped at an early stage (e.g., *"The manager took swift disciplinary action to nip the emerging office politics in the bud"*).
+- **Item 4 (*At sixes and sevens*):** **`1.0 / 2`** — While grammatically correct, it merely states the idiom without showing *why* or *how* the office was in total confusion/disorder. A strong sentence should build enough context to prove the meaning independently.
+- **Item 5 (*Reading between the lines*):** **`1.0 / 2`** — This reads like general advice rather than a sentence demonstrating the contextual application of uncovering implied meaning from a specific text or statement.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Item 3 (Model Rewrite):** *"The administration introduced strict security protocols to nip potential student unrest in the bud."*
+- **Item 4 (Model Rewrite):** *"With key team members resigning simultaneously and the server crashing on launch day, the entire management was left at sixes and sevens."*
+- **Item 5 (Model Rewrite):** *"Although the diplomat's official statement appeared conciliatory, a close reading between the lines revealed deep underlying tensions."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Provide Concrete Context:** Never write a skeletal sentence that merely repeats the idiom's definition; construct a specific scenario that proves the meaning.
+2. **Avoid Vague Objects:** Replace vague pronouns and broad nouns like *"bad things"* with precise, descriptive nouns.
+3. **Demonstrate Active Application:** Show the idiom in action within a realistic narrative or analytical context.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Practice writing two distinct, detailed sentences for every high-yield idiom, ensuring the context makes the definition unmistakable without relying on direct dictionary explanations.
+
+---
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

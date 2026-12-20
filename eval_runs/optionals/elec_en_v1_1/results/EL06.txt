@@ -1,0 +1,101 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, clear text submission).
+- **2. Question Available (`unresolved - missing question`):** No (Question 5b is fully specified).
+- **3. Complete Submission (`pending - incomplete submission`):** 
+  - 3a: `"This is the complete submission."` -> Yes.
+  - 3b: Ends cleanly -> Yes.
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked = `Control Systems / Bode magnitude plot, Gain Margin, Phase Margin, Stability` | Answer = `Bode plots definitions, pole at origin, corner frequencies w=1, w=4, qualitative statements about GM, PM, and stability` | Match = `Yes`.
+  - *Gate 4 Fabrication Guard:* The candidate has attempted an Electrical Engineering control systems question, correctly identifying the open-loop poles, corner frequencies, and definitions of Gain Margin, Phase Margin, and stability. However, the candidate **completely omits all numerical calculations** for Gain Margin (dB), Phase Margin (deg), gain crossover frequency $\omega_{gc}$, and phase crossover frequency $\omega_{pc}$. This represents a severe **[Omitted Sub-Part / Incomplete Calculation]** and **[Directive Misread / Missing Plot & Math]** under Guardrails #2 and #4. 
+  - Since `Match = Yes`, score strictly under **Tier 2/3 (Capped / Major Step Gap)**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Optional, Paper II, Section A (`Control Systems`).
+- **Topic:** Frequency-Domain Analysis (Bode Asymptotic Magnitude Plot, Gain Margin, Phase Margin, Closed-Loop Stability).
+- **Marks:** `15M`
+- **Sub-Parts / Directives:** 
+  1. Sketch asymptotic Bode magnitude plot.
+  2. Calculate Gain Margin (in dB).
+  3. Calculate Phase Margin (in degrees).
+  4. Determine closed-loop stability.
+- **Audit:** The candidate provides correct qualitative definitions and identifies the open-loop poles at $s=0, -1, -4$ with gain $K=10$, but provides **zero numerical evaluation**, **no Bode magnitude/phase sketch**, and **no quantitative derivation** of $\omega_{gc}$, $\omega_{pc}$, GM, or PM.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 15` *(Band: Tier 2 / Capped — Major Step Gap)*
+- **Breakdown:** 
+  - Demand Fulfillment (Identification of poles, corner frequencies, definitions): `2.5 / 5.0`
+  - Mathematical Rigor & Numerical Calculation (GM, PM, $\omega_{gc}$, $\omega_{pc}$): `1.0 / 5.0`
+  - Plot & Verification (Asymptotic Bode sketch, stability proof): `1.5 / 5.0`
+  - Clarity & Presentation (Units, boxed results): `1.0 / 5.0`
+- **Tags (`02`):** `[Omitted Sub-Part]`, `[Directive Misread / Missing Diagram]`, `[Unjustified Step]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Open-Loop Transfer Function & Poles:** 
+   $G(s) = \frac{10}{s(s+1)(s+4)} = \frac{2.5}{s(s+1)(0.25s+1)}$. 
+   Open-loop poles are at $s = 0, -1, -4$. DC gain factor is $K = 2.5$ (or $10$ with $4$ factored out).
+2. **Asymptotic Magnitude Plot (Missing in candidate answer):**
+   - Low-frequency asymptote passes through $\omega = 1\text{ rad/s}$ at magnitude $20\log_{10}(10/4) = 20\log_{10}(2.5) \approx +7.96\text{ dB}$ (or using $K=10$, evaluated at $\omega=1 \implies 20\log_{10}(10/\omega) = 20\text{ dB}$).
+   - Corner frequencies: $\omega_{c1} = 1\text{ rad/s}$ (slope changes from $-20\text{ dB/dec}$ to $-40\text{ dB/dec}$) and $\omega_{c2} = 4\text{ rad/s}$ (slope changes from $-40\text{ dB/dec}$ to $-60\text{ dB/dec}$).
+3. **Gain Crossover Frequency ($\omega_{gc}$) & Phase Margin ($\text{PM}$):**
+   - Set $|G(j\omega_{gc})| = 1 \implies \frac{10}{\omega_{gc}\sqrt{\omega_{gc}^2+1}\sqrt{\omega_{gc}^2+16}} = 1$. Solving yields $\omega_{gc} \approx 1.282\text{ rad/s}$.
+   - Phase at $\omega_{gc}$: $\angle G(j\omega_{gc}) = -90^\circ - \tan^{-1}(1.282) - \tan^{-1}(1.282/4) = -90^\circ - 52.03^\circ - 17.84^\circ = -159.87^\circ$.
+   - $\text{PM} = 180^\circ + \angle G(j\omega_{gc}) = 180^\circ - 159.87^\circ = \mathbf{20.13^\circ}$.
+4. **Phase Crossover Frequency ($\omega_{pc}$) & Gain Margin ($\text{GM}$):**
+   - Set $\angle G(j\omega_{pc}) = -180^\circ \implies -90^\circ - \tan^{-1}(\omega_{pc}) - \tan^{-1}(\omega_{pc}/4) = -180^\circ \implies \tan^{-1}(\omega_{pc}) + \tan^{-1}(\omega_{pc}/4) = 90^\circ$.
+   - Using $\tan(A+B) = \frac{\tan A + \tan B}{1 - \tan A \tan B} = \infty \implies 1 - \frac{\omega_{pc}^2}{4} = 0 \implies \omega_{pc} = \sqrt{4} = \mathbf{2.0\text{ rad/s}}$.
+   - Magnitude at $\omega_{pc}$: $|G(j\omega_{pc})| = \frac{10}{2\sqrt{2^2+1}\sqrt{2^2+16}} = \frac{10}{2(\sqrt{5})(\sqrt{20})} = \frac{10}{2(10)} = 0.5$.
+   - $\text{GM} = 20\log_{10}\left(\frac{1}{|G(j\omega_{pc})|}\right) = 20\log_{10}(2) \approx \mathbf{6.02\text{ dB}}$.
+5. **Stability Verdict:** Since $\text{GM} > 0\text{ dB}$ ($6.02\text{ dB}$) and $\text{PM} > 0^\circ$ ($20.13^\circ$) with $\omega_{gc} < \omega_{pc}$ ($1.282 < 2.0$), the closed-loop system is **stable**.
+
+---
+
+### 4. Exact Correct Derivation
+To secure full marks (`15/15`), the solution must proceed as follows:
+
+1. **Standard Time/Frequency Form:**
+   $$G(s) = \frac{2.5}{s(s+1)(0.25s+1)}$$
+   Gain $K = 2.5$, poles at $s = 0, -1, -4$.
+
+2. **Asymptotic Magnitude Plot Construction:**
+   - At $\omega = 1\text{ rad/s}$, initial asymptote $20\log_{10}(2.5/1) \approx +7.96\text{ dB}$.
+   - Corner frequencies: $\omega_{c1} = 1\text{ rad/s}$ (slope $-20 \to -40\text{ dB/dec}$), $\omega_{c2} = 4\text{ rad/s}$ (slope $-40 \to -60\text{ dB/dec}$).
+   - Sketch must clearly label slopes and corner frequencies on log-$\omega$ vs dB axes.
+
+3. **Gain Margin Calculation:**
+   - Phase crossover frequency $\omega_{pc}$ occurs where $\angle G(j\omega) = -180^\circ$:
+     $$-90^\circ - \tan^{-1}(\omega_{pc}) - \tan^{-1}\left(\frac{\omega_{pc}}{4}\right) = -180^\circ \implies \omega_{pc} = 2\text{ rad/s}$$
+   - Magnitude at $\omega_{pc}$:
+     $$|G(j2)| = \frac{10}{2( \sqrt{1^2+2^2} )(\sqrt{4^2+2^2})} = \frac{10}{2(\sqrt{5})(\sqrt{20})} = 0.5$$
+   - $\text{GM} = -20\log_{10}(0.5) = 20\log_{10}(2) = \mathbf{6.02\text{ dB}}$ (or $2$).
+
+4. **Phase Margin Calculation:**
+   - Gain crossover frequency $\omega_{gc}$ occurs where $|G(j\omega_{gc})| = 1$:
+     $$\frac{10}{\omega_{gc}\sqrt{\omega_{gc}^2+1}\sqrt{\omega_{gc}^2+16}} = 1 \implies \omega_{gc} \approx 1.282\text{ rad/s}$$
+   - Phase angle at $\omega_{gc}$:
+     $$\angle G(j1.282) = -90^\circ - \tan^{-1}(1.282) - \tan^{-1}\left(\frac{1.282}{4}\right) = -159.87^\circ$$
+   - $\text{PM} = 180^\circ + (-159.87^\circ) = \mathbf{20.13^\circ}$.
+
+5. **Stability Conclusion:**
+   - $\text{GM} = +6.02\text{ dB} > 0$ and $\text{PM} = +20.13^\circ > 0$, hence the system is ** stable**.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never stop at qualitative descriptions:** UPSC Control Systems questions with numerical transfer functions require exact algebraic calculations of $\omega_{gc}, \omega_{pc}, \text{GM}$, and $\text{PM}$.
+  2. **Draw the Asymptotic Bode Sketch:** Always sketch the magnitude plot on semi-log axes, marking corner frequencies ($\omega=1, 4$) and slopes ($-20, -40, -60\text{ dB/dec}$).
+  3. **Show Intermediate Phase/Magnitude Equations:** Explicitly write out $\angle G(j\omega)$ and $|G(j\omega)|$ before solving for crossover frequencies.
+- **Full-Marks Blueprint:** Transfer function conversion $\to$ Asymptotic magnitude sketch $\to$ $\angle G(j\omega_{pc})=-180^\circ \implies \omega_{pc} \to \text{GM} = 20\log(1/|G(j\omega_{pc})|) \to |G(j\omega_{gc})|=1 \implies \omega_{gc} \to \text{PM} = 180^\circ+\angle G(j\omega_{gc}) \to$ Boxed stability verdict.
+- **5-Min Drill:** For $G(s) = \frac{k}{s(s+a)(s+b)}$, practice rapidly setting up $\tan^{-1}$ phase equations to find $\omega_{pc} = \sqrt{ab}$ and evaluating magnitude at $\omega_{pc}$ without arithmetic errors.
+
+---
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

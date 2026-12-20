@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No). Text is clean and fully legible.
+- **2. Question Available:** Pass (`unresolved - missing question` = No). Question text and candidate response are fully provided.
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No). The prompt explicitly states: *"This is the complete submission."*
+- **4. Topic Match & Fabrication Guard:** `Asked = [Principal Component Analysis of covariance matrix [[5, 2], [2, 2]]] | Answer = [Characteristic eq, eigenvalues, unit eigenvectors, variance proportion] | Match = [Yes]`. (No fabrication or off-topic subject; candidate correctly computes eigenvalues, eigenvectors, and variance proportions).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Optional Paper I, Section B (Multivariate Analysis / Principal Component Analysis).
+- **Topic:** Principal Component Analysis (PCA) for a $2 \times 2$ Covariance Matrix.
+- **Marks:** 15M.
+- **Sub-Parts:** 
+  1. Find eigenvalues of $\boldsymbol{\Sigma}$.
+  2. Find corresponding unit eigenvectors.
+  3. Compute proportion of total variance explained by PC1.
+- **Audit:** Candidate provides all required parts, complete with characteristic equation, eigenvector normalization, and variance share calculation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **13.5 / 15** *(Tier 4/5: Good / Solid Rigor)*
+- **Step-Marking Breakdown:**
+  - Eigenvalues determination ($\lambda_1=6, \lambda_2=1$): `3.0 / 3.0`
+  - Eigenvectors determination & normalization ($e_1, e_2$): `4.5 / 5.0`
+  - Total variance & proportion of variance explained by PC1 ($6/7 = 85.71\%$): `4.5 / 5.0`
+  - Regularity conditions, orthogonality verification & explicit geometric interpretation: `1.5 / 2.0`
+- **Tags:** `[Missing Regularity / Assumption / Table / Diagram]` (Omitted explicit verification of orthogonality $\mathbf{e}_1'\mathbf{e}_2 = 0$ and non-negativity of eigenvalues).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Characteristic Equation:** 
+   $$\det(\boldsymbol{\Sigma} - \lambda\mathbf{I}) = \begin{vmatrix} 5-\lambda & 2 \\ 2 & 2-\lambda \end{vmatrix} = (5-\lambda)(2-\lambda) - 4 = \lambda^2 - 7\lambda + 6 = 0$$
+   Factoring yields $(\lambda-6)(\lambda-1) = 0 \implies \lambda_1 = 6, \lambda_2 = 1$. **Correct.**
+2. **Eigenvectors:**
+   - For $\lambda_1 = 6$: $(\boldsymbol{\Sigma} - 6\mathbf{I})\mathbf{v} = \begin{pmatrix} -1 & 2 \\ 2 & -4 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies -v_1 + 2v_2 = 0 \implies v_1 = 2v_2$. 
+     Normalizing $\|\mathbf{e}_1\| = 1$: $\mathbf{e}_1 = \left(\frac{2}{\sqrt{5}}, \frac{1}{\sqrt{5}}\right)'$. **Correct.**
+   - For $\lambda_2 = 1$: $(\boldsymbol{\Sigma} - \mathbf{I})\mathbf{v} = \begin{pmatrix} 4 & 2 \\ 2 & 1 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies 2v_1 + v_2 = 0 \implies v_2 = -2v_1$. 
+     Normalizing $\|\mathbf{e}_2\| = 1$: $\mathbf{e}_2 = \left(-\frac{1}{\sqrt{5}}, \frac{2}{\sqrt{5}}\right)'$. **Correct.**
+3. **Variance Share:**
+   - Total variance = $\text{tr}(\boldsymbol{\Sigma}) = 5 + 2 = 7 = \lambda_1 + \lambda_2 = 6 + 1 = 7$.
+   - Proportion for PC1 = $\frac{\lambda_1}{\text{tr}(\boldsymbol{\Sigma})} = \frac{6}{7} \approx 85.71\%$. **Correct.**
+4. **Deductions:** Minor penalty under Guardrail `#5` for omitting the explicit check of mutual orthogonality ($\mathbf{e}_1'\mathbf{e}_2 = \frac{-2 + 2}{5} = 0$) and noting that $\boldsymbol{\Sigma}$ is positive semi-definite with $\lambda_i \ge 0$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To achieve full Topper credit (`15/15`), the candidate should explicitly write out the orthogonality check and spectral decomposition structure:
+- **Orthogonality Check:** $\mathbf{e}_1'\mathbf{e}_2 = \left(\frac{2}{\sqrt{5}}\right)\left(-\frac{1}{\sqrt{5}}\right) + \left(\frac{1}{\sqrt{5}}\right)\left(\frac{2}{\sqrt{5}}\right) = -\frac{2}{5} + \frac{2}{5} = 0$.
+- **Spectral Form:** $\boldsymbol{\Sigma} = \lambda_1 \mathbf{e}_1 \mathbf{e}_1' + \lambda_2 \mathbf{e}_2 \mathbf{e}_2' = 6 \begin{pmatrix} 4/5 & 2/5 \\ 2/5 & 1/5 \end{pmatrix} + 1 \begin{pmatrix} 1/5 & -2/5 \\ -2/5 & 4/5 \end{pmatrix} = \begin{pmatrix} 5 & 2 \\ 2 & 2 \end{pmatrix}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state the positive semi-definiteness property of covariance matrices ensuring $\lambda_i \ge 0$.
+  2. Verify and write out the dot product $\mathbf{e}_1'\mathbf{e}_2 = 0$ to demonstrate orthonormality.
+  3. Include a simple sketch or mention of the scree / variance distribution profile.
+- **Full-Marks Blueprint:** Characteristic equation setup $\to$ Exact roots $\to$ Homogeneous system solutions $\to$ Unit norm scaling $\to$ Orthogonality verification $\to$ Trace identity check $\to$ Percentage share calculation.
+- **Next-Attempt Drill (5 Min):** Given $\boldsymbol{\Sigma} = \begin{pmatrix} 10 & 2 \\ 2 & 7 \end{pmatrix}$, compute eigenvalues, orthonormal eigenvectors, and the cumulative variance explained by the first principal component.
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.6},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

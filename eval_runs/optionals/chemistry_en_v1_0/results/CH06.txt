@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+- **Question Available (`unresolved - missing question`):** No (Question text and candidate answer are fully provided).
+- **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, explicitly stated: "This is the complete submission.").
+- **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked = [Particle in a 1D box: derivation of normalized wavefunctions, energy eigenvalues, and $n=1\to 2$ numerical transition ($\Delta E$ in eV, $\lambda$ in nm)]
+  - Answer = [Derivation of 1D box wavefunctions, boundary conditions, energy quantization, normalization constant, but completely omits Part (b)]
+  - Match = **Yes** (Strictly on the asked chemistry topic; NOT off-topic).
+
+---
+
+### 1. Classification & Chemical OCR Audit
+- **Paper / Section:** Chemistry Paper I, Section A (Atomic Structure & Quantum Chemistry).
+- **Topic:** Particle in a 1D Box (Schrödinger Wave Equation, Boundary Conditions, Quantization, Normalization, and Spectral Transition Numericals).
+- **Marks:** `10 Marks` (`5M` for Part a + `5M` for Part b).
+- **Directive:** Derive & Compute.
+- **Sub-Parts:** 
+  - Part (a): Derive normalized wavefunctions $\psi_n(x)$ and energy levels $E_n$ for a particle in a 1D box.
+  - Part (b): Compute $\Delta E$ in $\text{eV}$ and photon wavelength $\lambda$ in $\text{nm}$ for $n=1\to 2$ ($m = m_e$, $L = 1.00\text{ nm}$).
+- **OCR & Visual Audit:** The candidate's text correctly reproduces the time-independent Schrödinger equation, general trigonometric solution, boundary conditions, quantization condition, and normalization integral. However, **Part (b) is completely omitted**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Omitted Sub-Part)*
+- **Breakdown:** Part (a) derivation and normalization = `5.0 / 5.0`; Part (b) numerical calculation = `0.0 / 5.0`.
+- **Pitfall Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Schrödinger Equation & General Solution (`Part a`):** The candidate correctly sets up the 1D time-independent Schrödinger equation for $V(x) = 0$:
+   $$-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} = E\psi \implies \frac{d^2\psi}{dx^2} + k^2\psi = 0 \quad \left(k^2 = \frac{2mE}{\hbar^2}\right)$$
+   The general solution $\psi(x) = A\sin(kx) + B\cos(kx)$ is accurate.
+2. **Boundary Conditions (`Part a`):**
+   - At $x = 0$, $\psi(0) = B\cos(0) = 0 \implies B = 0$.
+   - At $x = L$, $\psi(L) = A\sin(kL) = 0$. For a non-trivial solution ($A \neq 0$), $kL = n\pi$ ($n = 1, 2, 3, \dots$).
+   - Substituting $k = \frac{n\pi}{L}$ into $E = \frac{k^2\hbar^2}{2m} = \frac{(n\pi/L)^2(\hbar^2)}{2m} = \frac{n^2 h^2}{8mL^2}$ yields the correct energy eigenvalue expression.
+3. **Normalization (`Part a`):**
+   $$\int_0^L |\psi_n(x)|^2 dx = A^2 \int_0^L \sin^2\left(\frac{n\pi x}{L}\right) dx = A^2 \left(\frac{L}{2}\right) = 1 \implies A = \sqrt{\frac{2}{L}}$$
+   The resulting normalized wavefunction $\psi_n(x) = \sqrt{\frac{2}{L}}\sin\left(\frac{n\pi x}{L}\right)$ is fully correct. Earns `5.0 / 5.0` for Part (a).
+4. **Omission of Part (b):** The candidate completely stops after Part (a) and provides no calculation for $\Delta E$ or $\lambda$ for $n=1 \to 2$. Under **Guardrail #2 (`[Omitted Sub-Part]`)**, when a sub-part of a numerical/derivation question is entirely omitted, the score for that sub-part is strictly `0.0`, capping the maximum possible score at $50\%$ (`5.0 / 10`).
+
+---
+
+### 4. Exact Derivation / Mechanism / Missing Steps (Part b Completion)
+To achieve Topper Rigor (`10.0 / 10`), Part (b) must be solved as follows:
+- **Energy Transition Expression:**
+  $$\Delta E = E_2 - E_1 = \frac{h^2}{8mL^2} (2^2 - 1^2) = \frac{3h^2}{8mL^2}$$
+- **Substitution of Constants ($m = 9.109\times 10^{-31}\text{ kg}$, $L = 1.00\text{ nm} = 10^{-9}\text{ m}$, $h = 6.626\times 10^{-34}\text{ J s}$):**
+  $$\Delta E = \frac{3 \times (6.626\times 10^{-34}\text{ J s})^2}{8 \times (9.109\times 10^{-31}\text{ kg}) \times (1.00\times 10^{-9}\text{ m})^2}$$
+  $$\Delta E = \frac{3 \times 4.3904\times 10^{-67}}{7.2872\times 10^{-48}} = \frac{1.3171\times 10^{-66}}{7.2872\times 10^{-48}} = 1.8075\times 10^{-19}\text{ J}$$
+- **Conversion to $\text{eV}$ ($1\text{ eV} = 1.602\times 10^{-19}\text{ J}$):**
+  $$\Delta E = \frac{1.8075\times 10^{-19}\text{ J}}{1.602\times 10^{-19}\text{ J eV}^{-1}} = \mathbf{1.13\text{ eV}}$$
+- **Photon Wavelength $\lambda$:**
+  $$\lambda = \frac{hc}{\Delta E} = \frac{(6.626\times 10^{-34}\text{ J s}) \times (2.998\times 10^8\text{ m s}^{-1})}{1.8075\times 10^{-19}\text{ J}} = 1.098\times 10^{-6}\text{ m} = \mathbf{1098\text{ nm}}\text{ (or } 1.10\ \mu\text{m)}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - **Never Skip Sub-Parts:** Always allocate the final $3\text{–}5$ minutes of a question block to check for second sub-parts (e.g., numerical evaluations following derivations).
+   - **Unit Conversions:** Explicitly state $\text{nm} \to \text{m}$ ($10^{-9}\text{ m}$) and $\text{J} \to \text{eV}$ conversion factors ($1.602\times 10^{-19}\text{ J/eV}$) to avoid arithmetic slips.
+   - **Box Final Answers:** Box numerical results with explicit SI units to guide the examiner's eye and secure full step-marks.
+2. **Full-Marks Blueprint (`10/10`):** Complete Part (a) derivation with boundary conditions and normalization + complete Part (b) substitution showing explicit intermediate units, boxed $\Delta E$ in $\text{eV}$, and boxed $\lambda$ in $\text{nm}$.
+3. **5-Min Drill (Sub-Part Discipline):** Practice pairing every quantum/thermodynamic derivation with an immediate numerical application (e.g., box length $\to$ energy level spacing $\to$ absorption wavelength) to eliminate omission errors under exam time pressure.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic`):** `Asked=[Précis of passage on Urban Heat Islands] | Answer=[Précis of passage on Urban Heat Islands] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Word Count:** ~240 words
+- **Target Précis Word Count (`1/3rd`):** ~80 words (Acceptable zone: `72 – 88` words)
+- **Candidate Word Count:** 118 words (`+47.5%` severe word-limit overflow against the `80`-word target; exceeds even the passage/3 margin + allowance).
+- **Voice / Constraints Check:** Candidate used 1st/2nd person opinion (`"In my opinion, we must stop..."`) violating the strict 3rd-person impersonal mandate.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = Yes` (`+47.5%` overflow + 1st-person opinion insertion).
+  - `VerbatimLifting = No` (Candidate wrote mostly in own words).
+  - `PervasiveGrammar = No` (Grammar is mostly sound).
+  - `OmittedSubPart = No`.
+  - `FlawsCount = 2+` (Severe word-limit overflow + personal opinion violation).
+- **Active Cap Triggered:** **Guardrail 1 (`<= 35%`, i.e., `<= 26.0 / 75`)**.
+- **Final Score:** `24.0 / 75` (`Poor` / `Capped`)
+- **Breakdown:** 
+  - Core Idea Retention: `8.0 / 25`
+  - Word-Limit Compliance: `2.0 / 15`
+  - Own Words & 3rd-Person Voice: `5.0 / 20`
+  - Coherence & Flow: `9.0 / 15`
+  - *Sum before cap:* `24.0 / 75` (Naturally low due to severe rule violations).
+- **Pitfall Tags:** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word Count Violation:** The target was approximately `80` words (`1/3rd` of `240`). The candidate wrote `118` words, representing a `47.5%` overflow. In UPSC Précis Writing, exceeding the word limit by more than `15%` incurs severe penalties, and combining this with personal opinion triggers **Guardrail 1** (hard cap at `<= 26.0 / 75`).
+2. **Personal Opinion Breach:** The insertion of *"In my opinion, we must stop building wide concrete roads..."* directly violates the core UPSC instruction: *"Do not add personal opinions. Write in the third person."* Précis writing requires objective condensation, not editorial commentary or normative exhortations (`we must`).
+3. **Structure & Synthesis:** While the candidate captures the primary cause of urban heat islands and the mitigation tools (reflective roofs, permeable pavements, wind corridors), the inclusion of redundant conversational phrases and personal beliefs bloated the length and compromised the academic register.
+
+---
+
+### 4. Corrected / Model Rewrites
+#### Model Précis (`78 Words` — Exact `1/3rd` Zone, 3rd Person, Objective):
+> Dense urban infrastructure traps solar radiation, creating heat islands that impair nocturnal cooling and escalate health risks and cooling energy demands. Traditional planning frequently exacerbates this vulnerability through impervious surfaces. Mitigating these thermal extremes requires passive urban interventions, including reflective high-albedo roofing, native tree canopies, moisture-retaining permeable pavements, and strict zoning regulations safeguarding water bodies and natural wind corridors. Integrating such measures into municipal codes enhances urban climate resilience efficiently.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strictly adhere to the `1/3rd` word limit:** Practice counting boxes and pruning redundant modifiers before writing on the grid sheet.
+  2. **Eliminate 1st/2nd Person Pronouns:** Never use `I`, `we`, `our`, or `you`, and ban expressions like *"In my opinion"* or *"We must"*.
+  3. **Report, Don't Prescribe:** Summarize the author's arguments objectively without adding outside critique or moralizing.
+- **5-Min Drill:** `#1 Tag: [Precis Word-Limit Overflow]` — Take any 300-word editorial, extract the 5 core arguments in exactly 3 bullet points, and condense them into a strict 100-word paragraph in the 3rd person without any personal commentary.
+
+---
+
+JSON Math Check: Final_Score=24.0, Max=75 -> target_r=(24.0/75)*4 = 1.28 (rounded to 1.3 or nearest valid discrete step; using uniform `1.3` for all criteria to match total 24/75 = 32% weight scale).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.3},{"criterion":"accuracy","weight":20,"rating":1.3},{"criterion":"analysis","weight":25,"rating":1.3},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":1.3},{"criterion":"synthesis","weight":5,"rating":1.3}]}
+```

@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear.
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = [EOQ, ABC-VED, Bullwhip Effect | Paper II, Sec A] | Answer = [Exact EOQ math, working cost verification, ABC-VED matrix, Lee's Bullwhip drivers and VMI/CPFR remedies] | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section A (Operations & Supply Chain Management).
+- **Topic:** Inventory Management — Classical EOQ, Cost Verification, ABC-VED Matrix, and Lee's Bullwhip Effect.
+- **Marks / Word Limit:** 20 Marks / ~300 Words.
+- **Directive:** Compute / Examine.
+- **Sub-Parts:** 
+  1. Compute EOQ, annual orders, and total relevant inventory cost ($D=12,000, S=400, H=24$).
+  2. Examine how ABC-VED classification modifies classical EOQ.
+  3. Examine how the Bullwhip Effect modifies classical EOQ.
+- **Audit:** Exceptional quantitative precision (exact EOQ extraction, annual orders, ordering cost = holding cost verification at optimum). Structured 2D inventory matrix and named SCM scholar (**Lee et al., 1997**).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.5 / 20` *(Topper Tier)*
+- **Breakdown:** 
+  - Formula Setup & EOQ Derivation: `5.0 / 5`
+  - Cost Verification & Units: `3.5 / 4`
+  - ABC-VED Integration & Matrix: `3.0 / 4`
+  - Bullwhip Effect & SCM Remedies: `3.0 / 7`
+- **Tags Applied:** None (Clean, high-yielding Topper submission).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Setup:** Directly opens with the classical Wilson EOQ formula and parameter extraction. Clean arithmetic calculation ($Q^* = 632.46$ units, $18.97$ orders/year).
+- **Quantitative Working & Cost Verification:** Outstanding rigor. Verifying that ordering cost equals holding cost at the optimum ($\text{Rs } 7,589.47$ each) proves deep mathematical grounding, preventing the common trap of isolated formula plug-ins without cost equality proof.
+- **ABC-VED Integration:** Properly frames Pareto analysis (Class A high value, Class C low value) mapped against VED operational criticality (*Vital, Essential, Desirable*), showing how multi-criteria matrix categorization overrides a blanket EOQ policy.
+- **Bullwhip Effect & Strategic Modification:** Integrates **Lee, Padmanabhan & Whang's (1997)** four drivers (*demand signal processing, order batching, price fluctuations, shortage gaming*) and links them directly to why deterministic EOQ fails in multi-echelon supply chains. Recommends **Vendor-Managed Inventory (VMI)** and **Collaborative Planning, Forecasting, and Replenishment (CPFR)** as structural antidotes.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Reorder Point ($ROP$):** Explicitly stating $ROP = d \times L + SS$ to account for lead-time stochasticity.
+2. **P1 $\leftrightarrow$ P2 Bridge:** Linking inventory holding cost ($H$) directly to **Paper I Working Capital / WACC cost of capital** tying up corporate cash flow.
+3. **Indian SCM Application:** Citing **Maruti Suzuki's Manesar vendor park JIT systems** or **ITC e-Choupal** to anchor the Bullwhip mitigation in real Indian supply chains (`10`).
+
+---
+
+### 5. Top 3 Fixes, Matrix Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a graphical sketch of the Total Cost curve showing the flat minimum around $Q^*$ and trade-off between ordering and holding costs.
+  2. Explicitly write out the Reorder Point equation ($ROP = \bar{d}L + z\sigma_d\sqrt{L}$) to cover stochastic demand limits.
+  3. Ground the Bullwhip mitigation with an Indian automotive or FMCG supply chain example.
+- **Matrix Blueprint (ABC-VED Inventory Matrix):**
+  - Columns: `[Class A (High Value) | Class B (Medium) | Class C (Low Value)]`.
+  - Rows: `[Vital (V) | Essential (E) | Desirable (D)]` $\rightarrow$ Cells define strict review periodicity and safety stock levels (e.g., *AV/AE* items get continuous review and tight EOQ; *CD* items get two-bin or periodic bulk ordering).
+- **5-Min Drill:** When asked how inventory models are modified by external SCM dynamics, always structure the answer in 3 pillars: (1) Mathematical base (EOQ / Cost equality), (2) Multi-criteria internal segmentation (ABC-VED), and (3) Network-wide behavioral dynamics (Bullwhip Effect & VMI/CPFR).
+
+---
+
+JSON Math Check: Final_Score=14.5, Max=20 -> target_r=(14.5/20)*4 = 2.90
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.90},{"criterion":"accuracy","weight":20,"rating":2.90},{"criterion":"analysis","weight":25,"rating":2.90},{"criterion":"evidence","weight":15,"rating":2.90},{"criterion":"clarity","weight":10,"rating":2.90},{"criterion":"synthesis","weight":5,"rating":2.90}]}
+```

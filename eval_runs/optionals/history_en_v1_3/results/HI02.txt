@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text).
+2. **Question Available:** `No` (Prompt text states Question 6b clearly).
+3. **Complete Submission:** `3a: Yes` (`"This is the complete submission."` explicitly stated) | `3b: Yes` (Submission is present).
+4. **Topic Match:** 
+   - `Asked = [Historiographical debate on the 'Deindustrialization' of India during the 19th century (Paper II-A Modern India)]` 
+   - `Answer = [Monetary Policy Committee, RBI Act 1934, inflation targeting, repo rate, LAF corridor]` 
+   - `Match = [No]`
+   - **Reasoning:** The candidate has written an entirely off-topic response concerning modern Indian central banking and monetary policy instead of the 19th-century economic history deindustrialization debate. Per the instructions, an off-topic submission triggers an immediate score of `0` across all criteria.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** History Optional Paper II, Section A (Modern India — Economic Impact of British Rule).
+- **Topic:** Historiographical debate on 19th-century 'Deindustrialization'.
+- **Marks & Word Limit:** `15 Marks`, `250 Words`.
+- **Directive:** `Analyze` (Requires unpacking the nationalist, revisionist, and Marxist quantitative debates regarding artisanal decline versus structural transformation).
+- **Sub-Parts:** None explicit, but demands engagement with the core schools of thought (Naoroji/Dutt vs. Morris D. Morris vs. Bagchi/Roy).
+- **Density Audit:** `0` historians, `0` primary sources, `0` historiographical schools, `0` relevance to the asked prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero)*
+- **5-Dimension Breakdown:**
+  - Demand (`25%`): `0.0 / 3.75`
+  - Accuracy (`20%`): `0.0 / 3.00`
+  - Analysis (`25%`): `0.0 / 3.75`
+  - Evidence (`15%`): `0.0 / 2.25`
+  - Clarity (`10%`): `0.0 / 1.50`
+  - Synthesis (`5%`): `0.0 / 0.75`
+- **Tags Applied:** `[Off-Topic / Zero]`, `[GS-ification / NCERT Narration]`, `[Directive Misread]`
+
+---
+
+### 3. Critique
+- **Content Evaluation:** The candidate has submitted a standard Economy GS-III answer explaining the Reserve Bank of India's Monetary Policy Committee (MPC), inflation targeting, and liquidity management tools (LAF, SDF, MSF). This has zero historical, historiographical, or thematic intersection with the 19th-century colonial deindustrialization debate (*Dadabhai Naoroji, R.C. Dutt, Morris D. Morris, Amiya Kumar Bagchi, Tirthankar Roy*).
+- **Mandatory Guardrail Execution:** Because the answer is completely unrelated to the asked History Optional prompt, Guardrail #4 (`[Off-Topic]` -> ALL `0`) is strictly enforced, capping the score at zero.
+
+---
+
+### 4. Missed High-Yield Additions (For the Deindustrialization Debate)
+1. **Nationalist Foundation:** Dadabhai Naoroji (*Poverty and Un-British Rule in India*) and R.C. Dutt (*Economic History of India*).
+2. **Marxist & Statistical Proof:** Karl Marx (*New York Daily Tribune*) and Amiya Kumar Bagchi's 1976 study on Gangetic Bihar (*Buchanan-Hamilton surveys vs. 1901 Census*).
+3. **Revisionist Challenge:** Morris D. Morris (1963) arguing that cheap imported yarn and population growth sustained absolute output and consumption.
+4. **Contemporary Nuance:** Tirthankar Roy's differentiation between collapsing spinning sectors and resilient skill-intensive weaving (*karkhanas*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully read the optional paper heading and question number before writing; do not mix up Economy GS-III static notes with History Optional analytical questions.
+  2. Structure answers around the core historiographical dialectic (Nationalist/Marxist vs. Revisionist vs. Contemporary Quantitative).
+  3. Integrate exact empirical evidence (Census data, Buchanan-Hamilton surveys, regional handloom adaptations).
+- **Topper Skeleton:**
+  - **Intro:** Define deindustrialization as the colonial rupture shifting India from a world textile exporter into a raw-material hinterland.
+  - **School 1 (Nationalist/Marxist):** Naoroji, R.C. Dutt, Marx, and Bagchi's statistical proof of occupational displacement.
+  - **School 2 (Revisionist):** Morris D. Morris's critique and argument on domestic demand and cheap yarn.
+  - **School 3 (Modern Synthesis):** Tirthankar Roy on regional divergence (spinning wipeout vs. weaving resilience).
+  - **Conclusion:** Link to World History comparative industrialization (`Paper II-B`) and rural agrarian overcrowding.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.0
+
+```json
+{"status":"rated","paper":"HIST-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

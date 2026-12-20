@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean typed/transcribed text. Subscripts, variables, and numerical values are fully legible (`Yes`).
+2. **Question Available:** Prompt contains the explicit question text and candidate response (`Yes`).
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Gate 4 Fabrication Guard:** 
+   - Asked = `[Queueing Theory M/M/1 Single-Server Workstation]`
+   - Answer = `[Queueing Theory M/M/1 Single-Server Workstation calculations]`
+   - Match = `[Yes]`
+
+---
+
+### 1. Classification & Diagram/Audit
+- **Paper / Section:** MECH Paper I (Section B — Manufacturing Management, IE & OR / Queueing Theory).
+- **Topic:** Single-Server Queueing Model ($M/M/1$).
+- **Marks:** 15M.
+- **Directive:** Compute utilization ($\rho$), expected number in system ($L_s$), expected queue length ($L_q$), mean time in system ($W_s$), and mean waiting time in queue ($W_q$).
+- **Audit:** All five required parameters are correctly derived, stated with exact numerical values, consistent units (`jobs`, `hours`, `minutes`), and properly boxed final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `15.0 / 15` (Topper / Complete Rigor)
+- **Breakdown:** 
+  - Setup & Governing Equations: `3.0 / 3.0`
+  - Utilization & System Performance Derivations ($L_s, L_q$): `4.5 / 4.5`
+  - Time Performance Derivations ($W_s, W_q$): `4.5 / 4.5`
+  - Unit Consistency & Final Answers: `3.0 / 3.0`
+- **Pitfall Tags:** None. Exemplary execution.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Stability & Utilization ($\rho$):** 
+   - Given $\lambda = 12\text{ jobs/hr}$ and $\mu = 15\text{ jobs/hr}$.
+   - Stability condition verified: $\rho = \frac{\lambda}{\mu} = \frac{12}{15} = 0.80 < 1$ (stable system). Correct.
+2. **Expected Jobs in System ($L_s$):**
+   - $L_s = \frac{\rho}{1 - \rho} = \frac{0.80}{1 - 0.80} = \frac{0.80}{0.20} = 4.0\text{ jobs}$. Correct.
+3. **Expected Queue Length ($L_q$):**
+   - $L_q = \frac{\rho^2}{1 - \rho} = \frac{(0.80)^2}{0.20} = \frac{0.64}{0.20} = 3.2\text{ jobs}$. Correct.
+4. **Mean Time in System ($W_s$):**
+   - $W_s = \frac{1}{\mu - \lambda} = \frac{1}{15 - 12} = \frac{1}{3}\text{ hr} = 20\text{ minutes}$. (Alternatively via Little's Law: $W_s = L_s / \lambda = 4.0 / 12 = 1/3\text{ hr}$). Correct.
+5. **Mean Waiting Time in Queue ($W_q$):**
+   - $W_q = \frac{\rho}{\mu - \lambda} = \frac{0.80}{3}\text{ hr} = 0.2667\text{ hr} \times 60 = 16\text{ minutes}$. (Alternatively via Little's Law: $W_q = L_q / \lambda = 3.2 / 12 = 0.2667\text{ hr} = 16\text{ min}$). Correct.
+
+---
+
+### 4. Exact Correct Derivation / Complete Solution
+The candidate's submission is fully rigorous and follows standard operations research formulations:
+$$\rho = \frac{\lambda}{\mu} = \frac{12}{15} = 0.80$$
+$$L_s = \frac{\rho}{1-\rho} = 4.0\text{ jobs},\quad L_q = \frac{\rho^2}{1-\rho} = 3.2\text{ jobs}$$
+$$W_s = \frac{1}{\mu-\lambda} = \frac{1}{3}\text{ hr} = 20\text{ min},\quad W_q = \frac{\rho}{\mu-\lambda} = \frac{0.80}{3}\text{ hr} = 16\text{ min}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; submission achieved full marks.
+- **Full-Marks Blueprint:** State model assumptions ($M/M/1$, Poisson arrivals, exponential service), verify stability ($\rho < 1$), apply exact steady-state queueing formulas, cross-verify using Little's Law ($L_s = \lambda W_s, L_q = \lambda W_q$), and present final answers clearly with dual units (`hours` and `minutes`).
+- **5-Min Drill:** Practice multi-server ($M/M/c$) formulas and finite-queue ($M/M/1/K$) variants where queue capacity affects steady-state probabilities.
+
+---
+JSON Math Check: Final_Score=15.0, Max=15 -> target_r=(15.0/15)*4 = 4.00
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

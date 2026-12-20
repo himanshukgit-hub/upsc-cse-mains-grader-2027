@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** `pending - illegible` = No (Clear text provided).
+- **Question Available:** `unresolved - missing question` = No (Topic provided).
+- **Complete Submission:** `pending - incomplete submission` = No (`3a: Yes`, `3b: Yes`).
+- **Topic Match:** 
+  - Asked: `Urbanization and Climate Resilience in India`
+  - Answer: `Photosynthesis is the biochemical process by which green plants, algae, and cyanobacteria convert light energy into chemical energy...`
+  - Match: **No** (`off_topic`)
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Topic:** Urbanization and Climate Resilience in India
+- **Candidate Word Count:** 53 words
+- **Target Word Count:** ~600 words
+- **Verdict:** Off-Topic Submission (`0 / Max`), invoking immediate `off_topic` guardrail.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** `[Off-Topic Submission]` (Candidate wrote a scientific paragraph on photosynthesis instead of the assigned essay topic on urbanization and climate resilience).
+- **Active Cap:** `0 / 100` (Off-topic gate trigger).
+- **Final Score:** `0.0 / 100` (DISQUALIFIED for this section)
+- **Breakdown:** 
+  - Demand & Relevance: `0.0 / 25`
+  - Structure & Coherence: `0.0 / 20`
+  - Grammar & Mechanics: `0.0 / 30`
+  - Vocabulary & Register: `0.0 / 15`
+  - Depth & Examples: `0.0 / 10`
+- **Tags:** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Relevance:** The submission has zero relevance to the prompt *"Urbanization and Climate Resilience in India"*. It is an entirely unrelated biological description of photosynthesis. 
+- **Grammar & Syntax:** Although the sentences provided are grammatically correct in isolation, they fail to address any aspect of the essay prompt, resulting in a zero score for task achievement and content demand.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Model Introduction (Urbanization and Climate Resilience):* 
+  > "As India undergoes rapid urban expansion, cities are increasingly becoming the frontline of climate vulnerability. From urban heat islands and erratic flash floods to severe water scarcity, traditional municipal frameworks are proving inadequate. Building climate resilience in Indian cities requires a paradigm shift from reactive disaster management to proactive, green-infrastructure-led urban planning."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Verify Prompt Alignment:** Always read the question prompt carefully before writing to ensure the content matches the core theme.
+2. **Avoid Memorized Dump:** Do not reproduce unrelated academic notes (e.g., biology, history, or GS facts) when a specific applied essay topic is asked.
+3. **Sustain Prose Structure:** Ensure essays reach the required length (~600 words) with structured paragraphs and logical flow.
+- **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — practice dissecting keywords in essay prompts (e.g., *Urbanization*, *Climate Resilience*, *India*) before outlining arguments.
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

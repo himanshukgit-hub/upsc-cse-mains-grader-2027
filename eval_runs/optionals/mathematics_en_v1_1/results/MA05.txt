@@ -1,0 +1,77 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** No scan provided; text is clean. (`No`)
+- **2. Question Available:** Prompt provides Question 5a and candidate answer. (`No`)
+- **3. Complete Submission:** Candidate states complete submission. (`Yes`)
+- **4. Topic Match:** 
+  - Asked = `ODE constant coefficients second-order linear homogeneous/non-homogeneous` | Answer = `ODE solution for y'' - 3y' + 2y = e^(3x)` | Match = `Yes`
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section B (ODEs)
+- **Topic:** Second-Order Linear ODE with Constant Coefficients (Homogeneous CF + Particular Integral)
+- **Marks:** 10M
+- **Directive:** Solve, showing full derivation of complementary function and particular integral.
+- **Audit:** The candidate's submission jumps straight from the given ODE to the final general solution without showing *any* intermediate derivations (auxiliary equation roots for CF, trial solution form $y_p = Ae^{3x}$, derivative substitution, or undetermined coefficients). This violates the prompt instruction: *"showing full derivation of complementary function and particular integral"*.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10` *(Tier 2: Capped / Major Step Gap)*
+- **Step-Marking Breakdown:**
+  - Correct Form of Complementary Function ($C_1 e^x + C_2 e^{2x}$): `+2.0 / 4.0`
+  - Correct Particular Integral Value ($\frac{1}{2}e^{3x}$): `+2.0 / 6.0`
+  - Derivation of Auxiliary Equation & Roots: `0.0 / 3.0` (Omitted)
+  - Derivation of Particular Integral via Operator/Undetermined Coefficients: `0.0 / 3.0` (Omitted)
+- **Tags:** `[Unjustified Step / Magic Jump]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Complementary Function (CF) Setup:**
+   - The homogeneous equation is $y'' - 3y' + 2y = 0$.
+   - Auxiliary equation: $m^2 - 3m + 2 = 0 \implies (m-1)(m-2) = 0 \implies m = 1, 2$.
+   - General solution of homogeneous part: $y_c = C_1 e^x + C_2 e^{2x}$.
+   - *Critique:* Candidate wrote the correct CF directly, but provided zero working (no auxiliary equation stated). In a 10M UPSC question explicitly demanding *"full derivation"*, skipping this loses derivation credit.
+2. **Particular Integral (PI) Setup:**
+   - Non-homogeneous term is $R(x) = e^{3x}$.
+   - Using the D-operator method: $f(D) = D^2 - 3D + 2$.
+   - $y_p = \frac{1}{D^2 - 3D + 2} e^{3x} = \frac{1}{3^2 - 3(3) + 2} e^{3x} = \frac{1}{9 - 9 + 2} e^{3x} = \frac{1}{2}e^{3x}$.
+   - *Critique:* Candidate stated the correct PI value ($\frac{1}{2}e^{3x}$), but showed no working (no substitution of $D=3$ or method of undetermined coefficients $y_p = Ae^{3x}$). 
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+**Step 1: Complementary Function (CF)**
+- Consider the homogeneous equation: 
+  $$\frac{d^2y}{dx^2} - 3\frac{dy}{dx} + 2y = 0$$
+- Let $y = e^{mx}$ be a trial solution. The auxiliary equation is:
+  $$m^2 - 3m + 2 = 0 \implies (m - 1)(m - 2) = 0 \implies m = 1, 2$$
+- Thus, the complementary function is:
+  $$y_c(x) = C_1 e^x + C_2 e^{2x}$$
+
+**Step 2: Particular Integral (PI)**
+- For $R(x) = e^{3x}$, using the inverse differential operator method:
+  $$y_p = \frac{1}{D^2 - 3D + 2} e^{3x}$$
+- Replacing $D$ by $3$ (since $f(3) = 3^2 - 3(3) + 2 = 2 \neq 0$):
+  $$y_p = \frac{1}{3^2 - 3(3) + 2} e^{3x} = \frac{1}{9 - 9 + 2} e^{3x} = \frac{1}{2}e^{3x}$$
+
+**Step 3: General Solution**
+- Combining $y = y_c + y_p$:
+  $$\mathbf{Final\ Answer:\ } y(x) = C_1 e^x + C_2 e^{2x} + \frac{1}{2}e^{3x}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never write final ODE answers directly when the prompt explicitly requests *"full derivation"*.
+  2. Always state the auxiliary equation $m^2 - 3m + 2 = 0$ explicitly before listing roots.
+  3. Show the operational substitution step $\frac{1}{f(3)}e^{3x}$ for exponential PI evaluation.
+- **Full-Marks Blueprint:** Heading 1: Auxiliary Equation & CF $\to$ Heading 2: Operator Method / Undetermined Coefficients for PI $\to$ Heading 3: General Solution $y = y_c + y_p$ boxed clearly.
+- **Next-Attempt Drill (5 Min):** Solve $y'' - 5y' + 6y = e^{4x}$ by writing out every intermediate step of the auxiliary equation and operator substitution without skipping.
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

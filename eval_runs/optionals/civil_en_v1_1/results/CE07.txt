@@ -1,0 +1,84 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt is fully available (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked=Hydrology — 4-hr UH derivation and $\phi$-index computation from given storm hydrograph data | Answer=Pure qualitative description of Sherman's UH assumptions and general procedural steps, with **zero quantitative calculations** | Match=Yes. 
+   - *Directive Misread / Qualitative Answer Guard:* The candidate was asked to *derive* UH ordinates and *compute* the $\phi$-index from numerical data ($A = 180\text{ km}^2$, $P_{\text{total}} = 6.2\text{ cm}$, $Q_b = 15\text{ m}^3/\text{s}$, ordinates $Q$), but instead provided a purely descriptive essay of Sherman's theory and procedural steps. 
+   - Per Guardrail #4 and Tier 2/1 grading criteria, answering a quantitative hydrological computation prompt with pure qualitative theory caps the score strictly.
+   - Asked topic is addressed qualitatively (`Match=Yes`), so **NEVER award `0.0`** (avoiding false off-topic classification). Score is placed within Tier 2 (Directive Misread / Missing Calculation).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper II, Section A (Hydrology & Water Resources Engineering)
+- **Topic:** Unit Hydrograph Theory, Baseflow Separation, $\phi$-Index, and Runoff Computation
+- **Marks:** 15M
+- **Directive:** Derive (`4-hr UH ordinates`) and Compute (`phi-index`)
+- **Sub-Parts:** 2 sub-parts requested (1. Derive 4-hr UH ordinates from DRH; 2. Compute $\phi$-index), both left entirely uncalculated.
+- **Audit:** Zero numerical calculations performed; qualitative text only. Missing required DRH table, baseflow subtraction, runoff depth formula ($R = \frac{0.36 \sum Q_{\text{DRH}} \Delta t}{A}$), UH ordinates division ($U_i = Q_{\text{DRH},i}/R$), and $\phi$-index calculation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 15` *(Tier 2: Capped / Directive Misread)*
+- **Breakdown:** `Demand: 1.0/3.0 + Accuracy: 0.5/3.0 + Analysis: 1.0/3.0 + Evidence: 1.0/3.0 + Clarity: 1.0/3.0`
+- **Tags:** `[Directive Misread / Missing Diagram]`, `[Omitted Sub-Part]`, `[Magic Jump]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Theory & Assumptions:** The candidate correctly states Sherman's 1932 UH definition, time invariance, linear response (superposition & proportionality), and uniform spatial/temporal distribution. This earns basic credit for theoretical understanding (`~2.0/15`).
+2. **Procedural Outline:** The qualitative description of subtracting baseflow, integrating DRH, dividing by $R$, and computing the $\phi$-index is conceptually sound, forming the basis for partial credit (`~2.5/15`).
+3. **Missing Quantitative Computations:** The candidate completely omits the numerical calculations required by the prompt:
+   - Baseflow subtraction ($Q_{\text{DRH}} = Q - Q_b$).
+   - Runoff volume and depth $R = \frac{0.36 \sum Q_{\text{DRH}} \Delta t}{A}$.
+   - 4-hr UH ordinates $U_i = Q_{\text{DRH},i} / R$.
+   - $\phi$-index computation from total storm rainfall and effective rainfall excess.
+   - Because the directive asks to *derive* and *compute* using given numerical data, omitting all math severely penalizes the submission under **Guardrail #4**.
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks
+To achieve full marks (`15/15`), the numerical problem must be solved step-by-step as follows:
+
+1. **Baseflow Separation ($Q_b = 15\text{ m}^3/\text{s}$):**
+   Subtract uniform baseflow $Q_b$ from each given hydrograph ordinate $Q = [15, 45, 115, 165, 125, 75, 40, 15]$:
+   - $Q_{\text{DRH}} = [0, 30, 100, 150, 110, 60, 25, 0]\text{ m}^3/\text{s}$
+
+2. **Runoff Depth ($R$) & Catchment Area ($A = 180\text{ km}^2$, $\Delta t = 4\text{ h}$):**
+   - Sum of DRH ordinates $\sum Q_{\text{DRH}} = 0 + 30 + 100 + 150 + 110 + 60 + 25 + 0 = 475\text{ m}^3/\text{s}$
+   - Runoff depth $R = \frac{0.36 \sum Q_{\text{DRH}} \Delta t}{A} = \frac{0.36 \times 475 \times 4}{180} = \frac{684}{180} = 3.80\text{ cm}$.
+
+3. **4-hr Unit Hydrograph Ordinates ($U_i = Q_{\text{DRH},i} / R$):**
+   - $U_1 = 0 / 3.80 = 0.00\text{ m}^3/\text{s}$
+   - $U_2 = 30 / 3.80 = 7.89\text{ m}^3/\text{s}$
+   - $U_3 = 100 / 3.80 = 26.32\text{ m}^3/\text{s}$
+   - $U_4 = 150 / 3.80 = 39.47\text{ m}^3/\text{s}$
+   - $U_5 = 110 / 3.80 = 28.95\text{ m}^3/\text{s}$
+   - $U_6 = 60 / 3.80 = 15.79\text{ m}^3/\text{s}$
+   - $U_7 = 25 / 3.80 = 6.58\text{ m}^3/\text{s}$
+   - $U_8 = 0 / 3.80 = 0.00\text{ m}^3/\text{s}$
+
+4. **$\phi$-Index Computation:**
+   - Total storm rainfall $P_{\text{total}} = 6.2\text{ cm}$.
+   - Effective rainfall excess $R = 3.8\text{ cm}$ (generated over the 4-hour duration).
+   - Total losses $L = P_{\text{total}} - R = 6.2 - 3.8 = 2.4\text{ cm}$.
+   - $\phi$-index = $\frac{\text{Total Losses}}{\text{Storm Duration}} = \frac{2.4\text{ cm}}{4\text{ h}} = 0.60\text{ cm/h}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never answer a numerical derivation/computation prompt with pure descriptive theory; always set up the calculation table immediately after stating basic assumptions.
+  2. Memorize the standard runoff depth formula: $R\text{ (cm)} = \frac{0.36 \sum Q_{\text{DRH}} \Delta t}{A\text{ (km}^2\text{)}}$.
+  3. Clearly separate baseflow before computing DRH ordinates and dividing by $R$ to obtain UH ordinates.
+- **Full-Marks Blueprint:** State UH definition (1 line) $\rightarrow$ Tabulate Baseflow subtraction $\rightarrow$ Compute $\sum Q_{\text{DRH}}$ $\rightarrow$ Calculate runoff depth $R$ $\rightarrow$ Divide DRH ordinates by $R$ to get UH ordinates $\rightarrow$ Compute $\phi\text{-index} = (P_{\text{total}} - R)/t$ with units ($\text{cm/h}$).
+- **5-Min Drill:** Practice the 4-step hydrologic routing table layout (Time, Given $Q$, Baseflow $Q_b$, DRH $Q - Q_b$, UH ordinates $Q_{\text{DRH}}/R$) to eliminate calculation omissions under exam time pressure.
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=15 -> target_r=(4.5/15)*4 = 1.20
+
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.20},{"criterion":"accuracy","weight":20,"rating":1.20},{"criterion":"analysis","weight":25,"rating":1.20},{"criterion":"evidence","weight":15,"rating":1.20},{"criterion":"clarity","weight":10,"rating":1.20},{"criterion":"synthesis","weight":5,"rating":1.20}]}
+```

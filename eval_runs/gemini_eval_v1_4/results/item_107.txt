@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness:** `No` (Body text is legible and clear).
+2. **Question Available:** `Yes` (Question is fully available in the provided prompt and images).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `No`
+   - `3b.` Final handwritten line of last image (verbatim): `"... also causes"` (incomplete concluding sentence on Page 4). `No`
+   - `3c.` If `3a=No` AND `3b=No`: In Exam Mode, the candidate's submission ends mid-sentence at the bottom of Page 4 (`"... also causes"`). Evaluation proceeds on the provided single-page draft with appropriate deductions for incompleteness.
+4. **Essay:** `No` (This is a GS-IV Case Study).
+5. **Topic Match:** `Asked Prompt Topic = Q.11 Corporate Sexual Harassment (POSH Act) Case Study | Image Answer Topic = Q.11 Sexual Harassment at Workplace (POSH Act) | Match = Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section B Case Study
+- **Topic:** Corporate Integrity, Sexual Harassment at Workplace (`POSH Act, 2013`), Managerial Ethics, and Whistleblower Safety (`20M`, `250 words`)
+- **Directive:** Bring out ethical issues, identify options, critically examine them, and recommend the most appropriate course of action. *(Note: The candidate attempted Question 11, Sub-part (a): Ethical issues involved, but stopped after 5 bullet points due to time/space limits, leaving sub-parts b, c, and d unattempted).*
+- **Visual Audit & Readability:** Clean handwriting on a standard UPSC QCAB template. Word count on Page 4 is approx. 85 words. Severe sub-part and completion deficit (only Part (a) partially attempted; Parts b, c, and d completely missing).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 20` *(Below Average / Incomplete)*
+- **5-Dimension Breakdown:**
+  - *Stakeholder & Context Mapping:* `1.0 / 3.0`
+  - *Tension & Dilemma Framing:* `0.5 / 3.0`
+  - *Option Evaluation:* `0.0 / 4.0` *(Missing entirely)*
+  - *Course of Action & Justification:* `0.0 / 4.0` *(Missing entirely)*
+  - *Safeguards & Professional Rigor:* `3.0 / 6.0` *(Good initial catch of POSH Act and dignity, but truncated).*
+- **Pitfall Tags (`03`):**
+  - `[Sub-Part Ignored / Imbalanced]` (Attempted only the first sub-part and left b, c, and d completely blank).
+  - `[Word-Limit / Time-Pressure Breach]` (Answer cuts off mid-sentence at the bottom of the page).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Opening:** The candidate correctly identifies the legal and professional gravity (*Sexual harassment at workplace and violation of POSH Act*). However, it lacks a formal stakeholder mapping (Mrs. X, Mr. A, Nithin, management, wider corporate workforce).
+- **Body / Ethical Issues:** Lists 5 points under ethical issues:
+  1. *Inappropriate gestures towards women by Mr. A* (Direct violation of bodily autonomy and dignity).
+  2. *Poor work culture* (Omerta / silence code where employees fear speaking out).
+  3. *Economic efficiency vs. ethics* (Tension between Mr. A's high sales revenue generation and his unethical conduct).
+  4. *Erosion of dignity of women* (Violation of `Art. 21` and consent).
+  5. *Women quitting careers due to harassment* (Leads to structural gender inequality and talent drain).
+  *Critique:* The points identified are relevant and touch upon core ethical principles, but the analysis is telegraphic and terminates abruptly mid-sentence at point #5 ("... also causes").
+- **Missing Sub-Parts (b, c, d):** The candidate completely omitted the core administrative and ethical requirements of the case study: identifying Nithin's options (action against star performer vs. loyalty to corporate ethics), critically evaluating them, and selecting a legally and morally sound course of action under the **POSH Act, 2013**.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Statutory Framework:** **Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act)** — mandatory Internal Committee (IC), confidentiality, and protection against victimisation.
+- **Ethical Thinkers & Principles:** **Kant's Categorical Imperative** (treating employees as *ends in themselves*, never as mere economic instruments to boost revenue); **Nolan Principle of Selflessness & Integrity**.
+- **Administrative Safeguards:** Zero-tolerance policy, mandatory gender sensitization workshops, and whistleblower protection mechanisms.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Time & Sub-Part Discipline:* Never leave 3 out of 4 sub-parts blank. Allocate strict time blocks (e.g., 5 mins for stakeholder mapping/issues, 8 mins for options, 7 mins for final recommendation).
+  2. *Complete the Argument:* Avoid trailing off mid-sentence; always write a crisp concluding sentence or recommendation.
+  3. *Integrate Legal & Ethical Frameworks:* Explicitly cite the *POSH Act, 2013* and the Internal Committee (IC) mechanism rather than relying solely on general bullet points.
+- **Model Upgrade (Topper Skeleton for Q11):**
+  - *Stakeholders:* Victim (Mrs. X), Accused (Mr. A), Manager (Nithin), Top Management, Organization, Fellow Employees.
+  - *Ethical Dilemmas:* Commercial Utility (doubled revenue) vs. Moral Imperative (dignity and safety); Bystander Accountability vs. Complicity.
+  - *Options for Nithin:* (1) Ignore/suppress to protect sales; (2) Informal warning to Mr. A; (3) Immediate formal escalation to Internal Committee (IC) as mandated by POSH Act.
+  - *Course of Action:* Option 3. Immediately report to the IC, offer immediate psychosocial support and protection against backlash to Mrs. X, and advise top management to suspend Mr. A pending inquiry without compromising procedural fairness.
+- **Next-Attempt Drill (5 Min):** Rewrite the ethical issues for this case study in a structured 2-column or 4-bullet format using the keywords *Autonomy, Utilitarianism (Profit vs. People), Complicity, and Constitutional Morality (`Art. 15/21`)* within 50 words.
+
+JSON Math Check: Final_Score=4.5, Max=20 -> target_r=(4.5/20)*4 = 0.90
+```json
+{"status":"rated","paper":"GS-IV Case Study","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":0.90},{"criterion":"tension","weight":20,"rating":0.90},{"criterion":"option","weight":20,"rating":0.90},{"criterion":"decision","weight":20,"rating":0.90},{"criterion":"safeguard","weight":20,"rating":0.90}]}
+```

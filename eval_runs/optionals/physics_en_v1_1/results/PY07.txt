@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text / LaTeX representation (`pending - illegible` = No).
+2. **Question Available:** Complete prompt and answer provided (`unresolved - missing question` = No).
+3. **Complete Submission:** Explicitly flagged as complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = diffraction grating principal maxima and missing orders condition | Answer = $N$-slit diffraction amplitude, intensity, grating equation, and limit derivation. Match = Yes (`off_topic` = No).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Optional Paper I, Section A (Waves & Optics — Diffraction).
+- **Topic:** Plane Diffraction Grating, Principal Maxima, and Missing Orders.
+- **Marks:** `10M`
+- **Sub-Parts:** 
+  1. Derive condition for principal maxima of a grating.
+  2. Determine missing orders when $a + b = 3a$.
+- **Diagram / Circuit & Unit Audit:** Candidate omitted the optical ray diagram showing path difference between adjacent slits $(a+b)\sin\theta$. Final boxed result or unit specification is omitted for the missing orders.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 10` *(Tier 4: Good / Solid Rigor)*
+- **Step-Marking Breakdown:**
+  - Grating Intensity Formula & Setup: `3.0 / 3.0`
+  - Principal Maxima Condition Derivation ($\sin\beta = 0$ limit): `3.0 / 3.0`
+  - Missing Orders Part ($a+b = 3a$): `1.5 / 4.0` (Part derived conceptually or implicitly, but the specific numerical missing orders $n = \pm 3, \pm 6, \dots$ are not explicitly solved and listed).
+- **Diagnostic Tags:** `[Omitted Sub-Part]`, `[Missing Diagram / FBD / Circuit]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Grating Amplitude:** Candidate correctly defines grating element $d = a+b$ and states the standard $N$-slit diffraction amplitude expression $A(\theta) = A_0 \left(\frac{\sin\alpha}{\alpha}\right)\left(\frac{\sin N\beta}{\sin\beta}\right)$, with $\alpha = \frac{\pi a\sin\theta}{\lambda}$ and $\beta = \frac{\pi (a+b)\sin\theta}{\lambda}$.
+2. **Principal Maxima Derivation:** Correctly identifies that principal maxima occur when the denominator vanishes ($\sin\beta = 0 \implies \beta = n\pi$), uses L'Hôpital's rule to evaluate the $N^2$ intensity scaling, and arrives at the standard grating equation:
+   $$(a + b)\sin\theta = n\lambda$$
+3. **Missing Orders Sub-Part:** The candidate stops after deriving the grating equation and completely **omits the second part** of the question (*"hence determine which orders are missing when $a + b = 3a$"*). Under Guardrail `#3`, omitting a distinct sub-part caps the score, preventing a full Topper grade even though the first part is flawless.
+
+---
+
+### 4. Exact Derivation / Missing Steps (Missing Orders Part)
+To find the missing orders when $a + b = 3a$:
+- A principal maximum occurs at angle $\theta$ given by the grating equation:
+  $$(a + b)\sin\theta = n\lambda \quad (n = 0, \pm 1, \pm 2, \dots)$$
+- Simultaneously, a diffraction minimum (zero intensity from the individual slit envelope) occurs when:
+  $$a\sin\theta = m\lambda \quad (m = \pm 1, \pm 2, \pm 3, \dots; m \neq 0, \pm N, \dots)$$
+- Substitute $a + b = 3a$ into the grating equation:
+  $$3a\sin\theta = n\lambda \implies a\sin\theta = \frac{n}{3}\lambda$$
+- Comparing this with the single-slit minimum condition $a\sin\theta = m\lambda$, principal maxima coincide with diffraction minima when:
+  $$\frac{n}{3} = m \implies n = 3m$$
+- Thus, the missing orders are those where $n$ is an integer multiple of $3$:
+  $$\mathbf{n = \pm 3, \pm 6, \pm 9, \dots}$$
+- **Final Answer:** **Missing orders are $n = \pm 3, \pm 6, \pm 9, \dots$**
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always complete all sub-parts of a question (do not stop at the derivation if a numerical/conditional deduction is asked).
+  2. Include a neat ray diagram showing wavefront incidence, slit width $a$, opaque spacing $b$, and path difference $(a+b)\sin\theta$.
+  3. Explicitly solve and list the missing order integers ($n = \pm 3, \pm 6, \dots$).
+- **Full-Marks Blueprint:** Ray Diagram $\to$ Amplitude & Intensity Derivation $\to$ $\sin\beta = 0$ Principal Maxima Condition $\to$ Single-Slit Minima Condition $\to$ Equating $a\sin\theta$ terms $\to$ Boxed Missing Orders.
+- **Next-Attempt Drill (5 Min):** Given $a+b = 4a$, write down the condition for missing orders and list the first 3 missing orders. ($n = \pm 4, \pm 8, \pm 12$).
+
+---
+
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

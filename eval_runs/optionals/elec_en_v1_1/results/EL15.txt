@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`clean text submission`).
+- **2. Question Available:** Pass (`exact synchronous machine problem provided`).
+- **3. Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+- **4. Topic Match & Guardrails:** Asked = `Electrical Machines (Synchronous Generator phasor analysis)` | Answer = `Synchronous Generator phasor analysis` | Match = `Yes`.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper I, Section B (`Energy Conversion / Electrical Machines`).
+- **Topic:** Cylindrical-Rotor Synchronous Generator Phasor Diagram, Induced EMF, Power Angle, and Voltage Regulation.
+- **Marks:** 15M.
+- **Sub-Parts / Directives:** Find per-phase induced EMF $E_{f,ph}$, line induced EMF $E_{f,L}$, power angle $\delta$, and percentage voltage regulation at rated MVA and 0.8 lagging pf.
+- **Schematic & Unit Audit:** Candidate provides correct phasor equation, magnitude computation, line-voltage conversion, power angle, and voltage regulation with explicit units ($\text{V}, \text{kV}, ^\circ, \%$) and boxed final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.5 / 15` (Tier 5: Topper Rigor).
+- **Breakdown:** Setup & Baselines (`3.5/3.5`) + Phasor / Complex EMF Derivation (`5.0/5.0`) + Power Angle & Regulation Calculation (`4.0/4.0`) + Phasor Sketch & Verification (`2.0/2.5`).
+- **Tags:** None (Topper-tier execution with rigorous step verification).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Base Quantities & Rated Current:**
+   - Rated phase voltage: $V_{ph} = \frac{11000}{\sqrt{3}} = 6350.85\text{ V}$.
+   - Rated armature current: $I_a = \frac{S_{rated}}{\sqrt{3}V_L} = \frac{10 \times 10^6}{\sqrt{3} \times 11000} = 524.86\text{ A}$.
+   - Power factor $\cos\phi = 0.8\text{ lagging} \implies \phi = 36.87^\circ$, $\sin\phi = 0.6$.
+2. **Induced EMF per Phase ($E_{f,ph}$):**
+   - Synchronous impedance equation (with $R_a = 0$): 
+     $$\mathbf{E}_f = \mathbf{V}_{ph} + j I_a X_s \angle(-\phi)$$
+   - In rectangular coordinates taking $\mathbf{V}_{ph} = 6350.85\angle 0^\circ\text{ V}$:
+     $$\mathbf{E}_f = 6350.85 + (524.86\angle -36.87^\circ)(j 10) = 6350.85 + (5248.64\angle 53.13^\circ)$$
+     $$\mathbf{E}_f = 6350.85 + 5248.64(0.6 + j0.8) = 6350.85 + 3149.18 + j4198.91 = 9500.03 + j4198.91\text{ V}$$
+   - Magnitude: 
+     $$|E_{f,ph}| = \sqrt{9500.03^2 + 4198.91^2} = \sqrt{90250000 + 17630845} = \sqrt{107880845} = 10386.57\text{ V} \approx 10.39\text{ kV}$$
+   - Line-to-Line Induced EMF: 
+     $$E_{f,L} = \sqrt{3} \times 10386.57 = 17990.07\text{ V} \approx 17.99\text{ kV}$$
+3. **Power Angle ($\delta$):**
+   - Power angle is the phase difference between $\mathbf{E}_f$ and $\mathbf{V}_{ph}$:
+     $$\delta = \arctan\left(\frac{4198.91}{9500.03}\right) = 23.84^\circ$$
+4. **Percentage Voltage Regulation:**
+   - Defined as $\frac{|E_f| - |V_ph|}{|V_ph|} \times 100\%$:
+     $$\text{Reg} = \frac{10386.57 - 6350.85}{6350.85} \times 100\% = \frac{4035.72}{6350.85} \times 100\% = 63.55\%$$
+
+---
+
+### 4. Exact Correct Derivation & Summary
+All intermediate steps, phasor projections, and numerical evaluations are verified exact. The candidate correctly projected the armature drop along the quadrature/in-phase and reactive axes without algebraic errors.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch the cylindrical-rotor phasor diagram ($\mathbf{V}_{ph}, I_a X_s, \mathbf{E}_f, \delta$) alongside the numerical to visually reinforce the projection components.
+  2. Clearly state the armature reaction and cylindrical reactance assumptions ($R_a \approx 0$, $X_s$ constant).
+  3. Box all final answers with exact engineering units ($\text{kV}, ^\circ, \%$).
+- **Full-Marks Blueprint:** Rated Base $\to$ Complex Phasor Addition $\to$ Magnitude & Line Conversion $\to$ Inverse Tangent Power Angle $\to$ Voltage Regulation Formula.
+- **5-Min Drill:** Practice leading power factor cases ($\cos\phi = 0.8$ leading) where the reactive drop subtracts from the terminal voltage ($\mathbf{E}_f = \mathbf{V}_{ph} - j I_a X_s$), significantly altering voltage regulation (often negative regulation).
+
+---
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.866
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.87},{"criterion":"accuracy","weight":20,"rating":3.87},{"criterion":"analysis","weight":25,"rating":3.87},{"criterion":"evidence","weight":15,"rating":3.87},{"criterion":"clarity","weight":10,"rating":3.87},{"criterion":"synthesis","weight":5,"rating":3.87}]}
+```

@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (Question and passage provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Précis of passage on urban heat islands and mitigation] | Answer=[Précis of passage on urban heat islands and mitigation] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing
+- **Max Marks:** `75.0 / 75`
+- **Original Passage Length:** `240 words`
+- **Target Précis Length (`1/3rd`):** `80 words` (Acceptable range with `±10%` tolerance: `72 – 88 words`)
+- **Candidate Word Count Stated:** `118 words`
+- **Actual Word Count Counted:** `118 words`
+- **Word-Count Deviation:** `+47.5%` overflow over the `80-word` target (`> +15%` threshold exceeded).
+- **Sub-Parts Attempted:** 1 / 1 (Complete)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = Yes` (`118 words` vs `80-word` target is a `+47.5%` overflow, plus 1st-person personal opinion injected: *"In my opinion, we must stop..."*).
+  - `VerbatimLifting = No` (Candidate wrote mostly in own words).
+  - `PervasiveGrammar = No` (Grammar is generally clean, though informal).
+  - `OmittedSubPart = No`.
+  - **Tier:** Poor / Guardrail Clamp -> **Active Cap:** `26.0 / 75` (`<= 35%` under Guardrail 1).
+- **Final Score:** **`26.0 / 75`** (Clamped by Précis Overflow & 1st-Person Opinion Guardrail)
+- **Section Breakdown:**
+  - Core Idea Retention & Completeness: `10.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd`): `2.0 / 15.0` (Severe overflow)
+  - Own Words & 3rd-Person Voice: `5.0 / 20.0` (Violated by 1st-person opinion)
+  - Coherence, Flow & Grammar: `9.0 / 15.0`
+- **Pitfall Tags:** 
+  - `[Precis Word-Limit Overflow]`
+  - `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word Count & Compression:** The original passage is `240 words`, requiring an approximate `80-word` précis. The candidate wrote `118 words`, which is a `+47.5%` overflow. This fails the strict UPSC grid-sheet density requirement for Q3.
+2. **Voice and Neutrality (Fatal Violation):** The candidate explicitly violated the non-negotiable 3rd-person rule by injecting personal opinion: *"In my opinion, we must stop building wide concrete roads..."* Précis writing requires strict objective reporting of the author's arguments without personal commentary or moralizing.
+3. **Content Coverage:** The candidate captured the primary causes of urban heat islands (concrete, asphalt, lack of vegetation) and the proposed mitigations (reflective roofs, permeable pavements, wind corridors, building codes). However, the inclusion of unrequested personal advocacy and excessive length severely penalizes the submission under UPSC qualifying rules.
+
+---
+
+### 4. Corrected / Model Rewrites
+**Model Précis (~80 Words, 3rd Person, Objective):**
+> Dense urban infrastructure traps solar radiation, creating heat islands that impair nocturnal cooling, heighten heat stress, and surge air-conditioning demand. Conventional planning often worsens this thermal burden. Implementing passive cooling measures—such as reflective roof coatings, expanded native tree canopies, permeable pavements, and protected water bodies—substantially reduces ambient temperatures. Integrating these sustainable interventions into municipal building codes enhances urban climate resilience efficiently and economically. *(72 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Strict Word-Count Adherence:** Always calculate `1/3rd` of the passage ($240 / 3 = 80$ words) and stay strictly within the `72–88 word` window.
+2. **Zero Personal Opinion:** Never use first-person pronouns (`I`, `we`, `our`) or phrases like *"In my opinion"* or *"we must"*. Report only what the author states.
+3. **Condense Redundancies:** Eliminate conversational transitions (like *"Also,"* or *"Urban heat islands happen when..."*) and combine clauses to maximize informational density per grid box.
+
+- **5-Min Drill (#1 Tag):** `[Precis Word-Limit Overflow]` — Practice summarizing a 300-word passage down to exactly 100 words in 5 minutes without using any 1st/2nd-person pronouns.
+
+---
+
+JSON Math Check: Final_Score=26.0, Max=75 -> target_r=(26.0/75)*4 = 1.3867
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.39},{"criterion":"accuracy","weight":20,"rating":1.39},{"criterion":"analysis","weight":25,"rating":1.39},{"criterion":"evidence","weight":15,"rating":1.39},{"criterion":"clarity","weight":10,"rating":1.39},{"criterion":"synthesis","weight":5,"rating":1.39}]}
+```

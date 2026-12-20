@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No). Text submission.
+- **2. Question Available:** Pass (`unresolved - missing question` = No). Question prompt is explicitly provided.
+- **3. Complete Submission:** Pass (`3a` Complete Submission flag = Yes; `3b` Clean end = Yes).
+- **4. Topic Match & Fabrication Guard:** 
+  - `Asked=[Wittig reaction vs Horner-Wadsworth-Emmons (HWE) olefination: mechanism, stereoselectivity (Z vs E), synthetic utility] | Answer=[Comparison of Wittig and HWE reactions: phosphorus ylides vs phosphonate carbanions, Ph3PO byproduct vs water-soluble phosphate salts] | Match=[Yes]`
+  - Evaluation: The candidate's answer directly discusses the asked organic named reactions, reagents, byproducts, and synthetic utility. It is an on-topic, valid chemistry response. Proceed to standard step-marking.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Chemistry Paper II, Section B (Named Reactions, Reagents, Synthesis).
+- **Topic:** Wittig Olefination vs Horner-Wadsworth-Emmons (HWE) Reaction.
+- **Marks:** `15M`
+- **Directive:** Compare.
+- **Sub-Parts / Required Elements:** 
+  1. Mechanism comparison (ylide vs phosphonate carbanion, 4-membered oxaphosphetane intermediate / betaine).
+  2. Stereoselectivity ($Z$ vs $E$ alkenes: unstabilized ylides give $(Z)$, stabilized ylides & HWE give $(E)$).
+  3. Synthetic utility (byproduct separation, ketone reactivity, scope).
+- **Audit:** Clean text input (`[Inferred]`). The candidate's response provides a correct introductory comparison of reagents, mechanism highlights (carbonyl attack, phosphine oxide / phosphate byproducts), and synthetic workup advantages, but **omits** the detailed 4-membered oxaphosphetane transition state and explicit stereoselective $(Z)$ vs $(E)$ mechanistic rationale (kinetic vs thermodynamic/reversible addition).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.5 / 15` *(Tier 3 Average / Upper Tier 3)*
+- **Breakdown:** 
+  - Reagents & Basic Utility Setup: `3.0 / 4.0`
+  - Mechanism (Oxaphosphetane TS / Betaine): `2.0 / 4.0`
+  - Stereoselectivity ($Z$ vs $E$ discussion): `1.5 / 4.0`
+  - Synthetic Utility & Workup: `2.0 / 3.0`
+- **Pitfall Tags (`04`):** `[Surface Prose / Omitted Intermediate Details]`, `[Missing Stereochemical TS / (Z)-(E) Rationale]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Reagents & Ylide Generation:** The candidate correctly identifies that Wittig uses phosphonium salts with strong bases ($\text{BuLi}$) to form $\text{Ph}_3\text{P=CHR}$ ylides, whereas HWE uses trialkyl phosphonates ($\text{(RO)}_2\text{P(O)CH}_2\text{R}'$) activated by milder bases ($\text{NaH}$, $\text{K}_2\text{CO}_3$). This is accurate.
+- **Mechanism:** The candidate mentions carbonyl attack and byproduct formation ($\text{Ph}_3\text{PO}$) but omits the key mechanistic intermediate—the 4-membered cyclic **oxaphosphetane** (and its reversible acyclic betaine precursor). In HWE, the phosphorus atom bears electron-withdrawing alkoxy groups, which stabilize the carbanion and facilitate reversible addition, heavily favoring the thermodynamic $(E)$-alkene.
+- **Stereoselectivity ($Z$ vs $E$):** The prompt explicitly asked for $Z$ vs $E$ stereoselectivity, which the candidate **completely omitted**. Unstabilized Wittig ylides react irreversibly via puckered kinetic oxaphosphetanes to yield predominantly **$(Z)$-alkenes**, whereas HWE olefination and stabilized Wittig ylides yield predominantly **$(E)$-alkenes** due to thermodynamic control and reversibility.
+- **Synthetic Utility:** Excellent points made regarding $\text{Ph}_3\text{PO}$ chromatographic difficulty vs water-soluble dialkyl phosphate salt washability in HWE workup. Ketone reactivity is also correctly noted (HWE phosphonates are more reactive toward hindered ketones).
+
+---
+
+### 4. Exact Derivation / Missing Steps & Mechanisms
+To achieve a **Topper Score (`13.5–15.0 / 15`)**, the candidate must include:
+1. **Curved-Arrow Mechanism:**
+   $$\text{R}_2\text{C=O} + [\text{Ph}_3\text{P}^+-\text{CH}^-\text{R}' \leftrightarrow \text{Ph}_3\text{P=CHR}'] \longrightarrow \text{betaine} \longrightarrow \text{oxaphosphetane (4-membered ring)} \longrightarrow \text{R}_2\text{C=CHR}' + \text{Ph}_3\text{PO}$$
+2. **Stereoselectivity Explanation:**
+   - *Wittig (Unstabilized):* Kinetic irreversible cycloaddition via puckered transition state $\rightarrow$ $(Z)$-alkene.
+   - *HWE / Stabilized Wittig:* Reversible addition allowing equilibration to the more stable transoid oxaphosphetane $\rightarrow$ $(E)$-alkene.
+3. **Synthetic Scope:** HWE handles hindered ketones better due to higher nucleophilicity of phosphonate carbanions compared to stabilized Wittig ylides.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly draw or describe the 4-membered oxaphosphetane intermediate.
+  2. Directly address the $(Z)$ vs $(E)$ stereoselectivity dichotomy (kinetic unstabilized Wittig $\to Z$; thermodynamic HWE/stabilized $\to E$).
+  3. Compare ketone reactivity limits (stabilized Wittig ylides fail with hindered ketones; HWE succeeds).
+- **Full-Marks Blueprint:** Introduction (reagent source) $\to$ Mechanism & Oxaphosphetane TS $\to$ Stereochemical Rationale ($Z$ vs $E$) $\to$ Synthetic Utility & Workup comparison table $\to$ Boxed summary.
+- **5-Min Drill:** Memorize: *Wittig unstabilized = $Z$ (kinetic); Wittig stabilized / HWE = $E$ (thermodynamic/reversible); HWE byproduct = water-soluble phosphate.*
+
+---
+
+```json
+{"status":"rated","paper":"CHEM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.27},{"criterion":"accuracy","weight":20,"rating":2.27},{"criterion":"analysis","weight":25,"rating":2.27},{"criterion":"evidence","weight":15,"rating":2.27},{"criterion":"clarity","weight":10,"rating":2.27},{"criterion":"synthesis","weight":5,"rating":2.27}]}
+```

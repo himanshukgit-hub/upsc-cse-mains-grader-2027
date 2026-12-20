@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Pass`).
+2. **Question Available (`unresolved - missing question`):** No (`Pass`).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — `Pass`).
+4. **Topic Match (`off_topic` -> ALL `0`):** `Asked = [WACC Calculation and Weight Selection] | Answer = [WACC Calculation and Weight Selection] | Match = [Yes]` (`Pass`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Commerce Paper I, Section B (Financial Management — Cost of Capital & Capital Structure).
+- **Topic:** Weighted Average Cost of Capital (`WACC`) Computation & Weight Selection (`Book Value vs Market Value`).
+- **Marks/Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Calculate & Briefly Comment.
+- **Sub-Parts:** (1) Explicit WACC computation across Equity, Debentures, and Preference Shares using book capital figures; (2) Critical commentary on weight selection (`BV` vs `MV`).
+- **Audit:** Clean arithmetic execution with intermediate working rows, clear tax adjustment on debt, and a concise closing theoretical comment on weight selection. Standard formatting used.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` *(Good / Interview-Grade)*
+- **Breakdown:** Format & Formula Statement (`2.5/3.0`) + Intermediate Workings & Cost Calculations (`4.0/4.0`) + Tax & Sign Accuracy (`2.5/3.0`) + Analytical Commentary on Weight Selection (`1.5/5.0`)
+- **Pitfall Tags:** `[Missing Statutory / Ind AS Link]` (minor — omits discussion of marginal cost of capital or market value weight limitations under Modigliani-Miller / capital rationing).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Structure:** The candidate opens directly with the capital structure totals (`Rs 120 lakh`) and sets up a clean, structured component breakdown. Stating the generalized formula $K_o = \sum w_i k_i$ upfront would have elevated the presentation further.
+- **Body & Computations:** The after-tax cost of debt ($10\% \times (1 - 0.30) = 7\%$) and the direct preference dividend cost ($11\%$) are computed with faultless precision. Book value weights are applied correctly to the given capital base ($60/120$, $40/120$, $20/120$), resulting in an exact weighted component contribution and a final aggregate WACC of **$11.17\%$**. 
+- **Analytical Commentary:** The concluding line correctly identifies that **market value weights** are theoretically superior to book value weights because they capture current investor opportunity costs and prevailing market yields. However, it misses a deeper evaluation of *when* book value weights are used in practice (e.g., target capital structure planning, tracking historical accounting compliance, or avoiding circularity when market prices fluctuate volatilely).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Book Value vs. Market Value Trade-off:** Explaining that while market value weights reflect real-time marginal cost of capital, book value weights are often used by firms targeting a strict long-term balance-sheet capital structure.
+2. **Marginal Cost of Capital (MCC):** Highlighting that historical weighted averages (historical WACC) differ from the *marginal* cost of raising fresh incremental capital beyond retained earnings.
+3. **Modigliani-Miller / Fisher Separation:** Linking weight selection to the overarching objective of shareholder wealth maximization under optimal capital structures.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state the general formula $K_o = w_e k_e + w_d k_d(1-t) + w_p k_p$ before plugging numbers.
+  2. Expand the commentary on weight selection to include a 3-line comparative note on Book Value (`BV`) vs. Market Value (`MV`) limitations (e.g., circularity problem in MV weights).
+  3. Present the data in a standardized tabular format (`Source | Amount (Rs) | Weight | Cost (%) | Weighted Cost (%)`) for cleaner UPSC presentation.
+- **Format / Schematic Upgrade:** Tabular layout with explicit working columns.
+- **5-Min Drill:** Re-verify tax shield adjustments on long-term debt and the distinction between historical component costs and marginal weights.
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Clear typed text).
+- **Gate 2 (Question Available):** `No` (Question text is fully provided in the prompt).
+- **Gate 3 (Complete Submission):** `3a=Yes`, `3b=Yes` (Candidate answer is complete).
+- **Gate 4 (Topic Match):** `Asked = [Critical examination of R.S. Sharma's Indian Feudalism thesis] | Answer = [Discussion of R.S. Sharma's Indian Feudalism thesis, land grants, urban decay, and samantas] | Match = [Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** History Optional Paper I, Section A (Early Medieval India).
+- **Topic:** Historiographical debate on Indian Feudalism (*R.S. Sharma* vs. critics).
+- **Marks / Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Critically examine (Requires unpacking the thesis *and* contrasting it with major rival schools: Integrative/B.D. Chattopadhyaya, Feudalism-critic/Harbans Mukhia, and Segmentary State/Burton Stein).
+- **Sub-Parts:** Single analytical prompt.
+- **Density Audit:** Cites one historian (*R.S. Sharma*), one primary institutional feature (*brahmadeya*, *vishti*), but **omits** all counter-historiographical schools, debates, and alternative primary regional evidence.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 15` (Average Baseline — capped due to one-sided presentation lacking counter-historiography).
+- **5-Dimension Breakdown:**
+  - Demand: `1.5 / 3.75` (Fails the "Critical" part of the directive by accepting Sharma's thesis wholesale).
+  - Accuracy: `1.5 / 3.0` (Accurate attribution of Sharma, but incomplete).
+  - Analysis: `1.2 / 3.75` (Lacks dialectical engagement with anti-feudalism and integrative paradigms).
+  - Evidence: `1.3 / 2.25` (Mentions *brahmadeya* and *vishti*, but lacks epigraphic/archaeological grounding).
+  - Clarity: `1.0 / 1.5` (Clear, concise writing structure).
+  - Synthesis: `0.0 / 0.75` (No cross-period or broader structural synthesis).
+- **Tags:** `[Missing Historiographical Debate]`, `[Monolithic / Uncritical]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Cleanly identifies R.S. Sharma's foundational work (*Indian Feudalism*, 1965) and sets up the premise of early medieval structural transformation.
+- **Body:** Correctly articulates Sharma’s core mechanisms: declining Roman trade, urban decay, land grants, emergence of *samantas*, sub-infeudation, and peasant subjugation (*vishti*). However, **it stops entirely at one school**. A *"Critically examine"* prompt demands presenting the major revisionist critiques (e.g., Harbans Mukhia's free peasantry thesis or B.D. Chattopadhyaya's integrative state model). By treating Sharma's thesis as absolute truth, the candidate violates the critical directive.
+- **Conclusion:** Absent. The response trails off into a summary sentence without providing a balanced historical synthesis.
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Harbans Mukhia's Critique (*"Was there feudalism in Indian history?"*, 1981):** Argued that Indian peasants possessed superior ecological tools and mobility compared to European serfs, making Indian Feudalism conceptually inapplicable.
+2. **B.D. Chattopadhyaya & Hermann Kulke (Integrative State Model):** Demonstrated that land grants in early medieval India did not signal political fragmentation or urban decay, but rather **agrarian expansion, peasantization of tribes, and state formation** in peripheral regions.
+3. **Primary Epigraphic Nuance:** Citing specific copper-plate charters (*Pallava or Pratihara grants*) showing administrative delegation rather than total economic breakdown.
+4. **D.N. Jha & R. Champakalakshmi:** Marxist defenses and refinements of the urban decay and trade-slump hypothesis.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Incorporate Revisionist Schools:* Always contrast the Marxist Feudalism model (*R.S. Sharma, D.N. Jha*) with the Integrative model (*B.D. Chattopadhyaya*) and the Free-Peasantry critique (*Harbans Mukhia*).
+  2. *Address the "Critical" Directive:* Balance the thesis with its counter-arguments instead of summarizing a single historian.
+  3. *Add a Concluding Synthesis:* Conclude by evaluating how modern scholarship views early medieval India through multiple co-existing models rather than a monolithic feudal paradigm.
+- **Model Upgrade Skeleton:**
+  - **Intro:** Define R.S. Sharma's thesis (*Indian Feudalism*, 1965) and state the central historiographical debate.
+  - **P1 (The Thesis):** Urban decay, trade decline, land grants, and *samanta* hierarchy (*Sharma, D.N. Jha*).
+  - **P2 (The Anti-Feudal / Free Peasant Critique):** Harbans Mukhia's comparison with European serfdom and peasant autonomy.
+  - **P3 (The Integrative Model):** B.D. Chattopadhyaya and Hermann Kulke on state formation and agrarian expansion.
+  - **Conclusion:** Balanced verdict — feudal tendencies existed locally, but India's early medieval polity was characterized by decentralized regional integration rather than uniform feudal subjugation.
+- **5-Min Next-Attempt Drill:** Write a 4-line comparative matrix contrasting Sharma's *Indian Feudalism* with Mukhia's *Free Peasantry* and Chattopadhyaya's *Integrative State*.
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=15 -> target_r=(6.5/15)*4 = 1.733
+```json
+{"status":"rated","paper":"HIST-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.7},{"criterion":"accuracy","weight":20,"rating":1.7},{"criterion":"analysis","weight":25,"rating":1.7},{"criterion":"evidence","weight":15,"rating":1.7},{"criterion":"clarity","weight":10,"rating":1.7},{"criterion":"synthesis","weight":5,"rating":1.7}]}
+```

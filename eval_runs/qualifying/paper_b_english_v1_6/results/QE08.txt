@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (prompt is fully clear).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match (`off_topic`):** `Asked=[Why did river-valley civilizations develop centralized administrative systems?] | Answer=[...] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** 15.0 Marks
+- **Word Count:** 51 words (Target: ~60 words)
+- **Sub-Parts Attempted:** 1 of 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = Yes` (Candidate copied almost 90% of the sentence structure and vocabulary verbatim from the source excerpt with only minor conjunction adjustments)
+  - `PervasiveGrammar = No`
+  - `OmittedSubPart = No`
+  - `FlawsCount = 2+` (Heavy verbatim lifting without true paraphrasing)
+  - **Active Cap:** Comprehension Verbatim Lifting Guardrail (`<= 6.0 / 15`)
+- **Final Score:** **5.0 / 15.0** (`Poor` / Capped under Verbatim Lifting Guardrail)
+- **Breakdown:**
+  - Comprehension & Accuracy: `3.0 / 6.0` (Core facts are present)
+  - Paraphrasing (Own Words): `1.0 / 4.5` (Failed to paraphrase; copied full clauses directly)
+  - Grammar & Clarity: `1.0 / 3.0` (Grammatically complete sentence, but structurally a run-on sentence)
+  - Conciseness & Focus: `0.0 / 1.5` (Merely reproduced the source text)
+- **Pitfall Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Verbatim Lifting Issue:** UPSC Paper B explicitly penalizes candidates who copy-paste sentences or long clauses directly from the reading comprehension passage. Your answer strings together the exact phrases from the text (*"unpredictability of annual monsoon floods"*, *"coordinate irrigation canals, grain storage, and flood embankments"*, *"no single household could mobilize the requisite labour"*). This demonstrates pattern matching rather than genuine comprehension and paraphrasing.
+- **Run-On Structure:** The entire answer is a single, lengthy compound-complex sentence joined by coordinating conjunctions ("because...", "and because...", "...centralized authorities emerged..."), which reduces readability.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Rewrite (Own Words):**
+  > "Erratic seasonal flooding necessitated large-scale water management infrastructure—such as canals and embankments—that exceeded family capabilities. Consequently, central governance evolved to organize communal labour, resolve water-sharing conflicts, and manage grain redistribution during shortages." *(42 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never copy full clauses:** Always extract the core meaning and rewrite it using completely different sentence structures and synonyms.
+2. **Break down long sentences:** Convert dense, multi-clause passages into two concise, crisp sentences for better readability.
+3. **Focus on synthesis:** Explain *why* the facts matter in your own words rather than quoting the author.
+- **5-Min Drill (`[Comprehension Verbatim Lifting]`):** Take any paragraph, highlight all key nouns, and force yourself to rewrite the passage's argument using active voice and 100% original phrasing.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=15 -> target_r=(5.0/15)*4 = 1.333 -> let's map rating to closest discrete value or proportion (weight 15, rating 1.33).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

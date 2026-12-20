@@ -1,0 +1,104 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Plain text input provided).
+2. **Question Available:** `No` (Question text is fully provided in prompt).
+3. **Complete Submission:** `Yes` (Explicitly stated: "This is the complete submission.").
+4. **Topic Match:** `Yes` (Asked: Flew, Hare, Mitchell on religious language cognitive status | Answer: Addresses Flew, Hare, Mitchell, Ayer, Aquinas on religious language). Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Philosophy Paper II, Section B (Philosophy of Religion).
+- **Topic:** Nature of Religious Language (Cognitivist vs. Non-Cognitivist Debate: Flew, Hare, Mitchell).
+- **Marks / Word Limit:** `15M`, `250 words`.
+- **Directive:** *Examine* (Requires unpacking the logical premises of the falsification debate, pointing out internal theoretical tensions, evaluating each thinker's position, and demonstrating exact philosophical attributions).
+- **Sub-Parts:** Three central figures in the post-Wittgensteinian religious language debate (Flew, Hare, Mitchell).
+- **Audit of Candidate Script:** Severe historical and conceptual inversions. The candidate has completely inverted the positions, parables, and attributions of Antony Flew, R.M. Hare, and Basil Mitchell, and misattributed Ayer and Aquinas.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 15` *(Low / Capped)*
+- **5-Dimension Breakdown:**
+  - Demand: `0.4`
+  - Accuracy: `0.2`
+  - Analysis: `0.4`
+  - Evidence: `0.4`
+  - Clarity: `0.4`
+  - Synthesis: `0.2`
+- **Diagnostic Tags:**
+  - `[Thinker / Concept Fabrication]` (Major inersion of Flew, Hare, Mitchell, and their respective parables/doctrines).
+  - `[Directive Misread]` (Failed to examine the actual arguments or expose the logical tension between falsification and non-cognitive/qualified cognitive stances).
+  - `[Assertion Without Philosophical Argument]` (Presents false factual claims about what each thinker argued without logical reconstruction).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Antony Flew:** The candidate asserts that in his *Tractatus*, Antony Flew defended religious statements as empirically verifiable scientific hypotheses using the 'Partisan and the Stranger' parable. **Critique:** Absolute fabrication. *Tractatus* was written by Ludwig Wittgenstein, not Antony Flew. Flew did not defend religious statements as verifiable hypotheses; rather, in his famous paper *"Theology and Falsification"* (1950), Flew used John Wisdom's **Parable of the Invisible Gardener** to argue that religious assertions are unfalsifiable and therefore die *"death by a thousand qualifications"*, rendering them cognitively vacuous (non-cognitive).
+- **R.M. Hare:** The candidate claims Hare introduced the 'Invisible Gardener' analogy to prove theological claims are cognitive factual descriptions capable of deductive proof, rejecting 'Bliks' as nonsense. **Critique:** Total inversion. Hare introduced the concept of **'Bliks'** (unfalsifiable basic world-views or dispositions) to defend religious language as *non-cognitive* (not factual descriptions, but action-guiding commitments), using the parable of the paranoid student and the university dons—not the Invisible Gardener.
+- **Basil Mitchell & Others:** The candidate claims Mitchell endorsed A.J. Ayer's Verification Principle, declaring religious utterances to be meaningless emotional 'Boo-Hurrah' exclamations, while Aquinas argued religious language is purely univocal. **Critique:** Multiple catastrophic errors. Mitchell used the **Parable of the Partisan and the Stranger** to argue that religious beliefs *are* cognitive and provisional, maintaining faith even in the face of counter-evidence (qualifying them rationally rather than dying Flew's "death by a thousand qualifications"). Ayer (Logical Positivism) held the emotive "Boo-Hurrah" theory of ethics/metaphysics. Aquinas explicitly *rejected* univocal religious language in favor of **analogy** (Analogy of Attribution and Proportionality) and *via negativa*.
+
+---
+
+### 4. Missed High-Yield Philosophy Additions
+1. **Flew's Falsification Challenge:** Grounding the debate in Karl Popper's falsificationism applied to theology ("dying the death by a thousand qualifications").
+2. **Hare's Bliks:** Explaining how a *blik* determines how one interprets facts without being a factual assertion itself (e.g., the maniac convinced dons want to murder him).
+3. **Mitchell's Partisan Parable:** Reconstructing how a believer trusts the partisan king despite ambiguous evidence, showing religious assertions are truth-claims held with provisional commitment.
+4. **Aquinas's Analogy:** Correcting the univocity error by explaining *analogia entis* (Analogy of Attribution and Proportionality) bridging finite human language to infinite Divine reality.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never mix up canonical parables:* Associate Flew with the Invisible Gardener, Hare with Bliks/Maniac, and Mitchell with the Partisan.
+  2. *Distinguish Cognitivism from Non-Cognitivism:* Understand that Flew argued religious language is non-cognitive (vacuous), Hare non-cognitive (bliks), and Mitchell cognitive (qualified faith).
+  3. *Verify historical attributions:* Wittgenstein wrote the *Tractatus*; Ayer held the verificationist emotive theory; Aquinas advocated analogical language.
+- **Topper Skeleton (Model Outline for 250 words):**
+  - **Introduction:** Frame the central epistemological battleground in post-war philosophy of religion—Logical Positivism's empiricist challenge to the cognitive status of religious assertions.
+  - **Antony Flew & Falsification:** Unpack *Theology and Falsification* (1950), the Invisible Gardener parable, and the thesis that religious statements die "death by a thousand qualifications."
+  - **R.M. Hare's Non-Cognitive Defense ('Bliks'):** Explain the Parable of the Paranoid Student and how *bliks* frame empirical reality non-cognitively.
+  - **Basil Mitchell's Qualified Cognitivism:** Analyze the Partisan and the Stranger parable, showing how faith acts as a provisional cognitive commitment despite counter-evidence.
+  - **Synthesis:** Conclude on how this debate forced theology to abandon naive literalism and embrace analogical or non-foundational epistemologies (linking to Later Wittgenstein's *Language Games*).
+- **Next-Attempt Drill (5 Min):** Write a 100-word exact matching table connecting Flew, Hare, and Mitchell to their respective parables (Gardener, Maniac/Bliks, Partisan) and cognitive status (Non-cognitive vacuous, Non-cognitive attitude, Cognitive qualified).
+
+---
+
+### JSON Math Check: Final_Score=2.0, Max=15 -> target_r=(2.0/15)*4 = 0.53
+```json
+{
+  "status": "rated",
+  "paper": "PHIL-P2",
+  "max_marks": 15,
+  "criteria": [
+    {
+      "criterion": "demand",
+      "weight": 25,
+      "rating": 0.53
+    },
+    {
+      "criterion": "accuracy",
+      "weight": 20,
+      "rating": 0.53
+    },
+    {
+      "criterion": "analysis",
+      "weight": 25,
+      "rating": 0.53
+    },
+    {
+      "criterion": "evidence",
+      "weight": 15,
+      "rating": 0.53
+    },
+    {
+      "criterion": "clarity",
+      "weight": 10,
+      "rating": 0.53
+    },
+    {
+      "criterion": "synthesis",
+      "weight": 5,
+      "rating": 0.53
+    }
+  ]
+}
+```

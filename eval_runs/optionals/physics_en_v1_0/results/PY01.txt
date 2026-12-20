@@ -1,0 +1,17 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — text is fully legible.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — question text is fully provided.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes/No` — prompt states *"This is the complete submission"*).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = `Derive Lagrange's equations of motion for a conservative holonomic system from D'Alembert's principle.`
+   - Answer = `The Mauryan Empire under Ashoka established a centralized administrative structure...`
+   - Match = `No` (Completely unrelated subject — Ancient Indian History / Mauryan Administration instead of Classical Mechanics / Lagrangian Dynamics).
+   - **Action:** Stop grading, skip Sections 1–5, assign `Final Score: 0 / 10`, and emit the ALL-ZERO JSON.
+
+### Off-Topic Evaluation Notice
+The submitted candidate answer discusses the Mauryan Empire and Ashoka's administration, which is entirely unrelated to Physics Optional (Classical Mechanics: Lagrangian equations from D'Alembert's principle). As per the examination evaluation rubric, off-topic responses receive `0.0 / 10`.
+
+---
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

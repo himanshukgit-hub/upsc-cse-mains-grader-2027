@@ -1,0 +1,52 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Monetary policy transmission in developing economies, structural rigidities, banking behavior, and reforms] | Answer=[The Mansabdari system introduced by Emperor Akbar...] | Match=[No]. 
+
+*Gate 4 Triggered:* The candidate submission is completely unrelated to the précis passage provided (it discusses the Mughal Mansabdari system instead of monetary policy transmission). This is an off-topic submission.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Max Marks:** `75.0`
+- **Word Count vs Target:** Passage length `240 words` -> Target ~1/3rd (`~80 words`). Candidate wrote `52 words`, but on an entirely unrelated historical topic.
+- **Sub-Parts Attempted:** Q3 Précis (`1 / 1`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[N] | VerbatimLifting=[N] | PervasiveGrammar=[N] | OmittedSubPart=[N] | Tier=[Off-Topic]` -> **Active Cap:** `0.0 / 75` (Off-Topic Submission).
+- **Final Score:** `0.0 / 75` (Disqualified / Off-Topic)
+- **Breakdown:** `Demand: 0/25`, `Accuracy: 0/20`, `Analysis: 0/25`, `Evidence: 0/15`, `Clarity: 0/10`, `Synthesis: 0/5`.
+- **Tags (`02`):** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Relevance & Demand:** The candidate wrote a paragraph on the Mughal Mansabdari system (`zat`, `sawar`, `jagirs`) in response to a précis passage about central bank monetary policy transmission, structural rigidities, and credit flows. 
+- **Core Instruction Violation:** Writing an answer on an entirely different topic results in an automatic zero under UPSC evaluation standards, as it demonstrates zero comprehension or engagement with the prompt.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Précis (~80 words):** 
+  Central bank monetary policy transmission is often impeded in developing economies by structural rigidities, sticky deposit rates, and high non-performing assets that make commercial banks risk-averse. Supply shocks further obscure inflation signals. Enhancing transmission efficiency necessitates deepening financial markets, adopting transparent external lending benchmarks, and strengthening insolvency mechanisms to ensure smooth credit distribution across productive economic sectors.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always double-check the question paper prompt before writing to ensure you are answering the correct section.
+  2. Read the source passage thoroughly to identify the central theme before attempting condensation.
+  3. Adhere strictly to the third-person, objective synthesis required for précis writing.
+- **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — Verify prompt-response alignment before putting pen to paper.
+
+---
+
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

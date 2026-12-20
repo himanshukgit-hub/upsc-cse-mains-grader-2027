@@ -1,0 +1,99 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text script (`Pass`).
+2. **Question Available:** Full question and candidate text present (`Pass`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: No`).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked: Derive 4-hr UH ordinates and compute $\phi$-index from given hydrograph data.
+   - Answer: Pure qualitative description of Sherman's UH assumptions and procedure without performing any numerical calculation, baseflow subtraction, runoff depth integration, or $\phi$-index computation.
+   - `Asked=[Derive UH ordinates & compute phi-index] | Answer=[Qualitative Sherman UH theory & procedure only] | Match=[Yes]`. (The candidate addresses the correct subject matter of Unit Hydrographs, hence `Match=Yes` — NEVER `0.0`, but the response is entirely descriptive and completely omits the quantitative solution).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section A (Hydrology & Water Resources Engineering).
+- **Topic:** Unit Hydrograph Derivation & $\phi$-Index Calculation.
+- **Marks:** `15M`.
+- **Sub-Parts:** 2 parts required (1. Derive 4-hr UH ordinates; 2. Compute $\phi$-index).
+- **Audit:** The candidate's response is entirely qualitative prose. No baseflow subtraction was performed, no DRH ordinates were computed, runoff depth $R$ was not integrated, UH ordinates were not derived, and the $\phi$-index was not calculated. 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` *(Tier 2: Capped — Directive Misread / Qualitative Prose)*
+- **Breakdown:** 
+  - Principles & UH Definition: `2.0 / 5`
+  - UH Ordinate Derivation: `1.0 / 6` (Missing entirely; procedure stated qualitatively)
+  - $\phi$-Index Calculation: `0.5 / 4` (Mentioned in prose; no numbers computed)
+- **Tags:** `[Directive Misread / Missing Diagram]`, `[Magic Jump]`, `[Time Truncation]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Directive Misread:** The prompt demanded a quantitative derivation of 4-hr UH ordinates and the computation of the $\phi$-index from the provided numerical dataset ($A = 180\text{ km}^2$, $P = 6.2\text{ cm}$, $Q_b = 15\text{ m}^3/\text{s}$, and 8 hydrograph ordinates). The candidate answered with General Studies-style descriptive theory (Sherman's assumptions and procedural steps) instead of executing the mathematical derivation.
+2. **Missing Calculations:** 
+   - Baseflow subtraction ($Q_{\text{DRH}} = Q - Q_b$) was not executed.
+   - Runoff volume integration via trapezoidal rule ($\sum Q_{\text{DRH}} \Delta t$) and conversion to $R$ in cm was omitted.
+   - Division of DRH ordinates by $R$ to yield UH ordinates was skipped.
+   - $\phi$-index calculation matching effective rainfall to direct runoff was omitted.
+
+---
+
+### 4. Exact Correct Derivation & Calculations
+
+#### Part A: Baseflow Separation & DRH Ordinates
+Given:
+- Catchment Area $A = 180\text{ km}^2$
+- Total Rainfall $P = 6.2\text{ cm}$
+- Uniform Baseflow $Q_b = 15\text{ m}^3/\text{s}$
+- Time interval $\Delta t = 4\text{ hours} = 14,400\text{ s}$
+- Total Q ordinates = `[15, 45, 115, 165, 125, 75, 40, 15] m^3/s`
+
+Subtracting baseflow $Q_b = 15\text{ m}^3/\text{s}$ from each ordinate:
+- $Q_{\text{DRH}} = [15-15,\ 45-15,\ 115-15,\ 165-15,\ 125-15,\ 75-15,\ 40-15,\ 15-15]$
+- $Q_{\text{DRH}} = [0,\ 30,\ 100,\ 150,\ 110,\ 60,\ 25,\ 0]\text{ m}^3/\text{s}$
+
+#### Part B: Runoff Depth ($R$)
+Using the trapezoidal rule for area under the DRH:
+$$\sum Q_{\text{DRH}} = 0 + 30 + 100 + 150 + 110 + 60 + 25 + 0 = 475\text{ m}^3/\text{s}$$
+
+Total Direct Runoff Volume $V = \sum Q_{\text{DRH}} \times \Delta t = 475 \times (4 \times 3600) = 6,840,000\text{ m}^3$.
+
+Runoff depth $R$ in cm over the catchment area $A = 180\text{ km}^2 = 180 \times 10^6\text{ m}^2$:
+$$R = \frac{V}{A} = \frac{6,840,000\text{ m}^3}{180 \times 10^6\text{ m}^2} = 0.038\text{ m} = 3.8\text{ cm}$$
+
+#### Part C: 4-hr Unit Hydrograph Ordinates ($U_i = Q_{\text{DRH},i} / R$)
+Dividing each $Q_{\text{DRH}}$ ordinate by $R = 3.8\text{ cm}$:
+- $U_1 = 0 / 3.8 = \mathbf{0.00}\text{ m}^3/\text{s}$
+- $U_2 = 30 / 3.8 = \mathbf{7.89}\text{ m}^3/\text{s}$
+- $U_3 = 100 / 3.8 = \mathbf{26.32}\text{ m}^3/\text{s}$
+- $U_4 = 150 / 3.8 = \mathbf{39.47}\text{ m}^3/\text{s}$
+- $U_5 = 110 / 3.8 = \mathbf{28.95}\text{ m}^3/\text{s}$
+- $U_6 = 60 / 3.8 = \mathbf{15.79}\text{ m}^3/\text{s}$
+- $U_7 = 25 / 3.8 = \mathbf{6.58}\text{ m}^3/\text{s}$
+- $U_8 = 0 / 3.8 = \mathbf{0.00}\text{ m}^3/\text{s}$
+
+#### Part D: $\phi$-Index Computation
+Total storm rainfall $P = 6.2\text{ cm}$.
+Runoff depth $R = 3.8\text{ cm}$.
+Total infiltration loss $I_a = P - R = 6.2 - 3.8 = 2.4\text{ cm}$.
+Since the storm duration is given as 4 hours (single block or distributed), the average $\phi$-index rate over the storm duration $t_d = 4\text{ h}$ is:
+$$\phi = \frac{I_a}{t_d} = \frac{2.4\text{ cm}}{4\text{ h}} = \mathbf{0.6\text{ cm/h}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always execute numerical computations when hydrograph data ordinates are provided in the prompt.
+  2. Clearly layout tables for Baseflow Separation, DRH determination, and UH ordinate calculations.
+  3. Explicitly compute runoff depth $R$ via volume integration before dividing ordinates.
+- **Full-Marks Blueprint:** 
+  State UH definition briefly $\rightarrow$ Table of $Q$, $Q_b$, $Q_{\text{DRH}}$ $\rightarrow$ Compute $\sum Q_{\text{DRH}}$ and convert volume to $R$ in cm $\rightarrow$ Divide $Q_{\text{DRH}}$ by $R$ for 4-hr UH ordinates $\rightarrow$ Compute $\phi = (P - R)/t_d$ and box all final values.
+- **5-Min Drill:** Practice rapid unit conversion between $\text{m}^3/\text{s}$-hours and $\text{m}^3$ ($1\text{ m}^3/\text{s} \times 3600\text{ s} = 3600\text{ m}^3$).
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

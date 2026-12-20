@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes, the question text is explicitly provided in the user prompt.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"rural Urban rural"` (with an urban heat island sketch diagram below it) — Note: This is an incomplete answer cutting off mid-way through the first sub-part (Causes), missing Effects and Policy/Frameworks entirely.
+   - `3c.` `3a=No` AND `3b=No`? `3b` shows an abrupt cutoff after causes, but the prompt states this is the complete submission provided by the candidate. Therefore, we evaluate the submitted portion while applying severe penalties for an omitted sub-part.
+4. **Essay (`qualitative_only`):** No (GS-III, 15 marks).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = *Causes, effects, and policy frameworks for heatwaves in India* | Image Answer Topic = *Causes of heatwaves and urban heat islands* | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Subject:** GS-III (Disaster Management / Environment)
+- **Topic:** Heatwaves (Causes, Effects, and Policy Frameworks in India)
+- **Max Marks / Word Limit:** 15 Marks / 250 words (Page 1 submitted out of ~3 expected pages)
+- **Directive:** *Describe* (causes & effects) + *What policies...* (management frameworks)
+- **Sub-Parts:** 
+  1. Causes of heatwaves (partially attempted on Page 1)
+  2. Effects of heatwaves (**completely omitted**)
+  3. Policies and frameworks adopted in India (**completely omitted**)
+- **Visual Audit:** Clean cursive handwriting with selective underlining and a neat functional micro-diagram (*Urban Heat Island cross-section: rural vs. urban vs. rural*). However, the answer stops abruptly at the end of Page 1, leaving ~65% of the question completely unanswered.
+- **Quoted Excerpt:** *"Atmospheric stability and Heat dome => prevents warm air from rising => higher temperature."*, *"Urbanisation => creation of urban heat islands = Temp ↑"*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **3.5 / 15** *(Below Average)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment (30%): `0.8 / 4.5` *(Attempted only 1 of 3 core sub-parts)*
+  - Content Depth, Accuracy & Value Addition (30%): `1.0 / 4.5` *(Good introductory causes and UHI diagram, but lacks empirical depth)*
+  - Structure, Flow & Balance (20%): `0.5 / 3.0` *(Incomplete submission; missing 2 major sub-parts entirely)*
+  - Presentation & Micro-Visuals (10%): `0.8 / 1.5` *(Neat UHI schematic sketch)*
+  - Word Discipline & Administrative Temperament (10%): `0.4 / 1.5` *(Severe word-limit and completeness breach)*
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Major penalties: Effects and Policy frameworks completely skipped)*
+  - `[Word-Limit / Time-Pressure Breach]` *(Incomplete response cutting off on Page 1)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Defines heatwave simply as a sustained increase in temperatures in a region. (Acceptable, though IMD's temperature thresholds based on departure from normal or absolute thresholds would add precision).
+- **Body (Causes):** Identifies 5 logical causes: Global warming/climate change (IPCC 1.07°C rise reference), Atmospheric stability / Heat dome, Low precipitation/monsoon variability, Deforestation, and Urbanization. The micro-diagram of the Urban Heat Island (UHI) is a strong visual value addition.
+- **Body (Effects — *Omitted*):** Completely missing. Should have covered agricultural distress (wheat grain shriveling), peak power grid demand/blackouts, labor productivity loss (ILO estimates), and excess mortality among urban poor and outdoor workers.
+- **Body (Policies & Frameworks — *Omitted*):** Completely missing. Should have cited **NDMA Guidelines on Heat Wave Management**, National Action Plan on Climate Change (NAPCC), Heat Action Plans (HAPs implemented in cities like Ahmedabad/Nagpur), and early warning systems by IMD-NDMA.
+- **Conclusion:** None provided due to the abrupt cutoff.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Statutory / Policy Anchors:** *NDMA Guidelines on Heat Wave Management*, *National Action Plan on Climate Change (NAPCC)*.
+- **Institutional Mechanism:** *Heat Action Plans (HAPs)* pioneered by Ahmedabad Municipal Corporation; IMD Color-coded warnings (Yellow/Orange/Red).
+- **Data / Empirical Anchor:** IPCC AR6 projections on extreme temperature frequencies in South Asia; ILO data on lost working hours due to heat stress.
+- **Global Frameworks:** *Sendai Framework (Priority 3 - Investing in disaster resilience)* and *SDG 13 (Climate Action)* / *SDG 11 (Sustainable Cities)*.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Complete All Sub-Parts:** Never leave 2 out of 3 sub-parts blank; pacing is critical to ensure coverage of impacts and policy frameworks.
+  2. **Incorporate IMD Criteria:** Define heatwaves technically (e.g., departures of 4.5°C to 6.4°C over normal, or plains ≥ 40°C).
+  3. **Integrate Governance & Policy:** Always reserve space for institutional frameworks (NDMA guidelines, HAPs) in GS-III disaster management questions.
+- **Model Upgrade (Topper Skeleton for 15M):**
+  - *Intro (30w):* Define IMD heatwave parameters & contextualize rising frequency under IPCC AR6.
+  - *Causes (70w):* Macro-climatic (El Niño, Jet stream shifts, Heat domes) + Micro-climatic (Deforestation, UHI effect with sketch).
+  - *Effects (70w):* Socio-economic (Labor productivity/ILO), Agricultural (Terminal heat stress on Rabi crops), Energy (Peak power grid stress), Health (Hyperthermia/mortality).
+  - *Policy & Frameworks (60w):* NDMA Guidelines, City Heat Action Plans (HAPs), Early Warning Systems, Cool Roof initiatives.
+  - *Way Forward (20w):* Multi-hazard early warning systems & legally backed building codes (*SDG 11/13*).
+- **Next-Attempt Drill (5 Min):** Write a 50-word structured paragraph outlining *India's Heat Action Plan (HAP) framework and NDMA mitigation strategies* without looking at notes.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.933
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.7},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":1.5},{"criterion":"synthesis","weight":5,"rating":0.5}]}
+```

@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` अपठनीय या धुंधला नहीं है; पाठ स्पष्ट रूप से पढ़ा जा रहा है)।
+2. **Question Available (`unresolved - missing question`):** No (प्रश्न और उम्मीदवार का उत्तर दोनों पूर्ण रूप से उपलब्ध हैं)।
+3. **Complete Submission (`pending - incomplete submission`):**
+   - 3a. Complete submission flag in prompt? `Yes` ("This is the complete submission.").
+   - 3b. Clean ending? `Yes`.
+4. **Topic Match & Fabrication Guard (`off_topic`):**
+   - `Asked=[Muskingum flood routing, stability, C0, C1, C2 coefficients, routing table, attenuation, lag] | Answer=[Muskingum stability criteria, coefficients calculation, routing table, attenuation, lag] | Match=Yes`
+   - No fabricated formulas or wrong hydrological constants found.
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** सिविल अभियांत्रिकी पेपर II (खंड A, जल विज्ञान एवं जल संसाधन अभियांत्रिकी)।
+- **विषय:** Muskingum बाढ़ रूटिंग विधि (Muskingum Flood Routing Method)।
+- **अंक:** 20 अंक (20M)।
+- **OCR ऑडिट:** उम्मीदवार ने सभी गणना चरण, स्थायित्व मानदंड ($2Kx \le \Delta t \le 2K(1-x)$), गुणांक ($C_0, C_1, C_2$), योग जांच ($C_0 + C_1 + C_2 = 1.0$), चरणबद्ध रूटिंग सारणी और शीर्ष क्षीणन (Attenuation) एवं समय पश्चता (Lag) को पूर्ण शुद्धता के साथ प्रस्तुत किया है। SI मात्रक (`m^3/s`, `h`) पूर्णतः सही हैं और अंतिम उत्तर बॉक्स में दिया गया है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Cap Check (अनिवार्य):** `Sketch=Yes (Hydrology Routing Table) | WrongFinal=No | MissingCode=No -> Cap=[20.0]` (कोई कैप ट्रिगर नहीं हुई; यह Tier 5 टॉपर स्तर का उत्तर है)।
+- **Final Score:** **`19.5 / 20`** (Band: Tier 5 टॉपर / पूर्ण कठोरता)।
+- **Tags (`03`):** कोई त्रुटि टैग नहीं (सर्वोत्तम श्रेणी)।
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **स्थायित्व मानदंड (Stability Criterion):** 
+   - $2Kx = 2 \times 12 \times 0.20 = 4.8\text{ h}$
+   - $2K(1-x) = 2 \times 12 \times 0.80 = 19.2\text{ h}$
+   - $\Delta t = 6.0\text{ h}$ इस अंतराल ($4.8 \le 6.0 \le 19.2$) के भीतर स्थित है, अतः स्थायित्व पूरी तरह संतुष्ट है और सभी गुणांक धनात्मक ($C_i > 0$) हैं। (पूर्ण अंक)
+2. **गुणांक गणना (Routing Coefficients):**
+   - $D = K - Kx + 0.5\Delta t = 12 - 2.4 + 3.0 = 12.6\text{ h}$
+   - $C_0 = 0.04762$, $C_1 = 0.42857$, $C_2 = 0.52381$
+   - $C_0 + C_1 + C_2 = 0.04762 + 0.42857 + 0.52381 = 1.00000$ (सत्यापित)।
+3. **रूटिंग सारणी एवं परिणाम:**
+   - $t = 6\text{ h} \implies O_1 = 21.90\text{ m}^3/\text{s}$
+   - $t = 12\text{ h} \implies O_2 = 42.90\text{ m}^3/\text{s}$
+   - $t = 18\text{ h} \implies O_3 = 78.19\text{ m}^3/\text{s}$
+   - $t = 24\text{ h} \implies O_4 = 81.91\text{ m}^3/\text{s}$ (शीर्ष निर्गम $O_{\max}$)
+   - $t = 30\text{ h} \implies O_5 = 65.28\text{ m}^3/\text{s}$
+   - **शीर्ष क्षीणन:** $I_{\max} - O_{\max} = 120.0 - 81.91 = 38.09\text{ m}^3/\text{s}$
+   - **समय पश्चता:** $24\text{ h} - 12\text{ h} = 12\text{ h}$।
+
+---
+
+### 4. सटीक व्युत्पत्ति / कोड जांच
+उम्मीदवार का दृष्टिकोण एकदम सटीक है। Hydrology में Muskingum रूटिंग के लिए $C_0 + C_1 + C_2 = 1.0$ की जांच और स्थायित्व सीमा की पुष्टि टॉपर स्तर के उत्तर की पहचान है।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. उत्तर अत्यधिक सुव्यवस्थित है; इसे और बेहतर बनाने के लिए अंतर्वाह और निर्गम हाइड्रोग्राफ का एक छोटा तुलनात्मक रेखाचित्र ($I$ बनाम $O$) बनाया जा सकता था।
+  2. समय पश्चता को परिभाषित करते समय पीक टू पीक अंतराल का स्पष्ट उल्लेख किया गया है, जो उत्तम है।
+  3. दशमलव के 5 अंकों तक गुणांकों की सटीकता ने राउंड-ऑफ त्रुटियों को पूरी तरह समाप्त कर दिया है।
+- **पूर्णांक खाका:** स्थायित्व जांच (`4 अंक`) + गुणांक व्युत्पत्ति व योग जांच (`5 अंक`) + चरणबद्ध रूटिंग सारणी (`8 अंक`) + शीर्ष क्षीणन एवं समय पश्चता (`3 अंक`) = `20 / 20` (मूल्यांकन: `19.5/20`)।
+- **5-मिनट अभ्यास:** परीक्षा में समय बचाने के लिए $C_0, C_1, C_2$ के मानों को भिन्न (Fraction) रूप में लिखकर दशमलव गणना करने का अभ्यास करें ताकि मध्यवर्ती चरणों में कोई rounding error न आए।
+
+---
+JSON Math Check: Final_Score=19.5, Max=20 -> target_r=(19.5/20)*4 = 3.90
+```json
+{"status":"rated","paper":"CIVIL-HI","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.9},{"criterion":"accuracy","weight":20,"rating":3.9},{"criterion":"analysis","weight":25,"rating":3.9},{"criterion":"evidence","weight":15,"rating":3.9},{"criterion":"clarity","weight":10,"rating":3.9},{"criterion":"synthesis","weight":5,"rating":3.9}]}
+```

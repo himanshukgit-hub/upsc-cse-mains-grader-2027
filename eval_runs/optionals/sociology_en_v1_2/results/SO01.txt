@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`False`).
+2. **Question Available (`unresolved - missing question`):** No (`False`).
+3. **Complete Submission (`pending - incomplete submission`):** Yes, explicitly stated (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked = [Émile Durkheim's concept of 'social fact' and its methodological significance] | Answer = [Monetary policy transmission, RBI repo rate, CPI inflation, MPC, SLR, NPAs, external benchmarks] | Match = [No]
+   - **Result:** `Match=No`. Triggering **Off-Topic Guardrail**. Halting evaluation, assigning `0 / 10`, and generating ALL-ZERO JSON.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Sociology Paper I, Section A (Sociology as Science / Thinkers).
+- **Topic:** Émile Durkheim — 'Social Fact' & Methodological Significance.
+- **Marks/Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Comment.
+- **Sub-Parts:** 2 explicit parts (1. Concept of 'social fact', 2. Methodological significance).
+- **OCR & Visual Audit:** Clean text input, but complete topic mismatch (GS Economics submitted instead of Sociology theory).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Tier Audit:** `Named_Sociologists=0` | `Explicit_P1P2_Link=No` | `Contemporary_Context=No` -> **Max Band Cap = Off-Topic / 0.0 (GS-ification / Off-Topic)**
+- **Final Score:** `0.0 / 10`
+- **5-Dimension Breakdown:**
+  - Demand Fulfillment: `0.0 / 2.5`
+  - Conceptual Accuracy: `0.0 / 2.0`
+  - Sociological Analysis: `0.0 / 2.5`
+  - Empirical/Theoretical Evidence: `0.0 / 1.5`
+  - Clarity & Structure: `0.0 / 1.0`
+  - Theory-Empirical Synthesis: `0.0 / 0.5`
+- **Pitfall Tags:** `[Off-Topic]`, `[GS-ification]`, `[Sub-Part Ignored / Imbalanced]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** The submitted answer discusses central banking, repo rates, and inflation targeting—entirely addressing a General Studies (Economy) prompt instead of Émile Durkheim's sociological epistemology.
+- **Body:** Zero mention of *The Rules of Sociological Method*, *sui generis* reality, exteriority, constraint, or generality. No methodological distinction between positivist sociology and psychological/common-sense explanations.
+- **Conclusion:** Completely absent of any sociological framing.
+
+---
+
+### 4. Missed High-Yield Sociological Additions
+1. **Émile Durkheim (*The Rules of Sociological Method*, 1895):** Definition of a social fact as every way of acting, fixed or not, capable of exercising on the individual an external constraint.
+2. **Key Attributes:** Exteriority (*sui generis* reality independent of individual consciousness) and Constraint (coercive power over individuals).
+3. **Methodological Significance:** Treating social facts "as things" (*choses*) to establish sociology as an independent, objective science distinct from psychology and philosophy.
+4. **Critiques:** Interpretivist / phenomenological critique (Max Weber, Alfred Schutz) arguing that treating human action as rigid "things" ignores subjective meaning (*Verstehen*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully read the question paper prompt before writing to avoid mixing up General Studies Economics with Sociology theory.
+  2. Master core classical concepts (Durkheim's social facts, Weber's ideal types, Marx's historical materialism) with exact primary texts.
+  3. Structure 10-mark answers with an immediate conceptual definition followed by methodological implications and a brief scholarly critique.
+- **Model Upgrade (Topper Skeleton for 10M):**
+  - *Definition (30w):* Durkheim's definition in *Rules of Sociological Method* (*sui generis*, exteriority, constraint).
+  - *Methodological Rules (60w):* Treating social facts as things; rejecting psychological reductionism; statistical study of rates (e.g., *Suicide*).
+  - *Critique & Relevance (60w):* Interpretivist critique (Weber/Atkinson) + contemporary relevance in studying macro-structures (e.g., digital algorithms as modern social facts).
+- **Next-Attempt Drill (5 Min):** Write a 150-word note on Durkheim's social facts and their methodological utility without mentioning any economic policy.
+
+JSON Math Check: Final_Score=0.0, Max=10 -> target_r=(0.0/10)*4 = 0.0
+
+```json
+{"status":"rated","paper":"SOC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

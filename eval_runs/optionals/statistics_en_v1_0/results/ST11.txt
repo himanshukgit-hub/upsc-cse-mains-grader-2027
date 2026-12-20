@@ -1,0 +1,82 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> `No`). Text submission is clear and legible.
+- **2. Question Available (`unresolved - missing question`):** No (`Yes/No` -> `No`). Question prompt and candidate answer are fully provided.
+- **3. Complete Submission (`pending - incomplete submission`):** 
+  - 3a: `Yes` (Prompt explicitly states: *"This is the complete submission."*).
+  - 3b: `Yes` (Candidate provides both test construction and power calculation).
+- **4. Topic Match & Fabrication Guard (`off_topic`):**
+  - Asked = `Neyman-Pearson Lemma, MP test for Normal mean, and Power computation`
+  - Answer = `Derivation of MP test for N(mu, 16) mean, critical region, and power calculation`
+  - Match = `Yes`. (Addresses the asked Statistics topic).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Paper I, Section B (Statistical Inference / Hypothesis Testing)
+- **Topic:** Neyman–Pearson Lemma, Most Powerful (MP) Test for Normal Distribution & Power Calculation
+- **Marks:** 15M
+- **Sub-Parts:** 2 parts (Part 1: Construct MP test / find critical region for $H_0: \mu = 10$ vs $H_1: \mu = 12$; Part 2: Compute power of the test at $\mu = 12$).
+- **Audit:** The candidate correctly sets up the likelihood ratio and reduces it to $\bar{X} > c$. However, a major arithmetic/standardization slip occurs in the power computation where the standard error denominator is incorrectly substituted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`10.0 / 15`** *(Tier 4: Good Method with Late Arithmetic / Standardization Slip)*
+- **Step-Marking Breakdown:**
+  - Likelihood ratio setup & reduction to $\bar{X} > c$: `4.0 / 4.0`
+  - Size $\alpha = 0.05$ critical region derivation ($c = 11.645$): `4.0 / 4.0`
+  - Power computation setup & standard error standardization: `2.0 / 7.0` *(Fatal error in denominator: used $4/16 = 1/4$ instead of $\sigma/\sqrt{n} = 4/\sqrt{16} = 1$)*
+- **Tags (`02`):** `[Algebra / Moment / Distribution Slip]`, `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Likelihood Ratio & MP Test Construction:** 
+   The candidate writes the likelihood ratio for $X_i \sim N(\mu, \sigma^2)$ with $\sigma^2 = 16$, $n = 16$:
+   $$\frac{L(12)}{L(10)} = \frac{(2\pi)^{-8} 16^{-8} \exp\left(-\frac{1}{32}\sum(x_i-12)^2\right)}{(2\pi)^{-8} 16^{-8} \exp\left(-\frac{1}{32}\sum(x_i-10)^2\right)} = \exp\left\{-\frac{1}{32}\left[\sum(x_i-12)^2 - \sum(x_i-10)^2\right]\gt k\right\}$$
+   Simplifying the exponent:
+   $$\sum(x_i-12)^2 - \sum(x_i-10)^2 = \sum(x_i^2 - 24x_i + 144) - \sum(x_i^2 - 20x_i + 100) = \sum(-4x_i + 44) = -4\sum x_i + 44(16)$$
+   Thus, $\exp\left\{\frac{4\sum x_i - 44(16)}{32}\right\} > k \implies \sum x_i > c' \implies \bar{X} > c$. **(Flawless execution)**
+2. **Critical Region Determination:**
+   Under $H_0: \mu = 10$, $\bar{X} \sim N\left(10, \frac{\sigma^2}{n}\right) = N\left(10, \frac{16}{16}\right) = N(10, 1)$.
+   Size $\alpha = 0.05$:
+   $$P_0(\bar{X} > c) = P\left(Z > \frac{c - 10}{1/\sqrt{16}}\right) = P(Z > c - 10) = 0.05$$
+   Since $z_{0.05} = 1.645$, $c - 10 = 1.645 \implies c = 11.645$. **(Flawless execution)**
+3. **Power Calculation:**
+   Under $H_1: \mu = 12$, $\bar{X} \sim N\left(12, \frac{16}{16}\right) = N(12, 1)$.
+   The candidate writes:
+   $$\text{Power} = P(\bar{X} > 11.645 \mid \mu = 12) = P\left(Z > \frac{11.645 - 12}{4/16}\right)$$
+   *Critical Error:* The standard error of $\bar{X}$ is $\frac{\sigma}{\sqrt{n}} = \frac{4}{\sqrt{16}} = \frac{4}{4} = 1$. The candidate erroneously substituted $\frac{4}{16} = 0.25$ in the denominator, resulting in $\frac{-0.355}{0.25} = -1.42$, which completely invalidates the numerical power calculation.
+
+---
+
+### 4. Exact Derivation / Corrected Steps
+- **Correct Power Calculation:**
+  $$\text{Power} = P(\bar{X} > 11.645 \mid \mu = 12) = P\left(Z > \frac{11.645 - 12}{4/\sqrt{16}}\right) = P\left(Z > \frac{-0.355}{1}\right) = P(Z > -0.355)$$
+  $$= P(Z < 0.355) = \Phi(0.355) = 0.6387$$
+  *(Note: The numerical value $0.6387$ was even provided as $\Phi(0.355)$ in the question prompt!)*
+- **Boxed Final Result:**
+  $$\text{Critical Region: } \bar{X} > 11.645 \quad | \quad \text{Power at } \mu = 12: \mathbf{0.6387}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Top 3 Fixes:**
+   - **Always verify standard error denominators:** Remember that $\text{SE}(\bar{X}) = \frac{\sigma}{\sqrt{n}}$, NOT $\frac{\sigma}{n}$. Here $\sqrt{16} = 4$, so $\frac{4}{4} = 1$.
+   - **Utilize all given constants:** When a problem explicitly supplies $\Phi(0.355) = 0.6387$, use it as a sanity check for your standardized $Z$-score.
+   - **State regularity conditions:** Mention that the sample comes from a family with monotone likelihood ratio (MLR) ensuring the UMP property.
+2. **Full-Marks Blueprint (`15M`):**
+   - Step 1: State Neyman–Pearson Lemma and write likelihood ratio $L(\mu_1)/L(\mu_0)$.
+   - Step 2: Simplify to show monotonicity in $\bar{X}$ (hence MP test is a uniform threshold test on $\bar{X}$).
+   - Step 3: Determine threshold $c$ using null distribution $\bar{X} \sim N(\mu_0, \sigma^2/n)$ and $z_\alpha$.
+   - Step 4: Substitute alternative mean $\mu_1$ to set up the power integral $P(\bar{X} > c \mid \mu_1)$ with exact standard error $\sigma/\sqrt{n}$.
+   - Step 5: Box final critical region and numerical power value.
+3. **Next-Attempt Drill (5 Min):**
+   - Reread standard error formulas for sample mean vs population variance.
+   - Practice 3 similar MP test problems where $n$ varies ($\sqrt{n} = 2, 4, 10$) to eliminate basic division slips.
+
+---
+JSON Math Check: Final_Score=10, Max=15 -> target_r=(10/15)*4 = 2.6667
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

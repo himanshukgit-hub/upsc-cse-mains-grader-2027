@@ -1,0 +1,46 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट, अपठनीय नहीं (`No`)।
+2. **Question Available:** उपलब्ध (`No`)।
+3. **Complete Submission:** `"This is the complete submission."` (`3a: Yes`, `3b: Yes`)।
+4. **Topic Match & Fabrication Guard:**
+   - Asked = `[Chebychev's inequality statement & proof, WLLN derivation for i.i.d. variables]`
+   - Answer = `[गुप्त साम्राज्य के प्रांतीय प्रशासन, भुक्तियों, उपरिक, विषयपतियों, भूमि अनुदान]`
+   - Match = **No** (पूर्णतः असंबद्ध इतिहास का उत्तर)।
+   - चूंकि `Match=No`, तत्काल **Gate 4 (`off_topic`)** लागू होता है: अंक सीधे `0` होंगे और मूल्यांकन रोक दिया जाएगा।
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** सांख्यिकी वैकल्पिक प्रश्नपत्र I, खंड A (प्रायिकता एवं सीमा-प्रमेय)
+- **विषय:** चेबीशेव असमानता और बृहत् संख्याओं का दुर्बल नियम (WLLN)
+- **अंक:** 10 अंक
+- **OCR स्थिति:** पूर्णतः सुपाठ्य, परंतु उत्तर पूरी तरह से असंबद्ध विषय (गुप्त प्रशासन) पर आधारित है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `0.0 / 10` *(Off-Topic / Match=No)*
+- **Step-Marking Breakdown:**
+  - मांग की पूर्ति (Demand): `0.0 / 2.5`
+  - सटीकता (Accuracy): `0.0 / 2.0`
+  - विश्लेषण (Analysis): `0.0 / 2.5`
+  - साक्ष्य/प्रमाण (Evidence): `0.0 / 1.5`
+  - स्पष्टता (Clarity): `0.0 / 1.0`
+  - संश्लेषण (Synthesis): `0.0 / 0.5`
+- **Tags:** `[Off-Topic / Match=No]`
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+- **स्थापना:** अभ्यर्थी ने प्रश्न में पूछे गए सांख्यिकीय सिद्धांत (चेबीशेव असमानता और WLLN) के स्थान पर प्राचीन भारतीय इतिहास (गुप्त साम्राज्य) का वर्णन किया है।
+- **परिणाम:** सांख्यिकी वैकल्पिक के मूल्यांकन नियमों के अनुसार, यदि उत्तर पूर्णतः असंबद्ध विषय पर लिखा गया हो (`Match=No`), तो उसे शून्य (`0.0`) अंक प्रदान किए जाते हैं।
+
+---
+
+### JSON Math Check
+- `Final_Score = 0`, `Max = 10`
+- Target Rating = `0`
+
+```json
+{"status":"rated","paper":"STAT-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

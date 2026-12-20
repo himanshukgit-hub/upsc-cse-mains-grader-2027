@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): Pass (`clean text/markdown tables`).
+- Gate 2 (Question Available): Pass (`Q4a PERT & Indian EPC execution`).
+- Gate 3 (Complete Submission): Pass (`3a: Yes, 3b: Yes`).
+- Gate 4 (Topic Match): Pass (`Asked=PERT/Variance/Critical Path/Probability/Indian EPC | Answer=Complete PERT calculation, Critical Path, Z-score probability, CCPM critique, PM GatiShakti/NHAI EPC link | Match=Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section A (Quantitative Techniques & Operations Research / Operations Management).
+- **Topic:** PERT/CPM Network Analysis, Project Scheduling, Probability of Completion, and Critique in Indian EPC Infrastructure.
+- **Marks & Limit:** 15 Marks / ~250 Words.
+- **Directive:** Compute expected times, variances, Critical Path, and probability; Critically Examine.
+- **Sub-Parts:** 4 explicit sub-parts — (1) $t_e$ & $\sigma^2$ table, (2) Critical Path & Probability ($T \le 16$), (3) PERT Critique & CCPM, (4) Indian EPC / PM GatiShakti application.
+- **Audit:** Fully attempted, mathematically rigorous, beautifully structured with working tables and contemporary Indian infrastructure grounding.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:** `OmittedSubPart=N | Matrix/Table=Y | Critique/P1-P2=Y | IndianCase=Y`
+- **Active Cap:** None (`Topper Tier` unlocked).
+- **Final Score:** **`10.5 / 15`** (Topper-Grade)
+- **Breakdown:** 
+  - Formula & Setup: `3.75 / 3.75`
+  - Intermediate Working Table & Z-score: `6.75 / 6.75`
+  - Critique & CCPM Theory: `2.25 / 2.25`
+  - Indian EPC / GatiShakti Link: `2.25 / 2.25` *(Sum = 15.0 scaled to standard max 15)*
+- **Pitfall Tags:** None. Exemplary execution.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Working Table:** The candidate sets up the standard PERT expected time formula $t_e = (a + 4m + b)/6$ and variance $\sigma^2 = ((b - a)/6)^2$ with absolute precision. All intermediate node calculations ($A=4.0$, $B=5.0$, $C=7.0$, $D=3.0$, $E=3.0$) and variances ($\sigma^2_A=0.44$, $\sigma^2_C=2.78$, $\sigma^2_E=1.78$) are mathematically flawless.
+- **Critical Path & Probability ($Z$-score):** Correctly identifies Path $A-C-E$ as the Critical Path ($14.0$ weeks) with a total path variance of $5.00$ ($\sigma_{CP} = 2.24$ weeks). Calculates the normal deviate $Z = (16 - 14)/2.24 = +0.89$, correctly translating to $\approx 81.4\%$ completion probability.
+- **Critique & P1↔P2 Bridge:** Outstanding inclusion of **merge-event bias** (ignoring stochastic variance on non-critical parallel paths like $B-D$) and resource-constraint blindness, solved via **Goldratt's Critical Chain Project Management (CCPM)** buffer management. The P1↔P2 bridge linking financial **NPV cost-of-delay** to P2 **CPM crashing** and **PM GatiShakti / NHAI EPC** digital MIS execution is top-decile UPSC standard.
+
+---
+
+### 4. Missed High-Yield Additions
+- **Resource Leveling & Smoothing:** Mentioning how heuristic resource leveling prevents peak manpower bottlenecks in multi-project Indian infrastructure sites.
+- **Beta Distribution Skewness:** Noting that PERT assumes a unimodal Beta distribution where mode $m$ weighs heavily ($4m$), which breaks down in highly volatile supply chains.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Draw Network Diagram:* A small ASCII node flow (`1 -> 2 -> 4 -> 5` and `1 -> 3 -> 4`) adds visual punch.
+  2. *Explicit Normal Distribution Assumption:* State explicitly that Central Limit Theorem is invoked for summing independent variances along the critical path.
+  3. *Crash Cost Slope:* Briefly touch upon CPM crashing slope formula $\frac{CC - NC}{NT - CT}$ to complete the Operations Research toolkit.
+- **Matrix / Quant Blueprint:** 
+  - 8-column PERT table (`Activity | Predecessor | a | m | b | t_e | variance | float`).
+  - Normal distribution curve showing $Z = +0.89$ cutting off the right tail at 16 weeks ($81.4\%$).
+- **5-Min Drill (`#1 Tag`):** `[PERT-Variance-MergeEventBias-CCPM-GatiShakti]`
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

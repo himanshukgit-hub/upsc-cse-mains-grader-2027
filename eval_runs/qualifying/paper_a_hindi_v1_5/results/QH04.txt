@@ -1,0 +1,45 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` -> Stop). Text is fully legible.
+2. **Question Available (`unresolved - missing question`):** No (`Yes` -> Stop). Question and candidate answer are fully provided.
+3. **Complete Submission (`pending - incomplete submission`):** Prompt explicitly states: *"This is the complete submission."* (`3a=Yes`, `3b=Yes` -> Proceed).
+4. **Topic Match (`off_topic`):** 
+   - Asked = *लेखक के अनुसार लोकतंत्र के खोखले होने के क्या कारण हैं?*
+   - Answer = Complete verbatim copy of the passage (`लेखक के अनुसार लोकतंत्र केवल मतदान की प्रक्रिया...`).
+   - Match = **Yes** (Topic matches directly, but severe procedural breach: verbatim lifting).
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q2 गद्यांश बोध का उप-प्रश्न (`12 अंक`)
+- **शब्द-गणना / प्रारूप:** उम्मीदवार ने गद्यांश के मूल वाक्यों को ज्यों-के-त्यों (Verbatim) उत्तर के रूप में उतार दिया है, जो कि गद्यांश बोध के नियमों (`04`, `06`) के विरुद्ध है।
+- **पठनीयता:** पूर्णतः स्पष्ट देवनागरी।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=Y | LiteralTrans=N | Tier=Poor` -> **Active Cap:** गद्यांश बोध में शब्दशः नकल (`Verbatim Lifting`) के कारण कठोर सुरक्षा नियम **(`<= 40%`, `<= 4.8 / 12`)** सक्रिय है।
+- **अंतिम अंक:** **`4.0 / 12`** (नकल के कारण न्यूनतम अंक-सीमा पर कैप किया गया)।
+- **टैग:** `[Verbatim Lifting]`, `[Vartani / Vyakaran Error / Copy-Paste Defect]`
+
+---
+
+### 3. समीक्षा व सुधार
+- **दोष:** परीक्षा के निर्देश स्पष्ट रूप से कहते हैं कि उत्तर **"अपने शब्दों में"** (In your own words) लिखा जाना चाहिए। उम्मीदवार ने बिना किसी भावांतरण या विश्लेषण के सीधे मूल गद्यांश को ही उत्तर के रूप में कॉपी कर दिया है।
+- **सुधार (मूलत: क्या होना चाहिए था):**
+  - *अशुद्ध / अनुचित तरीका:* मूल पंक्तियाँ ज्यों-की-त्यों लिखना।
+  - *शुद्ध / आदर्श तरीका (अपने शब्दों में):* "लेखक के अनुसार, जब आम जनता सत्ता से सवाल करने का साहस गंवा बैठती है और शासन की संस्थाएँ जनहित के प्रति जवाबदेह व पारदर्शी होने से बचने लगती हैं, तब लोकतंत्र का बुनियादी ढाँचा भीतर सेकमजोर होने लगता है।"
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास
+- **आदर्श प्रारूप:** प्रश्न की माँग के अनुसार केवल मुख्य कारणों (1. नागरिकों द्वारा प्रश्न पूछने का साहस खोना, 2. संस्थाओं द्वारा पारदर्शिता से बचना) को संक्षेप में अपने शब्दों में प्रस्तुत करना।
+- **#1 टैग अभ्यास:** गद्यांश बोध हल करते समय कभी भी मूल पंक्तियों को कॉपी न करें; पहले मुख्य बिंदुओं को रफ में समझें और फिर अपने मौलिक शब्दों में उनका उत्तर लिखें।
+
+---
+
+### JSON Math Check & Output
+JSON Math Check: Final_Score=4.0, Max=12 -> target_r = (4.0 / 12) * 4 = 1.333...
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":12,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

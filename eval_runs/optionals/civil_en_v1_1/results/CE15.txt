@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Text input is clean, readable, and well-structured).
+- **Gate 2 (Question Available):** `Pass` (Question and complete candidate solution provided).
+- **Gate 3 (Complete Submission):** `Pass` (`3a: Yes`, `3b: Yes`).
+- **Gate 4 (Topic Match & Fabrication Guard):** `Asked=[Open Channel Flow, Hydraulic Jump, Conjugate Depth, Head Loss, Jump Classification] | Answer=[Hydraulic Jump computations using Belanger momentum equation, Fr_1, y_2, delta_E] | Match=[Yes]`. 
+  - *Fabrication Guard:* No fabricated formulas used; standard equations ($q = Q/b$, $Fr = V/\sqrt{gy}$, Belanger equation, $\Delta E$) are correctly applied.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section A (Fluid Mechanics, Open Channel Flow & Hydraulics).
+- **Topic:** Open Channel Flow — Hydraulic Jump in a Rectangular Channel.
+- **Marks:** 15M.
+- **Sub-Parts:** 3 parts explicitly asked: (1) Post-jump conjugate depth $y_2$, (2) Head loss $\Delta E$, (3) Jump classification.
+- **Diagram & Unit Audit:** Candidate computes $y_2$ and $\Delta E$ accurately with consistent SI units (`m`, `m/s`, `m^3/s`). **Minor omission:** Candidate skips the *jump classification* (Part 3) and omits the specific-energy ($E\text{–}y$) or momentum profile sketch.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`11.0 / 15`** *(Tier 4: Good Engineering, penalized for omitted jump classification sub-part and missing diagram)*
+- **Breakdown:** 
+  - Pre-jump & Froude number setup: `4.0 / 4.0`
+  - Conjugate depth $y_2$: `4.0 / 4.0`
+  - Head loss $\Delta E$: `3.0 / 3.0`
+  - Jump classification & diagram: `0.0 / 4.0`
+- **Tags (`03`):** `[Omitted Sub-Part]`, `[Missing Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Flow Parameters:** 
+  - Unit discharge $q = \frac{9.0}{3.0} = 3.0\text{ m}^2/\text{s}$ (Correct).
+  - Pre-jump velocity $V_1 = \frac{3.0}{0.40} = 7.50\text{ m}^2/\text{s}$ (Correct).
+  - Froude number $Fr_1 = \frac{7.50}{\sqrt{9.81 \times 0.40}} = 3.786$ (Correctly verified as $>1$, supercritical flow).
+- **Conjugate Depth ($y_2$):**
+  - Belanger equation: $y_2 = \frac{0.40}{2}\left(\sqrt{1 + 8(3.786)^2} - 1\right) = 1.951\text{ m}$ (Exact mathematical calculation).
+- **Head Loss ($\Delta E$):**
+  - $\Delta E = \frac{(1.951 - 0.40)^3}{4 \times 0.40 \times 1.951} = \frac{3.7324}{3.1216} = 1.195\text{ m}$ (Accurate).
+- **Omissions (Part 3):** 
+  - The candidate omitted the **jump classification** based on $Fr_1 = 3.786$ ($2.5 < Fr_1 < 4.5 \implies$ **Oscillating Jump**) and did not sketch the specific energy profile or hydraulic jump.
+
+---
+
+### 4. Exact Correct Derivation & Missing Sub-Part Completion
+1. **Jump Classification (Mandatory Completion):**
+   - Since $Fr_1 = 3.786$ lies in the range $2.5 < Fr_1 < 4.5$, the hydraulic jump is classified as an **Oscillating Jump** (characterized by an incoming jet oscillating from bottom to surface, causing rough surface waves and erosion potential).
+2. **Power Dissipated (Topper Value-Add):**
+   - $P = \rho g Q \Delta E = 1000 \times 9.81 \times 9.0 \times 1.195 = 105.5\text{ kW}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Always answer all sub-parts:* Explicitly state the jump classification based on $Fr_1$ ranges.
+  2. *Include diagrams:* Draw a neat $E\text{–}y$ or physical flow sketch showing $y_1, y_2$, and energy loss $\Delta E$.
+  3. *Extend computations:* Calculate power loss and jump efficiency ($\eta = E_2 / E_1$) to secure full marks.
+- **Full-Marks Blueprint:**
+  - Compute $q, V_1, Fr_1$ and verify supercritical regime $\to$ Apply Belanger equation for $y_2 \to$ Compute $\Delta E \to$ Classify jump ($Fr_1 = 3.786 \implies$ Oscillating) $\to$ Sketch $E\text{–}y$ profile with energy drop.
+- **5-Min Drill (for `[Omitted Sub-Part]`):** Memorize standard Froude number jump classifications: $1.0\text{–}1.7$ (Undular), $1.7\text{–}2.5$ (Weak), $2.5\text{–}4.5$ (Oscillating), $4.5\text{–}9.0$ (Steady), $>9.0$ (Strong).
+
+---
+JSON Math Check: Final_Score=11, Max=15 -> target_r=(11/15)*4 = 2.93
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.93},{"criterion":"accuracy","weight":20,"rating":2.93},{"criterion":"analysis","weight":25,"rating":2.93},{"criterion":"evidence","weight":15,"rating":2.93},{"criterion":"clarity","weight":10,"rating":2.93},{"criterion":"synthesis","weight":5,"rating":2.93}]}
+```

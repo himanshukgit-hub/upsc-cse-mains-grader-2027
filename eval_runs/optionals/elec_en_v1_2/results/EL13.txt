@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission. (`Pass`)
+- **2. Question Available (`unresolved - missing question`):** Valid Question 1e (10M) present. (`Pass`)
+- **3. Complete Submission (`pending - incomplete submission`):** Prompt explicitly states: *"This is the complete submission."* (`Pass`)
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked: `Series RC transient analysis, initial voltage v_C(0-)=2V, 12V DC source, derive v_C(t), i(t), and v_C(2s)`
+  - Answer: `KVL setup, RC time constant, complete response for v_C(t) and i(t), evaluation at t=2s`
+  - **Match = Yes** (Valid Electrical Engineering circuit transient analysis).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper I, Section A (Circuit Theory / Transients)
+- **Topic:** First-order transient analysis of an RLC circuit with non-zero initial conditions.
+- **Marks:** 10M
+- **Directive:** Derive $v_C(t)$ and $i(t)$ for $t \ge 0$, and evaluate $v_C(2\text{ s})$.
+- **Sub-Parts & Checks:** KVL setup (`Pass`), time constant calculation (`Pass`), initial condition continuity $v_C(0^+) = v_C(0^-) = 2\text{ V}$ (`Pass`), capacitor current relation $i(t) = C dv_C/dt$ (`Pass`), evaluation at $t=2\text{ s}$ (`Pass`), unit and boxed result audit (`Pass`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` *(Band: Topper / Full Rigor)*
+- **Breakdown:** 
+  - Setup & KVL Formulation: `2.5 / 2.5`
+  - Complete Response Derivation ($v_C(t)$ and $i(t)$): `4.0 / 4.0`
+  - Numerical Evaluation at $t=2\text{ s}$ & Units: `3.0 / 3.5` (Minor rounding notation clarity, otherwise flawless execution).
+- **Tags (`02`):** None (Clean Topper script).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Setup & Schematic:** 
+   - Circuit: $R = 4\,\Omega$, $C = 0.5\text{ F}$ in series with a DC voltage source $V_S = 12\text{ V}$ switched at $t = 0$.
+   - Initial Condition: Capacitor voltage continuity gives $v_C(0^+) = v_C(0^-) = 2\text{ V}$.
+2. **Equations & Derivation:**
+   - KVL for $t \ge 0$: 
+     $$R i(t) + v_C(t) = V_S$$
+   - Substituting $i(t) = C \frac{dv_C}{dt}$:
+     $$R C \frac{dv_C}{dt} + v_C(t) = V_S$$
+   - Time constant $\tau = R C = 4 \times 0.5 = 2\text{ s}$.
+   - Differential equation: 
+     $$2 \frac{dv_C}{dt} + v_C = 12$$
+   - General solution form for first-order linear circuits:
+     $$v_C(t) = v_C(\infty) + [v_C(0^+) - v_C(\infty)] e^{-t/\tau}$$
+     Here, steady-state $v_C(\infty) = 12\text{ V}$ and $v_C(0^+) = 2\text{ V}$.
+     $$v_C(t) = 12 + (2 - 12) e^{-t/2} = 12 - 10 e^{-0.5t}\text{ V}$$
+3. **Current Derivation:**
+   - $$i(t) = C \frac{dv_C}{dt} = 0.5 \cdot \frac{d}{dt}\left(12 - 10 e^{-0.5t}\right) = 0.5 \left( -10 \cdot (-0.5) e^{-0.5t} \right) = 2.5 e^{-0.5t}\text{ A}$$
+4. **Numerical Evaluation:**
+   - At $t = 2\text{ s}$:
+     $$v_C(2) = 12 - 10 e^{-0.5(2)} = 12 - 10 e^{-1} = 12 - 10(0.367879) = 12 - 3.6788 = 8.3212\text{ V}$$
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's derivation is exceptionally thorough, mathematically sound, and follows rigorous step-by-step circuit principles. No adjustments are required.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Always explicitly state the continuity condition $v_C(0^+) = v_C(0^-) = 2\text{ V}$ before writing the transient formula.
+  2. Maintain at least 4 decimal places during intermediate exponential evaluations (e.g., $e^{-1} = 0.3679$).
+  3. Box all final answers clearly with appropriate SI units ($\text{V}, \text{A}, \text{s}$).
+- **Full-Marks Blueprint:** KVL setup $\to$ Differential equation in standard form $\to$ Time constant calculation $\to$ Particular + homogeneous solution (or standard superposition formula) $\to$ $i(t)$ via $C \frac{dv_C}{dt}$ $\to$ Substitution at specified time $t$.
+- **5-Min Drill:** Practice transient response problems with non-zero initial conditions where the source is a ramp or sinusoidal function rather than pure DC step.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

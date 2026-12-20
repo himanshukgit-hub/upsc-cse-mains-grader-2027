@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness / Illegible):** No (text transcript provided is fully legible).
+- **Gate 2 (Question Available):** No (question text is fully specified).
+- **Gate 3 (Complete Submission):** Yes (`This is the complete submission.` verified; candidate work finishes cleanly).
+- **Gate 4 (Topic Match):** Yes (Asked = Analytic Geometry 3D Skew Lines | Answer = Skew Lines Shortest Distance and Line Equation | Match = Yes).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Mathematics Paper I, Section A (Analytic Geometry 3D).
+- **Topic:** Shortest Distance and Equation of Line of Shortest Distance between Two Skew Lines.
+- **Marks:** 15M.
+- **Directive:** Find shortest distance AND equation of the line of shortest distance.
+- **Sub-Parts:** Part 1 (Shortest Distance magnitude), Part 2 (Equation of common perpendicular line).
+- **Visual & Formatting Audit:** Clear step-by-step vector/matrix expansion, explicit vectors $\mathbf{a}_1, \mathbf{a}_2, \mathbf{b}_1, \mathbf{b}_2$, clear cross-product calculation, and boxed final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **12.5 / 15** (Good Rigor, Minor Verification Omission)
+- **Step-Marking Breakdown:**
+  - Identification of point vectors and direction vectors (`2.5 / 2.5`)
+  - Cross product $\mathbf{b}_1 \times \mathbf{b}_2$ and magnitude computation (`3.0 / 3.0`)
+  - Shortest distance magnitude formula and evaluation (`3.0 / 3.0`)
+  - Equation of the line of shortest distance setup and reduction (`4.0 / 6.5` — **Minor gap:** Candidate directly asserted the line passes through $\mathbf{a}_1$ with direction $\mathbf{b}_1 \times \mathbf{b}_2$, which happens to be valid because the intersection point on Line 1 coincides with $\mathbf{a}_1$ or was assumed without demonstrating the parametric intersection points explicitly via planes or general points $P_1, P_2$).
+- **Tags (`03`):** `[Missing Hypothesis / Domain Check]` (omitted explicit intersection points $P_1$ and $P_2$ on the two lines where the common perpendicular meets them).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Point and Direction Vectors:**
+   - Line 1: $\mathbf{a}_1 = (3, 5, 7)$, $\mathbf{b}_1 = (1, -2, 1)$. Correct.
+   - Line 2: $\mathbf{a}_2 = (-1, -1, -1)$, $\mathbf{b}_2 = (7, -6, 1)$. Correct.
+2. **Vector Difference & Cross Product:**
+   - $\mathbf{a}_2 - \mathbf{a}_1 = (-1-3, -1-5, -1-7) = (-4, -6, -8)$. Correct.
+   - $\mathbf{b}_1 \times \mathbf{b}_2 = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ 1 & -2 & 1 \\ 7 & -6 & 1 \end{vmatrix} = (-2 - (-6))\mathbf{i} - (1 - 7)\mathbf{j} + (-6 - (-14))\mathbf{k} = 4\mathbf{i} + 6\mathbf{j} + 8\mathbf{k}$. Correct.
+   - Magnitude: $|\mathbf{b}_1 \times \mathbf{b}_2| = \sqrt{16 + 36 + 64} = \sqrt{116} = 2\sqrt{29}$. Correct.
+3. **Shortest Distance:**
+   - Scalar triple product: $(\mathbf{a}_2 - \mathbf{a}_1) \cdot (\mathbf{b}_1 \times \mathbf{b}_2) = (-4)(4) + (-6)(6) + (-8)(8) = -16 - 36 - 64 = -116$.
+   - Magnitude $d = \frac{|-116|}{2\sqrt{29}} = \frac{116}{2\sqrt{29}} = \frac{58}{\sqrt{29}} = 2\sqrt{29}$. Correct.
+4. **Line of Shortest Distance:**
+   - The candidate used the direction ratios $(2, 3, 4)$ and passed the line through $\mathbf{a}_1(3,5,7)$. While this gives the correct line equation $\frac{x-3}{2} = \frac{y-5}{3} = \frac{z-7}{4}$, a complete rigorous proof should ideally demonstrate that the point $(3,5,7)$ lies on Line 1 and that the perpendicular dropped meets Line 2 at a specific point, or derive it via the intersection of planes containing Line 1 and parallel to $\mathbf{b}_1 \times \mathbf{b}_2$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve full Topper credit (`15/15`), the candidate should include the parametric intersection points:
+- Let general point on Line 1 be $P_1(t+3, -2t+5, t+7)$ and on Line 2 be $P_2(7s-1, -6s-1, s-1)$.
+- Direction ratios of $P_1 P_2$: $(7s - t - 4, -6s + 2t - 6, s - t - 8)$.
+- Imposing perpendicularity to $\mathbf{b}_1 = (1,-2,1)$ and $\mathbf{b}_2 = (7,-6,1)$ yields $s = 0, t = 0$, meaning the shortest distance segment connects $\mathbf{a}_1(3,5,7)$ directly to $\mathbf{a}_2(-1,-1,-1)$!
+- Thus, the line of shortest distance passes through $(3,5,7)$ with direction ratios $(4,6,8) \sim (2,3,4)$, yielding $\frac{x-3}{2} = \frac{y-5}{3} = \frac{z-7}{4}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state the general parametric points $P_1(t)$ and $P_2(s)$ on the two lines.
+  2. Show the dot product conditions with $\mathbf{b}_1$ and $\mathbf{b}_2$ to prove that the shortest distance endpoints are indeed $\mathbf{a}_1$ and $\mathbf{a}_2$ (or find the exact foot of perpendiculars).
+  3. Simplify radical terms completely ($2\sqrt{29}$).
+- **Full-Marks Blueprint:** Define vectors $\rightarrow$ compute $\mathbf{a}_2 - \mathbf{a}_1$ $\rightarrow$ compute $\mathbf{b}_1 \times \mathbf{b}_2$ $\rightarrow$ evaluate scalar triple product and magnitude $\rightarrow$ derive line equation via parametric points or intersection planes $\rightarrow$ box final results.
+- **Next-Attempt Drill (5 Min):** Re-solve a skew lines problem where the shortest distance does *not* connect the given base points directly, requiring full parametric solution of $s$ and $t$.
+
+---
+
+### JSON Math Check: Final_Score=12.5, Max=15 -> target_r=(12.5/15)*4 = 3.33
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.33},{"criterion":"accuracy","weight":20,"rating":3.33},{"criterion":"analysis","weight":25,"rating":3.33},{"criterion":"evidence","weight":15,"rating":3.33},{"criterion":"clarity","weight":10,"rating":3.33},{"criterion":"synthesis","weight":5,"rating":3.33}]}
+```

@@ -1,0 +1,51 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) -> Pass.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) -> Pass.
+3. **Complete Submission (`pending - incomplete submission`):** 3a = Yes, 3b = Yes -> Pass.
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - `Asked = [Lac operon positive and negative regulation in E. coli]`
+   - `Answer = [Solow-Swan economic growth model, capital accumulation, Golden Rule saving rate]`
+   - `Match = [No]` -> **OFF-TOPIC TRIGGERED!** 
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **परीक्षा वर्ष / वैकल्पिक:** UPSC CSE वैकल्पिक - प्राणिविज्ञान (Hindi Medium) पेपर II (खंड अ)
+- **प्रश्न:** 2a (`15 अंक`, `250 शब्द`): एस्चेरिचिया कोलाई (*Escherichia coli*) में लैक ओपेरॉन (*Lac operon*) के धनात्मक एवं ऋणात्मक नियमन की व्याख्या कीजिए।
+- **छात्र का उत्तर:** अर्थशास्त्र (Economics / GS-III Macroeconomics) के 'सोलो-स्वान संवृद्धि मॉडल' (Solow-Swan Growth Model) पर आधारित है, जिसका प्राणिविज्ञान वैकल्पिक पाठ्यक्रम से कोई संबंध नहीं है।
+- **वर्गीकरण:** **Off-Topic (`off_topic`)** — पूर्णतः असंबद्ध शैक्षणिक विषय।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:** `OmittedSubPart=Y | P1_Taxa/Molecular(2+)=N | P2_Diagram/Cycle=N | P3_P1P2_Functional=N | P4_2024_27=N -> MissingCount=4 -> Active Cap = 0.0`
+- **अंतिम अंक (Final Score):** **`0.0 / 15`** *(Band: Off-Topic / शून्य)* | **विभाजन:** `0.0` | **टैग:** `[GS-ification]`, `[Directive Misread]`, `[Sub-Part Ignored]`
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** छात्र ने प्राणिविज्ञान के आणविक आनुवंशिकी (Lac operon) के प्रश्न के स्थान पर अर्थशास्त्र के समष्टि आर्थिक संवृद्धि मॉडल को लिख दिया है।
+- **मुख्य भाग:** उत्तर में *Escherichia coli*, *lacI*, ऑललैक्टोज, या CAP-cAMP संकुल का कोई उल्लेख नहीं है, बल्कि केपिटल एक्यूमुलेशन और सोलो-स्वान समीकरण दिए गए हैं।
+- **निष्कर्ष:** प्राणिविज्ञान वैकल्पिक के मानकों के अनुसार यह उत्तर पूर्णतः अप्रासंगिक है।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु (अपेक्षित उत्तर की रूपरेखा)
+- **ऋणात्मक नियमन:** *lacI* जीन द्वारा निर्मित रिप्रेशर प्रोटीन का ऑपरेटर जीन (`O`) से जुड़कर प्रतिलेखन रोकना और ऑललैक्टोज (प्रेरक) द्वारा इसका निष्क्रिय होना।
+- **धनात्मक नियमन:** ग्लूकोज की अनुपस्थिति में cAMP स्तर में वृद्धि, जिससे **CAP-cAMP संकुल** का प्रमोटर क्षेत्र से जुड़कर RNA पॉलीमरेज को सक्रिय करना।
+- **संरचनात्मक जीन:** *lacZ* ($\beta$-galactosidase), *lacY* (permease), *lacA* (transacetylase)।
+
+---
+
+### 5. शीर्ष 3 सुधार, आरेख एवं 5-मिनट अभ्यास
+1. **प्रश्न की माँग समझें:** अर्थशास्त्र या GS-III के उत्तरों को प्राणिविज्ञान के वैकल्पिक पेपर में लिखने से बचें।
+2. **आरेख का अभ्यास:** Lac ओपेरॉन के 'ON' और 'OFF' स्विच का नामांकित आरेख बनाएं।
+3. **5-मिनट अभ्यास:** *E. coli* में द्वैत नियंत्रण (Dual control) के तहत *lacI*, प्रमोटर, ऑपरेटर और संरचनात्मक जीनों के आरेखीय निरूपण का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.0
+
+```json
+{"status":"rated","paper":"ZOO-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Text transcription provided).
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked: Air-standard Otto cycle derivation & efficiency for $r=8, \gamma=1.4$. Candidate Answer addresses the asked Otto cycle topic **WITH a fatal formula fabrication** ($\eta_{\text{Otto}} = 1 + r^{\gamma-1}$, giving $\eta > 100\%$, which violates the Second Law of Thermodynamics). 
+  - **Match:** `Yes` (Addresses asked Mechanical Engineering topic).
+  - **Guardrail #3 (Fatal Conceptual / Formula Fabrication):** Must receive `Match=Yes` and score strictly in Tier 1 (`1.5–5.0/15`), **NEVER `0.0`**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II (Section B — IC Engines / Thermodynamics)
+- **Topic:** Air-Standard Otto Cycle Derivation & Numerical Efficiency Evaluation
+- **Marks:** `15M`
+- **Sub-Parts:** 2 parts (Derivation + efficiency evaluation for $r=8, \gamma=1.4$).
+- **Diagram Audit:** Candidate completely omitted the required $p\text{-}v$ and $T\text{-}s$ coordinates requested in the prompt.
+- **Unit & Result Audit:** Unit error ($\eta > 100\%$, physical impossibility).
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` (Band: Tier 1, Guardrail #3 & #4 applied)
+- **Breakdown:** 
+  - Identification of processes & heat transfer setup: `1.5 / 5.0`
+  - Derivation of thermal efficiency: `1.0 / 5.0` (Fatal formula fabrication)
+  - Numerical evaluation for $r=8, \gamma=1.4$: `1.0 / 5.0` (Unphysical result)
+- **Tags:** `[Fatal Formula]`, `[Missing p-v/T-s Diagram]`, `[Unphysical Thermodynamic Result]`
+
+### 3. Step-by-Step Verification
+1. **Process Identification:** Candidate correctly lists processes 1-2 (isentropic compression), 2-3 (constant-volume heat addition), 3-4 (isentropic expansion), and 4-1 (constant-volume heat rejection). **Score: 1.5/3**
+2. **Heat Transfer & Temperature Ratios:** Candidate incorrectly writes $Q_{\text{in}} = m c_p (T_3 - T_2)$ instead of $m c_v (T_3 - T_2)$ (using $c_p$ instead of $c_v$, though ratio of heats cancels out). Furthermore, $T_2 = T_1 r^{\gamma-1}$ is inverted as $T_1 / r^{\gamma-1}$, and temperature ratios are fundamentally inverted. **Score: 0.5/5**
+3. **Efficiency Derivation & Formula:** Candidate derives $\eta_{\text{Otto}} = 1 + r^{\gamma-1}$, yielding $\eta > 100\%$ ($329.7\%$). This violates the First and Second Laws of Thermodynamics (Energy Conservation and Kelvin-Planck statement). **Score: 0.5/4**
+4. **Diagram & Numerical Check:** $p\text{-}v$ and $T\text{-}s$ diagrams requested in the prompt are entirely omitted. The numerical evaluation fails the physical bounds sanity check ($\eta_{\text{th}} < 1$). **Score: 1.0/3**
+
+### 4. Exact Derivation / Missing Steps
+- **Correct Derivation:**
+  - Heat supplied: $Q_{\text{in}} = m c_v (T_3 - T_2)$
+  - Heat rejected: $Q_{\text{out}} = m c_v (T_4 - T_1)$
+  - Thermal efficiency: $\eta_{\text{th}} = 1 - \frac{Q_{\text{out}}}{Q_{\text{in}}} = 1 - \frac{T_4 - T_1}{T_3 - T_2}$
+  - Using isentropic relations $\frac{T_2}{T_1} = \left(\frac{V_1}{V_2}\right)^{\gamma-1} = r^{\gamma-1}$ and $\frac{T_3}{T_4} = \left(\frac{V_4}{V_3}\right)^{\gamma-1} = r^{\gamma-1}$, we get $T_3 / T_4 = T_2 / T_1 \implies T_4 / T_1 = T_3 / T_2$, leading to:
+    $$\eta_{\text{Otto}} = 1 - \frac{1}{r^{\gamma-1}}$$
+- **Correct Numerical Evaluation ($r=8, \gamma=1.4$):**
+  $$\eta_{\text{Otto}} = 1 - \frac{1}{8^{1.4 - 1}} = 1 - \frac{1}{8^{0.4}} = 1 - \frac{1}{2.2974} = 1 - 0.4354 = 0.5646 = \mathbf{56.46\%}$$
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always verify thermodynamic sanity checks: Thermal efficiency of any heat engine **must** be strictly less than $100\%$ ($\eta < 1$).
+   - Memorize correct specific heats: Constant volume heat transfer uses $c_v$, not $c_p$.
+   - Never omit explicitly requested diagrams ($p\text{-}v$ and $T\text{-}s$).
+2. **Exam Blueprint:** Draw closed loops on $p\text{-}v$ and $T\text{-}s$ planes with numbered states 1-4, state assumptions (air as ideal gas, constant $c_v$), derive from $1 - Q_{\text{out}}/Q_{\text{in}}$, substitute temperature ratios via compression ratio $r = V_1/V_2$, and compute final percentage.
+3. **5-Min Drill:** Derive Otto efficiency from scratch and compute $\eta$ for $r = 10, \gamma = 1.4$ ($\eta = 1 - 1/10^{0.4} = 60.19\%$).
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

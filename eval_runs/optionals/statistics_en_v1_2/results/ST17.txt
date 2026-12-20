@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate answer (`Match=Yes`).
+2. **Question Available:** Valid Paper I Section B question on CRLB and UMVUE (`Match=Yes`).
+3. **Complete Submission:** `3a: Yes` ("This is the complete submission.") & `3b: Yes` (clean end).
+4. **Topic Match & Fabrication Guard:** Asked=[Bernoulli CRLB, Fisher Information, UMVUE via Lehmann-Scheffe] | Answer=[Verified CR conditions, derived $I_n(p)$, CRLB, and proved $\bar{X}$ is unique UMVUE] | **Match=Yes**.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Statistics Optional Paper I, Section B (Statistical Inference).
+- **Topic:** Cramer–Rao Regularity Conditions, Fisher Information, CRLB, and Lehmann–Scheffe UMVUE.
+- **Marks:** 10 Marks.
+- **Directive:** Verify, Derive, Prove.
+- **Audit:** All standard regularity conditions for the discrete Bernoulli family are explicitly verified, Fisher Information and CRLB are correctly derived, score factorisation and exponential family completeness are established, and the final results are boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **10.0 / 10** (Band: Topper / Complete Rigor)
+- **Breakdown:** Demand: 25/25 | Accuracy: 20/20 | Analysis: 25/25 | Evidence: 15/15 | Clarity: 10/10 | Synthesis: 5/5
+- **Tags:** None (Flawless response fulfilling all theoretical and algebraic requirements).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Regularity & Setup:** The candidate correctly states the parameter space $\Theta = (0,1)$ as an open interval, notes that the support $\{0,1\}^n$ is finite and independent of $p$, verifies differentiation/summation interchange for polynomials, and checks that the score expectation is identically zero.
+- **Fisher Information & CRLB:** The score function $\frac{\partial \ln L}{\partial p} = \frac{\sum X_i - np}{p(1-p)}$ and its derivative are correctly obtained. $I_n(p) = -E\left[\frac{\partial^2 \ln L}{\partial p^2}\right] = \frac{n}{p(1-p)}$ is derived, yielding $\text{CRLB} = \frac{p(1-p)}{n}$.
+- **Attainment & UMVUE:** Recognises that $\bar{X}$ is unbiased with variance matching the CRLB. Further validates uniqueness by citing the one-parameter exponential family form and invoking the completeness and sufficiency of $T = \sum X_i$ via the Lehmann–Scheffe theorem.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+Everything is fully developed:
+1. **Log-Likelihood:** 
+   $$\ln L(p) = (\sum X_i)\ln p + (n - \sum X_i)\ln(1-p)$$
+2. **Score Function:** 
+   $$\frac{\partial \ln L}{\partial p} = \frac{\sum X_i}{p} - \frac{n - \sum X_i}{1-p} = \frac{\sum X_i - np}{p(1-p)}$$
+3. **Fisher Information:** 
+   $$\frac{\partial^2 \ln L}{\partial p^2} = -\frac{\sum X_i}{p^2} - \frac{n - \sum X_i}{(1-p)^2} \implies I_n(p) = \frac{np}{p^2} + \frac{n(1-p)}{(1-p)^2} = \frac{n}{p(1-p)}$$
+4. **CRLB & UMVUE:** $\text{Var}(\bar{X}) = \frac{p(1-p)}{n} = \text{CRLB}$. Since $\sum X_i$ is complete and sufficient in the one-parameter exponential family, $\bar{X}$ is the unique UMVUE.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** None required; the response satisfies all UPSC requirements for a 10M proof.
+- **Full-Marks Blueprint:** Maintain this exact three-part structure (Conditions $\to$ Information/CRLB $\to$ Attainment/UMVUE) in all inference proofs.
+- **Next-Attempt Drill (5 Min):** Extend this proof to find the UMVUE of $p(1-p)$ (variance of a single Bernoulli trial) using the completeness of $\sum X_i$.
+
+---
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.00
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

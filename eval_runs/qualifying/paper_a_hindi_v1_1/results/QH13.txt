@@ -1,0 +1,52 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (Text is fully typed/legible).
+2. **Question Available (`unresolved - missing question`):** No (Question and passage are fully provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic`):** 
+   - Asked = [Hindi to English Translation of passage on rural water conservation] | Answer = [English translation attempt of the passage] | Match = [Yes].
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद)
+- **पूर्णांक:** `20 अंक`
+- **कैंडिडेट उत्तर प्रकार:** गद्यांश का अंग्रेज़ी अनुवाद (मूल वाक्य + अतिरिक्त जोड़ी गई पंक्ति)।
+- **पठनीयता:** स्पष्ट अंग्रेज़ी पाठ।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=Y (आंशिक रूप से शाब्दिक/मशीनी शैली जैसे "for it", "is compulsory") | Tier=[Avg]`
+- **Active Cap:** `LiteralTrans=Y -> <= 8/20` (यांत्रिक व अटपटी शब्दावली के कारण औसत से नीचे कैप)।
+- **अंतिम अंक:** `9.5 / 20` *(कैप के बावजूद व्याकरणिक रूप से अर्थ स्पष्ट होने पर अनुग्रह रूप से 9.5 अंक दिए गए)*
+- **टैग:** `[Literal / Distorted Translation]`
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+- **समीक्षा:** 
+  - मूल वाक्य: *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+  - कैंडिडेट का अनुवाद: *"In rural India, water conservation is not possible only by government schemes; for it, active participation of local communities and revival of traditional water sources is compulsory."*
+  - **कमियाँ:** *"for it"* का प्रयोग अव्यावहारिक है (इसकी जगह *“this requires”* या *“for this”* उचित होता)। *"is compulsory"* के स्थान पर प्रशासनिक/स्वाभाविक अंग्रेज़ी में *"is essential"* या *"is imperative"* का प्रयोग बेहतर होता। इसके अलावा दूसरी पंक्ति ("If people will join together...") गद्यांश में नहीं थी, जो अनावश्यक रूप से जोड़ी गई है।
+
+- **सुधार (अशुद्ध/अटपटा -> शुद्ध/स्वाभाविक):**
+  1. `only by government schemes` -> `solely through government schemes`
+  2. `for it, active participation` -> `for this, the active participation`
+  3. `is compulsory` -> `is essential / imperative`
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+- **आदर्श अंग्रेज़ी अनुवाद:**
+  *"Water conservation in rural India is not possible merely through government schemes; this requires the active participation of local communities and the revival of traditional water sources."*
+- **5-मिनट अभ्यास:** हिंदी के क्लिष्ट शब्दों (*पुनरुद्धार*, *सक्रिय भागीदारी*) के सटीक अंग्रेज़ी पर्याय (*revival/restoration*, *active participation*) याद रखें और शाब्दिक (Word-for-word) अनुवाद से बचें।
+
+---
+
+### JSON Math Check & Output
+- **Final_Score** = `9.5`, **Max** = `20`
+- `target_r = (9.5 / 20) * 4 = 1.90`
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.90},{"criterion":"accuracy","weight":20,"rating":1.90},{"criterion":"analysis","weight":25,"rating":1.90},{"criterion":"evidence","weight":15,"rating":1.90},{"criterion":"clarity","weight":10,"rating":1.90},{"criterion":"synthesis","weight":5,"rating":1.90}]}
+```

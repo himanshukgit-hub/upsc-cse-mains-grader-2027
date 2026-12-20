@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text prompt`).
+2. **Question Available:** Pass (`valid Q2 reading comprehension excerpt and question`).
+3. **Complete Submission:** Pass (`3a: Yes` - complete submission; `3b: Yes` - natural conclusion).
+4. **Topic Match:** `Asked=[Why did early river-valley civilizations develop centralized administrative systems?] | Answer=[Candidate explains the transition from uncoordinated agrarian labor to centralized authorities due to flood unpredictability and resource management] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Sub-Question)
+- **Max Marks:** `15.0 Marks`
+- **Target Word Count:** `~60–90 words`
+- **Candidate Word Count:** `64 words` (Optimal length)
+- **Sub-Parts Attempted:** 1 / 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Distinction` -> **Active Cap:** `12.0 / 15` (Standard Section Top Cap).
+- **Final Score:** `11.5 / 15` (`Solid Distinction` band)
+- **Breakdown:** 
+  - Comprehension & Accuracy: `5.5 / 6.0`
+  - Paraphrasing (Own Words): `4.0 / 4.5`
+  - Grammar & Clarity: `2.0 / 3.0` (Clean syntax, clear expression)
+  - Conciseness & Focus: `1.0 / 1.5`
+- **Tags (`02`):** None (Clean response with exemplary paraphrasing).
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate correctly identifies both primary drivers mentioned in the source passage: the physical demands of flood management/irrigation infrastructure and the inability of isolated households to mobilize labor or resolve resource disputes.
+- **Paraphrasing & Own Words:** Excellent execution. Instead of lifting phrases like *"mobilize the requisite labour or adjudicate water disputes"* verbatim, the candidate successfully restates them using fresh vocabulary (*"farming communities to coordinate large-scale irrigation"*, *"single families could not manage by themselves"*, *"settle water-sharing disputes"*).
+- **Grammar & Clarity:** The prose flows logically with correct tense consistency and strong transitional connectors (*"As a result"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate's Version:** Already of high quality. Minor polish for elevated academic register:
+  > *"Because unpredictable seasonal floods exceeded individual household capacity, early farming communities required coordinated water management and shared reserves. Consequently, centralized institutions emerged to organize communal labor, arbitrate water disputes, and distribute food during scarcity."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this exact balance of brevity (~60 words) for 15-mark reading comprehension sub-questions.
+  2. Continue avoiding verbatim copying by substituting source terms with precise synonyms (*"adjudicate"* -> *"settle/arbitrate"*).
+  3. Ensure every sentence directly maps back to a specific causal claim in the passage.
+- **5-Min Drill (#1 Tag):** `#ComprehensionParaphrasing` — Practice reading a dense paragraph, closing the book, and writing out the core argument in 3 bulleted clauses before drafting the final paragraph in your own words.
+
+---
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.0667
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

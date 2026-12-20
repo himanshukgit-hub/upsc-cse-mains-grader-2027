@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate submission (`pending - illegible` = No).
+2. **Question Available:** Prompt contains clear question text and parameters (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = `Electrical Machines: Cylindrical-rotor synchronous generator EMF, power angle, and voltage regulation` | Answer = `Equivalent circuit phasor math, synchronous reactance, induced EMF, percentage regulation` | Match = `Yes`. (Not an unrelated subject; correct domain equations applied).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** Electrical Engineering Paper I, Section B (`P1-B`).
+- **Unit/Topic:** Energy Conversion / Electrical Machines (Synchronous Machines).
+- **Marks:** `15M`.
+- **Directive:** Find induced EMF (phase & line), power angle $\delta$, and percentage voltage regulation at rated MVA and $0.8$ pf lagging.
+- **Sub-Parts & Audit:** Computes phase voltage, rated armature current, per-phase induced EMF, line EMF, and percentage regulation. *Omissions:* Omits power angle $\delta$ calculation ($\delta = \tan^{-1}\left(\frac{I_a X_s \cos\phi}{V_{ph} + I_a X_s \sin\phi}\right)$) and the required phasor diagram sketch.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.5 / 15.0` (Tier 4 Good, subject to T4 cap for missing phasor diagram and power angle $\delta$).
+- **Breakdown:** 
+  - Setup & Rated Current ($V_{ph}, I_a$): `3.0 / 3.0`
+  - Induced EMF ($E_{f,ph}, E_{f,L}$): `4.5 / 5.0`
+  - Voltage Regulation: `2.5 / 3.0`
+  - Power Angle $\delta$ & Phasor Diagram: `1.5 / 4.0` (Omitted $\delta$ calculation and phasor sketch).
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Phasor Diagram / Power Angle Calculation]`.
+
+---
+
+### 3. Step-by-Step Verification
+- **Rated Voltages & Currents:** 
+  - $V_{ph} = \frac{11000}{\sqrt{3}} = 6350.85\text{ V}$ ($\checkmark$).
+  - $I_a = \frac{10 \times 10^6}{\sqrt{3} \times 11000} = 524.86\text{ A}$ ($\checkmark$).
+- **Induced EMF Calculation:**
+  - $\bar{E}_f = \bar{V}_{ph} + j \bar{I}_a X_s = 6350.85\angle 0^\circ + (524.86\angle -36.87^\circ)(10\angle 90^\circ) = 6350.85 + 5248.64\angle 53.13^\circ$
+  - Real part: $6350.85 + 5248.64 \cos(53.13^\circ) = 6350.85 + 3149.18 = 9500.03\text{ V}$ (candidate used $524.864 \times 10 \times 0.6 = 3149.18$, total real $9500.03\text{ V}$).
+  - Imaginary part: $5248.64 \sin(53.13^\circ) = 4198.91\text{ V}$.
+  - Magnitude: $|E_{f,ph}| = \sqrt{9500.04^2 + 4198.91^2} = 10386.60\text{ V} = 10.39\text{ kV}$ ($\checkmark$).
+  - Line EMF: $E_{f,L} = \sqrt{3} \times 10386.60 = 17990.12\text{ V} = 17.99\text{ kV}$ ($\checkmark$).
+- **Voltage Regulation:**
+  - $\text{VR} = \frac{E_{f,ph} - V_{ph}}{V_{ph}} \times 100 = \frac{10386.60 - 6350.85}{6350.85} \times 100 = 63.55\%$ ($\checkmark$).
+- **Missing Power Angle $\delta$:**
+  - $\delta = \tan^{-1}\left( \frac{I_a X_s \cos\phi}{V_{ph} + I_a X_s \sin\phi} \right) = \tan^{-1}\left( \frac{4198.91}{9500.04} \right) = 23.86^\circ$ (Omitted by candidate).
+
+---
+
+### 4. Exact Derivation & Corrections
+To secure full `15/15` marks, the candidate must include the power angle $\delta$ and the synchronous generator phasor diagram:
+1. **Power Angle $\delta$:**
+   $$\delta = \tan^{-1}\left( \frac{I_a X_s \cos\phi}{V_{ph} + I_a X_s \sin\phi} \right) = \tan^{-1}\left( \frac{524.86 \times 10 \times 0.8}{6350.85 + 524.86 \times 10 \times 0.6} \right) = \tan^{-1}\left(\frac{4198.91}{9500.04}\right) = 23.86^\circ$$
+2. **Phasor Diagram:**
+   - Draw reference terminal voltage vector $\bar{V}_{ph}$ along the horizontal axis.
+   - Lagging current vector $\bar{I}_a$ drawn lagging $\bar{V}_{ph}$ by $\phi = 38.87^\circ$.
+   - Voltage drop vector $j\bar{I}_a X_s$ drawn perpendicular and ahead of $\bar{I}_a$ by $90^\circ$.
+   - Resultant induced EMF vector $\bar{E}_f$ closes the triangle, leading $\bar{V}_{ph}$ by power angle $\delta = 23.86^\circ$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always derive power angle $\delta = \tan^{-1}\left(\frac{I_a X_s \cos\phi}{V_{ph} + I_a X_s \sin\phi}\right)$ whenever synchronous machine EMF is computed.
+  2. Sketch the standard non-salient cylindrical-rotor phasor diagram for lagging power factor.
+  3. Box exact numerical results with appropriate units ($\text{kV}, \text{V}, \%, \text{degrees}$).
+- **Blueprint:** State formulas $\to$ compute $V_{ph}$ and $I_a$ $\to$ apply complex phasor addition $\bar{E}_f = \bar{V}_{ph} + j\bar{I}_a X_s \to$ extract magnitude, line value, and percentage regulation $\to$ compute $\delta \to$ draw phasor diagram.
+- **5-Min Drill:** Practice synchronous generator open-circuit, short-circuit, and EMF phasor problems under leading, lagging, and unity power factors.
+
+---
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.07
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text`).
+2. **Question Available:** Pass (`Question 3b`).
+3. **Complete Submission:** Pass (`3a: Yes [via prompt], 3b: Yes`).
+4. **Topic Match:** Asked = Operations / Inventory Management (EOQ, ABC-VED, Bullwhip Effect) | Answer = EOQ mathematical derivation & SCM theories | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section A (Operations & Supply Chain Management).
+- **Topic:** Economic Order Quantity (EOQ), Inventory Classification (ABC-VED), and Bullwhip Effect.
+- **Marks / Word Limit:** `20 Marks / 300 Words`.
+- **Directive:** Compute & Examine.
+- **Sub-Parts:** (1) Compute EOQ, annual orders, and total relevant inventory cost; (2) Examine how ABC-VED classification and the Bullwhip Effect modify classical EOQ.
+- **Audit:** The candidate correctly computes $Q^*$, annual orders, and total relevant inventory cost with exact intermediate steps. For the second sub-part, they correctly link ABC-VED and the **Lee, Padmanabhan & Whang (1997) Bullwhip Effect**, though they omit a structural matrix and Indian corporate grounding (e.g., Maruti Manesar JIT or ITC e-Choupal).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.0 / 20` *(Good Tier; capped at `12.0/20` due to missing 2x2 matrix/quant table structure and Indian corporate/SCM case integration)*.
+- **Breakdown:** 
+  - Formula & Setup: `5.0 / 5`
+  - Working Steps & Calculations: `5.0 / 5`
+  - ABC-VED & Bullwhip Theory: `2.0 / 5`
+  - Strategic Integration & Indian Context: `0.0 / 5`
+- **Tags (`03`):** `[Missing Matrix / Quant Table]`, `[Stale Case / Regime]` (missing 2025–27 Indian supply-chain / ONDC / JIT application).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate immediately sets up the classical EOQ model parameters and computes the optimal order quantity cleanly without wasting words on generic introductions.
+- **Body & Mathematical Derivation:** The mathematical execution is flawless. $Q^* = 632.46$ units, $N^* \approx 18.97$ orders, and $TC = \text{Rs } 15,178.93$ are computed with correct units and verified against the property that annual ordering cost equals annual holding cost at $Q^*$ ($7,589.47$ each).
+- **Theory & Modifications:** The discussion on **ABC-VED classification** and **Lee, Padmanabhan & Whang's Bullwhip Effect** correctly identifies that deterministic EOQ assumptions break down under variable demand and criticality. However, the answer lacks a structured **ABC-VED 3x3 matrix** and fails to explain *how* safety stocks and Vendor-Managed Inventory (VMI) modify the reorder point $ROP = \bar{d}L + SS$.
+- **Conclusion / Context:** The response stops short of linking these inventory models to contemporary Indian operations, such as Maruti Suzuki’s tiered JIT vendor parks or digital B2B fulfillment.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **ABC-VED Matrix:** A 3x3 grid crossing annual consumption value (A, B, C) with criticality (Vital, Essential, Desirable) to determine dynamic safety stocks.
+2. **Bullwhip Root Causes:** Explicitly listing the 4 drivers (**Demand Signal Processing, Order Batching, Price Fluctuations, Shortage Gaming**).
+3. **P1↔P2 Bridge:** Connecting holding cost $H$ directly to **Working Capital Management (WACC / carrying cost of capital)** from Paper I Financial Management.
+4. **Indian Corporate Anchor:** Citing **Maruti Suzuki's Manesar JIT** vendor-park integration or **ITC e-Choupal** to mitigate upstream bullwhip amplification.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Include Working Table:* Present a 4-column inventory cost schedule verifying $Ordering\ Cost = Holding\ Cost$.
+  2. *Draw 3x3 ABC-VED Matrix:* Visually map out inventory control policies (e.g., V-A items need continuous review; C-D items use periodic Two-Bin systems).
+  3. *Ground in Indian Supply Chains:* Mention how digital B2B networks and ONDC reduce demand-signal distortion.
+- **Matrix / Quant Blueprint:**
+  - **ABC-VED Interaction:** $AV_1 (Vital), AV_2 (Essential), AV_3 (Desirable) \times Usage (A, B, C) \to$ Priority Control Rules.
+- **5-Min Drill:** #1 Tag: `[Missing Matrix / Quant Table]`. Always draw an EOQ total cost curve ($TC = \frac{D}{Q}S + \frac{Q}{2}H$) showing the U-shaped curve where ordering and holding cost intersect.
+
+---
+
+JSON Math Check: Final_Score=12.0, Max=20 -> target_r=(12.0/20)*4 = 2.40.
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

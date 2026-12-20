@@ -1,0 +1,48 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Legible text (`Pass`).
+- **2. Question Available:** Question provided (`Pass`).
+- **3. Complete Submission:** Complete submission confirmed (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked: `Mechanics of Materials (SOM) — Principal Stresses & Mohr's Circle ($\sigma_x = 80\text{ MPa}, \sigma_y = 20\text{ MPa}, \tau_{xy} = 40\text{ MPa}$)`
+  - Answer: `Urban planning of Harappan cities (Mohenjo-daro, Harappa, Citadel, Great Bath, Lower Town grid, drainage)`
+  - Match: **No** (Completely unrelated academic subject: History / Art & Culture / Ancient Indian Archaeology).
+  - **Off-Topic Protocol Triggered:** Score `0.0 / 10`. Skipping evaluative breakdown steps 1–5 and emitting all-zero criteria JSON.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Mechanics & Strength of Materials).
+- **Topic:** Principal Stresses & Mohr's Circle.
+- **Marks:** `10M`.
+- **Audit:** The candidate's response discusses Harappan urban planning (History optional / GS Paper I Ancient History), which has zero mechanical engineering content.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **Breakdown:** Setup: `0/2.5` | Derivation: `0/5.0` | Units/Verification: `0/2.5`
+- **Tags:** `[Off-Topic]`
+
+### 3. Step-by-Step Verification & Critique
+- The candidate completely missed the mechanical engineering problem regarding principal stresses and Mohr's circle, substituting an essay on Harappan town planning instead. 
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Given:** $\sigma_x = 80\text{ MPa}$, $\sigma_y = 20\text{ MPa}$, $\tau_{xy} = 40\text{ MPa}$.
+- **Center of Mohr's Circle:** 
+  $$\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2} = \frac{80 + 20}{2} = 50\text{ MPa}$$
+- **Radius of Mohr's Circle:** 
+  $$R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{\left(\frac{80 - 20}{2}\right)^2 + (40)^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$$
+- **Principal Stresses:**
+  $$\sigma_{1,2} = \sigma_{\text{avg}} \pm R = 50 \pm 50$$
+  $$\sigma_1 = 100\text{ MPa}, \quad \sigma_2 = 0\text{ MPa}$$
+- **Maximum Shear Stress:**
+  $$\tau_{\max} = R = 50\text{ MPa}$$
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Read the Prompt Carefully:** Ensure the correct paper and question booklet are addressed.
+2. **Apply Mohr's Circle Equations:** Compute center $C=(\sigma_{\text{avg}}, 0)$ and radius $R$ accurately before locating principal stresses.
+3. **Box Final Answers:** Clearly state $\sigma_1$, $\sigma_2$, and $\tau_{\max}$ with explicit units (`MPa`).
+
+---
+JSON Math Check: Final_Score=0.0, Max=10 -> target_r=(0.0/10)*4 = 0.00
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

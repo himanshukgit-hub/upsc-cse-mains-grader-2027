@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** Clear text submission. (`Pass`)
+- **Question Available (`unresolved - missing question`):** Valid SQC question present. (`Pass`)
+- **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (`"This is the complete submission."`), `3b: Yes`. (`Pass`)
+- **Topic Match & Fabrication Guard (`off_topic`):** `Asked=[SQC Xbar and R charts, process capability Cp] | Answer=[SQC Xbar and R control limits and Cp calculation] | Match=[Yes]`. (`Pass`)
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** UPSC CSE Statistics Optional Paper II, Section A.
+- **Topic:** Statistical Quality Control (SQC) — $\bar{X}$ & $R$ Control Charts and Process Capability ($C_p$).
+- **Marks:** 15 Marks (Part a: ~10M, Part b: ~5M).
+- **Sub-Parts & Status:** 
+  - Part (a): Computed 3-sigma control limits for $\bar{X}$ and $R$ charts. (**Complete and Correct**)
+  - Part (b): **Omitted entirely** by the candidate (*"estimate process standard deviation sigma_hat and compute C_p"*).
+- **Audit:** Clean arithmetic for Part (a). Part (b) missing. Triggers **Guardrail #3** (`[Omitted Sub-Part]`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`7.5 / 15`** 
+  - *Band:* Tier 2 / Capped. 
+  - *Calculation:* Part (a) is fully correct (`10/10` scale equivalent or `~10/15`), but because Part (b) is completely omitted, the score is subjected to post-sum clamp **`<= 7.5 / 15`** (Guardrail #3: Omitted Sub-Part).
+- **Breakdown:** 
+  - Part (a) Control Limits ($\bar{X}$ & $R$): **`7.5 / 7.5`** (Proportional share of 15M cap)
+  - Part (b) Process Capability ($C_p$ & $\hat{\sigma}$): **`0.0 / 7.5`**
+- **Pitfall Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **$\bar{X}$ Control Limits:**
+   - $UCL = \bar{\bar{X}} + A_2 \bar{R} = 50.0 + 0.577(4.0) = 52.308$. (Correct)
+   - $CL = 50.0$. (Correct)
+   - $LCL = \bar{\bar{X}} - A_2 \bar{R} = 50.0 - 0.577(4.0) = 47.692$. (Correct)
+2. **$R$ Control Limits:**
+   - $UCL = D_4 \bar{R} = 2.115(4.0) = 8.460$. (Correct)
+   - $CL = 4.0$. (Correct)
+   - $LCL = D_3 \bar{R} = 0(4.0) = 0.0$. (Correct)
+3. **Part (b) Omission Critique:** The candidate completely failed to compute $\hat{\sigma} = \bar{R}/d_2 = 4.0 / 2.326 \approx 1.7197$, specification limits $50 \pm 6 \implies LSL = 44, USL = 56$, $C_p = \frac{USL - LSL}{6\hat{\sigma}} = \frac{12}{6(1.7197)} \approx 1.1628$, and state the process capability interpretation ($C_p < 1.33$, so the process is potentially capable but not strictly meeting the six-sigma benchmark).
+
+---
+
+### 4. Exact Derivation / Missing Steps (Part b)
+- **Process Standard Deviation Estimate:**
+  $$\hat{\sigma} = \frac{\bar{R}}{d_2} = \frac{4.0}{2.326} = 1.7197$$
+- **Specification Limits:**
+  - $USL = 50 + 6 = 56$
+  - $LSL = 50 - 6 = 44$
+- **Process Capability Ratio ($C_p$):**
+  $$C_p = \frac{USL - LSL}{6\hat{\sigma}} = \frac{56 - 44}{6(1.7197)} = \frac{12}{10.3182} = 1.1628$$
+- **Interpretation:** Since $1.00 \le C_p < 1.33$, the process is adequate for current tolerances but requires tight monitoring (not fully capable under strict Six-Sigma standards where $C_p \ge 1.33$).
+- **Boxed Final Answer for Part (b):**
+  $$\mathbf{\hat{\sigma} = 1.720, \quad C_p = 1.163 \quad (\text{Adequate but not fully capable})}$$`
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always read all sub-parts of a question before stopping (preventing `[Omitted Sub-Part]` penalties).
+  2. Remember that $\hat{\sigma}$ in SQC variables control charts is estimated from $\bar{R}/d_2$ (provided the $R$-chart is in statistical control).
+  3. Clearly state the engineering interpretation for $C_p$ (e.g., comparing against $1.33$).
+- **Full-Marks Blueprint:** Present Part (a) control chart calculations cleanly with formulas, followed by Part (b) $\hat{\sigma}$ formula, $C_p$ calculation, and a concise capability decision statement.
+- **Next-Attempt Drill (5 Min):** Given $n=4, d_2=2.059, \bar{\bar{X}}=100, \bar{R}=5.5, USL=115, LSL=85$, compute $UCL_{\bar{X}}, LCL_{\bar{X}}, \hat{\sigma}$, and $C_p$.
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

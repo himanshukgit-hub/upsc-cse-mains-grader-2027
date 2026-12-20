@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Text submission).
+2. **Question Available:** Yes (Q2a, 15 marks, 250 words).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes` via structured candidate answer).
+4. **Topic Match:** `Asked = [Balanced daily ration formulation, DCP/TDN, ICAR standards, Pearson Square 16% CP maize-GNC mix] | Answer = [ICAR requirements for 400 kg crossbred cow yielding 10 kg milk @ 4.0% fat, roughage-concentrate allocation, Pearson square calculation for 16% CP concentrate] | Match = [Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** AHVS Paper I, Section A (Animal Nutrition & Ration Formulation).
+- **Topic:** Quantitative Ration Formulation & Pearson Square Method.
+- **Marks & Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Formulate & Calculate.
+- **Sub-Parts:** ICAR nutrient requirements calculation + Daily roughage/concentrate ration breakdown + Pearson Square 16% CP concentrate mix.
+- **Diagram, Pathogen & Formula Audit:** Accurate ICAR zebu/crossbred maintenance and milk requirement coefficients, correct Pearson Square cross-subtraction math (`28 : 7` or `80% : 20%`), and exact CP verification.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **11.0 / 15** *(Topper-Grade / High-Yield Topper Tier)*
+- **Breakdown:** Demand: 2.93 | Accuracy: 2.93 | Analysis: 2.93 | Evidence: 2.93 | Clarity: 2.93 | Synthesis: 2.93
+- **Tags:** None (Clean, quantitative, and exact agricultural biochemistry calculation).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens immediately with exact ICAR nutrient standard coefficients for a 400 kg crossbred cow yielding 10 kg milk at 4.0% fat, establishing precise Dry Matter Intake (`10 kg DM`, `2.5%` of body weight) and total requirements (`700 g DCP` and `6.15 kg TDN`).
+- **Body:** 
+  - *Roughage & Concentrate Allocation:* Logically allocates roughage via a realistic combination of dry roughage (wheat straw) and succulent green fodder (berseem), balancing the remainder with a 14% DCP / 73% TDN concentrate mix to cleanly meet total targets without gut overloading.
+  - *Pearson Square Calculation:* Executes the Pearson Square cross-subtraction method flawlessly for Maize (`9% CP`) and Decorticated GNC (`44% CP`) targeting a 16% CP concentrate base, arriving at the exact `80% : 20%` proportion and verifying the weighted mean (`7.2 + 8.8 = 16.0% CP`).
+- **Conclusion:** Properly concludes with mineral mixture and salt supplementation, fulfilling all quantitative demands of the prompt.
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Rumen-Specific Safeguards:** Explicitly noting that the 16% CP concentrate mix must account for rumen degradable protein (RDP) vs undegradable intake protein (UDP) balance in high yielders.
+2. **Calcium & Phosphorus Balancing:** Mentioning specific macro-mineral ratios (`Ca:P = 1.5:1 to 2:1`) in the final ration to prevent periparturient hypocalcemia (milk fever).
+3. **P1↔P2 Nutritional-Pathology Bridge:** Connecting high-concentrate/low-roughage shifts to sub-acute ruminal acidosis (SARA) and low milk fat syndrome (*Streptococcus bovis* lactate accumulation).
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a brief mention of Ca and P weights in the final daily ration mix.
+  2. Outline the dry matter (DM) contribution breakdown as a percentage of total body weight explicitly.
+  3. Integrate a small schematic of the Pearson Square layout for visual clarity.
+- **Diagram & Equation Blueprint:**
+  - *Pearson Square Schematic:*
+    ```text
+    Maize (9%)      \          /   28 parts (80%)
+                     \        /  
+                      [ 16% ]
+                     /        \  
+    GNC (44%)       /          \    7 parts (20%)
+                                 Total = 35 parts
+    ```
+- **5-Min Drill:** Practice rapid calculation drills for ICAR maintenance and milk production requirements across different body weights (e.g., 350 kg buffalo vs 400 kg crossbred cow) and Pearson Square mixing ratios.
+
+---
+
+JSON Math Check: Final_Score=11.0, Max=15 -> target_r=(11.0/15)*4 = 2.933 (rounded to 2.93).
+
+```json
+{"status":"rated","paper":"AHVS-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.93},{"criterion":"accuracy","weight":20,"rating":2.93},{"criterion":"analysis","weight":25,"rating":2.93},{"criterion":"evidence","weight":15,"rating":2.93},{"criterion":"clarity","weight":10,"rating":2.93},{"criterion":"synthesis","weight":5,"rating":2.93}]}
+```

@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` = STOP). Text is cleanly provided in prompt.
+2. **Question Available (`unresolved - missing question`):** No (`Yes` = STOP). Question text and candidate answer are fully present.
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (Prompt states: "This is the complete submission.") & `3b: Yes`. (`Yes` = Proceed).
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked = [Hindi to English translation of passage on rural water conservation, local community participation, traditional water source revival]
+   - Answer = [English translation attempt addressing water conservation, government schemes, local community participation, and water problems]
+   - Match = [Yes] (Directly addresses the prompt topic; no severe off-topic diversion).
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद — `20 अंक`)
+- **मूल गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर:** *"In rural India, water conservation is not possible only by government schemes; for it, active participation of local communities and revival of traditional water sources is compulsory. If people will join together then water problem can be solved easily."*
+- **शब्द-गणना / प्रारूप ऑडिट:** अभ्यर्थी ने गद्यांश का अनुवाद किया है, किंतु दूसरे वाक्य (*"If people will join together then water problem can be solved easily"*) में गद्यांश से बाहर की अपनी ओर से टिप्पणी/वाक्य जोड़ा है, जो मूल पाठ में नहीं था। अनुवाद में शब्द-दर-शब्द शाब्दिक संरचना (*"for it"* जैसे असहज प्रयोग) दिखती है।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=Y | Tier=Avg`
+  - *Active Cap:* `Literal / Distorted Translation` / असहज शाब्दिक अनुवाद तथा बाहरी वाक्य जोड़ने के कारण अंक **`<= 11.0 / 20`** (औसत श्रेणी) पर सीमित हैं।
+- **अंतिम अंक:** **`10.5 / 20`**
+- **टैग:** `[Literal / Distorted Translation]`, `[Extra Text Added / Deviation]`
+
+#### विस्तृत अंक विभाजन (20 अंक):
+1. **अर्थ-सटीकता (Semantic Accuracy - 5M):** `3.0 / 5.0` (मुख्य भाव आ गया है, किंतु दूसरा वाक्य गद्यांश में न होने के कारण अतिरिक्त जोड़ा गया है)।
+2. **व्याकरण, काल एवं वाक्य-विन्यास (Grammar & Syntax - 5M):** `2.5 / 5.0` (*"for it"* और *"is compulsory"* की जगह *"*essential/imperative*"* अधिक स्वाभाविक होता)।
+3. **पारिभाषिक शब्दावली एवं समतुल्य (Vocabulary - 5M):** `3.0 / 5.0` (जल संरक्षण और स्थानीय समुदायों का अनुवाद ठीक है, किंतु शैली थोड़ी मशीनी/असहज है)।
+4. **प्रवाह एवं शुद्धता (Flow & Natural English - 5M):** `2.0 / 5.0` (वाक्य-विन्यास में भारतीय भाषाओं के अनुवाद जैसा प्रभाव है, और दूसरा वाक्य अनपेक्षित है)।
+
+---
+
+### 3. समीक्षा व सुधार
+- **अभ्यर्थी के अनुवाद की कमियाँ:**
+  1. *"for it, active participation"* अंग्रेज़ी संरचना के अनुसार असहज है; इसके स्थान पर *"this requires..."* या *"it requires..."* होना चाहिए था।
+  2. *"compulsory"* की तुलना में प्रशासनिक/मानक अंग्रेज़ी में *"essential"* या *"imperative"* अधिक उपयुक्त होता है।
+  3. अंतिम वाक्य गद्यांश में नहीं था, अतः अनुवाद में अपनी ओर से नया वाक्य नहीं जोड़ना चाहिए।
+
+- **सुधार (गलत -> शुद्ध):**
+  - *अशुद्ध:* "...for it, active participation of local communities and revival of traditional water sources is compulsory."
+  - *शुद्ध:* "...this requires the active participation of local communities and the revival of traditional water sources."
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास
+- **आदर्श अनुवाद:**
+  *"Water conservation in rural India is not possible through government schemes alone; it requires the active participation of local communities and the revival of traditional water sources."*
+- **अभ्यास टिप:** अनुवाद करते समय मूल गद्यांश के अतिरिक्त अपनी तरफ से कोई भी नया वाक्य या निष्कर्ष (जैसे *"If people will join together..."*) न जोड़ें। हमेशा मूल वाक्य की सीमाओं के भीतर रहकर स्वाभाविक और मानक अंग्रेज़ी (`SVO` संरचना) का प्रयोग करें।
+
+---
+
+### JSON Math Check & Output
+JSON Math Check: Final_Score=10.5, Max=20 -> target_r = (10.5 / 20) * 4 = 2.10.
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.1},{"criterion":"accuracy","weight":20,"rating":2.1},{"criterion":"analysis","weight":25,"rating":2.1},{"criterion":"evidence","weight":15,"rating":2.1},{"criterion":"clarity","weight":10,"rating":2.1},{"criterion":"synthesis","weight":5,"rating":2.1}]}
+```

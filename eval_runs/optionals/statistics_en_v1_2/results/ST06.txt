@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate submission (`status="rated"`).
+2. **Question Available:** Valid question present (`status="rated"`).
+3. **Complete Submission:** 
+   - `3a: Yes` (The prompt explicitly states: *"This is the complete submission."*).
+   - `3b: Yes` (Clean end, but note: **Part (b)** of the question was completely omitted by the candidate).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = SQC Control Charts ($\bar{X}$ and $R$) & Process Capability ($C_p$).
+   - Answer = Computes $\bar{X}$ and $R$ control limits using given constants.
+   - Match = **Yes**. (`Match=No` is strictly for off-subject scripts).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper II, Section A
+- **Syllabus Unit:** Statistical Quality Control (SQC) & Reliability (Control Charts for variables, Process Capability indices $C_p$).
+- **Marks:** 15 Marks (Two-part question: Part (a) Control Limits [8 Marks], Part (b) Process Standard Deviation & $C_p$ Capability Analysis [7 Marks]).
+- **Candidate Submission Audit:** Solved Part (a) accurately with correct formulas and arithmetic. **Completely omitted Part (b)** (*"estimate process standard deviation sigma_hat and compute C_p for specification limits 50 +/- 6, commenting on process capability"*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`7.5 / 15`**
+- **Breakdown:** 
+  - Part (a) Control Limits Setup & Arithmetic: `7.5 / 7.5`
+  - Part (b) Process Capability Analysis ($C_p$): `0.0 / 7.5` (Omitted Sub-Part)
+- **Guardrail Applied:** **`[Omitted Sub-Part]`** — Post-sum step-cap clamp **`<= 7.5 / 15`** (Never 8.0+ when an entire sub-part is missing).
+- **Pitfall Tags:** 
+  - `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a) $\bar{X}$ and $R$ Control Limits:**
+  - $\bar{X}$ chart limits: $UCL = 50.0 + 0.577(4.0) = 52.308$, $CL = 50.0$, $LCL = 50.0 - 2.308 = 47.692$. (Correct).
+  - $R$ chart limits: $UCL = 2.115(4.0) = 8.460$, $CL = 4.0$, $LCL = 0 \times 4.0 = 0$. (Correct).
+- **Part (b) Process Standard Deviation & Capability ($C_p$):**
+  - **Omitted entirely by candidate.** 
+  - *Expected solution for Part (b):* $\hat{\sigma} = \frac{\bar{R}}{d_2} = \frac{4.0}{2.326} \approx 1.720$. Specification limits: $USL = 50 + 6 = 56$, $LSL = 50 - 6 = 44$. Process Capability Index $C_p = \frac{USL - LSL}{6\hat{\sigma}} = \frac{56 - 44}{6(1.720)} = \frac{12}{10.32} \approx 1.163$. Since $1.0 \le C_p < 1.33$, the process is partially capable (meets specifications but requires tight control).
+
+---
+
+### 4. Exact Derivation / Missing Steps (Part b)
+To secure full marks for Part (b):
+1. **Estimate Process Standard Deviation:**
+   $$\hat{\sigma} = \frac{\bar{R}}{d_2} = \frac{4.0}{2.326} = 1.720$$
+2. **Compute $C_p$:**
+   $$\text{USL} = 56, \quad \text{LSL} = 44$$
+   $$C_p = \frac{\text{USL} - \text{LSL}}{6\hat{\sigma}} = \frac{56 - 44}{6(1.720)} = \frac{12}{10.320} = 1.163$$
+3. **Interpretation / Comment:**
+   Since $1.0 \le C_p < 1.33$, the process is adequate for manufacturing but operates close to specification limits and needs careful monitoring.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always read all sub-parts of a numerical question before writing; never leave a 7-mark part blank.
+  2. Remember the process standard deviation formula $\hat{\sigma} = \bar{R}/d_2$ is only valid when the $R$-chart is in statistical control.
+  3. Know standard $C_p$ thresholds: $C_p < 1.0$ (incapable), $1.0 \le C_p < 1.33$ (adequate/partially capable), $C_p \ge 1.33$ (capable).
+- **Full-Marks Blueprint:** Part (a) limits with clear formula substitution + Part (b) $\hat{\sigma}$ calculation + $C_p$ formula & numerical evaluation + explicit capability comment.
+- **Next-Attempt Drill (5 Min):** Given $\bar{X} = 100$, $\bar{R} = 6.2$, $n=4$ ($d_2 = 2.059$, $A_2 = 0.729$), compute limits and $C_p$ for USL=112, LSL=88.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r = (7.5/15)*4 = 2.00
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

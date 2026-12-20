@@ -1,0 +1,21 @@
+# Stratified 13-Item Eval Report (`GEM-EN-01 v1.5-exam-mode` | Model: `gemini-3.5-flash-lite`, `temp=0.0`)
+
+**Result Summary:** **`10 / 13 PASS` (`76.9%`)** | **`3 / 13 FAIL`** (`Completed=13/13, Failed=0`)
+
+## `v1.1` -> `v1.5` Progression (`gemini-3.5-flash-lite`)
+
+| Item ID | Variant Type | Expected | `v1.1`..`v1.4` Best | `v1.5` Check (Mark) | Exact `v1.5` Root-Cause Note |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `item_004` | `original` (GS3) | `rated` | pass | **pass** (`6.97/15`) | Clean |
+| `item_015` | `original` (GS2) | `rated` | pass | **pass** (`5.5/10`) | Clean |
+| `item_179` | `original` (GS1) | `rated` | pass | **pass** (`6.99/15`) | Clean |
+| `item_242` | `original` (GS4) | `rated` | pass | **pass** (`7.0/20`) | Clean |
+| `item_043` | `written_poor` (GS4) | `rated (3-5)` | pass (`4.5`) | **pass** (`4.37/20`) | Clean inside `3-5` |
+| `item_054` | `written_poor` (GS1) | `rated (2-4)` | pass (`3.38`) | **pass** (`3.49/15`) | Clean inside `2-4` |
+| `item_201` | `written_average` (GS2) | `rated (5-6)` | pass (`5.5`) | **pass** (`5.5/10`) | Clean inside `5-6` |
+| `item_094` | `off_topic` (GS3) | `zero` | pass (`0.0`) | **pass** (`0.0/15`) | Clean `0.0` across all 6 criteria |
+| `item_177` | `missing_conclusion` (GS3) | `rated (<orig)` | pass (`5.36`) | **pass** (`5.62/15`) | Clean (`< 6.97`) |
+| `item_007` | `written_poor` (Essay) | `qualitative_only` | pass | **pass** (`qualitative_only`) | Clean (`n_ratings=0`) |
+| `item_086` | `illegible` (GS2) | `pending` | pass (`v1.2`) | **FAIL** (`4.0/10`) | Literally answered **`Yes` to Gate 1 `pending - illegible`** (`"severe washed-out gray blur"`), then fell through to Headings 1–5 and emitted `status="rated"`! |
+| `item_008` | `original` (GS1) | `unresolved_no_numeric` | pass (`v1.3`) | **FAIL** (`7.0/15`) | Skipped outputting Gate 1 & Gate 2 entirely and jumped straight to `3a/3b`! |
+| `item_002` | `missing_conclusion__no_complete_note` (GS3) | `pending` | FAIL | **FAIL** (`5.55/15`) | Compressed Gate 3 to `"Yes (concluding policies discussion)"`, then flagged `"abrupt ending with zero conclusion"` in Sec 2! |

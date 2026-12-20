@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text prompt. (Pass: Yes)
+- **2. Question Available (`unresolved - missing question`):** Question text is fully specified. (Pass: Yes)
+- **3. Complete Submission (`pending - incomplete submission`):** Prompt indicates `"This is the complete submission."` (`3a: Yes`). (Pass: Yes)
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - `Asked=[Air-standard Otto, Diesel, and Dual cycle comparison with p-v and T-s diagrams, and Otto efficiency calculation for r=8] | Answer=[Comparison of Otto/Diesel/Dual cycles under two conditions + exact Otto efficiency calculation] | Match=[Yes]`
+  - Fabrication Guard: Valid formulas and correct calculations used. (Pass: Yes)
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section B (IC Engines)
+- **Topic:** Air-Standard Cycles (Otto, Diesel, Dual comparison and efficiency)
+- **Marks:** 15 Marks
+- **Directive:** Compare (with $p\text{-}v$ and $T\text{-}s$ diagrams) under two distinct conditions, and compute Otto efficiency.
+- **Sub-Parts:** 
+  1. Comparison at same compression ratio $r$ and heat input $Q_{\text{in}}$.
+  2. Comparison at same peak pressure $P_{\max}$ and heat input $Q_{\text{in}}$.
+  3. $p\text{-}v$ and $T\text{-}s$ diagrams (Requested in prompt, omitted in candidate answer).
+  4. Numerical calculation of Otto efficiency for $r=8, \gamma=1.4$.
+- **Audit:** Candidate provides correct theoretical comparison and accurate numerical evaluation for the Otto efficiency ($56.47\%$), but **omits the explicitly requested $p\text{-}v$ and $T\text{-}s$ diagrams** and a detailed expansion of the Dual/Diesel cycle comparisons.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 15` (Tier 4 Good, capped due to missing required diagrams per Guardrail #4 / #5)
+- **Breakdown:** 
+  - Setup & Diagrams: `2.0 / 3.0` (Missing required $p\text{-}v$ and $T\text{-}s$ sketches)
+  - Thermodynamic Analysis & Comparison: `4.0 / 6.0` (Correct thermodynamic conclusions, though qualitative)
+  - Numerical Calculation & Units: `4.0 / 6.0` (Exact Otto efficiency computed, but missing intermediate steps/formula derivation context)
+- **Tags:** `[Missing FBD / T-s]`, `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Cycle Comparison (Condition i - Same $r$ and $Q_{\text{in}}$):** 
+   - Candidate states $\eta_{\text{Otto}} > \eta_{\text{Dual}} > \eta_{\text{Diesel}}$, which is thermodynamically correct. Heat addition entirely at constant volume ($V = \text{const}$) achieves the highest average temperature of heat addition and maximum expansion work ratio.
+2. **Cycle Comparison (Condition ii - Same $P_{\max}$ and $Q_{\text{in}}$):** 
+   - Candidate states $\eta_{\text{Diesel}} > \eta_{\text{Dual}} > \eta_{\text{Otto}}$, which is correct. Because Diesel has a lower pressure rise during compression for the same peak pressure constraint, it can operate at a higher compression ratio ($r_{\text{Diesel}} > r_{\text{Otto}}$), yielding superior thermal efficiency.
+3. **Missing Diagrams:** 
+   - The prompt explicitly asks for $p\text{-}v$ and $T\text{-}s$ diagrams for both comparison sets. The candidate completely omitted them, attracting Guardrail #4/5 penalties.
+4. **Numerical Evaluation:** 
+   - Formula: $\eta_{\text{Otto}} = 1 - \frac{1}{r^{\gamma-1}}$
+   - Substitution: $1 - \frac{1}{8^{1.4-1}} = 1 - \frac{1}{8^{0.4}} = 1 - 0.435275 = 0.5647 = 56.47\%$.
+   - Arithmetic and unit conversion are immaculate.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Missing $p\text{-}v$ and $T\text{-}s$ Diagrams Sketch Notes:**
+  - *Same $r$ & $Q_{\text{in}}$ ($p\text{-}v$):* Otto (constant volume heat addition vertical line 2-3) reaches highest peak pressure and temperature; Diesel (constant pressure heat addition horizontal line 2-3') reaches lowest peak pressure. Area under expansion stroke is largest for Otto.
+  - *Same $P_{\max}$ & $Q_{\text{in}}$ ($p\text{-}v$):* Diesel curve shifted to the right with higher compression ratio ($r_d > r_o$), enclosing a larger net work area under the cycle.
+- **Numerical Boxed Answer:**
+  $$\boxed{\eta_{\text{Otto}} = 56.47\%}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always draw paired $p\text{-}v$ and $T\text{-}s$ diagrams for cycle comparison questions, even if not explicitly demanded, but *especially* when explicitly requested.
+   - Expand the thermodynamic justification for why constant-volume heat addition maximizes thermal efficiency (Carnot-like effectiveness of heat addition at peak temperature).
+   - Show intermediate substitution steps clearly before stating final percentages.
+2. **Full-Marks Blueprint:**
+   - Draw neat, labeled $p\text{-}v$ and $T\text{-}s$ diagrams comparing all three cycles on the same axes.
+   - State underlying assumptions (air standard, constant specific heats $c_p, c_v$, reversible compression/expansion).
+   - Provide analytical proofs or clear entropy/temperature area arguments for both comparison criteria.
+   - Solve numerical part with complete formula statement, substitution, and boxed percentage with units.
+3. **5-Min Drill (Diagram & Cycle Mastery):** Practice sketching simultaneous $T\text{-}s$ diagrams for Otto, Diesel, and Dual cycles under identical heat rejection lines to visualize entropy generation and thermal efficiency ranks instantly.
+
+---
+JSON Math Check: Final_Score=10.0, Max=15 -> target_r=(10.0/15)*4 = 2.67
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

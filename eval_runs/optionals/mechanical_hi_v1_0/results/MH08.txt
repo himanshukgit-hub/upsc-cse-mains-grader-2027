@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ, कोई अस्पष्टता नहीं (`Yes` - पास)।
+2. **Question Available:** प्रश्न उपलब्ध है (`No` - पास)।
+3. **Complete Submission:** `"This is the complete submission."` (`3a=Yes`) उपस्थित है (`Yes` - पास)।
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked=[R134a VCRS cycle, 5 TR, mass flow rate, compressor work, COP_R, Carnot COP comparison, p-h diagram] | Answer=[R134a VCRS calculations for m_dot, W_c, COP_R with correct enthalpy values] | Match=Yes`
+   - Gate 4 Fabrication Guard लागू नहीं क्योंकि सूत्र सही हैं।
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** यांत्रिक अभियांत्रिकी वैकल्पिक प्रश्नपत्र II (खंड B — प्रशीतन एवं वातानुकूलन / RAC)।
+- **विषय:** वाष्प-संपीडन प्रशीतन प्रणाली (VCRS) प्रदर्शन विश्लेषण।
+- **अंक:** 15 अंक।
+- **उप-भाग:** (1) $p\text{–}h$ आरेख स्केच, (2) द्रव्यमान प्रवाह दर ($\dot{m}$), (3) संपीडक शक्ति ($W_c$), (4) $COP_R$ गणना, तथा (5) कार्नो COP से तुलना।
+- **ऑडिट:** उम्मीदवार ने शीतलन क्षमता ($5\text{ TR} = 17.5835\text{ kW}$), प्रशीतन प्रभाव ($RE = 150\text{ kJ/kg}$), $\dot{m}$, $W_c$, और $COP_R$ सही हल किए हैं। **परंतु स्पष्ट रूप से मांगे गए $p\text{–}h$ आरेख और कार्नो COP तुलना को छोड़ दिया गया है।**
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** **7.0 / 15** *(Band: Tier 2 / Omitted Sub-Part & Missing Diagram Hard-Override)*
+- **Breakdown:** स्थापना व मूल सूत्र `2.5/4.5` + संख्यात्मक गणना व मात्रक `3.5/5.5` + छूटे हुए उप-भाग ($p\text{–}h$ आरेख व कार्नो तुलना) `1.0/5.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Missing p-h Diagram]`, `[Directive Misread]`
+- **Active Cap Applied:** गार्डरेल #2 व #4 के अनुसार छूटे हुए उप-भाग ($p\text{–}h$ स्केच व कार्नो COP तुलना) के कारण स्कोर **अधिकतम `<=7.5/15`** पर सीमित है।
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **शीतलन क्षमता व प्रशीतन प्रभाव ($RE$):** 
+   - $Q_L = 5 \times 3.5167 = 17.5835\text{ kW}$ (सटीक TR रूपांतरण)।
+   - $RE = h_1 - h_4 = 392 - 242 = 150\text{ kJ/kg}$ (सही)।
+2. **द्रव्यमान प्रवाह दर व संपीडक शक्ति:**
+   - $\dot{m} = \frac{17.5835}{150} = 0.1172\text{ kg/s}$ (सटीक)।
+   - $W_c = \dot{m}(h_2 - h_1) = 0.1172 \times (427 - 392) = 4.102\text{ kW}$ (सटीक)।
+3. **$COP_R$:**
+   - $COP_R = \frac{h_1 - h_4}{h_2 - h_1} = \frac{150}{35} = 4.286$ (सटीक)।
+4. **छूटे हुए तत्व:** 
+   - $p\text{–}h$ आरेख (`1-2-3-4` लूप) नहीं बनाया गया।
+   - $T_evap = -10^\circ\text{C}$ ($263.15\text{ K}$) व $T_cond = 40^\circ\text{C}$ ($313.15\text{ K}$) के आधार पर कार्नो COP ($\frac{T_L}{T_H - T_L} = \frac{263.15}{50} = 5.263$) से तुलना नहीं की गई।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **$p\text{–}h$ आरेख विवरण:** संतृप्ति वक्र के नीचे वाष्पित्र निर्गम ($1$, संतृप्त वाष्प, $h_1 = 392$), संपीडक निर्गम ($2$, अतितापित वाष्प, $h_2 = 427$), संघनित्र निर्गम ($3$, संतृप्त द्रव) और थ्रॉटलिंग वाल्व निर्गम ($4$, द्वि-फेजी मिश्रण, $h_3=h_4=242$) को $p\text{–}h$ तल पर दर्शाना आवश्यक था।
+- **कार्नो तुलना:** 
+  $$COP_{\text{Carnot}} = \frac{T_L}{T_H - T_L} = \frac{263.15\text{ K}}{(313.15 - 263.15)\text{ K}} = \frac{263.15}{50} = 5.263$$
+  चूंकि वास्तविक $COP_R (4.286) < COP_{\text{Carnot}} (5.263)$, परिणाम ऊष्मागतिक रूप से संगत और स्वीकार्य है।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रश्न में स्पष्ट रूप से मांगे गए चक्र आरेख ($p\text{–}h$ या $T\text{–}s$) को कभी न छोड़ें।
+  2. तापमान मानों ($T_1, T_2$) का उपयोग कर कार्नो COP की गणना और वास्तविक $COP$ से तुलना अनिवार्य रूप से करें।
+  3. अंतिम उत्तरों में मात्रक (`kW`, `kg/s`) स्पष्ट रूप से बॉक्स में लिखें।
+- **खाका (Structure):** 
+  (अ) दिया गया डेटा व $p\text{–}h$ स्केच $\rightarrow$ (ब) $Q_L$ व $RE$ $\rightarrow$ (स) $\dot{m}$ व $W_c$ $\rightarrow$ (द) $COP_R$ $\rightarrow$ (य) कार्नो सीमा जांच ($COP_R < COP_{\text{Carnot}}$)।
+- **5-मिनट अभ्यास:** $T_evap = -15^\circ\text{C}$ और $T_cond = 45^\circ\text{C}$ के साथ R134a चक्र के लिए समान चरणों का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.866
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No)
+2. **Question Available:** No (`unresolved - missing question` = No)
+3. **Complete Submission:** Yes (`pending - incomplete submission` = No)
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked: Explain the Capital Asset Pricing Model (CAPM) and its role in estimating a firm's cost of equity (Financial Management, Paper I).
+   - Answer: Plate tectonics, lithosphere, subduction zones, Wadati-Benioff seismic zones, Andes volcanic arcs (Geology / Geography GS-I).
+   - **Match = No** (Complete subject mismatch; candidate has provided a Geography answer to a Financial Management question).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management)
+- **Topic:** Capital Asset Pricing Model (CAPM) & Cost of Equity ($k_e$)
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Explain
+- **Sub-Parts:** (1) Explain CAPM; (2) Role in estimating a firm's cost of equity.
+- **Audit:** Complete subject mismatch (`Match = No`). The candidate's response discusses physical geology (plate tectonics, subduction, seismicity) instead of corporate finance and valuation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic Zero Tier)*
+- **Breakdown:** 
+  - Demand: `0.0 / 2.5`
+  - Accuracy: `0.0 / 2.0`
+  - Analysis: `0.0 / 2.5`
+  - Evidence: `0.0 / 1.5`
+  - Clarity: `0.0 / 1.0`
+  - Synthesis: `0.0 / 0.5`
+- **Pitfall Tags:** 
+  - `[Off-Topic / Zero]`
+  - `[Sub-Part Ignored]`
+  - `[Generic MBA / GS-Essay Trap]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Core Theory:** The candidate provides an introductory paragraph on lithospheric plates and tectonic subduction, which is completely irrelevant to financial economics or corporate finance.
+- **Analytical Depth & Quantitative Mechanics:** CAPM formula ($k_e = R_f + \beta(R_m - R_f)$), systematic risk ($\beta$), market risk premium, and cost of equity estimation are entirely missing.
+- **Conclusion:** Concludes with geological mountain-building processes rather than managerial investment and valuation decisions.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **CAPM Equation:** $k_e = R_f + \beta(R_m - R_f)$, defining risk-free rate ($R_f$), beta ($\beta$), and market risk premium ($R_m - R_f$).
+2. **Systematic vs. Unsystematic Risk:** Explanation of how CAPM prices only systematic (market-wide) risk, assuming unsystematic risk is diversified away.
+3. **Cost of Equity Role:** Used as the minimum required rate of return for equity shareholders and as a core component in calculating weighted average cost of capital (**WACC**).
+4. **Empirical Limitations:** Roll's Critique, single-factor constraints, and multi-factor alternatives (**Fama-French 3-Factor Model**).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the question paper carefully to ensure Paper I Financial Management questions are not answered with GS Paper I Geography content.
+  2. State the exact CAPM equation and define all variables clearly.
+  3. Explain the managerial application of $k_e$ in capital budgeting (discount rate for equity cash flows) and WACC computation.
+- **Quant Blueprint:** 
+  $$\text{Cost of Equity } (k_e) = R_f + \beta_L [E(R_m) - R_f]$$
+  Where $R_f = 6.5\%$ (10-yr G-Sec yield), $\beta = 1.2$, $E(R_m) - R_f = 7\% \implies k_e = 6.5\% + 1.2(7\%) = 14.9\%$.
+- **5-Min Drill:** Write out the assumptions of CAPM (frictionless markets, rational investors, single-period horizon) and contrast its single-factor beta with arbitrage pricing theory (APT).
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.0
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

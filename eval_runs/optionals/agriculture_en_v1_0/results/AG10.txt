@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (text input).
+2. **Question Available:** No (question explicitly provided).
+3. **Complete Submission:** Yes (`"This is the complete submission."` + conclusion present).
+4. **Topic Match:** Yes (Matches Paper II Horticulture — Training and Pruning in orchards). Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper II, Section B (Horticulture & Orchard Management)
+- **Topic:** Training and Pruning in Commercial Fruit Orchards
+- **Marks / Word Limit:** 10M / 150 words
+- **Directive:** Discuss (Examine the objectives, physiological impacts, and commercial significance of both practices).
+- **Sub-Parts:** (1) Importance of Training (framework building), (2) Importance of Pruning (canopy management, yield/quality regulation).
+- **Schematic & Cultivar Audit:** Adequate conceptual write-up, but omits specific training systems (Central Leader, Open Center, Tatura Trellis, Espalier) and commercial fruit crop examples (e.g., apple, mango, grapes).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` *(Average Baseline)*
+- **Breakdown:** Demand: 1.8/4 | Accuracy: 1.8/4 | Analysis: 1.8/4 | Evidence: 1.8/4 | Clarity: 1.8/4
+- **Pitfall Tags:** 
+  - `[No Cultivar / Pathogen / Agent Anchor]`
+  - `[Assertion Without Agronomic Quantification]`
+  - `[Missing Mechanism / Breeding Scheme]` (lacks specific training system nomenclature and physiological sink-source balance details).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Defines training and pruning correctly as structural and regulatory orchard management tools, establishing a clear conceptual baseline.
+- **Body:** Correctly identifies that training builds a strong scaffold branch framework during early growth, while pruning removes dead/diseased wood and manages the canopy. Mentions sunlight interception, air circulation, and pest reduction. However, it remains at a generalist level without naming specific commercial training systems (e.g., modified central leader for apple, open center for stone fruits, or high-density trellis systems) or explaining the physiological shift in C:N ratio and sink-source dynamics.
+- **Conclusion:** Implicitly wraps up with fruit size and yield enhancement, though it lacks a forward-looking linkage to High-Density Planting (HDP) and mechanization.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Commercial Training Systems:** Mentioning specific architectures such as *Modified Central Leader* (apple/pear), *Open Center* (peach/plum), or *Trellis / Kniffin* systems for high-density orcharding (HDP).
+2. **Physiological Mechanism:** Explaining how pruning removes apical dominance, stimulates lateral bud break via cytokinin redistribution, and optimizes carbohydrate partitioning (Source-Sink ratio) for fruit quality (TSS, color).
+3. **Crop-Specific Pruning Nuance:** Citing crop examples where pruning time dictates yield (*e.g., spur pruning in grapes, post-harvest renewal pruning in guava or rejuvenation of old mango orchards*).
+4. **Modern Mechanization Link:** Connecting training/pruning geometry to automated canopy management and robotic harvesting in modern commercial horticulture.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Name specific training architectures (Open Center, Central Leader, Trellis) depending on the fruit crop.
+  2. Integrate physiological mechanisms (apical dominance, C:N ratio, light extinction coefficient).
+  3. Cite commercial examples (e.g., Apple HDP on M9 rootstock).
+- **Topper Skeleton (150w):**
+  - *Line 1 Hook:* Training establishes the structural framework, while pruning regulates source-sink balance and canopy light interception in commercial orchards.
+  - *Body / Systems:* Early scaffold selection (e.g., Modified Central Leader in pome fruits; Open Center in stone fruits) ensures light distribution ($>30\%$ PAR penetration). Pruning removes water sprouts and diseased wood, lowering pest incidence (*EIL* control).
+  - *Physiological Impact:* Shifts C:N ratio, enhances floral bud differentiation, and maximizes fruit size/TSS in High-Density Planting (HDP).
+- **5-Min Drill:** Practice writing a 4-line comparative table or bulleted breakdown distinguishing Training (architecture, non-fruiting phase, permanent) from Pruning (maintenance, annual, fruiting phase) with two crop examples.
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+
+```json
+{"status":"rated","paper":"AGRI-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

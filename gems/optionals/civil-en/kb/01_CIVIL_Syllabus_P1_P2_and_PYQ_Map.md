@@ -1,0 +1,49 @@
+# 01 — UPSC CSE Civil Engineering Optional Syllabus, Paper Architecture & PYQ Map (2027)
+
+## Exam Architecture (500 Marks Total: Paper I + Paper II)
+- **Paper Structure:** `250 Marks` each, `3 Hours`. `8` questions across **Section A (`Q1–Q4`)** and **Section B (`Q5–Q8`)**.
+- **Mandatory Rules:**
+  - Attempt **`5` questions** total: **`Q1`** (`5 × 10M = 50M`) & **`Q5`** (`5 × 10M = 50M`) are **compulsory**.
+  - Attempt **`3` remaining questions**, choosing **at least `1` from Section A (`Q2–Q4`) and `1` from Section B (`Q6–Q8`)** (`50M` split as `20M + 15M + 15M`, `20M + 20M + 10M`, or `15M + 15M + 20M`).
+- **Civil Engineering Examiner Mindset:** Objective **STEM step-marking** with NO `70%` humanities ceiling. Equilibrium-verified derivations, clean FBDs/SFD/BMD/Mohr's circles, explicit **`IS 456:2000`** / **`IS 800:2007`** / **`IRC`** code checks, and consistent SI units routinely earn **`9.0–10.0 / 10`**, **`13.5–15.0 / 15`**, and **`18.0–20.0 / 20`**, propelling top rankers to **`295–345 / 500`**.
+
+---
+
+## Paper I: Engineering Mechanics, Structures, RCC, Steel & Geotechnical Engineering (`250M`)
+### Section A (`Q1–Q4`)
+1. **Engineering Mechanics, Strength of Materials & Structural Analysis:**
+   - **Engineering Mechanics:** Units & dimensions, SI system; Laws of equilibrium, **Free Body Diagrams (FBDs)**, coplanar & spatial force systems, **friction**, trusses (method of joints & sections), virtual work, kinematics & kinetics of particles/rigid bodies, **moment of inertia**, D'Alembert's principle, impulse-momentum.
+   - **Strength of Materials (SOM):** Simple stresses & strains, elastic constants ($E, G, K, \nu$), thermal stresses; **Compound stress & Mohr's circle** (principal stresses/strains, maximum shear stress); **Shear Force & Bending Moment Diagrams (SFD & BMD)** for determinate beams; Theory of simple bending ($\frac{M}{I} = \frac{\sigma}{y} = \frac{E}{R}$), shear stress distribution across rectangular/I/circular sections; Torsion of circular shafts ($\frac{T}{J} = \frac{\tau}{r} = \frac{G\theta}{L}$); **Columns & struts** (Euler & Rankine formulae); Deflection of beams (Macaulay's, moment-area, conjugate beam); Theories of failure.
+   - **Structural Analysis:** Static & kinematic indeterminacy ($D_s, D_k$); **Castigliano's theorems**, unit load method; Rolling loads & **Influence Line Diagrams (ILDs)**; Indeterminate beams & frames via **Slope-Deflection**, **Moment Distribution (Hardy Cross)**, **Kani's method**, **Matrix stiffness & flexibility**; Three-hinged & two-hinged arches, suspension cables; **Plastic analysis** (shape factor, collapse load $W_c$ by upper/lower bound theorems).
+2. **Design of Structures: Steel, Concrete & Masonry:**
+   - **Structural Steel Design (`IS 800:2007` Limit State):** Bolted & welded connections (eccentric brackets, fillet/butt welds); **Tension members** (yielding $T_{dg}$, rupture $T_{dn}$ with shear lag $\beta$, block shear $T_{db}$); **Compression members** (buckling curves a–d, lacing & battening); **Beams** (laterally supported/unsupported, web buckling & crippling); Plate girders (web stiffeners); Column bases (slab & gusseted).
+   - **Reinforced Concrete & Prestressed Concrete (`IS 456:2000`, `IS 1343`):** Limit state of collapse & serviceability; Singly & doubly reinforced beams, T-beams; Shear, bond & torsion design; **One-way & two-way slabs**; **Axially & eccentrically loaded columns** (short & slender, $P_u\text{–}M_u$ interaction); **Isolated & combined footings**; Retaining walls (cantilever/counterfort); **Prestressed concrete** (pre-/post-tensioning, losses, Magnel/Guyon, load-balancing).
+
+### Section B (`Q5–Q8`)
+3. **Soil Mechanics & Foundation Engineering (Geotechnical Engineering):**
+   - **Soil Properties & Classification:** Phase relationships ($e, n, S, w, G_s, \gamma_d, \gamma_{\text{sat}}, \gamma'$), Atterberg limits ($I_P, I_L, I_C$), Unified/IS soil classification, **compaction** (Standard/Modified Proctor, OMC, ZAV line).
+   - **Permeability, Seepage & Consolidation:** **Darcy's law**, constant/falling head tests, stratified permeability ($k_H, k_V$); **Flow nets** ($\Delta h$, uplift, exit gradient, piping/quicksand $i_c = (G-1)/(1+e)$); **Effective stress** ($\sigma' = \sigma - u$); **Terzaghi 1D consolidation** ($c_v, m_v, C_c$, $T_v = c_v t/d^2$, primary & secondary settlement).
+   - **Shear Strength & Earth Pressure:** **Mohr–Coulomb failure criterion** ($\tau_f = c' + \sigma'\tan\phi'$), UU/CU/CD triaxial tests, UCC, vane shear, pore pressure parameters $A, B$; **Slope stability** (infinite slopes, Swedish slip circle, Taylor stability number); **Rankine & Coulomb earth pressures** ($K_a, K_0, K_p$, surcharge, layered/submerged backfill).
+   - **Foundations:** **Terzaghi, Meyerhof & IS 6403 bearing capacity**, water table correction, plate load test; **Pile foundations** (static $\alpha/\beta$, dynamic Engineering News/Hiley, group efficiency, negative skin friction); Well foundations & soil stabilization/geosynthetics.
+
+---
+
+## Paper II: Construction Management, Fluid Mechanics, Hydrology, Environmental & Transportation (`250M`)
+### Section A (`Q1–Q4`)
+1. **Construction Technology, Equipment, Planning & Management:**
+   - Building materials (OPC/blended cements, concrete mix design `IS 10262`, workability, durability, NDT, masonry, timber, steel, sustainable/recycled aggregates); Construction equipment (earthmoving, concreting, cranes); **Project Management:** Bar charts, **CPM** (EST, EFT, LST, LFT, Total/Free/Independent float, crashing/time-cost optimization), **PERT** ($t_e = (t_o+4t_m+t_p)/6$, $\sigma^2$, $Z$-probability), resource leveling, construction safety & quality control.
+2. **Fluid Mechanics, Open Channel Flow & Hydraulic Machines:**
+   - Fluid properties, hydrostatics (manometers, curved submerged surfaces, buoyancy/metacentric height); **Kinematics & Dynamics:** Continuity, stream function $\psi$, velocity potential $\phi$, **Euler & Bernoulli equations**, Venturimeter, Orificemeter, Pitot tube; **Laminar & Turbulent Flow:** Hagen–Poiseuille, Darcy–Weisbach ($h_f = fLV^2/(2gD)$), Moody chart, pipe networks (Hardy Cross), water hammer; **Dimensional Analysis:** Buckingham $\Pi$-theorem, Froude/Reynolds/Mach/Weber similitude; **Open Channel Flow (OCF):** Chezy & Manning ($V = \frac{1}{n}R^{2/3}S^{1/2}$), most economical sections, **Specific Energy & Momentum**, critical depth ($Fr=1$), **Gradually Varied Flow (GVF)** profiles ($M_1\text{–}M_3, S_1\text{–}S_3$), **Hydraulic Jump** (Belanger equation, energy loss); **Hydraulic Machines:** Pelton, Francis, Kaplan turbines & centrifugal pumps (velocity triangles, specific speed, cavitation/NPSH).
+3. **Hydrology & Water Resources Engineering:**
+   - Hydrological cycle, precipitation (Thiessen polygon, isohyetal, DAD, missing rainfall); Abstractions (evaporation, infiltration $\phi$-index & Horton); **Hydrographs:** Baseflow separation, **Unit Hydrograph (UH)** theory, S-curve; **Flood Estimation & Routing:** Rational formula, Gumbel extreme value, **Muskingum channel routing** ($C_0, C_1, C_2$); **Groundwater:** Confined/unconfined aquifers (Thiem & Dupuit), specific yield; **Irrigation & Canal Design:** Duty–delta ($D = 8.64 B/\Delta$), consumptive use, **Kennedy & Lacey silt theories**, unlined/lined canals, **Khosla's theory** (exit gradient), gravity dams (elementary profile, uplift, stability) & spillways.
+
+### Section B (`Q5–Q8`)
+4. **Environmental Engineering:**
+   - **Water Supply:** Population forecasting, water demand, quality standards (`IS 10500:2012`), intake/sedimentation (Stokes' law, overflow rate $v_s = Q/A_s$), coagulation–flocculation, **Slow & Rapid Sand Filters** (backwashing, head loss), disinfection (chlorination, $CT$, breakpoint); **Wastewater Engineering:** Sewer design (self-cleansing velocity, Manning partial flow), **BOD kinetics** ($BOD_t = L_0(1 - 10^{-k_D t})$, temperature correction $\theta = 1.047$), COD; **Activated Sludge Process (ASP)** ($F/M$, $\theta_c$, SVI, recirculation $R$), trickling filters, UASB, oxidation ponds, sludge digestion; **Solid Waste & Air/Noise Pollution:** MSW (composting, sanitary landfill, leachate), Gaussian plume dispersion, plume rise, ambient air standards, noise ($L_{eq}$ dB(A)).
+5. **Transportation Engineering & Surveying (Geomatics):**
+   - **Highway Geometric Design (`IRC:73`):** **SSD**, **OSD**, intermediate sight distance, horizontal curves (superelevation $e + f = V^2/(127R)$, widening, transition spiral length), vertical curves (summit & valley); **Traffic Engineering:** Speed-flow-density (Greenshields), **Webster signal design**, rotary (`IRC:65`); **Pavement Design (`IRC:37`, `IRC:58`):** CBR flexible design, Westergaard wheel-load & Bradbury temperature stresses, Marshall mix design ($G_{mm}, V_a, VMA, VFB$); **Railways & Airports:** Equilibrium cant, negative cant, turnout, ICAO runway length corrections; **Surveying & Geomatics:** Chain/compass bearings, local attraction, **Theodolite traversing (Bowditch & Transit rules)**, leveling (HI / Rise-Fall, curvature & refraction), **tacheometry**, curves (Rankine deflection angles), photogrammetry (relief displacement, scale), GIS/GPS/Total Station/LiDAR basics.
+
+## High-Yield PYQ Patterns (CSE 2020–2025)
+1. **Design + Code Check Pairs:** RCC beam/column/footing design per **`IS 456:2000`** with explicit $x_{u,\max}/d$, $\tau_c$ vs $\tau_v$, $A_{st,\min}$, and deflection $L/d$ checks; Steel tension/compression per **`IS 800:2007`**.
+2. **Graphical-Analytical Pairs:** SFD/BMD peaks + elastic deflection; Mohr's circle + principal orientations; PERT network + probability; GVF profile + hydraulic jump energy loss.
+3. **Tabular Design Computations:** Unit hydrograph ordinates, Muskingum routing table, Bowditch traverse adjustment table, and ASP/RSGF sizing checks.

@@ -1,0 +1,20 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Pixel Sharpness:** `No` (Body sentences are crisp and legible).
+2. **Question Available:** `Yes` (Provided in prompt and matched against image Q14).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `No`
+   - `3b.` Final handwritten line of last image (verbatim): `"Potential impact of fisheries and seaweed aquaculture:"` (Mid-sentence/sub-heading cutoff). `No`
+   - `3c.` Since `3a=No` AND `3b=No`, **STOP IMMEDIATELY** per Exam Mode incomplete submission rule. Skip Headings 1–5 and numeric marks; issue hold feedback.
+
+### Hold Report: Pending Incomplete Submission
+The submitted image cuts off mid-answer after only a few opening lines (*"The fisheries sector is the key contributor..."* followed by a boxed heading and blank space). Because the answer is severely incomplete and lacks the body, second sub-part (*sunrise sector factors*), and conclusion, it cannot be fully graded at this stage.
+
+- **Status:** `pending - incomplete submission`
+- **Paper:** GS-III
+- **Max Marks:** 15
+
+Please upload the full handwritten pages containing the complete answer to receive a detailed evaluation and score breakdown.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-III","max_marks":15,"criteria":[]}
+```

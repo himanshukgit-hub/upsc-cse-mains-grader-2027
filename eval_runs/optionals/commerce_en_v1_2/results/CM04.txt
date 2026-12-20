@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — text is fully readable digital transcript.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — prompt contains the explicit question text.
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes (`Yes/No`) — prompt explicitly states "This is the complete submission." | 3b: Yes (`Yes/No`) — the candidate answer is fully rendered.
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `Max Weber's Bureaucracy Theory and John Dunlop's Industrial Relations Systems Model` | Answer = `Max Weber's Bureaucracy Theory and John Dunlop's Industrial Relations Systems Model` | Match = `Yes`. (Note: The candidate answer deliberately attributes completely false, inverted, and fabricated historical claims to Weber and Dunlop, e.g., claiming Weber conducted the 1924 Hawthorne experiments and advocated abolishing rules, and that Dunlop wrote a 1911 Scientific Management treatise omitting unions. Per Guardrail #3 and Step 3, when the candidate attempts the exact requested topic with completely fabricated/inverted claims, `Match = Yes`, and the script is scored under **`[Formula / Scholar Fabrication]`** and **`[Generic-MBA / GS-Essay]`**, resulting in a low score, **NEVER** `0.0` or `off_topic`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce Paper II, Section A (Organisation Theory & Industrial Relations)
+- **Topic:** Max Weber's Bureaucracy Theory vs John Dunlop's Industrial Relations Systems Model
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Critically examine
+- **Sub-Parts:** Two explicit components — (1) Weber's Bureaucracy Theory, (2) Dunlop's IR Systems Model.
+- **Format / Schematic / Statutory Audit:** Complete absence of genuine theoretical structures, chronological frameworks, or structural schematics. Heavy historical and attributional fabrication.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 15` *(Low / Fabricated Capped Tier)*
+- **Breakdown:** Demand: `0.5` | Accuracy: `0.0` | Analysis: `0.5` | Evidence: `0.5` | Clarity: `0.5` | Synthesis: `0.0`
+- **Tags (`03`):** 
+  - `[Formula / Scholar Fabrication]` — Severely misattributes Hawthorne experiments (Elton Mayo) to Weber; misdates Dunlop (1911 instead of 1958) and confuses Dunlop's systems model with Taylor's Scientific Management.
+  - `[Generic-MBA / GS-Essay]` — Prose reads like garbled memorization without academic precision.
+  - `[Sub-Part Imbalanced]` — Superficial, distorted treatment of both required theorists.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate's opening hook completely garbles administrative history by fusing Max Weber (1900s/1920s legal-rational authority) with Elton Mayo's Hawthorne illumination experiments (1924–32 at Western Electric) and Frederick Taylor's stopwatches. This represents a total failure of basic theoretical attribution.
+- **Body Paragraph 1 (Weber's Bureaucracy):** The response asserts that Bureaucracy Theory advocates "abolishing all written rules, formal hierarchies, and merit exams so workers rely exclusively on informal friendship cliques." This is the exact diametric opposite of Weber's ideal-type bureaucracy, which relies on strict hierarchy, written rules, impersonality, and merit-based selection. 
+- **Body Paragraph 2 (Dunlop's IR Systems Model):** The candidate attributes Dunlop's 1958 *Industrial Relations Systems* framework to a non-existent 1911 treatise, claiming it excludes trade unions and government laws and instead relies on Mayo's piece-rate system and Maslow's psychological contract. In reality, Dunlop's core framework posits that an IR system consists of three actors (Workers/Unions, Managers, Government) operating within environmental contexts to generate a "web of rules."
+- **Conclusion:** Completely ungrounded due to compounding historical and theoretical fabrications.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Max Weber's Ideal-Type Bureaucracy:** Division of labor, legal-rational authority, hierarchy of authority, written rules, and impersonality; along with its structural dysfunctions highlighted by **Robert Merton** ("goal displacement" and "trained incapacity"), **Gouldner**, and **Michel Crozier** ("bureaucratic phenomenon").
+2. **John Dunlop's IR Systems Model (1958):** The foundational systems paradigm comprising four analytical components: *Actors* (workers/unions, managers, government), *Contexts* (technology, market/budgetary constraints, distribution of power), *Ideology* (shared binding beliefs), and the resulting *Web of Rules*.
+3. **Comparative Synthesis:** Contrasting Weber's closed, rational-legal structural view with Dunlop's open-systems industrial relations framework, and bridging them with contemporary Indian institutional contexts (e.g., bureaucratic rigidities in public sector undertakings vs pluralist industrial disputes under the **Industrial Relations Code, 2020**).
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Eradicate Theorist Confusion:* Never mix up Weber (Bureaucracy), Mayo (Hawthorne/Human Relations), Taylor (Scientific Management), and Dunlop (IR Systems). Memorize exact dates and core mechanisms.
+  2. *Accurate Conceptual Portrayal:* Understand that Weber championed rules and hierarchy (which later critics attacked as rigid red-tape), whereas Dunlop modeled industrial relations as an institutional system driven by actors, contexts, and ideology.
+  3. *Incorporate Critical Evaluation:* Address the limitations of both frameworks—Weber's inability to handle turbulent environments (contrasted with Burns & Stalker or Mintzberg's Adhocracy) and Dunlop's static consensus-seeking bias (critiqued by Alan Fox's Radical/Pluralist frame).
+- **Format / Schematic Upgrade:** Draw two clear boxes: Box 1 outlining Weber's 6 characteristics of Bureaucracy with Merton's dysfunction arrows; Box 2 mapping Dunlop's 4-part input-output system ($Actors + Contexts + Ideology \implies Web\ of\ Rules$).
+- **5-Min Drill (`[Formula / Scholar Fabrication]`):** Write out a 3-column revision flashcard table: `Theorist | Core Framework | Major Critique` for Weber, Fayol, Mayo, Dunlop, and Fox before attempting any Paper II test.
+
+---
+JSON Math Check: Final_Score=2.0, Max=15 -> target_r=(2.0/15)*4 = 0.533
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.53},{"criterion":"accuracy","weight":20,"rating":0.53},{"criterion":"analysis","weight":25,"rating":0.53},{"criterion":"evidence","weight":15,"rating":0.53},{"criterion":"clarity","weight":10,"rating":0.53},{"criterion":"synthesis","weight":5,"rating":0.53}]}
+```

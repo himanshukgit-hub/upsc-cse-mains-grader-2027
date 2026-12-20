@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean typed text input. (`No`)
+2. **Question Available:** Prompt contains the explicit question text and candidate response. (`No`)
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* and the derivation is fully concluded. (`Yes`)
+4. **Topic Match:** Asked = Analytic Geometry (Skew lines distance & line of shortest distance) | Answer = Analytic Geometry (Skew lines distance & line of shortest distance) | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section A (Analytic Geometry - 3D).
+- **Topic:** Shortest distance and line of shortest distance between two skew lines.
+- **Marks:** 15 Marks.
+- **Directive:** Find shortest distance AND equation of the line of shortest distance.
+- **Audit:** The candidate response is cleanly structured into two distinct parts. All algebraic steps, cross-products, scalar triple products, and vector parametric forms are explicitly laid out. Final answers are boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`15.0 / 15`** *(Topper Tier)*
+- **Step-Marking Breakdown:** 
+  - Identification of points and direction vectors: `2.0 / 2.0`
+  - Cross-product ($\mathbf{b}_1 \times \mathbf{b}_2$) and magnitude: `3.0 / 3.0`
+  - Scalar triple product and shortest distance formula execution: `4.0 / 4.0`
+  - Parametric points setup and derivation of line of shortest distance: `4.0 / 4.0`
+  - Final equation simplification and boxed results: `2.0 / 2.0`
+- **Tags (`03`):** None (Completely rigorous, exact, and error-free execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Vector & Point Identification:** 
+   - Line 1: $\mathbf{r} = (3,5,7) + t(1,-2,1) \implies \mathbf{a}_1 = (3,5,7), \mathbf{b}_1 = (1,-2,1)$. Correct.
+   - Line 2: $\mathbf{r} = (-1,-1,-1) + s(7,-6,1) \implies \mathbf{a}_2 = (-1,-1,-1), \mathbf{b}_2 = (7,-6,1)$. Correct.
+2. **Shortest Distance Calculation:**
+   - $\mathbf{a}_2 - \mathbf{a}_1 = (-1-3, -1-5, -1-7) = (-4, -6, -8)$. Correct.
+   - $\mathbf{b}_1 \times \mathbf{b}_2 = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ 1 & -2 & 1 \\ 7 & -6 & 1 \end{vmatrix} = (-2 - (-6))\mathbf{i} - (1 - 7)\mathbf{j} + (-6 - (-14))\mathbf{k} = 4\mathbf{i} + 6\mathbf{j} + 8\mathbf{k}$. Correct.
+   - Magnitude: $|\mathbf{b}_1 \times \mathbf{b}_2| = \sqrt{16 + 36 + 64} = \sqrt{116} = 2\sqrt{29}$. Correct.
+   - Scalar Triple Product: $|(\mathbf{a}_2 - \mathbf{a}_1) \cdot (\mathbf{b}_1 \times \mathbf{b}_2)| = |(-4)(4) + (-6)(6) + (-8)(8)| = |-16 - 36 - 64| = |-116| = 116$. Correct.
+   - Distance $d = \frac{116}{2\sqrt{29}} = \frac{58}{\sqrt{29}} = 2\sqrt{29}$. Correct.
+3. **Line of Shortest Distance:**
+   - Parametric points: $P(3+t, 5-2t, 7+t)$ and $Q(-1+7s, -1-6s, -1+s)$. Correct.
+   - The candidate brilliantly observed that $\mathbf{a}_2 - \mathbf{a}_1 = (-4,-6,-8)$, which is a scalar multiple ($\times -1$) of $\mathbf{b}_1 \times \mathbf{b}_2 = (4,6,8)$. This indicates that the vector joining the given reference points $(3,5,7)$ and $(-1,-1,-1)$ is already parallel to the common normal $\mathbf{b}_1 \times \mathbf{b}_2$. Thus, the feet of the perpendicular are precisely the given points $P_0(3,5,7)$ and $Q_0(-1,-1,-1)$, or more directly, the line passes through $(3,5,7)$ with direction ratios proportional to $(4,6,8)$ or $(2,3,4)$.
+   - Equation: $\frac{x-3}{2} = \frac{y-5}{3} = \frac{z-7}{4}$. Fully verified and correct.
+
+---
+
+### 4. Exact Correct Derivation / Complete Blueprint
+The candidate's solution is exemplary. For reference, the complete formal layout expected by UPSC examiners:
+1. State formula for shortest distance between skew lines $\mathbf{r} = \mathbf{a}_1 + t\mathbf{b}_1$ and $\mathbf{r} = \mathbf{a}_2 + s\mathbf{b}_2$:
+   $$d = \frac{|(\mathbf{a}_2 - \mathbf{a}_1) \cdot (\mathbf{b}_1 \times \mathbf{b}_2)|}{|\mathbf{b}_1 \times \mathbf{b}_2|}$$
+2. Substitute vectors, evaluate cross-product, and simplify radical forms.
+3. For the line of shortest distance, write general points $P$ and $Q$, apply the orthogonality conditions $\vec{PQ} \cdot \mathbf{b}_1 = 0$ and $\vec{PQ} \cdot \mathbf{b}_2 = 0$ to solve for parameters $t$ and $s$, and construct the line passing through the feet of the perpendicular with direction ratios $\mathbf{b}_1 \times \mathbf{b}_2$. (The candidate's shortcut via inspection of $\mathbf{a}_2 - \mathbf{a}_1$ being parallel to $\mathbf{b}_1 \times \mathbf{b}_2$ is fully rigorous and saves valuable exam time).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. None required; algebraic expansion and deductions are pristine.
+  2. Maintain this exact level of step-labeling and clear vector notation in all 3D geometry problems.
+  3. Always box final numerical values and symmetric equation forms clearly.
+- **Full-Marks Blueprint:** 
+  - Step 1: Identify $\mathbf{a}_1, \mathbf{b}_1, \mathbf{a}_2, \mathbf{b}_2$ from Cartesian/vector equations.
+  - Step 2: Compute $\mathbf{a}_2 - \mathbf{a}_1$ and $\mathbf{b}_1 \times \mathbf{b}_2$.
+  - Step 3: Compute $d$ and rationalize.
+  - Step 4: Determine direction of common perpendicular and point through which it passes.
+- **Next-Attempt Drill (5 Min):** Re-verify the dot products $\vec{PQ} \cdot \mathbf{b}_1 = 0$ and $\vec{PQ} \cdot \mathbf{b}_2 = 0$ manually on scratch paper to confirm foot-of-perpendicular uniqueness when $\mathbf{a}_2 - \mathbf{a}_1$ is not trivially parallel to the cross-product.
+
+---
+JSON Math Check: Final_Score=15.0, Max=15 -> target_r=(15.0/15)*4 = 4.00
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

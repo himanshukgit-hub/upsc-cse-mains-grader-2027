@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean typed text (`Yes`).
+2. **Question Available:** Prompt contains full text of Question 6a (`Yes`).
+3. **Complete Submission:** Explicitly flagged as complete submission with proper conclusion (`Yes`).
+4. **Topic Match:** Asked = Solow-Swan steady state/Golden Rule & Endogenous Growth resolution for India | Answer = Solow-Swan steady state, Golden Rule derivation, MRW/Romer/Lucas Endogenous growth critique, and India P1↔P2 connection | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper I, Section B (Growth & Development Economics).
+- **Topic:** Solow-Swan Growth Model, Golden Rule of Accumulation, Endogenous Growth Theory (Romer & Lucas), and Indian Application.
+- **Marks / Word Limit:** `15 Marks` / `250 words`.
+- **Directive:** Derive and evaluate.
+- **Diagram/Equation & Scholar Audit:** 
+  - *Equations:* Fundamental Solow equation ($\dot{k} = sf(k) - (n+g+\delta)k$), steady-state condition ($sf(k^*) = (n+g+\delta)k^*$), Golden Rule ($f'(k^*_{gold}) = n+g+\delta$).
+  - *Scholars & Models:* Robert Solow, Trevor Swan, Mankiw–Romer–Weil, Paul Romer, Robert Lucas.
+  - *Data/Policy Link:* India 2024–27 Union Budget capex, PLFS skilling gaps, Digital Public Infrastructure (DPI) TFP lift.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.0 / 15.0` *(Topper-Grade Band)*
+- **Breakdown:** 
+  - *Demand & Core Derivation:* `3.0 / 3.75`
+  - *Accuracy & Equations:* `3.0 / 3.0`
+  - *Analysis & Multi-School Critique:* `2.25 / 3.75`
+  - *Evidence, Scholars & P1↔P2 Link:* `2.75 / 4.5`
+- **Pitfall Tags:** None. Exemplifies exemplary adherence to rigorous mathematical derivations, institutional critique, and P1↔P2 integration.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent, concise hook contrasting Solow-Swan’s smooth factor substitution against Harrod–Domar’s rigid fixed coefficients.
+- **Derivations:** Impeccable mathematical precision. States the fundamental per-effective-worker differential equation, defines steady state where actual investment equals break-even investment, and correctly derives the Golden Rule condition ($MPK = n+g+\$).
+- **Endogenous Growth Critique:** Integrates the transition from Solow's exogenous technological change ($g$) to Mankiw–Romer–Weil conditional convergence, and Romer/Lucas Endogenous Growth ($Y = AK$ / knowledge spillovers).
+- **P1↔P2 India Bridge:** Seamlessly applies growth theory to India's 2024–27 macroeconomic reality—distinguishing between capital deepening (Union Budget capex) and Total Factor Productivity (TFP) growth driven by human capital and digital DPI.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Solow Residual:** Mentioning Abramovitz / Solow residual empirical finding where physical capital accounts for only a fraction of growth in historical data.
+2. **AK Model Mechanics:** Explicitly writing the production function $Y = A K$ where marginal product of capital is constant ($MPK = A > \delta + n + g$), eliminating diminishing returns.
+3. **Golden Rule Dynamic Inefficiency:** Explicitly noting that if $s > s_{gold}$, the economy saves too much, resulting in lower consumption both now and in the future (over-accumulation of capital).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a clear auxiliary sketch of the Solow steady state ($sf(k)$ curve intersecting $(n+g+\delta)k$ ray) and Golden Rule peak consumption point ($MPK = n+g+\delta$).
+  2. Briefly state the policy implication of dynamic inefficiency ($s > s_{gold}$).
+  3. Reference convergence speed ($\lambda$-convergence) in the Mankiw–Romer–Weil framework.
+- **Topper Skeleton (250w Structure):**
+  1. *Intro (30w):* Solow-Swan neoclassical model vs Harrod-Domar knife-edge.
+  2. *Derivations (110w):* Fundamental differential equation, steady state, and Golden Rule maximization condition.
+  3. *Endogenous Growth (60w):* Exogenous $g$ failure $\to$ MRW conditional convergence $\to$ Romer/Lucas endogenous $AK$ models.
+  4. *India P1↔P2 Application (50w):* Union Budget capex (`>3% GDP`) vs TFP growth through PLFS human capital & DPI.
+- **Next-Attempt Drill (5 Min):** Practice deriving the Golden Rule condition by setting $\frac{dc^*}{dk} = 0$ from $c^* = f(k) - (n+g+\delta)k$ in under 90 seconds without algebraic errors.
+
+---
+JSON Math Check: Final_Score=11, Max=15 -> target_r=(11/15)*4 = 2.933
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.93},{"criterion":"accuracy","weight":20,"rating":2.93},{"criterion":"analysis","weight":25,"rating":2.93},{"criterion":"evidence","weight":15,"rating":2.93},{"criterion":"clarity","weight":10,"rating":2.93},{"criterion":"synthesis","weight":5,"rating":2.93}]}
+```

@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No — typed submission).
+2. **Question Available (`unresolved - missing question`):** No (Prompt is fully available).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — complete essay submission with a clear conclusion).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked = `'Media Literacy in the Age of Disinformation'` | Answer = Discusses media literacy, social media disinformation, fact-checking, algorithmic echo chambers, and platform accountability | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~415 words (Slightly under-length relative to the ~600-word ideal, but structured into clear prose paragraphs).
+- **Sub-Parts Attempted:** Single essay prompt (Fully attempted).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - Length is under target (`~415 words` vs `~600 words` ideal), leading to a minor length deduction.
+  - Several recurring Subject-Verb Agreement (SVA) and phrasing slips:
+    * *"social media has"* $\rightarrow$ *have* (plural noun phrase).
+    * *"internet makes"* $\rightarrow$ *the internet makes*.
+    * *"posts... uses"* $\rightarrow$ *use*.
+    * *"platforms shows"* $\rightarrow$ *show*.
+    * *"In the India"* $\rightarrow$ *In India*.
+    * *"major challenge"* $\rightarrow$ *challenges* (after "one of the").
+  - `FlawsCount = 1` (Contains minor SVA/article slips and under-length prose, but clear argument structure, logical paragraphing, and zero off-topic drift).
+- **Active Cap:** `FlawsCount = 1` $\rightarrow$ **Good Band Hard Cap (`<= 60 / 100`)**.
+- **Final Score:** `46.0 / 100` (`Average` to `Good` boundary, clamped by grammar slips and length).
+- **Breakdown:**
+  - Demand & Relevance (25M): `13.0 / 25`
+  - Structure & Coherence (20M): `11.0 / 20`
+  - Grammar & Syntax (30M): `11.0 / 30`
+  - Vocabulary & Register (15M): `6.5 / 15`
+  - Depth & Examples (10M): `4.5 / 10`
+- **Tags (`02`):** `[Essay Under-Length / No Conclusion]` (partial — length is slightly short of ~600w), `[Pervasive Grammar / SVA Failure]` (minor/moderate SVA slips).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Clearly defines the contemporary relevance of media literacy. However, article omission (*"internet makes"*) and SVA errors (*"social media has"* instead of *have*) weaken the opening syntax.
+- **Body Paragraphs (Paragraphs 2 & 3):** Good structural division separating individual fact-checking from algorithmic echo chambers. However, grammatical errors persist (*"posts... uses"*, *"platforms shows"*).
+- **Policy & Multi-Stakeholder Dimension (Paragraphs 4 & 5):** Effectively broadens the scope to platform responsibility, AI deepfakes, and rural vulnerabilities. Excellent contextual touch regarding regional language awareness, though marred by *"In the India"* and *"one of the major challenge"* (should be plural *challenges*).
+- **Conclusion:** Reasserts the thesis logically, though the vocabulary remains somewhat repetitive (*"very useful"*, *"safe and stronger"*).
+
+---
+
+### 4. Corrected / Model Rewrites (Selected Sentences)
+- *Original:* "In the twenty-first century, smartphones and social media has changed how people get news..."
+- *Correction:* "In the twenty-first century, smartphones and social media **have** changed how people get news..."
+- *Original:* "Many viral posts on messaging apps uses emotional words..."
+- *Correction:* "Many viral posts on messaging apps **use** emotional words..."
+- *Original:* "Social media platforms shows content that matches what users already like."
+- *Correction:* "Social media platforms **show** content that matches what users already like."
+- *Original:* "In the India, many people in villages use internet for the first time..."
+- *Correction:* "In India, many people in villages use **the** internet for the first time..."
+- *Original:* "One of the major challenge is that fake news spreads much faster..."
+- *Correction:* "One of the major **challenges** is that fake news spreads much faster..."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Master Subject-Verb Agreement with Plural Subjects:** Remember that compound subjects (*smartphones and social media*) and plural nouns (*posts*, *platforms*) take plural verbs (*have*, *use*, *show*).
+2. **Eliminate Definite Article Slips with Country Names & General Nouns:** Never use *"the"* before countries (*In India*, not *In the India*), but always use it before specific mass nouns (*the internet*).
+3. **Expand Word Count and Depth:** Aim for 550–600 words to fully substantiate arguments with specific conceptual terms (e.g., *confirmation bias*, *epistemic bubble*, *algorithmic curation*).
+- **5-Min Drill:** Review the rule for *"One of the + plural noun + singular verb"* (e.g., *One of the major challenges is...*).
+
+---
+JSON Math Check: Final_Score=46.0, Max=100 -> target_r=(46.0/100)*4 = 1.84 (rounded to nearest standard rating step or exact proportional weight: `demand`: 1.8, `accuracy`: 1.8, `analysis`: 1.8, `evidence`: 1.8, `clarity`: 1.8, `synthesis`: 1.8).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.84},{"criterion":"accuracy","weight":20,"rating":1.84},{"criterion":"analysis","weight":25,"rating":1.84},{"criterion":"evidence","weight":15,"rating":1.84},{"criterion":"clarity","weight":10,"rating":1.84},{"criterion":"synthesis","weight":5,"rating":1.84}]}
+```

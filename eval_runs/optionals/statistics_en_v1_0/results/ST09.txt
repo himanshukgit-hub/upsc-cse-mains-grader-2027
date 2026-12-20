@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text / digital transcription (`Yes`).
+2. **Question Available:** Full question provided (`Yes`).
+3. **Complete Submission:** Marked as complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = `Assumptions of classical linear model and proof of Gauss-Markov Theorem (BLUE)` | Answer = `States model assumptions, OLS derivation, unbiasedness, linear class C = (X'X)^(-1)X' + D, DX=0, covariance breakdown, and mentions variance comparison` | **Match = Yes**.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper I, Section B (Linear Inference & Gauss–Markov Model).
+- **Topic:** Gauss–Markov Linear Model & BLUE Property of OLS Estimator.
+- **Marks:** 10M.
+- **Sub-Parts:** (1) State assumptions of classical full-rank linear model; (2) Prove Gauss–Markov Theorem (BLUE).
+- **Audit:** The candidate correctly states the foundational model assumptions, writes down the OLS estimator $\hat{\boldsymbol{\beta}}$, proves linearity and unbiasedness, decomposes any alternative linear unbiased estimator $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$ with $\mathbf{C} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}$, and derives $\mathbf{D}\mathbf{X} = \mathbf{0}$. However, the candidate's covariance expansion and variance comparison steps are slightly muddled in expression (mentioning $D'D=0$ incorrectly instead of positive semi-definiteness $\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} = \|\mathbf{D}'\mathbf{a}\|^2 \ge 0$), and the formal statement of the homoscedasticity/uncorrelatedness condition omits the distinction that normality is *not* required for BLUE.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 10` *(Band: Good / Solid Rigor)*
+- **Step-Marking Breakdown:**
+  - Model Assumptions & Statement of Blue Property: `2.0 / 2.5`
+  - Linearity & Unbiasedness Proof ($\mathbf{D}\mathbf{X} = \mathbf{0}$): `2.5 / 2.5`
+  - Covariance Expansion & Cross-Term Vanishing: `2.0 / 3.0`
+  - Final Variance Matrix Comparison & Conclusion: `1.0 / 2.0`
+- **Tags:** 
+  - `[Missing Regularity / Assumption / Table / Diagram]` (Omitted explicit statement on full column rank $\text{rank}(\mathbf{X})=p$ and second-order moment finiteness / homoscedasticity nuances, plus minor algebraic fuzziness in the matrix variance inequality justification).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Assumptions:** Candidate states $\mathbf{y} = \mathbf{X}\boldsymbol{\beta} + \boldsymbol{\varepsilon}$, $\mathbf{X}$ is $n \times p$ of full column rank $p$, $E[\boldsymbol{\varepsilon}] = \mathbf{0}$, and $\text{Cov}(\boldsymbol{\varepsilon}) = \sigma^2 \mathbf{I}_n$. *Critique:* Excellent and concise, though explicitly mentioning that $E[\boldsymbol{\varepsilon}\boldsymbol{\varepsilon}'] = \sigma^2 \mathbf{I}_n$ and that $\mathbf{X}$ is a non-stochastic (or conditioned) design matrix of rank $p$ adds complete mathematical rigor.
+2. **Unbiasedness:** Candidate correctly establishes $\hat{\boldsymbol{\beta}} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{y}$ and shows $E[\hat{\boldsymbol{\beta}}] = \boldsymbol{\beta}$. For alternative $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$, writing $\mathbf{C} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}$ and deriving $\mathbf{D}\mathbf{X} = \mathbf{0}$ via unbiasedness is executed perfectly.
+3. **Variance Comparison:** The candidate expands $\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2 \mathbf{C}\mathbf{C}'$ but gets slightly tangled in the cross-terms before concluding correctly in spirit. The rigorous step requires substituting $\mathbf{C}\mathbf{X} = \mathbf{I}_p$ to show that cross-terms vanish because $\mathbf{D}\mathbf{X} = \mathbf{0}$ and $\mathbf{X}'\mathbf{D}' = \mathbf{0}$, yielding $\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2(\mathbf{X}'\mathbf{X})^{-1} + \sigma^2 \mathbf{D}\mathbf{D}'$. Since $\mathbf{D}\mathbf{D}'$ is positive semi-definite, $\text{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) \ge \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}})$ for any linear combination $\mathbf{a}'\boldsymbol{\beta}$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To achieve full marks (`10/10`), the proof must be written with crystal-clear matrix algebra:
+1. **Model & Assumptions:**
+   $$\mathbf{y} = \mathbf{X}\boldsymbol{\beta} + \boldsymbol{\varepsilon}, \quad E[\boldsymbol{\varepsilon}] = \mathbf{0}, \quad \text{Cov}(\boldsymbol{\varepsilon}) = \sigma^2 \mathbf{I}_n, \quad \text{rank}(\mathbf{X}) = p < n$$
+2. **Gauss–Markov Decomposition:**
+   Let $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$ be any arbitrary linear unbiased estimator. Write:
+   $$\mathbf{C} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}$$
+   Unbiasedness requirement:
+   $$E[\tilde{\boldsymbol{\beta}}] = \mathbf{C}\mathbf{X}\boldsymbol{\beta} = [(\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{X} + \mathbf{D}\mathbf{X}]\boldsymbol{\beta} = (\mathbf{I}_p + \mathbf{D}\mathbf{X})\boldsymbol{\beta} = \boldsymbol{\beta} \quad \forall \boldsymbol{\beta} \implies \mathbf{D}\mathbf{X} = \mathbf{0}$$
+3. **Covariance Matrix:**
+   $$\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2 \mathbf{C}\mathbf{C}' = \sigma^2 \left[(\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}\right]\left[\mathbf{X}(\mathbf{X}'\mathbf{X})^{-1} + \mathbf{D}'\right]$$
+   Expanding and using $\mathbf{X}'\mathbf{D}' = (\mathbf{D}\mathbf{X})' = \mathbf{0}$:
+   $$\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2(\mathbf{X}'\mathbf{X})^{-1} + \sigma^2 \mathbf{D}\mathbf{D}' = \text{Cov}(\hat{\boldsymbol{\beta}}) + \sigma^2 \mathbf{D}\mathbf{D}'$$
+4. **Conclusion:**
+   For any constant vector $\mathbf{a}$:
+   $$\text{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) = \mathbf{a}'\text{Cov}(\hat{\boldsymbol{\beta}})\mathbf{a} + \sigma^2 \mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} = \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}}) + \sigma^2 \|\mathbf{D}'\mathbf{a}\|^2 \ge \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}})$$
+   Equality holds iff $\mathbf{D}'\mathbf{a} = \mathbf{0}$, which implies $\tilde{\boldsymbol{\beta}} = \hat{\boldsymbol{\beta}}$ a.s. Thus $\hat{\boldsymbol{\beta}}$ is **BLUE**.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state $\text{rank}(\mathbf{X}) = p$ and note that normality of $\boldsymbol{\varepsilon}$ is *not* required for the Gauss–Markov theorem (only zero mean and homoscedastic uncorrelated errors).
+  2. Write out the cross-term expansion explicitly: $\mathbf{X}'\mathbf{D}' = (\mathbf{D}\mathbf{X})' = \mathbf{0}$.
+  3. Formally invoke positive semi-definiteness via $\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} = \|\mathbf{D}'\mathbf{a}\|^2 \ge 0$ rather than handwaving.
+- **Full-Marks Blueprint:** Model Statement $\to$ Unbiasedness condition $\to$ Decomposition of $\mathbf{C}$ $\to$ Matrix multiplication & cross-term elimination $\to$ Positive semi-definite quadratic form $\to$ Conclusion box.
+- **Next-Attempt Drill (5 Min):** Rederive the Gauss–Markov theorem on paper without looking at notes, ensuring the cross-term cancellation and quadratic form step are written in full vector notation.
+
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

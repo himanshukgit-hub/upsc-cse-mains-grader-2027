@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Passed` (Markdown tables and mathematical steps are fully legible).
+- **Gate 2 (Question Available):** `Passed` (Valid OR PERT numerical prompt).
+- **Gate 3 (Complete Submission):** `Passed` (`3a: Yes`, `3b: Yes`).
+- **Gate 4 (Topic Match):** `Asked=[Operations Research - PERT, Critical Path, Probability, EPC Critique] | Answer=[PERT table, Critical Path calculation, Z-score probability, CCPM & NHAI EPC link] | Match=Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section A (Quantitative Techniques & Operations Research).
+- **Topic:** PERT / CPM, Network Scheduling, Project Probability & Indian Infrastructure Critique.
+- **Marks / Word Limit:** `15 Marks` / `250 Words`.
+- **Directive:** Compute, Determine, Critique.
+- **Sub-Parts:** 
+  1. Compute Expected Times ($t_e$) and Variances ($\sigma^2$) for all 5 activities.
+  2. Identify Critical Path and compute project completion probability within 16 weeks.
+  3. Critique PERT limitations in Indian EPC execution.
+- **Audit:** Clean tabular working, exact formula applications, correct path summation, variance calculation, Z-score probability estimation, and solid contemporary Indian EPC grounding (`PM GatiShakti`, `NHAI`, `CCPM`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:**
+  - `OmittedSubPart`: `No` (All sub-parts addressed: $t_e$, variance, CP, probability, critique).
+  - `Matrix/Table`: `Yes` (Structured 5-column PERT working table included).
+  - `Critique/P1-P2`: `Yes` (Critiqued merge-event bias, CCPM, and P1 NPV/cost-of-delay bridge).
+  - `IndianCase`: `Yes` (PM GatiShakti & NHAI EPC infrastructure execution).
+  - `MissingCount`: `0` (`Topper Tier`).
+- **Final Score:** `10.5 / 15` (Topper-Grade)
+- **Breakdown:** Formula/Setup `3.5/3.5` | Working Steps `4.5/4.5` | Units/Sensitivity `1.25/1.5` | Managerial Insight `1.25/1.5`.
+- **Pitfall Tags:** None.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Working Table:** The candidate accurately sets up the PERT beta distribution formulas ($t_e = \frac{a+4m+b}{6}$, $\sigma^2 = (\frac{b-a}{6})^2$). The 5-column table correctly derives expected times ($t_e$) and variances ($\sigma^2$) without any calculation errors (e.g., Activity C: $t_e = \frac{4+24+14}{6} = 7.0$, $\sigma^2 = (\frac{14-4}{6})^2 = \frac{100}{36} = \frac{25}{9}$).
+- **Critical Path & Probability:** Correctly traces both paths (`A-C-E` = 14 weeks vs `B-D-E` = 11 weeks), identifies `A-C-E` as the Critical Path with 3 weeks of total float on Path `B-D-E`. Computes critical variance correctly ($\sigma_{CP}^2 = \frac{4+25+16}{9} = 5.0$, $\sigma_{CP} = 2.24$). The Z-score calculation ($Z = \frac{16-14}{2.24} = +0.89$) and normal distribution probability lookup ($\approx 81.4\%$ or $\Phi(0.89) \approx 0.8133$) are spot on.
+- **Critique & Indian EPC Application:** Excellent inclusion of **merge-event bias** (where parallel path `B-D` merging into node 4 with stochastic variability could delay the project if $\sigma_{BD}$ is high) and **Goldratt's Critical Chain Project Management (CCPM)** resource-constraint lens. The P1↔P2 bridge tying NPV cost-of-delay to PM GatiShakti and NHAI EPC milestone tracking reflects high optional maturity.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **CPM Crashing Link:** Mentioning how CPM time-cost trade-off slope ($\frac{CC - NC}{NT - CT}$) could be used to crash Activity C if the target were compressed from 16 weeks to 12 weeks.
+2. **Merge-Event Invalidation:** Explicitly stating that PERT's assumption of independent paths ignores potential resource contention at common nodes (e.g., node 4).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *None required*—this is an exemplar numerical and theoretical response. Maintain this exact structured rigor in exams.
+- **Matrix / Quant Blueprint:** 
+  - Standard 5-column PERT Table (`Activity | Nodes | (a,m,b) | t_e | Variance`) + Network Path Summation + Z-Score formula $\to$ Ideal template for Paper II Section A.
+- **5-Min Drill (`#1 Tag`):** `#PERT_Critical_Path_Probability_CCPM`
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r = $(10.5 / 15) \times 4 = 2.80$.
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

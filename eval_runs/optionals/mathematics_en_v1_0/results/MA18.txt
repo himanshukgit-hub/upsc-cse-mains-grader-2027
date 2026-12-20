@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> scanned text is clear markdown/text).
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No` -> question is fully specified).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes/No` -> prompt explicitly states *"This is the complete submission"* and the candidate answer concludes with verification and a boxed final answer).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `[Linear ODEs, Laplace Transforms, IVP]` 
+   - Answer = `[Laplace transform of y'' + 4y = sin 2t with IVP y(0)=0, y'(0)=1]` 
+   - Match = `Yes`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Mathematics Paper I, Section B (Ordinary Differential Equations / Laplace Transforms).
+- **Topic:** Second-order linear constant-coefficient ODE solved via Laplace Transforms.
+- **Marks:** 15M.
+- **Directive:** Solve Initial Value Problem (IVP).
+- **Audit:** The candidate's derivation is exceptionally thorough, rigorous, and logically sound. Every hypothesis is stated, the inverse Laplace transform for repeated complex roots is derived correctly via parameter differentiation (Leibniz rule), and a complete self-check (substitution into ODE and ICs) is executed. Boxed final answer is present and correct.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **15.0 / 15** (Topper Tier)
+- **Step-Marking Breakdown:**
+  - Laplace formulation of ODE & IC substitution: `3.0 / 3.0`
+  - Algebraic separation for $Y(s)$: `3.0 / 3.0`
+  - Inverse Laplace transform of $\frac{1}{s^2 + 4}$: `3.0 / 3.0`
+  - Rigorous derivation/evaluation of inverse Laplace transform of $\frac{1}{(s^2 + 4)^2}$: `4.0 / 4.0`
+  - Final combination, self-check verification of ODE & ICs: `2.0 / 2.0`
+- **Diagnostic Tags:** None (Zero deductions; exemplary script).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Hypothesis & Setup Check:** Candidate explicitly notes piecewise continuity and exponential order, applies $\mathcal{L}\{y''\} = s^2 Y(s) - s y(0) - y'(0)$ and substitutes $y(0) = 0, y'(0) = 1$ correctly.
+2. **Algebraic Manipulation:** Obtains $Y(s) = \frac{1}{s^2 + 4} + \frac{2}{(s^2 + 4)^2}$ without error.
+3. **Inverse Laplace Transforms:**
+   - $\mathcal{L}^{-1}\left\{\frac{1}{s^2 + 4}\right\} = \frac{1}{2}\sin 2t$ is correct.
+   - For $\frac{2}{(s^2 + 4)^2}$, the candidate rigorously derives $\mathcal{L}^{-1}\left\{\frac{1}{(s^2 + a^2)^2}\right\}$ by differentiating $\frac{a}{s^2 + a^2}$ with respect to $a$, obtaining $\frac{1}{2a^3}(\sin at - at\cos at)$. Setting $a = 2$ gives $\frac{1}{16}(\sin 2t - 2t\cos 2t)$, which multiplied by $2$ yields $\frac{1}{8}\sin 2t - \frac{t}{4}\cos 2t$. This is mathematically bulletproof.
+4. **Boundary & Final Verification:** The candidate performs a full back-substitution into the differential equation and checks $y(0) = 0$ and $y'(0) = 1$, confirming zero residual error.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*None required.* The candidate's solution represents the ideal gold standard for a 15M UPSC Mathematics Optional question, combining rigorous operational calculus with explicit self-verification.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes (Maintenance of Topper Standard):**
+  1. *Maintain rigorous differentiation under the integral sign (Leibniz rule)* when deriving standard inverse Laplace identities on the fly.
+  2. *Always retain the self-check verification* ($y(0), y'(0)$ and substituting back into $y'' + 4y$), as it guards against minor arithmetic slips under exam stress.
+  3. *Keep final answers boxed* with clear separation of sub-parts to assist examiners in rapid step-verification.
+- **Full-Marks Blueprint:**
+  1. State domain and Laplace linearity properties.
+  2. Transform ODE into algebraic equation in $Y(s)$ incorporating initial conditions.
+  3. Perform partial fractions or parameter-differentiation for repeated roots.
+  4. Invert terms systematically and combine.
+  5. Verify against original IVP.
+- **Next-Attempt Drill (5 Min):** Solve $y'' + 9y = \cos 3t$, $y(0) = 1, y'(0) = 0$ using Laplace transforms to practice repeated root resonance ($s^2+9)^2$ terms.
+
+---
+
+JSON Math Check: Final_Score=15.0, Max=15 -> target_r=(15.0/15)*4 = 4.00
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

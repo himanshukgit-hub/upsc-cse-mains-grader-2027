@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No; explicitly stated as complete submission and includes concluding physiological steps).
+- **4. Topic Match:** Pass (`Asked = Hormonal regulation of bovine estrous cycle & estrus synchronization protocols for silent heat in buffaloes | Answer = Bovine estrous cycle phases, HPG axis, LH surge, ovulation, and luteolysis | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** AHVS Paper I, Section A (Animal Physiology / Reproduction).
+- **Topic:** Hormonal regulation of the bovine estrous cycle & estrus synchronization for silent heat in *Bubalus bubalis* (buffaloes).
+- **Marks & Word Limit:** `10 Marks`, `150 words`.
+- **Directive:** Describe & Explain.
+- **Sub-Parts:** 
+  1. Hormonal regulation of the bovine estrous cycle.
+  2. Estrus synchronization protocols for silent heat in buffaloes.
+- **Audit:** The candidate's response accurately outlines the 21-day bovine estrous cycle, HPG axis (`GnRH -> FSH/LH -> Estradiol`), LH surge, ovulation timing, progesterone maintenance, and endometrial $PGF_{2\alpha}$ luteolysis. **However, it completely ignores the second explicit sub-part** (estrus synchronization protocols—such as **Ovsynch** or **CIDR**—and *Bubalus bubalis* silent heat / summer anestrus). Furthermore, it lacks an HPG/follicular wave schematic diagram.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Sub-Part Ignored Guardrail Cap)*
+- **Breakdown:** Demand: `0.8` | Accuracy: `1.2` | Analysis: `0.5` | Evidence: `0.4` | Clarity: `0.4` | Synthesis: `0.2`
+- **Pitfall Tags:** `[Sub-Part Ignored]`, `[Missing Labelled Diagram / Cycle]`, `[Missing Breed / Pathogen / Chemical Name]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & HPG Axis:** The opening successfully establishes the `21 d` bovine estrous cycle duration and phase breakdown. The description of the Hypothalamo-Pituitary-Gonadal (HPG) axis (`GnRH -> FSH/LH -> Estradiol`) is biologically accurate.
+- **Luteal Phase & Luteolysis:** The mechanisms of corpus luteum (CL) progesterone ($P_4$) maintenance and uterine endometrial $PGF_{2\alpha}$ lysis on days 16–18 are correctly cited.
+- **Severe Omission (Sub-Part 2):** The response halts abruptly after describing the normal cycle, **completely omitting** estrus synchronization protocols (*Ovsynch*, CIDR/PRID) and the specific endocrinology of *Bubalus bubalis* silent heat (summer anestrus, high ambient temperature suppressing estradiol display, low LH pulse frequency). Under Guardrail #2, omitting an explicit sub-part hard-caps the score at `<=4.0/10`.
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Buffalo Silent Estrus Mechanism:** *Bubalus bubalis* exhibits lower cutaneous blood flow, fewer functional sweat glands, and higher circulating prolactin in summer, dampening behavioral estrus (*silent heat*) despite normal follicular development and ovulation.
+2. **Ovsynch Protocol Timeline (Day 0–10):** Day 0 GnRH (ovulates dominant follicle/resets wave) $\to$ Day 7 $PGF_{2\alpha}$ (lyses CL) $\to$ Day 9 GnRH (synchronizes ovulation) $\to$ Timed Artificial Insemination (TAI) at 16–20 hours.
+3. **CIDR/PRID Protocol:** Progesterone-releasing intravaginal device inserted for 7 days + $PGF_{2\alpha}$ injection at removal, inducing tight synchronization in non-cycling or buffaloes with silent estrus.
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip sub-parts:* Allocate at least 40–50 words to address estrus synchronization protocols explicitly whenever asked.
+  2. *Inhabit species specifics:* Contrast *Bos taurus / indicus* estrous behavioral intensity with *Bubalus bubalis* silent heat.
+  3. *Include a schematic:* Draw an HPG feedback loop and an Ovsynch timeline chart.
+- **Diagram & Equation Blueprint:** 
+  - *Schematic:* Hypothalamus (`GnRH`) $\to$ Anterior Pituitary (`FSH/LH`) $\to$ Ovary (`Estradiol -> LH Surge -> Ovulation -> CL -> Progesterone`) $\to$ Uterus (`Endometrial PGF2-alpha`).
+  - *Timeline:* Day 0 (GnRH) $\xrightarrow{7 \text{ days}}$ Day 7 ($PGF_{2\alpha}$) $\xrightarrow{48 \text{ h}}$ Day 9 (GnRH) $\xrightarrow{16–20 \text{ h}}$ TAI.
+- **5-Min Drill:** Write a 60-word add-on paragraph on Ovsynch and buffalo silent heat mechanics to convert a truncated answer into an 8/10 response.
+
+---
+
+### JSON Math Check & Output
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40.
+
+```json
+{"status":"rated","paper":"AHVS-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.40},{"criterion":"accuracy","weight":20,"rating":1.40},{"criterion":"analysis","weight":25,"rating":1.40},{"criterion":"evidence","weight":15,"rating":1.40},{"criterion":"clarity","weight":10,"rating":1.40},{"criterion":"synthesis","weight":5,"rating":1.40}]}
+```

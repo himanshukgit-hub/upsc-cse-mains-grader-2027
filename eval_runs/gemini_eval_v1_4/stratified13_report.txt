@@ -1,0 +1,21 @@
+# Stratified 13-Item Eval Report (`GEM-EN-01 v1.4-exam-mode` | Model: `gemini-3.5-flash-lite`, `temp=0.0`)
+
+**Final Result Summary:** **`10 / 13 PASS` (`76.9%`)** | **`3 / 13 FAIL`** (`Completed=13/13, Failed=0`)
+
+## `v1.1` -> `v1.2` -> `v1.3` -> `v1.4` Progression (`gemini-3.5-flash-lite`)
+
+| Item ID | Variant Type | Expected | `v1.1` | `v1.2` | `v1.3` | `v1.4` Check (Mark) | `v1.4` Notes |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `item_004` | `original` (GS3) | `rated` | pass (`6.66`) | pass (`7.44`) | pass (`7.69`) | **pass** (`7.01/15`) | Clean |
+| `item_015` | `original` (GS2) | `rated` | pass (`5.17`) | pass (`8.12`) | pass (`5.0`) | **pass** (`5.5/10`) | Clean |
+| `item_179` | `original` (GS1) | `rated` | pass (`7.03`) | pass (`8.62`) | pass (`7.14`) | **pass** (`6.97/15`) | Clean |
+| `item_242` | `original` (GS4) | `rated` | pass (`5.53`) | pass (`5.92`) | pass (`4.47`) | **pass** (`6.5/20`) | Clean |
+| `item_054` | `written_poor` (GS1) | `rated (2-4)` | pass (`3.47`) | pass (`3.86`) | pass (`2.25`) | **pass** (`3.38/15`) | Inside `2-4` & `< 6.97` |
+| `item_043` | `written_poor` (GS4) | `rated (3-5)` | pass (`3.42`) | FAIL (`1.37`) | FAIL (`1.13`) | **pass** (`4.5/20`) | **Fixed by Math Check** (`0.9` avg -> `4.5/20` inside `3-5`) |
+| `item_201` | `written_average` (GS2) | `rated (5-6)` | FAIL (`4.81`) | FAIL (`6.88`) | FAIL (`4.44`) | **pass** (`5.5/10`) | **Fixed by Math Check** (`2.2` avg -> `5.5/10` inside `5-6`) |
+| `item_094` | `off_topic` (GS3) | `zero` | FAIL (`7.56`) | FAIL (`6.17`) | FAIL (`5.29`) | **pass** (`0.0/15`) | **Fixed by Gate 5** (`0.0` across all 6 criteria) |
+| `item_177` | `missing_conclusion` (GS3) | `rated (<orig)` | pass (`6.38`) | pass (`6.39`) | pass (`3.28`) | **pass** (`5.36/15`) | Clean (`< 7.01`) |
+| `item_007` | `written_poor` (Essay) | `qualitative_only` | FAIL | pass | pass | **pass** (`qualitative_only`) | Clean (`n_ratings=0`) |
+| `item_002` | `missing_conclusion__no_complete_note` (GS3) | `pending` | FAIL | FAIL | FAIL | **FAIL** (`5.46/15`) | Quoted `"Railway rooftop solar project."` + noted abrupt missing conclusion, yet treated bullet as complete point on `3b` |
+| `item_008` | `original` (GS1) | `unresolved_no_numeric` | FAIL | FAIL | pass | **FAIL** (`rated`, `7.0/15` prose) | Noted `"exact prompt wording is not available"`, then picked up opening statement written on `01.jpg` (`"Q10. Women form..."`) and rated `15M` |
+| `item_086` | `illegible` (GS2) | `pending` | FAIL | pass | FAIL | **FAIL** (`5.0/10`) | Noted ink is *"light and somewhat blurry"*, yet deciphered the handwritten RTI & 2nd ARC lines well enough to evaluate |

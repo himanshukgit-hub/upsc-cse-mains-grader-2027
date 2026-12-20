@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Clear typed candidate submission (`Yes`).
+- **2. Question Available:** Question explicitly provided in prompt (`Yes`).
+- **3. Complete Submission:** Marked as complete submission (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked = [Synchronous generator induced EMF, power angle, and voltage regulation] 
+  - Answer = [Cylindrical-rotor synchronous machine phasor equations and calculations] 
+  - Match = [Yes]. Clean, methodical STEM execution without fabricated laws.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** Electrical Engineering Paper I — Section B (Energy Conversion / Electrical Machines).
+- **Topic:** Cylindrical-Rotor Synchronous Generator (Synchronous Reactance Method / EMF Method).
+- **Marks:** 15M.
+- **Directive:** Find phase induced EMF, line induced EMF, power angle $\delta$, and percentage voltage regulation at rated kVA, $0.8$ pf lagging.
+- **Schematic / Phasor & Unit Audit:** Candidate correctly uses phasor addition $E_f = V_{ph} + I_a(R_a + jX_s)$, projects onto real/imaginary axes using lagging pf angle $\phi = 36.87^\circ$, includes correct units ($\text{V}, \text{kV}, \text{A}, \Omega, ^\circ, \%$), and boxes the final results.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.5 / 15` (Topper / Full Rigor)
+- **Breakdown:** 
+  - Setup & Base Quantities (`3.5 / 3.5`)
+  - Current & Phasor Projection (`4.0 / 4.0`)
+  - Induced EMF & Line Voltage (`3.5 / 3.5`)
+  - Power Angle & Voltage Regulation (`3.5 / 4.0` — minor intermediate rounding in real/imag parts, final results fully correct)
+- **Tags (`02`):** None (Clean Topper execution).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Base Quantities & Rated Current:**
+   - $V_L = 11\text{ kV} \implies V_{ph} = \frac{11000}{\sqrt{3}} = 6350.85\text{ V}\angle 0^\circ$. Correct.
+   - $I_a = \frac{S_{rated}}{\sqrt{3} V_L} = \frac{10\times 10^6}{\sqrt{3} \times 11000} = 524.86\text{ A}$. Correct.
+   - Power factor $\cos\phi = 0.8\text{ lag} \implies \phi = 36.87^\circ$, $\sin\phi = 0.6$. Correct.
+2. **Synchronous Impedance / Reactance Drop:**
+   - $I_a X_s = 524.86\text{ A} \times 10\,\Omega = 5248.6\text{ V}$. Correct.
+   - Phasor equation: $\vec{E}_f = V_{ph}\angle 0^\circ + I_a\angle -\phi \cdot (jX_s) = 6350.85 + 5248.6(0.6 + j0.8)$.
+   - Real part $= 6350.85 + 3149.16 = 9500.01\text{ V}$.
+   - Imaginary part $= 5248.6 \times 0.8 = 4198.88\text{ V}$.
+   - Magnitude $|E_{f,ph}| = \sqrt{9500.01^2 + 4198.88^2} = 10386.55\text{ V} \approx 10.39\text{ kV}$. Correct.
+3. **Line EMF & Power Angle:**
+   - Line EMF $E_{f,L} = \sqrt{3} \times 10386.55 = 17990\text{ V} \approx 17.99\text{ kV}$. Correct.
+   - Power angle $\delta = \arctan\left(\frac{4198.88}{9500.01}\right) = 23.84^\circ$. Correct.
+4. **Percentage Voltage Regulation:**
+   - $\text{VR} = \frac{|E_f| - V_{ph}}{V_{ph}} \times 100 = \frac{10386.55 - 6350.85}{6350.85} \times 100 = 63.55\%$. Correct.
+
+---
+
+### 4. Exact Correct Derivation (Summary & Cross-Check)
+- **Given:** $S = 10\text{ MVA}$, $V_L = 11\text{ kV}$, $X_s = 10\,\Omega$, $R_a = 0$, $\cos\phi = 0.8$ (lag).
+- **Step 1:** $I_a = \frac{10\times 10^6}{\sqrt{3} \times 11000} = 524.86\text{ A}$.
+- **Step 2:** $E_{f,ph} = \sqrt{(V_{ph} + I_a X_s \sin\phi)^2 + (I_a X_s \cos\phi)^2} = \sqrt{(6350.85 + 5248.6\times 0.6)^2 + (5248.6\times 0.8)^2} = 10.39\text{ kV}$.
+- **Step 3:** $E_{f,L} = \sqrt{3} E_{f,ph} = 17.99\text{ kV}$.
+- **Step 4:** $\delta = \tan^{-1}\left(\frac{4198.9}{9500.0}\right) = 23.84^\circ$.
+- **Step 5:** $\text{VR} = \frac{10.386 - 6.351}{6.351} \times 100 = 63.55\%$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch the phasor diagram showing $V_{ph}$, $I_a$ lagging by $\phi$, $jI_a X_s$ perpendicular to $I_a$, and resultant $E_f$ leading $V_{ph}$ by $\delta$ to secure full presentation credit.
+  2. Explicitly state the cylindrical rotor synchronous reactance assumption ($X_d = X_q = X_s$).
+  3. Box final results with clear units ($\text{kV}, ^\circ, \%$).
+- **Full-Marks Blueprint:** Rated Base $\to$ Armature Current magnitude & angle $\to$ Complex EMF phasor summation $\to$ Magnitude & Line conversion $\to$ Power angle $\delta \to$ Voltage regulation formula.
+- **5-Min Drill:** Practice leading power factor ($0.8$ lead) phasor addition where $E_f = V_{ph} + I_a X_s \sin\phi - j I_a X_s \cos\phi$ resulting in lower voltage regulation or negative regulation.
+
+---
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.867
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.87},{"criterion":"accuracy","weight":20,"rating":3.87},{"criterion":"analysis","weight":25,"rating":3.87},{"criterion":"evidence","weight":15,"rating":3.87},{"criterion":"clarity","weight":10,"rating":3.87},{"criterion":"synthesis","weight":5,"rating":3.87}]}
+```

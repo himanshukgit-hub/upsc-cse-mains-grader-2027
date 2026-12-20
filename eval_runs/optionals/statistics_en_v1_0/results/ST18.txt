@@ -1,0 +1,51 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Clear text markdown structure).
+- **2. Question Available:** Pass (Question explicitly provided).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** `Asked = [SRSWOR indicator variance derivation and sample variance unbiasedness proof] | Answer = [Complete indicator setup, exact covariance algebra, variance derivation, and sample variance expectation proof] | Match = [Yes]`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Paper II, Section A (Sampling Theory).
+- **Topic:** Simple Random Sampling Without Replacement (SRSWOR).
+- **Marks:** 15M.
+- **Directive:** Derive $\text{Var}(\bar{y})$ using indicator variables and prove unbiasedness of the sample variance estimator.
+- **Audit:** All indicator expectations, covariance algebraic steps, summation expansions, and expectation steps are explicitly shown and rigorously verified.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **15.0 / 15** *(Topper / Complete Rigor Tier)*
+- **Step-Marking Breakdown:**
+  - Indicator Setup & Covariance ($E[a_i]$, $\text{Var}(a_i)$, $E[a_i a_j]$, $\text{Cov}(a_i, a_j)$): **3.0 / 3.0**
+  - $\text{Var}(\bar{y})$ Derivation (Algebraic reduction to $S^2$ & limit check): **6.0 / 6.0**
+  - Unbiasedness Proof of $\widehat{\text{Var}}(\bar{y}) = \frac{N-n}{Nn}s^2$ ($E[s^2] = S^2$): **6.0 / 6.0**
+- **Tags (`02`):** `[]` (Zero deduction; flawless execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Indicator Setup:** The candidate correctly defines $a_i$ as an indicator variable, derives $E[a_i] = n/N$, $\text{Var}(a_i) = \frac{n(N-n)}{N^2}$, joint expectation $E[a_i a_j] = \frac{n(n-1)}{N(N-1)}$, and $\text{Cov}(a_i, a_j) = -\frac{n(N-n)}{N^2(N-1)}$. This is the exact foundational setup required for rigorous STEM step-marking.
+2. **Variance Derivation:** Expresses $\bar{y} = \frac{1}{n}\sum a_i Y_i$, substitutes variance and covariance components into $\text{Var}(\bar{y})$, and performs the sum-of-squares reduction cleanly:
+   $$\sum_{i=1}^N Y_i^2 - \frac{1}{N-1}\sum_{i \neq j} Y_i Y_j = \frac{N}{N-1}\sum Y_i^2 - \frac{N^2}{N-1}\bar{Y}^2 = \frac{N}{N-1}\sum(Y_i - \bar{Y})^2 = N S^2$$
+   Multiplying by $\frac{N-n}{n^2 N^2}$ yields $\frac{N-n}{Nn}S^2$. The limit check as $N \to \infty$ ($\frac{\sigma^2}{n}$) is a hallmark Topper touch.
+3. **Unbiased Variance Estimator Proof:** Evaluates $E[s^2]$ via indicator expansions or direct algebraic expectation of sample variance, proving $E[s^2] = S^2$ and hence $E\left[\frac{N-n}{Nn}s^2\right] = \text{Var}(\bar{y})$. The boxed final answer is precise.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*None missing.* The derivation is complete, mathematically airtight, and satisfies all rigorous regularity conditions.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** *(Not applicable — candidate achieved full marks).*
+- **Full-Marks Blueprint:** Maintain this exact modular structure in all sampling proofs: (i) Define indicators & state joint moments, (ii) Expand quadratic form in matrix/summation notation, (iii) Reduce cross-products to sample variance $S^2$, (iv) Prove $E[s^2] = S^2$ explicitly.
+- **Next-Attempt Drill (5 Min):** Practice extending this indicator technique to **Stratified Random Sampling** under Neyman allocation variance minimization.
+
+---
+JSON Math Check: Final_Score=15, Max=15 -> target_r=(15/15)*4 = 4.00
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":4.00},{"criterion":"accuracy","weight":20,"rating":4.00},{"criterion":"analysis","weight":25,"rating":4.00},{"criterion":"evidence","weight":15,"rating":4.00},{"criterion":"clarity","weight":10,"rating":4.00},{"criterion":"synthesis","weight":5,"rating":4.00}]}
+```

@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No)
+- **2. Question Available:** Pass (`unresolved - missing question` = No)
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No; 3a: Yes, 3b: Yes)
+- **4. Topic Match:** Asked = Q4(a) Sentence Correction | Answer = Sentence Correction attempts | Match = Yes
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(a) Sentence Correction & Grammar (`10 Marks`, 5 sub-parts × 2 marks each)
+- **Attempted:** 5 / 5 sub-parts
+- **Evaluation Type:** Objective Usage & Grammar Audit
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - Sub-part 1: Correct SVA fix applied (`was` $\rightarrow$ `is`). **(2.0/2)**
+  - Sub-part 2: Retained redundant preposition `of` after `despite` and failed to fix verb agreement (`reach` $\rightarrow$ `reached` for past event). **(0.0/2)**
+  - Sub-part 3: Failed to correct `comprises of` (retained `of`). **(0.0/2)**
+  - Sub-part 4: Failed to correct stative verb continuous tense (`am knowing` $\rightarrow$ `have known`). **(0.0/2)**
+  - Sub-part 5: Corrected noun plurality (`candidate` $\rightarrow$ `candidates`), retaining correct relative pronoun and verb agreement. **(2.0/2)**
+- **Active Cap:** Objective sum rule applies (`2 correct × 2.0 = 4.0 / 10`). Floor check: `>= 3` items correct not met, but actual sum is awarded accurately.
+- **Final Score:** **`4.0 / 10`** (Average / Borderline)
+- **Breakdown:** 
+  - Q4(a).1: `2.0 / 2`
+  - Q4(a).2: `0.0 / 2`
+  - Q4(a).3: `0.0 / 2`
+  - Q4(a).4: `0.0 / 2`
+  - Q4(a).5: `2.0 / 2`
+- **Tags (`02`):** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Sentence 1 (`Neither the officer nor his subordinates is present...`):** **Correct.** According to the rule of proximity in correlative conjunctions (`neither...nor`), the verb agrees with the subject closer to it (`subordinates`, which is plural). Changing `was` to `is` correctly aligns with the plural subject.
+2. **Sentence 2 (`Despite of the heavy rain...`):** **Incorrect.** `Despite` is a preposition that does **not** take `of` (unlike `in spite of`). Furthermore, the sentence recounts a past event, so the verb `reach` must be in the past tense (`reached`). 
+3. **Sentence 3 (`The committee comprises of five senior economists`):** **Incorrect.** The verb `comprise` means "consist of" or "is made up of"; therefore, it never takes the preposition `of` following it. 
+4. **Sentence 4 (`I am knowing the answer... since yesterday`):** **Incorrect.** `Know` is a stative verb expressing a state of mind, not an action; it does not take the continuous (`-ing`) form. Additionally, with time expressions like `since yesterday`, the present perfect tense (`have known`) is required.
+5. **Sentence 5 (`One of the candidates who were interviewed has been selected`):** **Correct.** The structure `One of the + plural noun + relative pronoun + plural verb` requires `candidates` (plural) and `were` (plural verb agreeing with `candidates`), while the main clause verb correctly takes `has` (singular agreeing with `One`).
+
+---
+
+### 4. Model Rewrites
+1. *Given:* Neither the officer nor his subordinates **was** present at the briefing.
+   *Correct:* Neither the officer nor his subordinates **are** present at the briefing. *(Note: "subordinates" is plural, so the plural verb "are" is standard for present tense).*
+2. *Given:* **Despite of** heavy rain, the rescue team **reach** the village on time.
+   *Correct:* **Despite** heavy rain, the rescue team **reached** the village on time. *(Alternative: **In spite of** heavy rain...)*
+3. *Given:* The committee **comprises of** five senior economists.
+   *Correct:* The committee **comprises** five senior economists. *(Alternative: The committee **consists of**...)*
+4. *Given:* **I am knowing** the answer to this question since yesterday.
+   *Correct:* **I have known** the answer to this question since yesterday.
+5. *Given:* One of the **candidate** who were interviewed has been selected.
+   *Correct:* One of the **candidates** who were interviewed has been selected.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize standard prepositional traps: `despite` takes no `of`; `comprise` takes no `of`.
+  2. Remember that stative verbs (`know`, `believe`, `belong`, `understand`) do not take continuous `-ing` forms.
+  3. Pay close attention to tense consistency (past tense `reached` for past incidents).
+- **5-Min Drill:** Review high-yield Indian-English grammar errors (Rule 2 & 10 from KB `10`).
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.6
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

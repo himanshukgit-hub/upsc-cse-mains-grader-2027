@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Small handwritten body sentences are clear and legible.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`). The question text is fully provided.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes (`Yes/No`).
+   - `3b.` Final handwritten line of last image (verbatim): `"These measures will ensure unique heritage of products is safeguarded."` (Formal concluding sentence). Yes (`Yes/No`).
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** No (This is a 10M GS-III answer).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = [Geographical Indication definition, legal frameworks, GI vs Trademark, and curbing GI infringement] | Image Answer Topic = [Geographical Indication definition, GI legal frameworks, GI vs Trademark, and tackling GI infringement] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Subject:** GS-III (Economy / Intellectual Property Rights & Trade)
+- **Topic:** Geographical Indication (GI): Definition, Legal Frameworks, GI vs. Trademark, and Infringement Mitigation
+- **Max Marks / Est. Words:** 10 Marks / ~150 words (2 UPSC QCAB pages)
+- **Directive:** What is... / What are... / How does it differ... / How can... *(Multi-part descriptive & analytical prompt)*
+- **Sub-Parts:** (1) Define GI; (2) Legal frameworks; (3) Difference from Trademark; (4) Tackling GI infringement.
+- **Visual Audit & Legibility:** Clean, legible handwriting. Adequate margin discipline. Includes a comparative 2-column table for GI vs. Trademark. No major smudges.
+- **Transcribed Snippets:** *"Geographical Indication refers to the identification of a product based on its geographical origin..."*; *"GI (registration) Act lays down procedures regulating GI tags."*; *"Tackling GI infringement: (1) Using e-reporting... (2) Awareness creation... (3) Increase punishment... (4) Use barcodes..."*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **5.0 / 10** *(Good / Interview-Level)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment (30%): **1.5 / 3.0** *(All 4 sub-parts addressed, though legal framework lacks the exact statutory name and GI registry location detail).*
+  - Content Depth, Accuracy & Value Addition (30%): **1.5 / 3.0** *(Covers definition, comparative points, and practical remedies, but contains a factual slip regarding the Registrar's title).*
+  - Structure, Flow & Balance (20%): **1.2 / 2.0** *(Clear sub-headings, structured comparison table, and crisp bulleting).*
+  - Presentation & Micro-Visuals (10%): **0.5 / 1.0** *(Clean layout with a side-by-side comparative box).*
+  - Word Discipline & Administrative Temperament (10%): **0.3 / 1.0** *(Concise execution within the 150-word limit).*
+- **Pitfall Tags (`03`):** 
+  - `[Assertion Without Evidence]` *(Minor legal imprecision: refers to "Registrar General of Patents" instead of the Controller General of Patents, Designs and Trade Marks / GI Registry located in Chennai).*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Defines GI accurately based on origin and unique production methods.
+- **Body & Sub-Parts:** 
+  - *Legal Framework:* Mentions the GI Act, but omits its proper statutory title (*Geographical Indications of Goods (Registration and Protection) Act, 1999*) and TRIPS Agreement backing. The reference to the registry in Chennai is correct, though the administrative designation needs precision.
+  - *GI vs. Trademark:* Excellent use of a comparative table distinguishing location-based collective rights from brand/logo-based private rights, duration/renewal rules, and government involvement.
+  - *Infringement Mitigation:* Highly practical points (e.g., e-reporting, barcodes/QR codes for traceability, awareness campaigns).
+- **Conclusion:** Crisp concluding sentence tying back to heritage preservation.
+
+---
+
+### 4. Missed High-Yield Value Additions
+1. **Statutory Anchor:** *Geographical Indications of Goods (Registration and Protection) Act, 1999* (administered under the Controller General of Patents, Designs and Trade Marks, DPIIT, Ministry of Commerce & Industry).
+2. **International Anchor:** **WTO TRIPS Agreement** (Articles 22–24) setting international standards for GIs.
+3. **Recent Indian Milestone:** Darjeeling Tea as India's first GI-tagged product (2004); expansion to over 600+ registered GIs (e.g., GI Mahotsav, Open Network for Digital Commerce - ONDC integration).
+4. **Economic & Social Impact:** Empowers marginalized artisan groups, protects traditional knowledge (TK), and boosts GI-led rural exports (*Vocal for Local*).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Cite the exact statutory name (*GI Act, 1999*) and administrative parent body (*DPIIT / Controller General*).
+  2. Differentiate GI rights as *collective/community rights* rather than individual private property.
+  3. Integrate international trade frameworks (TRIPS) to elevate economic depth.
+- **Model Upgrade (Topper Skeleton):**
+  - *Definition:* Origin-linked goods embodying unique localized human-natural terroir.
+  - *Legal Framework:* GI Act 1999 + WTO TRIPS (Art. 22-24).
+  - *Comparison Table:* GI (Community, Origin-bound, 10-yr renewable) vs. Trademark (Individual/Corporate, Brand-bound, 10-yr renewable).
+  - *Infringement & Enforcement:* Blockchain/QR traceability, GI-Doot app, stringent penalties under the Act, and robust border customs enforcement.
+- **Next-Attempt Drill (5 Min):** Rewrite the legal framework and GI vs. Trademark distinction in 60 seconds using precise statutory terminology (`GI Act 1999`, `collective rights`, `terroir`).
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"GS-III","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`No`).
+2. **Question Available:** Question provided in prompt (`No`).
+3. **Complete Submission:** Complete submission (`Yes`).
+4. **Topic Match:** 
+   - `Asked = [Linear Algebra: Rank-Nullity Theorem for finite-dimensional linear transformation T: U -> V]` 
+   - `Answer = [Ashoka's Major Rock Edicts, Brahmi script, Dhamma, welfare measures]` 
+   - `Match = [No]`
+
+**Topic Match Check Failed:** The candidate's answer discusses Ashoka's Major Rock Edicts and Mauryan history (General Studies Paper I - Ancient Indian History), which is completely unrelated to UPSC CSE Mathematics Optional (Paper I, Linear Algebra). 
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Optional Paper I, Section A (Linear Algebra)
+- **Topic:** Rank-Nullity Theorem for finite-dimensional vector spaces
+- **Marks:** 10 Marks
+- **Directive:** State and prove
+- **OCR/Content Audit:** Complete mismatch. Zero mathematical content, definitions, vector space axioms, bases, or linear transformations present.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **Step-Marking Breakdown:** 
+  - Statement of Theorem: `0.0 / 3.0`
+  - Basis Construction & Dimension Argument: `0.0 / 4.0`
+  - Isomorphism & Rank-Nullity Proof Conclusion: `0.0 / 3.0`
+- **Pitfall Tags:** `[Fatal Conceptual / Circular Proof]`, `[Off-Topic / Zero]`
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** None of the required mathematical hypotheses ($U$ is a finite-dimensional vector space over field $F$, $T: U \to V$ is a linear transformation) are stated.
+- **Derivation & Sign Verification:** The response provides historical facts regarding Mauryan epigraphy instead of linear algebra proofs. No vector spaces, kernels, images, or dimensions are defined or manipulated.
+- **Boundary/Final Check:** Entirely irrelevant subject matter.
+
+### 4. Exact Correct Derivation / Missing Steps
+To answer this 10-mark standard bookwork question correctly:
+1. **Statement:** Let $U$ and $V$ be vector spaces over a field $F$, with $U$ finite-dimensional. If $T: U \to V$ is a linear transformation, then $\operatorname{rank}(T) + \operatorname{nullity}(T) = \dim(U)$, where $\operatorname{rank}(T) = \dim(\operatorname{Im}(T))$ and $\operatorname{nullity}(T) = \dim(\ker(T))$.
+2. **Proof Outline:**
+   - Let $\ker(T) = K$. Since $U$ is finite-dimensional, $K$ is also finite-dimensional. Let $\dim(K) = k$, and let $\{v_1, v_2, \dots, v_k\}$ be a basis of $K$.
+   - Extend this basis of $K$ to a basis of $U$: $B = \{v_1, \dots, v_k, u_1, \dots, u_m\}$, so $\dim(U) = k + m$.
+   - Show that the set $S = \{T(u_1), T(u_2), \dots, T(u_m)\}$ forms a basis for $\operatorname{Im}(T)$:
+     - **Span:** Any vector in $\operatorname{Im}(T)$ is of the form $T(x)$ for some $x \in U$. Expressing $x$ as a linear combination of basis elements in $B$ and applying linearity shows $S$ spans $\operatorname{Im}(T)$.
+     - **Linear Independence:** Set $\sum c_i T(u_i) = 0 \implies T(\sum c_i u_i) = 0 \implies \sum c_i u_i \in K$. Since it belongs to $K$, it can be expressed in terms of the basis $\{v_j\}$, leading to $c_1 = c_2 = \dots = c_m = 0$.
+   - Conclude that $\dim(\operatorname{Im}(T)) = m$. Thus, $\dim(U) = k + m = \dim(K) + \dim(\operatorname{Im}(T)) = \operatorname{nullity}(T) + \operatorname{rank}(T)$.
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure correct paper and question booklet mapping before starting to write answers.
+  2. Master standard pure mathematics proofs (Rank-Nullity, Cayley-Hamilton, First Isomorphism Theorem) rather than writing historical/humanities essay content in STEM optional papers.
+  3. Structure proofs clearly by explicitly defining kernels, images, bases, and dimension relations.
+- **Full-Marks Blueprint:** Statement $\to$ Basis selection for $\ker(T)$ $\to$ Extension to basis of $U$ $\to$ Proof that image vectors form basis of $\operatorname{Im}(T)$ $\to$ Dimension addition equation.
+- **Next-Attempt Drill (5 Min):** Write out the complete 5-step proof of the Rank-Nullity theorem from memory without consulting notes, ensuring proper notation for vector spaces and linear maps.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,78 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission — **Pass (`status = rated`)**.
+2. **Question Available:** Prompt clearly contains question 7a — **Pass**.
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`3a: Yes`, `3b: Yes`) — **Pass**.
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = `Critically compare LCC and VSC HVDC transmission systems (reactive power, fault ride-through, SCR, Indian grid applications)`
+   - Answer = `Discusses VSC-HVDC features (IGBT/MMC, P/Q control, black-start, offshore wind, urban cable links) but completely omits LCC comparison, SCR requirements, fault ride-through behavior, and Indian grid examples (e.g., Raigarh-Pugalur vs Pugalur-Trichur)`
+   - Match = **Yes** (Topic is Electrical Engineering Power Systems HVDC). However, the answer suffers from severe **[Omitted Sub-Part]** and **[Surface Outline]** constraints because it entirely misses LCC characteristics, Short Circuit Ratio (SCR) requirements, and Indian grid case studies.
+
+Asked=[LCC vs VSC HVDC Comparison] | Answer=[VSC-HVDC General Overview] | Match=[Yes]
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Optional Paper II (Section B)
+- **Topic:** Power Systems / HVDC Transmission (`KB 01`, `KB 10`)
+- **Question Number & Marks:** Q7a (`15 Marks`)
+- **Directive:** Critically compare LCC-HVDC and VSC-HVDC across four explicit parameters: reactive power, fault ride-through, grid strength (SCR), and Indian grid applications.
+- **Schematic / Plot / Unit Audit:** Lacks comparative table or technical equations ($P = \frac{V_1 V_2}{X}\sin\delta$, converter angle $\alpha, \gamma$, Short Circuit Ratio $\text{SCR} = \frac{S_{sc}}{P_{dHVDC}}$). No units or quantitative metrics provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 15` (Tier 2: Capped / Major Step Gap)
+- **Breakdown:** 
+  - Demand & Directives: `1.5 / 4.0`
+  - Technical Accuracy: `1.5 / 4.0`
+  - Depth of Analysis: `1.0 / 4.0`
+  - Evidence & Examples: `1.0 / 4.0`
+  - Clarity & Presentation: `1.0 / 3.0`
+- **Pitfall Tags:** 
+  - `[Omitted Sub-Part / Incomplete Comparison]` (Completely omits LCC-HVDC operation, parameters, and contrasts).
+  - `[Surface Derivation / Descriptive Prose]` (Treats a technical 15-mark design comparison as a generic essay).
+  - `[Minor Technical Inaccuracy]` (Claims VSC completely replaces older technologies and eliminates harmonic filters entirely, whereas LCC remains dominant for bulk $\pm 800\text{ kV}$ UHVDC corridors).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Coverage of VSC-HVDC:** The candidate correctly identifies IGBT-based Modular Multilevel Converters (MMC), independent $P/Q$ control, black-start capability, and offshore wind integration.
+2. **Omission of LCC-HVDC:** The candidate completely fails to discuss Line-Commutated Converters (Thyristor-based, current-source converter CSC, consumes reactive power $Q \approx 0.5 P$, prone to commutation failure under AC faults, requires strong AC grids with $\text{SCR} > 3$).
+3. **Parameter Comparison Deficits:**
+   - *Reactive Power:* VSC provides independent $P/Q$ generation/absorption; LCC consumes reactive power and requires massive filter/capacitor banks.
+   - *Fault Ride-Through & SCR:* VSC operates in weak grids ($\text{SCR} < 2$) and handles AC faults robustly via fast current limiting; LCC requires a strong AC grid and suffers commutation failure during low voltage dips.
+   - *Indian Grid Applications:* Fails to cite benchmark Indian projects such as the $\pm 800\text{ kV}$ LCC UHVDC corridors (Raigarh–Pugalur, Champa–Kurukshetra) vs the $\pm 320\text{ kV}$ Pugalur–Trichur VSC-HVDC link.
+
+---
+
+### 4. Exact Correct Derivation & Comparison Table
+
+To score a Topper-tier `13.5–15.0 / 15`, a candidate must structure the comparison systematically:
+
+| Parameter | Line-Commutated Converter (LCC) HVDC | Voltage-Source Converter (VSC) HVDC |
+| :--- | :--- | :--- |
+| **Semiconductor Device** | Thyristors (Line-commutated, requires AC voltage source for commutation). | IGBTs / IGCTs with anti-parallel diodes (Self-commutated via PWM). |
+| **Converter Topology** | Classic 6-pulse or 12-pulse Graetz bridge. | Modular Multilevel Converter (MMC) with submodules. |
+| **Reactive Power ($Q$) Control** | Consumes reactive power ($Q \approx 0.5 P$). Requires switched shunt capacitors, SVCs, or STATCOMs. | Independent, fast active ($P$) and reactive ($Q$) power control without external compensation. |
+| **Grid Strength (SCR)** | Requires strong AC grids ($\text{SCR} > 3$) to prevent commutation failure. | Operates successfully in weak AC grids and islanded networks ($\text{SCR} < 2$). |
+| **Fault Ride-Through & Commutation** | Vulnerable to **commutation failures** during AC system voltage dips/faults. | Immune to commutation failure; offers dynamic reactive current injection during faults. |
+| **Black-Start Capability** | Not possible; requires an energized active AC network to commutate. | Fully capable of black-starting dead AC networks and supplying passive loads. |
+| **Indian Grid Application** | Used for bulk power transmission over long distances ($\pm 800\text{ kV}$ UHVDC, e.g., **Raigarh–Pugalur**, **Biswanath Chiali–Agra**). | Used for asynchronous interconnection, urban cable injection, and offshore integration ($\pm 320\text{ kV}$ **Pugalur–Trichur** VSC link). |
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Structure as a Comparative Matrix:* Always use structured tables comparing LCC and VSC across the exact parameters demanded by the question.
+  2. *Include Quantitative Metrics:* Mention SCR thresholds ($\text{SCR} > 3$ for LCC vs $\text{SCR} < 2$ for VSC) and reactive power consumption ($Q \approx 50\% P$ for LCC).
+  3. *Integrate Indian Case Studies:* Explicitly contrast the $\pm 800\text{ kV}$ LCC links with the $\pm 320\text{ kV}$ Pugalur-Trichur VSC link.
+- **Full-Marks Blueprint:** Introduction (Define CSC/LCC vs VSC) $\rightarrow$ Detailed comparison across the 4 axes (Reactive Power, FRT, SCR, Indian Grid) $\rightarrow$ Summary comparative table $\rightarrow$ Conclusion on complementary coexistence in modern smart grids.
+- **5-Min Drill for LCC/VSC:** Memorize the 4 pillars: (1) Thyristor vs IGBT/MMC, (2) Commutation Failure vs Self-Commutation, (3) $\text{SCR}>3$ vs $\text{SCR}<2$, (4) Raigarh-Pugalur ($\pm 800\text{ kV}$ LCC) vs Pugalur-Trichur ($\pm 320\text{ kV}$ VSC).
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

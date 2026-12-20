@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Typed text provided).
+- **2. Question Available (`unresolved - missing question`):** No (Clear Q4(c) prompt and 5 items).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match (`off_topic`):** `Asked=[Use 5 idioms in sentences] | Answer=[5 sentences using the idioms] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(c) Idioms & Phrases (Usage & Vocabulary)
+- **Max Marks:** `10.0 Marks` (5 sub-items × 2 marks each)
+- **Sub-Parts Attempted:** All 5 attempted.
+- **Audit:** Evaluated item by item for grammatical correctness, natural context, and unambiguous demonstration of idiom meaning.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Item-by-Item Breakdown & Evaluation:**
+  1. **"A bolt from the blue"**: *"The sudden resignation of the chief engineer came as a bolt from the blue for the project team."*
+     - *Audit:* Excellent. Grammatically sound, natural context, clearly demonstrates the meaning of a sudden, unexpected shock. (`2.0 / 2.0`)
+  2. **"To burn the midnight oil"**: *"She burned the midnight oil to complete her thesis before the deadline."*
+     - *Audit:* Perfect. Correct idiom usage, appropriate context of working late into the night. (`2.0 / 2.0`)
+  3. **"To nip in the bud"**: *"We should nip in the bud all bad things."*
+     - *Audit:* Weak phrasing ("all bad things" is overly vague and unidiomatic; lacks precise object collocation like "potential malpractice" or "insipient conflicts"). Meaning is barely conveyed. (`1.0 / 2.0`)
+  4. **"At sixes and sevens"**: *"The disciplined soldiers marched in a straight line at sixes and sevens."*
+     - *Audit:* **Contradiction/Misuse.** "Disciplined soldiers marching in a straight line" is the exact opposite of being "at sixes and sevens" (which means in a state of total confusion or disorder). The sentence directly misuses the idiom. (`0.0 / 2.0`)
+  5. **"To read between the lines"**: *"He had to read between the lines because the printed font was too small."*
+     - *Audit:* **Literal Misuse.** The candidate interprets the idiom literally (reading tiny printed text physically) rather than figuratively (grasping hidden or implied meanings). (`0.0 / 2.0`)
+
+- **Active Cap / FlawsCount:** `FlawsCount = 3` (Multiple idiom misuses and literal interpretations).
+- **Final Score:** `5.0 / 10.0` (Average / Borderline band for Q4 sub-set)
+- **Tags (`02`):** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Items 1 & 2** are exceptionally well-crafted, demonstrating full command of standard idiomatic usage.
+- **Item 3** ("nip in the bud") is grammatically acceptable but lexically weak due to vague phrasing ("all bad things"). Idioms require precise contexts (e.g., corruption, bad habits, emerging threats).
+- **Item 4** ("at sixes and sevens") fails because the context contradicts the idiom's core definition (confusion/disorder vs. disciplined marching in a straight line).
+- **Item 5** ("read between the lines") commits a classic error: treating a figurative idiom as a literal physical action (reading small font).
+
+---
+
+### 4. Corrected / Model Rewrites
+1. **Item 3 (Model Rewrite):** *"The administration decided to nip the emerging labor dispute in the bud before it escalated into a full-scale strike."*
+2. **Item 4 (Model Rewrite):** *"Following the sudden resignation of the director, the department's administrative files were left at sixes and sevens."*
+3. **Item 5 (Model Rewrite):** *"Although the diplomat's statement sounded cooperative, a closer analysis allowed journalists to read between the lines and detect underlying tensions."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never mix antonymous contexts (e.g., disciplined marching + at sixes and sevens).
+  2. Avoid literal interpretations of figurative idioms (e.g., reading small font vs. uncovering hidden meanings).
+  3. Use specific, elevated nouns (e.g., *emerging conflicts*, *policy loopholes*) rather than vague placeholders like "bad things".
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Always verify that your example sentence creates an environment where *only* the idiom's true figurative definition makes logical sense.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

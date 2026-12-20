@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (passage and prompt fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `"This is the complete submission."`).
+- **4. Match (`off_topic`):** `Asked=[Q3 Précis on evolution and funding of public libraries] | Answer=[Candidate précis on public libraries and digital divide] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Word Count:** 240 words
+- **Target Précis Word Count (`1/3rd`):** 80 words (Acceptable range: `72 to 92 words` with `+15%` max drift)
+- **Candidate Word Count:** 92 words (`+15%` drift over the 80-word target, exactly at the upper tolerance limit).
+- **Voice & Perspective:** 3rd person maintained; zero 1st/2nd person pronouns (`I`, `we`, `you`).
+- **Copy-Paste Check:** Moderate overlap with source phrases (`"bridge this digital and educational divide"`, `"chronic underfunding, outdated catalogues, and rigid"`). While not fully plagiarized line-for-line, paraphrasing is on the borderline of mechanical substitution.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws (`FlawsCount = 1`):** 
+  - `(b)` Word-count sits at the upper boundary (`92 words` for an `80-word` target, representing a `+15%` drift).
+  - `(c)` Mechanical substitution of source clauses (e.g., retaining phrases like `"digital and educational divide"`, `"chronic underfunding, outdated catalogues, and rigid schedules"`).
+- **Active Cap:** `FlawsCount = 1` -> **`Good` Tier Cap (`<= 48 / 75`)**.
+- **Final Score:** **`44.0 / 75`** | **Band:** Good / Borderline-Safe Précis
+- **Tags:** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]` (Minor mechanical phrasing overlap).
+
+---
+
+### 3. Section-by-Section Critique
+1. **Core Idea Retention (Max 25M — Awarded 16.0M):** The candidate successfully captures the central thesis: libraries transitioning into digital hubs, bridging the access divide, facing structural funding challenges, and needing state/community support.
+2. **Word-Limit & Grid Compliance (Max 15M — Awarded 8.5M):** At 92 words against an 80-word target (`+15%` drift), it pushes the upper tolerance limit. Précis condensation requires tighter trimming of secondary adjectives.
+3. **Own Words & Indirect 3rd-Person Voice (Max 20M — Awarded 11.5M):** Maintained the 3rd person successfully, but relies too heavily on direct patch-writing (swapping synonyms while keeping sentence skeletons identical to the source).
+4. **Coherence & Grammar (Max 15M — Awarded 8.0M):** Grammatically sound and flows well as a unified paragraph, but lacks the rigorous condensation expected of an elite précis.
+
+---
+
+### 4. Model / Corrected Précis (Target: ~80 Words)
+> As physical repositories transform into digital learning hubs, public libraries bridge the information divide by offering free internet, research tools, and inclusive civic spaces. Despite facing chronic underfunding, rigid schedules, and outdated catalogues, their survival depends on sustained public investment, trained professionals, and school partnerships to ensure knowledge remains accessible to all. *(72 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Trim Word Count Aggressively:** Aim strictly for `72–80 words` to avoid word-limit penalties.
+2. **Elevate Paraphrasing:** Do not borrow 4-to-5-word strings directly from the source passage; synthesize concepts using entirely fresh syntactic structures.
+3. **Omit Redundant Modifiers:** Condense lists (*"chronic underfunding, outdated catalogues, and rigid schedules"*) into tighter conceptual summaries (*"structural and financial neglect"*).
+
+- **5-Min Drill:** Practice taking a 300-word editorial passage and forcing yourself to condense it into exactly 75 words without copying any consecutive sequence of three words from the original text.
+
+---
+
+### JSON Math Check & Output
+- **Final Score:** `44.0`, **Max Marks:** `75`
+- **Calculation:** `(44.0 / 75) * 4 = 2.3467` -> rounded to `2.3`
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.3},{"criterion":"accuracy","weight":20,"rating":2.3},{"criterion":"analysis","weight":25,"rating":2.3},{"criterion":"evidence","weight":15,"rating":2.3},{"criterion":"clarity","weight":10,"rating":2.3},{"criterion":"synthesis","weight":5,"rating":2.3}]}
+```

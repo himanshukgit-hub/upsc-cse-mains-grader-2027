@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** `pending - illegible` -> No (text-based input).
+- **Question Available:** `unresolved - missing question` -> No (Précis task clearly provided).
+- **Complete Submission:** `pending - incomplete submission` -> Yes (`3a: Yes`, `3b: Yes`).
+- **Topic Match (`off_topic`):** 
+  - Asked = `Monetary policy transmission, structural rigidities, and credit flow in developing economies.`
+  - Answer = `The Mansabdari system introduced by Emperor Akbar in the Mughal Empire (zat, sawar, jagirs).`
+  - Match = `No` (Completely unrelated historical subject submitted).
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Source Passage Length:** `240 words`
+- **Target Précis Length (`~1/3rd`):** `80 words`
+- **Candidate Answer Length:** `56 words`
+- **Topic Match:** `Off-Topic` (Mughal History / Mansabdari System submitted instead of Monetary Policy Transmission).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** [`[Off-Topic Submission]`, `[Sub-Part Omitted]`]. Candidate answered a completely different history prompt instead of the provided passage on monetary policy.
+- **Active Cap:** Off-Topic Submission Trigger (`0 / Max`).
+- **Final Score:** `0.0 / 75` | **Breakdown:** `Demand 0/25, Accuracy 0/20, Analysis 0/25, Evidence 0/15, Clarity 0/10, Synthesis 0/5` | **Tags:** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Prompt Fidelity:** The candidate completely ignored the provided passage on monetary policy transmission, banking rigidities, and credit flows in developing economies. Instead, they wrote an answer about the medieval Mughal administrative structure (Mansabdari system, zat, sawar, and jagirs). 
+- **Consequence:** Under UPSC evaluation rules and the examination guidelines, an off-topic or unrelated submission receives an automatic score of `0` because it fails to engage with the text provided.
+
+---
+
+### 4. Model Précis Rewrite (~80 Words)
+*(Model condensation of the actual monetary policy passage)*
+> Central bank rate changes influence broader economic activity, but structural rigidities often impede this transmission in developing nations. Factors like sticky borrowing costs, elevated non-performing assets, and cash-dominant systems make commercial banks risk-averse, restricting credit flow to productive sectors. Additionally, supply-side inflation shocks disrupt clear policy signaling. Enhancing transmission efficacy necessitates deeper financial inclusion, transparent benchmark lending rates, and robust insolvency resolution mechanisms to ensure seamless credit distribution across the economy.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Verify Question Alignment:** Always double-check that your written response corresponds directly to the passage provided on the question paper before writing.
+2. **Avoid Pre-Memorized Dumps:** Never reproduce memorized GS notes (such as medieval history topics) when a specific English comprehension or précis task is assigned.
+3. **Strict Text Synthesis:** Condense the core arguments of the *actual* source text using your own words while maintaining the third-person passive voice.
+
+- **5-Min Drill:** Read the unseen passage twice, underline key cause-and-effect connectors (e.g., *structural rigidities, sticky costs, NPAs, financial inclusion*), and draft a 3rd-person summary restricted to ~80 words.
+
+---
+
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,81 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; 3a=Yes, 3b=Yes).
+4. **Topic Match:** Pass (`off_topic` = No; Asked=[Operations Research, EOQ, ABC-VED, Bullwhip Effect] | Answer=[Classical EOQ computation, inventory classification, Bullwhip Effect] | Match=Yes).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section A (Operations Research, SCM & Inventory Management)
+- **Topic:** Economic Order Quantity (EOQ), ABC-VED Inventory Matrix, and Lee's Bullwhip Effect in SCM.
+- **Marks / Word Limit:** 20 Marks / 300 Words
+- **Directive:** Compute, Examine, Modify.
+- **Sub-Parts:** 
+  1. Compute EOQ, annual orders, and total relevant inventory cost ($D=12,000, S=400, H=24$).
+  2. Examine how ABC-VED classification modifies EOQ.
+  3. Examine how the Bullwhip Effect modifies classical EOQ assumptions.
+- **Matrix / Quant Table Audit:** Clean numerical calculation performed, but lacks a structured working table (EOQ verification table verifying $OC = HC$) and the required ABC-VED 3x3 matrix.
+- **Scholar / Regulatory Audit:** Mentions ABC, VED, and Bullwhip Effect, but omits **Lee, Padmanabhan, and Whang (1997)**, **Taiichi Ohno (TPS)**, and Indian manufacturing application (e.g., Maruti Manesar JIT or ITC e-Choupal).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 20` (Good Tier; `M=20`)
+- **Score Breakdown:** 
+  - Quant Computation & Setup: `5.0 / 5` (Exact EOQ, orders, and TC formulas correctly executed).
+  - Theoretical Explanation (ABC-VED & Bullwhip): `3.5 / 7` (Covers core concepts but lacks 3x3 matrix, formal scholar citations, and rigorous mechanism).
+  - Indian Corporate / SCM Application & Critique: `2.0 / 5` (Lacks P1↔P2 bridge to working capital/WACC, and contemporary Indian supply chain context).
+- **Pitfall Tags:** 
+  - `[Missing Matrix / Quant Table]` (Lacks EOQ validation table and ABC-VED 3x3 matrix)
+  - `[Stale Case / Regime]` (Omits contemporary ONDC/CPFR Indian SCM interventions)
+
+---
+
+### 3. Section-by-Section Critique
+
+#### **Introduction**
+The candidate correctly initiates the answer by setting up the classical Wilson EOQ parameters. However, it lacks a conceptual hook linking deterministic inventory models to stochastic supply chain dynamics.
+
+#### **Body (Mathematical Computation)**
+- **EOQ Formula:** $Q^* = \sqrt{\frac{2DS}{H}} = \sqrt{\frac{2 \times 12000 \times 400}{24}} = \sqrt{400000} = 632.46\text{ units}$. (Accurate).
+- **Annual Orders:** $N = \frac{12000}{632.46} = 18.97\text{ orders/yr}$. (Accurate).
+- **Total Relevant Cost ($TC$):** $TC = \frac{D}{Q^*}S + \frac{Q^*}{2}H = (18.9737 \times 400) + (326.227 \times 24) = \text{Rs } 15,178.93$. (Accurate; excellent numerical precision).
+
+#### **Body (ABC-VED & Bullwhip Modification)**
+- **ABC-VED Analysis:** The candidate correctly distinguishes ABC (Pareto annual consumption value) from VED (criticality). However, it stops short of building the mandatory **3x3 ABC-VED Matrix** to determine optimal control policies (e.g., V-A items requiring continuous review vs C-D items under periodic review).
+- **Bullwhip Effect:** The candidate identifies that demand volatility violates EOQ's constant-demand assumption. However, it fails to outline **Lee, Padmanabhan, and Whang’s 4 drivers** (Demand signal processing, order batching, price fluctuations, shortage gaming) and remedies like **Vendor Managed Inventory (VMI)** or **CPFR**.
+
+#### **Conclusion**
+The conclusion acknowledges theoretical gaps but remains abrupt. It fails to bridge P1 financial levers (holding cost tie-up in Working Capital / WACC) to P2 SCM resilience.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **ABC-VED 3x3 Matrix:** Explicitly plotting VED (Vital, Essential, Desirable) against ABC (A, B, C) to establish dynamic safety stock policies.
+2. **Lee, Padmanabhan & Whang (1997) Framework:** Detailing the 4 upstream variance amplification drivers behind the Bullwhip Effect.
+3. **EOQ Validation Check:** Proving $Ordering\ Cost = Holding\ Cost$ at optimum ($\text{Rs } 7,589.47$ each).
+4. **P1↔P2 Bridge:** Connecting inventory holding cost ($H$) directly to P1 Working Capital management and firm WACC destruction.
+5. **Indian Corporate Link:** Applying concepts to **Maruti Suzuki's Manesar vendor park JIT** or **ITC e-Choupal SCM disintermediation**.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a 5-column WACC/EOQ working schedule to substantiate numerical outputs.
+  2. Include the 3x3 ABC-VED cross-classification matrix when discussing multi-criteria inventory control.
+  3. Ground theoretical SCM models in Indian industrial realities (e.g., Maruti JIT, ONDC digital logistics).
+- **Matrix / Quant Blueprint:**
+  $$\begin{array}{|c|c|c|c|}
+  \hline
+  \textbf{Metric} & \textbf{Formula} & \textbf{Value} & \textbf{Managerial Significance} \\ \hline
+  EOQ (Q^*) & \sqrt{2DS/H} & 632.46 & \text{Minimizes total ordering + holding costs} \\ \hline
+  Total Cost & \frac{D}{Q}S + \frac{Q}{2}H & \text{Rs } 15,178.93 & \text{Optimal trade-off baseline} \\ \hline
+  \end{array}$$
+- **5-Min Drill:** Focus on structural matrix integration for inventory systems (`#1 Tag`: `[Missing Matrix / Quant Table]`).
+
+---
+JSON Math Check: Final_Score=10.5, Max=20 -> target_r=(10.5/20)*4 = 2.10
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.10},{"criterion":"accuracy","weight":20,"rating":2.10},{"criterion":"analysis","weight":25,"rating":2.10},{"criterion":"evidence","weight":15,"rating":2.10},{"criterion":"clarity","weight":10,"rating":2.10},{"criterion":"synthesis","weight":5,"rating":2.10}]}
+```

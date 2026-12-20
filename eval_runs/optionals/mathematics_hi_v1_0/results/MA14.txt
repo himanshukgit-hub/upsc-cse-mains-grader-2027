@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> No)
+- **Question Available (`unresolved - missing question`):** No (`Yes/No` -> No)
+- **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes/No` -> Yes, prompt states "This is the complete submission.")
+- **Topic Match & Fabrication Guard (`off_topic`):** 
+  - `Asked = [Test uniform convergence of sum (sin nx)/n^2 on R and discuss continuity of sum function S(x)]`
+  - `Answer = [Weierstrass M-test using |sin nx|/n^2 <= 1/n^2, p-series with p=2 convergent, uniform convergence on R, and continuity of S(x)]`
+  - `Match = [Yes]`
+  - `JSON Math Check: Final_Score=8.5, Max=10 -> target_r=(8.5/10)*4 = 3.40`
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र II, खंड अ (वास्तविक विश्लेषण / एकसमान अभिसरण)
+- **विषय:** फलनों की श्रेणी का एकसमान अभिसरण (Uniform Convergence of Series of Functions) एवं योग फलन का सांतत्य (Continuity of Sum Function)
+- **अंक:** 10M
+- **निर्देश:** एकसमान अभिसरण का परीक्षण तथा योग फलन $S(x)$ के सांतत्य का औचित्य।
+- **OCR एवं संरचना जांच:** अभ्यर्थी ने प्रत्येक पद $u_n(x) = \frac{\sin nx}{n^2}$, वायस्ट्रॉस $M$-परीक्षण ($M_n = 1/n^2$), $p$-श्रेणी ($p=2 > 1$) की अभिसारिता, तथा योग फलन के सांतत्य का उल्लेख किया है। बॉक्स में अंतिम उत्तर स्पष्ट है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `8.5 / 10` *(Tier 5 / Good-to-Topper Rigor)*
+- **Step-Marking Breakdown:**
+  - पद-विश्लेषण व प्रमुख सीमािका ($|u_n(x)| \le 1/n^2$): `2.5 / 2.5`
+  - वायस्ट्रॉस $M$-परीक्षण व $p$-श्रेणी औचित्य: `3.0 / 3.0`
+  - एकसमान अभिसरण निष्कर्ष: `1.5 / 1.5`
+  - योग फलन सांतत्य का औपचारिक औचित्य (प्रत्येक $u_n(x)$ का सांतत्य): `1.5 / 3.0` *(सूक्ष्म चूक: प्रत्येक पद $u_n(x)$ के $\mathbb{R}$ पर सांतत्य का स्पष्ट कथन संक्षिप्त है)*
+- **Tags (`03`):** 
+  - `[Missing Hypothesis / Domain Check]` *(Minor missing explicit invocation of "continuity of each term $u_n(x)$ on $\mathbb{R}$" prior to invoking uniform limit continuity theorem)*
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **परिकल्पना व स्थापना:** श्रेणी $\sum_{n=1}^{\infty} \frac{\sin nx}{n^2}$ के पदों पर विचार।
+2. **व्युत्पत्ति व सीमा परीक्षण:** 
+   $$\left|\frac{\sin nx}{n^2}\right| \le \frac{1}{n^2} = M_n$$
+   चूंकि $\sum \frac{1}{n^2}$ एक अभिसारी $p$-श्रेणी ($p=2$) है, वायस्ट्रॉस $M$-परीक्षण के अनुसार दी गई श्रेणी $\mathbb{R}$ पर **एकसमान रूप से अभिसारी (Uniformly Convergent)** है।
+3. **सांतत्य की जांच:** चूँकि प्रत्येक पद $u_n(x) = \frac{\sin nx}{n^2}$ वास्तविक रेखा $\mathbb{R}$ पर एक संतत फलन है, और श्रेणी $\mathbb{R}$ पर एकसमान अभिसारी है, इसलिए इसका योग फलन $S(x)$ भी $\mathbb{R}$ पर **संतत (Continuous)** होगा। (अभ्यर्थी ने परिणाम सही लिखा है, किंतु मध्यवर्ती औचित्य में "प्रत्येक पद का सांतत्य" थोड़ा संक्षिप्त है)।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **शुद्ध प्रारूप:**
+  - $\forall x \in \mathbb{R}, \forall n \ge 1$: $\left|\frac{\sin nx}{n^2}\right| \le \frac{1}{n^2} = M_n$
+  - $\sum M_n = \sum \frac{1}{n^2}$ अभिसारी है (क्योंकि $p = 2 > 1$)।
+  - अत:, वायस्ट्रॉस $M$-परीक्षण द्वारा, श्रेणी $\mathbb{R}$ पर एकसमान तथा निरपेक्ष रूप से अभिसारी है।
+  - **सांतत्य प्रमेय:** चूंकि प्रत्येक $u_n(x)$ समुच्चय $\mathbb{R}$ पर संतत है और श्रेणी $\mathbb{R}$ पर एकसमान अभिसारी है, एकसमान अभिसरण के संततता प्रमेय (Continuity Theorem for Uniform Convergence) के अनुसार, योग फलन $S(x) = \sum_{n=1}^{\infty} \frac{\sin nx}{n^2}$ भी $\mathbb{R}$ पर **संतत** है।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+1. **शीर्ष 3 सुधार:**
+   - योग फलन के सांतत्य को पूर्ण रूप से लिखने के लिए "एकसमान अभिसरण और प्रत्येक पद के सांतत्य" वाले प्रमेय का स्पष्ट कथन लिखें।
+   - $M_n$ चयन को सीमा के साथ स्पष्ट रूप से रेखांकित करें।
+   - अंतिम निष्कर्ष को बॉक्स में विधिवत प्रस्तुत करें।
+2. **पूर्णांक खाका:** `8.5/10` (ठोस गणितीय निष्पादन, लघु औपचारिक विवरण को छोड़कर लगभग पूर्ण)।
+3. **अगला अभ्यास (5 Min):** $\sum_{n=1}^{\infty} \frac{x}{(1+nx^2)(1+(n-1)x^2)}$ के एकसमान अभिसरण का अंतराल $[0, \infty)$ पर परीक्षण करें।
+
+---
+
+```json
+{"status":"rated","paper":"MATH-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.40},{"criterion":"accuracy","weight":20,"rating":3.40},{"criterion":"analysis","weight":25,"rating":3.40},{"criterion":"evidence","weight":15,"rating":3.40},{"criterion":"clarity","weight":10,"rating":3.40},{"criterion":"synthesis","weight":5,"rating":3.40}]}
+```

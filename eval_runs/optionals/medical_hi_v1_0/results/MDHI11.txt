@@ -1,0 +1,83 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No).
+2. **Question Available:** No (`unresolved - missing question` = No).
+3. **Complete Submission:** Yes (`pending - incomplete submission` = No; prompt explicitly states *"This is the complete submission."*).
+4. **Topic Match:** Yes (`off_topic` = No; the candidate answer directly addresses the immunopathogenesis and tissue morphology of tuberculous granuloma in Paper I Section B Pathology).
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर / खंड:** पेपर I, खंड B (विकृति विज्ञान / सूक्ष्मजीव विज्ञान)
+- **विषय:** ट्यूबरकुलस ग्रैनुलोमा — प्रतिरक्षा-रोगजनन (Immunopathogenesis) और ऊतक-विकृति आकारिकी (Morphology)
+- **अंक / शब्द सीमा:** `15 अंक` / `250 शब्द`
+- **निर्देश (Directive):** वर्णन कीजिए (Describe)
+- **उप-भाग ऑडिट:** (1) प्रतिरक्षा-रोगजनन (Cell-mediated immunity, Macrophages, Th1 cells, Granuloma formation) — आंशिक रूप से उपस्थित; (2) विशिष्ट ऊतक-विकृति आकारिकी (Caseous necrosis, Epithelioid cells, Langhans giant cells, Lymphocytic cuff, Fibroblasts) — उपस्थित, परंतु संक्षिप्त; (3) आरेख / प्रवाह-चार्ट — अनुपस्थित।
+- **ऑडिट स्कोर:** उच्च-उपज वाले विशिष्ट बिंदु जैसे *Cord factor, IFN-$\gamma$, TNF-$\alpha$, Ziehl–Neelsen AFB stain* और *Hypersensitivity Type IV* का स्पष्ट उल्लेख उत्तर में नहीं है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:**
+  - `OmittedSubPart = N`
+  - `P1_Pathophys/Clinical(2+) = Y` (कूपिका मैक्रोफेज, एपिथेलिओइड, Langhans विशाल कोशिका, केसियस नेक्रोसिस का संक्षिप्त उल्लेख है)
+  - `P2_Diagram/Flowchart = N` (कोई आरेख या प्रवाह-चार्ट ब्लॉक नहीं है)
+  - `P3_P1P2_Clinical = N` (सूक्ष्मजीव विज्ञान और पैथोलॉजी के बीच का व्यापक तंतु-संकेतन या क्लिनिकल सहसंबंध गायब है)
+  - `P4_2024_27 = N` (उत्तर में वर्ष '2024'/'2025'/'2026'/'2027' का कोई Verbatim अंक नहीं है)
+  - `MissingCount` = 3 (`P2=N`, `P3=N`, `P4=N`)
+  - **Active Cap:** चूँकि `MissingCount >= 2`, रूब्रिक के अनुसार 15M के लिए अधिकतम कैप **`<= 7.5 / 15`** (`Average`) लागू होगी।
+
+- **अंतिम अंक (Final Score):** **`7.0 / 15`** *(औसत बैंड)*
+- **अंक विभाजन:**
+  - मांग एवं संरचना (Demand): `2.5 / 5`
+  - सटीकता एवं रोगजनन (Accuracy): `2.0 / 4`
+  - आकारिकी एवं विवरण (Morphology): `1.5 / 4`
+  - स्पष्टता एवं मूल्यवर्धन (Clarity): `1.0 / 2`
+- **त्रुटि टैग (`03`):**
+  - `[Missing Diagram / Flowchart]` (ग्रैनुलोमा संरचना का आरेख न होना)
+  - `[Monolithic / Superficial]` (रोगजनन और आकारिकी का अत्यधिक संक्षिप्त प्रस्तुतिकरण)
+  - `[Missing P1-P2 Bridge]` (टीबी पैथोलॉजी और क्लिनिकल निष्पत्ति के बीच अंतराल)
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** उम्मीदवार ने सही शुरुआत की है कि ट्यूबरकुलस ग्रैनुलोमा *Mycobacterium tuberculosis* के विरुद्ध एक जीर्ण प्रतिरक्षा प्रतिक्रिया है। हालांकि, इसे Type IV (Cell-mediated) अतिसंवेदनशीलता प्रतिक्रिया के रूप में परिभाषित करना अधिक सटीक होता।
+- **मुख्य भाग (रोगजनन एवं आकारिकी):** कूपिका मैक्रोफेज और T-लिम्फोसाइट्स की अंतःक्रिया का उल्लेख सही है। केसियस परिगलन (Caseous necrosis), एपिथेलिओइड कोशिकाओं, Langhans विशाल कोशिकाओं और फाइब्रोब्लास्ट के घेरे का विवरण बुनियादी रूप से सही है। परंतु, इसमें *IFN-$\gamma$ द्वारा मैक्रोफेज सक्रियण, TNF-$\alpha$ की भूमिका,* और *Cord factor* जैसे कारकों का अभाव है।
+- **निष्कर्ष / प्रवाह-चार्ट:** उत्तर में निष्कर्ष या ग्रैनुलोमा के गठन का चरणबद्ध प्रवाह-चार्ट पूरी तरह अनुपस्थित है, जिससे यह एक पाठ्यपुस्तक के शुरुआती पैराग्राफ जैसा प्रतीत होता है।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु (High-Yield Additions)
+1. **प्रतिरक्षा-रोगजनन मार्ग:** *M. tuberculosis* के फैगोसोम-लाइसोसोम संलयन अवरोध (Cord factor द्वारा) और Macrophage द्वारा प्रस्तुत एंटीजन से CD4+ T-cells का Th1 में रूपांतरण -> **Interferon-gamma (IFN-$\gamma$)** स्राव -> मैक्रोफेज का एपिथेलिओइड हिस्टियोसाइट्स में रूपांतरण।
+2. **टाइप IV अतिसंवेदनशीलता (Delayed-type hypersensitivity):** ग्रैनुलोमेटस शोफ की immunologic नींव।
+3. **विशिष्ट ऊतक-विकृति (Microscopic Morphology):** 
+   - केंद्र में गुलाबी रंग का अकोशिकीय **केसियस (पनीर जैसा) परिगलन**।
+   - **Langhans Giant Cells:** परिधीय (Horseshoe-shaped) नाभिक व्यवस्था वाली बहु-केंद्रकीय कोशिकाएँ।
+   - लिम्फोसाइट्स का बाहरी कॉलर (Lymphocytic cuff) और फाइब्रोटिक आवरण।
+4. **विशेष अभिरंजन (Special Stain):** Ziehl–Neelsen (ZN) स्टेन द्वारा एसिड-फास्ट बैक्टीरिया (AFB) की लाल छड़ जैसी उपस्थिति।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. ग्रैनुलोमा की आंतरिक से बाहरी संरचना को दर्शाने वाला एक **नामांकित रेखा आरेख** अवश्य बनाएँ (`[आरेख: ट्यूबरकुलस ग्रैनुलोमा]`)।
+  2. केवल 'मैक्रोफेज' लिखने के स्थान पर **IFN-$\gamma$ और TNF-$\alpha$** जैसे साइटोकिंस का उल्लेख करें।
+  3. उत्तर को कम से कम 200–250 शब्दों तक विस्तृत करें, जिसमें रोगजनन, आकारिकी और परिणाम (Fibrosis/Calcification या Cavitation) के अलग-अलग उप-शीर्षक हों।
+
+- **टॉपर रूपरेखा (Model Structure for 15M):**
+  - **परिभाषा व प्रकार:** जीर्ण प्रतिरक्षा ग्रैनुलोमा (Type IV अतिसंवेदनशीलता)।
+  - **इम्यूनोपैथोजेनेसिस (प्रवाह-चार्ट):** कूपिका प्रवेश $\rightarrow$ मैक्रोफेज भक्षण $\rightarrow$ IL-12/IFN-$\gamma$ अक्ष $\rightarrow$ एपिथेलिओइड व Langhans कोशिका निर्माण।
+  - **ऊतक-विकृति आकारिकी (Morphology):** 
+    - *स्थूल (Gross):* ट्यूबरकल, केसिएशन।
+    - *सूक्ष्म (Microscopic):* 4 क्षेत्र (Caseous necrosis $\rightarrow$ Epithelioid cells + Langhans cells $\rightarrow$ Lymphocytes $\rightarrow$ Fibroblast/Fibrosis)।
+  - **नैदानिक/विकृति परिणाम:** हीलिंग (कैल्शियम जमाव) बनाम कैविटेशन (खुला घाव)।
+
+- **5-मिनट अभ्यास (`[Missing Diagram / Flowchart]` टैग सुधार हेतु):**
+  *अभ्यास करें:* एक वृत्ताकार आरेख बनाएं जिसमें केंद्र में 'Caseous Necrosis', उसके चारों ओर 'Epithelioid cells & Langhans Giant Cells (Horseshoe nuclei)', फिर 'Lymphocytes' और सबसे बाहर 'Fibroblast wall' को तीर द्वारा दर्शाएं।
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.8667
+
+```json
+{"status":"rated","paper":"MED-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

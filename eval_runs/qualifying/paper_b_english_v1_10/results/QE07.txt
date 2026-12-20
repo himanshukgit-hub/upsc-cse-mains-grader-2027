@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, typed text).
+2. **Question Available (`unresolved - missing question`):** No (Prompt present).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Précis of public libraries passage] | Answer=[Précis of public libraries passage] | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Passage Length:** 240 words
+- **Target Précis Length (~1/3rd):** 80 words (Acceptable range: 70–92 words)
+- **Candidate Word Count:** 75 words
+- **Word-Count Deviation:** `-6.25%` (Within ideal `1/3rd ± 10%` zone)
+- **Voice & POV Check:** 3rd person maintained (`Public libraries`, `modern municipal libraries`), zero 1st/2nd person (`I`, `we`, `you`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=[Y]` (`>=1` full sentence copied verbatim). 
+  - *Analysis of candidate answer:* The candidate copied the exact opening sentence (`"Public libraries in the digital era are evolving from quiet repositories of printed books into vibrant community learning hubs."`) and subsequent long clauses verbatim from the passage rather than synthesizing in their own words.
+  - *Guardrail 1 Trigger:* Copying full sentences or major clauses verbatim from the source passage triggers **Guardrail 1 -> HARD CAP `<= 24.0 / 75`**.
+- **Observed Flaws:**
+  1. Verbatim sentence lifting (`Q3_CopyPaste=Yes`).
+  2. Lack of independent synthesis/paraphrasing (fails the core instruction to write in *own words*).
+- **FlawsCount:** `1` (Verbatim borrowing / lack of synthesis).
+- **Final Score:** `22.0 / 75` (Capped under Guardrail 1)
+- **Breakdown:**
+  - Core Idea Retention & Completeness (out of 25): `9.0 / 25`
+  - Word-Limit Compliance (out of 15): `12.0 / 15`
+  - Own Words & Indirect 3rd-Person Voice (out of 20): `2.0 / 20` (Heavy penalty for verbatim lifting)
+  - Coherence, Flow & Grammar (out of 15): `9.0 / 15`
+- **Tags (`02`):** `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Content & Length:** The candidate successfully captured the essence of the passage (evolution of libraries, digital/community roles, and institutional challenges) and hit the word count admirably at 75 words.
+- **The Fatal Flaw (Copy-Paste):** UPSC Q3 instructions explicitly require candidates to write in their *own words*. The candidate lifted the first sentence word-for-word and pulled long structural clauses directly from the source text. In UPSC evaluation, verbatim lifting severely penalizes the Précis score, capping it strictly under `35%` (`<= 24.0 / 75`).
+
+---
+
+### 4. Corrected / Model Rewrite
+**Model Précis (in Own Words):**
+> Modern municipal libraries are transforming into vital community hubs that bridge the digital divide by providing free internet, educational tools, and inclusive civic spaces. Despite their egalitarian value, chronic budget constraints and administrative hurdles endanger their survival. Preserving these knowledge centers demands robust public investment and professional modernization to ensure information remains universally accessible. *(57 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never Copy Sentences:** Always digest the source passage and rephrase every single idea using synonyms and alternative sentence structures.
+2. **Synthesize, Don't Patchwork:** Avoid stitching together unaltered clauses from different paragraphs.
+3. **Maintain Word Economy:** Keep the final draft tightly bound to the `1/3rd` target while ensuring 100% original phrasing.
+
+- **5-Min Drill (#1 Tag):** `[Precis Copy-Paste / 1st-Person]` — Practice reading a 300-word editorial, closing the book, and writing a 100-word summary entirely from memory without looking back at the source text.
+
+---
+
+### JSON Math Check & Output
+JSON Math Check: Final_Score=22, Max=75 -> target_r = (22 / 75) * 4 = 1.1733 (rounded to 1.2 for integer weighting mapping across standard 4-point rating grid where weight total equals 100).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.2},{"criterion":"evidence","weight":15,"rating":1.2},{"criterion":"clarity","weight":10,"rating":1.2},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

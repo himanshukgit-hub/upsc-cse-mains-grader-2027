@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`pending - illegible` = No)
+- **Gate 2 (Question Availability):** Pass (`unresolved - missing question` = No)
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes` — explicitly noted as "This is the complete submission.")
+- **Gate 4 (Topic Match):** Pass (`Asked=[Why centralized administrative systems developed in river-valley civilizations] | Answer=[Addressed the role of monsoon floods, communal infrastructure, and labor/dispute constraints] | Match=Yes`)
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0`
+- **Candidate Word Count:** `58 words` (Target: ~60–90 words; highly concise and well-proportioned).
+- **Paraphrasing & Verbatim Audit:** Excellent true paraphrasing. The candidate successfully avoids verbatim lifting while retaining all core causal links (unpredictable monsoon floods, collective infrastructure requirements, individual household limitations regarding labor and water disputes, and the emergence of central authorities).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = No`
+  - `PervasiveGrammar = No`
+  - `OmittedSubPart = No`
+  - `FlawsCount = 0` (Zero substantive flaws, clean syntax, perfect comprehension and paraphrasing).
+- **Active Cap:** None (`Distinction` band eligible).
+- **Final Score:** `11.5 / 15.0` (`Distinction`)
+- **Breakdown:** 
+  - Comprehension & Accuracy: `5.0 / 6.0`
+  - Paraphrasing (Own Words): `3.5 / 4.5`
+  - Grammar & Clarity: `2.0 / 3.0`
+  - Conciseness & Focus: `1.0 / 1.5`
+- **Pitfall Tags:** `None`
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate accurately captures the two-tier causal argument from the passage: (1) physical vulnerability to unpredictable floods necessitating joint infrastructure, and (2) the organizational failure of individual households in mobilizing labor and resolving disputes, which necessitated central authority.
+- **Paraphrasing & Expression:** The phrasing (*"had to deal with"*, *"manage together"*, *"gather enough workers"*, *"settle disputes"*) successfully translates the formal source vocabulary (*"compelled"*, *"coordinate"*, *"mobilize the requisite labour"*, *"adjudicate water disputes"*) into natural, original English without copying consecutive strings of words.
+- **Grammar & Mechanics:** The sentence structure is clean, compound-complex, and grammatically sound. Subject-verb agreement, tense consistency, and punctuation are entirely accurate.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate's Version (Good as-is):** *"Early river-valley settlements had to deal with unpredictable monsoon floods every year, so they needed to manage irrigation canals, grain storage, and flood embankments together. Since individual households could not gather enough workers or settle disputes over water on their own, central authorities developed to enforce common rules."*
+- **Alternative Distinction-Tier Synthesis:** *"Erratic seasonal flooding necessitated collaborative water management—such as canals, embankments, and granaries—whose scale exceeded single-household capacities. Consequently, centralized governance evolved to organize communal labor, arbitrate water-sharing disputes, and enforce collective regulations."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Maintain Paraphrasing Rigor:** Continue translating source vocabulary into fresh synonyms to permanently immunize against Guardrail 2 (Verbatim Lifting).
+2. **Elevate Vocabulary Register:** Replace slightly colloquial phrases like *"deal with"* and *"gather enough workers"* with formal administrative equivalents (*"cope with"*, *"mobilize sufficient manpower"*) to push into the 12/15 ceiling.
+3. **Tightened Sentence Junctions:** Use subordinate clauses efficiently to improve flow and structural variety.
+
+- **5-Min Drill (#1 Tag):** `#ComprehensionParaphrasing` — Practice reading 50-word policy excerpts and rewriting the core argument in one's own words in under 60 seconds without looking back at the source text.
+
+---
+
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.0667 (round to 3.1 or set exact ratings matching the proportional weight). Weight=15, rating scaled to 4-point scale: `(11.5/15) * 4 = 3.07`.
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.1},{"criterion":"accuracy","weight":20,"rating":3.1},{"criterion":"analysis","weight":25,"rating":3.1},{"criterion":"evidence","weight":15,"rating":3.1},{"criterion":"clarity","weight":10,"rating":3.1},{"criterion":"synthesis","weight":5,"rating":3.1}]}
+```

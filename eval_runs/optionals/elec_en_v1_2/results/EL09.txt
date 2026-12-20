@@ -1,0 +1,78 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission — Pass.
+2. **Question Available:** Available — Pass.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`) — Pass.
+4. **Topic Match & Fabrication Guard:**
+   - Asked = [Analog Electronics: Ideal Op-Amp Inverting Summing Amplifier]
+   - Answer = [Ideal Op-Amp inverting summing amplifier KCL derivation and numerical calculation]
+   - Match = Yes.
+   - Fabrication Check: Valid analog electronics principles applied.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** Electrical Engineering Paper I, Section A (`Analog Electronics`)
+- **Topic:** Op-Amp Inverting Summing Amplifier
+- **Marks:** 10M
+- **Directive:** Derive $V_{out}$ using virtual ground and compute its numerical value.
+- **Sub-Parts:** Derivation of formula + numerical calculation with given component values.
+- **Schematic & Unit Audit:** Candidate sets up virtual ground ($v_- = v_+ = 0\text{ V}$) and applies KCL at the summing node. However, a sign error is introduced during substitution ($V_2 = -3.0\text{ V}$ is entered as $+3.0\text{ V}$). Units are properly tracked and boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 10` *(Band: Good / Solid Rigor with Late Sign Slip)*
+- **Breakdown:** 
+  - Setup & Virtual Ground Derivation: `2.5 / 3.0`
+  - KCL Node Equation: `2.5 / 2.5`
+  - Numerical Substitution & Arithmetic: `1.5 / 3.0` (Sign slip on $V_2$)
+  - Final Boxed Answer & Units: `1.0 / 1.5`
+- **Tags:** `[Sign / Unit / pu Slip]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Setup & Schematic:** The candidate correctly invokes ideal Op-Amp properties ($A \to \infty$, input impedance $R_{in} \to \infty$, output impedance $R_o = 0$, and virtual ground $v_- = v_+ = 0\text{ V}$ with grounded non-inverting terminal).
+2. **Equations & KCL:** Applying KCL at the inverting node:
+   $$\frac{V_1 - 0}{R_1} + \frac{V_2 - 0}{R_2} + \frac{V_{out} - 0}{R_f} = 0$$
+   Solving for $V_{out}$:
+   $$V_{out} = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$$
+   This derivation is mathematically rigorous and exact.
+3. **Numerical Substitution & Arithmetic:** Given $R_f = 50\,\text{k}\Omega$, $R_1 = 10\,\text{k}\Omega$, $V_1 = +2.0\,\text{V}$, $R_2 = 20\,\text{k}\Omega$, and $V_2 = -3.0\,\text{V}$:
+   $$V_{out} = -50 \left(\frac{2.0}{10} + \frac{-3.0}{20}\right)$$
+   $$\frac{2.0}{10} = 0.20\,\text{mA}$$
+   $$\frac{-3.0}{20} = -0.15\,\text{mA}$$
+   $$V_{out} = -50\,\text{k}\Omega \times (0.20 - 0.15)\,\text{mA} = -50 \times 0.05 = -2.5\,\text{V}$$
+   The candidate erroneously substituted $V_2 = +3.0\text{V}$, resulting in $-17.5\,\text{V}$.
+
+---
+
+### 4. Exact Correct Derivation
+1. **Circuit Schematic:** Draw an Op-Amp with inverting terminal connected to input resistors $R_1, R_2$ driven by $V_1, V_2$, feedback resistor $R_f$ connected between output and inverting node, and non-inverting terminal grounded.
+2. **Derivation:**
+   - Virtual short: $v_- = v_+ = 0\,\text{V}$.
+   - Sum of currents leaving inverting node = 0:
+     $$\frac{0 - V_1}{R_1} + \frac{0 - V_2}{R_2} + \frac{0 - V_{out}}{R_f} = 0$$
+     $$V_{out} = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$$
+3. **Correct Calculation:**
+   $$V_{out} = -50 \times 10^3 \left(\frac{2.0}{10 \times 10^3} + \frac{-3.0}{20 \times 10^3}\right)$$
+   $$V_{out} = -50 \left(0.20 - 0.15\right) = -50 \times 0.05 = -2.5\,\text{V}$$
+   $$\mathbf{Final\ Answer:\ V_{out} = -2.5\ V}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully retain polarity signs of given input voltages ($V_2 = -3.0\,\text{V}$) during numerical substitution.
+  2. Include a clean schematic diagram showing input currents summing at the virtual ground node.
+  3. Perform a quick dimensional and magnitude sanity check before boxing the final answer.
+- **Full-Marks Blueprint:** State ideal Op-Amp rules $\to$ Draw inverting summing amplifier schematic $\to$ Write KCL at inverting node $\to$ Substitute values with correct signs $\to$ Box exact result with units.
+- **5-Min Drill (Sign Tracking):** Practice multi-input summing and difference amplifier problems where inputs have mixed positive and negative polarities to eliminate arithmetic/sign slips.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

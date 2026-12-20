@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Text is clean and fully legible).
+- **2. Question Available (`unresolved - missing question`):** No (Question 8b is fully specified).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — candidate submission is complete).
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = [AR(1) stationarity, mean, variance, ACF; Laspeyres, Paasche, Fisher index numbers and reversal tests]
+  - Answer = [Derives AR(1) stationarity condition $|\phi|<1$, mean $0$, variance $\sigma^2/(1-\phi^2)$, ACF $\rho_k = \phi^{|k|}$; computes Laspeyres, Paasche, Fisher index numbers and verifies Time & Factor Reversal Tests]
+  - Match = [Yes]
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Paper II, Section B (Time Series Analysis & Index Numbers)
+- **Topic:** AR(1) Time Series Process & Index Numbers (Fisher's Ideal Index and Reversal Tests)
+- **Marks:** 20 Marks
+- **Sub-Parts:** Part (a) [AR(1) derivation — 10M] and Part (b) [Index numbers & reversal tests — 10M]
+- **Audit:** All sums of products ($\sum p_0 q_0$, $\sum p_1 q_0$, $\sum p_0 q_1$, $\sum p_1 q_1$), index ratios, and test product simplifications are mathematically rigorous, cleanly stated in ratio form, and verified with a boxed final result.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **20.0 / 20** *(Band: Topper / Complete Rigor)*
+- **Step-Marking Breakdown:**
+  - Part (a) AR(1) Stationarity, Mean, Variance & ACF: `10.0 / 10`
+  - Part (b) Laspeyres, Paasche, Fisher Indices & Reversal Tests: `10.0 / 10`
+- **Tags (`02`):** None (Flawless execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a) AR(1) Process:**
+  - *Stationarity:* The characteristic polynomial $(1 - \phi B)X_t = \varepsilon_t$ has root $B = 1/\phi$. For causality and weak stationarity, the root must lie outside the unit circle ($|1/\phi| > 1 \implies |\phi| < 1$). Perfectly stated.
+  - *Mean & Variance:* MA ($\psi$-weight) representation $X_t = \sum_{j=0}^\infty \phi^j \varepsilon_{t-j}$ is convergent in mean square since $\sum \phi^{2j} = 1/(1-\phi^2) < \infty$ for $|\phi| < 1$. Thus $E[X_t] = 0$ and $\gamma_0 = \sum_{j=0}^\infty \phi^{2j} \sigma^2 = \sigma^2/(1-\phi^2)$. Correct.
+  - *ACF:* Multiplying by $X_{t-k}$ ($k \ge 1$) yields $\gamma_k = \phi \gamma_{k-1} = \dots = \phi^k \gamma_0$. By symmetry $\gamma_k = \phi^{|k|} \gamma_0$, so $\rho_k = \phi^{|k|}$. Fully rigorous.
+- **Part (b) Index Numbers & Tests:**
+  - Sums: $\sum p_0 q_0 = 190$, $\sum p_1 q_0 = 232$, $\sum p_0 q_1 = 180$, $\sum p_1 q_1 = 219$. All arithmetic verified.
+  - Indices: $P_{01}^L = 122.11$, $P_{01}^P = 121.67$, $P_{01}^F = \sqrt{122.1053 \times 121.6667} = 121.89$. Correct.
+  - Reversal Tests: Both Time Reversal Test ($P_{01}^F \cdot P_{10}^F = 1$) and Factor Reversal Test ($P_{01}^F \cdot Q_{01}^F = V_{01} = 219/190$) are correctly formulated in ratio form and simplified step-by-step to identity.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*None missing.* The solution includes all regularity conditions (mean-square convergence, white noise expectations, unit circle root criteria) and algebraic simplifications for the reversal tests.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** N/A (Candidate achieved maximum marks).
+- **Full-Marks Blueprint:**
+  1. Define AR(1) model and backshift operator representation.
+  2. State stationarity condition via characteristic root outside unit circle.
+  3. Expand in MA($\infty$) form and establish mean-square convergence condition.
+  4. Derive $\gamma_0$ using geometric series sum.
+  5. Establish Yule-Walker difference equation for $\gamma_k$ and $\rho_k$.
+  6. Set up commodity expenditure sums cleanly.
+  7. Compute Laspeyres, Paasche, and Fisher indices.
+  8. Prove TRT and FRT algebraically in ratio form before substituting numerical values.
+- **Next-Attempt Drill (5 Min):** Review the Yule-Walker matrix generalization for AR(2) processes to maintain proficiency across higher-order autoregressive models.
+
+---
+JSON Math Check: Final_Score=20, Max=20 -> target_r=(20/20)*4 = 4.00
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

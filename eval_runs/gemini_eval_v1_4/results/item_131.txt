@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes, the question text is provided in the prompt and at the top of the image.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"checks the expendit..."` (cut off at the bottom margin). Yes, it ends mid-sentence.
+   - `3c.` `3a=No` AND `3b=No`? No (`3a=Yes`). Proceeding with evaluation of the provided partial/complete page.
+4. **Essay (`qualitative_only`):** No (GS-II, 15M).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = Parliament functioning importance & reduced effectiveness (Critically analyze) | Image Answer Topic = Importance of parliamentary functioning | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** General Studies II (Polity & Constitution)
+- **Topic:** Parliamentary Functioning and Effectiveness
+- **Max Marks & Word Limit:** 15 Marks | 250 Words (Note: The submitted image covers only the first page containing ~135 words, stopping abruptly at point 3 under importance).
+- **Directive:** Critically Analyze (Weigh importance against structural decline, causes, and correctives).
+- **Sub-Parts:** (1) Importance of parliamentary functioning in India; (2) Critical analysis of its reduced effectiveness in recent years.
+- **Visual Audit:** Clean marginal discipline, clear numbering, but uses bullet/sub-bullet lists without a diagram. The answer cuts off mid-sentence at the bottom of the page (incomplete submission).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 15` (Average to Below Average due to incomplete submission and missing the second core sub-part)
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `1.0 / 4.5` (Addressed importance of functioning, but completely omitted the second core sub-part: *"its effectiveness has noticeably reduced in recent years"* and the *Critically Analyze* directive).
+  - Content Depth & Accuracy: `1.2 / 3.0` (Correct basic points on executive accountability and financial scrutiny, but cites an irrelevant case — *BR Kapoor* deals with disqualification of ministers/MLAs, not separation of powers or executive checks).
+  - Structure & Flow: `0.8 / 3.0` (Good conceptual opening, clean sub-headings, but cuts off abruptly).
+  - Presentation & Visuals: `0.8 / 1.5` (Clear handwriting and structure; lacks a comparative flow or visual).
+  - Word Discipline & Tone: `0.7 / 3.0` (Under-length due to incomplete submission).
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` (Skipped the entire second half of the question regarding reduced effectiveness and reasons/reforms).
+  - `[Directive Misread]` (Treated "Critically Analyze" as a simple "Enumerate importance").
+  - `[Assertion Without Evidence]` (Inaccurate legal citation: *BR Kapoor* judgement applied incorrectly to separation of powers).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Opens with a strong, precise conceptual phrase (*"sine qua non of a democratic polity"*), setting a professional tone.
+- **Body:** Correctly identifies three pillars of importance: executive accountability, representing citizen aspirations (Question Hour), and financial scrutiny (Public Accounts Committee). However, it contains a legal error (*BR Kapoor v. State of Tamil Nadu* concerns Article 164(4) regarding non-elected persons holding ministerial office, not general separation of powers). Furthermore, because this is a single-page submission, it completely omits the critical analysis of *why* effectiveness has declined (e.g., bypassing committees via ordinance/money bills, anti-defection law neutering debate, decline in sitting days).
+- **Conclusion:** Missing entirely due to the answer cutting off mid-sentence.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Articles & Rules:** `Art. 75(3)` (Collective responsibility), `Art. 112–114` (Budgetary control), `Art. 105` (Parliamentary privileges).
+- **Committees & Reforms:** Mentioning the alarming drop in bills referred to Parliamentary Standing Committees (dropping from >60% in 15th Lok Sabha to <15% in recent terms).
+- **Thinkers / Commissions:** 2nd ARC Report on Public Order/Capacity Building or Lok Sabha Secretariat reforms on attendance and minimum sitting days (e.g., 100 days/year).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Complete all sub-parts:* Never leave the second half of a 15-marker (*"effectiveness has noticeably reduced"*) unaddressed.
+  2. *Verify legal citations:* Use accurate precedents (*Kesavananda Bharati*, *Bommai*, or *Kihoto Hollohan* for defection/parliamentary integrity) instead of misapplying cases like *BR Kapoor*.
+  3. *Manage page budgets:* Ensure a 15-marker spans ~2.5 to 3 pages with a balanced 50-50 split between importance and critical decline.
+- **Model Upgrade (Topper Skeleton for Part 2):**
+  - *Causes of Decline:* Sharp drop in working days (<70 days/year), frequent resort to Ordinances, bypassing Rajya Sabha via Money Bills (Aadhaar Act precedent), and the anti-defection law (`10th Schedule`) curbing independent floor voting.
+  - *Way Forward:* Mandatory minimum 100 sitting days, statutory referral of all major bills to Standing Committees, and strengthening the office of the Speaker for political neutrality.
+- **Next-Attempt Drill (5 Min):** Write a 50-word analytical paragraph explaining how bypassing Parliamentary Standing Committees undermines legislative scrutiny, citing the 15th vs 17th Lok Sabha referral drop.
+
+---
+JSON Math Check: Final_Score=4.5, Max=15 -> target_r=(4.5/15)*4 = 1.20
+```json
+{"status":"rated","paper":"GS-II","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.1},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No — candidate answer provided).
+4. **Topic Match:** **FAIL (`off_topic` -> ALL `0`)**.
+   - Asked = *Isostasy comparing Airy's and Pratt's hypotheses with reference to Himalayan gravity anomalies (Geology P1, Section A).*
+   - Answer = *Hicks-Hansen's Keynesian macroeconomics (IS-LM curves, fiscal deficit, interest rates).*
+   - **Match = No.** (Completely unrelated academic subject: Macroeconomics instead of Geology/Geodynamics).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** GEOL Paper I, Section A (General Geology & Tectonics).
+- **Topic:** Isostasy (Airy vs Pratt hypotheses) & Himalayan Gravity Anomalies.
+- **Marks & Word Limit:** 10 Marks | 150 Words.
+- **Directive:** Explain & Compare with reference to geophysical/gravity data.
+- **Sub-Parts:** 
+  1. Concept of Isostasy.
+  2. Airy's Hypothesis (uniform density, variable root depth).
+  3. Pratt's Hypothesis (uniform compensation depth, variable crustal density).
+  4. Himalayan Gravity Anomalies (negative gravity anomaly over high mountains).
+- **OCR / Content Extraction:** The candidate has completely written an essay on Hicks-Hansen macroeconomic IS-LM curves, fiscal deficits, and monetary policy. Zero geological concepts, equations, or crustal models are present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 10`** (Off-Topic / Complete Subject Mismatch)
+- **Breakdown:** 
+  - Demand: `0.0 / 2.5`
+  - Accuracy: `0.0 / 2.0`
+  - Analysis: `0.0 / 2.5`
+  - Evidence: `0.0 / 1.5`
+  - Clarity: `0.0 / 1.0`
+  - Synthesis: `0.0 / 0.5`
+- **Pitfall Tags:** 
+  - `[Lay-Geography / GS-I Trap]` (In this case, total academic subject transposition).
+  - `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate completely hallucinates macroeconomic theory in a Geology optional paper, discussing Hicks-Hansen IS-LM curves instead of crustal root compensation and lithospheric buoyancy.
+- **Body:** Zero reference to Airy's mountain roots ($H = \frac{\rho_c}{\rho_m - \rho_c} h$), Pratt's block-density columns ($\rho \times h = \text{constant}$), or the famous geodetic anomaly observed over the Himalayan chain (where mass deficiency under high topography reveals substantial isostatic undercompensation or regional flexural rigidity).
+- **Conclusion:** Completely irrelevant monetary policy conclusion.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+To answer this question correctly in UPSC Geology Optional:
+1. **Airy's Model:** Mountains have deep low-density crustal roots ($H$) extending into the denser mantle ($\rho_m - \rho_c$), analogous to icebergs in water. Formula: $H = \frac{r \cdot \rho_c}{\rho_m - \rho_c}$.
+2. **Pratt's Model:** Crustal blocks have varying surface relief and lateral density variations ($\rho \cdot h = \text{constant}$) resting on a uniform depth of compensation ($D$).
+3. **Himalayan Gravity Anomalies:** Bouguer anomalies over the Himalayas are strongly negative (up to $-300$ to $-500\text{ mgal}$), proving that the towering mountain mass is largely compensated by a deep crustal root (supporting Airy's hypothesis), though regional flexural loading (elastic lithosphere) plays a major role.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strictly verify the question paper:** Ensure you are writing answers for Geology and not confusing optional papers with GS-III Economics.
+  2. **Master Geodynamics:** Memorize Airy's root equation and Pratt's density balance equation with neat schematic diagrams.
+  3. **Incorporate Geophysics:** Connect crustal isostasy directly to free-air and Bouguer gravity anomalies across convergent orogens like the Himalayas.
+- **Topper Skeleton:**
+  - *Def:* Isostasy as gravitational equilibrium of Earth's lithosphere on asthenosphere.
+  - *Airy:* Uniform density ($\rho = 2.67\text{ g/cm}^3$), variable root depth ($H$).
+  - *Pratt:* Variable density ($\rho_1 h_1 = \rho_2 h_2$), uniform compensation depth ($D \approx 100\text{ km}$).
+  - *Himalayas:* Large negative Bouguer anomalies proving crustal thickening and Airy roots.
+- **Next-Attempt Drill (5 Min):** Draw the Airy vs Pratt crustal block comparison diagram side-by-side with crust-mantle boundary indicators and write out Airy's root calculation formula.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0
+
+```json
+{"status":"rated","paper":"GEOL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

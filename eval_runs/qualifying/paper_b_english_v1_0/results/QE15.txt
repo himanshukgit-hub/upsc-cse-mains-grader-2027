@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (Question and excerpt are fully present).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, prompt confirms complete submission).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Why early river-valley civilizations developed centralized administrative systems] | Answer=[Seasonal flooding, large-scale water management, central institutions organizing collective labour and resource distribution] | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Sub-Question `15M`)
+- **Question Max:** `15.0 Marks`
+- **Candidate Word Count:** `43 words` (Optimal length for a `15M` comprehension sub-question, targeting `60–90` words or concise explanatory prose).
+- **Paraphrasing Status:** Clean, original phrasing with zero verbatim lifting from the passage.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammarErrors=No | OmittedSubPart=No -> Active Cap: None (Full 15M Scale Enabled)`
+- **Final Score:** `11.5 / 15.0` (Distinction / Safe Margin)
+- **Breakdown:** 
+  - Comprehension & Accuracy (Max 6.0): `5.0 / 6.0`
+  - Paraphrasing / Own Words (Max 4.5): `4.0 / 4.5`
+  - Grammar & Clarity (Max 3.0): `2.5 / 3.0`
+  - Conciseness & Focus (Max 1.5): `1.5 / 1.5`
+- **Tags:** None (Clean submission meeting all UPSC own-words criteria).
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate correctly identifies the core dual drivers mentioned in the passage: the physical necessity of large-scale water management against erratic flooding, and the organizational incapacity of individual households.
+- **Paraphrasing & Own Words:** Excellent translation of source terms. Instead of copying *"unpredictability of annual monsoon floods"*, the candidate uses *"Seasonal flooding"*; instead of *"mobilize the requisite labour or adjudicate water disputes"*, they use *"organize collective labour, resolve conflicts over water sharing"*. This completely satisfies UPSC's own-words mandate.
+- **Grammar & Clarity:** The syntax is sound, cohesive, and flows logically with appropriate causal transitions (*"Consequently"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Distinction Rewrite (Alternative Refinement):**
+  > "Erratic river flooding necessitated shared infrastructure—such as canals, embankments, and granaries—whose scale exceeded household capacity. Centralized governance therefore evolved as an institutional mechanism to coordinate communal labour, arbitrate water-allocation disputes, and buffer communities against seasonal scarcity."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Top 3 Fixes:** 
+   - Maintain this precise paraphrase-to-length ratio across all 5 comprehension sub-questions.
+   - Continue using strong causal connectors (`Consequently`, `Therefore`) to link causes to institutional emergence.
+   - Ensure complete grammatical sentences are maintained without telegraphic clipping.
+2. **5-Min Drill:** `#1 [Paraphrasing Practice]` — Practice taking 3 consecutive lines of complex editorial prose and rewriting them in under 40 words using synomymic substitution without altering core meaning.
+
+---
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.067
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

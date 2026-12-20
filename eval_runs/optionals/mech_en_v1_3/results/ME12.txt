@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **3a (Complete submission?):** Yes.
+- **3b (Clean end?):** Yes.
+- **Topic Match & Fabrication:** Asked = Comparison of Otto, Diesel, Dual cycles (p-v, T-s diagrams, two comparison cases) & Otto cycle efficiency calculation. Answer = Covers comparison criteria (case i & ii) and calculates Otto cycle efficiency correctly for $r=8$. `Match = Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** MECH Paper II (Section B — IC Engines)
+- **Topic:** Air-Standard Cycles (Otto, Diesel, Dual) & Comparative Performance
+- **Marks:** 15M
+- **Sub-Parts:** 
+  1. Comparison for same compression ratio ($r$) & heat input ($Q_{\text{in}}$) with $p\text{–}v$ and $T\text{–}s$ diagrams.
+  2. Comparison for same peak pressure ($P_{\max}$) & heat input ($Q_{\text{in}}$) with $p\text{–}v$ and $T\text{–}s$ diagrams.
+  3. Otto cycle efficiency calculation for $r = 8, \gamma = 1.4$.
+- **Audit:** Candidate provides correct conceptual comparisons for both cases and accurate numerical evaluation for the Otto cycle. However, **explicit $p\text{–}v$ and $T\text{–}s$ diagrams were omitted** by the candidate.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` 
+- **Band:** Tier 4 Good (Capped due to missing $p\text{–}v$ and $T\text{–}s$ diagrams as per Guardrail #4: missing requested diagrams limits score to `<=13.0/15`).
+- **Breakdown:** 
+  - Comparison (Cases i & ii): `4.0 / 6.0` (Correct thermodynamic reasoning, but missing required $p\text{–}v$ and $T\text{–}s$ diagrams)
+  - Numerical Calculation ($r=8, \gamma=1.4$): `6.5 / 6.5` (Flawless formula selection, substitution, and arithmetic)
+  - Presentation & Units: `0.0 / 2.5` (Diagram omission penalty)
+- **Tags:** `[Missing p-v / T-s Diagrams]`, `[Solid Numerical Execution]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Case (i): Same Compression Ratio ($r$) and Same Heat Input ($Q_{\text{in}}$)**
+   - *Theory:* $\eta_{\text{Otto}} > \eta_{\text{Dual}} > \eta_{\text{Diesel}}$. 
+   - *Verification:* Correct. Since heat addition in Otto occurs entirely at constant volume ($V_2 = V_3$), the average temperature during heat addition is highest, giving the highest cycle efficiency. Diesel has heat addition partly at constant pressure ($\rho > 1$), lowering mean temperature of heat addition.
+2. **Case (ii): Same Peak Pressure ($P_{\max}$) and Same Heat Input ($Q_{\text{in}}$)**
+   - *Theory:* $\eta_{\text{Diesel}} > \eta_{\text{Dual}} > \eta_{\text{Otto}}$.
+   - *Verification:* Correct. To limit peak pressure to $P_{\max}$, Otto must operate at a much lower compression ratio than Diesel. The higher expansion ratio of Diesel outweighs the lower heat addition temperature effect.
+3. **Numerical Computation:**
+   - Formula: $\eta_{\text{th, Otto}} = 1 - \frac{1}{r^{\gamma-1}}$
+   - Substitution: $1 - \frac{1}{8^{1.4 - 1}} = 1 - \frac{1}{8^{0.4}}$
+   - Evaluation: $8^{0.4} = 2.2974$; $1 / 2.2974 = 0.435275$
+   - Efficiency: $1 - 0.435275 = 0.564725 = 56.47\%$
+   - *Verification:* Exact and verified.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To achieve Topper tier (`13.5–15.0/15`), the candidate must explicitly sketch and label the required cycles:
+- **$p\text{–}v$ and $T\text{–}s$ diagrams for Case (i):** Show Otto (1-2-3-4), Diesel (1-2'-3'-4), and Dual (1-2-2''-3''-4) enclosed within the same volume limits ($V_1, V_2$) and heat input area under $T\text{–}s$.
+- **$p\text{–}v$ and $T\text{–}s$ diagrams for Case (ii):** Show shared peak pressure horizontal line $P_{\max}$ touching Otto peak ($3$) and Diesel peak ($3'$), illustrating the higher compression ratio $r_{\text{Diesel}} > r_{\text{Otto}}$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw paired $p\text{–}v$ and $T\text{–}s$ diagrams when explicitly demanded by the prompt.
+  2. Clearly state thermodynamic assumptions (air-standard, ideal gas with constant $c_p, c_v$).
+  3. Box final percentage and decimal efficiencies clearly.
+- **Blueprint for IC Engine Cycle Comparisons:**
+  - *Same $r, Q_{\text{in}}$:* Recall order **ODD** ($\eta_{\text{Otto}} > \eta_{\text{Dual}} > \eta_{\text{Diesel}}$).
+  - *Same $P_{\max}, Q_{\text{in}}$:* Recall reverse order **DDO** ($\eta_{\text{Diesel}} > \eta_{\text{Dual}} > \eta_{\text{Otto}}$).
+- **5-Min Drill:** Practice sketching comparative $T\text{–}s$ diagrams where areas under the curves visually represent heat added ($Q_{\text{in}}$) and heat rejected ($Q_{\text{out}}$).
+
+---
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

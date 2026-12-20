@@ -1,0 +1,49 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible`: No)
+2. **Question Available:** Pass (`unresolved - missing question`: No)
+3. **Complete Submission:** Pass (`3a: Yes` — prompt states *"This is the complete submission."*)
+4. **Topic Match:** Asked=`Urbanization and Climate Resilience in India` | Answer=`Photosynthesis is the biochemical process by which green plants...` | **Match=No**
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** 68 words
+- **Sub-Parts Attempted:** 1 / 1 (Off-topic biological text submitted instead of urban planning/climate resilience).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=N | VerbatimLifting=N | PervasiveGrammar=N | OmittedSubPart=N | FlawsCount=2+` -> **Active Cap:** Off-Topic Submission (`0 / 100`).
+- **Final Score:** `0.0 / 100` (`DISQUALIFIED` / Off-Topic)
+- **Breakdown:** Demand (`0/25`), Structure (`0/20`), Grammar (`0/30`), Vocabulary (`0/15`), Depth (`0/10`).
+- **Tags (`02`):** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Prompt Demand:** The candidate wrote a paragraph explaining the biological mechanism of photosynthesis (light-dependent reactions, Calvin cycle, RuBisCO). This has zero relevance to urbanization, urban heat islands, infrastructure, or climate resilience in India.
+- **Content & Register:** While the scientific prose is technically accurate regarding botany, it constitutes an entirely unrelated response, triggering Gate 4 (`Match=No`).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Essay Theme (`Urbanization and Climate Resilience in India`):** An appropriate essay would examine rapid urban migration, concretization of floodplains, urban heat island effects, sustainable drainage systems (SUDs), water-sensitive urban design, and climate-proofing municipal infrastructure.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Verify Prompt Selection:** Always check the essay prompt carefully before beginning to write.
+2. **Stick to Core Themes:** Ensure familiarity with high-yield UPSC Paper B essay themes (urbanization, climate, DPI, health).
+3. **Draft Structured Paragraphs:** Outline an introduction, body paragraphs addressing economic/social/environmental dimensions, and a coherent conclusion.
+
+- **5-Min Drill:** `#1 [Off-Topic Submission]`
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

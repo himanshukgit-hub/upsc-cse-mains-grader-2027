@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text submission. (`No`)
+2. **Question Available:** Prompt contains clear question text and parameters. (`No`)
+3. **Complete Submission:** Explicitly flagged as `"This is the complete submission."` and concludes with boxed final answers. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Fabrication Guard:**
+   - *Asked:* Cramer-Rao regularity conditions, Fisher information, CRLB for $p$, and UMVUE proof for Bernoulli($p$) via $\bar{X}$.
+   - *Answer:* Verified regularity conditions, derived $I_n(p) = n/(p(1-p))$ & CRLB $= p(1-p)/n$, and proved uniqueness via exponential family completeness.
+   - *Match:* `Yes`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Paper I, Section B (Statistical Inference).
+- **Topic:** Point Estimation, Regularity Conditions, Fisher Information, CRLB, Completeness & UMVUE (Bernoulli Distribution).
+- **Marks:** 10 Marks.
+- **Directive:** Verify, Derive, Prove.
+- **Audit:** All components addressed cleanly. Regularity conditions for discrete support explicitly verified; Fisher information correctly computed; exponential family sufficiency and Lehmann–Scheffe uniqueness invoked accurately. Final answers boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Topper / Complete Rigor)*
+- **Step-Marking Breakdown:**
+  - Regularity Conditions & Score Zero Mean Verification: `2.0 / 2.0`
+  - Fisher Information $I_n(p)$ & CRLB Derivation: `3.0 / 3.0`
+  - MVUE Attainment & Lehmann–Scheffe Completeness Proof: `4.0 / 4.0`
+  - Boxed Result & Clarity: `1.0 / 1.0`
+- **Tags (`02`):** None (Flawless execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Regularity & Setup:** The candidate correctly identified that the parameter space $\Theta = (0,1)$ is open and that the support $\{0,1\}^n$ is entirely independent of $p$. The score expectation $E[\partial \ln L / \partial p] = 0$ was verified with exact algebraic expansion.
+2. **Fisher Information & CRLB:** Second derivative of $\ln L$ evaluated correctly: $\frac{\partial^2 \ln L}{\partial p^2} = -\frac{\sum x_i}{p^2} - \frac{n - \sum x_i}{(1-p)^2}$. Taking the negative expectation yielded $I_n(p) = \frac{n}{p(1-p)}$, giving $\text{CRLB} = \frac{p(1-p)}{n}$.
+3. **Attainment & UMVUE:** $\bar{X}$ is unbiased for $p$ with variance matching the CRLB exactly. Furthermore, the candidate correctly recognized that $\sum X_i$ belongs to the one-parameter exponential family with an open natural parameter space, establishing completeness and sufficiency, which guarantees via the Lehmann–Scheffe theorem that $\bar{X}$ is the **unique UMVUE**.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*None missing.* The candidate provided a textbook-perfect derivation meeting every rigorous standard of UPSC Statistics Optional evaluation.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** None required; maintain this exact level of rigor and formatting across all inference proofs.
+- **Full-Marks Blueprint:**
+  1. State the log-likelihood $L(\mathbf{x}; p)$.
+  2. List the 4 standard CRLB regularity conditions and check support independence.
+  3. Derive $I_n(p) = -E\left[\frac{\partial^2 \ln L}{\partial p^2}\right]$.
+  4. State CRLB inequality and evaluate for $\tau(p) = p$.
+  5. Prove $\bar{X}$ attains CRLB and cite Lehmann–Scheffe via exponential family completeness.
+- **Next-Attempt Drill (5 Min):** Extend this exact workflow to $\text{Poisson}(\theta)$ parameter estimation and verify UMVUE for $e^{-\theta}$.
+
+---
+JSON Math Check: Final_Score=10, Max=10 -> target_r=4.00
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

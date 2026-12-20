@@ -1,0 +1,45 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `Pass` (legible text submission).
+2. **Question Available:** `Pass` (Question 1 provided).
+3. **Complete Submission:** `Pass` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - **Asked:** `Urbanization and Climate Resilience in India` (~600 words)
+   - **Answer:** `Photosynthesis is the biochemical process by which green plants, algae, and cyanobacteria convert light energy into chemical energy...`
+   - **Match:** `No` (Completely unrelated scientific text on photosynthesis submitted for an essay on urban climate resilience).
+   - **Action:** Trigger Guardrail 5 (Off-Topic Submission). Immediate `0 / 100` with ALL-ZERO JSON ratings.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, ~600 Words target)
+- **Candidate Submission Word Count:** `62 words` (Severely under-length and entirely off-topic).
+- **Sub-Parts Attempted:** None relevant to the prompt.
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammarErrors=No | OmittedSubPart=No | Off-Topic=Yes -> Active Cap: 0.0 / 100`
+- **Final Score:** `0.0 / 100` *(DISQUALIFIED / Off-Topic)*
+- **Breakdown:** `Demand: 0/25 | Structure: 0/20 | Grammar: 0/30 | Vocab: 0/15 | Depth: 0/10`
+- **Pitfall Tags:** `[Off-Topic Submission]`
+
+### 3. Section-by-Section Critique
+- **Prompt Irrelevance:** The candidate has submitted a paragraph explaining the biological process of photosynthesis instead of writing an essay on *Urbanization and Climate Resilience in India*. 
+- **Word Count Failure:** At only 62 words, it severely falls short of the ~600-word requirement for Q1.
+- **Evaluation Rule:** Under UPSC and examination protocols, an off-topic submission cannot be evaluated on grammar or structure alone when the core subject matter is entirely unrelated to the directive prompt.
+
+### 4. Corrected / Model Rewrites
+- **Model Opening (~60 words):** *"Rapid urbanization across India has intensified the vulnerability of metropolitan centers to climate shocks. From urban heat islands to catastrophic pluvial flooding, municipal authorities face the monumental task of embedding ecological resilience into spatial planning."*
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Read the Prompt Carefully:** Always verify the essay topic before drafting to prevent submitting rehearsed answers from other subjects (e.g., General Science).
+  2. **Adhere to Word Count:** Expand thoughts into structured paragraphs to meet the ~600-word benchmark.
+  3. **Maintain Focus:** Ground the essay in socio-economic, administrative, and environmental aspects of Indian urban planning.
+- **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — Ensure active alignment between the essay prompt and the written thesis statement within the first 3 minutes of writing.
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

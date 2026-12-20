@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` legible text).
+2. **Question Available (`unresolved - missing question`):** No (Question 6a is explicitly provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (Marked as complete submission).
+4. **Topic Match & Fabrication Guard (`off_topic`):**
+   - **Asked:** BOD kinetics and Activated Sludge Process (ASP) aeration tank design for 6 MLD sewage ($BOD_5 = 175\text{ mg/L}, F/M = 0.35/\text{day}$).
+   - **Answer:** Monetary Policy Committee (MPC), inflation targeting, repo rate, MCLR/EBLR, bond yields (Economics / GS Paper III).
+   - **Match = No.** (Completely unrelated Humanities/Economics text provided for a Civil Engineering Structural/Environmental Design question).
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** सिविल अभियांत्रिकी पेपर II, खंड B (`CIVIL-HI P2-B`)
+- **विषय:** पर्यावरण अभियांत्रिकी — अपशिष्ट जल उपचार (BOD गतिकी एवं सक्रियित आपंक प्रक्रिया — ASP अभिकल्पन)
+- **अंक:** 15 अंक (`15M`)
+- **छात्र उत्तर का स्वरूप:** पूरी तरह से असंबद्ध विषय (भारतीय अर्थव्यवस्था / मौद्रिक नीति समिति - MPC पर गद्य)। सिविल अभियांत्रिकी पर्यावरण अभिकल्पन, BOD गतिकी समीकरण ($BOD_t = L_0(1 - 10^{-k_D t})$), वातन टैंक आयतन ($V = \frac{Q S_0}{F/M \cdot X}$) या ASP मापदंडों का पूर्णतः अभाव।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `0.0 / 15` *(Off-Topic / शून्य)*
+- **Breakdown:** 
+  - मांग स्पष्टीकरण: `0.0 / 5`
+  - गणितीय एवं कोड सटीकता: `0.0 / 5`
+  - विश्लेषण एवं गतिकी: `0.0 / 3`
+  - साक्ष्य एवं मानक: `0.0 / 2`
+- **Tags:** `[Off-Topic / Zero Match]`, `[Directive Misread / Missing Diagram]`
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+- **मांग मिलान:** अभ्यर्थी ने सिविल अभियांत्रिकी के पर्यावरण जल-मल उपचार (ASP डिजाइन) के स्थान पर भारतीय अर्थव्यवस्था की मौद्रिक नीति पर उत्तर लिखा है। 
+- **इंजीनियरिंग मूल्यांकन:** सिविल अभियांत्रिकी वैकल्पिक (`OPT-CIVIL-HI-01`) मूल्यांकन नियमों के अनुसार, जब उत्तर पूरी तरह से असंबद्ध विषय पर हो (`Match=No`), तो अंक सीधे **शून्य (`0.0 / 15`)** पर कैप किए जाते हैं।
+
+---
+
+### 4. सटीक व्युत्पत्ति / कोड जांच (आदर्श हल)
+उचित ASP अभिकल्पन इस प्रकार होना चाहिए था:
+1. **कुल दैनिक BOD भार:** 
+   $$W = Q \cdot S_0 = 6 \times 10^6\text{ L/day} \times 175\text{ mg/L} = 1050\text{ kg/day}$$
+2. **F/M अनुपात सूत्र से वातन टैंक का आयतन ($V$):**
+   $$\frac{F}{M} = \frac{Q S_0}{V X} = 0.35\text{ day}^{-1}$$
+   माना मिश्रित liquor suspended solids ($MLSS, X$) = $3000\text{ mg/L} = 3.0\text{ kg/m}^3$।
+   $$V = \frac{1050\text{ kg/day}}{0.35\text{ day}^{-1} \times 3.0\text{ kg/m}^3} = 1000\text{ m}^3$$
+3. **BOD गतिकी:** $BOD_t = L_0(1 - 10^{-k_D t})$ ($k_D = 0.1\text{ d}^{-1}$ पर आधार 10)।
+
+---
+
+### 5. शीर्ष 3 सुधार एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रश्न पत्र के कोड (Paper II, खंड B) और अनुक्रमांक की जांच करके सही पुस्तिका का चयन करें।
+  2. पर्यावरणीय डिजाइन प्रश्नों में CPHEEO दिशानिर्देशों, $F/M$ अनुपात, $MLSS$ और BOD गतिकी सूत्रों का स्पष्ट चरणबद्ध उपयोग करें।
+  3. सीवेज उपचार संयंत्र (STP) डिजाइन में वातन टैंक आयतन, HRT और आपंक पुनर्चक्रण अनुपात ($R$) के संख्यात्मक चरणों को बॉक्स में बंद करें।
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.0
+
+```json
+{"status":"rated","paper":"CIVIL-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

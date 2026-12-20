@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (Text submission is clean and typed).
+- **Question Available (`unresolved - missing question`):** No (Question 4b is fully stated).
+- **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Gate 4 Fabrication Guard (`off_topic`):** 
+  - Asked = `1-DOF damped machine foundation dynamics, FBD, steady-state response, omega_n, zeta, amplitude X, phase lag phi, force transmissibility TR`
+  - Answer = `Complete 1-DOF vibration derivation, parameter evaluation, steady-state amplitude, phase angle, and transmissibility ratio calculations`
+  - Match = `Yes`
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I — Section A (Theory of Machines & Vibrations)
+- **Topic:** 1-DOF Damped Forced Harmonic Vibration & Transmissibility
+- **Marks:** 20M
+- **Directive:** Draw FBD, derive steady-state response, determine $\omega_n, \zeta, X, \phi, TR$.
+- **Audit:** The candidate provides a rigorous, step-by-step mathematical derivation and exact numerical evaluations. FBD description is present in text; all parameters ($\omega_n, \zeta, r, X, \phi, TR$) are correctly calculated with precise SI units and physical checks ($r > \sqrt{2}$ isolation condition).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20.0` *(Topper Tier)*
+- **Breakdown:** Setup & FBD (3.5/4.0), Governing Equation & Derivation (5.0/5.0), Parameter Evaluation & Amplitude (4.5/5.0), Phase Angle & Transmissibility (6.0/6.0).
+- **Tags:** None (`[Topper Rigor]`)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & FBD:** 
+   - Newton's Second Law setup for a 1-DOF base/machine foundation with spring ($k$), dashpot ($c$), mass ($m$), and harmonic excitation $F_0\sin(\omega t)$ is correctly established with explicit downward positive displacement. *(Minor Topper upgrade: explicit ASCII or sketched FBD diagram element adds absolute perfection, but text FBD description is fully valid).*
+2. **Derivation, Signs & Units:** 
+   - EOM: $10\ddot{x} + 100\dot{x} + 6250x = 50\sin(50t)$.
+   - $\omega_n = \sqrt{6250/10} = 25.0\text{ rad/s}$ ($f_n = 3.979\text{ Hz}$). Correct.
+   - Critical damping $c_c = 2\sqrt{km} = 500\text{ N}\cdot\text{s/m}$, $\zeta = 100/500 = 0.20$. Correct.
+   - Frequency ratio $r = 50/25 = 2.0$. Correct.
+3. **Amplitude, Phase & Transmissibility:**
+   - Static deflection $X_{st} = 50/6250 = 0.008\text{ m} = 8.0\text{ mm}$. Correct.
+   - Denominator $D = \sqrt{(1-4)^2 + (2 \cdot 0.2 \cdot 2)^2} = \sqrt{9 + 0.64} = 3.10483$. Correct.
+   - Amplitude $X = 8.0 / 3.10483 = 2.5766\text{ mm}$. Correct.
+   - Phase lag $\tan\phi = 0.8 / (-3) \implies \phi = 165.07^\circ$ (second quadrant correctly accounted for since $r > 1$). Correct.
+   - Transmissibility $TR = \frac{\sqrt{1 + (2\cdot 0.2\cdot 2)^2}}{3.10483} = \frac{1.28062}{3.10483} = 0.41246$. Correct.
+4. **Dimensionless / Limit Check:**
+   - Isolation condition $r = 2.0 > \sqrt{2} = 1.414$ verified; $TR = 0.412 < 1$ confirms effective vibration isolation. All boxed answers match.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+The candidate's derivation is exceptionally thorough and hits every Topper benchmark. For absolute completeness, the steady-state particular integral assumption $x_p(t) = X \sin(\omega t - \phi)$ can be explicitly written out as:
+$$x_p(t) = \frac{F_0/k}{\sqrt{(1-r^2)^2 + (2\zeta r)^2}} \sin(\omega t - \phi)$$
+where $\phi = \tan^{-1}\left(\frac{2\zeta r}{1-r^2}\right)$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Diagram:* Always include a clear, hand-drawn schematic FBD of the mass-spring-damper system alongside the equations.
+  2. *Phase Angle:* Explicitly mention that because $r > 1$, the phase angle lies in the second quadrant ($\phi = 180^\circ - \tan^{-1}(\dots)$), which the candidate correctly did.
+  3. *Units:* Maintain rigorous unit labeling across all intermediate steps (`rad/s`, `mm`, `N.s/m`).
+- **Full-Marks Blueprint:** FBD setup $\rightarrow$ EOM formulation $\rightarrow$ Parameter definitions ($\omega_n, \zeta, r$) $\rightarrow$ Steady-state amplitude & phase lag derivation $\rightarrow$ Transmissibility ratio $\rightarrow$ Physical isolation check ($r > \sqrt{2}$).
+- **5-Min Drill:** Practice rapid calculation of complex denominator roots and quadrant-adjusted phase angles for $r = 0.5, 1.0, 2.0$.
+
+---
+JSON Math Check: Final_Score=19.0, Max=20 -> target_r=(19.0/20)*4 = 3.80
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

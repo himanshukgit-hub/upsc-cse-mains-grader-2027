@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Text is typed candidate answer; fully readable).
+- **Gate 2 (Question Available):** `No` (Question text is fully provided in the prompt).
+- **Gate 3 (Complete Submission):** `3a: Yes` (`"This is the complete submission."`), `3b: Yes` (Answer is fully articulated).
+- **Gate 4 (Topic Match):** Asked = `WACC calculation, cost components, and weight selection` | Answer = `WACC calculation, cost components, and weight selection` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce & Accountancy Paper I, Section B (Financial Management).
+- **Topic:** Cost of Capital & WACC Computation.
+- **Marks / Target Length:** `15 Marks` / `~250 words`.
+- **Directive:** Calculate & Comment.
+- **Sub-Parts:** (1) WACC Computation; (2) Commentary on weight selection (Book Value vs Market Value).
+- **Audit:** Clean tabular layout, correct after-tax cost of debt, accurate proportions based on the provided capital base, and a concise closing comment on weights.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` *(Good / Interview-Grade)*
+- **Breakdown:** Format & Formula (`2.5/3.0`) + Intermediate Working Notes & Computations (`4.5/6.0`) + WACC Result (`2.0/2.0`) + Critical Commentary on Weight Selection (`1.5/4.0`).
+- **Pitfall Tags (`03`):** `[No Critical Caveat on BV vs MV Weight Distortion]` (Candidate mentions market values are preferred but omits why book values distort WACC via historical cost/retained earnings mismatches).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Formula Statement:** The candidate immediately establishes total capital employed (`Rs 120 lakh`) and computes component costs cleanly. Setting up the explicit formula $K_o = w_e K_e + w_p K_p + w_d K_d(1-t)$ would have elevated the presentation further.
+- **Component Cost Calculations:** 
+  - After-tax cost of debt is correctly computed at $10\% \times (1 - 0.30) = 7.00\%$.
+  - Cost of preference shares ($11\%$) and cost of equity ($14\%$) are correctly stated.
+- **Proportionate Weights & WACC:** Using book values given in the prompt ($60/120$, $40/120$, $20/120$), the weighted contributions are calculated accurately: Equity ($7.00\%$), Debentures ($2.33\%$), Preference ($1.83\%$), yielding a total WACC of **$11.17\%$**.
+- **Commentary:** The candidate correctly identifies that market value weights are preferred over book value weights to reflect current opportunity costs. However, a Topper-grade answer should elaborate on *why* book values fail (historical cost mismatch, non-representation of retained earnings growth, and circularity in target weights).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Book Value vs Market Value Critique:** Explicitly state that Book Value weights use historical balance-sheet figures which do not reflect current investor required rates, whereas Market Value weights reflect true marginal capital costs and prevailing stock/bond market pricing.
+2. **Capital Structure Circularity:** Note that when market values depend on capitalization rates which in turn depend on WACC, iterative estimation or target weight structures (Modigliani-Miller / Weighted Marginal Cost of Capital framework) are required.
+3. **Tax Shield Qualification:** Confirm that the interest tax shield assumes the firm has sufficient taxable income to absorb the interest deduction ($EBIT > Interest$), otherwise the effective tax shield is lost.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always state the explicit WACC formula $K_o = \sum w_i K_i$ before substituting values.
+  2. Expand the commentary on weight selection into a structured 3-point comparison (Book Value vs Market Value vs Target Weights).
+  3. Format the final output in a clean professional table (`Source | Book Value (Rs) | Weight | Cost (%) | Weighted Cost (%)`).
+- **Format / Schematic Upgrade:** Tabular WACC Presentation:
+  $$\begin{array}{|l|c|c|c|c|}
+  \hline
+  \textbf{Source of Capital} & \textbf{Amount (Rs)} & \textbf{Weight ($w_i$)} & \textbf{Specific Cost ($K_i$)} & \textbf{Product ($w_i K_i$)} \\ \hline
+  \text{Equity Share Capital} & 60,00,000 & 0.50 & 14.00\% & 7.00\% \\
+  \text{10\% Debentures (After-tax)} & 40,00,000 & 0.3333 & 7.00\% & 2.333\% \\
+  \text{11% Preference Shares} & 20,00,000 & 0.1667 & 11.00\% & 1.833\% \\ \hline
+  \textbf{Total} & \textbf{1,20,00,000} & \textbf{1.00} & & \textbf{11.166\% \approx 11.17\%} \\ \hline
+  \end{array}$$
+- **5-Min Drill:** Practice computing WACC when reserves and surplus are explicitly separated from equity capital, and incorporate flotation costs into the cost of equity/debt computation.
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

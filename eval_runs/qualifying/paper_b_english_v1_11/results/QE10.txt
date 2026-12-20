@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Typed text prompt).
+- **2. Question Available (`unresolved - missing question`):** No (Prompt present).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` - specified as complete; `3b: Yes` - includes a conclusion).
+- **4. Topic Match (`off_topic`):** `Asked=[Media Literacy in the Age of Disinformation] | Answer=[Media Literacy in the Age of Disinformation] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~415 words (Slightly under-length, but structured in continuous prose paragraphs without truncating mid-sentence).
+- **Sub-Parts Attempted:** 1 essay (Media literacy, social media algorithms, platform responsibility, government role, rural vulnerability, and conclusion).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=[N/A]` | `Q3_Overflow>25%=[N/A]`
+- **Observed Flaws:** 
+  1. Under-length essay (~415 words vs ~600-word target).
+  2. Grammatical errors: Subject-Verb Agreement slips (*"smartphones and social media has"*, *"internet makes"*, *"apps uses"*, *"platforms shows"*, *"government should"*), article/preposition errors (*"In the India"*, *"One of the major challenge"*).
+  3. Slightly repetitive phrasing (*"helps people"*, *"work together"*).
+  - `FlawsCount = 2` (Length deficit + multiple SVA/grammar slips).
+  - **Cap Enforcement:** `FlawsCount >= 2` triggers the `Avg` hard cap (`<= 46 / 100`).
+- **Final Score:** `44.0 / 100` (`Average` band, passing standard for Paper B grammar/structure check, but showing recurring mechanical slips).
+- **Breakdown:** 
+  - Demand & Relevance: `12.0 / 25`
+  - Structure & Coherence: `10.0 / 20`
+  - Grammar, Syntax & Mechanics: `12.0 / 30`
+  - Vocabulary & Register: `6.0 / 15`
+  - Depth & Examples: `4.0 / 10`
+- **Tags (`02`):** `[Essay Under-Length / No Conclusion]` (minor length deficit), `[Pervasive Grammar / SVA Failure]` (frequent agreement and article errors).
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** Good engagement with the theme of digital news consumption, but contains an immediate Subject-Verb Agreement error (*"smartphones and social media has"* -> *have*).
+- **Body Paragraph 1 & 2:** Clear logical progression (fact-checking, echo chambers/algorithms). However, recurrent SVA errors weaken the syntax (*"messaging apps uses"* -> *use*; *"platforms shows"* -> *show*).
+- **Body Paragraph 3 & 4:** Addresses systemic stakeholder responsibility (tech firms, government) and rural vulnerability. Good contextual grounding (regional languages, digital onboarding), but marred by phrasing slips (*"In the India"* -> *In India*; *"One of the major challenge"* -> *One of the major challenges*).
+- **Conclusion:** Summarizes the core thesis effectively in a clean concluding paragraph, maintaining a formal and constructive tone.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Original:* "smartphones and social media has changed..."
+- *Correction:* "smartphones and social media **have** changed..."
+- *Original:* "Many viral posts on messaging apps uses emotional words..."
+- *Correction:* "Many viral posts on messaging apps **use** emotional words..."
+- *Original:* "In the India, many people in villages use internet..."
+- *Correction:* "In India, many people in villages use **the** internet..."
+- *Original:* "One of the major challenge is..."
+- *Correction:* "One of the major **challenges** is..."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Master Subject-Verb Agreement:** Always verify that compound subjects take plural verbs (`A and B have`) and that singular head nouns (*One of the challenges*) take singular verbs.
+2. **Expand Essay Length:** Aim closer to 500–550 words minimum to fully develop arguments without feeling abbreviated.
+3. **Eliminate Indian-English Preposition/Article Slips:** Remove unnecessary definite articles before country names (`In India` instead of *In the India*).
+- **5-Min Drill (#1 Tag):** `[Pervasive Grammar / SVA Failure]` — Practice fixing concord errors in compound subject sentences before exam day.
+
+---
+
+JSON Math Check: Final_Score=44.0, Max=100 -> target_r=(44.0/100)*4 = 1.76
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.76},{"criterion":"accuracy","weight":20,"rating":1.76},{"criterion":"analysis","weight":25,"rating":1.76},{"criterion":"evidence","weight":15,"rating":1.76},{"criterion":"clarity","weight":10,"rating":1.76},{"criterion":"synthesis","weight":5,"rating":1.76}]}
+```

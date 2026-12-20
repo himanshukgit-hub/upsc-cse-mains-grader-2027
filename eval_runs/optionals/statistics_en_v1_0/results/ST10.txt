@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`No` blur / `No` illegible lines).
+2. **Question Available:** Prompt contains full question and candidate answer (`No` missing question).
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = `[Operations Research: M/M/1 Queuing System parameters and probabilities]` | Answer = `[Computes traffic intensity rho, L_s, W_q, and P(N >= 3)]` | Match = `[Yes]`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Paper II, Section B (Operations Research / Queuing Theory).
+- **Topic:** $M/M/1$ Queuing System ($\lambda = 4$, $\mu = 6$).
+- **Marks:** `10M`.
+- **Directive:** Compute traffic intensity $\rho$, expected system size $L_s$, expected waiting time in queue $W_q$, and probability $P(N \ge 3)$.
+- **Audit:** 
+  - Sub-parts: All 4 sub-parts answered.
+  - Calculations: $\rho = 4/6 = 2/3$ (correct); $L_s = \rho/(1-\rho) = 2$ (correct); $W_q = L_q/\lambda$ vs $W_s/\lambda$? Candidate computed $W_q = L_s/\lambda = 2/4 = 0.5$ hours. **Wait!** $L_s / \lambda = 2/4 = 0.5$, but $L_s$ is the number in the *system*, not the queue! The expected waiting time in the queue is $W_q = L_q / \lambda$. Let us check $L_q$: $L_q = \rho^2 / (1-\rho) = (4/9)/(1/3) = 4/3$. Then $W_q = L_q / \lambda = (4/3)/4 = 1/3$ hour ($20$ minutes). Alternatively, using $W_q = W_s - 1/\mu$: $W_s = L_s / \lambda = 2/4 = 0.5$ hr, $1/\mu = 1/6$ hr, so $W_q = 0.5 - 1/6 = 1/3$ hr. The candidate mistakenly used $L_s / \lambda$ instead of $L_q / \lambda$ for $W_q$!
+  - Part (d): $P(N \ge \text{3}) = \sum_{n=3}^\infty (1-\rho)\rho^n = (1-\rho)\rho^3 \sum_{n=0}^\infty \rho^n = (1-\rho)\rho^3 \frac{1}{1-\rho} = \rho^3 = (2/3)^3 = 8/27$. The candidate wrote $\rho^2 = (2/3)^2 = 4/9$ (which is $P(N \ge 2)$)!
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Tier 3: Partial Step-Credit with Algebraic/Formula Slips)*
+- **Step-Marking Breakdown:**
+  - Part (a) $\rho = 2/3$: `2.5 / 2.5`
+  - Part (b) $L_s = 2$: `2.5 / 2.5`
+  - Part (c) $W_q$: `0.5 / 2.5` *(Used $L_s/\lambda$ instead of $L_q/\lambda$ or $W_s - 1/\mu$, resulting in $0.5$ hr instead of $1/3$ hr)*
+  - Part (d) $P(N \ge 3)$: `0.5 / 2.5` *(Summation formula yielded $\rho^2$ instead of $\rho^3 = 8/27$)*
+- **Tags:** 
+  - `[Algebra / Moment / Distribution Slip]`
+  - `[W_q vs W_s Confusion]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Traffic Intensity ($\rho$):** $\rho = \lambda / \mu = 4/6 = 2/3 < 1$. Perfectly correct. Steady-state conditions are satisfied.
+2. **Expected Number in System ($L_s$):** $L_s = \frac{\rho}{1-\rho} = \frac{2/3}{1/3} = 2$ customers. Correct.
+3. **Expected Waiting Time in Queue ($W_q$):** 
+   - Candidate formula: $W_q = L_s / \lambda = 2 / 4 = 0.5$ hours. 
+   - *Correction:* $L_s / \lambda = W_s$ (expected waiting time in the *system*). The expected waiting time in the *queue* is $W_q = L_q / \lambda$ (or $W_s - 1/\mu$). 
+   - $L_q = \frac{\rho^2}{1-\rho} = \frac{4/9}{1/3} = \frac{4}{3}$ customers. 
+   - Thus, $W_q = \frac{L_q}{\lambda} = \frac{4/3}{4} = \frac{1}{3}$ hours ($20$ minutes).
+4. **Probability $P(N \ge 3)$:**
+   - Candidate formula: $\sum_{n=3}^\infty (1-\rho)\rho^n = \rho^2 = 4/9$.
+   - *Correction:* By geometric series tail sum, $P(N \ge k) = \rho^k$. For $k = 3$, $P(N \ge 3) = \rho^3 = (2/3)^3 = \frac{8}{27}$. The candidate dropped a power of $\rho$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Corrected Part (c):**
+  $$L_q = \frac{\rho^2}{1-\rho} = \frac{(2/3)^2}{1/3} = \frac{4/9}{1/3} = \frac{4}{3}$$
+  $$W_q = \frac{L_q}{\lambda} = \frac{4/3}{4} = \frac{1}{3} \text{ hr} = 20 \text{ minutes}$$
+- **Corrected Part (d):**
+  $$P(N \ge 3) = \sum_{n=3}^\infty (1-\rho)\rho^n = (1-\rho) \cdot \frac{\rho^3}{1-\rho} = \rho^3 = \left(\frac{2}{3}\right)^3 = \frac{8}{27}$$
+- **Correct Final Box:**
+  $$\rho = \frac{2}{3}, \quad L_s = 2, \quad W_q = \frac{1}{3} \text{ hr}, \quad P(N \ge 3) = \frac{8}{27}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always distinguish $L_s$ (system) from $L_q$ (queue) and $W_s$ (system wait) from $W_q$ (queue wait). Remember Little's Law links: $L_s = \lambda W_s$ and $L_q = \lambda W_q$.
+  2. For $M/M/1$ tail probabilities, remember the memoryless/geometric property: $P(N \ge k) = \rho^k$ (not $\rho^{k-1}$).
+  3. Double-check algebraic index limits when evaluating infinite geometric sums ($\sum_{n=k}^\infty \rho^n = \rho^k / (1-\rho)$).
+- **Full-Marks Blueprint:** State model assumptions $\to$ Compute $\rho = \lambda/\mu$ $\to$ State $L_s = \rho/(1-\rho)$ and $L_q = \rho^2/(1-\rho)$ $\to$ Apply Little's Law for $W_q = L_q/\lambda$ $\to$ Evaluate $P(N \ge 3) = \rho^3$.
+- **Next-Attempt Drill (5 Min):** Given $\lambda = 3/\text{hr}$, $\mu = 5/\text{hr}$, calculate $\rho$, $L_s$, $L_q$, $W_s$, $W_q$, and $P(N \ge 2)$.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

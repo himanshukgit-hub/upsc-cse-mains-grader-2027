@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — text is clean and legible.
+- **Question Available (`unresolved - missing question`):** No (`Yes/No`) — prompt contains the complete question text and candidate response.
+- **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`) — candidate response is marked as complete and covers both sub-parts.
+- **Topic Match (`off_topic`):** Asked = `Linear Algebra - Cayley-Hamilton Theorem & Inverse` | Answer = `Linear Algebra - Cayley-Hamilton Theorem & Inverse` | Match = `Yes`.
+
+***
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Mathematics Paper I, Section A (Linear Algebra)
+- **Topic:** Cayley–Hamilton Theorem & Matrix Inversion
+- **Marks:** 10M
+- **Directive:** Verify Cayley–Hamilton theorem and hence find $A^{-1}$.
+- **Candidate Submission Audit:** Excellent structural layout, explicit verification of trace and determinant, matrix arithmetic computed cleanly without sign errors, proper use of the Cayley–Hamilton relation to find $A^{-1}$ (*"hence find"* adhered to), and final verification step performed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 10`** (Topper / Complete Rigor Tier)
+- **Step-Marking Breakdown:**
+  - Invertibility & Characteristic Polynomial Setup: `2.0 / 2.0`
+  - Matrix squaring $A^2$ & verification $p(A) = 0$: `3.0 / 3.0`
+  - Cayley-Hamilton matrix manipulation for $A^{-1}$: `3.0 / 3.0`
+  - Final matrix evaluation, scalar division, and cross-multiplication check: `1.5 / 2.0` (minor room for maximum top-tier perfection, though practically flawless).
+- **Tags:** None (Zero deduction for conceptual or computational slips).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** The candidate explicitly verifies $\det(A) = 3 \neq 0$ prior to invoking $A^{-1}$, ensuring the inverse exists. The characteristic equation $\det(A - \lambda I) = \lambda^2 - 4\lambda + 3 = 0$ is correctly derived, with a neat trace ($2+2=4$) and determinant ($2\cdot 2 - 1\cdot 1 = 3$) sanity check.
+- **Derivation & Matrix Arithmetic:** $A^2 = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} = \begin{pmatrix} 5 & 4 \\ 4 & 5 \end{pmatrix}$ is calculated accurately. The matrix substitution $A^2 - 4A + 3I = \mathbf{0}$ yields the zero matrix cleanly across all four entries.
+- **Inversion via Cayley-Hamilton:** Multiplying by $A^{-1}$ yields $3A^{-1} = 4I - A$. The arithmetic $4\begin{pmatrix}1&0\\0&1\end{pmatrix} - \begin{pmatrix}2&1\\1&2\end{pmatrix} = \begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ is correct. Scaling by $\frac{1}{3}$ gives the final inverse matrix $\begin{pmatrix} 2/3 & -1/3 \\ -1/3 & 2/3 \end{pmatrix}$.
+- **Final Check:** $A A^{-1} = I$ is verified.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+The candidate's solution is fully rigorous and follows the exact expected proof and computational path. No missing steps.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes (Self-Improvement):**
+  1. Maintain this exact standard of explicitly stating matrix dimensions and invertibility conditions ($\det A \neq 0$) before applying Cayley–Hamilton inversion.
+  2. Continue performing quick mental checks (Trace and Det) on characteristic polynomials to prevent downstream arithmetic slips.
+  3. Keep boxed final answers with scalar fractions clearly distributed.
+- **Full-Marks Blueprint:**
+  1. State characteristic polynomial $p(\lambda) = \det(A - \lambda I) = 0$.
+  2. Compute $A^2$ and verify $p(A) = O$.
+  3. Pre- or post-multiply by $A^{-1}$ to express $A^{-1}$ explicitly in terms of $I$ and powers of $A$.
+  4. Substitute numerical matrices and simplify.
+- **Next-Attempt Drill (5 Min):** Practice verifying Cayley-Hamilton for a $3 \times 3$ matrix and extracting $A^{-1}$ and $A^4$ using the reduced matrix polynomial.
+
+***
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

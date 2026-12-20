@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Text prompt provided).
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (Explicitly noted: *"This is the complete submission."*).
+4. **Topic Match:** Yes (`Asked = Marshall-Lerner condition & J-Curve | Answer = Marshall-Lerner condition derivation & trade balance | Match = Yes`).
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r = $(6.0/10) \times 4 = 2.40$.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Economics Optional Paper I, Section B (International Economics).
+- **Topic:** Exchange Rate Adjustment, Marshall-Lerner Condition & J-Curve Effect.
+- **Marks/Limit:** 10 Marks | 150 Words.
+- **Directive:** Explain & Analyze.
+- **Sub-Parts:** 2 explicit sub-parts: (1) Marshall-Lerner condition; (2) J-Curve effect.
+- **Audit:** Candidate clearly explains the Marshall-Lerner inequality ($|e_x| + |e_m| > 1$) and provides the trade balance intuition. However, **Sub-Part 2 (the J-Curve effect) is completely omitted** from the candidate's answer.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Interview-Grade for Part 1, but capped due to omitted Sub-Part 2)*
+- **5-Dimension Breakdown:**
+  - Demand: `2.40 / 4`
+  - Accuracy: `2.40 / 4`
+  - Analysis: `2.40 / 4`
+  - Evidence: `2.40 / 4`
+  - Clarity: `2.40 / 4`
+  - Synthesis: `2.40 / 4`
+- **Tags:** `[Sub-Part Ignored / Imbalanced]`, `[Missing Curve / Equation]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate accurately defines the Marshall-Lerner condition and states the core behavioral assumption (infinite supply elasticities, initial balanced trade).
+- **Body / Mathematical Mechanism:** The explanation of export volume expansion ($|e_x|$), import volume contraction ($|e_m|$), and the derivation of the threshold condition ($|e_x| + |e_m| > 1$) is crisp and mathematically sound.
+- **Omission (J-Curve):** The prompt explicitly requested an analysis of the **J-Curve effect**. The candidate stops after deriving the Marshall-Lerner condition, completely omitting the short-run vs. long-run dynamic lag (contract lags, quantity rigidities) where devaluation initially worsens the trade balance before improving it. This triggers the **Omitted Sub-Part Cap (`≤40%` to `≤60%` depending on execution)**.
+
+---
+
+### 4. Missed High-Legends & Structural Additions
+1. **The J-Curve Mechanism:** Short-run price effects dominate volume adjustments because trade contracts are pre-fixed in foreign currency, causing the trade deficit to widen initially (the dip of the "J") before the Marshall-Lerner condition takes hold in the medium-to-long term.
+2. **Supply Elasticity Caveats:** Real-world capacity constraints mean supply elasticities are not infinite, weakening the responsiveness assumed in Marshall-Lerner.
+3. **Absorption Approach Bridge:** Alexander's absorption approach ($Y = C + I + G + (X - M)$) as a macroeconomic complement to elasticity pessimism.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always scan the prompt for dual sub-parts (here: Marshall-Lerner *and* J-Curve) and partition your word count 50:50.
+  2. Draw a small, well-labelled J-Curve diagram ($B$ vs $Time$) showing the initial downward dip into deficit followed by recovery.
+  3. Mention the empirical reality of J-Curve lags in developing economies (e.g., oil and capital-goods import rigidity).
+- **Topper Skeleton (150 words):**
+  - *Para 1 (60w):* Marshall-Lerner derivation ($|e_x| + |e_m| > 1$) under infinite supply elasticities.
+  - *Para 2 (60w):* J-Curve dynamics (short-run rigidity vs. long-run elasticity; contract lag).
+  - *Conclusion (30w):* Indian policy relevance (RBI managed float, exchange rate passthrough, and elasticities).
+- **Next-Attempt Drill (5 Min):** Write a 150-word response structuring 70 words on Marshall-Lerner and 70 words on the J-Curve with a labelled time-vs-balance graph.
+
+---
+
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

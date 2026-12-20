@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text / readable typed input (`No` blur).
+2. **Question Available:** Question explicitly provided (`No` missing).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = `Series RC circuit transient analysis with initial voltage` | Answer = `Series RC circuit transient differential equation, v_C(t), i(t), and v_C(2s)` | Match = `Yes`. (Not off-topic).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Optional Paper I, Section A (`Circuit Theory`).
+- **Topic:** First-order transient response in a series $RC$ circuit with non-zero initial capacitor voltage $v_C(0^-)$.
+- **Marks:** 10 Marks.
+- **Directives:** Derive $v_C(t)$ and $i(t)$ for $t \ge 0$, and evaluate $v_C(2\text{ s})$.
+- **Schematic & Unit Audit:** Proper KVL applied for $t > 0$; initial condition continuity $v_C(0^+) = v_C(0^-) = 2\text{ V}$ respected; time constant $\tau = RC = 2\text{ s}$ correctly computed; units included explicitly ($\text{V}$, $\text{A}$, $\text{s}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Topper Tier)*
+- **Breakdown:** Setup & KVL (`2.5`) + Time Constant & General Solution (`3.0`) + $v_C(t), i(t)$ Derivation (`2.5`) + $v_C(2\text{ s})$ Evaluation & Units (`2.0`) = `10.0 / 10`.
+- **Tags (`02`):** None (Flawless derivation and execution).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Initial Conditions & Continuity:** 
+   - Capacitor voltage is continuous across switching at $t = 0$: $v_C(0^+) = v_C(0^-) = 2\text{ V}$.
+2. **Differential Equation Setup:** 
+   - For $t \ge 0$, KVL gives $R i(t) + v_C(t) = 12$. Substituting $i(t) = C \frac{dv_C}{dt}$:
+     $$R C \frac{dv_C}{dt} + v_C(t) = 12$$
+   - Given $R = 4\,\Omega$ and $C = 0.5\text{ F}$, the time constant is $\tau = RC = 4 \times 0.5 = 2\text{ s}$.
+   - Differential equation becomes: $2 \frac{dv_C}{dt} + v_C = 12$.
+3. **Solution Form:** 
+   - Standard first-order complete response: $v_C(t) = v_C(\infty) + [v_C(0^+) - v_C(\infty)] e^{-t/\tau}$.
+   - Steady-state value $v_C(\infty) = 12\text{ V}$.
+   - Substituting values: $v_C(t) = 12 + (2 - 12)e^{-t/2} = 12 - 10e^{-0.5t}\text{ V}$.
+4. **Current Derivation $i(t)$:**
+   - $i(t) = C \frac{dv_C}{dt} = 0.5 \times \frac{d}{dt}\left(12 - 10e^{-0.5t}\right) = 0.5 \times (-10)(-0.5)e^{-0.5t} = 2.5e^{-0.5t}\text{ A}$.
+5. **Evaluation at $t = 2\text{ s}$:**
+   - $v_C(2) = 12 - 10e^{-0.5(2)} = 12 - 10e^{-1} = 12 - 3.6788 = 8.3212\text{ V}$.
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's derivation is textbook-perfect and follows all rigorous steps required for full marks in UPSC Electrical Engineering Optional:
+- **KVL Equation:** $R i(t) + v_C(t) = V_s \implies 4 i(t) + v_C(t) = 12$.
+- **Differential Equation:** $2 \frac{dv_C}{dt} + v_C = 12$.
+- **Complementary + Particular Solution:** $v_C(t) = K e^{-t/2} + 12$. Using $v_C(0^+) = 2 \implies K = -10$.
+- **Final Results:** 
+  - $v_C(t) = 12 - 10e^{-0.5t}\text{ V}$
+  - $i(t) = 2.5e^{-0.5t}\text{ A}$
+  - $v_C(2\text{ s}) = 8.32\text{ V}$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; keep presenting complete expressions with units and intermediate steps boxed clearly.
+- **Full-Marks Blueprint:** 
+  1. State initial state $v_C(0^+)$ from $v_C(0^-)$.
+  2. Write KVL and substitute $i(t) = C \frac{dv_C}{dt}$.
+  3. Solve first-order DE using integrating factor or standard response formula.
+  4. Differentiate $v_C(t)$ to find $i(t)$.
+  5. Substitute numerical value for $t$ and box final answer with units.
+- **5-Min Drill:** Practice switched $RLC$ circuits with both initial inductor current $i_L(0^-)$ and capacitor voltage $v_C(0^-)$ simultaneously to master second-order characteristic equations.
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

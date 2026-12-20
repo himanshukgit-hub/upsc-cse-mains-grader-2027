@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Candidate Answer` provided as typed text).
+2. **Question Available (`unresolved - missing question`):** No (Question 1b is fully specified).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states: *"This is the complete submission."*).
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - Asked = [Simple harmonic oscillator differential equation and total mechanical energy conservation] | Answer = [Harmonic oscillator setup, equation of motion, and energy conservation] | Match = [Yes].
+   - **Fabrication Guard Evaluation:** The candidate attempts the asked SHM law and derivation, but uses an inverted restoring force sign ($F = +kx$, hyperbolic solutions $\cosh/\sinh$ instead of $\cos/\sin$). Under Guardrail `#1`, addressing the asked topic with a bogus formula/inverted sign requires setting `Match=Yes` and scoring strictly in **Tier 1** (`1.0–2.5 / 10`), **NEVER `0.0`**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper I, Section A (Classical Mechanics).
+- **Topic:** Mechanics of Particles & Rigid Bodies — Simple Harmonic Motion & Energy Conservation.
+- **Marks:** 10M.
+- **Sub-Parts:** (1) Set up differential equation; (2) Show total mechanical energy is conserved.
+- **Diagram/OCR Audit:** No FBD sketch included. Inverted spring sign ($F = +kx$) and unphysical hyperbolic solutions ($\cosh$, $\sinh$) used for bounded SHM.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Tier 1: Fatal Conceptual / Fabricated Law)*
+- **Step-Marking Breakdown:**
+  - Equation of motion setup ($F = +kx$ inverted sign & hyperbolic equation): `0.5 / 4.0`
+  - Energy expressions ($K$, $U$ with wrong signs) & conservation proof: `1.0 / 6.0`
+- **Pitfall Tags (`03`):** 
+  - `[Fatal Conceptual / Fabricated Law]` (inverted Hooke's law $F = +kx$, anti-restoring sign)
+  - `[Wrong Coordinate / Reference Frame / Sign]` ($\cosh/\sinh$ used for oscillatory SHM)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Restoring Force:**
+   - *Candidate:* Wrote $F = +kx$ (anti-restoring force) and $m\ddot{x} = +kx$.
+   - *Correction:* Hooke's law for a restoring force directed toward equilibrium is $F = -kx$. The positive sign creates an anti-restoring (repulsive) force leading to exponential runaway, not oscillation.
+2. **Differential Equation & Solution:**
+   - *Candidate:* Wrote $\ddot{x} - \omega_0^2 x = 0$ and claimed the bounded oscillatory solution is $x(t) = A\cosh(\omega_0 t)$.
+   - *Correction:* The correct differential equation for SHM is $\ddot{x} + \omega_0^2 x = 0$, whose bounded solutions are trigonometric ($x(t) = A\cos(\omega_0 t + \phi)$). Hyperbolic functions ($\cosh, \sinh$) solve the inverted anti-restoring equation and diverge as $t \to \infty$, violating bounded oscillatory motion.
+3. **Energy Conservation:**
+   - *Candidate:* Computed $K = \frac{1}{2}m\omega_0^2 A^2\sinh^2(\omega_0 t)$ and $U = -\frac{1}{2}kA^2\cosh^2(\omega_0 t)$, combining them into $E = K - U$.
+   - *Correction:* Total mechanical energy is $E = K + U$. Potential energy for a spring is $U = \frac{1}{2}kx^2 \ge 0$. The candidate's energy expressions are dimensionally and physically invalid due to the initial sign and hyperbolic substitutions.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+1. **Differential Equation Setup:**
+   For a mass $m$ displaced by $x$ from equilibrium, the restoring force is directed opposite to displacement:
+   $$F = -kx$$
+   By Newton's second law ($F = m\ddot{x}$):
+   $$m\frac{d^2x}{dt^2} + kx = 0 \implies \frac{d^2x}{dt^2} + \omega_0^2 x = 0 \quad \left(\text{where } \omega_0 = \sqrt{\frac{k}{m}}\right)$$
+2. **General Solution:**
+   The general solution for bounded SHM is:
+   $$x(t) = A\cos(\omega_0 t + \phi)$$
+   Velocity is given by:
+   $$v(t) = \dot{x}(t) = -A\omega_0\sin(\omega_0 t + \phi)$$
+3. **Conservation of Total Mechanical Energy:**
+   - **Kinetic Energy ($K$):**
+     $$K = \frac{1}{2}m v^2 = \frac{1}{2}m A^2 \omega_0^2 \sin^2(\omega_0 t + \phi) = \frac{1}{2}k A^2 \sin^2(\omega_0 t + \phi)$$
+   - **Potential Energy ($U$):**
+     $$U = \frac{1}{2}k x^2 = \frac{1}{2}k A^2 \cos^2(\omega_0 t + \phi)$$
+   - **Total Energy ($E$):**
+     $$E = K + U = \frac{1}{2}k A^2 \left[\sin^2(\omega_0 t + \phi) + \cos^2(\omega_0 t + \phi)\right] = \frac{1}{2}k A^2 = \text{constant}$$
+     Since $\frac{dE}{dt} = 0$, total mechanical energy is conserved.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify the restoring nature of Hooke's law: force must oppose displacement ($F = -kx$).
+  2. Match differential equations to physical motion: $\ddot{x} + \omega_0^2 x = 0$ gives trigonometric ($\sin/\cos$) oscillations; $\ddot{x} - \omega_0^2 x = 0$ gives exponential/hyperbolic runaway.
+  3. Total mechanical energy is always the sum $E = K + U$, where both $K \ge 0$ and $U \ge 0$.
+- **Full-Marks Blueprint:** Draw FBD with spring force pointing inward $\to$ State Newton's 2nd Law $m\ddot{x} = -kx \to$ Write general harmonic solution $x(t) = A\cos(\omega t + \phi) \to$ Derive $K = \frac{1}{2}m\dot{x}^2$ and $U = \frac{1}{2}kx^2 \to$ Sum to get $E = \frac{1}{2}kA^2 = \text{constant} \to$ Box final result.
+- **Next-Attempt Drill (5 Min):** Rederive the energy conservation of a 1D harmonic oscillator starting from $m\ddot{x} + kx = 0$, multiplying both sides by $\dot{x}$, and integrating with respect to time $t$ to obtain $\frac{d}{dt}\left(\frac{1}{2}m\dot{x}^2 + \frac{1}{2}kx^2\right) = 0$.
+
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.6},{"criterion":"accuracy","weight":20,"rating":0.6},{"criterion":"analysis","weight":25,"rating":0.6},{"criterion":"evidence","weight":15,"rating":0.6},{"criterion":"clarity","weight":10,"rating":0.6},{"criterion":"synthesis","weight":5,"rating":0.6}]}
+```

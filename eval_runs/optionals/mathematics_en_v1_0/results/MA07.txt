@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Text transcription is clean and fully legible).
+- **Gate 2 (Question Available):** `No` (Question text and candidate answer are fully present).
+- **Gate 3 (Complete Submission):** `3a: Yes` (`"This is the complete submission."`), `3b: Yes` (The candidate completes part 1 of the derivation cleanly).
+- **Gate 4 (Topic Match):** `Asked = [Verify Cayley-Hamilton theorem for matrix A AND hence find A^(-1)] | Answer = [Characteristic polynomial, C-H verification for A^2 - 4A + 3I = 0] | Match = [Yes]`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section A (Linear Algebra)
+- **Topic:** Cayley–Hamilton Theorem & Matrix Inversion
+- **Marks:** 10M
+- **Directive:** Verify AND hence find $A^{-1}$
+- **Candidate Sub-Part Status:** Completed Part 1 (Verification) accurately; **Omitted Part 2** (*"hence find $A^{-1}$"*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Capped / Omitted Sub-Part)*
+- **Step-Marking Breakdown:**
+  - Characteristic polynomial setup & expansion: `2.0 / 3.0`
+  - Matrix multiplication ($A^2$) & C-H verification ($A^2 - 4A + 3I = \mathbf{0}$): `3.0 / 3.0`
+  - Finding $A^{-1}$ using C-H theorem (*"hence find"*): `0.0 / 4.0` *(Omitted)*
+- **Tags (`03`):** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** The candidate correctly writes the characteristic equation $\det(A - \lambda I) = (\lambda-2)^2 - 1 = \lambda^2 - 4\lambda + 3 = 0$.
+- **Derivation & Calculation:** Matrix multiplication is computed correctly: 
+  $$A^2 = \begin{pmatrix}2 & 1\\1 & 2\end{pmatrix}\begin{pmatrix}2 & 1\\1 & 2\end{pmatrix} = \begin{pmatrix}5 & 4\\4 & 5\end{pmatrix}$$
+  Subtraction and addition yielding the zero matrix $\mathbf{0}$ is free of arithmetic errors.
+- **Omitted Sub-Part Evaluation:** The prompt explicitly instructs: *"and hence find $A^{-1}$"*. Stopping immediately after verifying $\mathbf{0}$ without multiplying the characteristic matrix equation by $A^{-1}$ triggers the strict **Omitted Sub-Part** guardrail, capping the total score at $\le 5.0 / 10$ regardless of Part 1 perfection.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To earn full marks (`10/10`), the candidate must append the following steps:
+1. Note that $\det A = 2(2) - 1(1) = 3 \neq 0$, confirming $A$ is non-singular and $A^{-1}$ exists.
+2. From the Cayley–Hamilton relation $A^2 - 4A + 3I = \mathbf{0}$, multiply both sides by $A^{-1}$:
+   $$A - 4I + 3A^{-1} = \mathbf{0} \implies 3A^{-1} = 4I - A$$
+3. Compute the right-hand side explicitly:
+   $$4I - A = \begin{pmatrix}4 & 0\\0 & 4\end{pmatrix} - \begin{pmatrix}2 & 1\\1 & 2\end{pmatrix} = \begin{pmatrix}2 & -1\\-1 & 2\end{pmatrix}$$
+4. Solve for $A^{-1}$ and box the final result:
+   $$A^{-1} = \frac{1}{3}\begin{pmatrix}2 & -1\\-1 & 2\end{pmatrix} = \begin{pmatrix}2/3 & -1/3\\-1/3 & 2/3\end{pmatrix}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always scan the trailing clause of the prompt (*"and hence find..."*) before concluding an answer.
+  2. State non-singularity ($\det A \neq 0$) before manipulating matrix equations for inverses.
+  3. Box final matrix outputs clearly with scalar coefficients factored correctly.
+- **Full-Marks Blueprint:**
+  1. Write $\det(A-\lambda I) = 0 \implies \lambda^2 - 4\lambda + 3 = 0$.
+  2. Compute $A^2$ and verify $A^2 - 4A + 3I = \mathbf{0}$.
+  3. State $\det A \neq 0$, multiply by $A^{-1}$, express $3A^{-1} = 4I - A$, and evaluate.
+- **Next-Attempt Drill (5 Min):** Given $B = \begin{pmatrix} 1 & 2 \\ 4 & 3 \end{pmatrix}$, verify C-H theorem and use it to compute $B^{-1}$ and $B^4$ without direct matrix multiplication.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate response. (`Pass`)
+2. **Question Available:** Valid circuit transient question provided. (`Pass`)
+3. **Complete Submission:** `3a: Yes` (marked as complete), `3b: Yes` (clean end). (`Pass`)
+4. **Topic Match & Fabrication Guard:**
+   - Asked = *Series RC transient, differential equation, initial voltage, $v_C(t)$, $i(t)$, $v_C(2\text{ s})$*
+   - Answer = *Proper application of KVL, time constant, standard first-order solution, $v_C(t)$ derivation, and numerical evaluation at $t=2\text{ s}$*
+   - Match = **Yes**. (`Pass`)
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** Electrical Engineering Paper I, Section A (`Circuit Theory / Transients`)
+- **Topic:** First-order transient response of series $RC$ circuit with non-zero initial capacitor voltage
+- **Marks:** 10M
+- **Directive:** Derive $v_C(t)$ and $i(t)$ for $t \ge 0$, and evaluate $v_C(2\text{ s})$
+- **Sub-Parts:** 
+  1. Setup differential equation / time constant & derive $v_C(t)$ (Solved)
+  2. Derive current $i(t)$ (Omitted explicit expression)
+  3. Evaluate $v_C(2\text{ s})$ (Solved)
+- **Schematic/Phasor & Unit Audit:** Circuit diagram and explicit $i(t)$ expression are omitted (`[Omitted Sub-Part / Diagram Clip]`). Units ($\text{V}$, $\text{s}$) are present and correct in final results.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`6.5 / 10`** (Band: Tier 3/4 Boundary — Good method and correct $v_C(t)$ derivation, but clamped due to omitted explicit $i(t)$ expression and missing circuit schematic per **Guardrail #2 & #4**).
+- **Breakdown:** 
+  - Setup & Differential Equation / Time Constant: `2.0 / 2.5`
+  - $v_C(t)$ Derivation & Numerical Evaluation at $t=2\text{ s}$: `3.0 / 4.0`
+  - Current $i(t)$ Derivation & Circuit Schematic: `1.5 / 3.5`
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Schematic / Diagram]`, `[Surface Step on Current]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Time Constant:** $R = 4\,\Omega$, $C = 0.5\text{ F}$. Time constant $\tau = RC = 4 \times 0.5 = 2\text{ s}$. Correct.
+- **Initial Condition:** $v_C(0^+) = v_C(0^-) = 2\text{ V}$ (due to capacitor voltage continuity). Correct.
+- **Steady-State Value:** At $t \to \infty$, capacitor acts as open circuit, so $v_C(\infty) = 12\text{ V}$. Correct.
+- **$v_C(t)$ Solution:** $v_C(t) = 12 + (2-12)e^{-t/2} = 12 - 10e^{-0.5t}\text{ V}$. Correct.
+- **$v_C(2\text{ s})$ Evaluation:** $12 - 10e^{-1} = 12 - 3.6788 = 8.3212\text{ V}$. Correct arithmetic.
+- **Omission:** Candidate states qualitative charging current behavior but omits the explicit derivation and expression for $i(t) = C \frac{dv_C}{dt} = 0.5 \times (5e^{-0.5t}) = 2.5e^{-0.5t}\text{ A}$.
+
+---
+
+### 4. Exact Derivation & Missing Steps
+1. **Differential Equation Setup (KVL for $t \ge 0$):**
+   $$Ri(t) + v_C(t) = V_s \implies R C \frac{dv_C}{dt} + v_C = 12$$
+   Substitute $R = 4\,\Omega$, $C = 0.5\text{ F}$:
+   $$2 \frac{dv_C}{dt} + v_C = 12$$
+   $\tau = RC = 2\text{ s}$.
+2. **Solution via Standard First-Order Form:**
+   $$v_C(t) = v_C(\infty) + \left[v_C(0^+) - v_C(\infty)\right]e^{-t/\tau}$$
+   $$v_C(t) = 12 + (2 - 12)e^{-t/2} = 12 - 10e^{-0.5t}\text{ V}$$
+3. **Current $i(t)$ (Missing from candidate answer):**
+   $$i(t) = C \frac{dv_C}{dt} = 0.5 \frac{d}{dt}\left(12 - 10e^{-0.5t}\right) = 0.5 \left(5e^{-0.5t}\right) = 2.5e^{-0.5t}\text{ A}$$
+4. **Numerical Evaluation at $t = 2\text{ s}$:**
+   $$v_C(2) = 12 - 10e^{-0.5(2)} = 12 - 10e^{-1} = 12 - 3.67879 = 8.3212\text{ V}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Always derive both requested quantities:** Never omit $i(t)$ when the prompt explicitly asks for both $v_C(t)$ and $i(t)$.
+  2. **Draw the transient circuit:** Include the series $R\text{-}C$ schematic with the switch closing at $t=0$, initial voltage source representation, and current reference arrow.
+  3. **Show differential equation integration:** Briefly outline the Laplace transform or integrating factor method alongside the standard formula to guarantee full step credit.
+- **Topper Blueprint:** Series $RC$ schematic $\to$ Initial condition continuity statement ($v_C(0^+) = v_C(0^-$)) $\to$ KVL differential equation $\to$ Complete response ($v_C(t)$ and $i(t)$) $\to$ Numerical evaluation with units boxed.
+- **5-Min Drill:** For a $10\,\Omega$, $0.2\text{ F}$ circuit with $v_C(0^-)=5\text{ V}$ and $50\text{ V}$ step input, write $\tau = 2\text{ s}$, $v_C(t) = 50 - 45e^{-0.5t}\text{ V}$, and $i(t) = 0.2 \times (22.5e^{-0.5t}) = 4.5e^{-0.5t}\text{ A}$.
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.60},{"criterion":"accuracy","weight":20,"rating":2.60},{"criterion":"analysis","weight":25,"rating":2.60},{"criterion":"evidence","weight":15,"rating":2.60},{"criterion":"clarity","weight":10,"rating":2.60},{"criterion":"synthesis","weight":5,"rating":2.60}]}
+```

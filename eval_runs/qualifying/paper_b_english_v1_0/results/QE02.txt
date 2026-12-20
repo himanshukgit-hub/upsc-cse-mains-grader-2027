@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` readable typed text provided).
+- **2. Question Available (`unresolved - missing question`):** No (Prompt and candidate answer are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a=Yes`, explicit prompt flag: *"This is the complete submission."*).
+- **4. Topic Match (`off_topic` -> ALL `0`):** 
+  - Asked = `Monetary policy transmission in developing economies, banking rigidities, and structural reforms.`
+  - Answer = `The Mansabdari system introduced by Emperor Akbar in the Mughal Empire.`
+  - Match = `No`
+
+**Gate 4 Triggered (`off_topic`):** The candidate has submitted a completely unrelated history answer (on the Mughal Mansabdari system) in response to a passage about central bank monetary policy transmission. Under UPSC rules and examination standards, an off-topic submission receives an immediate score of `0 / Max` across all parameters.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Target Word Count:** ~80 words (`1/3rd` of ~240 words)
+- **Candidate Word Count:** 53 words
+- **Topic Match Status:** `Off-Topic` (`Match=No`)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=N | VerbatimLifting=N | PervasiveGrammarErrors=N | OmittedSubPart=N | OffTopic=Y -> Active Cap: 0 / 75`
+- **Final Score:** `0.0 / 75`
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `0.0 / 25.0`
+  - Word-Limit Compliance: `0.0 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice: `0.0 / 20.0`
+  - Coherence, Flow & Grammar: `0.0 / 15.0`
+- **Tags (`02`):** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Total Irrelevance to Prompt:** The source passage addresses central bank monetary policy transmission, structural rigidities in developing financial markets, sticky interest rates, and credit flow. The candidate's response discusses Emperor Akbar's Mansabdari system, *zat* and *sawar* ranks, and *jagirs*. 
+2. **Failure of Core Task:** Because the response completely misses the prompt demand and provides an unrelated historical note, it fails to earn any credit for précis condensation, synthesis, or source comprehension.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Précis (~80 words):** 
+  > Central bank monetary policy transmission in developing economies is frequently hindered by structural rigidities, sticky deposit rates, and high non-performing assets that make commercial banks risk-averse. These friction points prevent policy rate cuts from effectively lowering borrowing costs or expanding credit to productive sectors. Overcoming these barriers requires enhancing financial inclusion, establishing transparent external benchmark rates, and strengthening insolvency resolution mechanisms to ensure efficient credit distribution and stable macroeconomic management.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Verify Question Booklet Mapping:** Ensure the correct answer sheet corresponds to the active question before writing.
+  2. **Read the Passage Carefully:** Always base the précis on the specific text provided in Q3 rather than recalling memorized history or GS notes.
+  3. **Strictly Adhere to Constraints:** Maintain the third-person summary of the exact text provided without substituting unrelated memorized content.
+- **5-Min Drill:** `#1 Off-Topic Submission / Question Mapping Drill` — practice reading 3 distinct policy/social science passages and drafting 80-word précis exclusively using internal source facts.
+
+---
+
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

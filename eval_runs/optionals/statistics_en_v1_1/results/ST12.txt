@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Pass` — text prompt provided).
+- **2. Question Available (`unresolved - missing question`):** No (`Pass`).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `Pass`).
+- **4. Topic Match & Fabrication Guard (`off_topic`):** `Asked=[Vital Statistics: TFR, GRR, NRR calculation & interpretation] | Answer=[Calculated TFR, GRR, NRR with survival ratios and interpreted NRR] | Match=Yes`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Statistics Optional Paper II, Section B (Demography & Vital Statistics).
+- **Topic:** TFR, GRR, and Net Reproduction Rate (NRR) computation and interpretation.
+- **Marks:** 15M.
+- **Audit:** The candidate correctly converts ASFR per 1,000 to per woman, multiplies by the 5-year age group interval width for TFR and GRR, and incorporates survival ratios for NRR. However, a major arithmetic and formula omission occurs in the final step of NRR computation (forgetting the 5-year width multiplier for NRR).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.5 / 15**
+- **Breakdown:** 
+  - Demand & Setup: `3.0 / 3.5` (Formulas for TFR, GRR, NRR correctly identified).
+  - Derivation & Intermediate Computation: `2.5 / 4.0` (TFR and GRR correctly computed).
+  - Final NRR Calculation & Interpretation: `2.0 / 7.5` (Fatal omission of the 5-year age interval multiplier for NRR).
+- **Tags (`02`):** `[Algebra / Moment / Distribution Slip]`, `[Missing Regularity / Assumption / Table / Diagram]`
+- **Post-Sum Clamp Check:** Because of the NRR width omission (a 5-fold error in NRR value), the score is capped in Tier 2 (`<= 7.5/15`).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **TFR Calculation:**
+   - ASFR per woman: `[0.02, 0.14, 0.18, 0.10, 0.05, 0.01, 0.00]`
+   - Sum = `0.500`.
+   - $TFR = 5 \times 0.500 = 2.50$. **[Correct]**
+2. **GRR Calculation:**
+   - $GRR = TFR \times \text{Female Birth Share} = 2.50 \times 0.488 = 1.220$. **[Correct]**
+3. **NRR Calculation & Error:**
+   - Formula: $NRR = 5 \times (\text{Female Birth Share}) \times \sum (f_i \cdot S_i)$.
+   - Candidate computed $\sum f_i S_i = 0.4694$.
+   - Candidate omitted the $5$-year multiplier: $NRR = 0.488 \times 0.4694 = 0.2291$ (instead of $5 \times 0.488 \times 0.4694 = 1.1455$).
+   - Because $NRR = 1.1455 > 1$ (rather than $<1$), the population interpretation is actually **growing slowly**, not declining rapidly. The candidate's qualitative interpretation was derailed by the missing $5$-year factor.
+
+---
+
+### 4. Corrected Derivation & Final Result
+- **Correct NRR Computation:**
+  $$\sum_{i=1}^7 f_i \cdot S_i = 0.4694$$
+  $$NRR = 5 \times 0.488 \times 0.4694 = 2.440 \times 0.4694 = 1.1455$$
+- **Interpretation:** Since $NRR = 1.1455 > 1$, each generation of mothers is more than replacing itself; the population will experience slow long-term growth.
+- **Boxed Final Answer:**
+  $$\boxed{TFR = 2.50, \quad GRR = 1.220, \quad NRR = 1.1455}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always remember that both TFR and NRR sum age-specific rates across $5$-year age intervals, requiring multiplication by $5$.
+  2. Verify whether NRR exceeds unity ($>1$ = growth, $<1$ = decline) before writing economic/demographic interpretations.
+  3. Structure demographic computations in a clean tabular format ($x$, $ASFR_i$, $S_i$, $f_i S_i$) to prevent summation errors.
+- **Full-Marks Blueprint:** State standard demographic formulas explicitly $\to$ Show ASFR conversion $\to$ Compute TFR and GRR $\to$ Construct $f_i S_i$ product column $\to$ Apply $5$-year width multiplier for NRR $\to$ State exact replacement-level interpretation.
+- **Next-Attempt Drill (5 Min):** Re-solve a standard NRR problem with given life table survival ratios $L_x / (5l_0)$ and ensure the $5$-factor is explicitly factored into the final product.
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.5},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":1.5},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

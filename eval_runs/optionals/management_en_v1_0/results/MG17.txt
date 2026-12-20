@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text submission verified clean).
+2. **Question Available:** `No` (Question text provided explicitly in prompt).
+3. **Complete Submission:** `Yes` (Prompt states: *"This is the complete submission."*).
+4. **Topic Match:** 
+   - Asked = `[Compute CAPM & post-tax WACC, evaluate WACC stability & Indian corporate capital allocation]` 
+   - Answer = `[Exact CAPM KE, WACC working table, MM II & Trade-Off Theory, DuPont/ROIC spread, Tata/ITC deleveraging & SEBI bond depth]` 
+   - Match = `Yes`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management)
+- **Topic:** Cost of Capital, CAPM, WACC, Capital Structure Stability & Corporate Allocation
+- **Marks / Word Limit:** 10 Marks / ~150 Words
+- **Directive:** Compute, Evaluate & Link
+- **Sub-Parts:** (1) CAPM Cost of Equity & Post-Tax WACC calculation; (2) WACC stability evaluation; (3) Indian corporate capital allocation context.
+- **Audit:** Exceptional candidate answer. Incorporates an accurate CAPM formula and working table, structured WACC table (`11.64%`), advanced theoretical architecture (**MM Proposition II**, **Trade-Off Theory**, **Hamada Equation**), a P1↔P2 bridge (**DuPont ROIC** vs **WACC**), and contemporary Indian grounding (**Tata/ITC deleveraging**, **SEBI bond market depth**).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand & Numerical Precision: `2.0 / 2.5`
+  - Quantitative Working & Table: `2.0 / 2.0`
+  - Theoretical Depth & Critique: `1.5 / 2.0`
+  - Indian Grounding & P1↔P2 Bridge: `1.5 / 1.5`
+- **Tags:** None (Exemplar Topper-Grade response).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Setup:** Directly jumps into the computational setup with zero fluff, correctly calculating $k_e = 14.40\%$ and $k_d = 7.50\%$ without formula fabrication.
+- **Body / Working Table:** Clean, professional 4-column WACC table weighting Equity (`0.60`) and Debt (`0.40`) to arrive at an exact $11.64\%$ overall WACC ($k_o$).
+- **Theoretical & Strategic Evaluation:** Seamlessly transitions to **Modigliani–Miller Proposition II** and the **Trade-Off Theory**, explaining the U-shaped cost of capital curve where financial distress offsets tax shields. The inclusion of the **Hamada Equation** ($\beta_L = \beta_U [1 + (1-t)(D/E)]$ ) demonstrates rigorous command over financial leverage mechanics.
+- **P1↔P2 Bridge & Indian Grounding:** The connection between P1 **DuPont ROIC** and P2 capital allocation ($\text{ROIC} > \text{WACC}$) provides the exact economic rationale behind **Tata Group's** balance-sheet optimization and **ITC's** hotel demerger strategy.
+
+---
+
+### 4. Missed High-Yield Additions
+*(Even at the 7.0/10 Topper ceiling, absolute perfection in 150 words leaves minor structural nuances to note)*:
+1. Explicitly stating the **Fisher Separation Theorem** regarding shareholder wealth maximization when projects yield returns above WACC.
+2. Mentioning **Agency Costs** (*Jensen & Meckling*) as a constraint on free cash flow driving optimal leverage.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this exact word economy (compact bulleting + structured table) for 10M numericals.
+  2. Continue linking micro-financial metrics (WACC/ROIC) to macro-regulatory developments (SEBI secondary market / bond depth).
+  3. Keep referencing structural finance models (Hamada, Trade-Off) to elevate answers above generic MBA summaries.
+- **Matrix / Quant Blueprint:**
+  $$\text{WACC } (k_o) = w_e k_e + w_d k_d(1-t) = 0.60(14.40\%) + 0.40(7.50\%) = 8.64\% + 3.00\% = 11.64\%$$
+- **5-Min Drill:** Practicing rapid WACC and CAPM derivations under time constraints to preserve writing stamina for Section B essays.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text. (`Yes`)
+2. **Question Available:** Prompt text available. (`Yes`)
+3. **Complete Submission:** Marked complete. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = `Gain Margin and Phase Margin of unity feedback system G(s) = 10 / [s(s+1)(s+4)] (Control Systems)`
+   - Answer = `Light-dependent reactions of photosynthesis inside thylakoid membranes... Calvin-Benson cycle... RuBisCO.`
+   - Match = **No** (Completely unrelated biology subject; not a garbled electrical engineering equation).
+   - Action: **Trigger Gate 4 Off-Topic Rule** -> Stop evaluation, award `0 / 15`, and emit ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Optional Paper II / Section A (Control Systems).
+- **Topic:** Frequency-Domain Stability (Bode Stability Criteria: Gain Margin, Phase Margin, Closed-Loop Stability).
+- **Max Marks:** `15M`.
+- **Directive:** Determine GM, PM, and assess stability.
+- **Candidate Answer Audit:** Zero relation to Electrical Engineering or Control Systems. The candidate has submitted plant biology notes (photosynthesis).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` (`Off-Topic`)
+- **Breakdown:** Demand: `0/25` | Accuracy: `0/20` | Analysis: `0/25` | Evidence: `0/15` | Clarity: `0/10` | Synthesis: `0/5`
+- **Tags:** `[Off-Topic / Complete Mismatch]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Candidate Input:** Completely off-topic biology response. No control systems equations, no characteristic equation, no frequency response analysis, and no Bode plot parameters provided.
+- **Evaluation:** As per Gate 4 instructions, when `Match = No` (unrelated academic subject like biology), the score is strictly `0` across all criteria.
+
+---
+
+### 4. Exact Correct Derivation (Control Systems Solution)
+For reference, the complete solution for $G(s) = \frac{10}{s(s+1)(s+4)}$:
+1. **Open-Loop Transfer Function:** $G(j\omega) = \frac{10}{j\omega(1 + j\omega)(1 + 0.25j\omega)}$
+2. **Phase Crossover Frequency ($\omega_{pc}$):** Set $\angle G(j\omega) = -180^\circ$
+   $$\angle G(j\omega) = -90^\circ - \tan^{-1}(\omega) - \tan^{-1}(0.25\omega) = -180^\circ$$
+   $$\tan^{-1}(\omega) + \tan^{-1}(0.25\omega) = 90^\circ \implies \tan^{-1}\left(\frac{1.25\omega}{1 - 0.25\omega^2}\right) = 90^\circ$$
+   Denominator $= 0 \implies 1 - 0.25\omega^2 = 0 \implies \omega_{pc} = 2\text{ rad/s}$.
+3. **Gain Margin (GM):**
+   $$|G(j\omega_{pc})| = \frac{10}{2\sqrt{1^2+2^2}\sqrt{1^2+(0.25\times 2)^2}} = \frac{10}{2\sqrt{5}\sqrt{1.25}} = \frac{10}{2\times 2.5} = 2$$
+   $$\text{GM} = \frac{1}{|G(j\omega_{pc})|} = \frac{1}{2} = 0.5 \implies \text{GM (in dB)} = -20\log_{10}(2) \approx -6.02\text{ dB}.$$
+   *(Since GM $< 0\text{ dB}$ or $< 1$, the system is **unstable**).*
+4. **Gain Crossover Frequency ($\omega_{gc}$):** Set $|G(j\omega)| = 1 \implies \omega_{gc} \approx 2.15\text{ rad/s}$.
+5. **Phase Margin (PM):**
+   $$\angle G(j\omega_{gc}) = -90^\circ - \tan^{-1}(2.15) - \tan^{-1}(0.5375) \approx -90^\circ - 65.05^\circ - 28.26^\circ = -183.31^\circ$$
+   $$\text{PM} = 180^\circ + \angle G(j\omega_{gc}) = 180^\circ - 183.31^\circ = -3.31^\circ.$$
+6. **Stability Assessment:** Both $\text{GM} < 0\text{ dB}$ and $\text{PM} < 0^\circ$ confirm that the closed-loop system is **unstable**.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top Fix:** Ensure correct question paper booklet is mapped before writing answers; never write answers from another optional subject (e.g., Botany/Biology).
+2. **Blueprint:** For Bode stability questions, always compute $\omega_{pc}$ via angle condition ($=-180^\circ$), calculate magnitude for GM, find $\omega_{gc}$ via magnitude condition ($=1$), and compute PM.
+3. **5-Min Drill:** Practice finding $\omega_{pc}$ and GM for third-order systems $K/[s(s+a)(s+b)]$ using trigonometric angle summation identities.
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

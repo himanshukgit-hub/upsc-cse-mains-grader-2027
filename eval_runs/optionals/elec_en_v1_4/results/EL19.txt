@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt contains full Question 6a (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and ends cleanly (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked=[Control Systems - Routh-Hurwitz & Bode Margins] | Answer=[Routh Array, K_max=20, w_pc=2 rad/s, GM=+6.02 dB, w_gc=1.384 rad/s, PM=16.77 deg] | Match=Yes. (No fabrication; rigorous, accurate calculations and exact mathematical verification).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper II (Section A - Control Systems)
+- **Topic:** Routh-Hurwitz Stability Criterion & Frequency Response (Bode Plot, Gain Margin, Phase Margin)
+- **Marks:** 20 Marks (`20M`)
+- **Sub-Parts:** Part (a) Routh stability range; Part (b) Bode asymptotic plot and GM/PM calculations for $K=10$.
+- **Audit:** Exceptional technical presentation. Characteristic equation correctly derived from $1+G(s)H(s)=0$; Routh table evaluated cleanly yielding $0 < K < 20$; phase-crossover frequency $\omega_{pc} = 2.0\text{ rad/s}$ verified exactly via $\tan(A+B)$ identity ($\tan 90^\circ = \infty \implies \omega_1\omega_2 = 1$ for second-order lag terms); gain margin computed as $+6.02\text{ dB}$ (and elegantly cross-checked with $K_{max}/K = 20/10 = 2$); gain-crossover frequency $\omega_{gc} = 1.384\text{ rad/s}$ and phase margin $\mathrm{PM} = 16.77^\circ$ correctly calculated and verified with stability condition $\omega_{gc} < \omega_{pc}$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`19.0 / 20`** (Band: Topper / Full Rigor)
+- **Breakdown:** 
+  - Part (a) Routh-Hurwitz Setup & Range ($0 < K < 20$): `7.0 / 7.0`
+  - Part (b) Asymptotic Bode Description & $\omega_{pc}, \mathrm{GM}$: `6.0 / 6.0`
+  - Part (b) $\omega_{gc}, \mathrm{PM}$ & Stability Verdict: `6.0 / 7.0` (Minor deduction for omitting hand-sketched Bode magnitude/phase axes and asymptotic straight-line slope details).
+- **Tags:** None (Topper-tier response with zero conceptual, arithmetic, or sign errors).
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Characteristic Equation:** $s(s+1)(s+4) + K = s^3 + 5s^2 + 4s + K = 0$. Correct.
+- **Routh Array & $K_{max}$:** $s^1$ row $\frac{20-K}{5} > 0 \implies K < 20$. Correct.
+- **Phase-Crossover Frequency:** $\angle G(j\omega_{pc}) = -90^\circ - \tan^{-1}(\omega_{pc}) - \tan^{-1}(0.25\omega_{pc}) = -180^\circ \implies \tan^{-1}(\omega_{pc}) + \tan^{-1}(\frac{\omega_{pc}}{4}) = 90^\circ$. Using $\tan(\alpha+\beta) = \frac{\omega_{pc} + \omega_{pc}/4}{1 - \omega_{pc}^2/4} = \infty \implies 1 - \omega_{pc}^2/4 = 0 \implies \omega_{pc} = 2.0\text{ rad/s}$. Spot on.
+- **Gain Margin:** $|G(j2)| = 10 / [2 \times \sqrt{5} \times \sqrt{20}] = 10/20 = 0.5 \implies \mathrm{GM} = 1/0.5 = 2.0 \implies 20\log_{10}(2) = +6.02\text{ dB}$. Exact cross-check $K_{max}/K = 20/10 = 2$ confirms validity.
+- **Gain-Crossover & Phase Margin:** $|G(j\omega_{gc})| = 10 / [\omega_{gc}\sqrt{\omega_{gc}^2+1}\sqrt{\omega_{gc}^2+16}] = 1 \implies \omega_{gc} \approx 1.384\text{ rad/s}$. $\phi(1.384) = -163.23^\circ \implies \mathrm{PM} = 180^\circ - 163.23^\circ = +16.77^\circ$. Rigorous.
+
+---
+
+### 4. Exact Derivation & Evaluation Summary
+The candidate has provided an exemplary, textbook-quality solution to a standard 20M UPSC control systems problem. Both parts are fully solved with intermediate algebraic steps, trigonometric identities, and robust cross-verifications (such as linking $\mathrm{GM}$ directly to the ratio $K_{max}/K$). 
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always include a rough hand sketch of the asymptotic Bode magnitude and phase plots with marked corner frequencies ($\omega_1 = 1$, $\omega_2 = 4$) and crossover points ($\omega_{gc}, \omega_{pc}$).
+   - Explicitly state the phase margin formula $\mathrm{PM} = 180^\circ + \angle G(j\omega_{gc})$ before substitution.
+   - Box intermediate milestones (e.g., auxiliary equation roots for sustained oscillation frequency) alongside the final boxed answer.
+2. **Blueprint for 20M Control Problems:**
+   - **Step 1:** Establish closed-loop characteristic equation $1+G(s)H(s)=0$.
+   - **Step 2:** Construct Routh array, solve for marginal stability $K_{max}$, and use the auxiliary polynomial $A(s)=0$ to determine $\omega_{pc}$.
+   - **Step 3:** Convert $G(s)$ to time-constant form for Bode asymptotic sketching.
+   - **Step 4:** Compute exact $\omega_{pc}, \mathrm{GM}$, solve numerically or graphically for $\omega_{gc}$, and determine $\mathrm{PM}$.
+   - **Step 5:** State final stability verdict relating $\omega_{gc} < \omega_{pc}$, positive $\mathrm{GM}$, and positive $\mathrm{PM}$.
+3. **5-Min Drill (Key Identity):** For a third-order pole product $G(s) = \frac{K}{s(1+s\tau_1)(1+s\tau_2)}$, phase-crossover frequency occurs precisely where $\omega_{pc} = \frac{1}{\sqrt{\tau_1 \tau_2}}$, enabling instantaneous computation of $\omega_{pc}$ without expanding trigonometric equations.
+
+---
+
+JSON Math Check: Final_Score=19, Max=20 -> target_r=(19/20)*4 = 3.80
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

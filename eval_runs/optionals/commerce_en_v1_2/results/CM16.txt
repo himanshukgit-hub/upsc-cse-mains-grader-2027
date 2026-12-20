@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (Typed text, fully readable).
+2. **Question Available (`unresolved - missing question`):** No (Question provided in prompt).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a: Yes ("This is the complete submission.")
+   - 3b: Yes (Candidate answer provided).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [SHRM models, performance appraisal methods, Indian PSUs and IT enterprises] 
+   - Answer = [Michigan/Harvard SHRM, rater biases, MBO, BARS, 360-degree feedback] 
+   - Match = [Yes]
+
+---
+
+### 1. Classification & Audit
+- **Paper / Section:** Commerce & Accountancy Paper II, Section B (HRM)
+- **Topic:** Strategic HRM Models & Performance Appraisal Methods in Indian PSUs & IT Enterprises
+- **Marks / Target Length:** 20 Marks | 300 Words
+- **Directive:** Evaluate
+- **Sub-Parts:** (1) SHRM Models (Michigan vs Harvard), (2) Modern Performance Appraisal Methods & Biases, (3) Application to Indian PSUs and IT Enterprises.
+- **Statutory / Theoretical Audit:** Mentions Michigan (Fombrun) & Harvard (Beer 4 Cs) models, rater biases (halo, leniency, central-tendency), MBO (Drucker), BARS, and 360-degree feedback. However, **omits Dave Ulrich's HRBP model, Guest/Storey frameworks, Kirkpatrick evaluation, and explicit institutional context of Indian PSUs (DPE pay scales, CVC vigilance) vs IT (attrition, agile metrics)**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 20.0` *(Average / Good Boundary)*
+- **Breakdown:** 
+  - Demand & Structure: `2.5 / 5.0`
+  - Conceptual Accuracy & Theorists: `3.0 / 5.0`
+  - Analysis & Application (PSUs/IT): `2.5 / 5.0`
+  - Contemporary Governance & Rigour: `2.0 / 5.0`
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` (Limited depth on the comparative structural transformation of Indian PSUs vs IT enterprises)
+  - `[Missing Statutory / PSU Link]` (Omits DPE guidelines, CVC oversight in PSUs, and agile OKR/attrition dynamics in IT)
+  - `[Uncritical]` (Presents models and appraisals without addressing implementation failures or worker alienation)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines SHRM as a shift from reactive personnel administration to strategic capital alignment, but lacks a robust theoretical hook (*e.g., Ulrich's HRBP or Wright & Snell resource-based view*).
+- **Body — SHRM Frameworks:** Clean contrast between Michigan's "Hard" SHRM (Fombrun et al.) and Harvard's "Soft" SHRM (Beer et al. 4 Cs). However, the application remains superficial—mentioning IT utilization dashboards and unionized PSUs in passing without deep structural integration.
+- **Body — Appraisals & Biases:** Correctly identifies classical rater biases (halo, leniency, central tendency) and outlines MBO, BARS, and 360-degree feedback. However, it completely misses contemporary AI-driven appraisal analytics and the tension between quantitative OKRs and qualitative behavioral assessments.
+- **Conclusion / Application Gap:** Fails to provide a synthesized conclusion addressing how Indian PSUs (navigating rigid civil-service legacies and DPE guidelines) versus IT giants (managing high attrition and gig-economy/remote workflows) actually leverage these appraisals.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Dave Ulrich's HRBP Model (1997/2016):** Integrating the 4 roles (*Strategic Partner, Administrative Expert, Employee Champion, Change Agent*) to explain how HR transforms PSU boards and agile IT firms.
+2. **David Guest's Normative Model:** Linking HRM practices to psychological contracts, organizational commitment, and performance outputs.
+3. **Indian PSU Institutional Realities:** Factoring in Department of Public Enterprises (DPE) guidelines, vigilance audits (CVC), and seniority-driven promotions that restrict pure Michigan-style "Hard" SHRM.
+4. **IT Sector Nuances:** Addressing billable-hour utilization pressures, burnout, and continuous feedback loops (e.g., replacement of annual bell curves with quarterly OKRs).
+5. **DPDP Act 2023 Compliance:** Highlighting the legal constraints on employee surveillance, psychometric tracking, and AI-driven appraisal data in modern IT enterprises.
+
+---
+
+### 5. Top 3 Fixes, Format Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add Dave Ulrich's 2×2 HRBP matrix to anchor the strategic transformation of HR.
+  2. Expand the comparative analysis between Indian PSUs (bureaucratic inertia, job security) and IT enterprises (flat structures, high attrition).
+  3. Include a schematic contrasting Hard vs Soft SHRM and appraisal evolution (Graphic Rating -> BARS -> AI Analytics).
+- **Format / Schematic Upgrade:** Draw a 2×2 matrix for Ulrich's HRBP roles (*Strategic vs Operational* on Y-axis; *Process vs People* on X-axis) to visually anchor the answer.
+- **5-Min Drill:** `#1 Tag: [Sub-Part Ignored / Imbalanced]` — Always allocate equal weight to theoretical frameworks and their distinct institutional application to Indian PSUs and private IT enterprises.
+
+---
+JSON Math Check: Final_Score=10, Max=20 -> target_r=(10/20)*4 = 2.00
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

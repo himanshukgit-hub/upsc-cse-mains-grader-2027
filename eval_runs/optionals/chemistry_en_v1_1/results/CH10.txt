@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes` - clear text submission).
+- **2. Question Available:** Pass (`Yes`).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** `Asked=[Bragg's law derivation, d_111, lattice parameter a for FCC Cu] | Answer=[Bragg statement, d_111 calculation, missing lattice parameter a] | Match=Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Chemistry Paper I, Section A (Solid State & Crystal Diffraction).
+- **Topic:** Bragg's Law Derivation, Interplanar Spacing ($d_{hkl}$), and Cubic Lattice Parameter ($a$).
+- **Marks:** 10 Marks.
+- **Directive:** Derive equation AND calculate $d_{111}$ and $a$.
+- **Sub-Parts:** 
+  1. Derivation of Bragg's law ($n\lambda = 2d\sin\theta$).
+  2. Calculation of $d_{111}$ (using $\lambda = 1.54\text{ \AA}, n=1, \theta = 21.65^\circ$).
+  3. Calculation of lattice parameter $a$ for FCC copper.
+- **Audit:** Candidate provides the formula statement (omitting the geometric ray-path derivation), calculates $d_{111}$ correctly, but **omits the derivation entirely** and **omits the calculation of lattice parameter $a$ for FCC copper** (failing to use $d_{111} = a / \sqrt{1^2+1^2+1^2}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 3 Partial / Guardrail-Capped)*
+- **Breakdown:** 
+  - Bragg Law Derivation: `0.0 / 3.0` (Omitted; provided statement only)
+  - Interplanar Spacing $d_{111}$ Numerical: `4.0 / 4.0` (Correct setup and arithmetic)
+  - Lattice Parameter $a$ Numerical: `0.0 / 3.0` (Omitted sub-part)
+  - *Guardrail Penalty Applied:* Capped by Guardrail #2 (`[Omitted Sub-Part]`: max 50% for missing major sub-parts).
+- **Tags:** `[Omitted Sub-Part]`, `[Magic Jump / Skipped Derivation]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Derivation of Bragg's Law:** The candidate skipped the geometric proof. A complete Topper answer must draw the parallel crystal planes separated by interplanar distance $d$, show incident rays making angle $\theta$, drop perpendiculars to establish path difference $\Delta = AB + BC = 2d\sin\theta$, and equate it to $n\lambda$ for constructive interference. (**0.0 / 3.0**)
+2. **Calculation of $d_{111}$:** 
+   $$\lambda = 1.54\text{ \AA}, \quad n = 1, \quad \theta = 21.65^\circ$$
+   $$d_{111} = \frac{n\lambda}{2\sin\theta} = \frac{1 \times 1.54\text{ \AA}}{2 \times \sin(21.65^\circ)} = \frac{1.54}{2 \times 0.3689} = 2.087\text{ \AA} \approx 2.09\text{ \AA}$$
+   Arithmetic and units are correct. (**4.0 / 4.0**)
+3. **Calculation of Lattice Parameter $a$:** For a cubic lattice, the interplanar spacing is related to Miller indices $(hkl)$ and lattice parameter $a$ by:
+   $$d_{hkl} = \frac{a}{\sqrt{h^2 + k^2 + l^2}}$$
+   For FCC copper, the reflection is given as $d_{111}$ ($h=1, k=1, l=1$):
+   $$d_{111} = \frac{a}{\sqrt{1^2 + 1^2 + 1^2}} = \frac{a}{\sqrt{3}}$$
+   $$a = d_{111} \times \sqrt{3} = 2.087\text{ \AA} \times 1.732 = 3.615\text{ \AA}$$
+   This entire second part of the calculation was omitted by the candidate. (**0.0 / 3.0**)
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Bragg Derivation Setup:** 
+  Consider two parallel lattice planes $P_1$ and $P_2$ separated by distance $d$. A parallel beam of X-rays of wavelength $\lambda$ strikes the planes at glancing angle $\theta$. Rays 1 and 2 scattered by atoms $A$ and $B$ travel unequal distances. Drop perpendiculars $AI$ and $AJ$ from $A$ to the incident and reflected wave fronts. Path difference $= BI + IC = d\sin\theta + d\sin\theta = 2d\sin\theta$. For constructive interference, $2d\sin\theta = n\lambda$.
+- **Missing Lattice Parameter Step:** 
+  $$a = d_{111}\sqrt{3} = 2.09 \times 1.732 = \mathbf{3.62\text{ \AA}} \text{ (Boxed Result)}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Never omit derivations:** Always include the geometric path-difference diagram and derivation for fundamental equations like Bragg's law ($2d\sin\theta = n\lambda$).
+2. **Read all sub-parts carefully:** The question explicitly asked for both $d_{111}$ *and* lattice parameter $a$. Stopping after finding $d_{111}$ triggers the 50% Omitted Sub-Part penalty cap.
+3. **Connect Crystal Systems:** Memorize the quadratic forms for cubic systems: $1/d^2 = (h^2+k^2+l^2)/a^2$.
+- **Full-Marks Blueprint:** Derivation (`3M`) + $d_{111}$ numerical with units (`4M`) + $a$ calculation using $(111)$ Miller indices (`3M`) = `10/10`.
+- **5-Min Drill:** Practice deriving Bragg's law and interplanar spacing formulas for cubic (SC, BCC, FCC) and hexagonal systems under timed conditions.
+
+---
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

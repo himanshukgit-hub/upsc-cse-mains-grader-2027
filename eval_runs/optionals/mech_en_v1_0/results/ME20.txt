@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed candidate answer (`Yes`).
+2. **Question Available:** Complete prompt text provided (`Yes`).
+3. **Complete Submission:** Explicitly stated as complete submission (`Yes`).
+4. **Topic Match & Gate 4 Fabrication Guard:**
+   - `Asked = [Counterflow heat exchanger, heat duty, water mass flow rate, LMTD, area, T-A sketch] | Answer = [Counterflow heat exchanger, heat duty, water flow rate, LMTD, area, T-A sketch] | Match = [Yes]`
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section A (Heat Transfer)
+- **Topic:** Heat Exchangers (Counterflow LMTD and Energy Balance)
+- **Marks:** 10M
+- **Directive:** Sketch temperature profile and determine heat duty, water mass flow rate, LMTD, and heat transfer area.
+- **Sub-Parts:** 4 integrated parts (Temperature sketch/profile, Heat Duty & $\dot{m}_c$, LMTD, Heat Transfer Area $A$).
+- **Audit:** Excellent inclusion of assumptions, counterflow $T\text{–}A$ terminal definitions, energy balance, LMTD calculation with thermodynamic verification ($\Delta T_{\text{lm}} < \Delta T_{\text{am}}$), units consistency ($W$ vs $kW$), and boxed final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` (Topper Tier)
+- **Breakdown:** 
+  - Setup & Diagram/Assumptions: `2.0 / 2.0`
+  - Governing Equations & Energy Balance ($\dot{m}_c, Q$): `3.0 / 3.0`
+  - LMTD & Area Calculation: `3.0 / 3.0`
+  - Units, Physical Consistency & Boxing: `1.5 / 1.5`
+- **Tags:** None (Complete Topper-grade response).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Assumptions & $T\text{–}A$ Sketch:** The candidate clearly states steady-state, adiabatic shell, and constant fluid properties. Terminal temperature differences are correctly established for counterflow ($\Delta T_1 = 150 - 75 = 75^\circ\text{C}$ and $\Delta T_2 = 90 - 25 = 65^\circ\text{C}$).
+2. **Heat Duty & Water Flow Rate:**
+   - $Q = \dot{m}_h c_{ph} (T_{h1} - T_{h2}) = 2.0 \text{ kg/s} \times 2.1 \text{ kJ/kg}\cdot\text{K} \times (150 - 90)\text{ K} = 252\text{ kW} = 252,000\text{ W}$. (Correct)
+   - Water flow rate: $\dot{m}_c = \frac{Q}{c_{pc}(T_{c2} - T_{c1})} = \frac{252}{4.18 \times (75 - 25)} = \frac{252}{209} = 1.20574\text{ kg/s} \approx 1.206\text{ kg/s}$. (Correct)
+3. **LMTD & Area Calculation:**
+   - $\Delta T_{\text{lm}} = \frac{75 - 65}{\ln(75/65)} = \frac{10}{0.143101} = 69.8805\text{ K}$. The physical check verifying $\Delta T_{\text{lm}} < \Delta T_{\text{am}}$ ($69.88^\circ\text{C} < 70^\circ\text{C}$) is present and correct.
+   - Area: $A = \frac{Q}{U \cdot \Delta T_{\text{lm}}} = \frac{252,000\text{ W}}{500\text{ W/m}^2\cdot\text{K} \times 69.8805\text{ K}} = \frac{252,000}{34,940.25} = 7.2123\text{ m}^2$. (Correct)
+4. **Units & Boxing:** All units are explicitly tracked (`kW`, `W`, `kg/s`, `K`, `m^2`), and the final answer is boxed clearly.
+
+---
+
+### 4. Exact Correct Derivation / Notes
+*The candidate's solution is complete and rigorous. For perfection in an examination booklet, ensure the $T\text{–}A$ profile sketch is visually drawn with coordinate axes ($T$ vs Area/Length) showing the anti-parallel hot and cold fluid temperature curves.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *None needed.* The solution is comprehensive.
+  2. Continue stating thermodynamic limits (such as $\Delta T_{\text{lm}} < \Delta T_{\text{am}}$) to secure examiner confidence.
+  3. Maintain strict dimensional homogeneity ($W$ vs $kW$) when computing area $A$.
+- **Full-Marks Blueprint:** State assumptions $\rightarrow$ Draw $T\text{–}A$ profile schematic $\rightarrow$ Compute $Q$ via hot fluid energy balance $\rightarrow$ Determine cold fluid mass flow rate $\rightarrow$ Apply counterflow LMTD formula with terminal checks $\rightarrow$ Calculate $A$ $\rightarrow$ Box final answers with SI units.
+- **5-Min Drill:** Practice quick LMTD evaluations for cases where $\Delta T_1 \approx \Delta T_2$ (where $\Delta T_{\text{lm}} \to \Delta T_1$) and review shell-and-tube correction factor $F$ charts when multi-pass configurations are introduced.
+
+---
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

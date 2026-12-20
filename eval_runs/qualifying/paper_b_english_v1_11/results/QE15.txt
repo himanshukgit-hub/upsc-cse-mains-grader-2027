@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (prompt and excerpt fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match (`off_topic`):** `Asked=[Why did early river-valley civilizations develop centralized administrative systems?] | Answer=[Early river-valley settlements faced unpredictable floods, needed coordinated labour for canals/embankments, and central institutions emerged because families couldn't mobilize enough workers or settle disputes.] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question 2(a))
+- **Max Marks:** `15.0 Marks`
+- **Candidate Word Count:** `63 words` (Target: ~60–90 words; highly appropriate length).
+- **Sub-Parts Attempted:** 1 / 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N`, `Q3_Overflow>25%=N` (N/A for Q2, but no verbatim sentence copying detected).
+- **Observed Flaws (`FlawsCount = N`):**
+  1. Opens with slight mechanical padding (*"As clearly stated in the passage"*).
+  2. Otherwise, encapsulates all core cause-and-effect links cleanly in own words.
+  - **`FlawsCount = 1`** -> **Good** band cap `<= 9.5 / 15`.
+- **Final Score:** **`9.5 / 15`** (`Good` / `Solid Qualified`)
+- **Breakdown:** 
+  - Comprehension & Accuracy: `4.5 / 6.0`
+  - Paraphrasing (Own Words): `3.0 / 4.5`
+  - Grammar & Clarity: `1.5 / 3.0`
+  - Conciseness & Focus: `0.5 / 1.5`
+- **Pitfall Tags:** `[None — Minor Paraphrasing Overlap]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate correctly captures all primary reasons cited in the passage: unpredictable monsoon floods, the logistical impossibility of individual households managing large-scale infrastructure (irrigation canals and embankments), and the need for arbitration in water disputes.
+- **Paraphrasing (Own Words):** While largely in own words, the opening phrase (*"As clearly stated in the passage"*) is unnecessary filler and borders slightly on a mechanical preface. The rest of the answer successfully restructures the source text without committing verbatim lifting.
+- **Grammar & Clarity:** The syntax is sound, sentences are grammatically complete, and the progression of thought is clear and direct.
+
+---
+
+### 4. Corrected / Model Rewrite (Distinction Level)
+> *"Seasonal flooding necessitated shared infrastructure—such as canals, embankments, and granaries—whose scale exceeded household capacity. Centralized governance therefore evolved as an institutional mechanism to coordinate communal labour, arbitrate water-allocation disputes, and buffer communities against seasonal scarcity."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Omit Filler Openings:** Avoid meta-commentary like *"As clearly stated in the passage"* to keep answers concise and punchy.
+2. **Elevate Vocabulary:** Use precise terms like *infrastructure*, *communal labour*, and *institutional mechanism* to strengthen academic tone.
+3. **Tighten Length:** Ensure responses remain within the 50–75 word sweet spot for 15-mark reading comprehension items.
+
+- **5-Min Drill (#1 Tag):** Paraphrasing Practice — Take a 3-sentence passage and rewrite the core argument in 1 sentence using synonyms and altered sentence structures without changing the original meaning.
+
+---
+JSON Math Check: Final_Score=9.5, Max=15 -> target_r=(9.5/15)*4 = 2.5333 (Using exact weight proportional scaling for 15M: Demand=4.0, Accuracy=3.0, Analysis=3.0, Evidence=2.0, Clarity=2.0, Synthesis=1.0 scaled to 15 max).
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":2.5},{"criterion":"analysis","weight":25,"rating":2.5},{"criterion":"evidence","weight":15,"rating":1.5},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":0.5}]}
+```

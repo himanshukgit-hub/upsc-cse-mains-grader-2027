@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No — clean digital text).
+2. **Question Available (`unresolved - missing question`):** No (Question 3 précis prompt is fully provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — explicitly stated as complete submission).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Précis of monetary policy transmission passage] | Answer=[Précis of monetary policy transmission passage] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Word Count:** 240 words
+- **Target Précis Word Count (~1/3rd):** ~80 words (acceptable range: `72 – 88` words)
+- **Candidate Précis Word Count:** 72 words (Exact match for the lower bound of the `1/3rd` target; strictly compliant)
+- **Voice & Perspective:** 3rd-person indirect prose; zero personal opinion or outside commentary.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No` (Length is 72 words against ~80w target; completely in candidate's own words with zero verbatim lifting).
+  - `VerbatimLifting = No`
+  - `PervasiveGrammar = No` (Clean, error-free syntax).
+  - `OmittedSubPart = No`
+  - `Tier = Distinction` (High precision, tight condensation, excellent academic register).
+- **Active Cap:** None (Full scoring band eligibility up to 60/75).
+- **Final Score:** **54.0 / 75** (`Distinction` band)
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `18.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd` target): `13.5 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice: `15.0 / 20.0`
+  - Coherence, Flow & Grammar: `7.5 / 15.0`
+- **Tags:** `[]` *(Zero penalty tags triggered)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Thesis Capture:** The candidate successfully extracts the core arguments: structural frictions in developing economies, sticky funding and bad-loan aversion impairing bank transmission, and supply shocks complicating inflation control.
+- **Conciseness & Word-Limit:** At 72 words, the précis fits neatly into the required `1/3rd` parameter without omitting essential cause-and-effect links.
+- **Paraphrasing Quality:** Excellent use of synonyms (*"underdeveloped bond markets"* for *"shallow corporate bond markets"*; *"bad-loan burdens"* for *"high non-performing assets"*) while preserving technical accuracy.
+- **Grammar & Register:** The prose maintains an objective, formal 3rd-person register with flawless subject-verb agreement and punctuation.
+
+---
+
+### 4. Model / Reference Précis (Distinction Benchmark)
+> "In developing economies, structural rigidities and banking bottlenecks—such as sticky funding costs, bad-loan aversion, and shallow financial markets—hinder effective monetary transmission. Additionally, supply-side shocks distort inflation trends. Improving policy efficacy requires deepening financial inclusion, enforcing transparent external benchmarks, and strengthening insolvency mechanisms to ensure smooth credit flow." *(51 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Maintain Precision:* Continue condensing introductory framing sentences to save word count for core mechanisms.
+  2. *Synthesize Modifiers:* Group related constraints (e.g., structural and banking bottlenecks) into tight noun phrases.
+  3. *Retain Structural Flow:* Ensure logical connectors (`while`, `consequently`) link macroeconomic challenges to reform solutions seamlessly.
+- **5-Min Drill:** Practice reducing 350-word financial editorials down to 110-word précis limits within a strict 15-minute window on UPSC 5-box grid sheets.
+
+---
+
+JSON Math Check: Final_Score=54.0, Max=75 -> target_r=(54.0/75)*4 = 2.88
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.88},{"criterion":"accuracy","weight":20,"rating":2.88},{"criterion":"analysis","weight":25,"rating":2.88},{"criterion":"evidence","weight":15,"rating":2.88},{"criterion":"clarity","weight":10,"rating":2.88},{"criterion":"synthesis","weight":5,"rating":2.88}]}
+```

@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+- **Body-Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> scanned text is clear and fully legible).
+- **Question Available (`unresolved - missing question`):** No (`Yes/No` -> question text provided in prompt and at top of Page 1).
+- **Complete Submission (`pending - incomplete submission`):**
+  - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes (`Yes/No`).
+  - `3b.` Final line of last image: Has explicit `Conclusion`/`Way Forward` heading or closing summary? Yes (concludes with `"The Poona Pact saved the unity of India and was a great achievement of Gandhi."`).
+  - `3c.` If `3a=No` AND `3b=No` -> Stop? No, submission is complete.
+- **Essay (`qualitative_only`):** No (`15-marker` GS-I question).
+- **Topic Match (`off_topic`):** Asked Prompt Topic = Communal Award, national integrity, depressed classes, and Poona Pact | Image Answer Topic = Communal Award, national integrity, depressed classes, and Poona Pact | Match = **Yes**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Subject:** GS-I (Modern Indian History / Freedom Struggle)
+- **Topic:** Communal Award (1932) & Poona Pact
+- **Max Marks / Word Limit:** 15 Marks / ~250 words (Answer spans ~1.5 pages, ~160 words)
+- **Directive:** Discuss & Explain
+- **Sub-Parts:** 
+  1. Affront to national integrity (Communal Award)
+  2. Blow to the welfare of the depressed classes
+  3. How the Poona Pact sought to remedy these grievances
+- **Visual Audit & Legibility:** Neat, legible handwriting with clear spacing and sub-headings. However, it suffers from severe historical inaccuracies and under-word-length limits (~160 words vs. 250 target). Quoted snippet: *"The Communal Award was announced in 1935 by Jawaharlal Nehru to give separate electorates to minorities in India."* and *"signed between Gandhi and Jinnah in 1932 known as the Poona Pact."*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **3.5 / 15** *(Below Average Band)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment (30%): `1.0 / 4.5` *(Attempts sub-parts, but historical distortion impairs structural logic)*
+  - Content Depth, Accuracy & Value Addition (30%): `0.5 / 4.5` *(Severe factual errors regarding year, architect, and signatories)*
+  - Structure, Flow & Balance (20%): `1.0 / 3.0` *(Clean sub-headings but truncated depth and abrupt conclusion)*
+  - Presentation & Micro-Visuals (10%): `0.5 / 1.5` *(Neat writing, but lacks structural tables or chronological timelines)*
+  - Word Discipline & Tone (10%): `0.5 / 1.5` *(Under-length at ~160 words)*
+- **Pitfall Tags:** 
+  - `[Factual / Historical Hallucination]` *(Attributing 1932 Communal Award to Jawaharlal Nehru in 1935; naming Jinnah instead of Ambedkar/Hindu leaders as Poona Pact signatories)*
+  - `[Sub-Part Ignored / Imbalanced]` *(Rushed remediation details)*
+  - `[Assertion Without Evidence]` *(Lacks seat numbers, Yerwada details, or specific Pact clauses)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Major historical hallucination. The answer states that the Communal Award was announced in 1935 by Jawaharlal Nehru. In reality, the Communal Award was announced by British Prime Minister **Ramsay MacDonald in August 1932**, not by Jawaharlal Nehru in 1935. This is a critical historical error for a GS-I Mains answer.
+- **Body — Affront to National Integrity & Blow to Depressed Classes:** Points correctly note that separate electorates fractured national unity and isolated depressed classes permanently. However, the analysis remains at a surface level ("separate electorates would isolate..."). It misses the broader nationalist critique that it was a deliberate imperial design (`Divide and Rule`) to balkanize the nationalist fabric and sideline the Indian National Congress.
+- **Body — Poona Pact Remediation:** Major historical hallucination. The answer states the pact was signed between **Gandhi and Jinnah in 1932**. In historical fact, the Poona Pact was negotiated between **Mahatma Gandhi and Dr. B.R. Ambedkar** (along with Madan Mohan Malaviya and other Hindu leaders) while Gandhi was fasting in Yerwada Jail. Jinnah had no role in the Poona Pact. Furthermore, the answer omits the core remedial mechanism: **abandonment of separate electorates in favor of joint electorates, combined with a substantial increase in reserved seats for depressed classes (from 71 to 148 in provincial legislatures and 18% of the central legislature)**.
+- **Conclusion:** Closes abruptly with a simple biographical praise statement rather than evaluating the long-term socio-political legacy of the Poona Pact (e.g., debate over political vs. social empowerment, Ambedkar's later critique of joint electorates).
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Historical Actors:** Ramsay MacDonald (PM, 1932), Dr. B.R. Ambedkar, M.C. Rajah, Madan Mohan Malaviya.
+- **Concrete Data/Numbers:** Reservation leap from 71 seats in provincial legislatures to 148 seats under the Poona Pact (and ~18% in the Central Legislature).
+- **Historiographical / Analytical Lens:** Ambedkar's perspective (*What the Congress and Gandhi Have Done to the Untouchables*) vs. the nationalist viewpoint of preserving Hindu social unity against colonial fragmentation.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Eradicate Historical Hallucinations:** Never confuse Ramsay MacDonald with Jawaharlal Nehru, or Ambedkar with Jinnah. Precision in modern Indian history is non-negotiable.
+  2. **Expand Quantitative Detail:** Mention exact seat allocations (71 to 148) to substantiate the Poona Pact mechanism.
+  3. **Word Count & Depth:** Expand the answer closer to the 250-word limit by detailing both the immediate political fallout and the long-term structural debate over separate vs. joint electorates.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Contextualize August 1932 Ramsay MacDonald Communal Award extending separate electorates beyond Muslims/Sikhs to Depressed Classes.
+  - *Affront to National Integrity:* Imperial design of 'Divide and Rule'; balkanization of the anti-colonial front; permanent communal/caste cleavages.
+  - *Blow to Depressed Classes:* Permanent political ghettoization; prevented organic social integration; opposed by Ambedkar initially, but feared perpetual minority status without safeguards.
+  - *Poona Pact Remedy (Sep 1932):* Gandhi's fast unto death at Yerwada Jail; Ambedkar–Gandhi compromise; replacement of separate electorates with **joint electorates + 148 reserved seats** (provincial) and primary-cum-secondary election mechanism.
+  - *Critical Synthesis:* Saved immediate Hindu societal unity, but sparked enduring debates on whether reserved seats in joint electorates enabled genuine political autonomy or token representation.
+- **Next-Attempt Drill (5 Min):** Write a 60-word micro-paragraph correcting the factual details of the Poona Pact (signatories: Gandhi and Ambedkar; venue: Yerwada Jail, Pune; core formula: 148 reserved seats under joint electorates).
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+```json
+{"status":"rated","paper":"GS-I","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

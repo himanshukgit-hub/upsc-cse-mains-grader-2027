@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible`: No)
+2. **Question Available:** Pass (`unresolved - missing question`: No)
+3. **Complete Submission:** Pass (`pending - incomplete submission`: Yes, explicitly stated as complete)
+4. **Topic Match:** Pass (`off_topic`: No — Candidate attempts standard Financial Management CAPM/WACC numerical with specific formulas, meeting `Match=Yes`).
+   - `Asked=[Compute Cost of Equity via CAPM and post-tax WACC with given weights and tax rate] | Answer=[Candidate computes ke using CAPM, kd, and WACC] | Match=[Yes]`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Paper I, Section B (Financial Management)
+- **Topic:** Cost of Capital, CAPM, and Weighted Average Cost of Capital (WACC)
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Compute / Solve
+- **Sub-Parts:** 2 explicit parts (Cost of Equity via CAPM; Post-tax WACC with given capital structure and tax rate).
+- **Audit of Candidate Submission:** Contains severe **Formula Fabrications** under Guardrail #3 ($k_e = R_f + \beta R_m$ instead of $R_f + \beta(R_m - R_f)$, and $k_d = r_d(1+t)$ instead of $r_d(1-t)$). 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` 
+  *(Band: Low / Fabricated / Capped; `min(sum, Cap)` applied due to egregious formula fabrications resulting in `Match=Yes` under Guardrail #3).*
+- **Breakdown:** 
+  - Formula Setup: `0.5 / 2.5` (Fabricated formulas)
+  - Intermediate Working: `0.5 / 4.5` (Flawed arithmetic propagation)
+  - Units & Sensitivity: `0.5 / 1.5` (Units present but calculations wrong)
+  - Managerial Interpretation: `0.5 / 1.5` (Bare conclusion without WACC stability or financial leverage context)
+- **Pitfall Tags:** 
+  - `[Theory / Formula Fabrication]`
+  - `[No Interpretation]`
+  - `[Generic MBA / GS-Essay Trap]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Setup:** The candidate attempts a standard 10M corporate finance numerical. However, both core formulas deployed are fundamentally inverted or incorrect.
+- **Body & Mathematical Errors:**
+  1. **CAPM Error:** The candidate calculates $k_e = R_f + \beta \times R_m = 6\% + 1.2(13\%) = 21.60\%$. This commits the classic novice error of multiplying beta directly by the market return $R_m$ rather than the **Market Risk Premium** $(R_m - R_f)$. The correct formula is $k_e = R_f + \beta(R_m - R_f) = 6\% + 1.2(13\% - 6\%) = 6\% + 1.2(7\%) = 14.40\%$.
+  2. **After-Tax Debt Error:** The candidate calculates $k_d = r_d(1 + t) = 10\%(1 + 0.25) = 12.50\%$. This treats corporate tax as an *addition* to the cost of debt rather than recognizing the **tax shield** benefit of debt financing, which lowers the effective cost of debt. The correct formula is $k_d = r_d(1 - t) = 10\%(1 - 0.25) = 7.50\%$.
+  3. **WACC Calculation:** Because the input components are erroneous, the resulting WACC ($17.96\%$) is mathematically inflated and economically flawed.
+- **Conclusion & Managerial Insight:** The candidate concludes with a raw hurdle rate (`17.96%`) but fails to provide any managerial interpretation regarding capital structure optimization, the trade-off theory of leverage, or value creation via $ROIC > WACC$.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Corrected CAPM Derivation:** Explicit statement of $E(R_i) = R_f + \beta_i(E(R_m) - R_f)$ yielding $14.40\%$.
+2. **Tax Shield Mechanism:** Explanation of why debt is cheaper due to interest deductibility under Income Tax Act / corporate tax shields ($k_d = 7.50\%$).
+3. **Structured WACC Table:** A 5-column table displaying source, weights, pre-tax cost, tax adjustment, and weighted cost.
+4. **Strategic/Theoretical Link:** Mention of **Modigliani–Miller (MM) Proposition II** with corporate taxes showing how WACC decreases initially with leverage before financial distress costs reverse the curve.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize standard finance identities: Always use the Market Risk Premium $(R_m - R_f)$ in CAPM, not raw $R_m$.
+  2. Remember that interest is tax-deductible; effective debt cost must be reduced by $(1 - t)$, never increased by $(1 + t)$.
+  3. Always present financial calculations in a structured tabular format with intermediate columns for weight and after-tax cost.
+- **Quant Blueprint (Corrected Working Table):**
+  - Equity ($w=0.60, k_e = 6 + 1.2(7) = 14.40\% \to w \times k = 8.64\%$)
+  - Debt ($w=0.40, k_d = 10(1 - 0.25) = 7.50\% \to w \times k = 3.00\%$)
+  - **Correct WACC** $= 8.64\% + 3.00\% = \mathbf{11.64\%}$.
+- **5-Min Drill:** Re-solve three standard WACC/CAPM problems from standard texts (Van Horne or Prasanna Chandra) ensuring zero formula inversions.
+
+---
+
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

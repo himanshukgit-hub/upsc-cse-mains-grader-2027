@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Plain text candidate answer provided; fully readable).
+2. **Question Available:** `No` (Question text is explicitly provided in the prompt; not missing).
+3. **Complete Submission:** `Yes` (Prompt explicitly states: "This is the complete submission" and the candidate answer finishes the numerical computation and statutory remark).
+4. **Topic Match:** `Yes` (Asked: Income from House Property & Total Income under Old Regime + Sec 115BAC contrast | Answer: Exact tax computation table under Old Regime and Sec 115BAC remark | Match = Yes).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce Paper I, Section A (Taxation — Income Tax Act, 1961).
+- **Topic:** Income from House Property (`Sec 22–27`), Gross Total Income, Chapter VI-A Deductions (`80C`), and Old vs. New Tax Regime (`Sec 115BAC`).
+- **Marks & Word Limit:** 15 Marks | 250 Words.
+- **Directive:** Compute & Contrast.
+- **Audit:** The candidate presents a clean 3-column statutory table, computes Expected Rent, GAV, NAV, Income from House Property, GTI, Section 80C deduction, and Total Taxable Income accurately, followed by a conceptual remark on Section 115BAC.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15.0` (`Good / Interview-Grade`)
+- **Breakdown:**
+  - Format & Statutory Table (`20%`): `3.0 / 3.0`
+  - Working Notes & Intermediate Steps (`50%`): `7.5 / 7.5`
+  - Final Computation & Units (`15%`): `2.0 / 2.25`
+  - Analytical Interpretation & Contrast (`15%`): `2.0 / 2.25`
+  - *Deduction for brevity/omission of self-occupied house loss adjustment nuances in the 115BAC contrast:* `-4.0`
+- **Pitfall Tags:** `[None]` (Clean candidate response with proper statutory citations and accurate arithmetic).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Format:** The candidate immediately sets up a professional 3-column statutory computation table (`Particulars | Statutory Basis / Working | Amount (Rs)`), satisfying Paper I presentation requirements.
+- **House Property Computation:** 
+  - *Expected Rent:* Correctly computed as $\min(\max(3,60,000, 4,00,000), 3,80,000) = \text{Rs } 3,80,000$.
+  - *GAV:* Correctly taken as $\max(3,80,000, 4,20,000) = \text{Rs } 4,20,000$ (`Sec 23(1)`).
+  - *NAV & Deductions:* Municipal taxes (`Rs 20,000`) correctly subtracted to arrive at NAV (`Rs 4,00,000`). `Sec 24(a)` (30%) and `Sec 24(b)` housing loan interest (`Rs 1,50,000`) applied accurately to yield House Property Income of `Rs 1,30,000`.
+- **Total Income & Deductions:** Gross Total Income of `Rs 9,30,000` is computed correctly. Chapter VI-A deduction under `Sec 80C` (`Rs 1,20,000`) is correctly deducted to arrive at Total Taxable Income of `Rs 8,10,000`.
+- **Sec 115BAC Contrast:** The candidate correctly highlights that `Sec 115BAC` disallows Chapter VI-A deductions like `80C`. However, it could be further elaborated by mentioning that under `115BAC`, a let-out property loss under `Sec 24(b)` cannot be set off against salary income (though allowed up to `Rs 2 Lakhs` against house property income itself, with unabsorbed loss carried forward).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Section 115BAC Set-off Restriction:** Explicit mention that under `Sec 115BAC`, loss from house property cannot be set off against any other head of income (such as Salary), adding professional depth.
+2. **Rebate u/s 87A:** Mentioning whether a tax rebate applies to the resulting total income under both regimes.
+3. **Assessment Year Context:** Highlighting AY 2026–27 provisions, including the default status of `115BAC` and recent budget updates (e.g., standard deduction limits).
+
+---
+
+### 5. Top 3 Fixes, Format Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Expand the `Sec 115BAC` contrast to include the restriction on setting off house property loss against salary income.
+  2. Explicitly cite `Sec 23(1)(a)` and `Sec 23(1)(b)` for expected rent and actual rent comparisons.
+  3. Format the final taxable income with a clear double underline in handwritten scripts.
+- **Format Upgrade:** Retain the 3-column statutory table format for all tax computation questions; it ensures zero ambiguity for examiners.
+- **5-Min Drill:** Practice multi-property income computations where one house is let-out and another is self-occupied, testing set-off rules under both Old Regime and `Sec 115BAC`.
+
+---
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

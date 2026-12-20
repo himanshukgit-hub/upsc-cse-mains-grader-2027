@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No` - text provided as digital text).
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No` - question is explicitly provided: *"Evaluate the role of the Comptroller and Auditor General (CAG) in ensuring financial accountability..."*).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"Whereas a positive Indian Ocean Dipole (IOD) can partially offset drought risks and sustain Kharif sowing across rainfed agricultural belts."` (Note: This is a weather/monsoon answer, **completely off-topic** from the asked Polity/CAG question).
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** No (10-marker GS question).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = [Polity / CAG role in financial accountability] | Image Answer Topic = [Indian Southwest Monsoon, ITCZ, El Nino, IOD] | Match = [No].
+   - **CRITICAL MISMATCH:** The candidate answer discusses physical geography and meteorology (Monsoon), while the prompt asks about the Comptroller and Auditor General (CAG) in GS-II Polity. Per instruction Step 0 Gate 5, since `Match = No`, we must immediately stop evaluating the unrelated image topic, state the mismatch, give **0 marks**, and emit the all-zero JSON.
+
+---
+
+### 1. Classification & Audit
+- **Paper:** GS-II (Polity & Governance)
+- **Topic:** Role of CAG in Executive Financial Accountability
+- **Max Marks / Est. Words:** 10 Marks / 150 words (Candidate provided ~135 words)
+- **Directive:** Evaluate
+- **Sub-Parts:** Role of CAG + Ensuring executive financial accountability.
+- **Visual Audit & Off-Topic Flag:** Candidate provided an introductory paragraph on the **Indian Southwest Monsoon and global teleconnections (El Nino/IOD)**. This is a severe off-topic submission for a GS-II polity question on the CAG. 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` (Below Average / Off-Topic Zero)
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.0 / 2.5`
+  - Content Depth, Accuracy & Value Addition: `0.0 / 2.5`
+  - Structure, Flow & Balance: `0.0 / 2.0`
+  - Presentation & Micro-Visuals: `0.0 / 1.5`
+  - Word Discipline & Administrative Temperament: `0.0 / 1.5`
+- **Pitfall Tags (`03`):** `[Syllabus Dumping]`, `[Directive Misread]` (Complete topic mismatch — answering a GS-I physical geography question instead of a GS-II polity question).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Body / Conclusion:** The submitted text describes the physics of the Indian monsoon (ITCZ, Mascarene High, Arabian Sea/Bay of Bengal branches, El Nino, and IOD). It contains zero mention of the Comptroller and Auditor General (CAG), Article 148, appropriation accounts, finance accounts, performance audits, or the Public Accounts Committee (PAC). 
+- **Evaluation:** Because the answer is completely irrelevant to the prompt, it fails to meet any analytical or factual demand of the question.
+
+---
+
+### 4. Missed High-Yield Value Additions (For the Intended Question)
+To properly answer the prompt on the **CAG**:
+1. **Constitutional Anchor:** Articles 148–151 (Independence of CAG, duties, audit reports submitted to President/Governor).
+2. **Statutory Basis:** CAG (Duties, Powers and Conditions of Service) Act, 1971.
+3. **Dual Audit Mandate:** Legality/Regulatory audit vs. Propriety/Performance audit (3Es: Economy, Efficiency, Effectiveness).
+4. **Parliamentary Linkage:** Acts as 'friend, philosopher, and guide' to the Public Accounts Committee (PAC).
+5. **Administrative Reforms:** 2nd ARC 14th Report recommendations on outcome budgeting and concurrent audit.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. *Rigorous Question Triage:* Always read the prompt carefully before writing; ensure you do not memorize-dump answers from a different paper or topic (e.g., writing geography in a polity paper).
+  2. *Constitutional Anchoring:* For CAG questions, immediately cite Art. 148 and the 1971 Act.
+  3. *Structural Balance:* Divide the answer into regulatory audit, propriety audit, and PAC linkage.
+- **Model Upgrade (Topper Skeleton for CAG):**
+  - *Intro:* CAG as the apex audit institution (`Art. 148`) ensuring democratic financial control over the executive.
+  - *Body:* Regulatory compliance (`Art. 114`) + Propriety audit (Performance audits exposing leakages) + PAC oversight.
+  - *Challenges:* Access limits in PPPs, post-facto delay, audit capacity.
+  - *Conclusion:* Empowering CAG with concurrent audit and digital data integration.
+- **Next-Attempt Drill (5 Min):** Write a 150-word micro-answer on *"How does the CAG ensure executive accountability through Performance Audits?"* focusing strictly on the 3Es and PAC interaction.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+```json
+{"status":"rated","paper":"GS-II","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

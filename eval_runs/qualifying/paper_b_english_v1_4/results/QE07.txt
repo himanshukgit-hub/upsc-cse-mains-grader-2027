@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness / Illegible):** No (Clean text provided).
+- **Gate 2 (Question Available):** Yes (Prompt and passage available).
+- **Gate 3 (Complete Submission):** Yes (3a: Yes, 3b: Yes).
+- **Gate 4 (Topic Match):** Asked=[Précis Writing of Public Libraries Passage] | Answer=[Précis Writing of Public Libraries Passage] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Source Passage Word Count:** 240 words
+- **Target Précis Word Count (~1/3rd):** ~80 words (Acceptable range: 72–88 words)
+- **Candidate Word Count:** 75 words
+- **Word-Count Deviation:** $-6.25\%$ (Within optimal tolerance range)
+- **Sub-Parts Attempted:** 1 / 1 (Full Précis)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No` (Word count is 75 words, meeting the ~80-word target).
+  - `VerbatimLifting = Yes` (The candidate copy-pasted consecutive sentences directly from the source passage with zero substantive rephrasing or synthesis).
+  - `PervasiveGrammar = No`
+  - `OmittedSubPart = No`
+  - `Tier = Average`
+- **Active Cap:** Précis copy-pasting and lack of genuine own-words synthesis triggers **Guardrail 1 / Copy-Paste penalty**, clamping the score to the **Average / Borderline** band (`<= 37.0 / 75`).
+- **Final Score:** `32.0 / 75` (Average)
+- **Breakdown:** 
+  - Core Idea Retention: `13.0 / 25.0`
+  - Word-Limit Compliance: `12.0 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice: `2.0 / 20.0` (Heavy penalty for verbatim sentence extraction)
+  - Coherence & Flow: `5.0 / 15.0`
+- **Pitfall Tags:** 
+  - `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Idea & Length:** The candidate correctly identified the central theme (libraries evolving into community hubs, bridging the digital divide, serving as egalitarian spaces, facing funding challenges, and needing revitalization). The word count (75 words) is well within the acceptable `1/3rd` band around 80 words.
+- **The Fatal Flaw (Verbatim Copying):** UPSC Paper B Q3 explicitly requires candidates to condense the passage **"in your own words"**. The candidate simply lifted four consecutive sentences directly from the original passage:
+  1. *"Public libraries in the digital era are evolving from quiet repositories of printed books into vibrant community learning hubs."* (Exact copy)
+  2. *"Modern municipal libraries bridge this divide by offering free Wi-Fi, digital literacy workshops, and access to scholarly databases alongside traditional lending collections."* (Exact copy)
+  3. *"Beyond formal education, libraries serve as egalitarian civic spaces where seniors, job-seekers, and students interact without commercial pressure."* (Exact copy)
+  4. *"However, chronic underfunding, outdated catalogues, and rigid operating hours threaten their relevance in rapidly growing towns."* (Exact copy)
+- **Examiner Verdict:** Copy-pasting chunks of the source text rather than synthesizing and paraphrasing strips away the core objective of a précis test. While the third-person voice is maintained and the word count is compliant, the complete lack of independent paraphrase results in a severe markdown.
+
+---
+
+### 4. Corrected / Model Précis Rewrite
+> **Model Précis (~75 words):**
+> Adapting to the digital age, modern municipal libraries function as vital community hubs that bridge information divides through internet access, digital training, and scholarly databases. Beyond traditional lending, they offer inclusive civic spaces free from commercial pressures. Despite challenges like underfunding and outdated facilities that endanger their municipal relevance, sustained public investment and institutional partnerships can secure their role as accessible public goods.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never copy-paste source sentences:** Always translate ideas into fresh vocabulary and sentence structures.
+2. **Synthesize rather than truncate:** Instead of lifting full sentences verbatim, condense multi-sentence arguments into tight, single-clause summaries.
+3. **Retain the conclusion:** Ensure the final prescription or concluding thought of the passage is encapsulated in the précis.
+
+- **5-Min Drill:** `#1 Tag: [Precis Copy-Paste / 1st-Person]` — Practice taking a 300-word editorial passage, highlighting core clauses, and rewriting them using synonyms and active/passive inversions without looking at the original text.
+
+---
+
+JSON Math Check: Final_Score=32, Max=75 -> target_r=(32/75)*4 = 1.7066 (rounded to 1.7)
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.7},{"criterion":"accuracy","weight":20,"rating":1.7},{"criterion":"analysis","weight":25,"rating":1.7},{"criterion":"evidence","weight":15,"rating":1.7},{"criterion":"clarity","weight":10,"rating":1.7},{"criterion":"synthesis","weight":5,"rating":1.7}]}
+```

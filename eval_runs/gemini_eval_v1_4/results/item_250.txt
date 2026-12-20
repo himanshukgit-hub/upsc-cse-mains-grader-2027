@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> Body text is clear enough to read).
+2. **Question Available (`unresolved - missing question`):** Yes (`Yes/No` -> The user prompt provided Question 9).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"and Nutritions."` (Note: Images provided are actually for an agriculture/water scarcity question, but the prompt states Q9 on theaterization. Let's check topic match).
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** N/A (15M / 10M GS question).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = `[Q9: Integrated Theatre Commands / Theaterization of Armed Forces]` | Image Answer Topic = `[Agriculture is said to be both a major cause and casualty of water scarcity... PM-SAMPADA]` | Match = `No`. 
+   - **CRITICAL MISMATCH:** The candidate's handwritten answer images address **Water Scarcity & Agriculture (GS-III)**, whereas the prompt explicitly instructs to evaluate **Integrated Theatre Commands (GS-III Internal Security / Defense)**. Per instructions, **IGNORE the different question printed/written inside the image**, flag `off_topic`, and assign **ALL ZERO RATINGS** (`0 / 10`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Internal Security & Defense / Governance mismatch)
+- **Topic:** Integrated Theatre Commands vs. Written Answer on Agriculture & Water Scarcity
+- **Max Marks / Est. Words:** 10 Marks / ~220 words (Candidate wrote on a different question)
+- **Directive:** Evaluate (not answered due to severe topic mismatch)
+- **Sub-Parts:** Significance of theaterization (jointness, resource pooling, command structure vs. answered water scarcity)
+- **Visual Audit & OCR Notes:** The handwritten answer fully addresses *Q: Agriculture as cause and casualty of water scarcity* (citing FAO, groundwater depletion, micro-irrigation, PM-SAMPADA, etc.), while the prompt specifies **Question 9 on Armed Forces Theaterization**. 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic Guardrail Triggered)*
+- **5-Dimension Breakdown:** 
+  - Demand & Directive: `0.0/2.5`
+  - Content Depth & Accuracy: `0.0/2.0`
+  - Structure & Flow: `0.0/2.5`
+  - Presentation & Visuals: `0.0/1.5`
+  - Word & Admin Discipline: `0.0/1.5`
+- **Pitfall Tags:** `[Syllabus Dumping]`, `[Directive Misread]` *(Severe Off-Topic / Prompt Mismatch)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Body / Conclusion:** The candidate wrote a coherent and fairly structured answer on *water scarcity and agriculture* (utilizing FAO stats, a causal flow chart, micro-irrigation, and PM-SAMPADA). However, because the examination prompt explicitly mandated evaluating **Integrated Theatre Commands (Defense/Security)**, evaluating the water scarcity answer under Q9 constitutes a complete prompt mismatch. In strict UPSC evaluation, answering a completely different question results in zero credit for question demand fulfillment.
+
+---
+
+### 4. Missed High-Yield Value Additions (For Theaterization)
+- *Expected Content for Q9:* Shekatkar Committee recommendations, Tri-Service synergy, Andaman & Nicobar Command (ANC), Maritime Theatre Command (MTC), logistics integration, and budget optimization.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Carefully read the question paper prompt before starting to write.
+  2. Ensure the correct answer booklet corresponds to the correct question number.
+  3. Structure defense and national security answers around committee reports (Shekatkar) rather than agricultural economics.
+- **Model Upgrade (Q9 Skeleton):** *Intro:* Define theaterization (unifying Army, Navy, Air Force under a single operational commander for designated zones). *Body:* 1. Operational synergy & joint planning; 2. Elimination of duplication & optimal resource utilization; 3. Unified logistics and command structures. *Challenges:* Inter-service turf wars, Air Force assets division. *Way Forward:* Phased implementation and joint doctrine consensus.
+- **Next-Attempt Drill (5 Min):** Write a 50-word micro-intro on the Shekatkar Committee's recommendation for integrated theater commands.
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+
+```json
+{"status":"rated","paper":"GS-III","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

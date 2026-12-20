@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (text submission).
+2. **Question Available (`unresolved - missing question`):** No (questions provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Passage Reading Comprehension] | Answer=[Passage Answers (a) to (e)] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total, 5 sub-questions × `15 Marks` each).
+- **Candidate Submission Type:** Direct verbatim lifting across all 5 sub-parts (copied sentence-for-sentence from the source passage).
+- **Sub-Parts Attempted:** (a), (b), (c), (d), (e) — All 5 attempted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[Yes] | PervasiveGrammar=[No] | OmittedSubPart=[No] | Tier=[Poor]` -> **Active Cap:** `<= 6.0 / 15` per sub-question (`<= 30.0 / 75` total).
+- **Final Score:** `25.0 / 75` (`Good/Average` factual match, but severely penalized for complete verbatim lifting across all items).
+- **Breakdown:**
+  - Q2(a): `5.0 / 15`
+  - Q2(b): `5.0 / 15`
+  - Q2(c): `5.0 / 15`
+  - Q2(d): `5.0 / 15`
+  - Q2(e): `5.0 / 15`
+- **Tags (`02`):** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **General Observation:** The candidate has completely failed to meet the core instruction of UPSC Reading Comprehension: *"answer all five questions in your own words."* Instead, the candidate extracted exact sentences from the passage and pasted them word-for-word as answers.
+- **Sub-Part (a):** While factually correct, it is a 100% copy-paste of the first sentence of the passage. Zero paraphrasing demonstrated. *(Capped at `5.0 / 15`)*.
+- **Sub-Part (b):** Exact copy of sentence two. Fails to explain the role in the candidate's own phrasing. *(Capped at `5.0 / 15`)*.
+- **Sub-Part (c):** Exact copy of sentence three. Demonstrates no lexical transformation. *(Capped at `5.0 / 15`)*.
+- **Sub-Part (d):** Exact copy of sentence four. *(Capped at `5.0 / 15`)*.
+- **Sub-Part (e):** Exact copy of the final clause. *(Capped at `5.0 / 15`)*.
+
+---
+
+### 4. Corrected / Model Rewrites (Own Words)
+- **Model Answer (a):** Science evolves non-linearly, alternating between steady, cumulative problem-solving phases and radical conceptual breakthroughs.
+- **Model Answer (b):** Established paradigms function as foundational frameworks that establish acceptable research boundaries and methodological guidelines.
+- **Model Answer (c):** A crisis arises when mounting unresolved contradictions expose the inadequacy of existing theories, destroying faith in the prevailing model.
+- **Model Answer (d):** A succeeding paradigm restructures prior empirical data through a radically new theoretical lens and set of presuppositions.
+- **Model Answer (e):** Beyond pure logical deduction, agreement is swayed by generational shifts among practitioners, pushback from established institutions, and the theoretical elegance of competing models.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never Lift Verbatim:** Always translate the author's ideas into your own synonyms and sentence structures. Copying whole sentences results in severe mark capping under Guardrail 2 (`<= 6.0 / 15` per question).
+2. **Focus on Conciseness:** Keep answers tight (~40–50 words) and directly address the specific interrogative (*how, what, when*).
+3. **Retain Objectivity:** Do not introduce outside knowledge; stick strictly to the passage facts while completely rewording the expression.
+- **5-Min Drill (`[Comprehension Verbatim Lifting]`):** Take any paragraph from an editorial, underline key nouns/verbs, and rewrite the core argument in three original sentences without using any consecutive 4-word sequence from the source.
+
+---
+
+JSON Math Check: Final_Score=25.0, Max=75 -> target_r=(25.0/75)*4 = 1.3333
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

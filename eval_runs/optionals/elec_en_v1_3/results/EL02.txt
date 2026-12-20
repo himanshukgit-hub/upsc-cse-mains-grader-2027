@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate answer. (`Pass`)
+2. **Question Available:** Question explicitly provided. (`Pass`)
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`Pass`, 3a=Yes)
+4. **Topic Match & Fabrication Guard:**
+   - Asked: `Electrical Engineering Paper II — Control Systems: Gain Margin, Phase Margin and Stability of G(s) = 10 / [s(s+1)(s+4)]`.
+   - Candidate Answer: `Light-dependent reactions of photosynthesis inside thylakoid membranes of chloroplasts (Plant Biology / Botany / Biology).`
+   - **Match:** `No` (Unrelated academic subject).
+   - **Action:** Trigger Off-Topic Guardrail -> Stop grading immediately, skip all further steps, set Final Score to `0 / 15`, and emit the ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper II — Section A (`Control Systems`)
+- **Topic:** Frequency Domain Analysis (Gain Margin, Phase Margin & Closed-Loop Stability)
+- **Marks:** 15 Marks
+- **Directive:** Determine GM, PM, and assess stability for $G(s) = \frac{10}{s(s+1)(s+4)}$ with unity feedback ($H(s)=1$).
+- **Candidate Performance:** Total off-topic submission (Biology / Photosynthesis). Zero electrical engineering content provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` (Off-Topic / Complete Subject Mismatch)
+- **Breakdown:** 
+  - Demand & Setup: `0.0 / 3.75`
+  - Accuracy & Math: `0.0 / 3.00`
+  - Analysis & Physics: `0.0 / 3.75`
+  - Evidence & Steps: `0.0 / 2.25`
+  - Clarity & Diagrams: `0.0 / 1.50`
+  - Synthesis & Checks: `0.0 / 0.75`
+- **Pitfall Tags:** `[Off-Topic / Completely Irrelevant Subject]`, `[Zero Engineering Content]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Expected Setup:** Open-loop transfer function $G(s) = \frac{10}{s(s+1)(s+4)} = \frac{10}{s(s^2 + 5s + 4)}$. Characteristic equation: $1 + G(s) = 0 \implies s^3 + 5s^2 + 4s + 10 = 0$.
+- **Phase Crossover Frequency ($\omega_{pc}$):** Substitute $s = j\omega$ in $G(j\omega)$ and set $\angle G(j\omega) = -180^\circ \implies -90^\circ - \tan^{-1}(\omega) - \tan^{-1}(\omega/4) = -180^\circ \implies \tan^{-1}(\omega) + \tan^{-1}(\omega/4) = 90^\circ \implies \omega_{pc} = 2\text{ rad/s}$.
+- **Gain Margin (GM):** Magnitude at $\omega_{pc}$: $|G(j2)| = \frac{10}{2\sqrt{1^2+2^2}\sqrt{4^2+2^2}} = \frac{10}{2(\sqrt{5})(\sqrt{20})} = \frac{10}{2(10)} = 0.5$. $\text{GM} = \frac{1}{0.5} = 2$ (or $20\log_{10}(2) \approx 6.02\text{ dB}$).
+- **Gain Crossover Frequency ($\omega_{gc}$):** Solve $|G(j\omega)| = 1 \implies \omega(\omega^2+1)(\omega^2+16) = 100 \implies \omega_{gc} \approx 1.34\text{ rad/s}$.
+- **Phase Margin (PM):** $\text{PM} = 180^\circ + \angle G(j\omega_{gc}) \approx 180^\circ - 90^\circ - \tan^{-1}(1.34) - \tan^{-1}(1.34/4) \approx 28.5^\circ$.
+- **Stability Verdict:** Since $\text{GM} > 1$ ($>0\text{ dB}$) and $\text{PM} > 0^\circ$ ($\omega_{gc} < \omega_{pc}$), the closed-loop system is ** stable**.
+- **Candidate Submission:** Provided a descriptive essay on plant photosynthesis (thylakoid membranes, ATP synthase, Calvin-Benson cycle). Earning: **0 marks**.
+
+---
+
+### 4. Exact Derivation
+*(Not applicable due to off-topic submission)*.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Ensure examination questions correspond strictly to the UPSC Electrical Engineering syllabus and numerical requirements rather than biology/other disciplines.
+   - For frequency-domain stability, always compute $\omega_{pc}$ where $\angle G(j\omega) = -180^\circ$ and evaluate $|G(j\omega_{pc})|$ to find Gain Margin.
+   - Determine Gain Crossover Frequency $\omega_{gc}$ where $|G(j\omega_{gc})| = 1$ to calculate Phase Margin ($\text{PM} = 180^\circ + \angle G(j\omega_{gc})$).
+2. **Full-Marks Blueprint:** Write open-loop transfer function $\rightarrow$ Substitute $s=j\omega$ $\rightarrow$ Equate phase angle to $-180^\circ$ to find $\omega_{pc}$ $\rightarrow$ Compute magnitude inverse for GM $\rightarrow$ Find magnitude unity point $\omega_{gc}$ $\rightarrow$ Compute PM $\rightarrow$ State stability conclusion with units ($\text{dB}, ^\circ$).
+3. **5-Min Drill:** Practice finding GM and PM for $G(s) = \frac{K}{s(s+a)(s+b)}$ without calculator arithmetic errors.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.00
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (readable text)
+2. **Question Available:** Yes (Candidate answer provided)
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`)
+4. **Topic Match:** Yes (Addresses CGMS vs TGMS hybrid rice seed production, despite heavy scientific fabrications/inversions). Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Agriculture Paper II, Section A (Genetics & Plant Breeding)
+- **Topic:** Cytoplasmic-Genetic Male Sterility (CGMS) vs Thermosensitive Genetic Male Sterility (TGMS) in Hybrid Rice
+- **Marks/Word Limit:** 15 Marks | 250 Words
+- **Directive:** Compare (`Differentiate` + structural comparison across genetic control, crossing lines, environmental sensitivity, stability, and hybrid examples)
+- **Sub-Parts:** Explicitly compare CGMS and TGMS in hybrid rice seed production.
+- **Schematic & Cultivar Audit:** Complete absence of correct crossing blocks; catastrophic scientific inversions regarding `A/B/R` lines and temperature thresholds; fabricated cultivar/pathogen linkages (*HD 2967* as a TGMS rice hybrid resistant to *Puccinia graminis*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 15` (Low / Capped Tier)
+- **Breakdown:** Demand: `0.5/3.0` | Accuracy: `0.0/4.0` | Analysis: `0.5/3.0` | Evidence: `0.5/2.0` | Clarity: `0.5/2.0` | Synthesis: `0.5/1.0`
+- **Tags:** 
+  - `[Scientific / Cultivar Fabrication]` — Inverted CGMS (called it 2-line without R-line, assigned `N(RfRf)` to A-line and `S(rr)` to B-line); inverted TGMS (called it 3-line governed by mitochondrial plasmids sterile below 15°C); attributed wheat/rust varieties (*HD 2967*, *Puccinia graminis*) to rice hybrids.
+  - `[Sub-Part Ignored / Imbalanced]` — Failed to correctly detail the operational crossing mechanics of either system.
+  - `[No Cultivar / Pathogen / Agent Anchor]` — Used completely false and fabricated cultivar associations.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts to define CGMS and TGMS but immediately flounders by stating CGMS is a two-line system, completely inverting fundamental hybrid breeding genetics.
+- **Body:** The candidate asserts that CGMS requires only an A-line and B-line and eliminates the R-line because "WA cytoplasm carries dominant nuclear fertility alleles." This is scientifically inverted: WA (Wild Abortive) cytoplasm is male-sterile (`S`), requiring an `R` restorer line (`RfRf`) to restore fertility in F1 progeny, while the `B` line is the maintainer (`N(rr)`). Furthermore, TGMS is misidentified as a "three-line cytoplasmic system governed by mitochondrial plasmids" that is sterile below 15°C (TGMS is a *two-line* nuclear-gene system—e.g., *tms* genes—where plants are sterile *above* a critical sterility temperature, typically $>30^\circ\text{C}$, and fertile below $<24^\circ\text{C}$). The concluding application of *HD 2967* (a bread wheat variety bred for terminal heat tolerance) as a TGMS rice hybrid resistant to stem rust (*Puccinia graminis*, a wheat pathogen) is a catastrophic fabrication.
+- **Conclusion:** Fails to provide an accurate summary due to foundational errors throughout the text.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **CGMS (3-Line System):** `A` line [Male sterile, `S(rr)`] $\times$ `B` line [Maintainer, `N(rr)`] $\to$ `A` line seed; `A` line $\times$ `R` line [Restorer, `N(RfRf)`] $\to$ Fertile commercial F1 Hybrid seed (*PRH 10*, *DRRH 3*).
+2. **TGMS (2-Line System):** Environment-sensitive genetic male sterility where sterility is expressed under high temperatures ($>30^\circ\text{C}$) and fertility returns under low temperatures ($<24^\circ\text{C}$); eliminates the need for a separate maintainer `B` line and `R` restorer line.
+3. **Cytoplasmic Vulnerability Critique:** Wild Abortive (WA) cytoplasm uniformity historically linked to disease susceptibility (analogous to T-cytoplasm corn leaf blight).
+4. **P1↔P2 Agro-Climatic Bridge:** Matching TGMS seed multiplication multiplication plots to thermal-belt agro-climatic zones to prevent temperature fluctuations from causing unwanted selfed seed contamination.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize exact genotypes and line roles: CGMS is strictly 3-line (`A, B, R`), whereas TGMS is 2-line (no `B` or `R` lines needed during multiplication).
+  2. Learn temperature thresholds for TGMS: Sterile at high temperatures ($>30^\circ\text{C}$), fertile at lower temperatures ($<24^\circ\text{C}$). Never invert temperature bounds.
+  3. Never cross-contribute crop cultivars across species (e.g., *HD 2967* is wheat, not rice; *Puccinia graminis* is wheat stem rust, not a rice pathogen).
+- **Topper Skeleton (Comparison Structure):**
+  - *Parameter Table:* Feature | CGMS (3-Line) | TGMS (2-Line)
+  - *Genetic Basis:* Cytoplasmic-nuclear interaction (`S` cytoplasm + recessive `rr`) vs Temperature-sensitive recessive nuclear genes (*tms*).
+  - *Lines Involved:* `A`, `B`, `R` vs Sterile line (`stst` under high temp) & Fertile line (selfed).
+  - *Stability Risks:* Cytoplasmic uniformity vulnerability vs Temperature fluctuation risk during sensitive stage.
+  - *Indian Examples:* *PRH 10*, *Pusa RH 10* vs *CORTS series*, *IDV series*.
+- **5-Min Drill:** Draw the 3-line CGMS crossing block (`A × B` and `A × R`) and write out the exact nuclear-cytoplasmic genotypes (`S(rr)`, `N(rr)`, `RfRf`) from memory.
+
+---
+
+JSON Math Check: Final_Score=2.5, Max=15 -> target_r=(2.5/15)*4 = 0.67
+
+```json
+{"status":"rated","paper":"AGRI-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.67},{"criterion":"accuracy","weight":20,"rating":0.67},{"criterion":"analysis","weight":25,"rating":0.67},{"criterion":"evidence","weight":15,"rating":0.67},{"criterion":"clarity","weight":10,"rating":0.67},{"criterion":"synthesis","weight":5,"rating":0.67}]}
+```

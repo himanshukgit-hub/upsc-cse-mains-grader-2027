@@ -1,0 +1,52 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`Yes`). All mathematical steps, formulas, and numeric calculations are fully legible.
+- **Gate 2 (Question Available):** Pass (`Yes`). Question text and candidate parameters are fully specified.
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes`, `3b: Yes`). The prompt explicitly states `"This is the complete submission."` and provides the complete derivation and numerical solution.
+- **Gate 4 (Topic Match & Fabrication):** Pass (`Match = Yes`). The candidate addresses the exact asked topic (Clausius-Clapeyron derivation and vapor pressure numerical). No fabrication or garbled chemistry.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Section:** Chemistry Paper I, Section A (Thermodynamics & Phase Equilibria).
+- **Question Number:** Q2b (`10 Marks`).
+- **Directive:** Derive & Calculate.
+- **Sub-Parts:** (1) Thermodynamic Derivation; (2) Explicit Assumptions & Integration; (3) Numerical Calculation with unit conversion.
+- **Visual & Formatting Audit:** Clean mathematical notation, explicit state-function justification, clear unit conversions ($\text{kJ}\to\text{J}$), and a boxed final numerical answer with SI units.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`10.0 / 10`** (Tier 5: Topper Complete Rigor)
+- **Breakdown:** 
+  - Thermodynamic Clapeyron Setup & $\Delta S_{\text{vap}}$ relation: `3.0 / 3.0`
+  - Explicit Assumptions & Clausius-Clapeyron Integration: `3.0 / 3.0`
+  - Numerical Setup, Unit Conversion & Final Boxed Result: `4.0 / 4.0`
+- **Pitfall Tags:** None. (Exemplary Topper Script).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Derivation Setup:** The candidate correctly sets up the condition for liquid-vapor phase equilibrium ($\mu_l = \mu_g$), applies the total differential $d\mu = -S_m dT + V_m dP$, and obtains Clapeyron's exact equation $\frac{dP}{dT} = \frac{\Delta H_{\text{vap}}}{T\Delta V_{\text{vap}}}$.
+2. **Assumptions & Integration:** Explicitly lists the three standard thermodynamic assumptions ($V_g \gg V_l$, ideal gas law $V_m = RT/P$, and constant $\Delta H_{\text{vap}}$ over the small temperature interval $363\text{--}373\text{ K}$) and integrates correctly to yield $\ln\left(\frac{P_2}{P_1}\right) = -\frac{\Delta H_{\text{vap}}}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right)$.
+3. **Numerical Computation & Units:** Converts $\Delta H_{\text{vap}} = 40660\text{ J mol}^{-1}$, uses $R = 8.314\text{ J K}^{-1}\text{mol}^{-1}$, computes the temperature reciprocal difference accurately, and arrives at $P_2 = 70.62\text{ kPa}$ (or $70.63\text{ kPa}$ with $8.314$). Units are consistent and explicitly verified.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*None missing.* This script demonstrates complete Topper-level rigor, matching the Graded Anchor Exemplar `06` (Anchor 5).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Maintain this exact standard of explicitly listing all boundary assumptions (crucial for full marks in Physical Chemistry).
+  2. Continue boxing final numerical values with explicit units ($\text{kPa}$).
+  3. Keep unit conversion factors ($10^3\text{ J kJ}^{-1}$) explicitly highlighted.
+- **Full-Marks Blueprint:** $\mu_1 = \mu_2 \to \text{Clapeyron} \to \text{Clausius-Clapeyron assumptions} \to \text{Integration} \to \text{Unit check} \to \text{Boxed Answer}$.
+- **5-Min Drill:** Practice the 2-component liquid-vapor azeotropic phase diagram and the exact derivation of the partial molar Gibbs-Duhem equation $\sum n_i d\mu_i = 0$ to maintain Paper I Section A speed.
+
+---
+
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

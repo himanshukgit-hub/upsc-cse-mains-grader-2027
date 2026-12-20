@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`candidate answer provided as text`).
+2. **Question Available (`unresolved - missing question`):** No (`Q7a prompt fully available`).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`"This is the complete submission."` is explicitly stated, and candidate answer includes an introduction, differentiation, and management discussion).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked = `Placenta Previa vs Abruptio Placentae differentiation and clinical management (APH)` | Answer = `Antepartum Hemorrhage, Placenta Previa definition, clinical presentation, and conservative/operative management` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Paper II — Section B (`Obstetrics & Gynaecology`)
+- **Topic:** Antepartum Hemorrhage (APH): Placenta Previa vs. Abruptio Placentae & Clinical Management
+- **Marks/Word Limit:** 15 Marks / 250 Words
+- **Directive:** Differentiate (Placenta Previa from Abruptio Placentae) and Outline Clinical Management
+- **Sub-Parts Audited:** 
+  1. *Definition & Etiopathogenesis:* Addressed partially for Previa; missing for Abruption.
+  2. *Differential Diagnosis (Placenta Previa vs. Abruptio Placentae):* Unilateral coverage (Previa discussed; Abruptio Placentae completely omitted).
+  3. *Diagnostic Workup:* Omitted (no mention of TVS, avoiding PV exam).
+  4. *Stepwise Clinical Management:* Basic Previa management mentioned (admission, IVs, cross-match, conservative care, LSCS), but lacks comprehensive APH resuscitation protocol, expectant vs. active management criteria, and abruption protocols (DIC screening).
+- **Audit Findings:** Major sub-part omission (`[Sub-Part Ignored / Imbalanced]` — total omission of Abruptio Placentae differentiation and workup).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 15` *(Average / Capped Good)*
+- **Breakdown:** 
+  - Demand & Structure: `1.5 / 4.0`
+  - Clinical Pathophysiology & D/D: `1.0 / 4.0`
+  - Diagnostic & Management Protocol: `2.5 / 4.0`
+  - Synthesis & P1 Link: `1.0 / 3.0`
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` (Completely omitted Abruptio Placentae differentiation, workup, and DIC complications)
+  - `[Missing Diagram / Flowchart]` (No APH triage or double set-up clinical algorithm)
+  - `[Monolithic / Superficial]` (Superficial bullet-point description of Previa without quantitative gestational thresholds or FIGO/WHO management nuance)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines Antepartum Hemorrhage (APH) as bleeding after 28 weeks of gestation (noting modern obstetric definitions often use 20–24 weeks, but 28 weeks is acceptable in classical Indian textbooks) and establishes it as an obstetric emergency.
+- **Body & Differential Diagnosis (Major Deficit):** The candidate accurately describes Placenta Previa (painless, bright red, recurrent bleeding, soft uterus), but **fails entirely to discuss Abruptio Placentae** (painful, dark bleeding, woody hard uterus, fetal distress, risk of couvelaire uterus and DIC). Omitting the requested comparative differential diagnosis limits the score severely.
+- **Management:** Correctly identifies hospital admission, large-bore IV access, cross-matching, and expectant management (Macafee and Johnson protocol with antenatal corticosteroids for fetal lung maturity), culminating in elective LSCS at 37 weeks. However, it misses critical safety warnings (e.g., **never perform a digital per-vaginal examination** in unverified APH due to catastrophic hemorrhage) and active management protocols for unstable patients or abruption (fluid resuscitation, blood component therapy for DIC, and emergency delivery).
+- **Conclusion:** Implicitly concluded with delivery timing, but lacked a summary of maternal-fetal salvage goals.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **The Golden Rule of APH:** Strict prohibition of digital per-vaginal (PV) examination; speculum examination or transvaginal ultrasound (TVS) must be performed under "double set-up" conditions in the operation theater.
+2. **Abruptio Placentae Clinical Features:** Painful dark bleeding out of proportion to external loss, hypertonic tender ("woody hard") uterus, fetal distress/demise, and maternal shock out of revealed blood loss.
+3. **Diagnostic Workup:** Transabdominal and Transvaginal Ultrasound (TVS is the gold standard for placental localization, ruling out low-lying placenta / placenta previa).
+4. **Complications & DIC Screening:** Disseminated Intravascular Coagulation (DIC) in abruption due to tissue factor release into maternal circulation; serial PT/INR, aPTT, fibrinogen, and platelet counts.
+5. **P1 ↔ P2 Bridge:** Spiral artery trophoblastic invasion failure (Abruption/Previa) and uterine myometrial perfusion mechanics.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Always answer both halves of a comparative prompt:* If asked to differentiate A from B, provide a dedicated 4-column comparison table (Onset, Bleeding character, Uterine tone, Fetal state).
+  2. *Include Diagnostic Modalities:* Explicitly state TVS and the "Double Set-up" rule.
+  3. *Inure Clinical Protocols:* Structure management into Immediate Resuscitation -> Expectant vs. Active -> Definitive Delivery.
+- **Topper Skeleton (Placenta Previa vs. Abruptio Placentae):**
+  - *Definition & Classification:* Previa (Type I–IV or Low-lying vs. Major) vs. Abruptio (Premature separation of normally implanted placenta).
+  - *Comparative Table:* (1) Onset: Insidious vs. Sudden; (2) Pain: Painless vs. Painful; (3) Blood: Bright red vs. Dark; (4) Uterus: Relaxed vs. Woody hard; (5) Fetal Heart: Usually normal vs. Distressed/Absent.
+  - *Management Algorithm:* Resuscitation (ABCDE, 2 large-bore IVs, Type & Crossmatch `2–4 units`) -> Expectant (steroids before `34 wks`, expectant until `37 wks` if stable) -> Termination (LSCS for major previa or fetal distress in abruption).
+- **Next-Attempt Drill (5 Min):** Draft a comparative matrix for Previa and Abruption on paper within 90 seconds, followed by a 3-step emergency management flowchart (Resuscitation -> Evaluation -> Delivery) to eliminate sub-part omissions.
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

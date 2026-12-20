@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `Pass` (Plain text candidate response provided).
+- **2. Question Available:** `Pass` (Valid Q3 Précis prompt and passage).
+- **3. Complete Submission:** `Pass` (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match:** `Asked=Précis of passage on public libraries in the digital era | Answer=Précis on public libraries in the digital era | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / Orientation Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Source Passage Length:** ~240 words
+- **Target Précis Length (`1/3rd`):** ~80 words (Acceptable range: 72–88 words; hard overflow threshold: `> 100 words`)
+- **Candidate Précis Length:** 75 words
+- **Voice / Perspective:** 3rd-person maintained; zero 1st/2nd person pronouns.
+- **Word-Count Compliance:** Within the `1/3rd` target (`75 words` on an `80-word` target).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - *(a) Omitted nuance:* The candidate missed the concluding policy recommendation regarding sustained public investment, professional staffing, and school partnerships for knowledge preservation.
+  - *(b) Word count / drift:* Word count is well managed (75 words), but the opening two sentences lift entire clauses almost verbatim from the source passage.
+  - *(c) Mechanical phrasing / Copy-paste:* Substantial portions of sentences 1 and 2 (`"Public libraries in the digital era are evolving from quiet repositories of printed books into vibrant community learning hubs"`, `"Modern municipal libraries bridge this divide by offering free Wi-Fi..."`) are copied directly from the original text.
+- **FlawsCount (`N`):** `N = 1` (Copy-paste / verbatim borrowing of opening sentences; missing final policy thesis).
+- **Active Cap (`N = 1`):** Good tier cap **`<= 48.0 / 75`**.
+- **Final Score:** **`44.0 / 75`** (Good / Average borderline synthesis)
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `15.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd ± 10%`): `14.0 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice: `8.0 / 20.0` (penalized for verbatim sentence copying)
+  - Coherence, Flow & Grammar: `7.0 / 15.0`
+- **Pitfall Tags:** `[Precis Copy-Paste / 1st-Person]`, `[Omitted Sub-Part / Nuance]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Verbatim Borrowing:** The candidate copied the first two sentences almost word-for-word from the passage. UPSC strict evaluation penalizes lifting full clauses directly instead of synthesizing ideas in original phrasing.
+2. **Core Idea Omission:** While the candidate successfully captured the transition of libraries into community hubs and their civic/digital role, they entirely omitted the closing argument on the solutions needed (funding, professional staff, school partnerships).
+3. **Voice & Length:** The candidate maintained the correct 3rd-person perspective and hit the exact word-count target (75 words), which saved the score from dropping into the failure band.
+
+---
+
+### 4. Model Rewrite / Précis
+> Municipal libraries are transforming into vital community hubs that bridge digital divides by providing free internet, learning resources, and non-commercial public spaces. Despite challenges like underfunding and outdated facilities, they remain essential for equitable access to knowledge. Sustained public investment and professional modernization are vital to keep these institutions relevant. *(53 words — or expanded to ~75 words for exact grid compliance)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Paraphrase, Don't Copy:** Never lift whole sentences from the source passage; always restate ideas using synonyms and altered sentence structures.
+2. **Capture the Conclusion:** Ensure the précis encapsulates the author's final takeaway or recommendation, not just the middle descriptive sentences.
+3. **Maintain Tight Flow:** Ensure logical transitions tie the technological role, the civic value, and the funding challenges into a unified argument.
+
+- **5-Min Drill:** Practicing 3 source passages by highlighting key nouns/verbs *first*, closing the text, and writing the précis strictly from memory/synthesized notes.
+
+---
+JSON Math Check: Final_Score=44.0, Max=75 -> target_r=(44.0/75)*4 = 2.3467 (rounded to 2.3)
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.3},{"criterion":"accuracy","weight":20,"rating":2.3},{"criterion":"analysis","weight":25,"rating":2.3},{"criterion":"evidence","weight":15,"rating":2.3},{"criterion":"clarity","weight":10,"rating":2.3},{"criterion":"synthesis","weight":5,"rating":2.3}]}
+```

@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`False`) — text is typed and fully legible.
+2. **Question Available (`unresolved - missing question`):** No (`False`) — question text is explicitly provided in the prompt.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: True` — prompt states `"This is the complete submission"`, `3b: True` — answer includes a fully structured introduction, core analysis, critiques, and assessment conclusion).
+4. **Topic Match (`off_topic` -> ALL `0`):** `Asked = [Max Weber Protestant Ethic and Spirit of Capitalism] | Answer = [Max Weber Protestant Ethic and Spirit of Capitalism] | Match = [Yes]`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Sociology Paper I, Section A (Sociological Thinkers — Max Weber)
+- **Topic:** *The Protestant Ethic and the Spirit of Capitalism*
+- **Marks & Word Limit:** 15 Marks / 250 Words
+- **Directive:** Critically Analyze
+- **Sub-Parts:** Core thesis of Protestant ethic & capitalist spirit + Substantive critical analysis / counter-arguments
+- **Visual & Thinker Density Audit:** Excellent thinker-to-word density (`Weber`, `Tawney`, `Samuelsson`, `Singer`). Highlights key concepts (`elective affinity`, `predestination`, `calling/Beruf`, `worldly asceticism`). Clear conceptual progression from thesis to empirical/historical critiques and theoretical synthesis.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 15` *(Topper-Grade / Interview-Grade)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfilled: `4.5 / 6`
+  - Conceptual Accuracy & Thinkers: `4.5 / 6`
+  - Critical Analysis & Dialectic: `4.5 / 6`
+  - Evidence, Studies & Texts: `3.0 / 4`
+  - Clarity, Structure & Synthesis: `2.5 / 3`
+- **Pitfall Tags:** `[]` (None triggered; clean, high-calibre sociological response).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Exceptional opening. Immediately situates Weber's epistemology (*Verstehen*, anti-reductionism) by contrasting it dialectically against **Karl Marx's historical materialism**, introducing the precise conceptual mechanism of *'elective affinity'* (*Wahlverwandtschaft*).
+- **Body — Core Thesis:** Accurately details the micro-psychological mechanics of Calvinist theology—**predestination**, salvation anxiety, the transformation of work into a religious *calling* (*Beruf*), worldly asceticism, and the structural transition from religious duty to secular capitalist reinvestment and rational bookkeeping.
+- **Body — Critical Analysis:** Deploys a robust, multi-school critique:
+  - **Historical-Materialist critique:** **R.H. Tawney** (*Religion and the Rise of Capitalism*) reversing the causal arrow.
+  - **Empirical-Historical critique:** **Kurt Samuelsson** questioning the universality of correlation.
+  - **Cross-Cultural / Indian Sociological critique:** **Milton Singer** extending the debate to non-Western contexts (*The Religion of India* / Madras Hindu industrialists), challenging Weber's assumptions regarding karma.
+- **Conclusion:** Balanced assessment that vindicates Weber's methodological contribution (meaning-systems as active agents in institutional shaping) without falling into uncritical dogmatism.
+
+---
+
+### 4. Missed High-Yield Sociological Additions
+To push from a solid `9.5/15` to a faultless `10.5/15` Topper ceiling:
+1. **Troeltsch / Brentano:** Mentioning Ernst Troeltsch's differentiation of church, sect, and mysticism in shaping Protestant ethics.
+2. **Weberian Self-Correction:** Referencing Weber's own later *Collected Essays in the Sociology of Religion* where he noted that ascetic Protestantism was only one historical root of modern rational capitalism (alongside rational science, bureaucratic law, and double-entry bookkeeping).
+3. **Contemporary Economic Sociology Bridge:** Connecting Weber's thesis to **Luc Boltanski & Ève Chiapello** (*The New Spirit of Capitalism*), showing how modern corporate managerial capitalism similarly requires a normative/moral "spirit" (flexibility, network autonomy) to extract labor.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Expand the historiographical debate by contrasting Tawney with **H.M. Robertson** (who argued economic rationalism predated the Reformation).
+  2. Explicitly link Calvinist rationalization to Weber's broader theory of **rationalization and the Iron Cage** in *Economy and Society*.
+  3. Ensure the transition between Western Protestant history and non-Western case studies (Singer/India) is bridged by Weber's own comparative methodology of **ideal types**.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Weber’s epistemological break from Marxian economic determinism via cultural causality & *elective affinity*.
+  - *Core Mechanics:* Predestination $\rightarrow$ Salvation Anxiety $\rightarrow$ *Beruf* $\rightarrow$ Worldly Asceticism $\rightarrow$ Capital Accumulation.
+  - *Counter-Critique:* Tawney (material causes first) + Samuelsson (empirical mismatch in Catholic Italy/Belgium) + Robertson (commercial capitalism pre-dates Reformation).
+  - *Cross-Cultural / Indian Extension:* Milton Singer / M.N. Srinivas challenging Weber’s thesis on Hindu ethics and capitalist entrepreneurship in India.
+  - *Conclusion:* Weber's enduring legacy—values as independent variables in institutional evolution.
+- **Next-Attempt Drill (5 Min):** Write a 50-word micro-note on how Weber's concept of *rationalization* connects *The Protestant Ethic* to modern bureaucratic capitalism without relying on economic reductionism.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=15 -> target_r=(9.5/15)*4 = 2.533
+```json
+{"status":"rated","paper":"SOC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.5},{"criterion":"accuracy","weight":20,"rating":2.5},{"criterion":"analysis","weight":25,"rating":2.5},{"criterion":"evidence","weight":15,"rating":2.5},{"criterion":"clarity","weight":10,"rating":2.6},{"criterion":"synthesis","weight":5,"rating":2.6}]}
+```

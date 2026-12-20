@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Yes` (Typed candidate text is fully clear and legible).
+- **Gate 2 (Question Available):** `Yes` (Question text provided explicitly).
+- **Gate 3 (Complete Submission):** `Yes` (Marked as complete submission; proof and application both written out).
+- **Gate 4 (Topic Match):** `Yes` (Asked: First Isomorphism Theorem & $\mathbb{R}/\mathbb{Z} \cong S^1$ | Answer: First Isomorphism Theorem proof & $\mathbb{R}/\mathbb{Z} \cong S^1$ application | Match: Yes).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Optional Paper II, Section A (Modern Algebra)
+- **Topic:** Groups, Homomorphisms, Quotient Groups, First Isomorphism Theorem, Circle Group $S^1$
+- **Marks:** 20M
+- **Directive:** State and prove, and apply
+- **Sub-Parts:** Part 1 (Statement & Proof of First Isomorphism Theorem, 12M) + Part 2 (Application showing $\mathbb{R}/\mathbb{Z} \cong S^1$, 8M)
+- **Formatting Audit:** Clear step-by-step algebraic breakdown, well-definedness checked, exact homomorphism property verified, surjectivity and kernel established for the application.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20` *(Topper Tier)*
+- **Step-Marking Breakdown:**
+  - Statement & Normality/Quotient Setup: `3.0 / 3.0`
+  - Induced Map & Well-Definedness: `2.5 / 3.0` (Explicitly proved $g_1 K = g_2 K \implies \psi(g_1 K) = \psi(g_2 K)$)
+  - Homomorphism, Injectivity & Surjectivity: `6.0 / 6.0`
+  - Application $\mathbb{R}/\mathbb{Z} \cong S^1$ (Homomorphism, Kernel $\mathbb{Z}$, Surjectivity, Isomorphism Conclusion): `7.5 / 8.0` (Exceptional clarity and complete coverage)
+- **Tags:** `[]` (Zero diagnostic errors; candidate followed all structural and hypothesis requirements cleanly).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Theorem Statement & Setup:** Candidate correctly states the First Isomorphism Theorem for groups, identifying $K = \ker(\phi)$ as a normal subgroup of $G$ and establishing $G/K \cong \operatorname{Im}(\phi)$.
+- **Proof Rigor:** The candidate includes the critical **well-definedness** check for the induced map $\psi$, which many aspirants omit (costing 1.5–2.5 marks in standard evaluations). Homomorphism preservation, injectivity (via trivial kernel of $\psi$), and surjectivity onto $\operatorname{Im}(\phi)$ are proven with clean algebraic steps.
+- **Application Verification:** 
+  - Homomorphism property of $\phi(x) = e^{2\pi i x}$ from $(\mathbb{R}, +)$ to $(S^1, \cdot)$ is checked using exponential laws.
+  - Surjectivity is correctly established by showing every complex number on the unit circle can be represented in polar form with argument $\theta$, mapping back to $\theta/(2\pi) \in \mathbb{R}$.
+  - Kernel calculation is rigorous: $e^{2\pi i x} = 1 \iff x \in \mathbb{Z}$.
+  - Invoking the First Isomorphism Theorem cleanly concludes $\mathbb{R}/\mathbb{Z} \cong S^1$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*The candidate's submission is exemplary and requires no substantive corrections.* For absolute perfection in an examination hall, one could explicitly mention that $\psi$ is a bijection onto $\operatorname{Im}(\phi)$, but the current write-up covers this implicitly and adequately through separate injectivity and surjectivity proofs.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes (Minor Polish):**
+  1. *Notation:* Ensure multiplicative/additive notations match the respective groups ($\cdot$ in $S^1$, $+$ in $\mathbb{R}$). The candidate handles this correctly.
+  2. *Closure:* Explicitly state that $S^1$ is a subgroup of $(\mathbb{C}^\times, \cdot)$ before defining the codomain.
+  3. *Structuring:* Box the final isomorphism conclusion clearly.
+- **Full-Marks Blueprint:** Statement $\to$ Normality of $K$ $\to$ Induced Map $\to$ Well-definedness $\to$ Group Homomorphism $\to$ Injectivity ($\ker\psi = \{K\}$) $\to$ Surjectivity $\to$ Define $\phi: \mathbb{R} \to S^1$ $\to$ Verify properties $\to$ Apply Isomorphism Theorem.
+- **Next-Attempt Drill (5 Min):** Re-verify the kernel computation for $\phi(x) = e^{2\pi i x}$ and ensure the distinction between the additive identity in $\mathbb{R}$ ($0$) and the multiplicative identity in $S^1$ ($1$) is kept crystal clear in similar quotient mapping problems (e.g., $\mathbb{R}/n\mathbb{Z} \cong \mathbb{T}$).
+
+---
+JSON Math Check: Final_Score=19.0, Max=20 -> target_r=(19.0/20)*4 = 3.80
+```json
+{"status":"rated","paper":"MATH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

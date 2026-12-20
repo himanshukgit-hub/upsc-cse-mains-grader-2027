@@ -1,0 +1,13 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness:** **No** (The handwritten body lines visible—e.g., *"The fisheries sector is the key..."*—are sharp, clean, and fully legible).
+2. **Question Available:** **Yes** (Question 14 is fully provided in prompt text and image).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? **Yes**
+   - `3b.` Final handwritten line of last image (verbatim): *"Potential impact of fisheries and seaweed aquaculture:"* (Mid-sentence cutoff / incomplete submission before major body content). **No**
+   - `3c.` `3a=Yes` AND `3b=No` -> **STOP IMMEDIATELY**, skip Headings 1–5 & marks, ask for remaining pages, emit JSON with `"status":"pending - incomplete submission"`.
+
+---
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-III","max_margins":15,"criteria":[]}
+```

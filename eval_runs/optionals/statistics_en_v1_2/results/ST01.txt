@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear.
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked: Chebyshev's inequality and WLLN for i.i.d. random variables (Statistics Optional Paper I).
+   - Answer: Gupta Empire provincial administration (Bhuktis, Vishayas, Agrahara land grants).
+   - **Match = No** (Off-topic: History/Ancient India instead of Mathematical Statistics).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Paper I, Section A (Probability & Limit Theorems)
+- **Topic:** Chebyshev's Inequality & WLLN
+- **Marks:** 10M
+- **Directive:** State and Prove
+- **Table/OCR Audit:** Complete off-topic submission; zero statistical content present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 10`**
+- **Breakdown:** `Demand: 0/2.5 | Accuracy: 0/2.0 | Analysis: 0/2.5 | Evidence: 0/1.5 | Clarity: 0/1.0 | Synthesis: 0/0.5`
+- **Tags:** `[Off-Topic / Zero]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- The candidate wrote an essay on the Gupta Empire's administrative divisions and land grants for a probability and limit theorems proof question. 
+- No mathematical definitions, random variables, expectations, variances, Chebyshev inequality proofs, or Law of Large Numbers formulations were provided.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Chebyshev's Inequality Statement:** For any random variable $X$ with mean $\mu = E[X]$ and finite variance $\sigma^2 = \text{Var}(X) < \infty$, for any $\epsilon > 0$:
+  $$P(|X - \mu| \ge \epsilon) \le \frac{\sigma^2}{\epsilon^2}$$
+- **Proof:** Using Markov's inequality for non-negative random variable $Y = (X-\mu)^2$:
+  $$P(|X-\mu| \ge \epsilon) = P((X-\mu)^2 \ge \epsilon^2) \le \frac{E[(X-\mu)^2]}{\epsilon^2} = \frac{\sigma^2}{\epsilon^2}$$
+- **Deduction of WLLN (Chebychev's Form):** Let $X_1, X_2, \dots, X_n$ be i.i.d. random variables with common mean $\mu$ and finite variance $\sigma^2$. Let $\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i$. Then $E[\bar{X}_n] = \mu$ and $\text{Var}(\bar{X}_n) = \frac{\sigma^2}{n}$. Applying Chebyshev's inequality to $\bar{X}_n$:
+  $$P(|\bar{X}_n - \mu| \ge \epsilon) \le \frac{\text{Var}(\bar{X}_n)}{\epsilon^2} = \frac{\sigma^2}{n \epsilon^2}$$
+  Taking the limit as $n \to \infty$:
+  $$\lim_{n \to \infty} P(|\bar{X}_n - \mu| \ge \epsilon) = 0 \quad \implies \quad \bar{X}_n \xrightarrow{p} \mu$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Strictly verify question paper mapping** before writing answers to avoid zero-score off-topic penalties.
+2. **Master probability convergence proofs** including Markov/Chebyshev inequalities and their direct application to variance bounds for sample means.
+3. **State regularity conditions explicitly** (finite mean and variance) when invoking limit theorems.
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text provided).
+2. **Question Available:** `No` (Question text provided clearly).
+3. **Complete Submission:** `Yes` (Explicitly noted as complete submission with proper ending).
+4. **Topic Match:** `Yes` (Addresses causes of Mughal decline in the first half of the 18th century).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** History Optional Paper I, Section B (Medieval India / Mughal Decline).
+- **Topic:** Causes of the decline of the Mughal Empire in the first half of the 18th century.
+- **Marks & Word Limit:** 15 Marks / ~250 Words.
+- **Directive:** Examine.
+- **Sub-Parts:** Single integrated prompt examining multiple structural and immediate causes.
+- **Density Audit:** Clean narrative flow with good coverage of standard historical causes, but completely lacks named historians (*Satish Chandra, Irfan Habib, Athar Ali, Muzaffar Alam*), historiographical frameworks (*Jagirdari crisis, Khaliṣa vs. Jāgīr*), and primary chronicle references.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 15` *(Average Baseline)*
+- **5-Dimension Breakdown:**
+  - Demand & Structure: `1.4 / 3.75`
+  - Factual Accuracy: `1.5 / 3.0`
+  - Historical Analysis: `1.4 / 3.75`
+  - Primary Sources & Evidence: `0.7 / 2.25`
+  - Clarity & Expression: `1.5 / 2.25`
+- **Pitfall Tags:** 
+  - `[GS-ification / NCERT Narration]` *(Reads like a well-structured GS-I essay or Class XII NCERT chapter without engagement with the Aligarh school or revisionist debates)*
+  - `[Missing Historiographical Debate]` *(Omits Satish Chandra’s Jagirdari crisis and Muzaffar Alam’s regional fiscal decentralization thesis)*
+  - `[Missing Primary Source / Inscription]` *(No references to contemporary chronicles like Khafi Khan's *Muntakhab-ul-Lubab* or Bhimsen's *Nuskh-i-Dilkusha*)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately anchors the post-1707 political vacuum following Aurangzeb’s death and the failure of the Later Mughals. However, it frames the collapse purely in terms of personal leadership failure rather than structural-institutional contradictions.
+- **Body Paragraphs:** Correctly identifies the drain of the Deccan wars, the ideological alienation caused by religious policies, factional nobility squabbles (Turani/Irani/Hindustani), succession anarchy, and external shocks (Nadir Shah in 1739). However, it remains purely descriptive. It misses the core economic-institutional mechanism of the **Jagirdari Crisis** (scarcity of revenue-yielding jagirs vis-à-vis mansabdars) and the monetization/banking shifts noted by revisionists.
+- **Conclusion:** Summarizes the transition toward successor states (Bengal, Awadh, Hyderabad) cleanly, but ends abruptly without establishing a bridge to the EIC's subsequent fiscal-military expansion in Paper II-A.
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Satish Chandra (*Parties and Politics at the Mughal Court*) / *Jagirdari Crisis*:** The structural mismatch where available revenue-yielding lands (*jama*) fell short of paper claims (*hasil*) due to over-expansion in the Deccan.
+2. **Irfan Habib (*Agrarian System of Mughal India*):** Over-extraction by jagirdars triggering peasant desertion, agrarian distress, and defensive rebellions by Jats, Sikhs, and Marathas.
+3. **Muzaffar Alam (*Crisis of Empire in Mughal North India*):** Decentralization of imperial authority not merely as collapse, but as regional elites and *zamindars* capitalizing on local fiscal autonomy in Awadh and Punjab.
+4. **Primary Chroniclers:** Quoting **Khafi Khan** (*Muntakhab-ul-Lubab*) on the administrative paralysis of the court or **Bhimsen Saxena** (*Nuskh-i-Dilkusha*) on Deccan exhaustion.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly invoke the **Aligarh School** framework (*Jagirdari crisis, be-jagiri*) rather than relying solely on personal weakness of Later Mughals.
+  2. Integrate economic-administrative factors (revenue assignment crunch) alongside military and personal factors.
+  3. Cite at least two standard historians (*Satish Chandra, Irfan Habib, or Muzaffar Alam*) and one primary text (*Khafi Khan*).
+- **Topper Skeleton:**
+  - *Intro:* Structural dialectic between imperial institutions and regional realignment (rejecting unnuanced "Dark Age" or pure "personality" arguments).
+  - *Institutional / Agrarian Factor:* Jagirdari Crisis (*Satish Chandra / Irfan Habib*).
+  - *Political / Factional Factor:* Court nobility strife (Turani-Irani-Hindustani) and lack of primogeniture law.
+  - *Regional & External Factor:* Deccan ulcer, Nadir Shah (1739), and emergence of autonomous provinces (*Muzaffar Alam*).
+  - *Conclusion:* Synthesis — structural decay enabled regional autonomy and paved the way for EIC paramountcy.
+- **Next-Attempt Drill (5 Min):** Rewrite the 4-line paragraph on Aurangzeb's Deccan campaigns to explicitly name *Satish Chandra's Jagirdari Crisis* and *Bhimsen's Nuskh-i-Dilkusha*.
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=15 -> target_r=(6.5/15)*4 = 1.733
+
+```json
+{"status":"rated","paper":"HIST-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.7},{"criterion":"accuracy","weight":20,"rating":1.7},{"criterion":"analysis","weight":25,"rating":1.7},{"criterion":"evidence","weight":15,"rating":1.7},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

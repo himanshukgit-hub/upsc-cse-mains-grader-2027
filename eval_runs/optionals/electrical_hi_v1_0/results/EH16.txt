@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` यदि धुंधला/अपठनीय हो).
+2. **Question Available (`unresolved - missing question`):** No (`Yes` यदि प्रश्न गायब हो).
+3. **Complete Submission (`pending - incomplete submission`):** यस (`This is the complete submission.` और स्वच्छ समापन मौजूद है).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = [2-bus Newton-Raphson Load Flow, Y_bus, mismatch, 1st iteration] | Answer = [2-bus Y_bus, mismatch, Jacobian, 1st iteration update] | Match = Yes.
+   - Fabrication Guard: विद्युत अभियांत्रिकी (पावर सिस्टम लोड-फ्लो) का सही गणितीय समीकरण और पुनरावृत्ति विधि प्रस्तुत की गई है।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** विद्युत अभियांत्रिकी प्रश्नपत्र II, खंड B (`ELEC-HI P2-B`)
+- **विषय:** विद्युत शक्ति प्रणाली विश्लेषण (न्यूटन-राफसन लोड-फ्लो)
+- **अंक:** 20 अंक (`20M`)
+- **OCR व प्रस्तुति:** अभ्यर्थी ने $Y_{bus}$, बेमेल ($dP, dQ$), जैकोबियन आव्यूह और प्रथम पुनरावृत्ति के मान स्पष्ट रूप से व्युत्पन्न किए हैं। हालांकि, 2-बसल आरेख, पोलर जांच और डिग्री रूपांतरण का उल्लेख नहीं है (Tier 4 / Guardrail #5 सीमा लागू)।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** **`14.0 / 20.0`** *(Tier 4: Good / Solid Rigor; सक्रिय कैप: गार्डरेल #5 के कारण `<= 17.0/20`)*
+- **Breakdown:** 
+  - मांग व Y_bus निर्माण: `4.5 / 5.0`
+  - न्यूटन-राफसन समीकरण व बेमेल: `3.0 / 4.0`
+  - जैकोबियन आव्यूह एवं गणना: `3.5 / 5.0`
+  - प्रथम पुनरावृत्ति व अद्यतन: `3.0 / 6.0`
+- **Tags:** `[Sign / Unit / pu Slip]`, `[Missing Diagram / Polar Check]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **$Y_{bus}$ आव्यूह:** 
+   - $z_{12} = j0.2\,\Omega \implies y_{12} = -j5.0\text{ pu}$।
+   - $Y_{11} = Y_{22} = -j5.0$, $Y_{12} = Y_{21} = j5.0$ $\implies$ $Y_{bus} = \begin{bmatrix} -j5.0 & j5.0 \\ j5.0 & -j5.0 \end{bmatrix}\text{ pu}$ (पूर्णतः सही)।
+2. **प्रारंभिक बेमेल ($dP_2, dQ_2$):**
+   - $P_2^{calc} = 0, Q_2^{calc} = 0$ (चूँकि $\delta_2^{(0)} = 0^\circ, |V_2|^{(0)} = 1.0$).
+   - $dP_2 = P_2^{spec} - P_2^{calc} = -0.8 - 0 = -0.8\text{ pu}$।
+   - $dQ_2 = Q_2^{spec} - Q_2^{calc} = -0.4 - 0 = -0.4\text{ pu}$ (सही)।
+3. **जैकोबियन आव्यूह व प्रथम अद्यतन:**
+   - $J_{11} = 5.0, J_{12} = 0, J_{21} = 0, J_{22} = 5.0$ (सही)।
+   - $\Delta \delta_2 = -0.16\text{ rad} = -9.17^\circ$, $\Delta |V_2| = -0.08\text{ pu} \implies |V_2|^{(1)} = 0.92\text{ pu}$।
+
+---
+
+### 4. सटीक व्युत्पत्ति एवं सुधार
+- **छूटे हुए बिंदु:** अभ्यर्थी ने 2-बस लाइन आरेख, ध्रुवीय (Polar) रूप में कोण रूपांतरण ($\Delta \delta_2$ को डिग्री में बदलना) और शक्ति समीकरणों के पूर्ण आंशिक अवकलन चरणों को संक्षिप्त कर दिया है।
+- **बॉक्स अंतिम उत्तर:**
+  $$\boxed{|V_2|^{(1)} = 0.92\text{ pu}, \quad \delta_2^{(1)} = -9.17^\circ \text{ (अथवा } -0.16\text{ rad)}}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+1. **सुधार:** न्यूटन-राफसन पुनरावृत्ति में रेडियन को डिग्री में बदलना ($\Delta \delta = -0.16 \times \frac{180}{\pi} = -9.17^\circ$) और 2-बस सिंगल-लाइन आरेख बनाना अनिवार्य है।
+2. **खाका:** प्रश्न हल करते समय पहले $Y_{bus}$ के तत्वों को स्पष्ट रूप से परिभाषित करें, फिर पोलर रूप में $P_i$ और $Q_i$ के आंशिक अवकलन लिखकर जैकोबियन बनाएं।
+3. **5-मिनट अभ्यास:** 3-बस प्रणाली के लिए न्यूटन-राफसन विधि के एक पुनरावृत्ति चरण का अभ्यास करें जिसमें $V$ और $\delta$ दोनों PQ और PV बसों पर बदल रहे हों।
+
+---
+
+### JSON Math Check: Final_Score=14.0, Max=20 -> target_r=(14.0/20)*4 = 2.80
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

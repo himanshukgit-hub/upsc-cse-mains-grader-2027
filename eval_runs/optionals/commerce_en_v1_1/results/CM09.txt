@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`No`).
+2. **Question Available:** Prompt contains clear question text (`No`).
+3. **Complete Submission:** Marked as complete submission (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = Ind AS 116 lessee accounting treatment | Answer = Ind AS 116 single lessee model, ROU Asset, Lease Liability, measurement, and exemptions. Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Commerce & Accountancy Paper I, Section A (Financial Accounting)
+- **Topic:** Lease Accounting under Ind AS 116
+- **Marks/Limit:** 10 Marks / 150 Words
+- **Directive:** Explain
+- **Sub-Parts:** Single lessee model, initial recognition (ROU asset & lease liability), subsequent measurement (depreciation & interest), and exemptions.
+- **Audit:** Crisp, highly accurate conceptual coverage citing Ind AS 116 principles. It correctly identifies the elimination of the operating vs. finance lease distinction for lessees, initial measurement mechanics, and subsequent treatment.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand & Structure: `2.5 / 3.0`
+  - Statutory/Standard Accuracy: `2.5 / 2.5`
+  - Analytical Rigor & Balance: `1.0 / 2.5`
+  - Presentation & Terminology: `1.0 / 2.0`
+- **Pitfall Tags:** None (Clean conceptual and standard-specific submission).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening hook directly anchoring in Ind AS 116 convergence with IFRS 16 and the core structural shift (abolition of operating lease off-balance-sheet treatment).
+- **Body:** Accurately details initial recognition of the Right-of-Use (ROU) Asset and Lease Liability. Correctly specifies discounting mechanics (rate implicit in the lease / incremental borrowing rate) and subsequent accounting (split between depreciation of ROU asset and finance cost via effective interest method). Explicitly covers short-term and low-value asset exemptions.
+- **Conclusion / Analytical Extension:** Word count constraints limit extensive financial statement impact analysis, but the core technical provisions are comprehensively addressed.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Financial Statement Impact:** Mentioning how EBITDA increases (rent expense replaced by depreciation and interest) and leverage ratios rise due to lease liability recognition.
+2. **Remeasurement Triggers:** Brief note on lease modifications, index-linked payments, or changes in lease terms requiring lease liability remeasurement.
+3. **Lessor Accounting:** A one-line distinction noting that lessor accounting largely retains the operating vs. finance lease classification dual model (under Ind AS 116 / IFRS 16).
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a brief financial ratio impact note (EBITDA, Debt-to-Equity).
+  2. Structure initial measurement using a mini bulleted breakdown for clarity.
+  3. Explicitly reference the effective interest rate method for subsequent lease liability unwinding.
+- **Format / Schematic Upgrade:** Quick equation schematic for initial lease liability: $\sum \frac{Lease Payments}{(1 + r)^t}$ and ROU Asset = Initial Lease Liability + Initial Direct Costs + Lease Payments made at or before commencement + Restoration Costs.
+- **5-Min Drill:** Review Ind AS 116 exemptions and balance sheet presentation rules compared to legacy AS 19.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

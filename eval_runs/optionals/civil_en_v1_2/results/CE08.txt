@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** Clear text submission. (`No`)
+2. **Question Available (`unresolved - missing question`):** Complete problem statement provided. (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** Explicitly stated complete submission, covering both Part (a) and Part (b). (`Yes`)
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = Highway Geometric Design: Stopping Sight Distance (`IRC:73`) & Superelevation Design.
+   - Answer = Computes lag distance, braking distance, single-lane two-way SSD multiplier ($2 \times SSD$), and attempts/structures superelevation.
+   - Match = `Yes`. (No fabrication or off-topic narrative detected).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section B (Transportation Engineering / `IRC:73`).
+- **Topic:** Highway Geometric Design (SSD for single-lane two-way traffic & Superelevation design with lateral friction check).
+- **Marks:** 15 Marks (Split: ~7.5M for Part a, ~7.5M for Part b).
+- **Audit:** Part (a) is fully computed and verified. Part (b) (superelevation design and lateral friction check per `IRC:73`) is missing from the candidate's script (`[Omitted Sub-Part]`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 15` *(Tier 2: Capped due to Omitted Sub-Part)*
+- **Breakdown:** Part (a): `6.5 / 7.5` | Part (b): `0.5 / 7.5` (omitted)
+- **Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a) Computation Check:**
+  - $d_1 = 0.278 \times 65 \times 2.5 = 45.175\text{ m}$. (Correct)
+  - $d_2 = \frac{65^2}{254 \times 0.35} = \frac{4225}{88.9} = 47.525\text{ m}$. (Correct)
+  - One-way $SSD = 45.175 + 47.525 = 92.70\text{ m}$. (Correct)
+  - Two-way traffic on a single-lane road requires vehicles travelling in opposite directions to stop within sight distance of each other $\implies 2 \times SSD = 2 \times 92.70 = 185.40\text{ m}$. (Correct application of `IRC:73` single-lane two-way rule).
+- **Part (b) Omission:**
+  - The candidate completely omitted Part (b) (Superelevation design for $R = 250\text{ m}, V = 80\text{ km/h}$ on plain terrain, $e_{\max} = 0.07$, and the lateral friction check $f \le 0.15$). Per Guardrail #2, omitting a major sub-part strictly caps the score at `<= 50%` (`<= 7.5 / 15`).
+
+---
+
+### 4. Exact Correct Derivation / Code Checks (Part b Reference)
+For complete coverage of Part (b) per `IRC:73`:
+1. **Superelevation Calculation:**
+   $e = \frac{V^2}{225 R} = \frac{80^2}{225 \times 250} = \frac{6400}{56250} = 0.1138$.
+2. **Comparison with Maximum Limit ($e_{\max}$):**
+   For plain and rolling terrain, $e_{\max} = 0.07$ (7%). Since $0.1138 > 0.07$, restrict superelevation to $e = 0.07$.
+3. **Lateral Friction Check:**
+   Check if the restricted superelevation requires excessive side friction:
+   $f = \frac{V^2}{127 R} - e = \frac{80^2}{127 \times 250} - 0.07 = \frac{6400}{31750} - 0.07 = 0.2015 - 0.07 = 0.1315$.
+   Since $f = 0.1315 \le 0.15$ (maximum allowable side friction per `IRC:73`), the design is safe with $e = 0.07$ and $f = 0.1315$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Always solve all sub-parts:* Never leave Part (b) unanswered, as it caps the maximum possible score at `50%`.
+  2. *Include IRC clause references:* Cite `IRC:73:1980` for SSD components and single-lane two-way multiplication.
+  3. *Show intermediate steps for superelevation:* Explicitly calculate $e = V^2 / (225 R)$ and check against $e_{\max} = 0.07$.
+- **Full-Marks Blueprint:** Present clean derivations for both SSD and superelevation with clear step headings, unit consistency, and boxed final answers.
+- **5-Min Drill:** Practice standard `IRC:73` geometric design problems where both SSD/OSD and superelevation/extra-widening are paired in a single 15M question.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.87
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

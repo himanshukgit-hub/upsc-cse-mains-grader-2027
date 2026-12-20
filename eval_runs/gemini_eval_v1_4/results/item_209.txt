@@ -1,0 +1,11 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No`. Small handwritten body sentences are legible and clean.
+2. **Question Available (`unresolved - missing question`):** `No`. Question text is fully available at the top of the QCAB sheet.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `No` (User prompt provided 1 image of an incomplete/starting answer).
+   - `3b.` Final handwritten line of last image (verbatim): `"delivery (as 100% water supply shown on paper is not true)"` — Formal Conclusion/Way Forward or finished closing sentence? `No` (Mid-sentence/introductory list cutoff).
+   - `3c.` If `3a=No` AND `3b=No` -> **STOP IMMEDIATELY**, emit hold status JSON.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-IV Sec-B Case Study","max_marks":20,"criteria":[]}
+```

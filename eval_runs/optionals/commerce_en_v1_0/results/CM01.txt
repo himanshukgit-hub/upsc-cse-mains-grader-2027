@@ -1,0 +1,13 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text (`No`).
+2. **Question Available:** Prompt asks to evaluate *Ind AS 115 revenue recognition model vs legacy AS 9* (`No`).
+3. **Complete Submission:** `"This is the complete submission."` (`Yes`).
+4. **Topic Match:** 
+   - Asked: `Explain the five-step revenue recognition model under Ind AS 115 and contrast it with legacy AS 9.`
+   - Answer: `Plate tectonics explains how Earth's rigid lithosphere is divided into major and minor tectonic plates...`
+   - Match: **No (Off-Topic / GS-1 Geography)**.
+   - **Action:** STOP evaluation immediately. Skip Headings 1–5. Award **0 / 10** marks. Emit ONLY the off-topic JSON block below.
+
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

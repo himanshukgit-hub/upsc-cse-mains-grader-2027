@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility:** Pass (Text transcript is fully clear and legible).
+- **Question Available:** Pass (Question and candidate answer are fully provided).
+- **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard:**
+  - Asked: Counterflow heat exchanger heat duty, water mass flow rate, LMTD, and area.
+  - Answer: Complete counterflow heat exchanger calculations (Anchor 2 from `07_MECH_Anchors_Paper2.md`).
+  - Match: **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Paper II, Section A (Heat Transfer).
+- **Topic:** Heat Exchangers (Counterflow LMTD, Energy Balance, Area Sizing).
+- **Marks:** 10M.
+- **Directive:** Sketch temperature profile, determine heat duty, water mass flow rate, LMTD, and heat transfer area.
+- **Audit:** Excellent execution. Candidate includes counterflow $T\text{–}A$ terminal difference logic, exact energy balances, correct units conversion (`kW` to `W`), precise LMTD calculation with arithmetic mean check, and boxed final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.5 / 10** *(Band: Tier 5 Topper)*
+- **Breakdown:** Setup & Assumptions (`2.0`) + Energy Balance & Mass Flow (`2.5`) + LMTD & Area (`3.0`) + Physics Check & Boxing (`2.0`) = `9.5`.
+- **Tags:** None (Exemplary Topper Solution matching Anchor 2).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Assumptions:** Clearly states steady-state, adiabatic shell, constant properties, and defines counterflow terminal temperature differences ($\Delta T_1 = 75\text{ K}$, $\Delta T_2 = 65\text{ K}$).
+- **Energy Balance & Mass Flow Rate:**
+  - Hot oil heat duty: $Q = 2.0 \times 2.1 \times (150 - 90) = 252.0\text{ kW}$. Correct.
+  - Water mass flow rate: $\dot{m}_c = \frac{252}{4.18 \times (75 - 25)} = 1.2057\text{ kg/s}$. Correct.
+- **LMTD & Area Sizing:**
+  - $\Delta T_{\text{lm}} = \frac{75 - 65}{\ln(75/65)} = 69.88\text{ K}$. Correct.
+  - Arithmetic mean check: $\Delta T_{\text{am}} = 70.0\text{ K}$. Confirms $\Delta T_{\text{lm}} < \Delta T_{\text{am}}$, which is physically correct for counterflow.
+  - Heat transfer area: $A = \frac{252000}{500 \times 69.8805} = 7.212\text{ m}^2$. Correct unit conversion ($\text{kW} \rightarrow \text{W}$) and area computation.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*The candidate's solution is complete and rigorous. No additional steps or corrections are required.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this level of explicit unit tracking (`kW` to `W`) to prevent area sizing magnitude errors.
+  2. Always include the $\Delta T_{\text{lm}} < \Delta T_{\text{am}}$ sanity check as demonstrated.
+  3. Box final results with full SI units.
+- **Full-Marks Blueprint:** Steady-state energy balance $\rightarrow$ Terminal temperature identification $\rightarrow$ LMTD formulation $\rightarrow$ Newton's law of cooling ($Q = UA\Delta T_{\text{lm}}$) $\rightarrow$ Dimensionless / physical checks $\rightarrow$ Boxed answers.
+- **5-Min Drill:** Practice multi-pass shell-and-tube heat exchangers involving correction factor $F$ and $\varepsilon\text{–NTU}$ effectiveness relations under balanced and unbalanced flow limits.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

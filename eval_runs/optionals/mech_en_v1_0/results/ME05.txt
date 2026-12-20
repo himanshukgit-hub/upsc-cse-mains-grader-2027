@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Candidate Answer` is clean text).
+- **2. Question Available (`unresolved - missing question`):** No (Question 1b is fully specified).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (explicitly stated: *"This is the complete submission."*).
+- **4. Topic Match & Gate 4 Fabrication Guard (`off_topic`):** 
+  - Asked = `[1-DOF damped spring-mass-damper system: FBD, equation of motion, natural frequency, damping ratio, damped frequency]` 
+  - Answer = `[1-DOF damped spring-mass-damper system parameters and calculations]` 
+  - Match = `Yes`. (No fabrication guard triggered; formulas used are standard and correct).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper I (Section A: Theory of Machines & Vibrations)
+- **Topic:** 1-DOF Free Damped Vibrations (Spring-Mass-Damper System)
+- **Marks:** 10M
+- **Directive:** Draw FBD, write equation of motion, find $\omega_n$, $\zeta$, and $\omega_d$.
+- **Sub-Parts:** 3 parts (1. FBD & Equation of Motion; 2. $\omega_n$ and $\zeta$; 3. $\omega_d$).
+- **Audit:** The candidate provides the correct numerical values directly but **completely omits** the Free-Body Diagram (FBD), the governing equation of motion derivation ($m\ddot{x} + c\dot{x} + kx = 0$), and the intermediate substitution steps. 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Capped / Major Gap due to Omitted Sub-Part & Magic Jump)*
+- **Breakdown:** 
+  - Setup, FBD & EOM (Demand 1): `1.0 / 2.5`
+  - Calculations for $\omega_n$ and $\zeta$ (Accuracy 2): `2.0 / 3.5`
+  - Calculation for $\omega_d$ (Analysis 3): `2.0 / 4.0`
+- **Tags:** `[Magic Jump]`, `[Omitted Sub-Part]`, `[Missing Diagram / FBD]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram (Guardrail #1 & #5):** The candidate jumps straight to the final values without drawing the Free-Body Diagram of the mass $m$ showing the inertia force ($m\ddot{x}$), damping force ($c\dot{x}$), and spring force ($kx$). Furthermore, the differential equation of motion $m\ddot{x} + c\dot{x} + kx = 0$ is missing.
+- **Governing Equations & Calculations (Accuracy Check):**
+  - Natural frequency: $\omega_n = \sqrt{\frac{k}{m}} = \sqrt{\frac{6250}{10}} = \sqrt{625} = 25\text{ rad/s}$ (Correct).
+  - Critical damping coefficient: $c_c = 2\sqrt{km} = 2\sqrt{6250 \times 10} = 2 \times 250 = 500\text{ N}\cdot\text{s/m}$.
+  - Damping ratio: $\zeta = \frac{c}{c_c} = \frac{100}{500} = 0.20$ (Correct).
+  - Damped natural frequency: $\omega_d = \omega_n\sqrt{1-\zeta^2} = 25\sqrt{1 - (0.2)^2} = 25\sqrt{0.96} = 25 \times 0.9798 = 24.49\text{ rad/s}$ (Correct).
+- **Sub-Part Completion & Rigor (Guardrail #2):** While the numerical answers are mathematically correct, the prompt explicitly demanded two qualitative/analytical components: *"Draw the FBD, write the equation of motion"*. Omitting these structural steps caps the score at Tier 2 (`<= 5.0/10`).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve Topper status (`9.0–10.0 / 10`), the candidate must present the following structure:
+1. **Free-Body Diagram (FBD):** Draw mass $m$ displaced downwards by $x$ from static equilibrium. Show downward inertia force $m\ddot{x}$ (or upward restoring forces), upward spring force $kx$, and upward damping force $c\dot{x}$.
+2. **Equation of Motion (EOM):** 
+   Using D'Alembert's principle or Newton's second law:
+   $$m\ddot{x} + c\dot{x} + kx = 0$$
+3. **Parameter Calculations:**
+   - $\omega_n = \sqrt{\frac{k}{m}} = \sqrt{\frac{6250\text{ N/m}}{10\text{ kg}}} = 25\text{ rad/s}$
+   - $\zeta = \frac{c}{2\sqrt{km}} = \frac{100}{2\sqrt{6250 \times 10}} = \frac{100}{500} = 0.20$ (dimensionless)
+   - $\omega_d = \omega_n\sqrt{1-\zeta^2} = 25\sqrt{1 - 0.2^2} = 24.49\text{ rad/s}$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a clear, labeled FBD for mechanics and vibration questions, even when not explicitly weighted higher.
+  2. Write out the governing differential equation before substituting numerical values.
+  3. Show intermediate formulas ($c_c = 2\sqrt{km}$) rather than jumping directly to final values to avoid the *Magic Jump* penalty.
+- **Full-Marks Blueprint:** FBD sketch $\rightarrow$ EOM derivation ($\sum F = 0$) $\rightarrow$ Formula substitution with SI units ($\text{rad/s}$, dimensionless, $\text{rad/s}$) $\rightarrow$ Boxed final answers.
+- **5-Min Drill:** Practice writing out the 1-DOF damped free vibration derivation (characteristic equation $s^2 + 2\zeta\omega_n s + \omega_n^2 = 0$) in under 60 seconds to build muscle memory for Paper I Section A.
+
+---
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text input (`Yes`).
+2. **Question Available:** Prompt contains full question text (`Yes`).
+3. **Complete Submission:** Candidate answer complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = Landé $g_J$ factor and Zeeman splitting for $^2P_{3/2}$ | Answer = Landé $g_J$ factor and Zeeman splitting for $^2P_{3/2}$ | Match = Yes.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Optional Paper II (Section A)
+- **Topic:** Atomic Physics — Landé $g_J$ Factor & Zeeman Effect
+- **Marks:** 10M
+- **Sub-Parts:** Part 1: Calculate Landé $g_J$ factor for $^2P_{3/2}$. Part 2: Calculate Zeeman energy spacing $\Delta E$ for $B = 2.0\text{ T}$.
+- **Audit:** Clear formula setup, but contains a mid-way arithmetic slip in evaluating $J(J+1) + S(S+1) - L(L+1)$. Final values derived based on the arithmetic slip.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Tier 3: Partial / Avg Step-Credit)*
+- **Step-Marking Breakdown:**
+  - Identification of $L, S, J$ quantum numbers: `2.0 / 2.0`
+  - Landé $g_J$ formula and substitution setup: `2.0 / 2.0`
+  - Arithmetic evaluation & final $g_J$ value (arithmetic slip): `1.0 / 3.0`
+  - Zeeman splitting computation $\Delta E$: `1.0 / 3.0`
+- **Tags:** `[Sign / Dimensional / Arithmetic Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Quantum Numbers:** For $^2P_{3/2}$, multiplicity $2S+1 = 2 \implies S = 1/2$. Spectroscopy letter $P \implies L = 1$. Total angular momentum $J = 3/2$. Correct.
+2. **Formula:** Landé $g_J$ formula is correctly stated:
+   $$g_J = 1 + \frac{J(J+1) + S(S+1) - L(L+1)}{2J(J+1)}$$
+3. **Arithmetic Evaluation:**
+   - $J(J+1) = \frac{3}{2}\left(\frac{5}{2}\right) = \frac{15}{4}$
+   - $S(S+1) = \frac{1}{2}\left(\frac{3}{2}\right) = \frac{3}{4}$
+   - $L(L+1) = 1(2) = 2 = \frac{8}{4}$
+   - Numerator: $\frac{15}{4} + \frac{3}{4} - \frac{8}{4} = \frac{10}{4} = \frac{5}{2} = 2.5$.
+   - *(Candidate error: evaluated numerator as $15/4 + 3/4 - 2 = 5/4$, leading to $g_J = 7/6$ instead of $4/3$).*
+4. **Correct Landé Factor:** 
+   $$g_J = 1 + \frac{5/2}{15/2} = 1 + \frac{1}{3} = \frac{4}{3} \approx 1.333$$
+5. **Zeeman Spacing:** $\Delta E = g_J \mu_B B = \frac{4}{3} \times (5.788 \times 10^{-5}\text{ eV/T}) \times 2.0\text{ T} \approx 1.543 \times 10^{-4}\text{ eV}$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Corrected Calculation:**
+  $$g_J = 1 + \frac{\frac{3}{2}\left(\frac{5}{2}\right) + \frac{1}{2}\left(\frac{3}{2}\right) - 1(2)}{2 \times \frac{3}{2}\left(\frac{5}{2}\right)}$$
+  $$g_J = 1 + \frac{\frac{15}{4} + \frac{3}{4} - \frac{8}{4}}{\frac{15}{2}} = 1 + \frac{\frac{10}{4}}{\frac{15}{2}} = 1 + \frac{\frac{5}{2}}{\frac{15}{2}} = 1 + \frac{1}{3} = \frac{4}{3}$$
+  $$\Delta E = \frac{4}{3} \times 5.788 \times 10^{-5}\text{ eV/T} \times 2.0\text{ T} = 1.543 \times 10^{-4}\text{ eV}$$
+  **Final Answer:** $g_J = \frac{4}{3}$, $\Delta E = 1.543 \times 10^{-4}\text{ eV}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully write out fractions with a common denominator ($4$) to avoid arithmetic slips in the numerator.
+  2. Double-check standard Landé $g_J$ values for common states ($^2P_{3/2} \implies 4/3$; $^2S_{1/2} \implies 2$) as a sanity check.
+  3. Ensure final numerical multiplication uses the correct $g_J$ value.
+- **Full-Marks Blueprint:** State spectroscopic notation $\implies L, S, J$ $\to$ State Landé formula $\to$ Substitute exact fractional values $\to$ Compute $g_J = 4/3$ $\to$ Substitute into $\Delta E = g_J \mu_B B$ with proper units $\to$ Box final results.
+- **Next-Attempt Drill (5 Min):** Re-compute Landé $g_J$ for $^2D_{5/2}$ ($L=2, S=1/2, J=5/2$).
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

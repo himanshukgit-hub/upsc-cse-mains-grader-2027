@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`)
+2. **Question Available (`unresolved - missing question`):** No (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a` (Prompt states "This is the complete submission."): Yes (`Yes`)
+   - `3b` (Complete conclusion): Yes (`Yes`)
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked: "Porter के पाँच बलों (Five Forces) के ढांचे की तुलना Barney के VRIO संसाधन-आधारित दृष्टिकोण से करें।" (Strategic Management / Porter vs. Barney VRIO)
+   - Answer: "CRISPR-Cas9 जीनोम संपादन एक प्रोग्रामेबल सिंगल-गाइड RNA अणु का उपयोग करके Cas9 एंडोन्यूक्लिएज को..." (Biotechnology / Genetic Engineering)
+   - `Match=Yes` (विषय पूर्णतः असंबद्ध है — जैव प्रौद्योगिकी (Biotechnology) का उत्तर प्रबंधन वैकल्पिक रणनीतिक प्रबंधन के प्रश्न में लिखा गया है)।
+   - **Result:** IMMEDIATELY STOP. `Match=No` triggered. `Final Score: 0 / 15`, केवल **ALL-ZERO JSON** प्रदान किया जाएगा।
+
+---
+
+### 1. वर्गीकरण एवं OCR समीक्षा
+- **प्रश्नपत्र/खंड:** प्रबंधन वैकल्पिक प्रश्नपत्र II, खंड B (Strategic Management & International Business)
+- **विषय:** Porter के Five Forces मॉडल बनाम Barney के VRIO (Resource-Based View - RBV) ढांचे की तुलना।
+- **अंक/शब्द सीमा:** 15 अंक / 250 शब्द।
+- **निर्देश:** तुलनात्मक मूल्यांकन (Compare & Contrast)।
+- **OCR एवं विषय मिलान स्थिति:** अभ्यर्थी ने सामरिक प्रबंधन और रणनीतिक लाभ के प्रश्न के स्थान पर **जैव प्रौद्योगिकी (CRISPR-Cas9 जीन संपादन)** का पूर्णतः असंबद्ध उत्तर लिख दिया है (`Match = No`)। प्रबंधन वैकल्पिक पाठ्यक्रम (01) या विचारकों का कोई उल्लेख नहीं है।
+
+---
+
+### 2. अंक-पत्र एवं त्रुटि टैग
+- **Pillar Check:**
+  - `OmittedSubPart = N`
+  - `P1_Frameworks/Theorists(2+) = N` (प्रबंधन का कोई विचारक या मॉडल मौजूद नहीं है)
+  - `P2_Matrix/Quant = N` (कोई मैट्रिक्स या तुलनात्मक सारणी नहीं है)
+  - `P3_P1P2_Corporate = N` (कोई कॉर्पोरेट केस नहीं है)
+  - `P4_2024_27 = N` (कोई समकालीन वर्ष संदर्भ नहीं है)
+  - `MissingCount = 4` (`P1` से `P4` सभी `N` हैं)
+  - `Active Cap = 0.0 / 15` (`off_topic` होने के कारण कठोर शून्य कैप लागू)।
+
+- **अतिम अंक (Final Score):** **`0.0 / 15`** (बैंड: अप्रासंगिक / शून्य — `Match=No`)
+- **आयामवार अंक:** `demand: 0, accuracy: 0, analysis: 0, evidence: 0, clarity: 0, synthesis: 0` (योग = `0.0`)
+- **त्रुटि टैग:** `[GS-ification]`, `[Sub-Part Ignored]`, `[Directive Misread]`, `[Missing Matrix / Quant Table]`, `[Missing P1-P2]`, `[Off-Topic / Complete Mismatch]`
+
+---
+
+### 3. खंडवार समालोचना
+- **भूमिका:** अनुपस्थित। उत्तर में प्रबंधन वैकल्पिक (Management Optional) के स्थान पर जीव विज्ञान / जैव प्रौद्योगिकी (CRISPR-Cas9) की तकनीकी कार्यप्रणाली लिख दी गई है।
+- **मुख्य भाग:** Michael Porter के Five Forces (तर्जनी, आपूर्तिकर्ता, खरीदार, नए प्रवेशक, विकल्प) और Jay Barney के VRIO ढांचे (Valuable, Rare, Inimitable, Organized) पर एक भी शब्द नहीं लिखा गया है।
+- **निष्कर्ष:** पूरी तरह से अनुचित और विषय-बाहर (Off-Topic)।
+
+---
+
+### 4. छूटे संदर्भ (Model Expected Framework)
+- **Porter I/O Model:** उद्योग संरचना फर्म के आचरण और निष्पादन को निर्धारित करती है; बाहरी-से-भीतर (Outside-in) दृष्टिकोण।
+- **Barney VRIO Model:** आंतरिक संसाधन और क्षमताएं प्रतिस्पर्धी लाभ का आधार हैं; भीतर-से-बाहर (Inside-out) दृष्टिकोण।
+- **कॉर्पोरेट अनुप्रयोग:** Tata Steel या Reliance Industries के संदर्भ में उद्योग बलों (Five Forces) का सामना करने के लिए आंतरिक VRIO क्षमताओं का लाभ उठाना।
+
+---
+
+### 5. शीर्ष 3 सुधार, रूपरेखा एवं 5-मिनट अभ्यास
+1. **प्रश्न की मांग समझें:** वैकल्पिक विषय (Management) की परीक्षा में जीएस या अन्य वैकल्पिक विषयों (जैसे बायोटेक/साइंस) की सामग्री लिखने से बचें।
+2. **ढांचागत तुलना करें:** Porter (उद्योग पर्यावरण/बाजार) और Barney (आंतरिक संसाधन) के बीच तुलनात्मक सारणी (Comparative Table) का उपयोग करें।
+3. **विषय-निष्ठ शब्दावली अपनाएं:** VRIO (Valuable, Rare, Inimitable, Organized) और Porter 5 Forces के तकनीकी शब्दों का प्रयोग करें।
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+
+```json
+{"status":"rated","paper":"MGMT-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

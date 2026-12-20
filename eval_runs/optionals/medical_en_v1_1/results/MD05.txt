@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`)
+2. **Question Available (`unresolved - missing question`):** No (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** Yes, user specified `"This is the complete submission."` (`3a: Yes`, `3b: Yes`)
+4. **Topic Match (`off_topic`):** 
+   - Asked = `[Diagnostic algorithm and NTEP management protocol for Multi-Drug Resistant Tuberculosis (MDR-TB)]` 
+   - Answer = `[General public health overview of TB, poverty, cough hygiene, ventilation, nutrition, and ASHA workers without a single diagnostic test or NTEP MDR-TB regimen]` 
+   - Match = `[No]`
+
+**Evaluation Halt:** The candidate's answer is a classic lay public-health essay (*GS-II style awareness overview*) and completely omits the core medical demands of the question: the diagnostic algorithm (CBNAAT/Truenat, LPA) and the NTEP management protocol (`BPaLM` 6-month all-oral regimen, LFT/ECG monitoring). Under the mandatory guardrails, this triggers the **`[Lay-Biology / GS-II-ification]`** hard cap (`<=45%`) combined with the **`[Sub-Part Ignored / Imbalanced]`** penalty.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Paper II, Section B (Community Medicine / General Medicine / National Health Programs)
+- **Topic:** MDR-TB Diagnostics & NTEP Management Protocol (`BPaLM`)
+- **Marks / Target Length:** 10 Marks / 150 Words
+- **Directive:** Discuss (Diagnostic algorithm + NTEP clinical protocol)
+- **Sub-Parts & Clinical Elements Audited:**
+  - Upfront molecular diagnostics (CBNAAT/Truenat, LPA): **Missing**
+  - NTEP MDR-TB Treatment Regimen (`BPaLM` — Bedaquiline, Pretomanid, Linezolid, Moxifloxacin): **Missing**
+  - Safety monitoring (ECG/QTcF, LFT, CBC): **Missing**
+  - Social / Support schemes (Ni-kshay Poshan Yojana): **Vaguely alluded to ("nutritional baskets") without clinical mechanics.**
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.0 / 10` *(Capped — GS-II Lay Essay Trap)*
+- **Breakdown:** 
+  - Demand & Structure: `0.5 / 2.5`
+  - Accuracy & Pathophysiology: `0.5 / 2.0`
+  - Clinical Analysis: `0.5 / 2.5`
+  - Evidence & Protocols: `0.5 / 1.5`
+  - Clarity & Terminology: `0.5 / 1.0`
+  - P1↔P2 / Program Synthesis: `0.5 / 0.5`
+- **Pitfall Tags:** 
+  - `[Lay-Biology / GS-II-ification]` (Triggered: written like a general newspaper awareness essay on hygiene and poverty rather than a clinical medical science optional answer).
+  - `[Sub-Part Ignored / Imbalanced]` (Triggered: complete omission of CBNAAT/LPA diagnostic algorithm and NTEP `BPaLM` regimen).
+  - `[Stale Guidelines / Law]` (Implicitly ignores current NTEP standards by omitting modern molecular and all-oral regimens).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens with a broad GS-II public-health preamble (*poverty, overcrowding, lack of awareness*). In a medical optional exam, an introduction must immediately anchor the clinical entity—defining MDR-TB (*resistance to at least Isoniazid and Rifampicin*) and citing the NTEP mandate.
+- **Body & Core Analysis:** The body paragraphs advise general measures (*cover mouths, well-ventilated rooms, protein-rich food, ASHA workers*). Zero clinical, microbiological, or pharmacological terminology appears. There is no mention of `rpoB` gene mutation detection via CBNAAT/Truenat, no Line Probe Assay (`katG`/`inhA`), and no reference to the India-adopted NTEP `BPaLM` regimen (`26-week` all-oral Bedaquiline, Pretomanid, Linezolid, Moxifloxacin).
+- **Conclusion:** Ends with generic community awareness advice without outlining the Ni-kshay Poshan Yojana financial support (`Rs 1,000/month`) or treatment outcome monitoring.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Diagnostic Algorithm:** Upfront molecular testing via **CBNAAT / Truenat** detecting `rpoB` rifampicin resistance within 2 hours, followed by **Line Probe Assay (LPA)** for first-line (INH `katG`/`inhA`) and second-line (fluoroquinolones, aminoglycosides) resistance.
+2. **NTEP 2024–27 `BPaLM` Regimen:** 6-month (`26 weeks`) all-oral regimen (**Bedaquiline** ATP synthase inhibitor + **Pretomanid** mycolic acid/NO donor + **Linezolid** 50S inhibitor + **Moxifloxacin** gyrase inhibitor), replacing older 18–24 month injectable regimens.
+3. **Safety Monitoring:** Baseline and serial **ECG (QTcF monitoring for Bedaquiline/Moxifloxacin)**, CBC (Linezolid-induced myelosuppression/thrombocytopenia), and LFTs.
+4. **Nutritional & Financial Support:** **Ni-kshay Poshan Yojana** direct benefit transfer (`Rs 1,000/month`) and Ni-kshay Mitra community support.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Eradicate GS-II prose:* Never write generic advice (*"eat protein, cover mouth, stay in ventilated rooms"*); replace with precise diagnostic and pharmacological terminology.
+  2. *Structure with a diagnostic flowchart:* Draw or write out the step-by-step TB screening -> CBNAAT -> LPA cascade.
+  3. *State exact drug protocols:* Memorize and reproduce NTEP's current `BPaLM` regimen and baseline safety checks.
+- **Topper Skeleton (10M / 150w):**
+  - *Heading 1: Diagnostic Algorithm:* Sputum sample -> CBNAAT/Truenat (`rpoB` gene mutation) -> LPA (First/Second-line resistance profiling).
+  - *Heading 2: NTEP MDR-TB Management Protocol (`BPaLM`):* 6-month all-oral regimen components + weight-banded dosing.
+  - *Heading 3: Baseline & Follow-up Investigations:* ECG (QTcF), CBC, LFT, Sputum culture conversion at 2, 4, and 6 months.
+- **Next-Attempt Drill (5 Min):** Without looking at notes, write down the exact 4 drugs in the `BPaLM` regimen, their cellular targets/mechanisms (from Paper I pharmacology), and the mandatory baseline investigations before initiating therapy.
+
+---
+
+JSON Math Check: Final_Score=3.0, Max=10 -> target_r=(3.0/10)*4 = 1.20
+```json
+{"status":"rated","paper":"MED-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.20},{"criterion":"accuracy","weight":20,"rating":1.20},{"criterion":"analysis","weight":25,"rating":1.20},{"criterion":"evidence","weight":15,"rating":1.20},{"criterion":"clarity","weight":10,"rating":1.20},{"criterion":"synthesis","weight":5,"rating":1.20}]}
+```

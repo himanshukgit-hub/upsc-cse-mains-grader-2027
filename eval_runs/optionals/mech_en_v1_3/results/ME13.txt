@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Read and verified.
+- **Question Available:** Yes.
+- **Complete Submission:** Yes (3a: Yes, 3b: Yes).
+- **Topic Match & Fabrication Guard:** Asked: Principal stresses and Mohr's circle (`MECH-P1` SOM) | Answer: Center, radius, principal stresses, max shear, and principal plane orientation (`Match=Yes`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Strength of Materials / Mechanics of Deformable Bodies).
+- **Topic:** Principal Stresses, Maximum Shear Stress, Mohr's Circle, and Principal Planes.
+- **Marks:** 10M.
+- **Directive:** Determine principal stresses, maximum shear stress, and orientation of principal planes.
+- **Sub-Parts:** 3 core sub-parts (Principal stresses $\sigma_1, \sigma_2$, Maximum shear stress $\tau_{\max}$, Principal plane orientations $\theta_{p1}, \theta_{p2}$).
+- **Audit:** Clean algebraic setup, accurate formulas, exact step-by-step arithmetic. Missing explicit graphical sketch of Mohr's circle and stress-invariant verification check ($\sigma_1 + \sigma_2 = \sigma_x + \sigma_y$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.5 / 10` *(Band: Tier 4 Good — Rigorous core calculations with minor omission of the graphical Mohr's circle diagram and invariant check; clamped at `<=8.5/10` per Guardrail #5)*.
+- **Breakdown:** Setup/Formula (2.0) + Calculations & Numericals (4.5) + Units/Boxed Answer (2.0).
+- **Tags:** `[Missing Mohr's Circle Diagram]`, `[Missing Invariant Check]`.
+
+---
+
+### 3. Step-by-Step Verification
+- **Center & Radius Setup:**
+  - $\sigma_{\text{avg}} = \frac{80 + 20}{2} = 50\text{ MPa}$. Correct.
+  - $R = \sqrt{\left(\frac{80 - 20}{2}\right)^2 + 40^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$. Correct.
+- **Principal Stresses & Max Shear:**
+  - $\sigma_1 = 50 + 50 = 100\text{ MPa}$, $\sigma_2 = 50 - 50 = 0\text{ MPa}$. Correct.
+  - $\tau_{\max} = R = 50\text{ MPa}$. Correct (in-plane).
+- **Principal Plane Orientation:**
+  - $\tan 2\theta_p = \frac{2(40)}{80 - 20} = \frac{80}{60} = \frac{4}{3} \implies 2\theta_p = 53.13^\circ$.
+  - $\theta_{p1} = 26.57^\circ$, $\theta_{p2} = 116.57^\circ$. Correct.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To achieve Topper-tier credit (`9.5–10/10`), the candidate should include:
+1. **Mohr's Circle Sketch:** A labeled diagram showing center $C(50,0)$, radius $R=50$, reference points $A(80, 40)$ and $B(20, -40)$, and the angle $2\theta_p$ to the principal plane.
+2. **Stress Invariant Check:**
+   $$\sigma_1 + \sigma_2 = 100 + 0 = 100\text{ MPa} = \sigma_x + \sigma_y = 80 + 20 = 100\text{ MPa}.$$
+   This confirms numerical consistency before boxing the final answer.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch Mohr's circle with pole or reference points when solving 2D stress transformations.
+  2. Perform the quick trace/invariant check ($\sigma_1+\sigma_2 = \sigma_x+\sigma_y$) to catch arithmetic errors.
+  3. Explicitly state the plane orientation sign convention (e.g., CCW from $x$-plane).
+- **Blueprint:** State Mohr's equations $\rightarrow$ Compute center and radius $\rightarrow$ Determine $\sigma_1, \sigma_2$ and $\tau_{\max} \rightarrow$ Compute principal plane angles $\rightarrow$ Box final answers with SI units (`MPa`, `deg`).
+- **5-Min Drill:** Practice a combined loading problem (bending moment $M$ + torque $T$ + axial load $P$) to integrate principal stresses with equivalent bending/torsion moments ($M_e, T_e$).
+
+---
+
+JSON Math Check: Final_Score=8.5, Max=10 -> target_r=(8.5/10)*4 = 3.40
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.40},{"criterion":"accuracy","weight":20,"rating":3.40},{"criterion":"analysis","weight":25,"rating":3.40},{"criterion":"evidence","weight":15,"rating":3.40},{"criterion":"clarity","weight":10,"rating":3.40},{"criterion":"synthesis","weight":5,"rating":3.40}]}
+```

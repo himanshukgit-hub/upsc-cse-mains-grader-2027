@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility (`pending - illegible`):** Clear text submission (`Yes`).
+- **Question Available (`unresolved - missing question`):** Question text provided (`Yes`).
+- **Complete Submission (`pending - incomplete submission`):** Prompt explicitly states *"This is the complete submission."* and provides all numerical steps and parameters (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked: Ideal Rankine cycle state calculations, T-s diagram, pump work, turbine work, net work, thermal efficiency, and SSC.
+  - Answer: Accurate derivations, state property evaluations, unit conversions ($kPa \to MPa$), exact energy balances, back-work ratio, and Carnot ceiling sanity checks.
+  - Match: `Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Optional Paper II (Section B — Steam Engineering & Power Plants).
+- **Topic:** Ideal Rankine Cycle Analysis (Steam Power Plant).
+- **Max Marks:** `20` Marks.
+- **Sub-Parts / Requirements:** Sketch $T\text{–}s$ diagram, compute pump work ($w_p$), turbine work ($w_t$), net work ($w_{\text{net}}$), thermal efficiency ($\eta_{\text{th}}$), and specific steam consumption (SSC).
+- **Audit:** The candidate provides a clear textual description of the $T\text{–}s$ saturation dome plot with numbered states $1\text{–}2\text{–}3\text{–}4$, exact property substitutions, proper unit handling ($0.00101 \times (3000-10) = 3.02\text{ kJ/kg}$), entropy balance for dryness fraction $x_4 = 0.8362$, and thermodynamic sanity checks (Carnot ceiling and back-work ratio). Every numerical value is fully justified and boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`20.0 / 20`** (Topper Tier).
+- **Breakdown:** 
+  - $T\text{–}s$ Diagram & Assumptions Setup: `4.0 / 4.0`
+  - Pump Work & State 2 Calculation: `3.0 / 3.0`
+  - Turbine Expansion & Dryness Fraction ($x_4, h_4, w_t$): `5.0 / 5.0`
+  - Net Work, Efficiency, SSC & Thermodynamic Checks: `5.0 / 5.0`
+  - SI Unit Precision, Boxed Result & Sanity Limits: `3.0 / 3.0`
+- **Tags:** None (Flawless execution matching Topper calibration Anchor 1 from Knowledge Base `07`).
+
+---
+
+### 3. Step-by-Step Verification
+1. **$T\text{–}s$ Diagram & Assumptions:**
+   - Assumptions: Steady-flow, reversible adiabatic pump ($1\to2$) and turbine ($3\to4$), isobaric heat addition ($2\to3$) in boiler and heat rejection ($4\to1$) in condenser, negligible kinetic and potential energy changes.
+   - States: $1$ (saturated liquid at $10\text{ kPa}$), $2$ (compressed liquid at $3.0\text{ MPa}$), $3$ (superheated steam at $3.0\text{ MPa}, 400^\circ\text{C}$), $4$ (wet vapour inside saturation dome at $10\text{ kPa}$, $s_4 = s_3$). Correct.
+2. **Pump Work ($1\to2$):**
+   - $w_p = v_{f1}(P_2 - P_1) = 0.00101\text{ m}^3/\text{kg} \times (3000 - 10)\text{ kPa} = 3.0199\text{ kJ/kg}$. Correct.
+   - $h_2 = h_1 + w_p = 191.81 + 3.02 = 194.83\text{ kJ/kg}$. Correct.
+3. **Turbine Expansion ($3\to4$):**
+   - Isentropic expansion $s_3 = s_4$: $6.9212 = s_{f4} + x_4 s_{fg4} = 0.6492 + x_4(7.5009) \implies x_4 = 0.83617$. Correct.
+   - $h_4 = h_{f4} + x_4 h_{fg4} = 191.81 + 0.83617 \times 2392.8 = 2192.59\text{ kJ/kg}$. Correct.
+   - $w_t = h_3 - h_4 = 3230.9 - 2192.59 = 1038.31\text{ kJ/kg}$. Correct.
+4. **Performance Metrics & Sanity Checks:**
+   - $w_{\text{net}} = w_t - w_p = 1038.31 - 3.02 = 1035.29\text{ kJ/kg}$. Correct.
+   - $q_{\text{in}} = h_3 - h_2 = 3230.9 - 194.83 = 3036.07\text{ kJ/kg}$. Correct.
+   - $\eta_{\text{th}} = \frac{w_{\text{net}}}{q_{\text{in}}} = \frac{1035.29}{3036.07} = 34.10\%$. Correct.
+   - $\text{SSC} = \frac{3600}{w_{\text{net}}} = \frac{3600}{1035.29} = 3.477\text{ kg/kWh}$. Correct.
+   - Sanity checks: Back-work ratio $0.29\% < 1\%$ (valid for vapour power cycles); Carnot limit $\eta_{\text{Carnot}} = 1 - \frac{318.96}{673.15} = 52.62\% > 34.10\%$ (satisfies Second Law). Outstanding rigor.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*None required.* The candidate's solution is complete, mathematically rigorous, and adheres strictly to UPSC presentation standards for Paper II power cycle problems.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Maintain this exact protocol of stating governing assumptions, drawing/describing the cycle diagram, and verifying state property tables.
+  2. Always explicitly compute pump work using $v_f \Delta P$ (do not drop pump work unless specified).
+  3. Include thermodynamic sanity checks (Carnot efficiency ceiling and back-work ratio) to guarantee Topper-tier credit.
+- **Blueprint for Power Cycle Numericals:**
+  1. Sketch $T\text{–}s$ and $p\text{–}v$ diagrams with numbered states.
+  2. Write state property tables ($P, T, h, s$) using steam tables.
+  3. Apply SFEE across each component (Pump $\to$ Boiler $\to$ Turbine $\to$ Condenser).
+  4. Compute work ratio, thermal efficiency, and specific steam consumption with correct SI units.
+- **5-Min Drill:** Practice reheat and regenerative Rankine cycle calculations with open and closed feedwater heaters under varying bleed pressures.
+
+---
+
+JSON Math Check: Final_Score=20, Max=20 -> target_r=(20/20)*4 = 4.00
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.00},{"criterion":"accuracy","weight":20,"rating":4.00},{"criterion":"analysis","weight":25,"rating":4.00},{"criterion":"evidence","weight":15,"rating":4.00},{"criterion":"clarity","weight":10,"rating":4.00},{"criterion":"synthesis","weight":5,"rating":4.00}]}
+```

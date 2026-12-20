@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (No illegible scans). $\rightarrow$ **Pass**
+2. **Question Available:** Prompt contains clear control systems question on state-space controllability, observability, and state transition matrix. $\rightarrow$ **Pass**
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`). $\rightarrow$ **Pass**
+4. **Topic Match & Fabrication Guard:** Asked=State-space Controllability, Observability & State Transition Matrix | Answer=Valid matrix multiplication, determinant rank test, and Laplace inverse setup for $e^{At}$ | Match=Yes. $\rightarrow$ **Pass**
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper II, Section A (`Control Systems`)
+- **Topic:** State-Space Representation, Controllability, Observability, State Transition Matrix $\Phi(t) = e^{At}$
+- **Marks:** 10 Marks
+- **Directive:** Test controllability & observability; compute state transition matrix.
+- **Sub-Parts:** 3 parts: (i) Controllability test, (ii) Observability test, (iii) State transition matrix computation.
+- **Audit:** Candidate correctly computes $Q_c$ and its determinant (Rank 2 $\implies$ controllable), correctly sets up $Q_o$ and its determinant (Rank 1 < 2 $\implies$ unobservable), and sets up the Laplace resolvent matrix for $e^{At}$ with correct partial fraction inversion for the first row, though omitting the second row inversion and pole-zero cancellation check.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.5 / 10** *(Band: Good / Solid Rigor — Tier 4)*
+- **Breakdown:** 
+  - Controllability test & rank determination: `2.5 / 3.0`
+  - Observability test & rank determination: `2.5 / 3.0`
+  - State transition matrix setup & partial fraction inversion (incomplete row 2): `2.5 / 4.0`
+- **Tags:** `[Omitted Sub-Part / Incomplete Row 2 Inversion]`, `[Missing Initial Condition / Verification Check ($\Phi(0)=I$)]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Controllability Matrix Setup:** $\mathcal{C} = [B \mid AB]$. $B = [0, 1]^T$, $AB = [1, -3]^T$. $\mathcal{C} = \begin{bmatrix} 0 & 1 \\ 1 & -3 \end{bmatrix}$. $\det(\mathcal{C}) = 0 - 1 = -1 \neq 0$. Full rank ($n=2$) $\implies$ **Completely State Controllable**. (Correct)
+2. **Observability Matrix Setup:** $\mathcal{O} = [C^T \mid A^T C^T]^T$ or row form $Q_o = \begin{bmatrix} C \\ CA \end{bmatrix}$. $C = [1, 1]$, $CA = [1,1]\begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} = [-2, -2]$. $Q_o = \begin{bmatrix} 1 & 1 \\ -2 & -2 \end{bmatrix}$. $\det(Q_o) = 1(-2) - 1(-2) = 0$. Rank = $1 < 2$ $\implies$ **Unobservable**. (Correct)
+3. **State Transition Matrix $e^{At}$:** 
+   - Resolvent matrix: $(sI - A)^{-1} = \frac{1}{(s+1)(s+2)}\begin{bmatrix} s+3 & 1 \\ -2 & s \end{bmatrix}$.
+   - First row inverse Laplace transform correctly evaluated as $\phi_{11}(t) = 2e^{-t} - e^{-2t}$ and $\phi_{12}(t) = e^{-t} - e^{-2t}$.
+   - Second row inversion $\phi_{21}(t)$ and $\phi_{22}(t)$ omitted.
+
+---
+
+### 4. Exact Derivation & Topper Completion
+To achieve full marks (`10/10`), complete the second row of the state transition matrix $e^{At} = \mathcal{L}^{-1}\{(sI-A)^{-1}\}$:
+- Element $(2,1)$: $\frac{-2}{(s+1)(s+2)} = \frac{-2}{s+1} + \frac{2}{s+2} \implies -2e^{-t} + 2e^{-2t}$
+- Element $(2,2)$: $\frac{s}{(s+1)(s+2)} = \frac{-1}{s+1} + \frac{2}{s+2} \implies -e^{-t} + 2e^{-2t}$
+
+Therefore, the complete state transition matrix is:
+$$e^{At} = \begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \end{bmatrix}$$
+
+**Verification Check:** At $t=0$, $e^{A(0)} = \begin{bmatrix} 2-1 & 1-1 \\ -2+2 & -1+2 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix} = I$. (Passes initial condition check).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Complete all rows of matrix inversions when calculating $e^{At}$ rather than stopping at row 1.
+  2. State the rank condition explicitly ($n=2$ for a 2nd-order system).
+  3. Perform the $t=0$ check ($\Phi(0) = I$) to verify the state transition matrix.
+- **Blueprint for Control State-Space Questions:**
+  1. Write system matrices $(A, B, C, D)$ clearly.
+  2. Set up $\mathcal{C}$ and compute determinant/rank.
+  3. Set up $\mathcal{O}$ and compute determinant/rank.
+  4. Use resolvent matrix $(sI-A)^{-1}$ for $\Phi(t)$, expanding via partial fractions.
+- **5-Min Drill:** Given $A = \begin{bmatrix} 0 & 1 \\ 0 & -2 \end{bmatrix}$, find $e^{At}$ using the Cayley-Hamilton method $\Phi(t) = \alpha_0 I + \alpha_1 A$ where eigenvalues are $\lambda_1 = 0, \lambda_2 = -2$.
+
+---
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

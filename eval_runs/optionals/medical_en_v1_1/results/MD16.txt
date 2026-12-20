@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `No` (Clear typed text).
+- **2. Question Available:** `No` (Question text provided in prompt).
+- **3. Complete Submission:** `3a: Yes`, `3b: Yes` ("This is the complete submission" explicitly stated and fully answered).
+- **4. Topic Match:** 
+  - `Asked = [Acute STEMI differential diagnosis, diagnostic workup, and stepwise management in 58-year-old diabetic smoker] | Answer = [Acute STEMI differentials including aortic dissection/PE, 12-min ECG/troponin workup, DAPT/heparin, Primary PCI vs. Tenecteplase, secondary prevention] | Match = [Yes]`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Paper II, Section A (General Medicine / Cardiology)
+- **Topic:** Acute Coronary Syndrome (STEMI)
+- **Marks & Word Limit:** 20 Marks, ~300 words
+- **Directive:** Outline Differential Diagnosis, Diagnostic Workup, and Stepwise Management
+- **Sub-Parts Checked:** Differential Diagnosis (Yes), Diagnostic Workup (Yes), Stepwise Management (Yes, including antiplatelets, reperfusion timeline, and secondary prevention)
+- **Diagram/Flowchart Present:** Textual structured blocks present; lacks visual ASCII ACS timeline flowchart.
+- **Enzyme / Receptor / Protocol Precision:** Excellent ($P2Y_{12}$ blockade, COX-1 inhibition, door-to-balloon intervals, Tenecteplase criteria).
+- **P1↔P2 Bridge Present:** Pathophysiological linkage (atherosclerotic plaque rupture, troponin kinetics, COX-1/P2Y12 receptor pharmacology).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `15.0 / 20.0` (Topper-Grade)
+- **Breakdown:** 
+  - Demand Fulfillment: `3.75 / 5.0`
+  - Clinical & Pathophysiological Accuracy: `3.75 / 5.0`
+  - Differential Workup & Protocol Rigor: `3.75 / 5.0`
+  - Structure & P1↔P2 Bridging: `3.75 / 5.0`
+- **Pitfall Tags:** `[Missing Diagram / Flowchart]` (Minor deduction for relying purely on text without an ASCII ACS triage box).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Begins with an appropriately crisp clinical triage sentence establishing life-threatening cardiopulmonary exclusions.
+- **Differential Diagnosis:** Excellent breadth and clinical discrimination. Including *Aortic Dissection* before anticoagulation and *Pulmonary Embolism* demonstrates expert emergency medical reasoning.
+- **Diagnostic Workup:** Precise, time-bound protocols. Citing the `<10 minute` ECG rule, contiguous lead criteria, and warning against delaying primary PCI for troponins showcases true clinical competence.
+- **Stepwise Management:** Flawless pharmacological dosages and MOAs (Aspirin COX-1, Ticagrelor/Clopidogrel $P2Y_{12}$) combined with evidence-based reperfusion windows (*Primary PCI `<90-120 min` vs. Tenecteplase `<30 min`*).
+- **P1↔P2 Bridge:** Strongly bridges platelet aggregation pharmacology and myocardial oxygen supply-demand mismatch to the clinical chest pain syndrome.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **P1 Pathophysiology Bridge:** Explicitly mention coronary artery plaque disruption exposing subendothelial collagen -> tissue factor -> intrinsic/extrinsic coagulation cascade activation leading to occlusive thrombus.
+2. **Killip Classification:** Mention Killip Class (I–IV) for assessing heart failure severity upon initial presentation.
+3. **ECG Localization:** Briefly note lead distribution ($V_1–V_4$ for anteroseptal, II, III, aVF for inferior MI with $V_3R/V_4R$ leads for RV infarction).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a rapid diagnostic triage flowchart box (*Chest Pain -> 12-Lead ECG <10 min -> STEMI vs. NSTEMI*).
+  2. Include Killip Class grading for prognostic risk stratification.
+  3. Specify contraindications for fibrinolysis explicitly (*e.g., active bleeding, BP >180/110 mmHg, prior ischemic stroke within 3 months*).
+- **Topper Skeleton:**
+  - *Intro:* ACS pathobiology (plaque rupture + thrombosis).
+  - *Differentials:* Aortic Dissection, PE, Esophageal Rupture, Tension Pneumothorax.
+  - *Workup:* ECG `<10 min`, High-sensitive Troponin I/T serial.
+  - *Management:* MONA-B + DAPT -> Primary PCI (<120 min) / Tenecteplase (<30 min) -> Secondary Prevention (DAPT, High-intensity Statin, BB, ACEi).
+- **5-Min Drill:** Practice drawing a 4-step emergency ACS management algorithm with exact time cutoffs and drug doses from memory.
+
+---
+
+JSON Math Check: Final_Score=15.0, Max=20 -> target_r=(15.0/20)*4 = 3.00
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.00},{"criterion":"accuracy","weight":20,"rating":3.00},{"criterion":"analysis","weight":25,"rating":3.00},{"criterion":"evidence","weight":15,"rating":3.00},{"criterion":"clarity","weight":10,"rating":3.00},{"criterion":"synthesis","weight":5,"rating":3.00}]}
+```

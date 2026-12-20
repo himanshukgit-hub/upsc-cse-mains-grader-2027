@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `Pass` (Text input provided).
+- **2. Question Available:** `Pass` (Question 3 Précis present).
+- **3. Complete Submission:** `Pass` (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match:** `Asked=Précis of passage on Urban Heat Islands | Answer=Précis of passage on Urban Heat Islands | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing
+- **Maximum Marks:** 75 Marks
+- **Original Passage Word Count:** 240 words
+- **Target Précis Word Count (~1/3rd):** ~80 words (Acceptable range: 72–88 words)
+- **Candidate Précis Word Count:** 118 words
+- **Word-Count Deviation:** $\frac{118 - 80}{80} \times 100 = +47.5\%$ (Severe overflow exceeding the $+15\%$ tolerance threshold).
+- **Voice & Style Check:** Candidate lapses into the first-person personal opinion ("*In my opinion, we must stop...*"), violating the strict third-person objective rule.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - Précis Overflow (`+47.5%` vs target): **Yes** (Triggers Guardrail 1)
+  - 1st-Person / Personal Opinion: **Yes** ("*In my opinion, we must stop...*")
+  - Verbatim Copy-Paste: **Moderate** (retains several phrase chunks like *"dense concrete, dark asphalt"*, *"release it slowly after sunset"* / *"absorb heat all day and release it slowly at night"*).
+- **Active Cap:** Guardrail 1 forces a hard cap of **`<= 26.0 / 75`** (`<= 35%`).
+- **Final Score:** **`24.0 / 75`** (Poor / Fail Band due to severe length overflow and personal opinion violation).
+- **Tags:** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word-Count Compliance (Max 15M):** *Awarded `3.0 / 15`.* At 118 words, the précis is nearly `50%` over the required 80-word limit, failing the core condensation mandate of précis writing.
+2. **Core Idea Retention (Max 25M):** *Awarded `10.0 / 25`.* The candidate successfully identifies the causes (concrete, asphalt) and mitigation strategies (reflective roofs, permeable pavements, wind corridors), but includes unnecessary conversational filler.
+3. **Own Words & Indirect 3rd-Person Voice (Max 20M):** *Awarded `5.0 / 20`.* The use of first-person (*"In my opinion, we must stop..."*) is a major penalty in UPSC précis writing, which demands a strictly impersonal, objective 3rd-person perspective.
+4. **Coherence & Flow (Max 15M):** *Awarded `6.0 / 15`.* While the grammar is mostly clean, the structural flow breaks down where the personal opinion is abruptly inserted.
+
+---
+
+### 4. Corrected / Model Rewrites
+**Model Précis (78 words):**
+> Dense concrete and dark asphalt trap solar radiation in urban areas, creating heat islands that impair nocturnal cooling and aggravate heat stress. Conventional planning often exacerbates this by prioritizing impermeable surfaces over shaded corridors. Mitigating urban heat requires passive cooling interventions, including reflective roof coatings, expanded native tree canopies, permeable pavements, and strict zoning protections for water bodies and wind corridors. Integrating these sustainable measures into municipal building codes effectively curtails energy consumption and enhances urban climate resilience.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Strictly Obey the `1/3rd` Word Limit:** Practice counting words as you write on the grid sheet to stay within $\pm 10\%$ of the target.
+2. **Never Use 1st or 2nd Person Pronouns:** Précis writing must be strictly objective and 3rd-person. Eliminate all instances of *"I"*, *"we"*, *"our"*, or *"you"*.
+3. **Avoid Personal Opinions and Prescriptive Exhortations:** Do not add moralizing commentary or policy demands not explicitly stated in the text (e.g., avoid *"we must stop building..."*).
+
+- **5-Min Drill (`[Precis Word-Limit Overflow]`):** Take any 300-word editorial, compute the exact 100-word target, and force yourself to summarize it in exactly 95–105 words without using a single personal pronoun.
+
+---
+
+JSON Math Check: Final_Score=24.0, Max=75 -> target_r=(24.0/75)*4 = 1.28
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.28},{"criterion":"accuracy","weight":20,"rating":1.28},{"criterion":"analysis","weight":25,"rating":1.28},{"criterion":"evidence","weight":15,"rating":1.28},{"criterion":"clarity","weight":10,"rating":1.28},{"criterion":"synthesis","weight":5,"rating":1.28}]}
+```

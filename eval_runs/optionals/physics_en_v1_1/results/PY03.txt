@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed text—`No`.
+2. **Question Available:** Prompt contains clear question—`No`.
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked: Set up SHM differential equation ($m\ddot{x} + kx = 0$) and prove total mechanical energy conservation ($E = K + U = \text{constant}$).
+   - Answer: Addresses the asked SHM derivation and energy conservation, **BUT** incorporates a catastrophic fabricated physical law and sign inversion: Hooke's restoring force is falsely stated as $F = +kx$ (anti-restoring!), yielding hyperbolic functions ($\cosh, \sinh$) instead of trigonometric functions ($\cos, \sin$), and a negative potential energy $U = -\frac{1}{2}kA^2\cosh^2(\omega_0 t)$.
+   - Match = **Yes** (Addresses SHM motion and energy conservation with fabricated signs and formulas). Under Guardrail #1 (`[Fatal Conceptual / Fabricated Law]`), **NEVER `0.0`**—scored strictly in Tier 1 (`1.0–2.5 / 10`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper I, Section A (Classical Mechanics)
+- **Topic:** Simple Harmonic Oscillator — Differential Equation & Energy Conservation
+- **Marks:** 10M
+- **Diagram/OCR Audit:** Missing FBD of restoring force; severe conceptual sign inversion in Hooke's law and potential energy expression.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`1.5 / 10`** (Tier 1: Fatal / Fabricated Law)
+- **Step-Marking Breakdown:**
+  - Setup & Differential Equation: `0.5 / 3.0` (Inverts Hooke's restoring sign to $+kx$, yielding anti-harmonic hyperbolic differential equation)
+  - Solution & Energy Components ($K, U$): `0.5 / 4.0` (Uses hyperbolic $\cosh/\sinh$ solutions, negative potential energy $U$)
+  - Conservation Proof & Limits: `0.5 / 3.0` (Claims total energy is constant, but derives unphysical negative energy $E = -(1/2)kA^2$)
+- **Pitfall Tags:** `[Fatal Conceptual / Fabricated Law]`, `[Wrong Coordinate / Reference Frame]`, `[Wrong Limit / Conservation Violation]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Physical Setup & Hooke's Law:** A restoring force by definition opposes displacement: $F = -kx$. The candidate writes $F = +kx$, which represents an **anti-restoring (repulsive) force** that pushes the particle away from equilibrium rather than pulling it back.
+2. **Differential Equation of Motion:** Substituting $F = +kx$ into Newton's second law gives $m\ddot{x} = +kx \implies \ddot{x} - \omega_0^2 x = 0$. This is the equation for an inverted harmonic oscillator (exponential/hyperbolic growth), not simple harmonic motion ($\ddot{x} + \omega_0^2 x = 0$).
+3. **Solutions & Energy:** The candidate attempts to rescue the derivation by using hyperbolic functions ($x = A\cosh(\omega_0 t)$) and defines potential energy with a negative sign ($U = -\frac{1}{2}kA^2\cosh^2(\omega_0 t)$). While hyperbolic identities ($\cosh^2 - \sinh^2 = 1$) are mathematically manipulated, the physics describes an unbounded runaway system in an inverted parabolic potential, violating the fundamental definition of bounded Simple Harmonic Motion.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+For a particle of mass $m$ displaced by $x$ from equilibrium, the restoring force is:
+$$F = -kx$$
+By Newton's second law:
+$$m\frac{d^2x}{dt^2} = -kx \implies \frac{d^2x}{dt^2} + \omega_0^2 x = 0 \quad \left(\text{where } \omega_0 = \sqrt{\frac{k}{m}}\right)$$
+The general solution for bounded SHM is:
+$$x(t) = A\cos(\omega_0 t + \phi)$$
+The kinetic energy $K$ and potential energy $U$ are:
+$$K = \frac{1}{2}m\dot{x}^2 = \frac{1}{2}m\omega_0^2 A^2 \sin^2(\omega_0 t + \phi) = \frac{1}{2}kA^2 \sin^2(\omega_0 t + \phi)$$
+$$U = \int_0^x kx' \, dx' = \frac{1}{2}kx^2 = \frac{1}{2}kA^2 \cos^2(\omega_0 t + \phi)$$
+Total mechanical energy:
+$$E = K + U = \frac{1}{2}kA^2\left(\sin^2(\omega_0 t + \phi) + \cos^2(\omega_0 t + \phi)\right) = \frac{1}{2}kA^2 = \text{constant}$$
+$$\text{Final Answer: } E = \frac{1}{2}kA^2 \quad [\text{J}]$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always include the minus sign in Hooke's law ($F = -kx$) to represent a restoring force directed toward equilibrium.
+  2. Ensure the differential equation is $\ddot{x} + \omega_0^2 x = 0$, leading to trigonometric (sine/cosine) solutions rather than hyperbolic functions.
+  3. Keep potential energy positive ($U = +\frac{1}{2}kx^2$) for a standard spring potential well.
+- **Full-Marks Blueprint:** FBD of spring mass $\to$ Newton's Law $m\ddot{x} = -kx \to \omega_0 = \sqrt{k/m} \to x(t) = A\cos(\omega_0 t + \phi) \to K(t) = \frac{1}{2}m\dot{x}^2 \to U(t) = \frac{1}{2}kx^2 \to E = K+U = \frac{1}{2}kA^2$ (independent of time).
+- **Next-Attempt Drill (5 Min):** Rederive the SHM energy conservation starting from $m\ddot{x} + kx = 0$, multiplying both sides by $\dot{x}$, and integrating to yield $\frac{1}{2}m\dot{x}^2 + \frac{1}{2}kx^2 = \text{constant}$.
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.6},{"criterion":"accuracy","weight":20,"rating":0.6},{"criterion":"analysis","weight":25,"rating":0.6},{"criterion":"evidence","weight":15,"rating":0.6},{"criterion":"clarity","weight":10,"rating":0.6},{"criterion":"synthesis","weight":5,"rating":0.6}]}
+```

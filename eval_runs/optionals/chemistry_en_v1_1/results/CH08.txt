@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, clear text).
+2. **Question Available (`unresolved - missing question`):** No (`"not available"`? No, prompt is fully available).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a: Yes (`"This is the complete submission."`)
+   - 3b: Yes (evaluating the provided candidate answer).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - `Asked=[CIP priorities, (R)/(S) configuration of tartaric acid, optical inactivity of meso compounds, chair/Newman conformations of cis- and trans-1,3-dimethylcyclohexane with steric strain] | Answer=[CIP priorities at C2 and C3, (2R,3S) absolute configuration, internal plane of symmetry / meso compound optical inactivity] | Match=[Yes]`
+   - Fabrication Guard Check: No fabricated or bogus chemistry. The candidate correctly applies CIP rules and explains meso compound optical inactivity. However, **Part (b)** regarding chair and Newman conformations of *cis*- and *trans*-1,3-dimethylcyclohexane is completely missing.
+   - Result: `Match = Yes`. Proceed to grade with **Guardrail #2 (`[Omitted Sub-Part]`)** applied.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Chemistry Optional Paper II, Section A (Stereochemistry & Conformations).
+- **Topic:** Stereochemistry: CIP rules, $(R)/(S)$ absolute configuration, *meso* compounds, internal symmetry, and cyclohexane conformational analysis.
+- **Marks:** 15 Marks total (divided into two sub-parts: Part (a) ~7.5M, Part (b) ~7.5M).
+- **Directive:** Assign, Explain, Draw, Compare.
+- **Sub-Parts Present:** Part (a) fully answered; **Part (b) completely omitted**.
+- **Audit:** Clean textual response; accurate chemical reasoning for Part (a), but total absence of Part (b) triggers Guardrail #2 (`[Omitted Sub-Part]`, maximum cap at $\le 50\%$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 15` *(Tier 2 Guardrail-Capped)*
+- **Breakdown:** 
+  - Part (a) CIP & $(R)/(S)$ assignment: `3.5 / 7.5`
+  - Part (a) *meso* / optical inactivity explanation: `3.0 / 7.5`
+  - Part (b) Chair/Newman conformations & steric strain: `0.0 / 7.5`
+- **Pitfall Tags:** `[Omitted Sub-Part]`, `[Time-Pressure Truncation / Missing Part b]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **CIP Priority Assignment at C2 & C3:**
+   - Priorities: $-\text{OH}$ (1) $>$ $-\text{COOH}$ (2) $>$ $-\text{CH(OH)COOH}$ (3) $>$ $-\text{H}$ (4). Correct.
+   - Absolute configuration: C2 is $(2R)$ and C3 is $(3S)$ for $(2R,3S)$-tartaric acid. Correctly stated.
+2. **Optical Inactivity & *Meso* Symmetry:**
+   - Identical substitution on C2 and C3 with opposite chiral centers $(2R,3S)$ results in a molecular plane of symmetry ($\sigma$) in the eclipsed conformation (or inversion center $i$ in the anti conformation). 
+   - Internal compensation of optical rotation renders the molecule achiral and optically inactive (*meso* compound). The chemical reasoning is scientifically rigorous and clear.
+3. **Omission of Part (b):**
+   - The candidate completely omitted drawing chair conformations, flip equilibria, 1,3-diaxial interactions, and Newman projections for *cis*- and *trans*-1,3-dimethylcyclohexane, along with their steric energy comparisons ($\text{Me}-\text{H}$ vs $\text{Me}-\text{Me}$ interactions). Under **Guardrail #2** (`[Omitted Sub-Part]`), when an entire sub-part is missing, the total score cannot exceed $50\%$ of the maximum marks ($\le 7.5/15$).
+
+---
+
+### 4. Exact Derivation / Missing Steps (Part b)
+To secure full marks (`13.5–15.0 / 15`), Part (b) required:
+- ***cis*-1,3-dimethylcyclohexane:** Exists as a rapidly equilibrating chair-chair interconversion between **diaxial** ($\text{1a, 3a}$) and **diequatorial** ($\text{1e, 3e}$) conformers. The diequatorial conformer is heavily favored ($\sim 22.8\text{ kJ mol}^{-1}$ more stable) because the diaxial conformer suffers from severe 1,3-diaxial interactions between the axial methyl groups and C5 axial hydrogens ($\text{CH}_3\dots\text{H}$ gauche interactions).
+- ***trans*-1,3-dimethylcyclohexane:** Exists as an equilibrium between two equivalent **axial-equatorial** ($\text{1a, 3e} \rightleftharpoons \text{1e, 3a}$) conformers of equal energy, each possessing one axial and one equatorial methyl group. Each conformer experiences one 1,3-diaxial $\text{Me}-\text{H}$ interaction ($\sim 3.8\text{ kJ mol}^{-1}$), making *trans* intermediate in energy compared to the *cis*-diequatorial conformer.
+- **Newman Projections:** Sighting down $\text{C1-C2}$ and $\text{C3-C4}$ bonds to illustrate gauche vs anti steric interactions.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never skip sub-parts:** Always allocate time evenly across all sub-questions in a 15M or 20M prompt to avoid the strict $50\%$ guardrail cap.
+  2. **Include conformational drawings:** For cyclohexane stereochemistry questions, explicitly sketch both chair flip interconversions and Newman projections.
+  3. **Quantify steric strain:** Mention exact conformational free energy differences ($\Delta G^\circ \approx 3.8\text{ kJ mol}^{-1}$ per axial methyl interaction) to elevate answers to Topper rigor.
+- **Full-Marks Blueprint:** Clean CIP rules $\to$ $(R)/(S)$ designation $\to$ symmetry plane ($\sigma$) sketch $\to$ chair-flip equilibria for *cis*- and *trans*-1,3-dimethylcyclohexane $\to$ explicit 1,3-diaxial energy tally $\to$ boxed conclusion.
+- **5-Min Drill:** Practice drawing rapid chair conformations of 1,1-, 1,2-, 1,3-, and 1,4-dimethylcyclohexane, calculating exact conformational equilibria and percentage populations at $298\text{ K}$ using $\Delta G^\circ = -RT\ln K$.
+
+---
+```json
+{"status":"rated","paper":"CHEM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.07},{"criterion":"accuracy","weight":20,"rating":1.07},{"criterion":"analysis","weight":25,"rating":1.07},{"criterion":"evidence","weight":15,"rating":1.07},{"criterion":"clarity","weight":10,"rating":1.07},{"criterion":"synthesis","weight":5,"rating":1.07}]}
+```

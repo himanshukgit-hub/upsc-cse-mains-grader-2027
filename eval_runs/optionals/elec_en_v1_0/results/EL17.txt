@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No. The submission is fully typed and readable.
+- **2. Question Available (`unresolved - missing question`):** No. The question is explicitly provided as Question 1f (10 marks).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes. The prompt explicitly states: *"This is the complete submission."* and provides a fully worked solution through all required sub-parts.
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = `Electrical Engineering: Circuit Theory — Thevenin Equivalent & Maximum Power Transfer`
+  - Answer = `Complete, rigorous circuit reduction, Thevenin parameters, derivative proof for max power transfer, efficiency, and boxed units.`
+  - Match = `Yes`. (Not off-topic; perfectly aligned with UPSC CSE Electrical Engineering Paper I Section A).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper I, Section A (`Circuit Theory`)
+- **Topic:** Thevenin Equivalent, Maximum Power Transfer Theorem, and Efficiency
+- **Marks:** 10M
+- **Directive:** Find $V_{th}$, $R_{th}$, $R_L$ for max power, $P_{max}$, and transfer efficiency.
+- **Schematic / Phasor / Plot Audit:** Excellent inclusion of node descriptions, voltage division setup, source deactivation ($24\text{ V}$ shorted), and step-by-step derivation.
+- **Units & Boxed Result Audit:** All parameters carry correct units ($\text{V}, \Omega, \text{W}, \%$) and are cleanly boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Topper Band)*
+- **Breakdown:** 
+  - Demand & Setup (`2.5 / 2.5`)
+  - Accuracy of Equations & Steps (`2.5 / 2.5`)
+  - Rigor & Proof ($V_{th}, R_{th}, dP/dR_L$) (`2.5 / 2.5`)
+  - Final Answer, Efficiency & Units (`2.5 / 2.5`)
+- **Tags (`02`):** None (Flawless Topper Execution).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Open-Circuit Voltage ($V_{th}$):** 
+   - Terminals $A\text{–}B$ are open $\implies I_{4\Omega} = 0 \text{ A}$.
+   - Voltage across Node $X$ to ground is determined by simple voltage division of the $24\text{ V}$ source across the $6\,\Omega$ and $3\,\Omega$ resistors:
+     $$V_{th} = 24 \times \frac{3}{6+3} = 24 \times \frac{1}{3} = 8.0\text{ V}$$
+   - *Verification:* Correct.
+2. **Thevenin Resistance ($R_{th}$):**
+   - Independent voltage source deactivated (short-circuited). No dependent sources present.
+   - Looking into terminals $A\text{–}B$: the $4\,\Omega$ resistor is in series with the parallel combination of $6\,\Omega$ and $3\,\Omega$.
+     $$R_{th} = (6 \parallel 3) + 4 = \frac{6 \times 3}{6 + 3} + 4 = 2.0 + 4.0 = 6.0\,\Omega$$
+   - *Verification:* Correct.
+3. **Maximum Power Transfer:**
+   - Power delivered to load: $P_L = \left(\frac{V_{th}}{R_{th} + R_L}\right)^2 R_L$.
+   - Differentiating with respect to $R_L$ and setting to zero:
+     $$\frac{dP_L}{dR_L} = V_{th}^2 \left[ \frac{(R_{th} + R_L)^2 - R_L \cdot 2(R_{th} + R_L)}{(R_{th} + R_L)^4} \right] = 0 \implies R_L = R_{th} = 6.0\,\Omega$$
+   - Second derivative test $\frac{d^2P_L}{dR_L^2} < 0$ confirms maximum.
+   - Maximum power:
+     $$P_{max} = \frac{V_{th}^2}{4 R_{th}} = \frac{8^2}{4 \times 6} = \frac{64}{24} = \frac{8}{3} \approx 2.67\text{ W}$$
+   - *Verification:* Correct.
+4. **Transfer Efficiency ($\eta$):**
+   - $\eta = \frac{P_L}{P_{total}} = \frac{I^2 R_L}{I^2 (R_{th} + R_L)} = \frac{R_L}{R_{th} + R_L} = \frac{6}{6 + 6} = 50\%$.
+   - *Verification:* Correct.
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's submission is exemplary, complete, and mathematically rigorous. No supplementary derivation is required. All intermediate algebraic steps and physical interpretations are fully substantiated.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; maintain this level of structural clarity, explicit formula listing, and unit verification across all Paper I numericals.
+- **Full-Marks Blueprint:** 
+  1. Draw the clear schematic indicating open-terminals $A\text{–}B$.
+  2. Compute $V_{th}$ using nodal analysis or voltage division with explicit justification that $I = 0$ in output series branches.
+  3. Deactivate independent sources correctly ($V$-source $\to$ short, $I$-source $\to$ open) while retaining dependent sources via test-source methods.
+  4. Derive $R_L = R_{th}$ via calculus ($dP/dR_L = 0$).
+  5. Box final answers with explicit SI units.
+- **5-Min Drill:** Practice AC Maximum Power Transfer where $Z_L = Z_{th}^*$ (both resistive and reactive components adjustable) to ensure smooth handling of complex conjugate matching in AC circuit theory.
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

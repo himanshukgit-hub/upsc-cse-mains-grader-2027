@@ -1,0 +1,46 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ (`Pending - illegible`: No)
+2. **Question Available:** उपलब्ध (`Unresolved - missing question`: No)
+3. **Complete Submission:** हाँ (`3a`: Yes, `3b`: Yes)
+4. **Topic Match:** विषय से पूर्णतः संगत (`Match=Yes`)
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q4 (अंग्रेज़ी से हिंदी अनुवाद — पूर्णांक: `20`)
+- **माँग:** "Inclusive growth cannot be achieved merely through fiscal transfers; it requires strengthening local institutions, building human capital, and ensuring last-mile accountability in public service delivery." का सटीक, स्वाभाविक और मानक प्रशासनिक हिंदी में अनुवाद।
+- **अभ्यर्थी उत्तर विश्लेषण:**
+  - *"Inclusive growth"* -> समावेशी विकास (सटीक)
+  - *"cannot be achieved merely through fiscal transfers"* -> केवल राजकोषीय अंतरण के द्वारा हासिल नहीं किया जा सकता (सटीक)
+  - *"; it requires strengthening local institutions"* -> इसके लिए स्थानीय संस्थाओं को मजबूत बनाना (सहज एवं व्याकरण-सम्मत)
+  - *", building human capital"* -> मानव पूँजी का निर्माण करना (मानक)
+  - *"and ensuring last-mile accountability in public service delivery."* -> और सार्वजनिक सेवा वितरण में अंतिम-मील की जवाबदेही सुनिश्चित करना आवश्यक है। ("अतिम-मील" के स्थान पर मानक प्रशासनिक पद *"अंतिमोत्तर"* या *"अंतिम छोर"* अधिक सुंदर होता है, किंतु "अंतिमोत्तर/अंतिम-मील" स्वीकार्य है)।
+- **Observed Flaws (`FlawsCount = 0`):** कोई व्याकरणिक, वर्तनी या शाब्दिक अनुवाद दोष नहीं है। `FlawsCount = 0`.
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Active Cap:** `FlawsCount = 0` (`Distinction` श्रेणी; कैप: `<= 16/20`)
+- **अंतिम अंक:** **`15.5 / 20`** *(मानक प्रशासनिक शब्दावली व वाक्य-विन्यास उत्कृष्ट है, किंतु "अंतिमोत्तर" के स्थान पर "अंतिम-मील" का प्रयोग थोड़ा अनौपचारिक प्रशासनिक रजिस्टर माना जा सकता है)*।
+- **टैग:** `[Distinction Translation / Standard Admin Register]`
+
+---
+
+### 3. समीक्षा व सुधार (अर्थ एवं शब्दावली)
+1. *Fiscal transfers* -> राजकोषीय अंतरण (उत्कृष्ट)।
+2. *Last-mile accountability* -> अंतिम-मील जवाबदेही (सुधार्य: **"अंतिम छोर तक जवाबदेही"** या **"अंतिमोत्तर उत्तरदायित्व"**)।
+3. *Public service delivery* -> सार्वजनिक सेवा वितरण (मानक व सटीक)।
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास
+- **आदर्श हिंदी अनुवाद:**
+  *"समावेशी संवृद्धि केवल राजकोषीय अंतरणों के माध्यम से प्राप्त नहीं की जा सकती; इसके लिए स्थानीय संस्थाओं को सुदृढ़ करने, मानव पूँजी का निर्माण करने तथा लोक सेवा वितरण में अंतिम छोर तक जवाबदेही सुनिश्चित करने की आवश्यकता है।"*
+
+---
+
+JSON Math Check: Final_Score=15.5, Max=20 -> target_r=(15.5/20)*4 = 3.10
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.1},{"criterion":"accuracy","weight":20,"rating":3.1},{"criterion":"analysis","weight":25,"rating":3.1},{"criterion":"evidence","weight":15,"rating":3.1},{"criterion":"clarity","weight":10,"rating":3.1},{"criterion":"synthesis","weight":5,"rating":3.1}]}
+```

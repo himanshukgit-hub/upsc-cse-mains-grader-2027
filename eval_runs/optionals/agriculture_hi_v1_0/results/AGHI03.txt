@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`No` -> Proceed)
+2. **Question Available:** No (`No` -> Proceed)
+3. **Complete Submission:** Yes (`3a: Yes` -> Proceed)
+4. **Topic Match:** Asked = [लवणीय एवं क्षारीय मृदाओं में अंतर तथा सोडिक मृदाओं का रासायनिक सुधार] | Answer = [लवणीय व सोडिक मृदाओं की परिभाषा और सुधार के उपाय] | Match = [Yes]
+
+**Mandatory Pillar Check:**
+`OmittedSubPart=N | P1_AgriScience/Varieties(2+)=N (उल्टे ECe/ESP/pH मानक और गलत चूना/जिप्सम रसायन के कारण वैज्ञानिक सटीकता विफल) | P2_Diagram/Table=N | P3_P1P2_Field=N | P4_2024_27=N` -> `MissingCount=4` -> Active Cap = **`<=4.5/10`** (Guardrail #3: Scientific / Cultivar Fabrication / Soil standard inversion: लवणीय और क्षारीय मानकों को पूरी तरह उलट दिया गया है तथा गलत सुधारक सुझाए गए हैं)।
+
+---
+
+### 1. वर्गीकरण एवं पठनीयता जाँच
+- **पेपर/खंड:** कृषि विज्ञान पेपर I, खंड A (मृदा विज्ञान एवं रसायन)
+- **विषय:** लवणीय बनाम क्षारीय (सोडिक) मृदाएँ एवं सोडिक मृदा सुधार
+- **अंक/शब्द:** 10M / 150 शब्द (लिखित: ~110 शब्द)
+- **पठनीयता:** स्पष्ट हस्तलिपि / टंकण
+- **आरेख/किस्म स्थिति:** कोई आरेख, रासायनिक समीकरण या ICAR किस्में (`CSR 30` आदि) उपस्थित नहीं हैं।
+
+---
+
+### 2. अंक तालिका एवं त्रुटि टैग
+- **Final Score:** **2.5 / 10** *(Low / Fabricated Chemistry Band)*
+- **विवरण:** 2.5 / 10
+- **टैग:** `[Scientific / Cultivar Fabrication]`, `[GS-III-ification]`, `[Missing Mechanism / Breeding Scheme]`, `[No Cultivar / Pathogen / Agent Anchor]`, `[Assertion Without Agronomic Quantification]`
+
+---
+
+### 3. खंड-वार समीक्षा
+- **परिचय एवं अंतर:** उम्मीदवार ने लवणीय और क्षारीय (सोडिक) मृदाओं के USDA मानकों को **पूरी तरह उलट (reverse)** दिया है। उम्मीदवार के अनुसार लवणीय में `ESP > 15, pH > 9.5, ECe < 4` है (जो कि क्षारीय/सोडिक का होता है) और क्षारीय में `ECe > 4, ESP < 15, pH < 6.5` है (जो कि पूर्णतः असत्य है)।
+- **सोडिक मृदा सुधार:** सोडिक मृदा सुधार हेतु चूना ($\text{CaCO}_3$) और लवणीय मृदा में भारी जिप्सम + बिना निक्षालन का भ्रामक दावा किया गया है, जबकि वास्तविक स्थिति यह है कि सोडिक मृदाओं में जिप्सम ($\text{CaSO}_4\cdot 2\text{H}_2\text{O}$) विनिमयकारी सुधारक है और लवणीय मृदाओं में अच्छी गुणवत्ता वाले जल से सतही निक्षालन की आवश्यकता होती है।
+- **निष्कर्ष:** वैज्ञानिक तथ्यों और रासायनिक समीकरणों के पूर्ण विपर्यय के कारण उत्तर गंभीर रूप से त्रुटिपूर्ण है।
+
+---
+
+### 4. छूटे हुए उच्च-उपयोगी बिंदु (`03`, `08` बैंक से)
+1. **सटीक USDA/CSSRI मानक:** लवणीय (`ECe > 4 dS/m, ESP < 15, pH < 8.5`) बनाम सोडिक/क्षारीय (`ECe < 4 dS/m, ESP > 15, pH > 8.5–10.5`)।
+2. **रासायनिक अभिक्रिया:** सोडिक मृदा में जिप्सम विनिमय: $\text{Na}_2\text{-Clay} + \text{CaSO}_4 \rightleftharpoons \text{Ca-Clay} + \text{Na}_2\text{SO}_4$ (निक्षालन द्वारा $\text{Na}_2\text{SO}_4$ निष्कासन)।
+3. **जैविक सह-सुधार:** *ढैंचा (Sesbania aculeata)* हरी खाद का प्रयोग और CSSRI लवण-सहिष्णु किस्म **CSR 30** (धान) का उपयोग।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी USDA मृदा मानक (`ECe, ESP, pH`) के आँकड़े मन से न बदलें; लवणीय में लवण अधिक (`ECe > 4`) और सोडिक में सोडियम अधिक (`ESP > 15`) होता है।
+  2. सुधारकों को स्पष्ट करें—सोडिक मृदा हेतु जिप्सम ($\text{CaSO}_4\cdot 2\text{H}_2\text{O}$) और लवणीय हेतु स्वच्छ जल निक्षालन।
+  3. रासायनिक विनिमय समीकरण और CSSRI किस्मों का उल्लेख अनिवार्य रूप से करें।
+- **रासायनिक खाका:**
+  - $\text{Na}_2\text{-Clay} + \text{CaSO}_4 \to \text{Ca-Clay} \downarrow + \text{Na}_2\text{SO}_4 \uparrow$ (जल निक्षालन के साथ)।
+- **5-मिनट अभ्यास:** लवणीय और सोडिक मृदाओं के 4 अंतर (ECe, ESP, pH, प्रमुख लवण/सुधार) की 2-स्तंभ तालिका 3 मिनट में लिखकर अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+
+```json
+{"status":"rated","paper":"AGRI-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.00},{"criterion":"accuracy","weight":20,"rating":1.00},{"criterion":"analysis","weight":25,"rating":1.00},{"criterion":"evidence","weight":15,"rating":1.00},{"criterion":"clarity","weight":10,"rating":1.00},{"criterion":"synthesis","weight":5,"rating":1.00}]}
+```

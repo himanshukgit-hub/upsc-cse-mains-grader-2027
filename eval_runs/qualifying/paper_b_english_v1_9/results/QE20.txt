@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match:** Asked = Reading Comprehension on Thomas Kuhn's philosophy of science (paradigms, revolutions) | Answer = Addresses all 5 sub-questions accurately based on the passage | **Match = Yes**.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total, 5 sub-questions × `15 Marks` each).
+- **Word Count & Paraphrasing Audit:** The candidate provides clear, distinct, and fully self-contained answers (~35–45 words per sub-question). 
+- **Verbatim Lifting Audit:** Excellent transformation of source text into original phrasing. Zero copy-pasting or patchwork lifting (`0–5%` overlap limited to unavoidable terms like *paradigm*, *crisis*, *logic*). **Guardrail 2 (Verbatim Lifting) is NOT triggered.**
+- **Grammar & Tone Audit:** Impeccable formal register, precise vocabulary, and flawless syntactic control. Zero SVA, tense, or preposition errors.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** `FlawsCount = 0` (Zero omissions, zero paraphrasing defects, zero grammar slips, zero length/conciseness flaws).
+- **Active Cap:** `FlawsCount = 0` -> **Distinction Band (`10.5–12.0 / 15` per sub-question; `51.0–60.0 / 75` total)**.
+- **Final Score:** **`57.5 / 75`** (`7.67 / 10` scale equivalent) | **Breakdown:** 
+  - (a) `11.5 / 15`
+  - (b) `11.5 / 15`
+  - (c) `11.5 / 15`
+  - (d) `11.5 / 15`
+  - (e) `11.5 / 15`
+- **Tags:** `[]` (Clean distinction submission; no penalizing tags triggered).
+
+---
+
+### 3. Section-by-Section Critique
+- **Sub-Question (a) (`11.5/15`):** Effectively contrasts linear progression with the dual rhythm of puzzle-solving and conceptual revolutions. Excellent vocabulary (*"alternating phases"*, *"routine problem-solving"*).
+- **Sub-Question (b) (`11.5/15`):** Accurately captures the regulatory function of an established paradigm in framing valid research questions and methodological standards.
+- **Sub-Question (c) (`11.5/15`):** Synthesizes the accumulation of anomalies and the consequent erosion of confidence into a concise, elegant sentence.
+- **Sub-Question (d) (`11.5/15`):** Clearly explains how a replacement paradigm reorganizes empirical observations under new foundational premises without borrowing the author's exact phrasing.
+- **Sub-Question (e) (`11.5/15`):** Captures all non-logical drivers mentioned in the text (generational turnover, institutional resistance, aesthetic simplicity) using sophisticated lexical equivalents (*"younger cohorts replacing older scholars"*, *"institutional inertia"*, *"relative elegance"*).
+
+---
+
+### 4. Model / Refined Paraphrase Lines
+*The candidate's answers are already near-publication grade for UPSC Paper B. No major rewrites are required, but a comparative look at the ideal synthesis for (d) illustrates top-tier precision:*
+- **Model Rewrite (d):** *"A nascent paradigm resolves the crisis by restructuring established facts under a radically different set of foundational assumptions."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Maintain Syntactic Variety:** Continue alternating between participial phrases and subject-verb structures to keep answers punchy.
+2. **Strict Conciseness:** Keep individual answers strictly within the 35–50 word window to prevent wandering into unauthorized outside commentary.
+3. **Preserve Lexical Precision:** Ensure technical nouns (like *paradigm*, *consensus*, *anomalies*) are retained while verbs and adjectives are successfully synonymized.
+- **5-Min Drill:** `#ParaphraseWithoutDistortion` — Practice reading a dense paragraph, closing the book, and writing out the core argument in half the length using completely fresh sentence structures.
+
+---
+JSON Math Check: Final_Score=57.5, Max=75 -> target_r=(57.5/75)*4 = 3.0667 (rounded to 3.1 or standard rating mapping). Let's use `3.0` for 15-mark calibration consistency.
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No; 3a=Yes, 3b=Yes).
+- **4. Topic Match:** Asked = Ind AS 116 lessee lease accounting | Answer = Ind AS 116 single on-balance-sheet approach, ROU asset, lease liability, depreciation and interest expense | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce Paper I, Section A (Financial Accounting / Indian Accounting Standards).
+- **Topic:** Lease Accounting (`Ind AS 116` vs legacy `AS 19`).
+- **Marks / Word Limit:** `10 Marks` / `150 Words`.
+- **Directive:** Explain.
+- **Sub-Parts:** Single lessee model, initial recognition (ROU asset & lease liability), subsequent measurement (depreciation & interest), financial statement impact.
+- **Audit:** The candidate's response correctly identifies the core mechanism of `Ind AS 116` (elimination of operating/finance distinction for lessees, initial recognition of ROU asset and lease liability at present value, and subsequent splitting into depreciation and interest). However, it is structurally brief, lacks explicit mention of exemptions (short-term / low-value assets), omits discount rate mechanics, and omits the financial statement ratio impact (EBITDA expansion, debt-equity degradation).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Average Baseline / Good Conceptual Core)*
+- **Breakdown:** 
+  - Demand Fulfillment: `1.4 / 2.5`
+  - Technical / Statutory Accuracy: `1.3 / 2.0`
+  - Analytical Depth: `1.2 / 2.5`
+  - Evidence & Standards: `0.9 / 1.5`
+  - Clarity & Presentation: `0.7 / 1.0`
+- **Pitfall Tags:** `[Uncritical]`, `[Missing Statutory Link]` (lacks exemption criteria and lessee remeasurement/lease modification triggers).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening sentence directly captures the essence of `Ind AS 116` replacing legacy `AS 19` operating lease off-balance-sheet treatment.
+- **Body & Mechanism:** Correctly states initial recognition rules (ROU Asset and Lease Liability at present value of lease payments) and subsequent P&L recognition (interest + depreciation replacing straight-line rent). However, it stops short of explaining the **discount rate mechanism** (implicit rate or incremental borrowing rate) and exemptions for leases $\le 12$ months or low-value underlying assets.
+- **Conclusion / Analytical Gap:** Fails to analyze the macro financial-ratio impact (e.g., EBITDA inflation due to rent reclassification as interest and depreciation, higher leverage ratios for capital-intensive sectors like retail and aviation).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Scope & Exemptions:** Exemption for short-term leases ($\le 12$ months without purchase option) and low-value asset leases (e.g., tablets, small office furniture) where lease payments are expensed straight-line.
+2. **Initial Measurement of Lease Liability:** Present value of unpaid lease payments discounted using the interest rate implicit in the lease, or if not readily determinable, the lessee's incremental borrowing rate (`IBR`).
+3. **Subsequent Measurement:** ROU asset depreciated over the shorter of the lease term or useful life (unless ownership transfers) under `Ind AS 16` principles; lease liability increased by interest and reduced by lease payments.
+4. **Financial Statement Impact:** Operating lease expense converted into front-loaded finance charges (interest + depreciation), improving EBITDA but degrading Return on Capital Employed (`ROCE`) and Net Debt-to-Equity.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly mention initial recognition valuation (**Present Value of lease payments using IBR**).
+  2. Add scope exemptions ($\le 12$ months and low-value assets).
+  3. Include the financial-statement impact (EBITDA expansion vs Debt-Equity degradation).
+- **Format / Schematic Upgrade:** Draw a quick T-account or 2-column flow: `Initial Recognition (Dr. ROU Asset, Cr. Lease Liability)` $\to$ `Subsequent P&L (Depreciation + Interest Expense)`.
+- **5-Min Drill (`Ind AS 116 vs AS 19`):** Memorize that `AS 19` permitted off-balance-sheet operating leases (window-dressing leverage ratios), whereas `Ind AS 116` brings all material leases onto the balance sheet, aligning Indian GAAP with IFRS 16.
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.2},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

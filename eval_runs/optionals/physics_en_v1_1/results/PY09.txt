@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — text is clean and fully readable.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — valid Physics question is provided.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes=Yes`, `3b: Yes=Yes`) — explicitly stated as complete.
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = [Special Relativity: electron relativistic kinematics ($\gamma, E, p, v/c$)] | Answer = [Candidate solves for $\gamma, E, p, v/c$ using relativistic energy-momentum relations] | Match = [Yes]
+   - **Fabrication Guard:** Candidate addresses asked relativistic kinematics. Note: Candidate makes a textbook algebraic error in part 3 ($\gamma = 1/\sqrt{1-\beta^2} \implies \beta = \sqrt{1 - 1/\gamma^2}$, but candidate used $\sqrt{1 - 1/\gamma}$). This triggers Guardrail #4 (Sign / Dimensional / Arithmetic Slip), NOT off-topic. `Match=Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Paper I, Section A (Special Relativity)
+- **Topic:** Relativistic Kinematics of an Electron ($E, p, \gamma, v/c$)
+- **Marks:** 10M
+- **Sub-Parts:** 4 required parameters: Lorentz factor $\gamma$, total energy $E$, momentum $p$, and speed ratio $v/c$.
+- **Audit:** Clean symbolic setup in Parts 1 & 2; arithmetic error in Part 3 velocity formula; units and final boxed format provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` (Tier 3: Partial / Average Step-Credit, clamped by arithmetic/formula slip in Part 3)
+- **Step-Marking Breakdown:**
+  - Lorentz Factor & Total Energy (`gamma = 3`, `E = 1.533 MeV`): **`3.5 / 3.5`**
+  - Momentum (`p = 1.445 MeV/c`): **`2.5 / 2.5`**
+  - Speed Ratio (`v/c` via flawed $\beta = \sqrt{1 - 1/\gamma}$ instead of $\sqrt{1 - 1/\gamma^2}$): **`0.5 / 4.0`** (Method shown, but final arithmetic/formula slip caps total score at `6.5/10`).
+- **Tags (`03`):** 
+  - `[Sign / Dimensional / Arithmetic Slip]` (formula slip for $\beta$ from $\gamma$).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Lorentz Factor & Total Energy:**
+   - Rest energy $m_0 c^2 = 0.511\text{ MeV}$, Kinetic energy $K = 1.022\text{ MeV}$.
+   - $K = (\gamma - 1)m_0 c^2 \implies \gamma - 1 = \frac{1.022}{0.511} = 2 \implies \gamma = 3$. (Correct)
+   - Total energy $E = \gamma m_0 c^2 = 3 \times 0.511\text{ MeV} = 1.533\text{ MeV}$. (Correct)
+2. **Momentum ($p$):**
+   - Invariant mass-energy relation: $E^2 = p^2 c^2 + (m_0 c^2)^2 \implies pc = \sqrt{E^2 - (m_0 c^2)^2} = m_0 c^2 \sqrt{\gamma^2 - 1}$.
+   - $pc = 0.511 \times \sqrt{3^2 - 1} = 0.511 \times \sqrt{8} = 0.511 \times 2.8284 = 1.4453\text{ MeV}$.
+   - $p = 1.445\text{ MeV/c}$. (Correct)
+3. **Speed Ratio ($v/c$):**
+   - Definition: $\gamma = \frac{1}{\sqrt{1 - (v/c)^2}} \implies 1 - \beta^2 = \frac{1}{\gamma^2} \implies \beta = \sqrt{1 - \frac{1}{\gamma^2}}$.
+   - Candidate's formula: $\beta = \sqrt{1 - \frac{1}{\gamma}} = \sqrt{1 - \frac{1}{3}} = \sqrt{\frac{2}{3}} = 0.8165$. (Incorrect formula used: forgot to square $\gamma$).
+   - Correct evaluation: $\beta = \sqrt{1 - \frac{1}{9}} = \sqrt{\frac{8}{9}} = \frac{2\sqrt{2}}{3} \approx 0.9428$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Corrected Part 3 Calculation:**
+  $$\gamma = \frac{1}{\sqrt{1 - \beta^2}} \implies \beta^2 = 1 - \frac{1}{\gamma^2} = 1 - \frac{1}{3^2} = 1 - \frac{1}{9} = \frac{8}{9}$$
+  $$\beta = \frac{v}{c} = \frac{\sqrt{8}}{3} = \frac{2\sqrt{2}}{3} \approx 0.9428$$
+- **Final Corrected Results:**
+  - $\gamma = 3$
+  - $E = 1.533\text{ MeV}$
+  - $p = 1.445\text{ MeV/c}$
+  - $v/c = 0.9428$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always invert $\gamma^2$ when expressing $\beta = v/c$ in terms of the Lorentz factor ($\beta = \sqrt{1 - 1/\gamma^2}$).
+  2. Double-check relativistic velocity limits ($\beta < 1$). $\beta = 0.8165$ for $\gamma = 3$ violates consistency checks since $\gamma = (1 - 0.8165^2)^{-1/2} = 1.73 \neq 3$.
+  3. Box all final sub-part numerical results clearly with correct SI/natural units.
+- **Full-Marks Blueprint:**
+  1. State rest energy and relativistic kinetic energy relation $K = (\gamma-1)m_0 c^2 \implies \gamma = 3$.
+  2. Compute total energy $E = 3(0.511) = 1.533\text{ MeV}$.
+  3. Use energy-momentum invariant $E^2 = p^2c^2 + (m_0 c^2)^2 \implies p = 1.445\text{ MeV/c}$.
+  4. Derive $\beta = \sqrt{1 - 1/\gamma^2} = 0.9428$.
+- **Next-Attempt Drill (5 Min):** Re-solve a similar relativistic electron problem where $K = 3m_0 c^2$ ($\gamma = 4$), computing $\gamma, E, p$, and $v/c$ without algebraic slips in $\beta$.
+
+---
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.6},{"criterion":"accuracy","weight":20,"rating":2.6},{"criterion":"analysis","weight":25,"rating":2.6},{"criterion":"evidence","weight":15,"rating":2.6},{"criterion":"clarity","weight":10,"rating":2.6},{"criterion":"synthesis","weight":5,"rating":2.6}]}
+```

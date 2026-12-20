@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully legible).
+2. **Question Available:** `No` (Question text is explicitly provided in the prompt).
+3. **Complete Submission:** `3a: Yes` (Prompt states: "This is the complete submission.") | `3b: Yes` (Candidate answer includes a structured conclusion).
+4. **Topic Match:** Asked = `Contrast the BCG Growth-Share Matrix with the GE-McKinsey 9-Cell Matrix for corporate portfolio allocation` | Answer = `Compares BCG and GE-McKinsey matrix axes, quadrants, and limitations with a comparative matrix` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Sec:** Management Optional Paper II, Section B (Strategic Management & Corporate Portfolio).
+- **Topic:** Corporate Portfolio Analysis: BCG Growth-Share Matrix vs. GE-McKinsey 9-Cell Matrix.
+- **Marks/Words:** 10 Marks / 150 Words (Candidate answer is concise, ~130 words).
+- **Directive:** Contrast.
+- **Sub-Parts:** Single integrated comparison (Axes, Quadrants, Limitations).
+- **Audit:** Clean comparative matrix provided. Named models and dimensions accurate. Missing 2025–27 Indian corporate portfolio application (e.g., ITC hotel demerger or Tata/Air India resource allocation).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Interview-Grade)*
+- **Breakdown:** Demand: `2.4` | Accuracy: `2.4` | Analysis: `2.4` | Evidence: `2.4` | Clarity: `2.4` | Synthesis: `2.4`
+- **Tags (`03`):** `[Missing P1-P2]`, `[Stale Case / Regime]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** Crisp opening defining the core objective of portfolio allocation across Strategic Business Units (SBUs).
+- **Body:** Excellent comparative markdown table contrasting axes (*Market Growth/Relative Market Share* vs. *Industry Attractiveness/Business Unit Strength*), 4 vs. 9 cells, and core limitations.
+- **Conclusion:** Sharp critique noting BCG's static cash-cow assumption versus GE-McKinsey's multi-factor breadth, though lacks an applied Indian corporate illustration (e.g., ITC capital allocation or Reliance/Tata SBU restructuring).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Underlying Metrics:** BCG uses single-dimension proxies (market share as experience curve advantage); GE-McKinsey uses weighted composite scores across market size, growth, profitability, and competitive positioning.
+2. **Strategic Actionability:** BCG prescribes rigid normative rules (Cash Cows fund Question Marks); GE-McKinsey allows nuanced "Selectivity / Earnings" pathways.
+3. **Indian Corporate Link:** Apply to **ITC Ltd.'s capital allocation strategy**—spinning off capital-intensive hotels (moving out of low-return matrix cells) to focus on high-ROIC FMCG and agri-business portfolios.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add an explicit mention of the **Experience Curve** underpinning BCG.
+  2. Contrast the binary/discrete nature of BCG with the ordinal/weighted scoring of GE-McKinsey.
+  3. Ground the answer in a contemporary Indian corporate case (e.g., **ITC or Tata Group portfolio rebalancing**).
+- **Matrix / Quant Blueprint:**
+  - *BCG:* Market Growth (High/Low) $\times$ Relative Market Share (High/Low) $\to$ Stars, Cash Cows, Question Marks, Dogs.
+  - *GE-McKinsey:* Industry Attractiveness (High/Medium/Low) $\times$ Business Strength (High/Medium/Low) $\to$ 9-Cell Grid.
+- **5-Min Drill:** Draft a 3-column comparative table in 90 seconds covering *Basis of Valuation*, *Dimensionality*, and *Normative Prescription*, followed by a 2-line strategic critique.
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`Text submission`).
+2. **Question Available:** Pass (`Question 7b`).
+3. **Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** Pass (`Asked=[Bartlett-Ghoshal I-R Grid & Perlmutter EPRG] | Answer=[Bartlett-Ghoshal I-R Grid & Perlmutter EPRG] | Match=Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section B (Strategic Management & International Business)
+- **Topic:** International Business Frameworks — Bartlett–Ghoshal I-R Grid & Perlmutter’s EPRG Framework
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Explain
+- **Sub-Parts:** Two explicit sub-parts (1. Bartlett–Ghoshal I-R Grid; 2. Perlmutter's EPRG Framework).
+- **Matrix / Quant Table Audit:** Missing a structured 2x2 matrix for both frameworks; descriptive summary only.
+- **Scholar / Regulatory Audit:** Correctly cites Christopher Bartlett, Sumantra Ghoshal, and Howard Perlmutter, but lacks contemporary Indian MNC grounding (e.g., *Tata Motors/JLR, Bharat Forge, or Dr. Reddy's*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:** `OmittedSubPart=No` | `Matrix/Table=No` | `Critique/P1-P2=No` | `IndianCase=No`
+- **Active Cap:** Good / Interview-Grade tier with 1 missing pillar (`IndianCase=No` / `Missing Matrix`) -> Capped at `Good` tier (`9.0/15` max).
+- **Final Score:** `7.5 / 15` (Average / Good Borderline)
+- **Breakdown:** 
+  - Demand Fulfillment: `2.5 / 5`
+  - Conceptual Accuracy: `3.0 / 4`
+  - Structural Analysis: `1.0 / 5`
+  - Evidence & Grounding: `0.5 / 3`
+- **Pitfall Tags:** `[Missing Matrix / Quant Table]`, `[Stale Case / Regime]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate immediately dives into definitions without a strategic framing hook (e.g., balancing global scale with host-country agility in the "China+1" era).
+- **Body:** 
+  - *Bartlett & Ghoshal:* Correctly identifies the two axes (pressures for cost reduction/global integration vs. local responsiveness) and enumerates the four structural archetypes (*International, Multidomestic, Global, Transnational*). However, it reads like a textbook list without explaining the underlying organizational mechanisms or coordination challenges.
+  - *Perlmutter's EPRG:* Accurately lists the four orientations (*Ethnocentric, Polycentric, Regiocentric, Geocentric*). However, it misses the critical link between corporate philosophy and structural control mechanisms (e.g., HQ centralization vs. regional subsidiary autonomy).
+- **Conclusion:** Abruptly ends without synthesizing how modern Indian multinationals transition from ethnocentric/multidomestic roots toward geocentric transnational networks.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Visual 2x2 Matrices:** Mandatory ASCII 2x2 matrices for both the I-R Grid (Integration vs Responsiveness) and EPRG orientation.
+2. **Indian MNC Grounding:** Link Bartlett–Ghoshal's *Transnational* model to **Tata Motors / Jaguar Land Rover** (leveraging UK engineering design alongside Indian manufacturing scale) or **Dr. Reddy's Laboratories** (global regulatory compliance with regional formulation adaptation).
+3. **P1↔P2 Bridge:** Connect Perlmutter's staffing orientation to Paper I OB concepts—specifically **Edgar Schein’s cultural integration** and **Ulrich’s HRBP** structures across cross-border acquisitions.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a clear 2x2 matrix for Bartlett & Ghoshal (High/Low Pressures) and Perlmutter (Orientation vs Geographic Scope).
+  2. Ground theoretical types in actual Indian MNC strategies (e.g., Tata Group or Bharat Forge).
+  3. Add a critical evaluation of why achieving a *Transnational* posture fails due to coordination costs and administrative drag.
+- **Matrix / Quant Blueprint:**
+  ```text
+  Bartlett & Ghoshal I-R Grid:
+  High Local Responsiveness | Multidomestic      | Transnational
+  Low Local Responsiveness  | International      | Global
+                            +--------------------+--------------------
+                            Low Cost Pressure    High Cost Pressure
+  ```
+- **5-Min Drill:** #1 Tag: `[Missing Matrix / Quant Table]` — Always render explicit 2x2 matrices for strategic typologies in Paper II.
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

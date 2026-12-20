@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Clear text submission).
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** `3a: Yes` (Prompt states: "This is the complete submission.") | `3b: Yes`.
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked = [Thevenin equivalent, circuit reduction, Maximum Power Transfer Theorem] | Answer = [Thevenin equivalent, $R_{th}$, $P_{max}$ computation] | Match = **Yes**.
+  - *Fabrication Check:* The candidate commits severe conceptual inversions (keeping voltage source active as an open circuit, adding parallel resistors as series sum, setting $R_L=0$ for max power instead of $R_L=R_{th}$), which invokes **Guardrail #3 (Fatal Conceptual / Equation Fabrication)**. Because the topic matches Electrical Engineering circuit theory, it is graded under Tier 1 (`1.0–3.5 / 10`), **NEVER** all-zero off-topic.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Sec:** Electrical Engineering Paper I, Section A (Circuit Theory).
+- **Topic:** Thevenin Equivalent & Maximum Power Transfer Theorem.
+- **Marks:** 10M.
+- **Sub-Parts:** Part 1 ($V_{th}$ and $R_{th}$ calculation across $A\text{–}B$), Part 2 (Condition for maximum power and $P_{max}$).
+- **Audit:** Circuit diagram omitted. Multiple fundamental circuit laws violated in both $R_{th}$ calculation and Maximum Power Transfer condition. No units boxed for intermediate values.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`2.5 / 10`** (Band: Tier 1 — Fatal / Equation Fabrication)
+- **Breakdown:** Demand: `0.5/2.5` | Accuracy: `0.5/2.0` | Analysis: `0.5/2.5` | Evidence: `0.3/1.5` | Clarity: `0.4/1.0` | Synthesis: `0.3/0.5`
+- **Tags:** `[Equation Fabrication]`, `[Fatal Conceptual]`, `[Missing Diagram]`, `[Unjustified Step]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Thevenin Voltage ($V_{th}$):** 
+   - Candidate wrote: $V_{th} = 24 \times 6 / (6+3) = 16\text{ V}$.
+   - *Correction:* The voltage divider across the $3\,\Omega$ shunt resistor connected across the $24\text{ V}$ source through the $6\,\Omega$ series resistor is $V_{th} = 24 \times \frac{3}{6+3} = \frac{72}{9} = 8\text{ V}$ (Candidate incorrectly multiplied by the $6\,\Omega$ series resistor instead of the $3\,\Omega$ shunt resistor).
+2. **Thevenin Resistance ($R_{th}$):**
+   - Candidate wrote: $R_{th} = 6 + 3 + 4 = 13\,\Omega$.
+   - *Correction:* To find $R_{th}$, independent voltage sources must be **deactivated (short-circuited)**, not opened. The $6\,\Omega$ resistor is then in parallel with the $3\,\Omega$ shunt resistor, and their combination is in series with the $4\,\Omega$ resistor: $R_{th} = (6 \parallel 3) + 4 = \frac{6 \times 3}{6 + 3} + 4 = 2 + 4 = 6\,\Omega$.
+3. **Maximum Power Transfer ($R_L$ & $P_{max}$):**
+   - Candidate wrote: $R_L = 0\,\Omega$ and $P_{max} = V_{th}^2 / R_{th}$.
+   - *Correction:* Maximum power transfer occurs when **$R_L = R_{th} = 6\,\Omega$** (not $0\,\Omega$). The maximum power formula is $P_{max} = \frac{V_{th}^2}{4 R_{th}} = \frac{8^2}{4 \times 6} = \frac{64}{24} = \frac{8}{3} \approx 2.67\text{ W}$.
+
+---
+
+### 4. Exact Correct Derivation
+1. **Circuit Redraw & $V_{th}$ Calculation:**
+   - With terminals $A\text{–}B$ open-circuited, no current flows through the $4\,\Omega$ series resistor. The voltage across the $3\,\Omega$ shunt resistor is found via voltage division:
+     $$V_{th} = 24 \times \frac{3}{6 + 3} = 8\text{ V}$$
+2. **$R_{th}$ Calculation:**
+   - Deactivate the $24\text{ V}$ independent source by replacing it with a short circuit ($0\text{ V}$).
+   - Looking back into terminals $A\text{–}B$, the $4\,\Omega$ resistor is in series with the parallel combination of the $6\,\Omega$ and $3\,\Omega$ resistors:
+     $$R_{th} = (6 \parallel 3) + 4 = \left(\frac{6 \times 3}{6 + 3}\right) + 4 = 2 + 4 = 6\,\Omega$$
+3. **Maximum Power Transfer:**
+   - For maximum power transfer to the load $R_L$:
+     $$R_L = R_{th} = 6\,\Omega$$
+   - The maximum power delivered is:
+     $$P_{max} = \frac{V_{th}^2}{4 R_{th}} = \frac{8^2}{4 \times 6} = \frac{64}{24} = 2.67\text{ W}$$
+   - **Boxed Final Answer:** $\mathbf{V_{th} = 8\text{ V},\ R_{th} = 6\,\Omega,\ R_L = 6\,\Omega,\ P_{max} = 2.67\text{ W}}$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Source Deactivation Rule:** Always *short-circuit* independent voltage sources (and *open-circuit* independent current sources) when calculating $R_{th}$. Never treat a voltage source as an open circuit.
+  2. **Impedance Combination:** Never add parallel branches as a direct linear sum ($6+3+4$). Use parallel reduction formulas ($R_1 \parallel R_2 = \frac{R_1 R_2}{R_1 + R_2}$).
+  3. **Maximum Power Condition:** Remember that maximum power is transferred when load resistance equals Thevenin resistance ($R_L = R_{th}$), and the denominator for $P_{max}$ is $4R_{th}$, not $R_{th}$.
+- **Full-Marks Blueprint:** Sketch the circuit $\rightarrow$ Open terminals $A\text{–}B$ to find $V_{th}$ $\rightarrow$ Short independent source and combine resistors ($R_{th}$) $\rightarrow$ State Maximum Power Transfer Theorem condition ($R_L = R_{th}$) $\rightarrow$ Compute $P_{max} = V_{th}^2 / (4R_{th})$ with exact units.
+- **5-Min Drill:** Practice finding $V_{th}$, $R_{th}$, and $P_{max}$ for a bridge network with a dependent source to master source deactivation and test-source injection ($V_t/I_t$).
+
+---
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.00},{"criterion":"accuracy","weight":20,"rating":1.00},{"criterion":"analysis","weight":25,"rating":1.00},{"criterion":"evidence","weight":15,"rating":1.00},{"criterion":"clarity","weight":10,"rating":1.00},{"criterion":"synthesis","weight":5,"rating":1.00}]}
+```

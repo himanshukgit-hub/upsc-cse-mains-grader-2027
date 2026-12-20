@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+- **Question Available:** Prompt contains full question and candidate answer (`unresolved - missing question` = No).
+- **Complete Submission:** Explicitly marked as `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard:** Asked: Ideal Brayton cycle performance ($T_2, T_4, w_{\text{net}}, \text{WR}, \eta_{\text{th}}$ and $T\text{-}s$/$p\text{-}v$ diagrams). Answer: Ideal Brayton cycle analysis. `Match = Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Paper II, Section A (Thermodynamics & Gas Turbines).
+- **Topic:** Ideal Brayton Cycle Performance and State Properties.
+- **Marks:** `15M`.
+- **Sub-Parts:** 
+  1. Sketch $T\text{-}s$ and $p\text{-}v$ diagrams.
+  2. Compute $T_2, T_4$, net specific work ($w_{\text{net}}$), work ratio ($\text{WR}$), and thermal efficiency ($\eta_{\text{th}}$).
+- **Diagram Audit:** The candidate provides clear textual formulas and calculations for all required parameters but **completely omits the explicitly requested $T\text{-}s$ and $p\text{-}v$ diagrams**.
+- **Unit & Result Audit:** Units are explicitly stated (`K`, `kJ/kg`), arithmetic is verified, and final values are boxed/summarized cleanly.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.0 / 15`
+- **Breakdown:** 
+  - Setup & Diagram / Assumptions: `2.0 / 3.0` (Missing $T\text{-}s$ and $p\text{-}v$ diagrams)
+  - Governing Relations & State Calculations ($T_2, T_4$): `4.5 / 5.0`
+  - Performance Metrics ($w_{\text{net}}, \text{WR}, \eta_{\text{th}}$): `4.5 / 5.0`
+  - SI Units, Consistency & Limits: `1.0 / 2.0`
+- **Tags:** `[Missing T-s/p-v Diagram]`
+- **Guardrail Note:** Due to the omission of the explicitly requested $T\text{-}s$ and $p\text{-}v$ diagrams, the score is capped according to Guardrail #4 / Tier 4 Good criteria (`<= 13.0/15`).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Compressor Isentropic Expansion/Compression ($1 \rightarrow 2$):**
+   - $T_2 = T_1 r_p^{(\gamma-1)/\gamma} = 300 \times (8)^{0.285714} = 543.43\text{ K}$. (Correct)
+   - $w_c = c_p(T_2 - T_1) = 1.005 \times (543.43 - 300) = 244.65\text{ kJ/kg}$. (Correct)
+2. **Turbine Isentropic Expansion ($3 \rightarrow 4$):**
+   - $T_4 = T_3 / r_p^{(\gamma-1)/\gamma} = 1200 / 1.81145 = 662.45\text{ K}$. (Correct)
+   - $w_t = c_p(T_3 - T_4) = 1.005 \times (1200 - 662.45) = 540.23\text{ kJ/kg}$. (Correct)
+3. **Net Work, Work Ratio & Thermal Efficiency:**
+   - $w_{\text{net}} = w_t - w_c = 540.23 - 244.65 = 295.58\text{ kJ/kg}$. (Correct)
+   - $\text{WR} = w_{\text{net}} / w_t = 295.58 / 540.23 = 0.5471$. (Correct)
+   - $\eta_{\text{th}} = 1 - \frac{1}{r_p^{(\gamma-1)/\gamma}} = 1 - \frac{1}{8^{0.285714}} = 1 - 0.55204 = 0.44796 = 44.80\%$. (Correct)
+4. **Missing Diagrams:** The candidate did not sketch the $T\text{-}s$ and $p\text{-}v$ diagrams for the ideal Brayton cycle, resulting in a minor penalty.
+
+---
+
+### 4. Exact Derivation & Missing Elements
+- **$T\text{-}s$ and $p\text{-}v$ Diagram Layout (Required for Topper Credit):**
+  - **$p\text{-}v$ Diagram:** Two constant-pressure lines ($P_H$ and $P_L$) intersected by two isentropic curves ($1 \rightarrow 2$ compression, $3 \rightarrow 4$ expansion).
+  - **$T\text{-}s$ Diagram:** Two constant-pressure lines diverging upward to the right, with vertical isentropic lines connecting state $1 \rightarrow 2$ and $3 \rightarrow 4$ under the saturation dome context (or air standard open-system equivalent).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Always Include Diagrams:** When a question explicitly requests $T\text{-}s$ and $p\text{-}v$ sketches, draw and label them clearly with state numbers ($1, 2, 3, 4$) to secure full diagram marks.
+2. **State Assumptions:** Explicitly mention steady-flow, ideal gas behavior, constant specific heats ($c_p$), and negligible kinetic/potential energy changes.
+3. **Verify Carnot Ceiling:** Always cross-check that $\eta_{\text{th}} < \eta_{\text{Carnot}}$ ($1 - T_1/T_3 = 1 - 300/1200 = 75\% > 44.80\%$), which confirms physical validity.
+
+- **Blueprint:** State Given $\rightarrow$ Write SFEE equations for $1\text{-}2$ and $3\text{-}4$ $\rightarrow$ Compute temperatures using isentropic relations $\rightarrow$ Calculate $w_c, w_t, w_{\text{net}}, \text{WR}, \eta_{\text{th}}$ $\rightarrow$ Box final answers with SI units.
+- **5-Min Drill:** Practice sketching Brayton $T\text{-}s$ and $p\text{-}v$ diagrams rapidly with proper numbering and pressure bounds.
+
+---
+JSON Math Check: Final_Score=12.0, Max=15 -> target_r=(12.0/15)*4 = 3.20
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.20},{"criterion":"accuracy","weight":20,"rating":3.20},{"criterion":"analysis","weight":25,"rating":3.20},{"criterion":"evidence","weight":15,"rating":3.20},{"criterion":"clarity","weight":10,"rating":3.20},{"criterion":"synthesis","weight":5,"rating":3.20}]}
+```

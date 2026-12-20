@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Plain text candidate answer provided)
+2. **Question Available:** `No` (Question text provided: Di-An-Ab ternary & Bowen's reaction series)
+3. **Complete Submission:** `Yes` (User explicitly stated: "This is the complete submission.")
+4. **Topic Match:** `Yes` (Directly addresses Di-An-Ab ternary phase system, Gibbs phase rule, crystallization paths, and Bowen's reaction series).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Geology Optional Paper II, Section A (Igneous Petrology & Phase Systems)
+- **Topic:** Di-An-Ab Ternary System, Equilibrium vs. Fractional Crystallization, Gibbs Phase Rule, and Bowen's Reaction Series.
+- **Marks / Words:** 20 Marks | Word count: ~280 words (Within the 300-word limit).
+- **Directive:** Trace and Evaluate.
+- **Sub-Parts:** 
+  1. Gibbs Phase Rule application to the Di-An-Ab system.
+  2. Equilibrium vs. Fractional crystallization paths.
+  3. Evaluation of Bowen's reaction series in basaltic magma evolution.
+- **Diagnostic Audit:** The candidate demonstrates strong petrological literacy, accurately applying the condensed Gibbs phase rule ($F = C - P + 1$), distinguishing equilibrium from fractional crystallization (mentioning plagioclase zoning and cotectic migration), and critiquing dry 1-atm models using $P_{H_2O}$ and assimilation. However, **no diagram** (the ternary triangle with isotherms and cotectics) is provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.5 / 20` *(Good Band)*
+- **Breakdown:** Demand: 3.1, Accuracy: 2.5, Analysis: 3.1, Evidence: 1.9, Clarity: 1.3, Synthesis: 0.6 *(Sum = 12.5)*
+- **Tags:** `[Missing Diagram]`, `[Missing P1-P2 Bridge]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening defining the Di-An-Ab ternary as a dry basaltic analog, correctly citing the binary eutectic temperature (`1274°C`) and plagioclase solid solution.
+- **Body — Phase Rule & Crystallization:** The application of the condensed phase rule ($F = C - P + 1$) for $C=3$ is mathematically sound. The distinction between equilibrium crystallization (continuous reaction along cotectics) and fractional crystallization (removal of early crystals, normal zoning, evolution toward the `Di–Ab` eutectic at `~1135°C`) is clearly articulated. *Critical Omission:* Without a sketched ternary triangle showing isothermal contours, the liquidus surface, and 3-phase triangles ($L + Di + Plag$), the geometric proof remains abstract.
+- **Body — Bowen's Reaction Series:** Connects discontinuous and continuous branches to tholeiitic/calc-alkaline trends and critiques dry experiments by introducing water pressure ($P_{H_2O}$) effects and assimilation.
+- **Conclusion:** Crisp and geologically coherent, though it lacks an explicit Indian petrogenetic anchor (e.g., contrasting with Deccan tholeiites or Sittampundi/Chilka anorthosite cumulates).
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Ternary Geometry:** Explicit description of the piercing/eutectic point and the thermal divide separating silica-undersaturated from silica-oversaturated basaltic paths.
+2. **Indian P1↔P2 Link:** Citing Indian anorthosite bodies (e.g., Sittampundi Layered Complex, Tamil Nadu) formed via plagioclase cumulate processes in mafic magma chambers.
+3. **Thermodynamic Refinement:** Mentioning the role of oxygen fugacity ($f_{O_2}$) alongside $P_{H_2O}$ in fractionating iron-rich tholeiitic vs. calc-alkaline magmas (Fenner vs. Bowen trends).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch the ternary phase diagram with boundary curves and liquid migration arrows.
+  2. Detail the exact temperature of the binary endpoints (`Di–An` at `1274°C`, `Di–Ab` at `~1135°C`).
+  3. Bridge Paper II phase petrology to Paper I/II Indian igneous provinces (e.g., Deccan Traps / layered anorthosites).
+- **Topper Skeleton:**
+  1. *Phase Rule Formulation:* $F = C - P + 1$ ($C=3$).
+  2. *Equilibrium Path:* Surface cooling -> plagioclase liquidus -> hit cotectic -> co-crystallization of diopside + plagioclase to invariant point.
+  3. *Fractional Path:* Crystal fractionation -> suppression of reaction -> residual liquid enriched in albite/silica -> normal zoning.
+  4. *Bowen's Critique:* Water pressure, $f_{O_2}$, and open-system AFC (Assimilation-Fractional Crystallization).
+- **Next-Attempt Drill (5 Min):** Practice drawing the `Di–An–Ab` ternary system from memory, marking the `Di–An` binary eutectic (`1274°C`), the `Di–Ab` cotectic, and fractional liquid trajectories in under 90 seconds.
+
+JSON Math Check: Final_Score=12.5, Max=20 -> target_r=(12.5/20)*4 = 2.50
+
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.5},{"criterion":"accuracy","weight":20,"rating":2.5},{"criterion":"analysis","weight":25,"rating":2.5},{"criterion":"evidence","weight":15,"rating":2.5},{"criterion":"clarity","weight":10,"rating":2.5},{"criterion":"synthesis","weight":5,"rating":2.5}]}
+```

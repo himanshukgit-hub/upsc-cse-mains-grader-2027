@@ -1,0 +1,21 @@
+### 0. Pre-Flight Gate Check
+
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** Inspecting the handwritten body text, the handwriting is clear, legible, and well-focused. (`No`)
+2. **Question Available (`unresolved - missing question`):** The question text is fully available ("Explain the importance of the principle of 'complete justice' as outlined in the Indian Constitution..."). (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? (`Yes`)
+   - `3b.` Final visible handwritten line of last image (verbatim): The answer cuts off mid-sentence at the bottom edge (*"...for immunity &..."*). (`No`)
+   - `3c.` Since `3a=Yes` and `3b=No` (the image submission is cut off mid-sentence and incomplete), per Gate 3 instructions: **STOP IMMEDIATELY**, skip Headings 1–5 and marks, ask for the remaining pages/confirmation, and emit the required JSON holding state.
+
+---
+
+### Holding State Evaluation
+
+- **Status:** `pending - incomplete submission`
+- **Paper:** GS-II
+- **Max Marks:** 10
+- **Reasoning:** The submitted image cuts off abruptly after only ~3-4 lines of body text (*"for immunity &..."*), missing the vast majority of the 150-word answer, the judicial rulings sub-part, and the conclusion. Per Exam Mode Gate 3, evaluation cannot proceed on a truncated/incomplete submission without penalizing unfairly or guessing missing text. Please provide the full, uncropped page(s) containing the complete answer to receive a full diagnostic evaluation and score.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-II","max_marks":10,"criteria":[]}
+```

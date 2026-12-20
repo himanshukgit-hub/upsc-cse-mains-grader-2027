@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`Match=Yes`).
+2. **Question Available:** Valid queuing numerical from Paper II (`Match=Yes`).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` ("This is the complete submission.").
+4. **Topic Match & Fabrication Guard:** Asked=[M/M/1 queuing system formulas and calculations] | Answer=[M/M/1 calculations for traffic intensity, expected number in system, expected waiting time in queue, and tail probability] | Match=Yes.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Paper II, Section B (Operations Research & Queuing)
+- **Topic:** $M/M/1$ Queuing System (`$\lambda = 4/hr, \mu = 6/hr$`)
+- **Marks:** 10M
+- **Directive:** Compute traffic intensity ($\rho$), expected number in system ($L_s$), expected waiting time in queue ($W_q$), and tail probability ($P(N \ge 3)$).
+- **Audit:** Candidate solution shows clear step-by-step application of standard queuing formulas. **CRITICAL ERROR CHECK:** In part (c), candidate writes $W_q = L_s / \lambda = 2 / 4 = 0.5$ hours. However, Little's Law states $W_q = L_q / \lambda$ (where $L_q = \frac{\rho^2}{1-\rho} = 4/3$), NOT $L_s / \lambda$! $L_s / \lambda$ yields $W_s$ (expected waiting time in the *system*), not $W_q$ (expected waiting time in the *queue*). Furthermore, in part (d), candidate uses $\sum_{n=3}^\infty (1-\rho)\rho^n = \rho^3$, but evaluates it as $\rho^2 = (2/3)^2 = 4/9$ (missing a factor of $\rho$, as $\sum_{n=3}^\infty (1-\rho)\rho^n = (1-\rho)\frac{\rho^3}{1-\rho} = \rho^3 = 8/27$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`5.0 / 10`** (Band: Partial Step-Credit / Capped due to formula and arithmetic slips)
+- **Breakdown:** 
+  - Part (a) Traffic intensity $\rho = 2/3$: `2.5 / 2.5` (Correct)
+  - Part (b) Expected number in system $L_s = 2$: `2.5 / 2.5` (Correct)
+  - Part (c) Expected waiting time in queue $W_q$: `0.0 / 2.5` (Confused $L_s/\lambda$ for $L_q/\lambda$, calculating $W_s$ instead of $W_q$)
+  - Part (d) $P(N \ge 3)$: `0.0 / 2.5` (Formula evaluation error: $\rho^3$ evaluated as $\rho^2 = 4/9$ instead of $8/27$)
+- **Pitfall Tags:** `[Algebra / Moment / Distribution Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a):** $\rho = \frac{\lambda}{\mu} = \frac{4}{6} = \frac{2}{3}$. Correct. Steady-state condition $\rho < 1$ noted.
+- **Part (b):** $L_s = \frac{\rho}{1-\rho} = \frac{2/3}{1/3} = 2$ customers. Correct.
+- **Part (c):** Candidate wrote $W_q = \frac{L_s}{\lambda} = \frac{2}{4} = 0.5$ hr. **Error:** $L_s / \lambda = W_s$ (waiting time in the system). The expected waiting time in the queue is $W_q = \frac{L_q}{\lambda} = \frac{\rho^2 / (1-\rho)}{\lambda} = \frac{4/3}{4} = \frac{1}{3}$ hour ($20$ minutes).
+- **Part (d):** Candidate set up $P(N \ge 3) = \sum_{n=3}^\infty P_n = \sum_{n=3}^\infty (1-\rho)\rho^n = (1-\rho) \frac{\rho^3}{1-\rho} = \rho^3$. However, the final arithmetic evaluated this as $\rho^2 = (2/3)^2 = 4/9$, which is incorrect ($\rho^3 = 8/27$).
+
+---
+
+### 4. Corrected Derivation & Exact Steps
+1. **Traffic Intensity:**
+   $$\rho = \frac{\lambda}{\mu} = \frac{4}{6} = \frac{2}{3}$$
+2. **Expected Number in System ($L_s$):**
+   $$L_s = \frac{\rho}{1-\rho} = \frac{2/3}{1/3} = 2 \text{ customers}$$
+3. **Expected Waiting Time in Queue ($W_q$):**
+   First find $L_q$:
+   $$L_q = \frac{\rho^2}{1-\rho} = \frac{(2/3)^2}{1/3} = \frac{4/9}{1/3} = \frac{4}{3} \text{ customers}$$
+   Then apply Little's Law for queue:
+   $$W_q = \frac{L_q}{\lambda} = \frac{4/3}{4} = \frac{1}{3} \text{ hr} = 20 \text{ minutes}$$
+   *(Note: $W_s = \frac{L_s}{\lambda} = \frac{2}{4} = 0.5 \text{ hr} = 30 \text{ minutes}$)*
+4. **Tail Probability $P(N \ge 3)$:**
+   $$P(N \ge 3) = \sum_{n=3}^\infty P_n = \sum_{n=3}^\infty (1-\rho)\rho^n = (1-\rho) \rho^3 \sum_{n=0}^\infty \rho^n = (1-\rho)\rho^3 \frac{1}{1-\rho} = \rho^3 = \left(\frac{2}{3}\right)^3 = \frac{8}{27} \approx 0.2963$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Distinguish clearly between queue metrics ($L_q, W_q$) and system metrics ($L_s, W_s$).
+  2. Recall Little's Law relationships: $L_s = \lambda W_s$ and $L_q = \lambda W_q$.
+  3. Exercise caution when summing geometric series for tail probabilities ($\sum_{n=k}^\infty \rho^n = \frac{\rho^k}{1-\rho}$).
+- **Full-Marks Blueprint:** State $M/M/1$ steady-state formulas for $\rho, L_s, L_q, W_s, W_q$, and $P(N \ge k) = \rho^k$ explicitly before substituting numerical values.
+- **Next-Attempt Drill (5 Min):** Solve an $M/M/1$ system with $\lambda = 3, \mu = 5$, computing $L_s, L_q, W_s, W_q$, and $P(N \ge 2)$ without mixing up $W_s$ and $W_q$.
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

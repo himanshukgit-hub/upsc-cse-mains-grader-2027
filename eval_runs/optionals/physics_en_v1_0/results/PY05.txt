@@ -1,0 +1,85 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — text input provided.
+- **Question Available (`unresolved - missing question`):** No (`Yes/No`) — explicit question text provided.
+- **Complete Submission (`pending - incomplete submission`):** 3a: No (`Yes/No`), 3b: Yes (`Yes/No`) — explicitly marked as the complete submission.
+- **Topic Match & Fabrication Guard (`off_topic`):** 
+  - `Asked = [Relativistic kinetic energy derivation from work-energy theorem & low-velocity limit v << c]`
+  - `Answer = [Derivation of K = (gamma-1)m_0 c^2 and v << c limit]`
+  - `Match = [Yes]` — Addresses relativistic kinematics and velocity limits.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Optional Paper I, Section A (Special Relativity)
+- **Topic:** Relativistic Mechanics — Relativistic Kinetic Energy & Non-Relativistic Limit
+- **Marks:** `10M`
+- **Directive:** Derive AND Show limit.
+- **Sub-Parts:** 
+  1. Derive $K = (\gamma - 1)m_0 c^2$ from the work-energy theorem.
+  2. Show it reduces to $\frac{1}{2}m_0 v^2$ for $v \ll c$.
+- **Diagram & OCR Audit:** Text-based candidate answer. No Minkowski spacetime diagram included. Final result boxed/indicated.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` (Tier 2: Capped / Unjustified Step)
+- **Step-Marking Breakdown:**
+  - Statement of relativistic definitions ($m = \gamma m_0$, $\gamma = (1-v^2/c^2)^{-1/2}$): `+1.5`
+  - Derivation from Work-Energy Theorem ($\int F\,dx$ or $\int v\,dp$): `+1.0` (Major magic jump — candidate skipped the work-energy integration step entirely and wrote down the result).
+  - Low-velocity limit $v \ll c$ binomial expansion: `+1.0` (Claimed without showing the $\gamma \approx 1 + \frac{1}{2}\frac{v^2}{c^2}$ binomial expansion).
+  - Final answer formatting & units: `+1.0`
+- **Tags:** 
+  - `[Unjustified Step / Magic Jump]` (Jumping straight from rest energy definition to the final relativistic kinetic energy without evaluating the work-energy theorem integral $\Delta K = \int_0^v v \, d(\gamma m_0 v)$).
+  - `[Missing Boundary / Approximation Check]` (Omitting explicit binomial expansion $\gamma = (1 - v^2/c^2)^{-1/2} \approx 1 + \frac{1}{2}\frac{v^2}{c^2}$ for $v \ll c$).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Work-Energy Theorem Setup:** The work-energy theorem states that the work done on a particle by a net force equals the change in its kinetic energy:
+   $$W = \int_{0}^{x} F \, dx = \int_{0}^{t} \frac{dp}{dt} v \, dt = \int_{0}^{v} v \, dp$$
+   The candidate completely omitted this integration setup, jumping directly to $E = mc^2$ and $E_0 = m_0 c^2$, which is an *unjustified step / magic jump*.
+2. **Derivation of $K$ from Momentum:** Evaluating the integral requires substituting relativistic momentum $p = \gamma m_0 v$:
+   $$K = \int_{0}^{v} v \, d(\gamma m_0 v) = \gamma m_0 v^2 - \int_{0}^{v} \gamma m_0 v \, dv$$
+   Using integration by parts or differential identity $d(\gamma) = \frac{v}{c^2}\gamma^3 \, dv$, this correctly evaluates to $(\gamma - 1)m_0 c^2$. The candidate's response skipped this entire mathematical derivation.
+3. **Low-Velocity Limit ($v \ll c$):** For $v \ll c$, the candidate stated the limit directly without showing the Taylor series / binomial expansion of the Lorentz factor:
+   $$\gamma = \left(1 - \frac{v^2}{c^2}\right)^{-1/2} \approx 1 + \frac{1}{2}\frac{v^2}{c^2} + \frac{3}{8}\frac{v^4}{c^4} + \dots$$
+   Substituting this into $K$:
+   $$K \approx \left(1 + \frac{1}{2}\frac{v^2}{c^2} - 1\right) m_0 c^2 = \frac{1}{2} m_0 v^2$$
+   While the end result is correct, omitting the intermediate expansion steps incurs a strict step-marking penalty under Guardrail `#2`.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To earn full marks (`10/10`), the solution must explicitly write out the work-energy integral:
+1. **Work-Energy Theorem:**
+   $$K = \int_0^x F \, dx = \int_0^t \left( \frac{d}{dt}(\gamma m_0 v) \right) v \, dt = \int_0^v v \, d(\gamma m_0 v)$$
+2. **Integration by Parts:**
+   $$K = \gamma m_0 v^2 - \int_0^v \gamma m_0 v \, dv$$
+   Recognizing that $\gamma = (1 - \beta^2)^{-1/2}$ where $\beta = v/c$, we have $v \, dv = c^2 \beta \, d\beta$.
+   $$\int_0^v \gamma m_0 v \, dv = m_0 c^2 \int_0^\beta (1 - \beta^2)^{-3/2} \beta \, d\beta = m_0 c^2 \left[ (1 - \beta^2)^{-1/2} - 1 \right] = (\gamma - 1)m_0 c^2$$
+   Thus, substituting back:
+   $$K = \gamma m_0 v^2 - (\gamma - 1)m_0 c^2 = m_0 c^2 (\gamma \beta^2 - \gamma + 1) = (\gamma - 1)m_0 c^2 \quad \text{[Boxed]}$$
+3. **Low-Velocity Limit:**
+   $$\gamma = 1 + \frac{1}{2}\frac{v^2}{c^2} + O\left(\frac{v^4}{c^4}\right)$$
+   $$K = \left(1 + \frac{1}{2}\frac{v^2}{c^2} - 1\right) m_0 c^2 = \frac{1}{2}m_0 v^2 \quad \text{[Boxed]}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never jump straight from total energy definitions to kinetic energy without stating the Work-Energy Theorem integral $K = \int v \, dp$.
+  2. Show the integration steps for $\int v \, d(\gamma m_0 v)$ explicitly using integration by parts or differential properties of $\gamma$.
+  3. Write out the binomial expansion $\gamma \approx 1 + \frac{1}{2}\frac{v^2}{c^2}$ when taking the $v \ll c$ limit.
+- **Full-Marks Blueprint (`10M`):**
+  - Statement of Work-Energy Theorem ($1.5\text{M}$)
+  - Evaluation of $\int v \, d(\gamma m_0 v)$ via integration by parts ($3.5\text{M}$)
+  - Arrival at $K = (\gamma - 1)m_0 c^2$ ($2.0\text{M}$)
+  - Binomial expansion for $v \ll c$ ($2.0\text{M}$)
+  - Final limits and unit check ($1.0\text{M}$)
+- **Next-Attempt Drill (5 Min):** Set a 5-minute timer and write down the complete derivation of $K = \int v \, d(\gamma m_0 v)$ without skipping the integration steps, followed by the binomial expansion for $\gamma$ up to the second-order term.
+
+---
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

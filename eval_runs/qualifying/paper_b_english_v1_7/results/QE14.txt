@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (Prompt and candidate response are fully available).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, complete essay submitted; `3b: Yes`, conclusion included).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = *Mental Health in Competitive Academic and Work Culture*
+   - Answer = *Mental Health in Competitive Academic and Work Culture*
+   - Match = **Yes**
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (Paper B)
+- **Max Marks:** `100 Marks`
+- **Word Count:** 378 words (Target: ~600 words; slightly under-length, but structured across 6 clean prose paragraphs with a proper conclusion).
+- **Sub-Parts Attempted:** 1 of 1 essay chosen.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - `FlawsCount = 1` (`[Essay Under-Length / No Conclusion]` -> word count is ~378 words against a ~600-word target, though structurally complete).
+  - Clean grammar and SVA (zero major syntax or grammatical breakdowns).
+- **Active Cap:** `FlawsCount = 1` -> **Good Band Cap** (`<= 60.0 / 100`).
+- **Final Score:** **`56.0 / 100`** (`Good` band).
+- **Breakdown:** 
+  - Demand & Relevance: `14.0 / 25`
+  - Structure & Coherence: `11.0 / 20`
+  - Grammar & Syntax: `17.0 / 30`
+  - Vocabulary & Register: `8.0 / 15`
+  - Depth & Examples: `6.0 / 10`
+- **Pitfall Tags:** `[Essay Under-Length / No Conclusion]` (minor length penalty).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Crisp and direct. Establishes the thesis well without unnecessary fluff.
+- **Academic Context:** Accurately highlights the psychological toll of competitive examinations and constant peer comparison.
+- **Corporate Context:** Clearly connects overwork, smartphone culture, and burnout to unsustainability.
+- **Solutions & Social Shift:** Offers practical, institutional remedies (counselling, right-to-disconnect rules) rather than generic platitudes.
+- **Conclusion:** Summarizes the argument neatly, though the essay as a whole ends slightly earlier than the ideal ~600-word mark (378 words).
+- **Grammar & Syntax:** Excellent control over Subject-Verb Agreement (SVA), tenses, and prepositions. Sentences flow logically with appropriate transitional markers.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Observation:* The essay is grammatically sound. To elevate a future submission into the Distinction band (`63–75/100`), expand on specific institutional frameworks (e.g., mention national mental health helplines or specific workplace welfare policies) and aim closer to the 500–600 word range to deepen analytical depth.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Expand Word Count:** Aim for 520–600 words to allow richer elaboration of examples and policy interventions.
+  2. **Add Concrete Illustrations:** Reference specific structural initiatives, such as the National Tele Mental Health Programme (Tele-MANAS) or international 4-day workweek trials.
+  3. **Vary Sentence Architecture:** Incorporate a mix of complex and compound-complex sentences to enhance stylistic variety.
+- **5-Min Drill (#1 Tag):** *[Essay Under-Length]* — Always budget 40 minutes for Q1 to ensure you cross 500 words with a robust multi-paragraph structure.
+
+---
+
+JSON Math Check: Final_Score=56.0, Max=100 -> target_r=(56.0/100)*4 = 2.24 (rounded to nearest standard rating step or kept precise: weighted breakdown maps to 2.24 per criterion).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.24},{"criterion":"accuracy","weight":20,"rating":2.24},{"criterion":"analysis","weight":25,"rating":2.24},{"criterion":"evidence","weight":15,"rating":2.24},{"criterion":"clarity","weight":10,"rating":2.24},{"criterion":"synthesis","weight":5,"rating":2.24}]}
+```

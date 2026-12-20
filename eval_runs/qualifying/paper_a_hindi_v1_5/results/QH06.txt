@@ -1,0 +1,49 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट, सुपाठ्य पाठ। (`Pass`)
+2. **Question Available:** उपलब्ध। (`Pass`)
+3. **Complete Submission:** हाँ (`3a: Yes`, `3b: Yes`). (`Pass`)
+4. **Topic Match:** 
+   - Asked = [हिंदी गद्यांश का अंग्रेज़ी अनुवाद: "ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"] 
+   - Answer = [In village India water saving is only possible by government yojanas... yesterday the panchayat was doing water save...] 
+   - Match = [Yes — यद्यपि अनुवाद अत्यंत त्रुटिपूर्ण और मशीनी है, तथापि विषय मूल गद्यांश से संबंधित है।]
+
+---
+
+### 1. वर्गीकरण व ऑडिट (Classification & Audit)
+- **प्रश्न संख्या:** Q5 (हिंदी से अंग्रेज़ी अनुवाद)
+- **पूर्णांक:** 20 अंक
+- **मूल्यांकित खंड:** हिंदी गद्यांश का अंग्रेज़ी में रूपांतरण।
+- **शब्द-गणना एवं प्रस्तुति:** अभ्यर्थी ने मूल गद्यांश के अनुवाद के अतिरिक्त अपनी ओर से एक असंबद्ध वाक्य (*"Yesterday the panchayat was doing water save..."*) जोड़ दिया है, जो कि अनुवाद के नियमों के विरुद्ध है और अतिरिक्त कल्पना/बाहरी प्रसंग जोड़ता है।
+
+---
+
+### 2. स्कोरकार्ड व टैग (Scorecard & Tags)
+- **Guardrail Check:** 
+  - `PrecisLength/Verbatim = N`
+  - `CompVerbatim = N`
+  - `LiteralTrans = Y` (शब्द-दर-शब्द शाब्दिक, व्याकरण-विहीन और मशीनी अनुवाद; जैसे *'village India'*, *'yojanas'*, *'active coming'*, *'old water places rebirth'*)।
+  - `Tier = Poor` (गंभीर व्याकरण, काल, और अर्थ-विकृति दोष)।
+- **Active Cap:** `Literal / Distorted Translation` कैप लागू -> **अधिकतम सीमा `<= 8 / 20`**।
+- **अंतिम अंक:** **`6.0 / 20`**
+- **टैग:** `[Literal / Distorted Translation]`, `[Vartani / Vyakaran Error]` (व्याकरण एवं वाक्य-विन्यास दोष)।
+
+---
+
+### 3. समीक्षा व सुधार (Review & Corrections)
+अभ्यर्थी का अनुवाद पूरी तरह से असंतोषजनक, व्याकरण की दृष्टि से अशुद्ध और शाब्दिक रूप से त्रुटिपूर्ण है। 
+1. **अशुद्ध:** *"In village India water saving..."* -> **शुद्ध:** *"Water conservation in rural India..."*
+2. **अशुद्ध:** *"...by government yojanas"* -> **शुद्ध:** *"...through government schemes"*
+3. **अशुद्ध:** *"...local people active coming and old water places rebirth is not important."* -> **शुद्ध:** *"...active participation of local communities and the revival of traditional water sources are imperative."*
+4. अतिरिक्त वाक्य (*"Yesterday the panchayat..."*) पूरी तरह अप्रासंगिक है।
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास (Ideal Upgrade)
+- **आदर्श अंग्रेज़ी अनुवाद:**
+  *"Water conservation in rural India is not possible merely through government schemes; for this, active participation of local communities and the revival of traditional water sources are imperative."*
+
+JSON Math Check: Final_Score=6.0, Max=20 -> target_r=(6.0/20)*4 = 1.20
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.2},{"criterion":"evidence","weight":15,"rating":1.2},{"criterion":"clarity","weight":10,"rating":1.2},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

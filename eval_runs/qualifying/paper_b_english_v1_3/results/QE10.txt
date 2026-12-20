@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible`: No)
+2. **Question Available:** Pass (`unresolved - missing question`: No)
+3. **Complete Submission:** Pass (`pending - incomplete submission`: Yes — candidate text provided completely)
+4. **Topic Match:** Asked = Media Literacy in the Age of Disinformation | Answer = Media Literacy in the Age of Disinformation | Match = Yes
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~395 words (Slightly under-length, but maintains a complete multi-paragraph essay structure with intro, body paragraphs, and conclusion).
+- **Sub-Parts Attempted:** 1 essay on the chosen topic.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste=N`
+  - `VerbatimLifting=N`
+  - `PervasiveGrammar=Y` (Multiple recurring Subject-Verb Agreement errors, preposition slips, and article mistakes throughout the text).
+  - `OmittedSubPart=N`
+  - `Tier=` **Average / Borderline** (Capped due to recurring grammatical lapses and moderate length).
+- **Active Cap:** Maximum `48.0 / 100` for Average band with grammar friction.
+- **Final Score:** **`44.0 / 100`**
+- **Score Breakdown:**
+  - Demand & Relevance (25M): `12.5 / 25`
+  - Structure & Coherence (20M): `10.0 / 20`
+  - Grammar, Syntax & Mechanics (30M): `11.0 / 30`
+  - Vocabulary & Register (15M): `6.5 / 15`
+  - Depth & Examples (10M): `4.0 / 10`
+- **Pitfall Tags:** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length / No Conclusion]` (mildly short at ~395w).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introductory Paragraph:** Contains a fundamental Subject-Verb Agreement error (*"smartphones and social media has"* instead of *have*), and an article omission (*"While internet"* instead of *While the internet*). The thesis introducing media literacy as vital for democracy is sound.
+- **Body Paragraph 1 & 2:** Good paragraphing and logical flow addressing fact-checking and algorithmic echo chambers. However, repeated grammatical slips occur (*"messaging apps uses"* instead of *use*, *"platforms shows"* instead of *show*).
+- **Body Paragraph 3 & 4:** Identifies stakeholder responsibility (tech companies, government, citizens). Contains article and preposition errors (*"In the India"* instead of *In India*, *"one of the major challenge"* instead of *one of the major challenges*).
+- **Conclusion:** Summarizes the arguments neatly, though vocabulary remains somewhat repetitive ("very useful", "digital world").
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Original:* "In the twenty-first century, smartphones and social media has changed..."
+- *Corrected:* "In the twenty-first century, smartphones and social media **have** changed..."
+- *Original:* "Many viral posts on messaging apps uses emotional words..."
+- *Corrected:* "Many viral posts on messaging apps **use** emotional words..."
+- *Original:* "In the India, many people in villages use internet..."
+- *Corrected:* "In **India**, many people in villages use **the** internet..."
+- *Original:* "One of the major challenge is..."
+- *Corrected:* "One of the major **challenges** is..."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Master Subject-Verb Agreement:** Ensure plural compound subjects (*smartphones and social media*) take plural verbs (*have*), and singular subjects take singular verbs (*app uses*).
+2. **Watch Articles & Prepositions:** Avoid dropping definite articles before *internet* and eliminate redundant articles before proper nouns (*in India*, not *in the India*).
+3. **Expand Depth and Word Count:** Aim closer to the 540–660 word target to allow for more nuanced policy analysis and concrete examples.
+- **5-Min Drill (#1 Tag):** `[Pervasive Grammar / SVA Failure]` — Before final submission, spend 5 minutes checking every subject against its verb to catch third-person singular `-s` mismatches and compound subject errors.
+
+---
+
+JSON Math Check: Final_Score=44.0, Max=100 -> target_r=(44.0/100)*4 = 1.76
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.76},{"criterion":"accuracy","weight":20,"rating":1.76},{"criterion":"analysis","weight":25,"rating":1.76},{"criterion":"evidence","weight":15,"rating":1.76},{"criterion":"clarity","weight":10,"rating":1.76},{"criterion":"synthesis","weight":5,"rating":1.76}]}
+```

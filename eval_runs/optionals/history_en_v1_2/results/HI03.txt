@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No` — text is fully readable).
+2. **Question Available (`unresolved - missing question`):** No (`No` — question text and candidate response are fully available).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` — prompt explicitly states: *"This is the complete submission."*).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - `Asked = [Mauryan Empire administrative nature based on inscriptions and historiography]`
+   - `Answer = [Babur, 1526 CE, Ain-i-Akbari, Samudragupta, Uttaramerur, Arthashastra, Iqta, Romila Thapar, Indian Feudalism, Burton Stein, Permanent Settlement, Megasthenes, Tarikh-i-Firuz Shahi]`
+   - `Match = [Yes]` *(Note: The answer contains catastrophic chronological and source fabrications, but it addresses the Mauryan administrative prompt; therefore, Guardrail #3 applies rather than off-topic zeroing).*
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** History Paper I, Section A (Ancient India — Mauryan Empire Administration).
+- **Question Specs:** 10 Marks | Target ~150 Words.
+- **Directive:** Examine (Administrative nature based on epigraphic sources and historiography).
+- **Density Audit:** 
+  - Historians Mentioned: Romila Thapar (misattributed book/thesis), Burton Stein (anachronistic application).
+  - Primary Sources / Inscriptions: *Arthashastra*, *Ain-i-Akbari*, Uttaramerur copper-plates, *Tarikh-i-Firuz Shahi*. *(All severely misattributed or cross-period swapped).*
+  - Map / Spatial Context: None.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Below Average / Severe Fabrication Capped)*
+- **5-Dimension Breakdown:**
+  - Demand Fulfillment: `0.3 / 2.5`
+  - Historical Accuracy: `0.2 / 2.0`
+  - Historiographical Analysis: `0.3 / 2.5`
+  - Primary Sources & Evidence: `0.2 / 1.5`
+  - Structure & Clarity: `0.3 / 1.0`
+  - Continuity & Synthesis: `0.2 / 0.5`
+- **Pitfall Tags:** 
+  - `[Chronology / Source / Historian Fabrication]`
+  - `[GS-ification / NCERT Narration]` *(compounded by wild chronological and textual scrambling)*
+  - `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Catastrophically anachronistic and factually inverted. Dates the Mauryan Empire to **1526 CE** (Babur / First Battle of Panipat) and places it in Magadha under Mughal-Sultanate frameworks.
+- **Body & Evidence:** Mangles nearly every primary text and epigraphic record in Indian history: attributes Kautilya's *Arthashastra* to Ashoka (claiming it advocated forced Brahmanical sacrifice and Delhi Sultanate *Iqta* feudalism); credits Samudragupta with Chola *Uttaramerur* copper-plates; misattributes Romila Thapar's thesis to *Indian Feudalism* (1965 — actually R.S. Sharma's work); forces Burton Stein's South Indian *Segmentary State* model and British *Permanent Settlement* revenue collectors into ancient Pataliputra; and claims Megasthenes wrote *Tarikh-i-Firuz Shahi* (Barani's 14th-century Persian chronicle).
+- **Conclusion:** Completely hallucinates an anti-iron and anti-maritime decree by Megasthenes, completely missing the actual administrative nature of the Mauryan centralized bureaucracy, *Mahamatras*, *Samahartri/Sannidhata*, and Ashokan *Dhamma-mahamatras* as revealed through actual edicts.
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Actual Primary Epigraphy:** Ashokan Major Rock Edicts (**MRE V & XIII**, **Pillar Edict VII**) detailing *Dhamma-mahamatras* and provincial administration (*Kumara/Aryaputra* at Ujjain and Takshashila).
+2. **Kautilya's *Arthashastra*:** The *Adhyakshas* (superintendents of state departments like mint, agriculture, mines) and the centralized *Samahartri* (revenue collection) vs. *Sannidhata* (treasury) machinery.
+3. **Historiographical Debate:** **Romila Thapar's** core-periphery model (*Ashoka and the Decline of the Mauryas*) contrasting metropolitan bureaucratic control in Magadha with unequal peripheral integration.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strict Chronological & Textual Discipline:** Never cross-contaminate ancient texts (*Arthashastra*, Megasthenes' *Indica*) with medieval chronicles (*Tarikh-i-Firuz Shahi*, *Ain-i-Akbari*) or colonial tenures (*Permanent Settlement*).
+  2. **Anchor in Real Epigraphy:** Cite specific Ashokan edicts (**Maski, Girnar, Kandahar**) rather than misattributing copper-plates (*Uttaramerur* belongs to Chola king Parantaka I).
+  3. **Deploy Correct Historians:** Pair Romila Thapar's core-periphery thesis with Kautilya's statecraft rather than confusing it with R.S. Sharma's feudalism thesis.
+
+- **Topper Skeleton (10M / 150w):**
+  - **Intro:** Define Mauryan administration as a centralized bureaucratic apparatus resting on agrarian expansion and royal control, as outlined in Kautilya's *Arthashastra*.
+  - **Core Administration:** Centralized departments (*Adhyakshas*), provincial governance via princes (*Kumara*), and the supervisory role of *Mahamatras*.
+  - **Epigraphic Insight:** Ashoka's Rock Edicts (**MRE VI** on royal accessibility and **PE VII** on *Dhamma*) indicating paternalistic moral governance.
+  - **Historiography:** **Romila Thapar's** Metropolitan–Core–Periphery model balancing centralized extraction in Magadha with ritual and administrative decentralization in distant provinces.
+  - **Conclusion:** Synthesis of bureaucratic centralism and ideological legitimation (*Dhamma*).
+
+- **Next-Attempt Drill (5 Min):** Write a 5-bullet summary on how Ashoka's *Dhamma* functioned as an administrative tool of imperial integration across diverse peripheral provinces without fabricating dates or texts.
+
+---
+
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"HIST-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.6},{"criterion":"accuracy","weight":20,"rating":0.6},{"criterion":"analysis","weight":25,"rating":0.6},{"criterion":"evidence","weight":15,"rating":0.6},{"criterion":"clarity","weight":10,"rating":0.6},{"criterion":"synthesis","weight":5,"rating":0.6}]}
+```

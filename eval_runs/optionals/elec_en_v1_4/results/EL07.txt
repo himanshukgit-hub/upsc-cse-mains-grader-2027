@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt clearly contains Question 5c (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and ends cleanly after the derivation of $V_0$ (`pending - incomplete submission` = No).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = *Single-phase fully controlled bridge rectifier (average output voltage $V_0$, load current $I_0$, input power factor)*.
+   - Answer = *Derivation of $V_0$ and calculation for $V_0$ given $V_s=230\text{ V}, \alpha=30^\circ$, but **omits** $I_0$ and input power factor calculations*.
+   - Match = **Yes**. (Valid power electronics analysis, but an **omitted sub-part**).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper I — Section B (`Power Electronics & Electric Drives`)
+- **Topic:** Single-Phase Fully Controlled Bridge Rectifier ($RL$ load, continuous current)
+- **Marks:** 10 Marks
+- **Directive:** Derive average output voltage $V_0$, and calculate $I_0$ and input power factor.
+- **Sub-Parts & Audit:** 
+  - Part 1: Derivation of $V_0$ (Attempted and executed correctly).
+  - Part 2: Calculation of $I_0$ (Omitted).
+  - Part 3: Calculation of input power factor (Omitted).
+- **Units & Formatting:** Units included for $V_m$ and $V_0$ ($\text{V}$). Missing circuit/waveform sketch and final calculations for $I_0$ and $\text{pf}$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10`
+- **Breakdown:** 
+  - Derivation & setup of $V_0$: `3.5 / 5.0`
+  - Calculation of $I_0$ & input power factor: `0.0 / 5.0` (Omitted sub-parts)
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Diagram / Waveform]`
+- **Guardrails Applied:** **Guardrail #2 (`[Omitted Sub-Part]` -> CLAMP `<= 5.0 / 10`)** is strictly enforced because the candidate completely skipped calculating $I_0$ and input power factor despite solving the derivation part accurately.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Setup & Schematic:** Candidate correctly identified SCR conduction intervals ($\alpha$ to $\pi+\alpha$), but omitted the required bridge schematic and $v_o, i_s$ waveforms.
+2. **Derivation of $V_0$:** Integration limits and trigonometric expansion $\cos(\pi+\alpha) = -\cos\alpha$ leading to $V_0 = \frac{2V_m}{\pi}\cos\alpha$ are mathematically rigorous and correct.
+3. **Numerical Substitution for $V_0$:** $V_m = \sqrt{2}\times 230 = 325.27\text{ V}$; $V_0 = \frac{2\times 325.27}{\pi}\cos 30^\circ = 179.33\text{ V}$ is accurate.
+4. **Omitted Sub-Parts ($I_0$ and $\text{pf}$):** Candidate stopped immediately after $V_0$, failing to compute $I_0 = V_0 / R = 179.33 / 10 = 17.93\text{ A}$ and input power factor $\text{pf} = \frac{V_0 I_0}{V_s I_s} = \frac{2\sqrt{2}}{\pi}\cos\alpha \approx 0.780$ lagging.
+
+---
+
+### 4. Exact Derivation & Omitted Sections
+- **Complete Derivation of $V_0$ (Provided by Candidate):**
+  $$V_0 = \frac{1}{\pi}\int_{\alpha}^{\pi+\alpha} V_m\sin(\omega t)\,d(\omega t) = \frac{V_m}{\pi}\left[-\cos(\omega t)\right]_{\alpha}^{\pi+\alpha} = \frac{2V_m}{\pi}\cos\alpha$$
+  Substituting $V_m = 230\sqrt{2} = 325.27\text{ V}$ and $\alpha = 30^\circ$:
+  $$V_0 = \frac{2 \times 325.27}{\pi} \cos(30^\circ) = 207.07 \times 0.8660 = 179.33\text{ V}$$
+
+- **Omitted Section (Required for Full Marks):**
+  1. **Load Current $I_0$:** Since the load is $R = 10\,\Omega$ with continuous ripple-free current:
+     $$I_0 = \frac{V_0}{R} = \frac{179.33\text{ V}}{10\,\Omega} = 17.93\text{ A}$$
+  2. **Input Power Factor:** Assuming continuous ripple-free load current ($i_s$ is a square wave of amplitude $I_0$ and duration $\pi$ per half-cycle), source RMS current $I_s = I_0 = 17.93\text{ A}$, and active power $P = V_0 I_0 = 179.33 \times 17.93 = 3215.9\text{ W}$.
+     $$\text{pf} = \frac{P}{V_s I_s} = \frac{3215.9}{230 \times 17.93} = \frac{2\sqrt{2}}{\pi}\cos\alpha = \frac{2\sqrt{2}}{\pi}(0.8660) = 0.780\text{ (lagging)}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Never Leave Sub-Parts Unanswered:** Read the full question prompt thoroughly before writing; answering only Part 1 caps your score at $\le 50\%$ regardless of how clean the derivation is.
+2. **Include Rectifier Waveforms:** Always sketch the bridge circuit and $v_o(\omega t)$ and $i_s(\omega t)$ waveforms to earn full presentation credit.
+3. **Complete Numerical Loops:** Always evaluate load current ($I_0$) and power factor ($\text{pf}$) when demanded by the directive.
+
+- **Blueprint for Full Marks (10M):** 
+  - Circuit schematic & $v_o, i_s$ waveforms (`2M`)
+  - Rigorous integration and derivation of $V_0 = \frac{2V_m}{\pi}\cos\alpha$ (`4M`)
+  - Calculation of $I_0 = V_0/R$ with units (`2M`)
+  - Derivation/calculation of input power factor $\text{pf} = \frac{2\sqrt{2}}{\pi}\cos\alpha$ (`2M`)
+- **5-Min Drill:** Practice 1-phase fully controlled and half-controlled bridge rectifier derivations with $R$ and $RL$ loads under both continuous and discontinuous conduction modes.
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

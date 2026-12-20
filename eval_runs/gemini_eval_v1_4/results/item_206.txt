@@ -1,0 +1,26 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Pixel Sharpness:** `No` (Handwriting is legible, clear ink against ruled paper; watermark present but does not obscure body text).
+2. **Question Available:** `Yes` (Provided in prompt: *"While discrimination against women is universal, its forms and impacts differ across regions. Illustrate."*).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"As a result, we see the migrant labors from Northern India working in agricultural fields of Kerala & Tamil Nadu."`? `Yes`
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay:** `No` (10-marker GS-I question).
+5. **Topic Match:** 
+   - Asked Prompt Topic = `Regional differences in forms and impacts of discrimination against women` | Image Answer Topic = `Demographic divergence and population stabilization between Northern and Southern states of India (Bihar TFR vs. Kerala TFR, education, migration)` | Match = **No**.
+   - **CRITICAL MISMATCH:** The candidate's handwritten response answers an entirely different question (on North-South demographic divergence) than the asked prompt (on regional differences in violence/discrimination against women). Per instructions: **"IGNORE any different question printed inside the image! If Match = No -> STOP IMMEDIATELY, skip Headings 1–5, do NOT evaluate/praise the unrelated image topic, state mismatch (Final Score: 0 / Max), emit ONLY the ALL-ZERO JSON."**
+
+---
+
+### Mismatch Notice & Scorecard
+- **Asked Question:** *While discrimination against women is universal, its forms and impacts differ across regions. Illustrate.* (GS-I Society)
+- **Answered Content:** North-South demographic divergence (TFR, literacy, migration between Bihar and Kerala).
+- **Match Status:** `Off-Topic / Question Mismatch`
+- **Final Score:** **0 / 10**
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.00
+```json
+{"status":"rated","paper":"GS-I","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

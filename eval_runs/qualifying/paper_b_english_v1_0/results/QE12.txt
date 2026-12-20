@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `Pass` (Plain text input provided).
+- **2. Question Available:** `Pass` (Précis writing prompt and passage provided).
+- **3. Complete Submission:** `Pass` (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match:** `Asked=[Urban heat islands, causes, and mitigation] | Answer=[Urban heat islands, causes, and mitigation] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Word Count:** 240 words
+- **Target Précis Word Count (~1/3rd):** 80 words (Acceptable zone: `72 – 88 words`)
+- **Candidate Word Count:** 75 words
+- **Deviation Percentage:** $-6.25\%$ (Within the ideal `±10%` tolerance zone)
+- **Sub-Parts Attempted:** Single Précis passage
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammarErrors=No | SubPartOmitted=No -> Active Cap: None`
+- **Final Score:** `52.5 / 75` (Distinction / Safe Margin)
+- **Breakdown:**
+  - Core Idea Retention & Completeness (25M): `18.0 / 25`
+  - Word-Limit Compliance (15M): `13.5 / 15` (75 words for ~80w target is excellent)
+  - Own Words & Indirect 3rd-Person Voice (20M): `14.0 / 20`
+  - Coherence, Flow & Grammar (15M): `11.0 / 15`
+- **Tags:** `[]` (Clean submission, no major penalties triggered)
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Ideas Captured:** The candidate successfully identifies the primary causes of urban heat islands (concrete/asphalt trapping heat, lack of nocturnal cooling), the resultant public health and infrastructural strains (heat stress, surging AC demand on power grids), and key remedial measures (reflective roofs, native trees, permeable pavements, zoning for water bodies/wind corridors).
+- **Word Limit & Condensation:** At 75 words, the candidate hits the sweet spot near the 1/3rd target (~80 words), avoiding both overflow penalties and excessive truncation.
+- **Paraphrasing & Voice:** The candidate avoids verbatim block-copying and successfully synthesizes the passage in the 3rd person. Phrasing like *"Cities experience higher temperatures..."* and *"Traditional planning worsens this..."* demonstrates independent restatement of the source text.
+- **Grammar & Flow:** The prose flows logically from problem to impact to solution. Minor syntax polishing could elevate the register further, but grammatical accuracy is sound throughout.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate Précis (75 words):**
+  > "Cities experience higher temperatures than rural areas because concrete, asphalt, and limited greenery trap heat and prevent cooling at night. This causes heat-related illness among workers and the elderly, while rising air-conditioner usage strains power grids and releases more heat. Traditional planning worsens this by favouring paved roads over greenery. Solutions include reflective roofs, native trees, permeable pavements, and zoning rules that protect water bodies and wind paths to cool cities affordably."
+- **Model Distinction Rewrite (~80 words):**
+  > "Dense urban construction and sparse vegetation trap solar heat, creating urban heat islands that impair nocturnal cooling and aggravate health risks. This intensifies electricity demand and grid strain. Traditional planning exacerbates these effects by prioritizing impervious surfaces. Mitigating urban warming requires passive cooling strategies—such as reflective coatings, urban forestry, and permeable pavements—alongside zoning reforms that protect natural wind corridors and water bodies, thereby enhancing climate resilience cost-effectively."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Elevate Vocabulary:* Substitute basic verbs like *"experience"* or *"favouring"* with sharper formal collocations (*"generate"*, *"exacerbate"*).
+  2. *Connective Flow:* Use transitional cohesive devices (e.g., *"consequently"*, *"furthermore"*) to bind the problem-solution sequence tighter.
+  3. *Precision:* Ensure all minor supporting details (like worker vulnerability vs. overall heat-stress morbidity) are compressed into concise, umbrella economic/social terms.
+- **5-Min Drill:** Practicing 1/3rd condensation drills on editorial columns to reduce word counts by exactly 65–70% while preserving all causal links.
+
+---
+
+JSON Math Check: Final_Score=52.5, Max=75 -> target_r=(52.5/75)*4 = 2.80
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

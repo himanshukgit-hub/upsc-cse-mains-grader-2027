@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear (`No`).
+2. **Question Available:** Available (`No`).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - Asked = [Electrical Engineering Paper I - Maximum Power Transfer Theorem for a DC resistive network using Thevenin's equivalent] 
+   - Answer = [Mauryan administrative apparatus, Ashoka, Kautilya's Arthashastra, Rock Edict XIII, Kalinga war, Bherighosha to Dhammaghosha] 
+   - Match = [No — Unrelated humanities/history subject submitted for an Electrical Engineering STEM optional question]
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** ELEC Paper I, Section A (Circuit Theory)
+- **Topic:** Maximum Power Transfer Theorem & Thevenin Equivalent
+- **Marks:** 10M
+- **Directive:** State and prove
+- **Audit:** Complete off-topic submission. The candidate has submitted a historical essay on the Mauryan Empire and Emperor Ashoka's administration instead of circuit theory equations, Thevenin equivalents, or power optimization derivations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` (Off-Topic / Complete Subject Mismatch)
+- **Breakdown:** 
+  - Setup & Schematic: `0.0 / 2.5`
+  - Derivation & Proof: `0.0 / 5.0`
+  - Units & Final Conclusion: `0.0 / 2.5`
+- **Tags:** `[Off-Topic / Subject Mismatch]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Missing entirely. No Thevenin equivalent circuit with load resistor $R_L$ presented.
+- **Equations, Signs & Units:** No circuit equations, partial derivatives, or power relations ($P_L = I^2 R_L$) written.
+- **Margins & Final Check:** Zero technical content corresponding to Electrical Engineering Circuit Theory.
+
+---
+
+### 4. Exact Correct Derivation (Reference Standard)
+1. **Statement:** Maximum power is delivered to a load resistor $R_L$ connected across a DC network represented by its Thevenin equivalent ($V_{th}, R_{th}$) when $R_L = R_{th}$.
+2. **Thevenin Representation:** A linear two-terminal DC network is replaced by a voltage source $V_{th}$ in series with resistance $R_{th}$, delivering power to load $R_L$.
+3. **Power Equation:** 
+   $$P_L = I^2 R_L = \left(\frac{V_{th}}{R_{th} + R_L}\right)^2 R_L$$
+4. **Differentiation for Maximum Power:** 
+   $$\frac{dP_L}{dR_L} = V_{th}^2 \left[ \frac{(R_{th} + R_L)^2 - 2R_L(R_{th} + R_L)}{(R_{th} + R_L)^4} \right] = 0$$
+   $$(R_{th} + R_L) [R_{th} + R_L - 2R_L] = 0 \implies R_{th} - R_L = 0 \implies R_L = R_{th}$$
+5. **Second Derivative Test:** $\frac{d^2 P_L}{dR_L^2}\Big|_{R_L=R_{th}} < 0$, confirming maximum power.
+6. **Maximum Power Value:** $P_{max} = \frac{V_{th}^2}{4 R_{th}}$ with an efficiency of $\eta = 50\%$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure you are answering the correct paper and question number (do not mix up History/Humanities optional answers with STEM Electrical Engineering booklets).
+  2. Always start circuit theorems with a clear Thevenin equivalent schematic showing $V_{th}$, $R_{th}$, and load $R_L$.
+  3. Show complete calculus derivation ($\frac{dP_L}{dR_L} = 0$) rather than merely quoting the final result $R_L = R_{th}$.
+- **Full-Marks Blueprint:** Statement $\to$ Thevenin circuit diagram $\to$ Power expression $P_L(R_L)$ $\to$ First derivative equated to zero $\to$ Second derivative negative check $\to$ $P_{max}$ formula and efficiency $\eta = 50\%$.
+- **5-Min Drill:** Practice deriving $R_L = R_{th}$ and $P_{max} = V_{th}^2/(4R_{th})$ within 4 minutes including circuit diagrams for both DC and AC (complex load) cases.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.0
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

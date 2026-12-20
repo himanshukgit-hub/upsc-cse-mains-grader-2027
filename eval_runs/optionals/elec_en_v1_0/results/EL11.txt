@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean typed input (`Yes`).
+2. **Question Available:** Complete prompt and question provided (`Yes`).
+3. **Complete Submission:** Explicitly confirmed as complete submission (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = `Electrical Machines - 3-Phase Induction Motor Power Flow` | Answer = `Induction motor slip, rotor copper loss, mechanical power, rotor frequency, and torque calculations` | Match = `Yes`. (Valid Electrical Engineering topic, no fabrication guard triggered).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper I, Section B (Energy Conversion / Electrical Machines)
+- **Topic:** 3-phase Induction Motor Power Flow & Torque
+- **Marks:** 15M
+- **Directive:** Compute slip $s$, rotor copper loss $P_{cu,r}$, mechanical power developed $P_{mech}$, shaft torque $T_{sh}$, and rotor frequency $f_r$.
+- **Audit:** The candidate correctly computes synchronous speed, slip, rotor copper loss, mechanical power, and rotor frequency. However, in Step 6 (Shaft Torque), the candidate makes a **formula/unit slip** by dividing mechanical power directly by $N_r$ in rpm instead of converting to mechanical angular velocity $\omega_r = \frac{2\pi N_r}{60}$ (or using $T = \frac{P_{ag}}{\omega_s}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.5 / 15` *(Tier 4: Good / Minor Slip)*
+- **Breakdown:** Setup & Slip (`3.0/3.0`) + Power Flow (`4.0/4.0`) + Rotor Frequency (`2.0/2.0`) - Torque Conversion Slip (`-2.5/4.0`) + Units & Presentation (`2.0/2.0`) = `11.5 / 15`.
+- **Tags:** `[Sign / Unit / pu Slip]`, `[Missing IC / Margin Check]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Synchronous Speed & Slip:** 
+   - $N_s = \frac{120 \times 50}{4} = 1500\text{ rpm}$. 
+   - $s = \frac{1500 - 1440}{1500} = 0.04$. **(Correct)**
+2. **Power Flow Equations:** 
+   - Air-gap power $P_{ag} = 30\text{ kW}$.
+   - Rotor copper loss $P_{cu,r} = s \cdot P_{ag} = 0.04 \times 30\text{ kW} = 1.2\text{ kW}$. **(Correct)**
+   - Mechanical power developed $P_{mech} = (1-s)P_{ag} = 0.96 \times 30\text{ kW} = 28.8\text{ kW}$. **(Correct)**
+3. **Rotor Frequency:** 
+   - $f_r = s \cdot f = 0.04 \times 50 = 2\text{ Hz}$. **(Correct)**
+4. **Shaft Torque Calculation (The Slip):**
+   - Candidate wrote: $T = \frac{28800}{1440} = 20\text{ N}\cdot\text{m}$.
+   - **Correction:** Torque must be computed using angular speed $\omega_r = \frac{2\pi N_r}{60} = \frac{2\pi \times 1440}{60} = 48\pi \approx 150.796\text{ rad/s}$.
+   - Correct shaft torque: $T_{sh} = \frac{P_{mech}}{\omega_r} = \frac{28800}{48\pi} = \frac{600}{\pi} \approx 190.99\text{ N}\cdot\text{m}$. (Alternatively, $T = \frac{P_{ag}}{\omega_s} = \frac{30000}{50\pi} = 190.99\text{ N}\cdot\text{m}$).
+
+---
+
+### 4. Exact Correct Derivation
+1. **Synchronous Speed ($N_s$):**
+   $$N_s = \frac{120 f}{P} = \frac{120 \times 50}{4} = 1500\text{ rpm}\quad (\omega_s = 50\pi\text{ rad/s})$$
+2. **Slip ($s$):**
+   $$s = \frac{N_s - N_r}{N_s} = \frac{1500 - 1440}{1500} = 0.04\text{ (or } 4\%)$$
+3. **Rotor Copper Loss ($P_{cu,r}$):**
+   $$P_{cu,r} = s \cdot P_{ag} = 0.04 \times 30\text{ kW} = 1.2\text{ kW} = 1200\text{ W}$$
+4. **Mechanical Power Developed ($P_{mech}$):**
+   $$P_{mech} = (1 - s)P_{ag} = (1 - 0.04) \times 30\text{ kW} = 28.8\text{ kW} = 28800\text{ W}$$
+5. **Rotor Frequency ($f_r$):**
+   $$f_r = s \cdot f = 0.04 \times 50 = 2.0\text{ Hz}$$
+6. **Shaft Torque ($T_{sh}$):**
+   $$\omega_r = \frac{2\pi N_r}{60} = \frac{2\pi \times 1440}{60} = 48\pi\text{ rad/s} \approx 150.796\text{ rad/s}$$
+   $$T_{sh} = \frac{P_{mech}}{\omega_r} = \frac{28800}{48\pi} = \frac{600}{\pi} \approx 190.99\text{ N}\cdot\text{m}$$
+   *(Cross-check via air-gap power: $T_{sh} = \frac{P_{ag}}{\omega_s} = \frac{30000}{50\pi} = \frac{600}{\pi} = 190.99\text{ N}\cdot\text{m}$)*.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always convert rotational speed from rpm ($N$) to angular velocity in rad/s ($\omega = \frac{2\pi N}{60}$) when computing torque ($T = P/\omega$).
+  2. State the induction motor power-flow ratio explicitly ($P_{ag} : P_{cu,r} : P_{mech} = 1 : s : 1-s$) to secure maximum marks.
+  3. Include a per-phase equivalent circuit diagram showing the rotor resistance split $\frac{R_2'}{s} = R_2' + R_2'\left(\frac{1-s}{s}\right)$.
+- **Full-Marks Blueprint:** Definition of $N_s$ $\to$ Slip calculation $\to$ Power-flow ratios $\to$ Rotor copper loss & mechanical power $\to$ Rotor frequency $\to$ Synchronous angular speed $\omega_s$ & Torque computation $T = P_{ag}/\omega_s$ with exact units ($\text{N}\cdot\text{m}$).
+- **5-Min Drill for Torque Conversion:** Never divide power in Watts directly by speed in rpm; always multiply rpm by $\frac{2\pi}{60}$ to obtain $\text{rad/s}$ before dividing power.
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.2},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":3.2}]}
+```

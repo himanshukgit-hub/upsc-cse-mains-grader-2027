@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Yes` (Readable text provided).
+- **Gate 2 (Question Available):** `Yes` (All 5 sub-questions and full passage provided).
+- **Gate 3 (Complete Submission):** `Yes` (`3a: Yes`, `3b: Yes` via explicit prompt statement).
+- **Gate 4 (Topic Match):** `Asked=[Q2 Reading Comprehension on Scientific Paradigms] | Answer=[Answers to all 5 comprehension questions based on the passage] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total, 5 sub-questions × `15 Marks` each).
+- **Format:** Candidate provided exact direct answers corresponding to questions (a) through (e).
+- **Paraphrasing Audit:** The candidate has committed **100% verbatim lifting** across all five sub-questions, copying full sentences directly from the source passage without any attempt to paraphrase or use their own words.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = N` (N/A for Q2)
+  - `VerbatimLifting = Yes` (**Triggered Guardrail 2**)
+  - `PervasiveGrammar = No`
+  - `OmittedSubPart = No`
+  - `Tier = Poor / Guardrail Capped`
+  - **Active Cap:** `Maximum 6.0 / 15` per sub-question (`<= 40%` rule under Guardrail 2). Total Q2 Score capped at **`30.0 / 75`**.
+- **Final Score:** `30.0 / 75` (`Poor` / `Guardrail Capped`)
+- **Breakdown:** 
+  - Sub-question (a): `6.0 / 15`
+  - Sub-question (b): `6.0 / 15`
+  - Sub-question (c): `6.0 / 15`
+  - Sub-question (d): `6.0 / 15`
+  - Sub-question (e): `6.0 / 15`
+- **Pitfall Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **General Observation:** While the candidate's answers accurately locate the correct information from the passage, they completely fail the core requirement of UPSC CSE Paper B Q2: **"answer all five questions in your own words."**
+- **Sub-Questions (a) to (e):** Every single answer is a direct, word-for-word copy-paste of a complete sentence from the passage. UPSC penalizes verbatim lifting severely because it demonstrates an inability to synthesize and rearticulate text independently, reducing reading comprehension to a mere transcription exercise.
+
+---
+
+### 4. Model Rewrites (Proper Own-Words Paraphrasing)
+- **(a) Trajectory:** Scientific advancement is non-linear, alternating between steady, structured problem-solving phases and radical conceptual upheavals.
+- **(b) Paradigm role:** During standard scientific work, an established framework acts as a guiding blueprint that sets acceptable experimental boundaries and valid inquiries.
+- **(c) Crisis trigger:** A crisis arises when unexplained contradictions continually build up until scientists lose faith in the current theoretical structure.
+- **(d) New paradigm:** A successful successor framework restructures existing data using entirely novel foundational premises.
+- **(e) Consensus factors:** Beyond pure reasoning, agreements in science are shaped by demographic shifts, institutional pushback, and the elegance or visual appeal of competing models.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never copy-paste sentences:** Always extract the core meaning and translate it into fresh sentence structures and synonyms.
+2. **Break down compound clauses:** Restructure complex sentences from the passage into direct, active, and concise statements.
+3. **Practice paraphrasing drills:** Regularly convert editorial paragraphs into 30-word summaries using 100% original wording.
+- **5-Min Drill:** `#1 [Comprehension Verbatim Lifting]` — Re-read any comprehension answer; if more than two consecutive words match the source text, rewrite the entire sentence using synonyms.
+
+---
+
+### JSON Math Check & Output
+- Final Score = `30.0`, Max = `75`
+- Target Rating Formula: `(30.0 / 75) * 4 = 1.60`
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

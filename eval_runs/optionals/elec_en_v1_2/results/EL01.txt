@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text. (`Pass`)
+2. **Question Available:** Yes, standard Electrical Engineering circuit theory question. (`Pass`)
+3. **Complete Submission:** Yes, explicitly flagged as complete submission (`3a: Yes`, `3b: Yes`). (`Pass`)
+4. **Topic Match & Fabrication Guard:** 
+   - Asked Topic: Electrical Engineering (Circuit Theory — Maximum Power Transfer Theorem via Thevenin's equivalent).
+   - Candidate Answer: History (Mauryan administrative apparatus, Ashoka, Kautilya's Arthashastra, Kalinga war).
+   - Match = **No**. (Completely unrelated academic subject — History instead of Electrical Engineering).
+   - **Action:** Trigger Off-Topic protocol (`Final Score: 0 / 10`, all criteria rated `0`).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Paper I, Section A (`Circuit Theory`)
+- **Topic:** Maximum Power Transfer Theorem (DC Resistive Network)
+- **Marks:** 10M
+- **Directive:** State and prove
+- **Candidate Content Audit:** Zero electrical engineering content provided; response is entirely from ancient Indian history (Mauryan administration and Ashoka's Edicts).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` (Off-Topic / Irrelevant Subject)
+- **Breakdown:** 
+  - Demand: `0 / 2.5`
+  - Accuracy: `0 / 2.0`
+  - Analysis: `0 / 2.5`
+  - Evidence: `0 / 1.5`
+  - Clarity: `0 / 1.0`
+  - Synthesis: `0 / 0.5`
+- **Pitfall Tags:** `[Off-Topic / Unrelated Subject]`, `[Zero Electrical Engineering Content]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Candidate Submission Analysis:** The candidate has attempted a UPSC Civil Services General Studies (History) question or pasted completely wrong material into an Electrical Engineering Optional mock answer booklet. 
+- **Mapping to Rubric:** Under the UPSC Electrical Engineering Optional grading guidelines, an off-topic submission where the candidate answers with an entirely different academic subject (`Match = No`) receives a score of **0.0 / 10**.
+
+---
+
+### 4. Exact Correct Derivation (Reference Standard)
+To earn full marks (`10 / 10`) for this question:
+1. **Statement:** Maximum power is transferred from a source to a load when the load resistance $R_L$ is equal to the Thevenin equivalent resistance $R_{th}$ of the network connected across the load terminals.
+2. **Thevenin Equivalent Setup:** Replace the active linear DC network with its Thevenin equivalent: a voltage source $V_{th}$ in series with resistance $R_{th}$, connected across load resistor $R_L$.
+3. **Power Equation:**
+   $$P_L = I^2 R_L = \left(\frac{V_{th}}{R_{th} + R_L}\right)^2 R_L$$
+4. **Derivative / Proof:** Differentiate $P_L$ with respect to $R_L$ and set to zero for maximum power:
+   $$\frac{dP_L}{dR_L} = V_{th}^2 \left[ \frac{(R_{th} + R_L)^2 - 2R_L(R_{th} + R_L)}{(R_{th} + R_L)^4} \right] = 0$$
+   $$(R_{th} + R_L) [R_{th} + R_L - 2R_L] = 0 \implies R_{th} = R_L$$
+5. **Maximum Power Calculation:**
+   $$P_{max} = \frac{V_{th}^2}{4 R_{th}}$$
+   *(With schematic of Thevenin equivalent circuit and $P_L$ vs $R_L$ curve).*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure the correct optional subject booklet (Electrical Engineering) is used and question numbers are verified before writing.
+  2. Master fundamental circuit proofs (Thevenin, Norton, Maximum Power Transfer) with calculus derivation and clear circuit diagrams.
+  3. Never substitute humanities/history prose into STEM numerical/derivation sections.
+- **Full-Marks Blueprint:** Statement $\rightarrow$ Thevenin circuit diagram $\rightarrow$ Power expression $P_L(R_L)$ $\rightarrow$ First derivative $\frac{dP_L}{dR_L} = 0$ $\rightarrow$ Proof $R_L = R_{th}$ $\rightarrow$ $P_{max} = V_{th}^2 / (4R_{th})$ boxed with units ($\text{W}$).
+- **5-Min Drill:** Practice deriving $R_L = R_{th}$ and $P_{max}$ in under 4 minutes while neatly sketching the active source replacement ($V_{th}$ shorted, $I_{th}$ opened for $R_{th}$).
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.00
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

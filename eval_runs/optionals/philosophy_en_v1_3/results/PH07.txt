@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is typed candidate answer, fully legible).
+2. **Question Available:** `No` (Question text is explicitly provided in the prompt).
+3. **Complete Submission:** `3a: Yes` (Prompt states: "This is the complete submission.") | `3b: No` (The candidate's answer is abruptly cut off and lacks the second part of the prompt: Aristotle's critical evaluation of Plato's Theory of Ideas, such as the Third Man argument and *in re* immanence).
+4. **Topic Match:** `Asked = Plato's Theory of Ideas and Aristotle's Objections | Answer = Plato's Theory of Ideas (Forms) exposition only | Match = Yes` (The candidate addresses the first sub-part accurately, but omits the second explicit sub-part due to incompleteness).
+
+*Note on Gate 3 & Scoring:* Because the submission cuts off mid-way and completely misses Aristotle's objections, it triggers the **Omitted Sub-Part Cap (`≤40%`)**. The maximum possible score for a 10M question missing half of its explicit demand is **`4.0 / 10`**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Philosophy Paper I, Section A (Western Philosophy)
+- **Topic:** Plato’s Theory of Forms & Aristotle’s Critique
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Explain & Critically Evaluate
+- **Sub-Parts:** (1) Explain Plato's Theory of Ideas; (2) Evaluate Aristotle's objections. *(Sub-part 2 entirely omitted in submission)*
+- **Technical & Sanskrit/Greek Terminology Used:** *Doxa*, *episteme*, *topos noetos*, *methexis*, *mimesis*, *anamnesis*.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`4.0 / 10`** *(Below Average / Capped)*
+- **5-Dimension Breakdown:**
+  - Demand: `1.6 / 4`
+  - Accuracy: `1.6 / 4`
+  - Analysis: `1.6 / 4`
+  - Evidence: `1.6 / 4`
+  - Clarity: `1.6 / 4`
+  - Synthesis: `1.6 / 4`
+- **Active Diagnostic Pitfall Tags:**
+  - `[Sub-Part Ignored / Imbalanced]` — Omitted the entire second half of the prompt concerning Aristotle's objections.
+  - `[Directive Misread]` — Treated *"Critically Evaluate"* as a purely descriptive exposition.
+  - `[Word-Limit / Time-Pressure Breach]` — Answer cuts off early (~115 words), leaving no room for the critical evaluation.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent philosophical hook. Framing Plato's project as a reconciliation of Heraclitus (*flux*) and Parmenides (*permanence*) is precise, scholarly, and immediately establishes the correct epistemological-metaphysical backdrop.
+- **Body Paragraph:** The candidate uses accurate Platonic terminology (*doxa*, *episteme*, *topos noetos*, *methexis*, *mimesis*, *anamnesis*, *Form of the Good*). The exposition of the epistemological ascent and metaphysical status of Forms is tight and well-articulated.
+- **Critical Evaluation (Missing):** The answer abruptly stops after explaining Plato. It completely fails to examine Aristotle's objections as demanded by the prompt—such as Aristotle's critique of transcendent forms (*in re* immanence / hylomorphism), the **Third Man Argument** (*Triton Anthropos* in *Metaphysics*), and the emptiness of metaphorical terms like *methexis* (*"empty words and poetic metaphors"*). Consequently, the script hits the **Omitted Sub-Part Cap (`≤40%`)**.
+
+---
+
+### 4. Missed High-Yield Philosophy Additions
+1. **Aristotle's *Hylomorphism*:** Contrast Plato's transcendent separate Forms (*chora*) with Aristotle's *in re* immanent forms (Form and Matter inseparable).
+2. **Third Man Argument (*Triton Anthropos*):** Explain how if a Form and its participating particulars share a common characteristic, an infinite regress of secondary Forms is required to explain them.
+3. **Criticism of Participation:** Aristotle's critique in *Metaphysics* that *methexis* (*participation/imitation*) explains nothing causally and relies on empty rhetoric.
+4. **Comparative Bridge:** Link Plato's transcendent Forms to *Nyaya-Vaisesika* universals (*Samanya*) or *Advaita Vedanta's* transcendent *Brahman* vs. empirical particulars (*Nama-rupa*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave a sub-part blank:* Budget your 150 words across both demands (e.g., 75w exposition, 75w critique).
+  2. *Incorporate Aristotle swiftly:* Keep the Platonic overview concise to ensure space for at least two of Aristotle's formal objections.
+  3. *Use precise technical phrasing:* Mention Aristotle's *Metaphysics* critique of *methexis* explicitly.
+
+- **Topper Skeleton (150w Model):**
+  - **Plato's Metaphysic (60w):** Transcendent *topos noetos*, universal *Ideas* distinct from particulars via *methexis*.
+  - **Aristotle's Critique (70w):** Rejects transcendent separation (*chora*); asserts form is *in re* (*hylomorphism*). Deploys the *Third Man Argument* (infinite regress) and dismisses *mimesis* as poetic metaphor.
+  - **Synthesis (20w):** Aristotle grounds universals in immanent reality, shifting focus from transcendent ontology to empirical-causal science.
+
+- **Next-Attempt Drill (5 Min):** Write a 150-word answer to the exact same prompt, forcing yourself to stop Plato's exposition at word 70 and dedicate the remaining 80 words exclusively to Aristotle's Third Man Argument and *hylomorphism*.
+
+---
+
+```json
+{"status":"rated","paper":"PHIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

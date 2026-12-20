@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** Clear text transcription provided. (`Pass`)
+- **Question Available (`unresolved - missing question`):** Question is fully specified. (`Pass`)
+- **Complete Submission (`pending - incomplete submission`):** Marked as complete submission (`3a: Yes`, `3b: Yes`). (`Pass`)
+- **Topic Match & Fabrication Guard (`off_topic`):** Asked = Orthogonal cutting analysis (Merchant's circle, shear angle, friction angle, shear force, shear stress) | Answer = Orthogonal cutting analysis | Match = **Yes**. (`Pass`)
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper & Section:** Mechanical Engineering Paper I (Section B — Manufacturing Science)
+- **Topic:** Metal Cutting — Merchant's Orthogonal Cutting Analysis
+- **Marks:** 15M
+- **Directive:** Draw Merchant's force circle and determine shear angle $\phi$, friction angle $\beta$, shear force $F_s$, and shear stress $\tau_s$.
+- **Audit:** The candidate provides a rigorous analytical breakdown, including correct formulas, intermediate substitutions, precise numerical evaluations, unit conversions, resultant invariance checks ($R = 1292.44\text{ N}$), and physical/Merchant-theory comparisons. While the prompt explicitly asked to "draw Merchant's force circle", the candidate describes the geometric construction textually but omits the actual schematic diagram. Per Guardrail #5, this keeps the script in Tier 4 (Good Rigor, bounded at `<=13.0/15`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **13.0 / 15** *(Tier 4: Good Rigor)*
+- **Breakdown:** 
+  - Setup & Diagram / Assumptions: `2.0 / 3.0` (Missing sketched Merchant's force circle diagram)
+  - Governing Equations & Derivation: `5.5 / 6.0` (Impeccable trigonometric formulations)
+  - Numerical Substitution & SI Units: `3.5 / 4.0` (Exact conversions and invariance checks)
+  - Dimensionless / Physical Check & Sub-Parts: `2.0 / 2.0` (Complete sub-parts and Merchant deviation discussion)
+- **Tags:** `[Missing FBD / T-s]`, `[Missing Sketch]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Assumptions:** The candidate explicitly outlines orthogonal cutting assumptions and describes the Merchant circle components. However, omitting the physical graphic of the circle with $R, F_c, F_t, F, N, F_s, F_n, \alpha, \phi, \beta$ prevents full Topper credit (`13.5–15.0/15`).
+2. **Shear Angle ($\phi$):** $r = 0.25 / 0.50 = 0.50$. $\tan\phi = \frac{0.5\cos 10^\circ}{1 - 0.5\sin 10^\circ} = 0.53922 \implies \phi = 28.33^\circ$. **Mathematically exact.**
+3. **Friction Angle ($\beta$):** $\mu = \tan\beta = \frac{480 + 1200\tan 10^\circ}{1200 - 480\tan 10^\circ} = 0.62006 \implies \beta = 31.80^\circ$. **Mathematically exact.**
+4. **Shear Force ($F_s$) & Shear Stress ($\tau_s$):** $F_s = 1200\cos 28.33^\circ - 480\sin 28.33^\circ = 828.41\text{ N}$. Area $A_s = \frac{2.0 \times 0.25}{\sin 28.33^\circ} = 1.0535\text{ mm}^2$. $\tau_s = \frac{828.41}{1.0535} = 786.36\text{ MPa}$. **Mathematically exact and unit-consistent.**
+5. **Invariance & Theory Check:** Resultant verification $\sqrt{F_s^2 + F_n^2} = 1292.44\text{ N} = R$ confirms internal consistency. Merchant minimum-energy check $2\phi + \beta - \alpha = 78.47^\circ \neq 90^\circ$ demonstrates excellent engineering insight into real vs. ideal cutting.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To elevate this answer to a full **15.0/15 Topper** standard, the candidate should include a cleanly labeled sketch of **Merchant's Force Circle**:
+- Draw the orthogonal rake face inclined at rake angle $\alpha$ to the vertical.
+- Plot cutting force $F_c$ (horizontal) and thrust force $F_t$ (vertical) to form the resultant force vector $R = \sqrt{F_c^2 + F_t^2}$.
+- Construct the circle on $R$ as diameter.
+- Show shear force $F_s$ and normal force $F_n$ acting along and normal to the shear plane at angle $\phi$ from the cutting velocity vector.
+- Show friction force $F$ and normal force $N$ acting along and normal to the rake face.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Always Sketch the Geometric Construct:** Whenever a question explicitly requests "draw Merchant's force circle", a clear, hand-drawn diagram with labeled axes, forces, and angles is mandatory.
+2. **Verify Angle Units:** Ensure intermediate calculator modes (Degrees vs. Radians) are strictly monitored during trigonometric inversions.
+3. **State Sign Conventions:** Briefly note the force transformation equations derived from resolution along the shear plane and rake face.
+
+- **Full-Marks Blueprint:** Diagram + Assumptions + Exact Step-by-Step Trig Equations + Invariance Check + Merchant Deviation Note + Boxed SI Units.
+- **5-Min Drill:** Practice drawing Merchant's circle freehand in under 45 seconds, ensuring proper geometric placement of $\alpha$, $\phi$, and $\beta$.
+
+---
+JSON Math Check: Final_Score=13.0, Max=15 -> target_r=(13.0/15)*4 = 3.47
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.47},{"criterion":"accuracy","weight":20,"rating":3.47},{"criterion":"analysis","weight":25,"rating":3.47},{"criterion":"evidence","weight":15,"rating":3.47},{"criterion":"clarity","weight":10,"rating":3.47},{"criterion":"synthesis","weight":5,"rating":3.47}]}
+```

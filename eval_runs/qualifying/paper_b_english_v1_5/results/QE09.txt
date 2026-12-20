@@ -1,0 +1,83 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (`"This is the complete submission."`), `3b: Yes` (all 5 sub-parts (a)–(e) attempted).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [Passage-based reading comprehension questions (a) to (e)] | Answer = [Direct responses addressing questions (a) to (e)] | Match = [Yes].
+   - **Verdict:** Proceed to evaluation.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total = 5 sub-questions × `15 Marks` each).
+- **Source Text Match:** Candidate attempts directly map to the 5 source sentences of the passage.
+- **Word Counts & Paraphrasing Audit:** 
+  - Sub-part (a): Exactly copies the opening sentence of the passage ("Scientific progress rarely follows...").
+  - Sub-part (b): Exactly copies the second sentence ("Normal science operates within...").
+  - Sub-part (c): Exactly copies the third sentence ("When persistent anomalies accumulate...").
+  - Sub-part (d): Exactly copies the fourth sentence ("Out of this intellectual ferment...").
+  - Sub-part (e): Exactly copies the final clause ("Generational turnover, institutional resistance, and the aesthetic simplicity...").
+  - **Critical Finding:** 100% Verbatim Lifting across all five sub-questions. Zero attempt at paraphrasing or expressing ideas in the candidate's own words.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No` (This is Q2, not Q3 précis).
+  - `VerbatimLifting = Yes` (Candidate copied 100% of sentences directly from the text without paraphrasing).
+  - `PervasiveGrammar = No` (Grammar of lifted text is correct, but fails the fundamental comprehension requirement).
+  - `OmittedSubPart = No`.
+  - `Tier = Poor / Capped` due to Guardrail 2.
+- **Active Cap & Scoring Logic:** 
+  - UPSC and standard Paper B guidelines explicitly mandate that reading comprehension answers must be written in the candidate's *own words*. Copying full sentences verbatim triggers **Guardrail 2** (`[Comprehension Verbatim Lifting]`), capping each 15M sub-question at **`<= 6.0 / 15`** (`<= 40%`).
+  - Total for Q2: `5 sub-questions × 5.0 / 15 = 25.0 / 75`.
+- **Final Score:** **`25.0 / 75`** (`Poor / Capped`)
+- **Breakdown:** 
+  - (a) `5.0 / 15`
+  - (b) `5.0 / 15`
+  - (c) `5.0 / 15`
+  - (d) `5.0 / 15`
+  - (e) `5.0 / 15`
+- **Pitfall Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **General Observation:** While the candidate successfully located the exact sentences in the passage answering each sub-question, copying text verbatim demonstrates zero lexical synthesis or independent reading comprehension. UPSC Paper B penalizes this heavily.
+- **(a) Trajectory of Scientific Progress:** Copied *"Scientific progress rarely follows a straight line..."* verbatim. 
+  - *Fix:* Must restate using synonyms or restructured syntax (e.g., *"Science evolves non-linearly, alternating between steady periods of solving specific puzzles and sudden, radical breakthroughs."*).
+- **(b) Role of Normal Science / Paradigm:** Copied *"Normal science operates within an accepted paradigm..."* verbatim.
+  - *Fix:* Paraphrase as *"During periods of normal science, established theoretical frameworks set the boundaries for acceptable problems and testing standards."*
+- **(c) Scientific Crisis:** Copied *"When persistent anomalies accumulate..."* verbatim.
+  - *Fix:* Paraphrase as *"A crisis arises when unexplainable contradictions pile up, undermining faith in the reigning paradigm."*
+- **(d) New Paradigm's Accomplishment:** Copied *"Out of this intellectual ferment..."* verbatim.
+  - *Fix:* Paraphrase as *"Following a crisis, a fresh theoretical framework emerges to reorganize existing data under entirely novel foundational assumptions."*
+- **(e) Factors Influencing Consensus:** Copied *"Generational turnover, institutional resistance..."* verbatim.
+  - *Fix:* Paraphrase as *"Apart from pure logic, scientific agreement is swayed by institutional pushback, the replacement of older scientists by younger generations, and the aesthetic appeal of competing theories."*
+
+---
+
+### 4. Corrected / Model Rewrites (High-Yield Paraphrases)
+- **(a) Model Answer (~25 words):** Science advances non-linearly, moving between steady periods of puzzle-solving and sudden conceptual overhauls.
+- **(b) Model Answer (~20 words):** Established paradigms guide normal science by setting boundaries for acceptable research and testing methods.
+- **(c) Model Answer (~20 words):** A crisis occurs when unresolvable anomalies build up, shattering trust in the existing framework.
+- **(d) Model Answer (~25 words):** A new paradigm reorganizes available data using completely different foundational assumptions.
+- **(e) Model Answer (~25 words):** Consensus is driven not only by logic but also by generational shifts, institutional inertia, and theoretical elegance.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy verbatim:** Always read the relevant sentence, look away, and write the idea using your own vocabulary and sentence structure.
+  2. **Keep answers concise (~40–60 words per 15M question):** Avoid copying whole paragraphs or long clauses.
+  3. **Focus on core meaning:** Extract the underlying principle rather than matching keywords mechanically.
+- **5-Min Drill:** `#1 [Comprehension Verbatim Lifting]` — Take any 3 editorial paragraphs, read them, and practice rewriting each main argument in 1 sentence without using any nouns/verbs from the original text.
+
+---
+
+JSON Math Check: Final_Score=25.0, Max=75 -> target_r=(25.0/75)*4 = 1.333... Wait, criteria weights must sum correctly or follow standard integer/float ratings. Let's use `1.33` for all criteria (or distribute cleanly across weights totaling 100: Demand 25, Accuracy 20, Analysis 25, Evidence 15, Clarity 10, Synthesis 5; total weight = 100). 
+Score achieved is 25/75 = 33.33% (Poor band). A rating of `1.33` out of 5 across all criteria yields `1.33 × 75 = 99.75` weighted sum divided by 100 = ~1.33 scale factor, which matches 33.33% of max marks.
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

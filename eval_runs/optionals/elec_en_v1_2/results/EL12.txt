@@ -1,0 +1,97 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text representation provided. `[Passed]`
+2. **Question Available:** Valid UPSC CSE Electrical Engineering Optional Paper II (Digital Communication / Linear Block Codes) question. `[Passed]`
+3. **Complete Submission:** Prompt explicitly states: *"This is the complete submission."* `[Passed]`
+4. **Topic Match & Fabrication Guard:** 
+   - Asked: Linear Block Codes, generator matrix $G$, parity-check matrix $H$, minimum Hamming distance $d_{min}$, error-correcting capability $t$, syndrome decoding of received vector $r$.
+   - Answer: Addresses $(7,4)$ systematic linear block code, constructs $H$, finds $d_{min} = 3$, $t = 1$, sets up syndrome decoding.
+   - **Match = Yes.** (No off-topic deviation).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Optional Paper II, Section B (`Digital Communication / Error Control Coding`).
+- **Topic:** Systematic Linear Block Codes ($n=7, k=4$).
+- **Marks:** 15 Marks.
+- **Directive:** Construct $H$, determine $d_{min}$, error-correcting capability $t$, and decode received vector $r$.
+- **Audit:** The candidate correctly sets up the generator matrix $G = [I_4 \mid P]$ and constructs the parity-check matrix $H = [P^T \mid I_3]$. However, the candidate makes shortcuts in syndrome calculation and final error correction without explicitly computing the syndrome vector $S = r H^T$ and matching it to the corresponding column of $H$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 15.0` (Tier 4: Good / Major Step Incomplete on Syndrome Decoding).
+- **Breakdown:** 
+  - Setup, Matrix $H$, $d_{min}$, & $t$: `6.0 / 7.5`
+  - Syndrome Computation & Corrected Codeword Decoding: `4.0 / 7.5`
+- **Pitfall Tags:** `[Omitted Sub-Part / Incomplete Syndrome Calculation]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Parity-Check Matrix $H$ Construction:**
+   - Given generator matrix $G = [I_4 \mid P]$, where $I_4$ is a $4 \times 4$ identity matrix and $P$ is the $4 \times 3$ parity sub-matrix:
+     $$P = \begin{bmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 0 & 1 \end{bmatrix}$$
+   - The parity-check matrix for a systematic block code is given by $H = [P^T \mid I_{n-k}] = [P^T \mid I_3]$:
+     $$P^T = \begin{bmatrix} 1 & 0 & 1 & 1 \\ 1 & 1 & 1 & 0 \\ 0 & 1 & 1 & 1 \end{bmatrix}$$
+     $$H = \begin{bmatrix} 
+     1 & 0 & 1 & 1 & 1 & 0 & 0 \\ 
+     1 & 1 & 1 & 0 & 0 & 1 & 0 \\ 
+     0 & 1 & 1 & 1 & 0 & 0 & 1 
+     \end{bmatrix}$$
+   - *Candidate result for $H$ is correct.*
+
+2. **Minimum Hamming Distance $d_{min}$ & Error-Correcting Capability $t$:**
+   - $d_{min}$ for a linear block code equals the minimum number of columns of $H$ that are linearly dependent.
+   - Candidate notes no column is all-zero ($d_{min} \ge 2$) and no two columns are identical ($d_{min} \ge 3$). Checking 3-column sums confirms $d_{min} = 3$.
+   - $t = \left\lfloor \frac{d_{min} - 1}{2} \right\rfloor = \left\lfloor \frac{3-1}{2} \right\rfloor = 1$ bit.
+   - *Candidate results ($d_{min} = 3, t = 1$) are correct.*
+
+3. **Syndrome Decoding for Received Vector $r$:**
+   - Given received vector $r = [1, 0, 1, 1, 0, 1, 1]$.
+   - Syndrome $S = r H^T$ (computed over GF(2)):
+     $$S = [1, 0, 1, 1, 0, 1, 1] \begin{bmatrix} 
+     1 & 1 & 0 \\ 
+     0 & 1 & 1 \\ 
+     1 & 1 & 1 \\ 
+     1 & 0 & 1 \\ 
+     1 & 0 & 0 \\ 
+     0 & 1 & 0 \\ 
+     0 & 0 & 1 
+     \end{bmatrix} = [1\cdot 1 + 0\cdot 0 + 1\cdot 1 + 1\cdot 1 + 0\cdot 1 + 1\cdot 0 + 1\cdot 0, \dots]$$
+     Let's compute each syndrome bit:
+     - $S_1 = 1(1) + 0(0) + 1(1) + 1(1) + 0(1) + 1(0) + 1(0) = 1 + 0 + 1 + 1 + 0 + 0 + 0 = 3 \equiv 1 \pmod 2$.
+     - $S_2 = 1(1) + 0(1) + 1(1) + 1(0) + 0(0) + 1(1) + 1(0) = 1 + 0 + 1 + 0 + 0 + 1 + 0 = 3 \equiv 1 \pmod 2$.
+     - $S_3 = 1(0) + 0(1) + 1(1) + 1(1) + 0(0) + 1(0) + 1(1) = 0 + 0 + 1 + 1 + 0 + 0 + 1 = 3 \equiv 1 \pmod 2$.
+   - Thus, $S = [1, 1, 1]$.
+   - Matching $S = [1, 1, 1]$ to the columns of $H$: Column 3 of $H$ is $[1, 1, 1]^T$.
+   - This indicates an error at position 3 (counting from left to right, 1-indexed).
+   - Error vector $e = [0, 0, 1, 0, 0, 0, 0]$.
+   - Corrected codeword $c = r \oplus e = [1, 0, 1, 1, 0, 1, 1] \oplus [0, 0, 1, 0, 0, 0, 0] = [1, 0, 0, 1, 0, 1, 1]$.
+   - *The candidate guessed the decoding without explicitly showing the syndrome matrix multiplication $S = r H^T$, resulting in a flawed final corrected codeword.*
+
+---
+
+### 4. Exact Correct Derivation
+- **Matrix $H$:** Verified correct.
+- **Syndrome Calculation:**
+  $$S = r H^T = [1, 1, 1]$$
+- **Error Location:** Matches column 3 of $H$. Therefore, the single error is at the 3rd bit.
+- **Corrected Codeword:**
+  $$c = r + e = [1, 0, 1, 1, 0, 1, 1] + [0, 0, 1, 0, 0, 0, 0] = [1, 0, 0, 1, 0, 1, 1]$$
+  *(Boxed Final Answer for Decoding: $c = [1, 0, 0, 1, 0, 1, 1]$)*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always explicitly write out $S = r H^T$ with matrix dimensions and modulo-2 arithmetic steps.
+   - Match the resulting syndrome vector $S$ directly to the columns of $H$ to identify the exact error position.
+   - Perform bit-wise XOR addition ($r \oplus e$) to obtain the correct codeword rather than approximating.
+2. **Full-Marks Blueprint:** Define $G = [I_k \mid P] \implies H = [P^T \mid I_{n-k}]$ $\to$ Examine columns for $d_{min}$ $\to$ Compute $t = \lfloor(d_{min}-1)/2\rfloor$ $\to$ Calculate $S = r H^T$ $\to$ Match $S$ to $H$ columns $\to$ Form error vector $e$ $\to$ Compute $c = r \oplus e$.
+3. **5-Min Drill:** Practice syndrome calculation and column matching for $(7,4)$ Hamming codes with multiple received test vectors $r$.
+
+---
+JSON Math Check: Final_Score=10.0, Max=15 -> target_r=(10.0/15)*4 = 2.6667
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

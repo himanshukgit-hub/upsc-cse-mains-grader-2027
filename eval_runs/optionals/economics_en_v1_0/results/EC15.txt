@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Legible text and equations).
+2. **Question Available:** Yes (User prompt explicitly provides Question 2a).
+3. **Complete Submission:** Yes (Explicitly noted: *"This is the complete submission."*).
+4. **Topic Match:** Yes (`Asked = Friedman Expectations-Augmented Phillips Curve & Natural Rate Hypothesis | Answer = Friedman Expectations-Augmented Phillips Curve & Natural Rate Hypothesis | Match = Yes`).
+
+JSON Math Check: Final_Score=10.0, Max=15 -> target_r=(10.0/15)*4 = 2.67.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Economics Paper I, Section A (Macroeconomics).
+- **Topic:** Friedman's Expectations-Augmented Phillips Curve & Natural Rate Hypothesis (NAIRU).
+- **Marks / Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Critically Analyze.
+- **Sub-Parts:** 1. Friedman-Phelps expectations mechanism & equation; 2. Critical evaluation (Lucas Rational Expectations vs. New Keynesian Hysteresis).
+- **Audit:** Clean command of the behavioral mechanism, correct expectations-augmented equation ($ \pi_t = \pi_t^e - \alpha(u_t - u_n) $), explicit mention of Friedman and Phelps (1968), and integration of both New Classical and New Keynesian counter-critiques.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 15.0` (Topper-Adjacent / Good-to-Topper Tier)
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `2.67 / 4.0`
+  - Theoretical & Mathematical Accuracy: `2.67 / 4.0`
+  - Analytical Rigor & Dialectic: `2.67 / 4.0`
+  - Empirical & Structural Depth: `2.00 / 4.0`
+  - Clarity & Presentation: `2.00 / 4.0`
+- **Pitfall Tags:** `[Missing Diagram]` (Candidate omitted the graphical derivation showing short-run Phillips curve shifting upward as expectations adjust to a vertical LRPC at $u_n$).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent scholarly hook. Directly contrasts the early empirical work of A.W. Phillips (1958) and Samuelson–Solow with the theoretical revolution of Milton Friedman (1968) and Edmund Phelps. Sets up the monetary policy ineffectiveness proposition clearly.
+- **Body Paragraph 1 (Mechanism & Equation):** Highly precise formulation of the expectations-augmented Phillips curve equation ($\pi_t = \pi_t^e - \alpha(u_t - u_n)$). The explanation of real wage bargaining ($W/P^e$) and temporary money illusion versus dynamic adjustment is economically sound and rigorously articulated.
+- **Body Paragraph 2 (Critiques & Dialectic):** Strong multi-school dialectic. Seamlessly extends Friedman's adaptive expectations into Robert Lucas's Rational Expectations Hypothesis (anticipated policy neutrality) and introduces Olivier Blanchard and Larry Summers's New Keynesian **hysteresis** critique, showing why $u_n$ is not necessarily path-independent.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Graphical Blueprint:** A labelled diagram with a family of short-run Phillips curves ($SRPC_0, SRPC_1$) pivoting around the natural rate ($u_n$) to intersect a vertical LRPC would have secured the full `11.0–11.5` Topper band.
+2. **Adaptive vs. Rational Expectations Distinction:** Explicitly contrasting Friedman's adaptive expectations (backward-looking error correction) with Lucas's rational expectations (forward-looking use of all available information) sharpens the school progression.
+3. **Paper I ↔ Paper II Indian Bridge:** Briefly noting how the RBI's Flexible Inflation Targeting (`4% ± 2%`) framework navigates the short-run inflation-growth tradeoff in the face of supply-side food shocks provides immediate policy grounding.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch the graphical shift of short-run Phillips curves leading to a vertical LRPC.
+  2. Differentiate clearly between Friedman's adaptive expectations and Lucas's rational expectations.
+  3. Mention policy implications (why central banks cannot exploit a permanent tradeoff without accelerating inflation).
+- **Topper Skeleton:**
+  - *Heading 1: Introduction & Breakdown of the Samuelson-Solow Stable Tradeoff.*
+  - *Heading 2: The Friedman-Phelps Mechanism & Equation Derivation.*
+  - *Heading 3: Graphical Evolution (SRPC to vertical LRPC).*
+  - *Heading 4: Critique I — Lucas and the Rational Expectations Revolution.*
+  - *Heading 5: Critique II — New Keynesian Hysteresis and NAIRU Instability.*
+- **Next-Attempt Drill (5 Min):** Redraw the Phillips curve shifting diagram from memory in 90 seconds, ensuring axes ($\pi$ vs. $u$) and arrow directions for expectations adjustment are flawless.
+
+---
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

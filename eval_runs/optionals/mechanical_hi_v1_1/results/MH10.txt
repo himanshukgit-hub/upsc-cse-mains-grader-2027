@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` अपठनीय नहीं है; पाठ पूर्णतः स्पष्ट है)।
+2. **Question Available (`unresolved - missing question`):** No (`not available` या `not known` नहीं है; प्रश्न पूर्ण रूप से उपलब्ध है)।
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a`: Yes (प्रॉम्प्ट में `"This is the complete submission."` स्पष्ट रूप से मौजूद है)।
+   - `3b`: Yes (उत्तर स्वच्छ रूप से समाप्त है)।
+   - निष्कर्ष: Complete submission (`3a=Yes`).
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - `Asked=[पतला बेलनाकार दाब पात्र: hoop stress, longitudinal stress, volumetric strain] | Answer=[Thin cylindrical pressure vessel hoop stress, longitudinal stress calculation, volumetric strain formula mentioned] | Match=[Yes]`।
+   - Fabricated/False Formula Check: कोई गढ़ा हुआ सूत्र नहीं है; $\sigma_h = \frac{pd}{2t}$ और $\sigma_l = \frac{pd}{4t}$ पूर्णतः सही हैं।
+
+---
+
+### 1. वर्गीकरण व आरेख/OCR ऑडिट
+- **पेपर/खंड:** यांत्रिक अभियांत्रिकी प्रश्नपत्र I, खंड A (पदार्थ सामर्थ्य / SOM - पतले दाब पात्र)।
+- **प्रश्न:** 3a (15 अंक) — पतले बेलनाकार दाब पात्र का परिधीय प्रतिबल, अनुदैर्ध्य प्रतिबल और आयतनिक विकृति ज्ञात करना।
+- **उप-भाग स्थिति:** भाग 1 ($\sigma_h$) व भाग 2 ($\sigma_l$) सही हल किए गए हैं; भाग 3 (आयतनिक विकृति $\varepsilon_v$ का संख्यात्मक मान) का अंतिम परिकलन छोड़ दिया गया है (`Omitted Sub-Part` / अधूरी गणना)।
+- **आरेख/मात्रक ऑडिट:** दाब पात्र का रेखाचित्र या नियंत्रण आयतन स्केच अनुपस्थित है; SI मात्रक (`MPa`, `mm`) सही उपयोग किए गए हैं।
+
+---
+
+### 2. स्कोर कार्ड व त्रुटि टैग
+- **Final Score:** `7.5 / 15` *(Tier 2 / Omitted Sub-Part Cap)* | **Breakdown:** स्थापना व प्रारंभिक सूत्र: `3.5/5`, प्रतिबल गणना: `3.0/4`, विकृति एवं उप-भाग 3: `1.0/6` | **Tags:** `[Omitted Sub-Part]`, `[Missing Sketch]`, `[Skipped Volumetric Strain Calculation]`.
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **ज्यामितीय वैधता एवं स्थापना:** $t/d = 10 / 1000 = 1/100 < 1/20$ ($d/t = 100 > 20$), अतः पतला खोल (Thin cylinder) की मान्यता पूर्णतः सत्यापित और सही है। (`1.5/3`)
+2. **परिधीय ($\sigma_h$) व अनुदैर्ध्य ($\sigma_l$) प्रतिबल:** 
+   - $\sigma_h = \frac{pd}{2t} = \frac{2.0 \times 1000}{2 \times 10} = 100\text{ MPa}$ (सही)।
+   - $\sigma_l = \frac{pd}{4t} = \frac{2.0 \times 1000}{4 \times 10} = 50\text{ MPa}$ (सही)। (`4.0/4`)
+3. **आयतनिक विकृति ($\varepsilon_v$):** 
+   - उम्मीदवार ने सामान्यीकृत हुक नियम का संदर्भ दिया है लेकिन अंतिम संख्यात्मक मान की गणना छोड़ दी है (`Omitted Sub-Part` / आंशिक व्युत्पत्ति)। (`2.0/8`)
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+प्रश्न के छूटे हुए भाग (आयतनिक विकृति $\varepsilon_v$ की पूर्ण गणना) का सही हल नीचे दिया गया है:
+- **सामान्यीकृत हुक नियम से विकृतियां:**
+  - परिधीय विकृति: $\varepsilon_h = \frac{\sigma_h}{E} - \nu \frac{\sigma_l}{E} = \frac{100}{200 \times 10^3} - 0.30 \times \frac{50}{200 \times 10^3} = \frac{100 - 15}{200 \times 10^3} = \frac{85}{200 \times 10^3} = 4.25 \times 10^{-4}$
+  - अनुदैर्ध्य विकृति: $\varepsilon_l = \frac{\sigma_l}{E} - \nu \frac{\sigma_h}{E} = \frac{50}{200 \times 10^3} - 0.30 \times \frac{100}{200 \times 10^3} = \frac{50 - 30}{200 \times 10^3} = \frac{20}{200 \times 10^3} = 1.00 \times 10^{-4}$
+- **आयतनिक विकृति ($\varepsilon_v$):**
+  - $\varepsilon_v = 2\varepsilon_h + \varepsilon_l = 2(4.25 \times 10^{-4}) + 1.00 \times 10^{-4} = 8.50 \times 10^{-4} + 1.00 \times 10^{-4} = 9.50 \times 10^{-4}$
+  - वैकल्पिक सीधा सूत्र: $\varepsilon_v = \frac{pd}{4Et}(5 - 4\nu) = \frac{2.0 \times 1000}{4 \times (200 \times 10^3) \times 10} (5 - 4 \times 0.30) = \frac{2000}{8000000} (3.8) = 0.00025 \times 3.8 = 9.50 \times 10^{-4}$
+
+**अंतिम उत्तर बॉक्स:**
+$$\sigma_h = 100\text{ MPa}, \quad \sigma_l = 50\text{ MPa}, \quad \varepsilon_v = 9.50 \times 10^{-4}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. **उप-भाग न छोड़ें:** दाब पात्र के प्रश्नों में प्रतिबल ज्ञात करने के बाद आयतनिक विकृति या अधिकतम कर्तन प्रतिबल ($\tau_{\max} = \frac{\sigma_h - \sigma_l}{2} = 25\text{ MPa}$) जैसे उप-भागों को कभी अधूरा न छोड़ें।
+  2. **रेखाचित्र (FBD) बनाएं:** पतले दाब पात्र पर कार्य कर रहे परिधीय और अनुदैर्ध्य बलों को दर्शाते हुए एक छोटा 2D/3D स्केच बनाएं।
+  3. **मात्रक संगति जांच:** $E$ (`GPa` से `MPa` में रूपांतरण $200 \times 10^3\text{ MPa}$) का विशेष ध्यान रखें।
+- **खाका (Framework):**
+  - ज्यामितीय जांच ($d/t > 20$) $\rightarrow$ सूत्र लिखना $\rightarrow$ मान प्रतिस्थापित करना $\rightarrow$ मात्रक सहित उत्तर बॉक्स $\rightarrow$ हूक नियम से $\varepsilon_h, \varepsilon_l$ $\rightarrow$ $\varepsilon_v = 2\varepsilon_h + \varepsilon_l$ की पूर्ण गणना।
+- **5-मिनट अभ्यास:** एक ऐसे पतले बेलन का अभ्यास करें जिसमें आंतरिक दाब के साथ-साथ एक अनुदैर्ध्य बल (Axial load) भी आरोपित हो, और संयुक्त प्रभाव में मुख्य प्रतिबलों की गणना करनी हो।
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00, सभी 6 `"rating"` = 2.00।
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

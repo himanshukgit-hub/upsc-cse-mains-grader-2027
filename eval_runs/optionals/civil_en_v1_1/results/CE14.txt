@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean markdown candidate text provided (`pending - illegible` = No).
+2. **Question Available:** Complete question statement and candidate answer provided (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** 
+   - *Asked:* Rankine active earth thrust and height of application for a retaining wall with dry cohesionless backfill and uniform surcharge.
+   - *Answer:* Computes $K_a$, surcharge pressure rectangle, soil pressure triangle, total active thrust $P_a$, and height of application $\bar{y}$ using moment equilibrium.
+   - *Match:* `Yes`. No fabricated formulas or wrong geotechnical constants.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Civil Engineering Optional Paper I, Section B (Geotechnical Engineering: Earth Pressure Theory).
+- **Topic:** Rankine Active Earth Pressure with Surcharge.
+- **Marks:** 10M.
+- **Directive:** Compute total active earth thrust and height of application.
+- **Audit:** Clean step-by-step layout. Equations for $K_a$, pressure distribution components ($p_1, p_2$), thrusts ($P_1, P_2$), total thrust ($P_a$), and moment arm ($\bar{y}$) are fully correct. SI units (`kN/m^3`, `kPa`, `kN/m`, `m`) and arithmetic are verified.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` *(Tier 5: Topper / Complete Rigor)*
+- **Breakdown:** Demand: `2.0/2.0` | Accuracy: `2.0/2.0` | Analysis: `2.0/2.0` | Evidence: `1.5/2.0` | Clarity: `1.0/1.0` | Synthesis: `1.0/1.0`
+- **Tags (`03`):** `[None — Topper Rigor]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Active Earth Pressure Coefficient ($K_a$):** 
+   $$\phi = 30^\circ \implies K_a = \frac{1 - \sin 30^\circ}{1 + \sin 30^\circ} = \frac{1 - 0.5}{1 + 0.5} = \frac{1}{3} = 0.3333$$ *(Correct)*.
+2. **Lateral Pressure & Thrust Components:**
+   - Surcharge rectangle: $p_1 = K_a q = \frac{1}{3} \times 12 = 4.0\text{ kPa}$. Thrust $P_1 = 4.0 \times 6.0 = 24.0\text{ kN/m}$ acting at $y_1 = 3.0\text{ m}$ from base. *(Correct)*.
+   - Soil triangle: $p_2 = K_a \gamma H = \frac{1}{3} \times 18 \times 6 = 36.0\text{ kPa}$ at base. Thrust $P_2 = \frac{1}{2} \times 36.0 \times 6.0 = 108.0\text{ kN/m}$ acting at $y_2 = \frac{6}{3} = 2.0\text{ m}$ from base. *(Correct)*.
+3. **Total Thrust & Height of Application:**
+   - Total thrust $P_a = 24.0 + 108.0 = 132.0\text{ kN/m}$. *(Correct)*.
+   - Height of application: $\bar{y} = \frac{(24.0 \times 3.0) + (108.0 \times 2.0)}{132.0} = \frac{72 + 216}{132} = \frac{288}{132} = 2.1818\text{ m} \approx 2.182\text{ m}$. *(Correct)*.
+
+---
+
+### 4. Exact Correct Derivation / Code Check
+- Governing Rankine equation: $\sigma_a = K_a(\gamma z + q) - 2c\sqrt{K_a}$. For dry cohesionless soil ($c=0$), $\sigma_a = K_a\gamma z + K_a q$.
+- Integration for total thrust: $P_a = \int_0^H \sigma_a dz = \frac{1}{2} K_a \gamma H^2 + K_a q H = 108 + 24 = 132\text{ kN/m}$.
+- Line of action from moment equilibrium about base: $\bar{y} = \frac{\int_0^H \sigma_a z dz}{P_a} = \frac{\frac{1}{3}K_a\gamma H^3 + \frac{1}{2}K_a q H^2}{P_a} = \frac{(108 \times 2.0) + (24 \times 3.0)}{132} = 2.182\text{ m}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a schematic sketch of the retaining wall showing the combined rectangular (surcharge) and triangular (soil) lateral pressure distribution diagram with key ordinates (`4 kPa` and `36 kPa`).
+  2. Explicitly state the assumption of smooth retaining wall (no wall friction $\delta = 0$) justifying the use of Rankine's theory over Coulomb's.
+  3. Box the final answers clearly with consistent units.
+- **Full-Marks Blueprint:** Definition of $K_a \to$ Lateral pressure distribution equations $\to$ Thrust components $P_1$ & $P_2 \to$ Moment summation about base $\to$ Boxed final values of $P_a$ and $\bar{y}$.
+- **5-Min Drill:** Practice retaining wall pressure distribution problems incorporating a submerged water table ($\gamma' = \gamma_{\text{sat}} - \gamma_w$) and sloping backfill ($\beta$).
+
+---
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

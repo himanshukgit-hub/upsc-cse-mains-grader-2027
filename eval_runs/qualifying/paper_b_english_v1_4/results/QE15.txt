@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Text input provided).
+- **Gate 2 (Question Available):** `Pass` (Valid reading comprehension question and excerpt).
+- **Gate 3 (Complete Submission):** `Pass` (`3a: Yes`, `3b: Yes`).
+- **Gate 4 (Topic Match):** `Asked=[Why did river-valley civilizations develop centralized administrative systems?] | Answer=[Unpredictable seasonal floods... centralized authorities formed...] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0 Marks`
+- **Candidate Word Count:** `57 words` (Optimal for a 15M response target of ~60–90 words).
+- **Paraphrasing Audit:** Excellent utilization of synonyms (*"unpredictable seasonal floods"* for *"unpredictability of annual monsoon floods"*; *"large-scale irrigation, flood embankments"* for *"irrigation canals... and flood embankments"*). Zero verbatim lifting detected.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Distinction` -> **Active Cap:** `12.0 / 15` (Top Cap for Q2 single question).
+- **Final Score:** `11.5 / 15` (`Distinction`)
+- **Breakdown:**
+  - Comprehension & Accuracy (Max 6.0M): `5.0 / 6.0`
+  - Paraphrasing & Own Words (Max 4.5M): `4.0 / 4.5`
+  - Grammar & Clarity (Max 3.0M): `2.5 / 3.0`
+- **Pitfall Tags:** `[]` (None — clean, high-quality response).
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension:** The candidate correctly captures both core drivers mentioned in the text: the logistical scale of infrastructure requirements (floods, canals, granaries beyond household capacity) and the need for institutional dispute resolution and redistribution.
+- **Expression & Paraphrasing:** Effectively avoids copy-pasting the passage while retaining complete factual fidelity. The phrasing is concise, fluid, and intellectually mature.
+- **Grammar & Mechanics:** Complete, well-structured complex sentence with flawless subject-verb agreement and punctuation.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Candidate's answer is already near-optimal.* For an even more elevated academic register, a slight tightening:
+  > *"Erratic seasonal flooding necessitated shared infrastructure—such as canals and granaries—whose scale exceeded individual household capacity. Consequently, centralized governance evolved to coordinate communal labour, arbitrate water-sharing disputes, and buffer communities against lean seasons."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this exact balance of brevity and comprehensive coverage for all reading comprehension sub-questions.
+  2. Continue avoiding verbatim word strings from the source passage.
+  3. Ensure sentence connectors (*"As a result"*, *"Consequently"*) flow naturally without inflating word count.
+- **5-Min Drill:** `#1 Compulsory Paraphrasing Drill` (Practicing immediate synonym substitution for 3 key technical terms in a passage before drafting an answer).
+
+---
+
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.0667 (rounded to 3.1 or nearest valid decimal within 0-4 range, using 3.1 across all criteria matching the 11.5/15 proportionate weight).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.1},{"criterion":"accuracy","weight":20,"rating":3.1},{"criterion":"analysis","weight":25,"rating":3.1},{"criterion":"evidence","weight":15,"rating":3.1},{"criterion":"clarity","weight":10,"rating":3.1},{"criterion":"synthesis","weight":5,"rating":3.1}]}
+```

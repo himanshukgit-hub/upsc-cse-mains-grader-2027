@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): Pass (`Yes`)
+- Gate 2 (Question Available): Pass (`Yes`)
+- Gate 3 (Complete Submission): Pass (`Yes`)
+- Gate 4 (Topic Match): Pass (`Yes`)
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** History Optional Paper II, Section B (World History)
+- **Topic:** Causes and global socio-economic consequences of the Industrial Revolution in Britain
+- **Marks/Word Limit:** 10 Marks / 150 Words
+- **Directive:** Analyze
+- **Sub-Parts:** (1) Causes of British Industrialization; (2) Global socio-economic consequences.
+- **Density & Presentation Audit:** High factual density in causes (enclosure, geography, coal/iron, capital accumulation, inventions, patent protection), but **completely omits the second explicit sub-part** (global socio-economic consequences). Clean prose structure but incomplete answer length (~100 words).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Incomplete)*
+- **5-Dimension Breakdown:**
+  - Demand (25% weight): `0.9 / 2.5`
+  - Accuracy (20% weight): `0.8 / 2.0`
+  - Analysis (25% weight): `0.8 / 2.5`
+  - Evidence (15% weight): `0.4 / 1.5`
+  - Clarity (10% weight): `0.4 / 1.0`
+  - Synthesis (5% weight): `0.2 / 0.5`
+- **Pitfall Tags:** `[Sub-Part Ignored / Imbalanced]`, `[Missing Historiographical Debate]`, `[Word-Limit / Time-Pressure Breach]`
+- **Hard Guardrail Applied:** *Omitted Sub-Part Cap* (`≤ 40%` max; script capped at `4.0/10` due to complete omission of global socio-economic consequences).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening sets up a concise multi-causal framework characteristic of standard economic history, identifying structural prerequisites accurately.
+- **Body:** Excellent articulation of causes (Enclosure Acts, coal/iron resource endowment, transport networks, Atlantic mercantilist capital accumulation, and institutional patent protection under Parliament). However, **the entire second half of the prompt—the global socio-economic consequences (class polarization, urban slums, international division of labour, and imperial deindustrialization elsewhere)—is completely absent**.
+- **Conclusion:** None provided due to abrupt truncation, leaving the answer hanging mid-argument.
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Historiographical Anchor:** Eric Hobsbawm (*The Age of Revolution*) on "take-off" and capitalist transformation, or E.P. Thompson (*The Making of the English Working Class*) on social disruption.
+2. **Consequences (Missing Sub-Part):** The emergence of industrial capitalism, wage-labour dichotomy, and the global "Workshop of the World" dynamic creating unequal terms of trade with colonies (Paper II-A linkage).
+3. **Primary / Empirical Anchor:** Parliamentary Enclosure Act statutes and Watt–Boulton partnership financing.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip explicit sub-parts:* Always allocate at least 40% of the word count to consequences when a prompt demands both causes and effects.
+  2. *Incorporate World History Historiography:* Mention Hobsbawm or E.P. Thompson to elevate the analytical tone above basic GS level.
+  3. *Bridge to Global Impacts:* Connect British industrialization directly to international trade asymmetries and global deindustrialization.
+- **Topper Skeleton (150 Words):**
+  - *Causes (60w):* Enclosure Acts, coal/iron, capital from Atlantic trade, patent laws.
+  - *Socio-Econ Consequences (70w):* Rise of factory proletariat (E.P. Thompson), urban pauperism, global division of labour (raw material exporters vs. manufactured goods importers).
+  - *Conclusion (20w):* Transformation of modern global capitalism.
+- **5-Min Drill (Targeting `[Sub-Part Ignored]`):** Practise structuring 10-marker outlines into a strict 50:50 time and space split between all explicit prompt components.
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+
+```json
+{"status":"rated","paper":"HIST-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

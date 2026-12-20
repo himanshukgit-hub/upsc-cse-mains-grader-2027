@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No; prompt states "This is the complete submission" and provides a full answer).
+- **4. Topic Match:** `Asked = [Calculate annual genetic gain (Delta_G) for milk yield & compare progeny testing with genomic selection] | Answer = [Exact calculation of Delta_G = 42.0 kg/yr and concise comparison of Progeny Testing vs Genomic Selection with BLUP & L-compression] | Match = [Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** AHVS Paper I, Section B (Genetics & Animal Breeding).
+- **Topic:** Genetic gain calculation ($\Delta G$), heritability ($h^2$), progeny testing, and genomic selection.
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Calculate & Compare.
+- **Sub-Parts:** (i) Quantitative calculation of $\Delta G$, (ii) Comparison between Progeny Testing and Genomic Selection.
+- **Audit:** The candidate correctly states and applies the breeder's equation, performs the step-by-step arithmetic without calculation errors, and provides a technically precise comparison covering $L$ (generation interval), accuracy ($r_{IH}$), and BLUP vs. SNP markers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` *(Good / Interview-Grade)*
+- **Breakdown:** Demand Fulfillment: 2.0/3.0 | Quantitative Accuracy: 2.5/2.5 | Conceptual Rigor: 2.0/4.5
+- **Tags:** `[Missing Labelled Diagram / Cycle]`, `[Missing P1-P2 Bridge]`, `[Missing 2025-27 RGM / GauCHIP / BuffCHIP Update]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Opens directly with the breeder's equation ($\Delta G = \frac{i \cdot h^2 \cdot \sigma_p}{L}$), which is optimal for a 150-word, 10-mark question.
+- **Body (Quantitative Calculation):** Excellent work. Selection differential ($S = 840.0\text{ kg}$) and annual genetic gain ($\Delta G = 42.0\text{ kg/year}$) are computed accurately with proper units. No arithmetic errors.
+- **Body (Progeny Testing vs Genomic Selection):** Highlights the core trade-offs: progeny testing yields high accuracy via BLUP-adjusted daughter records but suffers from a long generation interval ($L = 5\text{--}6\text{ years}$). Genomic selection compresses $L$ to $2\text{--}2.5\text{ years}$ via high-density SNP marker panels.
+- **Conclusion / Omissions:** While technically flawless within its brevity, the answer lacks a schematic diagram (e.g., $L$-compression timeline) and misses the contemporary context of National Dairy Development Board (NDDB) / ICAR initiatives (*GauCHIP* / *BuffCHIP* genomic chips and *RGM* OPU-IVF deployment).
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Alternative Breeder's Equation Form:** Expressing $\Delta G = \frac{i \cdot r_{IH} \cdot \sigma_A}{L}$, which directly ties selection accuracy ($r_{IH}$) to genomic breeding values (GEBV).
+2. **Contemporary Genomic Tools:** Mention of ICAR-NBAGR ***GauCHIP*** (cattle) and ***BuffCHIP*** (buffalo) for high-density SNP genotyping under the Rashtriya Gokul Mission (RGM).
+3. **P1 ↔ P2 Bridge:** Linking genetic gain in milk yield with disease-resistance traits (e.g., *Theileria* or mastitis tolerance in *Bos indicus* vs. high-yielding exotic crosses like *Frieswal*).
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a brief comparative table or bullet points contrasting accuracy ($r_{IH} \sim 0.8$ vs $0.65\text{--}0.70$) alongside generation intervals.
+  2. Embed a small generation-interval compression timeline ($5\text{ yr} \to 2.2\text{ yr}$).
+  3. Mention genomic selection chips (*GauCHIP*) to align with contemporary DAHD/RGM frameworks.
+- **Diagram & Equation Blueprint:**
+  - *Schematic:* A 2-row flow diagram comparing Progeny Testing ($L=5\text{ yrs}$, progeny test wait) vs Genomic Selection (SNP chip at birth $\to$ GEBV at Day 1, $L=2\text{ yrs}$).
+- **5-Min Drill:** Re-write the formula with both $h^2$ and accuracy $r_{IH}$ forms, and memorize generation intervals: Progeny Testing (`5.5–6.5 yr`) vs Genomic Selection (`2–2.5 yr`).
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+
+```json
+{"status":"rated","paper":"AHVS-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.60},{"criterion":"accuracy","weight":20,"rating":2.60},{"criterion":"analysis","weight":25,"rating":2.60},{"criterion":"evidence","weight":15,"rating":2.60},{"criterion":"clarity","weight":10,"rating":2.60},{"criterion":"synthesis","weight":5,"rating":2.60}]}
+```

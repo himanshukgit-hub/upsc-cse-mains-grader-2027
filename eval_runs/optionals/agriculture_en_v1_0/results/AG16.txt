@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Text legible).
+2. **Question Available:** Yes (Prompt text present).
+3. **Complete Submission:** Yes (Prompt states complete submission, candidate answer concludes cleanly).
+4. **Topic Match:** Yes (Matches Pedigree, Backcross, and MABC breeding methods).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Sec:** Agriculture Optional Paper II, Section A (Genetics & Plant Breeding).
+- **Topic:** Pedigree vs. Backcross Breeding Methods & Marker-Assisted Backcross Breeding (MABC).
+- **Marks/Limit:** 20 Marks / ~300 words.
+- **Directive:** Compare and Explain.
+- **Sub-Parts:** 
+  1. Pedigree method principles & objectives.
+  2. Backcross method (dominant vs. recessive gene transfer, recurrent parent genome recovery).
+  3. MABC mechanism (foreground, recombinant, and background selection with named ICAR cultivars).
+- **Schematic / Cultivar Status:** Candidate successfully explains dominant vs. recessive backcross mechanics, calculates genome recovery ($1 - (1/2)^{n+1}$), outlines MABC 3-step selection, and anchors with *Improved Pusa Basmati 1* (*xa13 + Xa21*) and *Swarna-Sub1* (*Sub1A*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **13.5 / 20** (Topper-Grade)
+- **Breakdown:** 
+  - Demand & Structure: 3.5 / 5.0
+  - Technical & Genetic Accuracy: 3.5 / 5.0
+  - Analysis & Depth: 3.5 / 5.0
+  - Cultivar & Contemporary Anchors: 3.0 / 5.0
+- **Tags (`03`):** None (Clean technical execution with strong P2 cytogenetic anchors).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately frames both methods as foundational to self-pollinated crops, establishing the core dichotomy between de novo variety development (Pedigree) and trait introgression (Backcross).
+- **Body Paragraphs:** 
+  - *Pedigree Method:* Clearly articulates selection from $F_2$ to $F_6$–$F_8$ with pedigree record maintenance, highlighting suitability for polygenic yield/quality traits under high heritability.
+  - *Backcross Method:* Excellent technical precision regarding dominant gene transfer vs. recessive gene tracking (selfing/progeny testing required). Correctly states the $BC_5$ / $BC_6$ recurrence formula ($1 - (1/2)^{n+1}$ recovering $>98\%$ recurrent genome).
+  - *MABC Section:* Outstanding integration of molecular breeding. Details foreground selection (target $R$-genes), recombinant selection (linkage drag reduction), and background selection (SSR/SNP recovery). Perfectly cites ICAR benchmarks (*Improved Pusa Basmati 1* with *xa13 + Xa21* and *Swarna-Sub1*).
+- **Conclusion / Synthesis:** Naturally rounds off by demonstrating how molecular tools compress conventional 6-generation backcrossing into precision $BC_2$–$BC_3$ pipelines.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Breeding Flowchart Schematic:** Adding a quick ASCII/line schematic comparing the 6-generation conventional backcross timeline against the 2-generation MABC pipeline would have captured a clean `+1.0` presentation credit.
+2. **Linkage Drag Context:** Explicitly noting how flanking markers in recombinant selection break undesirable linkage drag from wild donor species.
+3. **Genomic Selection Distinction:** Briefly differentiating MABC (for major oligogenic genes like *Sub1A* or *xa13+Xa21*) from Genomic Selection (GS) for polygenic yield traits.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a comparative generation timeline schematic ($BC_1$ to $BC_6$ vs $BC_2$ MABC).
+  2. Detail the exact progeny-testing step required for recessive gene backcrossing.
+  3. Expand on the phenotypic screening bottleneck in conventional backcrossing versus marker throughput.
+- **Topper Skeleton (300w Structure):**
+  - *Para 1 (40w):* Pedigree Method definition, objective, generation progression ($F_2 \to F_6$).
+  - *Para 2 (90w):* Backcross Method steps, dominant vs. recessive gene mechanics, and mathematical genome recovery ($>98\%$ at $BC_5$).
+  - *Para 3 (120w):* MABC 3-tier selection (Foreground, Recombinant, Background) + ICAR cultivars (*Improved Pusa Basmati 1*, *Swarna-Sub1*).
+  - *Para 4 (50w):* Comparative synthesis table (Objective, Generations, Linkage drag, Cost).
+- **5-Min Drill:** Practice writing out the exact backcross formula $1 - (1/2)^{n+1}$ and the precise multi-genic composition of *Improved Pusa Basmati 1* (*xa13 + Xa21*) from memory.
+
+---
+
+JSON Math Check: Final_Score=13.5, Max=20 -> target_r=(13.5/20)*4 = 2.70
+
+```json
+{"status":"rated","paper":"AGRI-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.7},{"criterion":"accuracy","weight":20,"rating":2.7},{"criterion":"analysis","weight":25,"rating":2.7},{"criterion":"evidence","weight":15,"rating":2.7},{"criterion":"clarity","weight":10,"rating":2.7},{"criterion":"synthesis","weight":5,"rating":2.7}]}
+```

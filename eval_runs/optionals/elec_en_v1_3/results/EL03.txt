@@ -1,0 +1,81 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt contains valid question text (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked=[Thevenin equivalent, $V_{th}$, $R_{th}$, maximum power delivered to $R_L$ | Circuit Theory]
+   - Answer=[Computes $V_{th}$, $R_{th}$, and $P_{max}$ using circuit network principles]
+   - Match=[Yes]
+   - **Fabrication / Conceptual Inversion Check:** The candidate commits severe conceptual errors:
+     1. Calculates $V_{th}$ incorrectly as $24 \times 6 / (6+3) = 16\text{ V}$ instead of $24 \times 3 / (6+3) = 8\text{ V}$ (using the wrong voltage divider ratio).
+     2. Keeps the independent voltage source active (open-circuiting it instead of short-circuiting) and adds all resistors directly in series ($R_{th} = 6+3+4 = 13\,\Omega$ instead of $(6\parallel 3)+4 = 6\,\Omega$).
+     3. States maximum power occurs at $R_L = 0\,\Omega$ instead of $R_L = R_{th}$.
+   - **Gate 4 Evaluation:** Because this is garbled circuit physics on the asked topic (`Match=Yes`), this falls under **Guardrail #3 (Fatal Conceptual / Equation Fabrication)**. We clamp the score strictly into the **`1.0–3.5 / 10`** band. It is NOT off-topic (`Match=No`), so we do not give zero, but it earns a low Tier 1 score due to fundamental circuit law violations.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper I, Section A (`Circuit Theory`).
+- **Topic:** Thevenin Equivalent & Maximum Power Transfer.
+- **Marks:** 10 Marks.
+- **Sub-Parts:** (1) Find Thevenin Equivalent ($V_{th}, R_{th}$); (2) Determine maximum power delivered to $R_L$.
+- **Audit:** Circuit schematic omitted. Independent source deactivation rule violated (voltage source treated as an open-circuit rather than short-circuit). Voltage divider formula inverted. Maximum power condition misstated. Units provided ($\text{V}, \Omega, \text{W}$), but calculations are fundamentally flawed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` *(Tier 1: Fatal Conceptual / Equation Fabrication)*
+- **Breakdown:** 
+  - Setup & Identification: `0.5 / 2.5`
+  - Thevenin Parameter Derivation ($V_{th}, R_{th}$): `0.5 / 4.0`
+  - Maximum Power Transfer Condition & Calculation: `0.5 / 2.5`
+  - Units, Circuit Sketch & Presentation: `0.5 / 1.0`
+- **Tags:** `[Equation Fabrication]`, `[Directive Misread / Missing Diagram]`, `[Fatal Conceptual Inversion]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Thevenin Voltage ($V_{th}$):**
+   - *Correct Method:* Open-circuit terminals $A\text{–}B$. The $3\,\Omega$ resistor is in parallel with the $24\text{ V}$ source through the $6\,\Omega$ series resistor. Voltage across terminals $A\text{–}B$ (across the $3\,\Omega$ resistor) is $V_{th} = 24 \times \frac{3}{6+3} = 8\text{ V}$ (with the $4\,\Omega$ series resistor carrying zero current).
+   - *Candidate Error:* Computed $24 \times 6 / (6+3) = 16\text{ V}$ (inverted ratio and incorrect branch voltage identification).
+2. **Thevenin Resistance ($R_{th}$):**
+   - *Correct Method:* Deactivate independent sources ($24\text{ V}$ voltage source replaced by a short circuit). Looking into terminals $A\text{–}B$, the $4\,\Omega$ resistor is in series with the parallel combination of $6\,\Omega$ and $3\,\Omega$. Thus, $R_{th} = (6 \parallel 3) + 4 = \frac{6 \times 3}{6+3} + 4 = 2 + 4 = 6\,\Omega$.
+   - *Candidate Error:* Treated the voltage source as an open-circuit and added all three resistors in series ($6+3+4 = 13\,\Omega$), violating Thevenin's theorem.
+3. **Maximum Power Transfer:**
+   - *Correct Method:* Maximum power is delivered to the load when $R_L = R_{th} = 6\,\Omega$, yielding $P_{max} = \frac{V_{th}^2}{4 R_{th}} = \frac{8^2}{4 \times 6} = \frac{64}{24} = 2.67\text{ W}$.
+   - *Candidate Error:* Claimed $R_L = 0\,\Omega$ gives maximum power and used $P_{max} = V_{th}^2 / R_{th}$ without the factor of $4$, resulting in an erroneous $19.69\text{ W}$.
+
+---
+
+### 4. Exact Derivation (Reference Solution)
+- **Step 1: Circuit Diagram & $V_{th}$ Calculation**
+  - Draw the circuit with terminals $A\text{–}B$ open-circuited.
+  - Apply KVL/Voltage Divider:
+    $$V_{th} = 24 \times \frac{3}{6 + 3} = 24 \times \frac{3}{9} = 8\text{ V}$$
+- **Step 2: $R_{th}$ Calculation**
+  - Short-circuit the $24\text{ V}$ voltage source.
+  - Compute equivalent resistance across $A\text{–}B$:
+    $$R_{th} = (6\,\Omega \parallel 3\,\Omega) + 4\,\Omega = \left(\frac{6 \times 3}{6+3}\right) + 4 = 2 + 4 = 6\,\Omega$$
+- **Step 3: Maximum Power Transfer ($P_{max}$)**
+  - Condition for maximum power: $R_L = R_{th} = 6\,\Omega$.
+  - Calculate $P_{max}$:
+    $$P_{max} = \frac{V_{th}^2}{4 R_{th}} = \frac{8^2}{4 \times 6} = \frac{64}{24} = \frac{8}{3} \approx 2.67\text{ W}$$
+  - **Boxed Final Answer:** $\mathbf{V_{th} = 8\text{ V},\ R_{th} = 6\,\Omega,\ R_L = 6\,\Omega,\ P_{max} = 2.67\text{ W}}$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Source Deactivation Rules:** Always replace independent voltage sources with **short circuits** ($0\text{ V}$) and independent current sources with **open circuits** ($0\text{ A}$) when finding $R_{th}$.
+  2. **Voltage Divider Rule:** Ensure voltage across a parallel branch is computed using that branch's resistance divided by the total series resistance ($V \times R_{branch} / (R_{series} + R_{branch})$).
+  3. **Maximum Power Theorem:** Remember that maximum power is transferred when $R_L = R_{th}$, and $P_{max} = V_{th}^2 / (4 R_{th})$, not $V_{th}^2 / R_{th}$.
+- **Full-Marks Blueprint:** Sketch the circuit $\rightarrow$ Open terminals $A\text{–}B$ and apply voltage divider for $V_{th} = 8\text{ V}$ $\rightarrow$ Short-circuit $24\text{ V}$ source and compute parallel-series combination for $R_{th} = 6\,\Omega$ $\rightarrow$ State Maximum Power Theorem ($R_L = R_{th}$) $\rightarrow$ Compute $P_{max} = 2.67\text{ W}$ with units.
+- **5-Min Drill:** Practice finding $V_{th}$ and $R_{th}$ for bridge circuits and ladder networks containing both independent and dependent sources.
+
+---
+
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

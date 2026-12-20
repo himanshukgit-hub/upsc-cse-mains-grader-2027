@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (Typed text provided).
+2. **Question Available (`unresolved - missing question`):** No (Prompt and candidate answer provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states: `"This is the complete submission."` with a concluding paragraph).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=Digital Public Infrastructure and Financial Inclusion in India | Answer=Digital Public Infrastructure (DPI) and financial inclusion in India | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~175 words (Severely under-length)
+- **Format Audit:** **Failed.** Essay is written using an unpermitted **bullet-point list** (`Points of DPI: 1, 2, 3, 4`) instead of continuous prose paragraphs.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste=No` | `VerbatimLifting=N/A` | `PervasiveGrammar=Yes` | `OmittedSubPart=No` | `Under-Length / Bullet-Dump=Yes` | `Tier=Poor`
+  - **Active Cap:** Guardrail 3 (Pervasive Grammar Failure) + Guardrail 4 (Under-Length Essay / No Conclusion) -> **Max Cap: `<= 35.0 / 100` (`<= 35%`)**.
+- **Final Score:** **`28.0 / 100`** (`Poor` / Fail)
+- **Score Breakdown:** 
+  - Demand & Relevance: `8.0 / 25`
+  - Structure & Paragraph Coherence: `4.0 / 20` (Heavy penalty for bullet-point dumping and lack of proper essay paragraphing)
+  - Grammar, Syntax & Mechanics: `7.0 / 30` (Pervasive SVA and tense errors)
+  - Vocabulary, Register & Tone: `5.0 / 15` (Colloquial/informal phrasing like *"tech stuff"*, *"lots of peoples"*)
+  - Depth of Thought & Examples: `4.0 / 10` (Extremely thin; ~175 words vs ~600w target)
+- **Tags:** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length / No Conclusion]`, `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Structure & Format:** The candidate submitted a short, fragmented response (~175 words) containing a numbered bulleted list. UPSC Paper B essays (`100M`, ~600 words) must be written in continuous, well-linked prose paragraphs. Bullet points are severely penalized.
+2. **Subject-Verb Agreement (SVA) & Tense Breakdowns:** 
+   - *"Digital Public Infrastructure (DPI) **are** very big thing..."* -> DPI (singular noun phrase) requires **is**. *"Big thing"* is too colloquial; use *"a transformative paradigm"*.
+   - *"Lots of peoples **is** using..."* -> *"Peoples"* is incorrect in this context (use *"people"*), and the plural subject requires **are**.
+   - *"poor peoples **was not having**..."* -> *"were not having"* or *"did not have"*.
+   - *"UPI **have** made..."* -> UPI is singular; requires **has**.
+   - *"Aadhaar **have** helped..."* -> Requires **has**.
+   - *"Many peoples in village still **does not knows**..."* -> *"Many people in villages still **do not know**..."*.
+   - *"Cyber frauds **is** also increasing..."* -> Plural subject requires **are**.
+   - *"digital literacy **are** needed..."* -> Uncountable noun/singular concept requires **is**.
+3. **Register & Vocabulary:** Use of informal expressions like *"lots of"*, *"tech stuff"*, and repetitive use of *"helping peoples"* lowers the formal academic register required for civil services examinations.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Original:** *"Digital Public Infrastructure (DPI) are very big thing for India today. Lots of peoples is using UPI and Aadhaar for doing money transfer every day."*
+- **Corrected:** *"Digital Public Infrastructure (DPI) has become a transformative force in contemporary India. Millions of citizens utilize platforms like UPI and Aadhaar for daily financial transactions."*
+- **Original:** *"Government have launch many scheme which is helping peoples..."*
+- **Corrected:** *"The government has launched numerous initiatives that are assisting citizens..."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Eliminate Bullet Points:** Always structure essays as continuous prose with an introduction, 4–5 body paragraphs, and a conclusion. Never use numbered lists.
+  2. **Master Subject-Verb Agreement (SVA):** Ensure singular subjects take singular verbs (`DPI is`, `UPI has`, `fraud is`) and plural subjects take plural verbs (`people do`).
+  3. **Expand Word Count & Depth:** Aim for the ~600-word mark by elaborating on arguments with structured analysis rather than relying on brief, disconnected sentences.
+- **5-Min Drill:** `#PervasiveGrammar` — Take 5 sentences from your daily reading and rewrite them by checking every subject for correct singular/plural verb agreement and tense consistency.
+
+---
+
+JSON Math Check: Final_Score=28.0, Max=100 -> target_r=(28.0/100)*4 = 1.12
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.12},{"criterion":"accuracy","weight":20,"rating":1.12},{"criterion":"analysis","weight":25,"rating":1.12},{"criterion":"evidence","weight":15,"rating":1.12},{"criterion":"clarity","weight":10,"rating":1.12},{"criterion":"synthesis","weight":5,"rating":1.12}]}
+```

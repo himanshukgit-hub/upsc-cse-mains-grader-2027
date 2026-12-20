@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** पास (`Yes`) — पाठ स्पष्ट है।
+2. **Question Available:** पास (`Yes`) — प्रश्न स्पष्ट रूप से उपलब्ध है।
+3. **Complete Submission:** पास (`3a: Yes`, `3b: Yes`) — पूर्ण सबमिशन व स्पष्ट अंत।
+4. **Topic Match & Fabrication Guard:** `Asked = [Gauss-Markov Theorem, BLUE OLS estimator beta_hat, linear model assumptions] | Answer = [Gauss-Markov Theorem, BLUE proof, OLS matrix derivation] | Match = Yes`。
+   - कोई fabrication नहीं, गणितीय व्युत्पत्ति सही दिशा में है।
+
+```json
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=2.60
+```
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** सांख्यिकी वैकल्पिक प्रश्नपत्र I — खंड B (रैखिक मॉडल)
+- **विषय:** गॉस-मार्कोव प्रमेय और OLS अनुमापक की BLUE संपत्ति (Gauss-Markov Theorem)
+- **अंक:** 10 अंक
+- **तालिका/आरेख/OCR ऑडिट:** कोई बड़ी OCR त्रुटि नहीं। आव्यूह संक्रियाएं सही लिखी गई हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `6.5 / 10` *(Tier 3 — आंशिक/उत्तम स्थापना पर छोटी चूक)*
+- **Step-Marking Breakdown:**
+  - मान्यताएं व OLS अनुमापक स्थापना: `2.0 / 3.0`
+  - अनभिनतता ($E[\hat\beta] = \beta$) व $DX = 0$ शर्त: `2.0 / 2.0`
+  - प्रसरण आव्यूह अंतर ($DD'$ की धनात्मक अर्ध-निश्चितता / PSD) का स्पष्टीकरण: `1.0 / 3.0`
+  - निष्कर्ष व निष्कर्ष-वाक्य: `1.5 / 2.0`
+- **Tags:** `[Missing Assumption / Regularity Check]`, `[Missing Table / Diagram / Chart]` (मैट्रिक्स PSD का विस्तृत विवरण अनुपस्थित)।
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **मान्यताएं:** $E[\boldsymbol{\varepsilon}] = \mathbf{0}$, $\mathrm{Cov}(\boldsymbol{\varepsilon}) = \sigma^2 \mathbf{I}_n$, और $\mathbf{X}$ पूर्ण स्तंभ कोटि ($rank(\mathbf{X}) = p$) है। उम्मीदवार ने इसे सही ढंग से उल्लेखित किया है।
+2. **अनभिनतता:** $E[\hat{\boldsymbol{\beta}}] = E[(\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'(\mathbf{X}\boldsymbol{\beta} + \boldsymbol{\varepsilon})] = \boldsymbol{\beta}$ ठीक है।
+3. **गॉस-मार्कोव प्रमाण:** रैखिक अनभिनत अनुमापक $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$ जहां $\mathbf{C} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}$। अनभिनतता से $\mathbf{D}\mathbf{X} = \mathbf{0}$। प्रसरण आव्यूह:
+   $$\mathrm{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2 \mathbf{C}\mathbf{C}' = \sigma^2 (\mathbf{X}'\mathbf{X})^{-1} + \sigma^2 \mathbf{D}\mathbf{D}'$$
+   उम्मीदवार ने क्रॉस-टर्म शून्य होने का संकेत दिया लेकिन $\mathbf{D}\mathbf{D}'$ की धनात्मक अर्ध-निश्चितता (Positive Semi-Definiteness, PSD) के कारण $\mathrm{Cov}(\tilde{\boldsymbol{\beta}}) - \mathrm{Cov}(\hat{\boldsymbol{\beta}}) = \sigma^2 \mathbf{D}\mathbf{D}' \ge 0$ को स्पष्ट रूप से तार्किक रूप से पूर्ण नहीं किया।
+
+---
+
+### 4. सटीक प्रमाण / छूटे हुए चरण
+- **अतिरिक्त स्पष्टीकरण (PSD):** किसी भी सदिश $\mathbf{a}$ के लिए $\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} = (\mathbf{D}'\mathbf{a})'(\mathbf{D}'\mathbf{a}) = \|\mathbf{D}'\mathbf{a}\|^2 \ge 0$ होता है। अतः $\mathbf{D}\mathbf{D}'$ धनात्मक अर्ध-निश्चित है। इससे सिद्ध होता है कि $\mathrm{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) \ge \mathrm{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}})$।
+- **निष्कर्ष:** अतः $\hat{\boldsymbol{\beta}}$ न्यूनतम प्रसरण रैखिक अनभिनत अनुमापक (**BLUE**) है (प्रसामान्यता की आवश्यकता नहीं है)।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. $\mathbf{D}\mathbf{D}'$ के धनात्मक अर्ध-निश्चित (PSD) होने को एक पंक्ति में स्पष्ट रूप से दर्शाएं ($\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} \ge 0$)।
+  2. उल्लेख करें कि गॉस-मार्कोव प्रमेय के लिए त्रुटि चरों ($\boldsymbol{\varepsilon}$) के प्रसामान्य (Normal) होने की **आवश्यकता नहीं** है।
+  3. अंत में बॉक्स बनाकर स्पष्ट रूप से **BLUE** शब्द को परिभाषित करें।
+- **पूर्णांक खाका:** मान्यताएं (2 अंक) + अनभिनतता और $\mathbf{D}\mathbf{X}=0$ (3 अंक) + प्रसरण अंतर व PSD स्पष्टीकरण (3 अंक) + निष्कर्ष (2 अंक)।
+- **अगला अभ्यास (5 Min):** इसी मॉडल में सहसंजात (Multicollinearity) होने पर $\mathbf{X}'\mathbf{X}$ के व्युत्क्रम (Inverse) पर पड़ने वाले प्रभाव का अध्ययन करें।
+
+```json
+{"status":"rated","paper":"STAT-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.6},{"criterion":"accuracy","weight":20,"rating":2.6},{"criterion":"analysis","weight":25,"rating":2.6},{"criterion":"evidence","weight":15,"rating":2.6},{"criterion":"clarity","weight":10,"rating":2.6},{"criterion":"synthesis","weight":5,"rating":2.6}]}
+```

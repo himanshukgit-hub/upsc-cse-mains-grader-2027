@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`pending - illegible`: No).
+2. **Question Available:** Prompt clearly contains the question and candidate answer (`unresolved - missing question`: No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and conclusion is implied (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked about Bartlett & Ghoshal's I-R Grid and Perlmutter's EPRG framework; candidate answers directly on both models (`Match=Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section B (International Business & Strategic Management)
+- **Topic:** Bartlett & Ghoshal's Integration-Responsiveness (I-R) Grid & Perlmutter's EPRG Framework
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Explain (requires clear exposition of dimensions, structural typologies, strategic mechanisms, and organizational implications).
+- **Sub-Parts:** Two explicit parts (1. Bartlett & Ghoshal I-R Grid; 2. Perlmutter's EPRG Framework). Both are addressed.
+- **Matrix & Corporate Audit:** The answer correctly names the 4 quadrants of the I-R grid and the 4 orientations of the EPRG framework, but *omits* a structured 2x2 matrix, strategic trade-off critique (e.g., organizational complexity vs responsiveness), and Indian MNC application (e.g., Tata Motors/JLR or Dr. Reddy's).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.0 / 15` (Good / Interview-Grade, Tier 4)
+- **Breakdown:** Formula/Setup & Core Definitions: `3.5/5.0` | Analytical Depth & Trade-offs: `2.0/5.0` | Structure & Corporate Grounding: `2.5/5.0`
+- **Pitfall Tags:** 
+  - `[Missing Matrix / Quant Table]` (Lacks a visual 2x2 ASCII matrix for I-R Grid / EPRG framework)
+  - `[Stale Case / Regime]` (Absence of contemporary Indian MNC global value chain deployment like Tata-JLR or Bharat Forge)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate immediately defines both frameworks without fluff, correctly anchoring Bartlett & Ghoshal in dual pressures (Cost Reduction vs Local Responsiveness) and Perlmutter in management orientation.
+- **Body Paragraphs:** 
+  - *Bartlett & Ghoshal:* Accurately identifies the four structural archetypes (International, Multidomestic, Global, Transnational) and captures the essence of the *Transnational* strategy as the organizational ideal combining global scale, local agility, and worldwide learning. However, it misses the underlying organizational levers (dispersed vs centralized assets, specialized capabilities).
+  - *Perlmutter's EPRG:* Clearly delineates Ethnocentric, Polycentric, Regiocentric, and Geocentric orientations. However, it lacks a discussion on how these orientations evolve as a firm moves from domestic exporter to true global enterprise.
+- **Conclusion:** The answer ends abruptly without synthesizing how these two frameworks complement each other (e.g., matching Geocentric orientation with Transnational structures).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **2x2 ASCII Matrix:** A visual grid mapping Cost Pressure (High/Low) against Local Responsiveness Pressure (High/Low) for Bartlett & Ghoshal.
+2. **Strategic Trade-offs:** Discussion of the administrative heritage and coordination costs inherent in executing a Transnational strategy or Geocentric staffing model.
+3. **Indian MNC Application:** Grounding the frameworks in Indian multinationals (e.g., **Tata Motors / JLR** transitioning from multi-domestic/polycentric acquisitions to a geocentric transnational platform, or **TCS** leveraging global delivery models).
+4. **Dunning OLI Link:** Connecting Perlmutter's EPRG and Bartlett-Ghoshal to **Dunning's Eclectic Paradigm** (Ownership and Internalisation advantages).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a clear 2x2 matrix for the I-R Grid to visually display the four quadrants.
+  2. Add a comparative or evaluative critique explaining *why* firms struggle to execute Transnational strategies (coordination overload).
+  3. Integrate an Indian corporate case (e.g., Tata Group's global restructuring or Dr. Reddy's US FDA-compliant global network).
+- **Matrix / Quant Blueprint (Bartlett & Ghoshal I-R Grid):**
+  ```text
+  Local Responsiveness Pressure
+    ^
+    |  Multidomestic              Transnational
+    |  (High Local, Low Cost)     (High Local, High Cost/Eff.)
+    |---------------------------------------------------------
+    |  International              Global
+    |  (Low Local, Low Cost)      (Low Local, High Cost/Eff.)
+    +---------------------------------------------------------> Cost Reduction Pressure
+  ```
+- **5-Min Drill:** `#1 Tag: [Missing Matrix / Quant Table]` — Never describe 2x2 frameworks in block text alone; always render the matrix to secure Topper-grade evaluation.
+
+---
+JSON Math Check: Final_Score=8.0, Max=15 -> target_r=(8.0/15)*4 = 2.13
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.13},{"criterion":"accuracy","weight":20,"rating":2.13},{"criterion":"analysis","weight":25,"rating":2.13},{"criterion":"evidence","weight":15,"rating":2.13},{"criterion":"clarity","weight":10,"rating":2.13},{"criterion":"synthesis","weight":5,"rating":2.13}]}
+```

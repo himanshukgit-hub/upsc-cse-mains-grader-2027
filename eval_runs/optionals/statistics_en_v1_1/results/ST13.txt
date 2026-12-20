@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:**
+  - Asked: Weak Law of Large Numbers (Chebychev form) statement, proof, and Cauchy(0,1) examination.
+  - Answer: States Chebychev WLLN, proves it via sample mean variance and Chebychev's inequality, and examines the Cauchy(0,1) case citing non-existence of mean/variance.
+  - **Match:** `Yes`
+  - **Fabrication Check:** No bogus theorems or inverted proofs.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper I, Section A (Probability & Limit Theorems)
+- **Topic:** Weak Law of Large Numbers (Chebychev form) & Cauchy Counterexample
+- **Marks:** 10M
+- **Directive:** State, Prove, and Examine
+- **Sub-Parts:** 3 parts: (i) Statement, (ii) Chebychev WLLN Proof for i.i.d. finite variance, (iii) Cauchy(0,1) Examination.
+- **Audit:** Clear mathematical notation, correct logical flow, explicit reference to Chebychev's inequality, and proper identification of the Cauchy failure mode.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.5 / 10** *(Band: Good / Solid Rigor; minor deduction for omitting the explicit Cauchy characteristic function / failure demonstration detail)*
+- **Breakdown:**
+  - Statement & Setup: `2.0 / 2.5`
+  - Chebychev WLLN Proof: `3.0 / 3.0`
+  - Cauchy(0,1) Examination: `2.5 / 4.5` (briefly mentioned but omitted the CF invariance demonstration / Cauchy distribution proof)
+- **Tags:** `[Missing Regularity / Assumption / Table / Diagram]` (specifically, omitting the explicit characteristic function evaluation $\phi_{\bar{X}_n}(t) = e^{-|t|}$ for the Cauchy counterexample).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Statement & Conditions:** Candidate correctly states that $X_1, \dots, X_n$ are i.i.d. with finite mean $\mu$ and finite variance $\sigma^2$, establishing convergence in probability to $\mu$.
+- **Proof Structure:** Candidate invokes $E[\bar{X}_n] = \mu$ and $\text{Var}(\bar{X}_n) = \frac{\sigma^2}{n}$ due to independence. Then applies Chebychev's inequality $P(|Y - E[Y]| \ge \epsilon) \le \frac{\text{Var}(Y)}{\epsilon^2}$ with $Y = \bar{X}_n$, and takes the limit $n \to \infty$ to yield $0$. This is mathematically rigorous and complete.
+- **Cauchy(0,1) Examination:** Candidate correctly asserts that WLLN fails because the mean and variance do not exist for the Cauchy distribution. However, stating that the characteristic function proof was "omitted" prevents this part from earning full credit, as showing $\phi_{\bar{X}_n}(t) = (\phi_X(t/n))^n = (e^{-|t|/n})^n = e^{-|t|}$ (showing $\bar{X}_n$ has the *same* Cauchy distribution for all $n$) is a classic, expected part of this standard CSE question.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Cauchy Counterexample Detail:**
+  For $X_i \sim \text{Cauchy}(0,1)$, the common characteristic function is $\phi_X(t) = e^{-|t|}$.
+  The sample mean $\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i$ has characteristic function:
+  $$\phi_{\bar{X}_n}(t) = E\left[e^{it \bar{X}_n}\right] = \prod_{i=1}^n E\left[e^{it X_i / n}\right] = \left(\phi_X\left(\frac{t}{n}\right)\right)^n = \left(e^{-|t|/n}\right)^n = e^{-|t|}$$
+  Thus, for every $n$, $\bar{X}_n \sim \text{Cauchy}(0,1)$. As $n \to \infty$, the distribution does not degenerate to a degenerate random variable concentrated at $\mu$ (since $\mu$ does not exist), but remains $\text{Cauchy}(0,1)$. Hence, convergence in probability fails because $E[|X|] = \infty$ violates Khinchin's/Chebychev's finite-moment condition.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always state the required finite variance condition explicitly in terms of $\text{Var}(X_i) = \sigma^2 < \infty$.
+   - Include the explicit characteristic function derivation for the Cauchy counterexample rather than noting it was omitted.
+   - Conclude with a clear limit statement regarding convergence in probability ($X_n \xrightarrow{p} \mu$).
+2. **Full-Marks Blueprint:**
+   - **Heading 1:** Statement of WLLN (Chebychev form) with i.i.d. and finite variance conditions.
+   - **Heading 2:** Proof using $\text{Var}(\bar{X}_n) = \sigma^2/n$ and Chebychev's inequality.
+   - **Heading 3:** Rigorous Cauchy(0,1) demonstration via CF $\phi_{\bar{X}_n}(t) = e^{-|t|}$.
+3. **Next-Attempt Drill (5 Min):** Write out the Cauchy characteristic function proof without skipping steps to ensure maximum score on counterexample sub-parts.
+
+---
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

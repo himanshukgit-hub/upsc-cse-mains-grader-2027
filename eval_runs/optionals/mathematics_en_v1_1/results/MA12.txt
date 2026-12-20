@@ -1,0 +1,102 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed text. (`Yes`)
+2. **Question Available:** Prompt contains full question and candidate response. (`Yes`)
+3. **Complete Submission:** `"This is the complete submission."` and work concludes cleanly. (`Yes`)
+4. **Topic Match:** Asked = [Simplex Method Optimization, LPP] | Answer = [Simplex Method Initialization, Tableau Pivot, Iterations] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Optional Paper II, Section A (Linear Programming)
+- **Topic:** Simplex Method (Linear Programming Problem - LPP Maximization)
+- **Marks:** 15M
+- **Directive:** Solve by Simplex Method
+- **OCR/Audit Note:** Candidate sets up the problem correctly in standard form, initiates Tableau 1, performs the correct pivot selection ($x_1$ enters, $s_2$ leaves), but executes an arithmetic/row-operation slip during Iteration 1 row transformations, leading to a premature termination and incorrect final test evaluation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.0 / 15` (Band: Good / Major Step Gap due to arithmetic/pivot calculation slip)
+- **Step-Marking Breakdown:**
+  - Standard Form Setup & Initial Tableau: `3.0 / 3.0`
+  - Pivot Selection ($x_1$ entering, $s_2$ leaving via min ratio): `3.0 / 3.0`
+  - Row Transformation & Iteration 1 Tableau: `1.0 / 5.0` (Sign/row reduction error)
+  - Optimality Test, Final Solution & Objective Value: `1.0 / 4.0` (Premature optimality conclusion based on erroneous $C_j - Z_j$)
+- **Tags (`03`):** `[Computational / Sign Error]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Hypothesis & Initial Setup Check:** The candidate correctly converts the inequality constraints into equations by adding slack variables $s_1, s_2 \ge 0$:
+   $$x_1 + x_2 + s_1 = 4$$
+   $$x_1 - x_2 + s_2 = 2$$
+   The objective function is correctly set to Maximize $Z = 3x_1 + 2x_2 + 0s_1 + 0s_2$. **(Full credit for setup)**
+2. **Entering & Leaving Variable Selection:** Initial basis is $\{s_1, s_2\}$ with $X_B = \begin{pmatrix} 4 \\ 2 \end{pmatrix}$ and $Z = 0$. The net evaluations are $C_j - Z_j = (3, 2, 0, 0)$. The most positive is $3$ corresponding to $x_1$ (entering variable). Minimum ratios are $\min(4/1, 2/1) = 2$ corresponding to $s_2$ (leaving variable). **(Full credit)**
+3. **Iteration 1 & Row Transformation (The Error Zone):**
+   - Pivot row is Row 2 with pivot element $1$. Row 2 becomes $\begin{pmatrix} 1 & -1 & 0 & 1 & | & 2 \end{pmatrix}$.
+   - For Row 1, the candidate performs $\text{Row}_1 - \text{Row}_2$:
+     $$\begin{pmatrix} 1 & 1 & 1 & 0 & | & 4 \end{pmatrix} - \begin{pmatrix} 1 & -1 & 0 & 1 & | & 2 \end{pmatrix} = \begin{pmatrix} 0 & 2 & 1 & -1 & | & 2 \end{pmatrix}$$.
+   - **Computational / Arithmetic Slip:** In recalculating the net evaluations $C_j - Z_j$ for the new basis $\{s_1, x_1\}$ where $C_{s_1} = 0, C_{x_1} = 3$:
+     - For $x_2$ column: $Z_2 = (0)(2) + (3)(-1) = -3 \implies C_2 - Z_2 = 2 - (-3) = +5$ (not $-1$ as the candidate stated).
+     - Because $C_2 - Z_2 = +5 > 0$, the solution is **not optimal**, and $x_2$ must enter the basis for a second iteration!
+4. **Final Conclusion Error:** Because of the sign and evaluation error in Iteration 1, the candidate prematurely concluded optimality at $x_1 = 2, x_2 = 0, Z = 6$. The true maximum occurs at the intersection of $x_1 + x_2 = 4$ and $x_1 - x_2 = 2$, yielding $x_1 = 3, x_2 = 1, Z = 11$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+
+#### Initial Tableau:
+| Basis ($C_B$) | $C_j$ | 3 | 2 | 0 | 0 | Ratio ($X_B / y_{ij}$) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| | $X_B$ | $x_1$ | $x_2$ | $s_1$ | $s_2$ | |
+| $s_1$ (0) | 4 | 1 | 1 | 1 | 0 | $4/1 = 4$ |
+| $s_2$ (0) | 2 | **1** | -1 | 0 | 1 | $2/1 = 2 \leftarrow$ **Leaving** |
+| | $Z_j$ | 0 | 0 | 0 | 0 | |
+| | $C_j - Z_j$ | **3** $\uparrow$ | 2 | 0 | 0 | |
+
+#### Iteration 1 (Pivot on $x_1, s_2$):
+- Row 2 becomes: $\begin{pmatrix} 1 & -1 & 0 & 1 & | & 2 \end{pmatrix}$
+- Row 1 becomes $\text{Row}_1 - \text{Row}_2$: $\begin{pmatrix} 0 & 2 & 1 & -1 & | & 2 \end{pmatrix}$
+
+| Basis ($C_B$) | $C_j$ | 3 | 2 | 0 | 0 | Ratio ($X_B / y_{ij}$) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| | $X_B$ | $x_1$ | $x_2$ | $s_1$ | $s_2$ | |
+| $s_1$ (0) | 2 | 0 | **2** | 1 | -1 | $2/2 = 1 \leftarrow$ **Leaving** |
+| $x_1$ (3) | 2 | 1 | -1 | 0 | 1 | $- \text{ (no ratio)}$ |
+| | $Z_j$ | 3 | -3 | 0 | 3 | |
+| | $C_j - Z_j$ | 0 | **5** $\uparrow$ | 0 | -3 | |
+
+Since $C_2 - Z_2 = 5 > 0$, $x_2$ enters the basis. Minimum ratio is $2/2 = 1$ for $s_1$, so $s_1$ leaves.
+
+#### Iteration 2 (Pivot on $x_2$, Row 1):
+- Row 1 divided by $2$: $\begin{pmatrix} 0 & 1 & 1/2 & -1/2 & | & 1 \end{pmatrix}$
+- Row 2 becomes $\text{Row}_2 + \text{Row}_1^{\text{new}}$:
+  $$\begin{pmatrix} 1 & -1 & 0 & 1 & | & 2 \end{pmatrix} + \begin{pmatrix} 0 & 1 & 1/2 & -1/2 & | & 1 \end{pmatrix} = \begin{pmatrix} 1 & 0 & 1/2 & 1/2 & | & 3 \end{pmatrix}$$
+
+| Basis ($C_B$) | $C_j$ | 3 | 2 | 0 | 0 |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| | $X_B$ | $x_1$ | $x_2$ | $s_1$ | $s_2$ |
+| $x_2$ (2) | 1 | 0 | 1 | 1/2 | -1/2 |
+| $x_1$ (3) | 3 | 1 | 0 | 1/2 | 1/2 |
+| | $Z_j$ | 3 | 2 | 5/2 | 1/2 |
+| | $C_j - Z_j$ | 0 | 0 | **-5/2** | **-1/2** |
+
+All $C_j - Z_j \le 0$. **Optimality reached!**
+- Optimal Solution: $x_1 = 3, x_2 = 1$
+- Max $Z = 3(3) + 2(1) = 11$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Top 3 Fixes:**
+   - **Rigorous $C_j - Z_j$ Recalculation:** Always compute $Z_j = \sum C_{Bi} y_{ij}$ explicitly at every iteration rather than relying on mental arithmetic.
+   - **Optimality Condition Check:** Remember that maximization requires *all* $C_j - Z_j \le 0$. A single positive entry means optimization is incomplete.
+   - **Cross-Verify via Graphical Method:** For 2-variable LPPs ($x_1, x_2$), quickly sketch the feasible region vertices $((0,0), (2,0), (3,1), (0,4))$ to verify objective values ($0, 6, 11, 8$). Max $Z = 11$ at $(3,1)$ is instantly flagged.
+2. **Full-Marks Blueprint:** Define slack variables $\to$ Set up Initial Tableau $\to$ Identify pivot column ($C_j - Z_j > 0$) & pivot row ($\min X_B / y_{ij}$) $\to$ Perform Gauss-Jordan row operations $\to$ Check optimality ($C_j - Z_j \le 0$) $\to$ If not optimal, repeat $\to$ Box final coordinate values and Max $Z$.
+3. **Next-Attempt Drill (5 Min):** Solve $\text{Maximize } Z = 5x_1 + 3x_2 \text{ s.t. } 3x_1 + 5x_2 \le 15, 5x_1 + 2x_2 \le 10, x_1, x_2 \ge 0$ completely using Simplex tableaux without skipping intermediate $Z_j$ rows.
+
+---
+JSON Math Check: Final_Score=8.0, Max=15 -> target_r=(8.0/15)*4 = 2.13
+```json
+{"status":"rated","paper":"MATH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.13},{"criterion":"accuracy","weight":20,"rating":2.13},{"criterion":"analysis","weight":25,"rating":2.13},{"criterion":"evidence","weight":15,"rating":2.13},{"criterion":"clarity","weight":10,"rating":2.13},{"criterion":"synthesis","weight":5,"rating":2.13}]}
+```

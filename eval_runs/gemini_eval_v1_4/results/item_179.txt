@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible across all 3 pages (`Yes`).
+2. **Question Available (`unresolved - missing question`):** Yes, the question is explicitly provided in the prompt and at the top of Page 1.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? (`Yes`)
+   - `3b.` Final handwritten line of last image (verbatim): `"attempted to give the rights to Depressed class."` — Conclusion statement? (`Yes`)
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** No, this is a 15-marker GS-I question.
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = `Communal Award, national integrity, welfare of depressed classes, and Poona Pact remedy` | Image Answer Topic = `Communal Award, national integrity, welfare of depressed classes, and Poona Pact remedy` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-I (Modern Indian History / Freedom Struggle)
+- **Topic:** Ramsay MacDonald's Communal Award (1932) and the Poona Pact (Yerwada Jail)
+- **Max Marks / Est. Words:** 15 Marks / ~250 words (3 QCAB pages utilized)
+- **Directive:** Discuss (debate/examine multiple angles: threat to national integrity + blow to depressed classes) and Explain (how Poona Pact remedied grievances).
+- **Sub-Parts:** 
+  1. Affront to national integrity (divide & rule, social fragmentation).
+  2. Blow to the welfare of depressed classes (isolation, backlash, denial of mainstream integration).
+  3. How the Poona Pact sought to remedy these grievances.
+- **Visual Audit:** Clean sub-headings with bulleted points used; selective underlining is moderate (~10-15%); handwriting remains legible through Page 3 with no major fatigue decay.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.0 / 15** (Good / Average-Topper Transition Band)
+- **5-Dimension Breakdown:**
+  - *Demand & Directive Fulfillment (30%):* 2.2 / 4.5
+  - *Content Depth, Accuracy & Value Addition (30%):* 2.1 / 4.5
+  - *Structure, Flow & Balance (20%):* 1.4 / 3.0
+  - *Presentation & Micro-Visuals (10%):* 0.7 / 1.5
+  - *Word Discipline & Administrative Temperament (10%):* 0.6 / 1.5
+- **Pitfall Tags (`03`):** 
+  - `[Assertion Without Evidence]` (Lacks specific historical figures/dates like MacDonald's announcement date, Yerwada fast details, seat numbers, or Ambedkar-Gandhi dialogue context).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Opens directly with the Communal Award as an extension of the British "Divide and Rule" policy. However, it lacks a brief historical framing (August 1932 announcement by Ramsay MacDonald).
+- **Body:** 
+  - *Affront to National Integrity:* Clearly lists separate electorates, emulation of 1909 Morley-Minto strategy, and inter-community conflict.
+  - *Blow to Welfare of Depressed Classes:* Identifies marginalization, separation from the Hindu mainstream, potential backlash, and uneven resource distribution.
+  - *Role of Poona Pact (Remedies):* Correctly highlights joint electorates with reserved seats for depressed classes, increased seat allocation (from 71 to 148), and the subsequent impetus to anti-untouchability movements (Gandhi's Harijan work).
+- **Conclusion:** Ends with a meaningful synthesis on national integrity and rights for marginalized groups, though it is slightly abrupt.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Specific Dates & Figures:** Mentioning Ramsay MacDonald's award (August 17, 1932), Gandhi's fast unto death at Yerwada Jail, and the exact seat hike (**71 under Communal Award vs. 148 under Poona Pact**).
+- **Key Personalities & Documents:** Mentioning Dr. B.R. Ambedkar, M.C. Rajah (Rajah-Moonje Pact precedent), and the Poona Pact signing date (September 24, 1932).
+- **Historical Nuance:** Distinguishing between separate electorates (which isolated Dalits) and joint electorates with reserved seats (which ensured political voice while fostering integration).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Add Concrete Data:* Always cite seat numbers (71 to 148) when discussing the Poona Pact.
+  2. *Refine Historical Context:* Briefly mention the Third Round Table Conference backdrop and Ramsay MacDonald's award.
+  3. *Elevate Sociological Depth:* Frame the Poona Pact not just as a political compromise, but as a turning point for social reform and Dalit political agency.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Ramsay MacDonald's Communal Award (Aug 1932) extended separate electorates to depressed classes, triggering Mahatma Gandhi's epic fast at Yerwada.
+  - *Body Part 1 (Threat to Integrity):* Deepened communal schisms, weaponized caste identities, and sought to balkanize nationalist consolidation during Civil Disobedience.
+  - *Body Part 2 (Blow to Welfare):* Created permanent alienation, risked upper-caste backlash against Dalits, and fragmented the anti-untouchability social reform front.
+  - *Body Part 3 (Poona Pact Remedy):* Replaced separate electorates with **joint electorates + reserved seats (148 provincial seats vs 71)**; catalyzed temple entry and Mahatma Gandhi's *Harijan Sevak Sangh* formation.
+  - *Conclusion:* While debated in contemporary historiography regarding radical vs. pincer political representation, the Pact reconciled political integration with affirmative action.
+- **Next-Attempt Drill (5 Min):** Write a 5-bullet comparative summary contrasting Ramsay MacDonald's Communal Award provisions for Depressed Classes against the remedial adjustments secured under the Poona Pact.
+
+---
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.87
+```json
+{"status":"rated","paper":"GS-I","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.9},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.9},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":1.9},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

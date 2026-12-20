@@ -1,0 +1,87 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text submission. (`No`)
+2. **Question Available:** Valid question present. (`No`)
+3. **Complete Submission:** Marked as complete. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = [Unilateral Laplace Transform, ODE solution with initial conditions, stability via poles] | Answer = [Second-order ODE with step input, direct final solution jump, stability statement] | Match = [Yes]
+   - Gate 4 Verification: Valid Electrical Engineering / Signals & Systems topic, but skips intermediate steps and jumps directly to a final solution without deriving the transform, partial fractions, or pole locations. Assessed under **Guardrail #1 (`[Unjustified Step]`)**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** Electrical Engineering Paper I, Section A (Signals & Systems / Circuit Theory).
+- **Topic:** Unilateral Laplace Transform, Differential Equation Solution with Initial Conditions, Pole-Zero Stability.
+- **Marks:** 10M.
+- **Sub-Parts:** 
+  1. Solve ODE using unilateral Laplace transform with given $IC$s ($y(0^-)=1, y'(0^-)=0$).
+  2. Verify stability via pole locations.
+- **Schematic / Plot / Unit Audit:** No intermediate $s$-domain algebraic expansion, partial fraction expansion, or pole-zero plot provided. Final time-domain solution lacks step-by-step verification, though units/time-response terms are plausible.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10` (Band: Tier 2 — Capped / Major Step Gap)
+- **Breakdown:** 
+  - Demand: `1.0 / 2.5`
+  - Accuracy: `0.8 / 2.0`
+  - Analysis: `1.0 / 2.5`
+  - Evidence: `0.4 / 1.5`
+  - Clarity: `0.5 / 1.0`
+  - Synthesis: `0.3 / 0.5`
+- **Tags:** `[Unjustified Step]`, `[Omitted Sub-Part]`, `[Missing IC / Margin Check]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Initial Conditions:** The candidate states the differential equation and identifies the unilateral Laplace transform approach, but entirely omits the application of initial conditions $y(0^-)$ and $y'(0^-)$ in the derivative property expansion:
+  $$\mathcal{L}\{y''(t)\} = s^2 Y(s) - s y(0^-) - y'(0^-)$$
+- **$s$-Domain Algebraic Form & Partial Fractions:** Omitted. The candidate jumps directly to the time-domain answer.
+- **Pole Verification:** While the candidate concludes "the system is stable", no poles are explicitly computed, located, or checked against the left-half of the $s$-plane.
+
+---
+
+### 4. Exact Correct Derivation
+Given the ODE:
+$$y''(t) + 5y'(t) + 6y(t) = u(t), \quad y(0^-)=1, \quad y'(0^-)=0$$
+
+1. **Apply Unilateral Laplace Transform:**
+   Using derivative properties with initial conditions:
+   $$\mathcal{L}\{y(t)\} = Y(s)$$
+   $$\mathcal{L}\{y'(t)\} = sY(s) - y(0^-) = sY(s) - 1$$
+   $$\mathcal{L}\{y''(t)\} = s^2 Y(s) - s y(0^-) - y'(0^-) = s^2 Y(s) - s(1) - 0 = s^2 Y(s) - s$$
+   $$\mathcal{L}\{u(t)\} = \frac{1}{s}$$
+
+2. **Substitute into ODE Transform Domain:**
+   $$\left[s^2 Y(s) - s\right] + 5\left[sY(s) - 1\right] + 6Y(s) = \frac{1}{s}$$
+   $$Y(s)\left[s^2 + 5s + 6\right] - s - 5 = \frac{1}{s}$$
+   $$Y(s)(s+2)(s+3) = s + 5 + \frac{1}{s} = \frac{s^2 + 5s + 1}{s}$$
+   $$Y(s) = \frac{s^2 + 5s + 1}{s(s+2)(s+3)}$$
+
+3. **Partial Fraction Expansion:**
+   $$Y(s) = \frac{A}{s} + \frac{B}{s+2} + \frac{C}{s+3}$$
+   - $A = \left. \frac{s^2+5s+1}{(s+2)(s+3)} \right|_{s=0} = \frac{1}{6}$
+   - $B = \left. \frac{s^2+5s+1}{s(s+3)} \right|_{s=-2} = \frac{4 - 10 + 1}{(-2)(1)} = \frac{-5}{-2} = \frac{5}{2} = 2.5$  *(Note: candidate's fraction coefficient had a minor slip)*
+   - $C = \left. \frac{s^2+5s+1}{s(s+2)} \right|_{s=-3} = \frac{9 - 15 + 1}{(-3)(-1)} = \frac{-5}{3} = -1.67$
+
+   Thus:
+   $$Y(s) = \frac{1/6}{s} + \frac{5/2}{s+2} - \frac{5/3}{s+3}$$
+
+4. **Inverse Laplace Transform:**
+   $$y(t) = \left[ \frac{1}{6} + \frac{5}{2}e^{-2t} - \frac{5}{3}e^{-3t} \right] u(t)$$
+
+5. **Stability Verification via Poles:**
+   The poles of the transfer function / characteristic equation are the roots of $(s+2)(s+3) = 0$, which are $s = -2$ and $s = -3$. Since both poles lie strictly in the open left-half of the $s$-plane ($\text{Re}(s) < 0$), the system is **BIBO stable**.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never write down a final solution directly from memory when a transform derivation is explicitly demanded.
+  2. Always explicitly show the derivative expansion incorporating initial conditions: $s^2 Y(s) - sy(0^-) - y'(0^-)$.
+  3. Show partial fraction expansion coefficients and state pole locations explicitly in the $s$-plane.
+- **Full-Marks Blueprint:** IC substitution $\rightarrow s$-domain algebraic rearrangement $\rightarrow$ PFE coefficients calculation $\rightarrow$ Inverse Laplace $\rightarrow$ Pole mapping & LHP stability proof.
+- **5-Min Drill:** Practice 3 consecutive transient ODE problems with non-zero initial conditions to build speed in PFE computation without arithmetic slips.
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":0.4},{"criterion":"clarity","weight":10,"rating":0.5},{"criterion":"synthesis","weight":5,"rating":0.3}]}
+```

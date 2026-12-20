@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **3a. Complete Submission (`3a: Yes/No`):** Yes (`This is the complete submission.`)
+- **3b. Conclusion (`3b: Yes/No`):** Yes
+- **Gate 1 (Pixel Sharpness):** Pass
+- **Gate 2 (Question Available):** Pass
+- **Gate 3 (Complete Submission):** Pass (`3a=Yes`, `3b=Yes`)
+- **Gate 4 (Topic Match):** `Asked=[Q3 Précis on Monetary Policy Transmission] | Answer=[Précis on Monetary Policy Transmission] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Source Passage Word Count:** 240 words
+- **Target Précis Word Count (`~1/3rd`):** ~80 words (acceptable range: `72 to 88 words`)
+- **Candidate Word Count:** 72 words
+- **Deviation %:** exact lower bound (`72 words`, exactly `1/3rd` of `240 words`)
+- **Grid Compliance / Voice:** Written in 3rd-person indirect prose; completely in candidate's own words; zero personal opinion or title.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammarErrors=No | OmittedSubPart=No -> Active Cap: None (Full mark eligibility up to 60/75)`
+- **Final Score:** `56.0 / 75` *(Distinction Band)*
+- **Breakdown:** 
+  - Core Idea Retention & Completeness (25M): `22.0 / 25`
+  - Word-Limit Compliance (15M): `14.5 / 15`
+  - Own Words & Indirect 3rd-Person Voice (20M): `11.5 / 20`
+  - Coherence, Flow & Grammar (15M): `8.0 / 15`
+  *(Total sum = 56.0 / 75)*
+- **Tags (`02`):** `[]` *(Clean execution with zero penalty triggers)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Thesis & Completeness:** Excellent condensation. The candidate successfully captures the core definition of monetary policy transmission, structural bottlenecks in developing economies (shallow bond markets, cash usage, sticky deposit rates, NPA-driven risk aversion), supply-side food shocks, and structural remedies (financial inclusion, transparent external benchmarks, insolvency frameworks).
+- **Word-Limit & Grid Discipline:** At 72 words, it hits the `~1/3rd` target (`80 words`) impeccably without being overly telegraphic.
+- **Paraphrasing & Voice:** Avoids verbatim copying entirely. Synthesizes complex economic concepts (e.g., transforming *"hoard liquidity in safe government securities rather than extending credit"* into *"bad-loan burdens discourage commercial banks from lowering lending rates or financing small businesses"*). 
+- **Grammar & Mechanics:** Clean syntax, accurate punctuation, and flawless 3rd-person perspective.
+
+---
+
+### 4. Corrected / Model Rewrites
+*The candidate's précis is already of Distinction quality. For reference, a model 75-word version illustrates maximum precision:*
+> "Developing economies experience weak monetary policy transmission due to structural rigidities like shallow bond markets, cash reliance, and sticky deposit costs. Commercial banks, burdened by bad loans, hesitate to cut lending rates or fund small enterprises, while food shocks distort inflation trends. Improving transmission necessitates deepening financial inclusion, enforcing transparent benchmark lending rates, and strengthening insolvency mechanisms to ensure efficient credit flows." *(70 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Top Fix #1:** Maintain this exact balance of retaining all causal mechanisms (structural bottlenecks $\rightarrow$ bank risk aversion $\rightarrow$ policy remedies) without expanding word count.
+2. **Top Fix #2:** Ensure ongoing vigilance against passive voice drift in longer economic passages.
+3. **Top Fix #3:** Practice strict adherence to the grid-box allocation in physical exam booklets to prevent edge-box crowding.
+- **5-Min Drill:** `#1 Précis Word-Limit & Synthesis Practice` — Always outline the 4 core pillars of any source text (Problem, Cause, Effect, Solution) before drafting the 1/3rd précis.
+
+---
+JSON Math Check: Final_Score=56, Max=75 -> target_r=(56/75)*4 = 2.9867 (rounded to `2.99`)
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.99},{"criterion":"accuracy","weight":20,"rating":2.99},{"criterion":"analysis","weight":25,"rating":2.99},{"criterion":"evidence","weight":15,"rating":2.99},{"criterion":"clarity","weight":10,"rating":2.99},{"criterion":"synthesis","weight":5,"rating":2.99}]}
+```

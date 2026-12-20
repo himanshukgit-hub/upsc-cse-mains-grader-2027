@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Clear text provided.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`). Question is available.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? (`Yes`)
+   - `3b.` Final handwritten line of last image (verbatim): `"..."` — N/A for typed text. (`Yes`)
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** N/A (GS-I 10-marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = [Significance of the Bhakti movement in promoting social harmony and vernacular literature in medieval India] | Image Answer Topic = [India's Unified Payments Interface (UPI), digital payments, financial inclusion] | Match = [No].
+   - **CRITICAL OFF-TOPIC DETECTION:** The candidate answer discusses UPI and digital payments, which is a complete mismatch with the asked GS-I History/Culture question on the Bhakti movement.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-I (Indian Culture & Medieval History)
+- **Topic:** Bhakti Movement (Social Harmony & Vernacular Literature)
+- **Max Marks / Est. Words:** 10 Marks / 150 Words (Candidate wrote ~150 words on UPI)
+- **Directive:** Discuss
+- **Sub-Parts:** (1) Promoting social harmony; (2) Promoting vernacular literature in medieval India.
+- **Visual Audit:** Completely off-topic answer submitted. Zero mention of Bhakti saints, regional languages, or social harmony.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic Failure)*
+- **5-Dimension Breakdown:** Demand: 0/25 | Accuracy: 0/20 | Analysis: 0/25 | Evidence: 0/15 | Clarity: 0/10 | Synthesis: 0/5
+- **Pitfall Tags:** `[Syllabus Dumping]`, `[Directive Misread]`
+
+### 3. Section-by-Section Critique
+- **Introduction:** Completely irrelevant (discusses UPI instead of the 6th–16th century Bhakti movement).
+- **Body:** Fails to address either sub-part of the question. No reference to Alvars, Nayanars, Kabir, Nanak, Mirabai, Chaitanya, or regional linguistic developments (Tamil, Awadhi, Braj Bhasha, Marathi, Bengali).
+- **Conclusion:** Completely off-topic forward-looking statement on cybersecurity and real-time payments.
+
+### 4. Missed High-Yield Value Additions
+- **Socio-Religious Anchors:** Alvars & Nayanars (Tamil Nadu), Basaveshwara (Lingayat movement, 12th c. Karnataka rejecting caste rigidity), Kabir and Nanak (Nirguna Bhakti bridging Hindu-Muslim syncretism).
+- **Vernacular Literature:** Tulsidas (*Ramcharitmanas* in Awadhi), Surdas (Braj Bhasha), Jnanesvar (*Jnanesvari* in Marathi), Sankaradeva (Assamese), Mirabai (Rajasthani/Gujarati bhajans) democratizing spiritual access away from Sanskrit elitism.
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Carefully read the prompt before writing to avoid catastrophic topic mismatches (submitting GS-III Economy answers for GS-I History questions).
+  2. Structure answers strictly around the two explicit sub-parts: (a) egalitarian social harmony against caste hierarchies, and (b) vernacular literary democratization.
+  3. Ground answers in specific medieval saint-poets and regional literary texts.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Define Bhakti movement as a socio-religious reform wave (6th–17th c.) emphasizing personal devotion (*bhakti*) over ritualistic orthodoxy.
+  - *Social Harmony:* Challenged caste rigidity (Basaveshwara, Kabir), promoted gender inclusivity (Akka Mahadevi, Mirabai), and fostered Hindu-Muslim syncretism (Sufi-Bhakti convergence).
+  - *Vernacular Literature:* Shifted from Sanskrit/Persian to regional tongues (*Awadhi, Braj, Marathi, Tamil*), making philosophy accessible to the masses (*Jnanesvari, Ramcharitmanas*).
+  - *Conclusion:* Laid the cultural bedrock of medieval pluralism and modern Indian regional languages.
+- **Next-Attempt Drill (5 Min):** Write a 50-word micro-intro and 3 bullet points explaining how the Bhakti movement utilized vernacular poetry to dismantle caste barriers.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.00
+
+```json
+{"status":"rated","paper":"GS-I","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

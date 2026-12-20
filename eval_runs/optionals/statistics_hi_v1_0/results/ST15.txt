@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट, अपठनीय नहीं (`No`)।
+2. **Question Available:** उपलब्ध (`No`)।
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` (`Yes`)।
+4. **Topic Match & Fabrication Guard:** `Asked = [Principal Components, Eigenvalues, Unit Eigenvectors, Proportion of Variance Explained] | Answer = [Eigenvalues 6 and 1, Unit Eigenvectors, Variance Proportion 85.71%] | Match = Yes`। Fabricated result नहीं; सभी मूल गणनाएं गणितीय रूप से सही हैं।
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** सांख्यिकी वैकल्पिक (Paper I — खंड B, बहुचर सांख्यिकी / मुख्य घटक विश्लेषण)।
+- **प्रश्न:** 8a (15 अंक) — सहप्रसरण आव्यूह $\Sigma = \begin{pmatrix} 5 & 2 \\ 2 & 2 \end{pmatrix}$ के लिए अभिलाक्षणिक मान, इकाई अभिलाक्षणिक सदिश तथा $\text{PC}_1$ द्वारा व्याख्यायित कुल प्रसरण का अनुपात।
+- **OCR ऑडिट:** समीकरण, अभिलाक्षणिक मान ($\lambda_1 = 6, \lambda_2 = 1$), इकाई सदिश और अनुपात स्पष्ट रूप से पढ़े गए।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `11.0 / 15` *(Tier 4: उत्तम)*
+- **Step-Marking Breakdown:**
+  - अभिलाक्षणिक समीकरण व मूल ($\lambda_1=6, \lambda_2=1$): `3.5 / 4.0`
+  - इकाई अभिलाक्षणिक सदिश ($e_1, e_2$): `4.0 / 4.5`
+  - प्रसरण अनुपात ($6/7 = 85.71\%$): `2.0 / 2.5`
+  - संरचित प्रस्तुति, PC समीकरण ($Y_1, Y_2$), लांबिकता व ट्रेस जांच: `1.5 / 4.0`
+- **Active Cap Applied:** `[Missing Assumption / Regularity Check]` तथा `[Missing Table / Diagram / Chart]` (संरचित मुख्य घटक समीकरण और लांबिकता/ट्रेस जांच का अभाव)। अतः अंक `12.5/15` (Cap #6) से आगे नहीं बढ़ सकते।
+- **Tags:** `[Missing Assumption / Regularity Check]`, `[Missing Table / Diagram / Chart]`, `[Unjustified Step / Magic Jump]` (लांबिकता और ट्रेस जांच की अनुपस्थिति)।
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **अभिलाक्षणिक समीकरण (Characteristic Equation):**
+   $$\det(\Sigma - \lambda I) = \begin{vmatrix} 5-\lambda & 2 \\ 2 & 2-\lambda \end{vmatrix} = (5-\lambda)(2-\lambda) - 4 = \lambda^2 - 7\lambda + 6 = 0$$
+   मूल: $(\lambda - 6)(\lambda - 1) = 0 \implies \lambda_1 = 6, \lambda_2 = 1$ (पूर्णतः सही)।
+2. **इकाई अभिलाक्षणिक सदिश (Unit Eigenvectors):**
+   - $\lambda_1 = 6$ के लिए: $\begin{pmatrix} -1 & 2 \\ 2 & -4 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = 0 \implies v_1 = 2v_2$। इकाई लंबाई нормализовать करने पर $e_1 = \left(\frac{2}{\sqrt{5}}, \frac{1}{\sqrt{5}}\right)'$ (सही)।
+   - $\lambda_2 = 1$ के लिए: $\begin{pmatrix} 4 & 2 \\ 2 & 1 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = 0 \implies 2v_1 + v_2 = 0 \implies v_2 = -2v_1$। इकाई लंबाई нормализовать करने पर $e_2 = \left(-\frac{1}{\sqrt{5}}, \frac{2}{\sqrt{5}}\right)'$ (सही)।
+3. **प्रसरण अनुपात (Proportion of Variance):**
+   कुल प्रसरण = $\text{tr}(\Sigma) = 5 + 2 = 7$ (तथा $\lambda_1 + \lambda_2 = 6 + 1 = 7$, ट्रेस invariant)।
+   $\text{PC}_1$ द्वारा व्याख्यायित प्रसरण अनुपात = $\frac{\lambda_1}{\lambda_1 + \lambda_2} = \frac{6}{7} \approx 85.71\%$ (सही)।
+
+---
+
+### 4. सटीक प्रमाण / छूटे हुए चरण
+- **मुख्य घटक समीकरण (Principal Component Equations):**
+  $Y_1 = e_1' X = \frac{2}{\sqrt{5}}X_1 + \frac{1}{\sqrt{5}}X_2$
+  $Y_2 = e_2' X = -\frac{1}{\sqrt{5}}X_1 + \frac{2}{\sqrt{5}}X_2$
+- **लांबिकता सत्यापन (Orthogonality Check):** $e_1' e_2 = \frac{2(-1) + 1(2)}{5} = 0$ (सदिश लंबवत हैं)।
+- **ट्रेस व सारणिक जांच (Trace & Determinant Check):** $\lambda_1 + \lambda_2 = 6+1 = 7 = \text{tr}(\Sigma)$ और $\lambda_1 \lambda_2 = 6 = \det(\Sigma) = 10 - 4 = 6$।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रत्येक $\lambda$ के लिए सममित आव्यूह से बीजगणितीय हल के चरणों को विस्तार से लिखें।
+  2. प्रमुख घटकों के स्पष्ट रैखिक संयोजन समीकरण ($Y_1, Y_2$) लिखें।
+  3. लांबिकता ($e_1'e_2 = 0$) और ट्रेस invariance की संक्षिप्त जांच जोड़ें।
+- **पूर्णांक खाका:** सही समीकरण और मानों हेतु `11.0/15`; पूर्ण संरचित उत्तर हेतु `14.5/15+`।
+- **अगला अभ्यास (5 Min):** $3 \times 3$ सहप्रसरण आव्यूह के लिए PCA और संचयी प्रसरण अनुपात ($>90\%$) पर एक संख्यात्मक प्रश्न हल करें।
+
+---
+
+JSON Math Check: Final_Score=11.0, Max=15 -> target_r=(11.0/15)*4 = 2.9333
+
+```json
+{"status":"rated","paper":"STAT-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.9333},{"criterion":"accuracy","weight":20,"rating":2.9333},{"criterion":"analysis","weight":25,"rating":2.9333},{"criterion":"evidence","weight":15,"rating":2.9333},{"criterion":"clarity","weight":10,"rating":2.9333},{"criterion":"synthesis","weight":5,"rating":2.9333}]}
+```

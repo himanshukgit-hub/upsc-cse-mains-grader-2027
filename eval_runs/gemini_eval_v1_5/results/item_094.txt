@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **Body-Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Scan is legible.
+- **Question Available (`unresolved - missing question`):** No (`Yes/No`). Prompt explicitly supplies the question text (*"Solar power capacity has increased by more than 5 times..."*).
+- **Complete Submission (`pending - incomplete submission`):**
+  - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+  - `3b.` Final line of last image has explicit conclusion/closing summary paragraph? Yes (*"Thus, to address both the social and security aspect..."*).
+  - `3c.` `3a=Yes` or `3b=Yes` -> Pass.
+- **Essay (`qualitative_only`):** No (GS-III 15-Marker).
+- **Topic Match (`off_topic` -> ALL `0`):**
+  - Asked Prompt Topic = **Solar Energy Production, Benefits & Policy Evaluation in India (GS-III)**.
+  - Image Answer Topic = **Left Wing Extremism (LWE) Strategy Evaluation & SAMADHAN Doctrine (GS-III Internal Security)**.
+  - **Match = NO.** *(Crucial Rule Enforced: The image uploaded by the user is an answer to a completely different Internal Security question on LWE/SAMADHAN, whereas the user prompt specifies a question on Solar Energy! Per instructions, we ignore any different question printed inside the image and treat the mismatch as off-topic).*
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Economy / Environment / Energy Infrastructure)
+- **Topic Mismatch Alert:** **[Topic Mismatch / Off-Topic Guardrail Triggered]** The user prompt asks about *Solar Energy Production & Policies*, but the handwritten images provide an answer on *Left Wing Extremism (LWE) & SAMADHAN doctrine*.
+- **Max Marks / Estimated Words:** 15 Marks / 250 words (~3 pages).
+- **Directive:** *Analyze* / *Examine* (on Solar Energy).
+- **OCR Transliteration of Candidate Answer (Images 1–3):** The student wrote an answer evaluating Left Wing Extremism (LWE) strategies (SAMADHAN doctrine, decline in affected districts to 35, urban naxalism, tribal isolation, PESA Act 1996, Tribal Panchsheel). Because the written content is completely off-topic relative to the prompt text, it cannot earn marks for the solar energy question.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 15`** (Off-Topic / Complete Topic Mismatch)
+- **5-Dimension Breakdown:**
+  1. *Demand & Directive Fulfillment:* `0.0 / 3.75` (Answered LWE instead of Solar Energy)
+  2. *Content Depth, Accuracy & Value Addition:* `0.0 / 3.0` (Irrelevant subject matter)
+  3. *Structure, Flow & Balance:* `0.0 / 3.0` (Well-structured LWE answer, but zero relevance to Solar Energy)
+  4. *Presentation & Micro-Visuals:* `0.0 / 1.5` (Neat handwriting and sub-headings, wasted on wrong prompt)
+  5. *Word Discipline & Administrative Temperament:* `0.0 / 3.75` (Severe prompt misread)
+- **Pitfall Tags:** `[Directive Misread]`, `[Syllabus Dumping]` (Answering a memorized LWE answer instead of the specific Solar Energy prompt).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Body:** The candidate has written a coherent, well-structured answer on Left Wing Extremism (evaluating the SAMADHAN doctrine, mentioning the drop in affected districts, hybrid attacks in Bastar/Dantewada, and suggesting bottom-up policy approaches like the PESA Act and Tribal Panchsheel). 
+- **The Core Defect:** The prompt explicitly required an analysis of **Solar Energy production benefits and policy evaluation in India**. Writing an exceptional answer on Internal Security for an Energy/Infrastructure question results in an automatic **0/15** under the Off-Topic Rule.
+
+---
+
+### 4. Missed High-Yield Value Additions (For the Intended Solar Energy Question)
+To answer the actual prompt on **Solar Energy**, the candidate should have included:
+- **Data & Capacity Anchors:** Mentioning India's target of **500 GW non-fossil energy capacity by 2030** (Panchamrit) and current solar installations (~70+ GW achieved by 2024–2026).
+- **Policy Instruments:** *PM-KUSUM* (solarizing agriculture/feeders), *PM-Surya Ghar: Muft Bijli Yojana* (rooftop solar for 1 crore households), Production Linked Incentive (PLI) Scheme for High-Efficiency Solar PV Modules.
+- **Strategic Benefits:** Energy security, mitigating import dependency (reducing coal/oil import bills), decentralized rural electrification, green hydrogen feedstock, and meeting NDC climate commitments under the Paris Agreement.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strict Prompt Verification:** Always cross-check the question paper text before putting pen to paper; do not mechanically reproduce a prepared answer on a different sub-theme just because keywords overlap.
+  2. **Adherence to Core Sub-Parts:** Ensure both parts of the prompt (benefits specific to India *and* policy evaluation) receive equal space.
+  3. **Temporal Data Alignment:** Ensure solar capacity numbers reflect current 2026 macro targets (~70+ GW operational) rather than outdated 2021 figures (40 GW).
+- **Model Upgrade (Solar Energy Question Skeleton):**
+  - *Intro:* India's solar ascent from a modest base to a pillar of energy transition, scaling past 70 GW toward the 2030 500 GW non-fossil goal.
+  - *Body Part 1 (Benefits):* Energy security, macroeconomic current account relief (fossil fuel import substitution), decentralized agricultural resilience (*PM-KUSUM*), and green job creation.
+  - *Body Part 2 (Policy Evaluation):* PLI scheme for domestic manufacturing (reducing solar cell import dependence on China), PM-Surya Ghar rooftop push, grid-integration bottlenecks, and land acquisition hurdles.
+  - *Conclusion:* Transitioning from fossil dependence to energy independence via decentralized, indigenous solar manufacturing (*Atmanirbhar Bharat*).
+- **Next-Attempt Drill (5 Min):** Write a 50-word micro-intro and 3 bullet points outlining the policy impact of the *PM-Surya Ghar Muft Bijli Yojana* on household energy decentralization.
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

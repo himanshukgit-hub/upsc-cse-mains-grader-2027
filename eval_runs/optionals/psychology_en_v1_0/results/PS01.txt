@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`) — text is clean and fully legible.
+2. **Question Available (`unresolved - missing question`):** No (`No`) — question text is explicitly provided in the prompt.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`) — candidate answer text is provided and explicitly flagged as complete.
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `Solomon Four-Group experimental design and how it controls pre-test sensitization (Psychology Paper I - Research Methods)`
+   - Answer = `Convergent plate boundaries occur where two lithospheric slabs collide... (Physical Geography / Geology)`
+   - Match = `No`
+
+**Result:** **`off_topic`** -> Immediate zero score. Activating all-zero JSON contract and off-topic scoring band (`≤45%` hard cap / 0 Marks).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Psychology Paper I, Section A (Research Methods & Designs)
+- **Topic:** Experimental Designs (Solomon Four-Group Design & Control of Confounds)
+- **Marks/Words:** 10 Marks / 150 Words (Candidate Attempt: ~75 words)
+- **Directive:** Explain & Elucidate mechanism
+- **Sub-Parts:** (1) Explain Solomon Four-Group Design structure; (2) Explain how it controls pre-test sensitization.
+- **Audit:** Complete topic mismatch. The candidate has submitted a paragraph on **plate tectonics and subduction zones (Geography)** in response to a core psychological research methodology question. Zero psychological constructs, experimental designs, or research methods are present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **Breakdown:** 
+  - Demand: `0.0 / 2.5`
+  - Accuracy: `0.0 / 2.0`
+  - Analysis: `0.0 / 2.5`
+  - Evidence: `0.0 / 1.5`
+  - Clarity: `0.0 / 1.0`
+  - Synthesis: `0.0 / 0.5`
+- **Pitfall Tags:** 
+  - `[Pop-Psychology / GS-ification]` (Applied here as an extreme GS-Geography topic swap)
+  - `[Sub-Part Ignored / Imbalanced]`
+  - `[Missing Diagram / Operational Design]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** Completely absent of any operational definition of experimental designs or research methodology. Starts directly with geological descriptions of convergent plate boundaries.
+- **Body:** Discusses mantle convection currents, flux melting, Benioff subduction zones, and calc-alkaline stratovolcanoes. None of these relate to the Solomon Four-Group design, randomized control trials, or internal/external validity threats.
+- **Conclusion:** Fails to address pre-test sensitization, internal validity, or the statistical comparison of the four experimental groups.
+
+---
+
+### 4. Missed High-Yield Psychology Additions
+To answer this question correctly, the script should have included:
+1. **Solomon Four-Group Design Schematic:** Two groups with pre-tests ($O_1, X, O_2$ and $O_3, -, O_4$) and two groups without pre-tests ($X, O_5$ and $-, O_6$).
+2. **Threat Control:** How comparing post-test scores ($O_2$ vs $O_5$) isolates the effect of the pre-test (sensitization/testing threat) from the true treatment effect ($X$).
+3. **Statistical Power:** Requirement for a $2 \times 2$ factorial ANOVA to evaluate main effects and interaction effects.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the question paper carefully before writing to prevent disastrous cross-subject topic mix-ups (Geography vs Psychology).
+  2. Master core research design layouts (Pre-test/Post-test, Solomon 4-Group, Factorial Designs) with clear visual schematics.
+  3. Ensure operational definitions (IV, DV, extraneous confounds, internal vs external validity) are explicitly defined.
+- **Topper Skeleton:**
+  - *Definition:* Definition of pre-test sensitization (testing threat to external validity).
+  - *Layout:* 4-group structural matrix ($R$ assignment across pre-tested and non-pre-tested conditions).
+  - *Analysis:* How $2 \times 2$ ANOVA isolates pre-test $\times$ treatment interaction.
+- **Next-Attempt Drill (5 Min):** Write out the exact Solomon Four-Group experimental layout from memory and explain step-by-step how comparing $O_2$ to $O_5$ eliminates pre-test interaction effects.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.0
+
+```json
+{"status":"rated","paper":"PSY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

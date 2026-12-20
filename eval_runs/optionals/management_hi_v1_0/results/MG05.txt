@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): `No` (स्पष्ट मुद्रित पाठ)
+- Gate 2 (Question Available): `No` (प्रश्न स्पष्ट रूप से उपलब्ध है)
+- Gate 3 (Complete Submission): `Yes` (`3a: Yes`, `3b: Yes` — प्रॉम्प्ट में स्पष्ट रूप से उल्लेख है: *"This is the complete submission."*)
+- Gate 4 (Topic Match): `Yes` (`Asked=Herzberg & Ulrich in Gen-Z IT retention | Answer=Herzberg/Ulrich/Gen-Z IT/GCC retention mentioned` -> `Match=Yes`)
+
+---
+
+### 1. वर्गीकरण एवं OCR समीक्षा
+- **प्रश्नपत्र / खंड:** प्रबंधन वैकल्पिक (Management Optional) प्रश्नपत्र I, खंड A
+- **विषय:** संगठनात्मक व्यवहार (OB) एवं रणनीतिक मानव संसाधन प्रबंधन (SHRM) — Herzberg का द्विकारक सिद्धांत और Dave Ulrich का HRBP मॉडल
+- **अंक / शब्द सीमा:** 10 अंक / 150 शब्द
+- **निर्देश:** मूल्यांकन करें (Evaluate)
+- **विचारक / मॉडल समीक्षा:** अभ्यर्थी ने प्रस्तावना में "वेतन, हाइब्रिड कार्य, वेलनेस" जैसे संकेत दिए हैं, और दूसरे पैराग्राफ में Ulrich की SHRM भूमिका (व्यवसाय के रणनीतिक साझेदार) का अस्पष्ट उल्लेख किया है, परंतु **Herzberg का स्पष्ट नाम (Hygiene बनाम Motivators)** तथा **Ulrich के 4 HRBP आयाम** (`Strategic Partner, Administrative Expert, Employee Champion, Change Agent`) पूरी तरह अनुपस्थित हैं।
+
+---
+
+### 2. अंक-पत्र एवं त्रुटि टैग
+- **Pillar Check:**
+  - `OmittedSubPart`: `N` (प्रश्न के मुख्य बिंदुओं को छूने का प्रयास है)
+  - `P1_Frameworks/Theorists(2+)`: `N` (Herzberg और Ulrich के सिद्धांत का नाम और आंतरिक तंत्र गायब है, केवल सतही चर्चा है -> ट्रिगर करता है `[GS-ification]` हार्ड कैप!)
+  - `P2_Matrix/Quant`: `N` (कोई 2x2 मैट्रिक्स या तुलनात्मक सारणी नहीं है)
+  - `P3_P1P2_Corporate`: `N` (भारतीय IT/GCC का सामान्य उल्लेख है, पर कोई विशिष्ट कॉर्पोरेट केस जैसे TCS, Infosys, Wipro या HCL का नाम नहीं है)
+  - `P4_2024_27`: `N` (कोई विशिष्ट 2024–27 संदर्भ या अंक नहीं है)
+  - `MissingCount`: `4` (P1 से P4 सभी `N` हैं)
+- **Active Cap:** `[GS-ification]` और `MissingCount>=2` के कारण कठोर सीमा **`<=4.5 / 10`** (कड़े नियमों के अनुसार कभी 5.0 नहीं)।
+- **अंतिम अंक (Final Score):** **`4.0 / 10`** *(औसत आधारभूत / निम्न बैंड)*
+- **आयामवार अंक (`Raw Sum = 4.5/10`):**
+  - मांग की पूर्ति (Demand): `1.0 / 2.5`
+  - सटीकता (Accuracy): `0.5 / 2.0`
+  - विश्लेषण (Analysis): `1.0 / 2.5`
+  - साक्ष्य/सिद्धांत (Evidence): `0.5 / 1.5`
+  - स्पष्टता (Clarity): `1.0 / 1.0`
+  - संश्लेषण (Synthesis): `0.5 / 0.5`
+- **टैग (`03`):** `[GS-ification]`, `[Descriptive / Zero Mechanism]`, `[Missing Matrix / Quant Table]`
+
+---
+
+### 3. खंडवार समालोचना
+- **भूमिका:** भूमिका समकालीन Gen-Z टर्नover की बात करती है, जो प्रासंगिक है, परंतु इसमें Herzberg के सिद्धांतों (Hygiene factors जैसे वेतन बनाम Motivators जैसे आत्म-प्राप्ति) की कोई औपचारिक शुरुआत नहीं है।
+- **मुख्य भाग:** उत्तर सामान्य प्रबंधन और MBA निबंध शैली (`[GS-ification]`) में लिखा गया है। Dave Ulrich का नाम लिए बिना उनकी "रणनीतिक साझेदार" की भूमिका का अस्पष्ट संकेत है। Herzberg के द्विकारक सिद्धांत (स्वच्छता कारक बनाम प्रेरक कारक) का कोई तकनीकी उल्लेख नहीं है। कार्य तंत्र (Mechanism) जैसे *क्यों Gen-Z वेतन (Hygiene) से अधिक सार्थक कार्य और कौशल विकास (Motivators) से प्रेरित होते हैं*, पूरी तरह गायब है।
+- **निष्कर्ष:** निष्कर्ष सामान्य एचआर कार्यशालाओं और पारदर्शी मूल्यांकन तक सीमित है, जो Ulrich के 4 HRBP मॉडल (`Administrative Expert, Employee Champion, Change Agent, Strategic Partner`) को पूर्ण रूप से कवर नहीं करता।
+
+---
+
+### 4. छूटे संदर्भ
+उत्तर को टॉपर स्तर (`6.5–7.5/10`) तक ले जाने के लिए निम्नलिखित शामिल होने चाहिए थे:
+1. **Herzberg द्विकारक मॉडल:** वेतन, कार्य-परिस्थितियां (Hygiene - असंतोष रोकते हैं पर प्रेरणा नहीं देते) बनाम जिम्मेदारी, मान्यता, विकास (Motivators - वास्तविक संतुष्टि व Gen-Z ठहराव)।
+2. **Dave Ulrich (1997) HRBP मॉडल:** 4 भूमिकाएँ — `Strategic Partner` (व्यवसाय के साथ HR संरेखण), `Administrative Expert` (प्रक्रियाओं का डिजिटलीकरण), `Employee Champion` (Gen-Z मानसिक स्वास्थ्य व हाइब्रिड लचीलापन), और `Change Agent` (AI पुनरुत्थान में कौशल उन्नयन)।
+3. **भारतीय GCC संदर्भ:** बेंगलुरु/पुणे की GCC (Global Capability Centres) में Gen-Z को रोकने के लिए स्टॉक विकल्प (ESOP), निरंतर शिक्षण (Continuous Learning) और मेंटरशिप संस्कृति का व्यावहारिक अनुप्रयोग।
+
+---
+
+### 5. शीर्ष 3 सुधार, रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. सैद्धांतिक शब्दावली (Hygiene बनाम Motivators, Ulrich के 4 स्तंभ) का स्पष्ट उपयोग करें।
+  2. सामान्य निबंध शैली (`[GS-ification]`) से बचें और वैचारिक तंत्र (Mechanism) स्थापित करें।
+  3. भारतीय IT/GCC का ठोस संदर्भ (जैसे TCS, Infosys या बेंगलुरु GCC हब) जोड़ें।
+- **तुलना/मैट्रिक्स रूपरेखा:** एक छोटी सारणी बनाएँ: `[आयाम | Herzberg द्विकारक | Ulrich HRBP मॉडल | Gen-Z IT/GCC अनुप्रयोग]`।
+- **5-मिनट अभ्यास:** *“Herzberg के 'KITA' (Kick In The Ass) सिद्धांत और Ulrich के 'Employee Champion' दृष्टिकोण को जोड़ते हुए Gen-Z इंजीनियरों के बर्नआउट (Burnout) को रोकने के उपाय लिखें।”*
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"MGMT-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

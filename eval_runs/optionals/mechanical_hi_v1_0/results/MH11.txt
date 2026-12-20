@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`>30%` अपठनीय नहीं है; पाठ स्पष्ट रूप से टाइप किया गया है)।
+- **Question Available (`unresolved - missing question`):** No (प्रश्न और उम्मीदवार का उत्तर दोनों स्पष्ट रूप से उपलब्ध हैं)।
+- **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, उम्मीदवार का उत्तर पूर्ण है और `This is the complete submission.` भी प्रेषित है)।
+- **Topic Match & Fabrication Guard (`off_topic`):** 
+  - `Asked=[ऊष्मा अंतरण - प्रतिप्रवाह ऊष्मा विनिमयित्र, Q, m_c, LMTD, A] | Answer=[ऊष्मा भार Q=252 kW, m_c=1.206 kg/s, LMTD=69.88°C, क्षेत्र A गणना] | Match=[Yes]`
+  - विषय पूर्णतः ऊष्मा अंतरण (Heat Transfer) से संबंधित है।
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र II, खंड A (ऊष्मा अंतरण - Heat Exchangers / LMTD)
+- **विषय:** प्रतिप्रवाह ऊष्मा विनिमयित्र (Counterflow Heat Exchanger) की गणना
+- **अंक:** `10 अंक`
+- **उम्मीदवार का प्रयास:** उम्मीदवार ने ऊर्जा संतुलन ($Q$), जल प्रवाह दर ($\dot{m}_c$), LMTD, और क्षेत्रफल ($A$) के सभी चरणों को हल किया है। हालांकि, अंतिम चरण (क्षेत्रफल $A$) की गणना में `W` बनाम `kW` के मात्रक रूपांतरण की एक गंभीर त्रुटि (Mid-Way Slip) की गई है, जिसके कारण अंतिम उत्तर $0.00721\text{ m}^2$ आया है (जबकि सही उत्तर $\approx 7.21\text{ m}^2$ है)। प्रतिप्रवाह तापमान-प्रोफाइल स्केच अनुपस्थित है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `5.5 / 10` (Tier 3 Average / Post-Sum Guardrail #5 Clamp)
+- **Breakdown:** स्थापना व ऊर्जा संतुलन: `2.0/3.0` | LMTD व्युत्पत्ति: `2.0/3.0` | क्षेत्रफल गणना व मात्रक रूपांतरण: `1.5/4.0`
+- **Tags:** `[Mid-Way Slip / Unit Mismatch kW vs W]`, `[Missing Counterflow T-A Sketch]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **ऊष्मा भार ($Q$):**
+   - $\dot{m}_h c_{ph} (T_{hi} - T_{ho}) = 2.0 \times 2.1 \times (150 - 90) = 252\text{ kW}$ (सटीक और सही)।
+2. **जल प्रवाह दर ($\dot{m}_c$):**
+   - $Q = \dot{m}_c c_{pc} (T_{co} - T_{ci}) \implies 252 = \dot{m}_c \times 4.18 \times (75 - 25) \implies \dot{m}_c = \frac{252}{209} = 1.206\text{ kg/s}$ (सटीक और सही)।
+3. **LMTD निर्धारण:**
+   - $\Delta T_1 = T_{hi} - T_{co} = 150 - 75 = 75^\circ\text{C}$
+   - $\Delta T_2 = T_{ho} - T_{ci} = 90 - 25 = 65^\circ\text{C}$
+   - $\Delta T_{\text{lm}} = \frac{75 - 65}{\ln(75/65)} = 69.88^\circ\text{C}$ (सटीक)।
+4. **क्षेत्रफल ($A$) गणना में घातक मात्रक त्रुटि:**
+   - $Q = U \cdot A \cdot \text{LMTD}$
+   - $252\text{ kW} = 252,000\text{ W}$
+   - $A = \frac{252,000}{500 \times 69.88} = \frac{252,000}{34,940} = 7.21\text{ m}^2$
+   - उम्मीदवार ने $252\text{ kW}$ को सीधे $252$ रखकर भाग दिया, जिससे $A = 0.00721\text{ m}^2$ आया। यह मात्रक असंगति (`W` बनाम `kW`) का स्पष्ट उदाहरण है।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **प्रतिप्रवाह तापमान प्रोफाइल ($T\text{–}A$ स्केच):** परीक्षा में ऊष्मा विनिमयित्र के प्रश्नों के साथ गर्म और ठंडे द्रवों के बीच की लंबाई के सापेक्ष तापमान परिवर्तन को दर्शाने वाला $T\text{–}A$ आरेख बनाना अनिवार्य है।
+- **सही अंतिम उत्तर:** 
+  $$\mathbf{Q = 252\text{ kW},\ \dot{m}_c = 1.206\text{ kg/s},\ A = 7.21\text{ m}^2}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. **मात्रक संगति (Dimensional Consistency):** जब $U$ का मात्रक $\text{W/m}^2\cdot\text{K}$ हो, तो $Q$ को हमेशा $\text{W}$ ($\text{kW} \times 1000$) में बदलें।
+  2. **आरेख का समावेश:** प्रतिप्रवाह ऊष्मा विनिमयित्र के लिए $\Delta T_1$ और $\Delta T_2$ की स्थिति स्पष्ट करने हेतु $T\text{–}A$ आरेख अवश्य बनाएं।
+  3. **सीमांत जांच:** भौतिक रूप से किसी $252\text{ kW}$ के ऊष्मा विनिमयित्र का क्षेत्रफल $0.007\text{ m}^2$ (एक हथेली के बराबर) नहीं हो सकता; यह जाँच तुरंत गलती पकड़ लेती है।
+- **खाका:** ऊर्जा संतुलन $\rightarrow$ जल द्रव्यमान प्रवाह $\rightarrow$ $\Delta T_1, \Delta T_2$ व LMTD $\rightarrow$ $Q = UA\Delta T_{\text{lm}}$ में मात्रक परिवर्तन ($\text{W}$ में) $\rightarrow$ बॉक्स अंतिम उत्तर।
+- **5-मिनट अभ्यास:** इसी प्रश्न में यदि $U = 400\text{ W/m}^2\cdot\text{K}$ हो, तो समान तापमान सीमाओं के लिए आवश्यक क्षेत्रफल $A$ की पुनः गणना करें।
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

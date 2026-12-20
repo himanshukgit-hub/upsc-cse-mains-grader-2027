@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed text (`No`).
+2. **Question Available:** Prompt contains explicit question text and candidate response (`No`).
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`Yes`).
+4. **Topic Match:** Examines Arendt's 'banality of evil' and power vs. violence (`Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Section:** PSIR Paper I — Section A (Political Theory & Western Political Thought)
+- **Topic:** Hannah Arendt's concept of the 'banality of evil' and distinction between power and violence
+- **Marks & Word Budget:** 10 Marks | Target ~150 words (Candidate wrote ~110 words)
+- **Directive:** Examine and Distinguish
+- **Sub-Parts:** (i) Banality of evil; (ii) Distinction between power and violence.
+- **Visual & Structural Audit:** Cleanly structured introduction and partial unpacking of the first sub-part (*banality of evil*). However, **the second explicit sub-part on power vs. violence is entirely omitted** from the candidate submission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` (Below Average / Capped)
+- **5-Dimension Breakdown:**
+  - Demand Adherence: `1.5 / 2.5`
+  - Conceptual Accuracy: `2.0 / 2.5`
+  - Analytical Depth: `1.0 / 2.5`
+  - Scholarly Evidence: `1.5 / 2.5`
+  - Clarity & Presentation: `1.5 / 2.5`
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Skips the power vs. violence sub-part entirely; triggers the mandatory sub-part omission cap of `≤ 40%`)*
+  - `[Monolithic / Uncritical]` *(Treats Arendt's thesis descriptively without scholarly critiques or counter-perspectives)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening. Accurately cites *Eichmann in Jerusalem* (1963) and the precise origin of the 'banality of evil' thesis.
+- **Body & Analysis:** The breakdown of thoughtlessness and bureaucratic routinization is conceptually sound. However, the candidate **completely ignores the second half of the prompt** (*distinguish between her notions of power and violence* from *On Violence*, 1970). In political theory, missing an entire prompt sub-part severely caps the score. Furthermore, there is no counter-critique (e.g., Gershom Scholem's critique of Arendt's lack of empathy for Jewish victims or Richard Bernstein's reinterpretation).
+- **Conclusion:** Crisp, but abrupt and lacks a broader philosophical or contemporary link (e.g., modern algorithmic/AI bureaucratic governance via Foucault or Arendt).
+
+---
+
+### 4. Missed High-Yield Scholarly Additions
+1. **Primary Text for Power vs. Violence:** *On Violence* (1970) — Arendt defines **Power** (*Macht*) as arising from collective action and communicative freedom (*vita activa*), whereas **Violence** (*Gewalt*) is instrumental, relies on implements/tools, and destroys power.
+2. **Theoretical Maxim:** *"Power and violence are opposites; where one rules absolutely, the other is absent."*
+3. **Scholarly Critique:** Gershom Scholem's famous critique of Arendt regarding the alleged romanticization of Jewish complicity, or Seyla Benhabib (*The Reluctant Modernism of Hannah Arendt*) on the limitations of radical evil vs. banality.
+4. **Contemporary Relevance:** Applying Arendt's banality of evil to modern technocratic states, algorithm-driven warfare, and blind compliance in digital bureaucracies.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip a sub-part:* Always allocate equal space to both halves of a 10M question (5 lines on banality, 5 lines on power vs. violence).
+  2. *Integrate texts:* Mention *On Violence* (1970) alongside *Eichmann in Jerusalem* (1963).
+  3. *Add a theoretical counter-view or quote:* Anchor the power/violence distinction with Arendt's exact definitions.
+
+- **Topper Skeleton (10M):**
+  - **Intro:** Define Arendt's normative orientation (*vita activa*, *The Human Condition*) and locate the 'banality of evil' (*Eichmann in Jerusalem*, 1963).
+  - **Part 1 (Banality of Evil):** Thoughtlessness, routinization of evil in totalitarian bureaucracies.
+  - **Part 2 (Power vs. Violence):** Contrast using *On Violence* (1970) — Power = communicative, collective, legitimate; Violence = instrumental, mute, self-defeating.
+  - **Conclusion:** Modern relevance (algorithmic conformity and administrative dissociation).
+
+- **Next-Attempt Drill (5 Min):** Write a 50-word micro-paragraph distinguishing power and violence using Arendt's definitions from *On Violence*, memorizing the phrase *"Power is of the essence of all government, but violence is not."*
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+
+```json
+{"status":"rated","paper":"PSIR-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.5},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Pass (text submission).
+- **Question Available:** Pass (Q5b present).
+- **Complete Submission:** Pass ("This is the complete submission.").
+- **Topic Match:** Asked = Financial Management (CAPM & WACC numerical) | Answer = CAPM & WACC numerical. **Match = Yes**.
+  - *Critical Observation:* The candidate's answer contains **fabricated formulas and conceptual errors** (omitting the Risk-Free rate from the Market Risk Premium in CAPM and multiplying by $(1+t)$ instead of $(1-t)$ for debt tax shields). Under Guardrail #3 (`[Theory / Formula Fabrication]`), this triggers severe scoring limits (`1.0–3.5 / 10`), **NEVER `0.0`**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Paper I, Section B (Financial Management).
+- **Topic:** Cost of Equity (CAPM) and Post-Tax WACC Computation.
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Compute / Solve.
+- **Sub-Parts:** 2 explicit sub-parts (Cost of Equity via CAPM; Post-Tax WACC).
+- **Audit:** Formula accuracy failed on both key equations. No intermediate tabular working schedule provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` *(Low / Formula Fabrication Band)*
+- **Breakdown:** Demand: `2.0/10` | Accuracy: `1.0/10` | Analysis: `2.0/10` | Evidence: `2.0/10` | Clarity: `3.0/10` | Synthesis: `2.0/10`
+- **Pitfall Tags:** 
+  1. `[Theory / Formula Fabrication]` *(Inverted tax shield and raw market return multiplication)*
+  2. `[No Interpretation]` *(Bare numerical output without WACC stability or financial leverage critique)*
+  3. `[Missing Matrix / Quant Table]` *(Omitted structured 5-column WACC working schedule)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Setup & Formulas:** The candidate completely misstated foundational financial management equations. For CAPM, the standard formula is $k_e = R_f + \beta(R_m - R_f)$. The candidate wrote $k_e = R_f + \beta \times R_m = 6\% + 1.2(13\%) = 21.60\%$, multiplying beta directly by the gross market return instead of the Market Risk Premium ($R_m - R_f = 7\%$), yielding an inflated $14.40\%$ correct value. For the after-tax cost of debt, the tax shield reduces borrowing costs via $(1 - t)$, but the candidate added tax: $k_d = r_d(1 + t) = 10\%(1 + 0.25) = 12.50\%$ instead of $10\%(1 - 0.25) = 7.50\%$.
+- **WACC Computation:** Because both inputs ($k_e$ and $k_d$) were incorrectly computed, the resulting WACC of $17.96\%$ is mathematically flawed and economically distorted.
+- **Managerial Insight:** The answer ends abruptly with a bare hurdle rate output without discussing market-value weights vs. book-value weights, or **Modigliani–Miller (MM) Proposition II** / **Trade-Off Theory** implications regarding financial leverage and distress costs.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Standard CAPM Equation:** $k_e = R_f + \beta(R_m - R_f) = 6\% + 1.2(13\% - 6\%) = 14.40\%$.
+2. **Correct After-Tax Debt Cost:** $k_d = r_d(1 - t) = 10\%(1 - 0.25) = 7.50\%$.
+3. **Structured WACC Table:** Incorporating a 5-column working schedule (`Source | Weight | Pre-tax Cost | Tax Adj | After-tax Cost | Weighted Cost`) yielding $WACC = (0.6 \times 14.4\%) + (0.4 \times 7.5\%) = 8.64\% + 3.00\% = 11.64\%$.
+4. **Corporate Finance Link:** Linking WACC stability to **MM Tax Shield ($V_L = V_U + tD$)** and **Trade-Off Theory** (optimal capital structure where marginal tax shield equals financial distress cost).
+5. **Indian Market Grounding:** Mentioning RBI bond yields ($R_f$) and SEBI disclosures on corporate leverage (`Tata / Reliance` deleveraging).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize exact standard financial formulas: CAPM uses the *market risk premium* ($R_m - R_f$), and debt tax shields always use $(1 - t)$.
+  2. Always construct a structured WACC tabular schedule rather than writing inline equations.
+  3. Conclude with a managerial decision rule and financial leverage critique.
+- **Matrix / Quant Blueprint (WACC Schedule):**
+  | Source | Proportion ($w$) | Pre-Tax Cost | Tax Adj. $(1-t)$ | Post-Tax Cost ($k$) | Weighted Cost ($w \times k$) |
+  | :--- | :---: | :---: | :---: | :---: | :---: |
+  | **Equity** | $0.60$ | $14.40\%$ | — | $14.40\%$ | $8.64\%$ |
+  | **Debt** | $0.40$ | $10.00\%$ | $(1 - 0.25)$ | $7.50\%$ | $3.00\%$ |
+  | **WACC ($k_o$)** | **$1.00$** | — | — | — | **$11.64\%$** |
+- **5-Min Drill:** Re-solve the identical problem using market-value weight adjustments and verify that WACC curve is U-shaped under the Trade-Off Theory.
+
+---
+
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80.
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

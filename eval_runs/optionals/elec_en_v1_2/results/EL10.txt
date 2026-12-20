@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission (`Yes`).
+- **2. Question Available (`unresolved - missing question`):** Available (`Yes`).
+- **3. Complete Submission (`pending - incomplete submission`):** Marked complete by prompt (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked: `Maxwell-Wien AC bridge balance equations, R_1, L_1, and Q-factor`
+  - Answer: `AC bridge balance, Z_1 Z_4 = Z_2 Z_3, derivation, R_1, L_1, and Q-factor calculation`
+  - Match: `Yes` (Direct match with `P2-A Measurement & Instrumentation`).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Optional — Paper II, Section A (`Measurement & Instrumentation`)
+- **Question:** 5c (`10 marks`)
+- **Directive:** Derive balance equations, find $R_1, L_1$, and compute coil $Q$-factor at $f = 1\text{ kHz}$.
+- **Schematic / OCR Audit:** Candidate correctly sets up the Maxwell-Wien bridge balance condition ($Z_1 Z_4 = Z_2 Z_3$), derives $R_1$ and $L_1$, but commits a major conceptual/arithmetic slip in computing the $Q$-factor ($Q = \omega L_1 / R_1 = 2\pi f L_1 / R_1$). Omits the factor of $2\pi$ ($\approx 6.283$), resulting in $Q = 1.0$ instead of $2\pi \approx 6.283$. Furthermore, no bridge schematic or medium-$Q$ range check ($1 < Q < 10$) is provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 10` *(Tier 4: Good / Minor Slip)*
+- **Breakdown:** 
+  - Bridge Balance & Derivation: `2.5 / 3.0`
+  - Numerical Calculation ($R_1, L_1$): `3.0 / 3.0`
+  - $Q$-Factor Calculation & Units: `1.0 / 2.5`
+  - Schematic, Medium-$Q$ Check & Boxed Format: `1.0 / 1.5`
+- **Tags:** `[Sign / Unit / pu Slip]`, `[Missing Schematic / Medium-Q Check]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Bridge Setup & Condition:** For the Maxwell-Wien inductance-capacitance bridge, arm $AB$ contains unknown $R_1$ in series with $L_1$ ($Z_1 = R_1 + j\omega L_1$); arm $BC$ has $R_2$; arm $AD$ has $R_3$; arm $CD$ has parallel combination of $R_4$ and $C_4$ ($Y_4 = 1/R_4 + j\omega C_4$).
+2. **Balance Equation Derivation:**
+   $$Z_1 Y_4 = Z_2 Y_3 \implies Z_1 = Z_2 Z_3 Y_4$$
+   $$R_1 + j\omega L_1 = R_2 R_3 \left(\frac{1}{R_4} + j\omega C_4\right) = \frac{R_2 R_3}{R_4} + j\omega R_2 R_3 C_4$$
+   Equating real and imaginary parts yields:
+   $$R_1 = \frac{R_2 R_3}{R_4}, \quad L_1 = R_2 R_3 C_4$$
+3. **Numerical Substitution:**
+   - $R_1 = \frac{1000 \times 500}{2000} = 250\,\Omega$ (Correct)
+   - $L_1 = 1000 \times 500 \times 0.5 \times 10^{-6} = 0.25\text{ H}$ (Correct)
+4. **$Q$-Factor Error & Correction:**
+   - Candidate formula used: $Q = \frac{f L_1}{R_1} = 1.0$ (Incorrect omission of $2\pi$).
+   - Correct formula: $Q = \frac{\omega L_1}{R_1} = 2\pi f \frac{L_1}{R_1} = 2\pi (1000) \frac{0.25}{250} = 2\pi \approx 6.283$.
+   - **Suitability Check:** Since $1 < Q < 6.283 < 10$, the Maxwell-Wien bridge is correctly verified as suitable for medium-$Q$ coils (unlike Hay's bridge, which is suited for high $Q > 10$).
+
+---
+
+### 4. Exact Correct Derivation
+- **Derivation:**
+  $$\begin{aligned}
+  R_1 &= \frac{1000 \times 500}{2000} = 250\,\Omega \\
+  L_1 &= 1000 \times 500 \times 0.5 \times 10^{-6} = 0.25\text{ H} \\
+  Q &= \omega L_1 / R_1 = 2\pi f \frac{L_1}{R_1} = 2\pi (1000) \frac{0.25}{250} = 2\pi \approx 6.283
+  \end{aligned}$$
+- **Final Answer Box:**
+  $$\mathbf{R_1 = 250\,\Omega, \quad L_1 = 0.25\text{ H}, \quad Q = 6.283}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always include $2\omega$ or $2\pi f$ when converting frequency $f$ to angular frequency $\omega$.
+  2. Draw the AC bridge schematic indicating arm impedances ($Z_1, Z_2, Z_3, Z_4$).
+  3. State the validity range for Maxwell-Wien bridge ($1 < Q < 10$).
+- **Full-Marks Blueprint:** Setup balance condition $\rightarrow$ Separate real/imaginary parts $\rightarrow$ Substitute values with units $\rightarrow$ Compute $\omega = 2\pi f$ for $Q$-factor $\rightarrow$ Verify bridge application range.
+- **5-Min Drill (Angular Frequency Conversion):** Memorize $\omega = 2\pi f$. For $f = 1\text{ kHz}$, $\omega = 2000\pi \approx 6283.18\text{ rad/s}$. Never substitute $f$ directly into formulas requiring $\omega L$ or $1/\omega C$.
+
+---
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

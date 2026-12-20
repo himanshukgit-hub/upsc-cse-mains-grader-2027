@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (prompt and candidate answers are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, all 5 sub-parts attempted).
+- **4. Topic Match (`off_topic` -> ALL `0`):** Asked=Sentence Correction | Answer=Sentence Correction | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(a) Sentence Correction (Usage & Vocabulary)
+- **Max Marks:** `10.0 Marks` (5 items × 2 marks each)
+- **Sub-Parts Attempted:** 5 / 5 attempted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Item-by-Item Evaluation:**
+  1. *Candidate:* "Neither the officer nor his subordinates is present at the briefing."
+     - *Audit:* When two subjects are joined by *neither...nor*, the verb agrees with the nearer subject (*subordinates* is plural, so the verb must be *were* or *are*, not *is*). The candidate failed to fix the SVA error correctly. (`0 / 2`)
+  2. *Candidate:* "Despite of the heavy rain, the rescue team reach the village on time."
+     - *Audit:* *Despite* does not take *of* (retained the error) and introduced a tense/plural mismatch (*reach* instead of *reached* to match past tense context or *reached*). (`0 / 2`)
+  3. *Candidate:* "The committee comprises of five senior economists."
+     - *Audit:* *Comprise* means "consist of"; it never takes *of*. The candidate failed to correct this classic error. (`0 / 2`)
+  4. *Candidate:* "I am knowing the answer to this question since yesterday."
+     - *Audit:* Stative verbs like *know* do not take the continuous tense (*-ing*), and *since* requires the present perfect continuous (*have known*). Failed to correct. (`0 / 2`)
+  5. *Candidate:* "One of the candidates who were interviewed has been selected."
+     - *Audit:* **Correct.** "One of the + plural noun (*candidates*) + relative pronoun (*who*) + plural verb (*were*)" is correct, and the singular main verb (*has*) correctly agrees with "One". (`2 / 2`)
+
+- **Observed Flaws:**
+  1. Failed to correct subject-verb agreement with correlative conjunctions (*neither...nor*).
+  2. Retained the redundant preposition *of* after *despite* and created a tense/agreement error (*reach*).
+  3. Retained the invalid *comprises of* construction.
+  4. Failed to correct stative verb continuous tense misuse (*am knowing*).
+- **FlawsCount:** `4` (4 items missed / incorrectly corrected).
+- **Final Score:** `2.0 / 10.0`
+- **Pitfall Tags:** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Item 1:** Correlative conjunctions like *neither...nor* and *either...or* require the verb to agree with the subject closest to it. Here, *subordinates* is plural, so the correct auxiliary verb in the past/present is *were* / *are*, not *is*.
+- **Item 2:** *Despite* is a preposition meaning "in spite of"; writing "despite of" is redundant. Furthermore, the verb *reach* lacks past-tense agreement (*reached*).
+- **Item 3:** *Comprise* equals "be made up of" or "consist of". Therefore, writing *comprises of* is a common redundancy. It should be simply *comprises* or *consists of*.
+- **Item 4:** Verbs of perception, cognition, and state (such as *know*, *believe*, *want*, *belong*) are stative and do not take the continuous *–ing* form. With *since yesterday*, the correct tense is present perfect: *have known*.
+- **Item 5:** This item was successfully corrected by the candidate (pluralizing *candidate* to *candidates* while maintaining the correct plural relative verb *were* and singular main verb *has*).
+
+---
+
+### 4. Corrected / Model Rewrites
+1. **Neither the officer nor his subordinates were present at the briefing.** *(or are present)*
+2. **Despite heavy rain, the rescue team reached the village on time.** *(or In spite of heavy rain...)*
+3. **The committee comprises five senior economists.** *(or consists of)*
+4. **I have known the answer to this question since yesterday.**
+5. **One of the candidates who were interviewed has been selected.** *(Correct as provided)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize that *despite* never takes *of*, whereas *in spite* requires *of*.
+  2. Remember that *comprise* = *consist of*; never combine them.
+  3. Watch out for stative verbs (*know*, *understand*, *belong*) which reject continuous `-ing` forms.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review fixed prepositions and transitive verbs that do not take prepositions (*discuss*, *comprise*, *enter*).
+
+---
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.8
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

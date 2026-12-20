@@ -1,0 +1,69 @@
+### 0. Pre-Gate Check & Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text transcription provided (`Yes`).
+- **2. Question Available (`unresolved - missing question`):** Question is fully specified (`Yes`).
+- **3. Complete Submission (`pending - incomplete submission`):** Explicitly stated `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - `Asked=[Terzaghi's bearing capacity for a square footing, qu and qns] | Answer=[Terzaghi's square footing equation, term-by-term calculation, division by FOS] | Match=[Yes]`
+  - Fabrication Guard Check: Valid Terzaghi equation and square footing shape factors ($s_c = 1.3$, $s_\gamma = 0.4$ for strip/square depending on convention, standard Terzaghi square factors are $1.3, 1.2, 0.4$; candidate used $1.3, 1.0, 0.4$) used. No fabricated constants.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section B (Geotechnical Engineering).
+- **Topic:** Shallow Foundations — Terzaghi's Bearing Capacity.
+- **Marks:** 10M.
+- **Sub-Parts:** Ultimate bearing capacity ($q_u$) and net safe bearing capacity ($q_{ns}$).
+- **Audit:** Candidate correctly identified Terzaghi's ultimate bearing capacity formula for a square footing, substituted values correctly for individual terms, and summed them to $955.5\text{ kPa}$. However, a classic geotechnics sign/definition slip occurred in computing the net safe bearing capacity ($q_{ns}$), where overburden pressure $\gamma D_f$ was not subtracted before applying the Factor of Safety (`FOS`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Tier 3: Average / Mid-Way Slip)*
+- **Breakdown:** Demand & Setup: `2.0/2.5` | Mathematical Evaluation: `1.5/2.5` | Geotechnical Definitions ($q_u$ vs $q_{nu}$ vs $q_{ns}$): `1.5/2.5` | Units, FBD & Clarity: `1.0/2.5`
+- **Tags:** `[Unit / Sign / Arithmetic Slip]`, `[Gross vs Net Bearing Capacity Error]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Formula Setup:** Candidate correctly stated Terzaghi's bearing capacity equation for a square footing:
+   $$q_u = 1.3 c N_c + \gamma D_f N_q + 0.4 \gamma B N_\gamma$$
+   *(Note: Terzaghi's original factors for square footings are $cNc + \gamma D_f N_q + 0.4\gamma B N_\gamma$, which candidate used).*
+2. **Term-by-Term Calculation:**
+   - Cohesion term: $1.3 \times 15 \times 25 = 487.5\text{ kPa}$ (Correct)
+   - Surcharge term: $18 \times 1.5 \times 12 = 324.0\text{ kPa}$ (Correct)
+   - Width term: $0.4 \times 18 \times 2.0 \times 10 = 144.0\text{ kPa}$ (Correct)
+   - Ultimate Bearing Capacity $q_u = 487.5 + 324.0 + 144.0 = 955.5\text{ kPa}$ (Correct).
+3. **Net Safe Bearing Capacity ($q_{ns}$) Error:**
+   - Candidate directly divided $q_u$ by `FOS = 3.0` ($955.5 / 3 = 318.5\text{ kPa}$).
+   - **Critical Geotechnical Distinction:** Factor of safety is applied to the *net ultimate bearing capacity* ($q_{nu} = q_u - \gamma D_f$), not the gross ultimate bearing capacity ($q_u$). 
+   - Overburden surcharge $\gamma D_f = 18 \times 1.5 = 27\text{ kPa}$.
+   - Net ultimate bearing capacity $q_{nu} = 955.5 - 27 = 928.5\text{ kPa}$.
+   - Net safe bearing capacity $q_{ns} = \frac{q_{nu}}{\text{FOS}} + \gamma D_f$ (for safe bearing pressure) OR simply $\frac{q_{nu}}{\text{FOS}} = \frac{928.5}{3} = 309.5\text{ kPa}$ (for net safe bearing capacity).
+
+---
+
+### 4. Exact Correct Derivation & Corrected Values
+- **Ultimate Bearing Capacity ($q_u$):**
+  $$q_u = 487.5 + 324.0 + 144.0 = 955.5\text{ kPa} \quad \text{[Correct]}$$
+- **Net Ultimate Bearing Capacity ($q_{nu}$):**
+  $$q_{nu} = q_u - \gamma D_f = 955.5 - (18 \times 1.5) = 955.5 - 27.0 = 928.5\text{ kPa}$$
+- **Net Safe Bearing Capacity ($q_{ns}$):**
+  $$q_{ns} = \frac{q_{nu}}{\text{FOS}} = \frac{928.5}{3.0} = 309.5\text{ kPa}$$
+- **Gross Safe Bearing Capacity ($q_s$ - additional useful verification):**
+  $$q_s = \frac{q_{nu}}{\text{FOS}} + \gamma D_f = 309.5 + 27.0 = 336.5\text{ kPa}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always distinguish between **gross** ($q_u$), **net ultimate** ($q_{nu} = q_u - \gamma D_f$), and **net safe** ($q_{ns} = q_{nu}/\text{FOS}$) bearing capacities.
+  2. Never divide gross $q_u$ directly by FOS to obtain net safe bearing capacity.
+  3. Include a simple soil-profile / footing FBD showing surcharge depth $D_f$ and base width $B$.
+- **Full-Marks Blueprint:** Statement of Terzaghi parameters $\to$ Substitution into $q_u$ terms $\to$ Calculation of $q_{nu} = q_u - \gamma D_f \to$ Division by FOS $\to$ Boxed final values for $q_u$, $q_{nu}$, and $q_{ns}$.
+- **5-Min Drill:** Practice 3 consecutive problems where groundwater table is present at depth $z < B$, requiring water table reduction factors ($R_w', R_w''$) and rigorous net vs gross conversion.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

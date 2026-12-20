@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible`: No)
+2. **Question Available:** No (`unresolved - missing question`: No)
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`)
+4. **Topic Match:** Asked = [Severe Acute Malnutrition diagnostic criteria and WHO 10-step inpatient management] | Answer = [General essay on maternal undernutrition, home-cooked food, khichdi, Poshan Abhiyaan, ICDS] | Match = [Yes — SAM management attempted, though superficially]
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Optional Paper II, Section A (Pediatrics & Community Medicine)
+- **Topic:** Severe Acute Malnutrition (SAM) Diagnostic Criteria & WHO 10-Step Inpatient Management
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Outline (Diagnostic Criteria + 10-Step Protocol)
+- **Sub-Parts:** (1) WHO SAM diagnostic criteria; (2) WHO 10-step inpatient management protocol.
+- **Audit:** The candidate's response is an essay on childhood undernutrition and general government schemes (`Poshan Abhiyaan`, `ICDS`). It completely omits the numerical WHO diagnostic criteria (`Weight-for-Height <-3 SD`, `MUAC <11.5 cm`, pitting edema) and lists zero steps of the WHO 10-step inpatient protocol, committing dangerous clinical fabrication by advising immediate iron-folic acid syrup upon admission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` *(Low / Lay-GS Capped)*
+- **Breakdown:** 
+  - Demand & Structure: `0.8 / 3.75`
+  - Accuracy & Pathophysiology: `0.7 / 3.0`
+  - Clinical & Protocol Depth: `0.5 / 3.75`
+  - Evidence & Guidelines: `0.5 / 2.25`
+  - Clarity & Expression: `0.7 / 1.5`
+  - P1↔P2 Synthesis: `0.3 / 0.75`
+- **Pitfall Tags:** 
+  1. `[Lay-Biology / GS-II-ification]` *(Written like a GS-II essay on ICDS and Poshan Abhiyaan without medical criteria or inpatient protocols)*
+  2. `[Sub-Part Ignored / Imbalanced]` *(Completely omitted diagnostic cutoffs and all 10 inpatient steps)*
+  3. `[Medical / Pharma / Patho Fabrication]` *(Dangerous clinical error: prescribing immediate iron in the stabilization phase)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate begins with socio-economic causes of undernutrition in India. While socially relevant, this is a GS-II public-health introduction, not a clinical entry defining SAM prevalence or physiologic vulnerability.
+- **Body & Clinical Protocol:** The candidate completely fails to provide the **WHO diagnostic criteria** (Weight-for-Height $<-3\text{ SD}$, MUAC $<11.5\text{ cm}$, bilateral pitting edema). Furthermore, instead of outlining the WHO 10-step inpatient protocol, the answer advocates giving "high-calorie home-cooked khichdi, milk, eggs, and iron-folic acid syrup immediately upon admission." 
+  - *Medical Flaw:* Giving iron during the stabilization phase of SAM is a severe clinical error (free iron exacerbates oxidative stress and feeds systemic infections before metabolic stabilization). The protocol requires ReSoMal, F-75, and no iron until the rehabilitation phase (Step 8).
+- **Conclusion:** Ends with Anganwadi care and Poshan Abhiyaan. Lacks clinical discharge criteria and follow-up metrics.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **WHO Diagnostic Criteria:** Weight-for-Height/Length $<-3\text{ Z-score}$ (WHO standards), MUAC $<11.5\text{ cm}$ (for children 6–59 months), or bilateral pedal edema.
+2. **WHO 10-Step Inpatient Protocol:** 
+   - *Stabilization Phase (Days 1–2):* (1) Treat/prevent hypoglycemia (10% glucose/feed); (2) Treat/prevent hypothermia; (3) Treat/prevent dehydration (ReSoMal, avoid IV fluids unless shock); (4) Correct electrolyte imbalance (K/Mg); (5) Treat infection (broad-spectrum antibiotics); (6) Correct micronutrients (vitamin A, zinc, copper, multi-V; **NO IRON**).
+   - *Rehabilitation Phase (Weeks 2–6):* (7) Cautious feeding catch-up growth (F-100 / RUTF); (8) **Initiate iron supplementation**; (9) Sensory stimulation & emotional support; (10) Prepare for discharge & follow-up.
+3. **ReSoMal Composition:** Low sodium, high potassium, and high glucose compared to standard WHO-ORS, designed for malnourished electrolyte-leaking cellular pumps.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Memorize WHO Diagnostic Cutoffs:* Always state Weight-for-Height $<-3\text{ SD}$ and MUAC $<11.5\text{ cm}$ upfront.
+  2. *Master the WHO 10-Step Protocol:* Never skip the distinction between the Stabilization phase (Steps 1–6, zero iron) and Rehabilitation phase (Steps 7–10).
+  3. *Eliminate GS-II Fluff:* Replace generalized Anganwadi/Poshan notes with exact therapeutic formulas (`F-75`, `F-100`, `ReSoMal`).
+- **Topper Skeleton:**
+  - *Heading 1: Diagnostic Criteria:* SAM definition (`W/H <-3 Z`, `MUAC <11.5 cm`, edema) + Marasmus vs. Kwashiorkor table.
+  - *Heading 2: WHO 10-Step Inpatient Management:* Boxed two-phase protocol (Stabilization vs. Rehabilitation highlighting the iron rule).
+  - *Heading 3: Complications & Discharge:* Hypoglycemic shock, severe dehydration vs. heart failure, and discharge criteria ($>15\%$ weight gain).
+- **5-Min Drill:** Write down the 10 WHO steps from memory in 90 seconds, underlining why iron is withheld in Step 4/6 and introduced in Step 8.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (Question and text are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** 
+  - `3a: Yes/No`: Yes ("This is the complete submission.")
+  - `3b: Yes/No`: Yes (Candidate answer provided).
+- **4. Topic Match (`off_topic`):** 
+  - `Asked=[Précis of monetary policy transmission passage] | Answer=[Précis of monetary policy transmission passage] | Match=[Yes]`
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing
+- **Max Marks:** `75 Marks`
+- **Original Passage Length:** `240 words`
+- **Target Précis Length (`1/3rd`):** `80 words` (`72–88 words` acceptable range)
+- **Candidate Word Count:** `72 words`
+- **Deviation %:** `-10.0%` (Optimal zone; meets the `1/3rd ± 10%` criterion)
+- **Voice & Style:** 3rd-person, past/present reported tense, zero personal opinion, no copy-pasting.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No` (Length is precisely within range; synthesized in own words without lifting verbatim clauses).
+  - `VerbatimLifting = No`
+  - `PervasiveGrammar = No`
+  - `OmittedSubPart = No`
+  - `Tier = Distinction`
+- **Active Cap:** `None` (Full scoring band eligibility).
+- **Final Score:** `54.0 / 75` (`Distinction` band)
+- **Breakdown (Out of 75M):**
+  - Core Idea Retention & Completeness (25M): `21.0 / 25` (Captures structural rigidities, commercial bank frictions, food shocks, and reform measures)
+  - Word-Limit Compliance (`1/3rd ± 10%`) (15M): `13.5 / 15` (72 words against an 80-word target)
+  - Own Words & Indirect 3rd-Person Voice (20M): `14.5 / 20` (Clean lexical substitutions, formal 3rd-person register)
+  - Coherence, Flow & Grammar (15M): `15.0 / 15` (Flawless syntax, cohesive paragraph flow)
+- **Tags (`02`):** `None`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Content:** The candidate successfully extracts all four pillars of the source passage: (1) structural constraints in developing economies, (2) banking sector friction (sticky deposits and NPAs), (3) supply-side inflation noise, and (4) required policy remedies (financial inclusion, transparent benchmarks, insolvency resolution).
+- **Word-Count & Grid Compliance:** At 72 words, the précis fits neatly into the required ~80-word ceiling (`1/3rd` of 240 words), avoiding both penalizing brevity and overflow.
+- **Syntactic Quality:** The phrasing is entirely in the candidate's own words, demonstrating strong lexical resource (e.g., *"sticky funding costs and bad-loan burdens"*, *"channel credit reliably"*). There are zero SVA, tense, or punctuation errors.
+
+---
+
+### 4. Corrected / Model Rewrites
+*Not required; candidate submission is exceptionally well-crafted and meets all UPSC criteria for a top-tier précis.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this exact balance of conciseness and comprehensive coverage in future précis exercises.
+  2. Continue ensuring strict adherence to 3rd-person indirect narration without any personal commentary.
+  3. Keep word-count tracking disciplined within the ±10% margin of the `1/3rd` target.
+- **5-Min Drill:** `#1 Tag: [Precis Word-Limit Overflow]` — Always verify that actual word counts on the UPSC grid sheet do not exceed `1/3rd + 15%`, which triggers an automatic hard cap of `<= 26.0 / 75`.
+
+---
+
+JSON Math Check: Final_Score=54.0, Max=75 -> target_r=(54.0/75)*4 = 2.88
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.88},{"criterion":"accuracy","weight":20,"rating":2.88},{"criterion":"analysis","weight":25,"rating":2.88},{"criterion":"evidence","weight":15,"rating":2.88},{"criterion":"clarity","weight":10,"rating":2.88},{"criterion":"synthesis","weight":5,"rating":2.88}]}
+```

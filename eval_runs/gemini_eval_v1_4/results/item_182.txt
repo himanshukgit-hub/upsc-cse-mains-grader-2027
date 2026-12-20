@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes, the question text is provided in the prompt and matched on the sheet ("What are data centres? How do they operate? Discuss their significance in driving India's digital revolution. (10)").
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last visible text (verbatim): `"on the real time 24X7 basis."` (cut off at bottom due to crop).
+   - `3c.` `3a=Yes` and `3b=No` (incomplete text due to image crop). However, evaluating the visible text up to the cutoff point is feasible for a partial/formative assessment, but penalized for incomplete structural coverage.
+4. **Essay (`qualitative_only`):** No (GS-III, 10-marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = Data Centres, Operation & Significance | Image Answer Topic = Data Centres & Operation | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Science & Technology / Economy Infrastructure)
+- **Topic:** Data Centres (Definition, Operation, and Significance in India's Digital Revolution)
+- **Max Marks / Est. Words:** 10 Marks / 150 words requested; candidate has written ~65 words (incomplete submission / cut-off image).
+- **Directive:** Define, Explain (*How do they operate*), Discuss (*Significance*).
+- **Sub-Parts:** (1) Definition of Data Centres; (2) Operational Mechanism; (3) Significance in India's digital revolution.
+- **Visual Audit & Quoted Phrasing:** Neatly boxed headings (*"Operation of the data centres"*), underlined key phrases (*"real time 24X7 basis"*), but the answer is severely truncated due to image cropping/incomplete writing. Quoted excerpt: *"Data centres represent the big tech areas and mechanisms which ensure data mining, processing and dissemination of the data throughout the networks."*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` *(Below Average)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.5 / 2.0` (Defined and started operational mechanism, but missed Sub-Part 3 entirely due to incompleteness).
+  - Content Depth & Accuracy: `0.5 / 2.0` (Basic definition provided; lacks technical depth such as server racks, cooling, power redundancy, or cloud integration).
+  - Structure, Flow & Balance: `0.5 / 2.0` (Clean presentation with sub-headings, but cuts off before body and conclusion).
+  - Presentation & Micro-Visuals: `0.3 / 2.0` (Neat handwriting and boxed sub-heading, but incomplete).
+  - Word Discipline & Tone: `0.2 / 2.0` (Severely under-length ~65 words vs. 150-word requirement).
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` (Significance sub-part entirely missing).
+  - `[Word-Limit / Time-Pressure Breach]` (Incomplete answer due to cropping/truncation).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Defines data centres as technical facilities for data storage, processing, and dissemination. While conceptually correct, terms like "big tech areas" are imprecise.
+- **Body:** Begins explaining operations (*"24x7 real-time basis"*), but the response cuts off immediately before detailing server architecture, cooling systems, power redundancy, and before addressing the core economic/digital significance for India.
+- **Conclusion:** Missing entirely.
+
+---
+
+### 4. Missed High-Equal Value Additions
+- **Technical Architecture:** Mentioning hyperscale facilities, server racks, virtualization, cloud computing, and PUE (Power Usage Effectiveness) metrics.
+- **Policy & Data Infrastructure Anchors:** *National Data Centre Policy*, Ministry of Electronics and Information Technology (MeitY) guidelines, and status of infrastructure sector granted to data centres.
+- **Economic & Digital Significance (India context):** Data localization norms, UPI/Aadhaar/DigiLocker backend processing, AI compute clusters, and investments from global cloud players (AWS, Microsoft Azure, Google Cloud) in Mumbai, Chennai, and Noida.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Complete all sub-parts of the prompt (Definition + Operation + Significance). Never leave major sub-parts blank.
+  2. Enhance technical precision by using domain terminology (servers, storage arrays, cooling, redundancy) instead of generic phrasing.
+  3. Manage word count and space allocation to ensure a balanced 150-word answer within the 2-page QCAB limit.
+- **Model Upgrade (Topper Skeleton for 10M):**
+  - *Intro (30w):* Define data centres as centralized physical facilities housing computing infrastructure for data storage, processing, and distribution.
+  - *Operation (50w):* Continuous 24x7 intake, processing, and routing via high-speed optical fiber networks, backed by redundant power (UPS/generators) and liquid/air cooling systems.
+  - *Significance for Digital India (60w):* Fueling the exponential rise of DPI (UPI, ONDC), supporting data localization under DPDP Act 2023, attracting FDI via Union Budget incentives (cloud/data-center tax holidays), and powering IndiaAI compute capacity.
+  - *Conclusion (10w):* Positioning India as the regional data hub of South Asia.
+- **Next-Attempt Drill (5 Min):** Write a 50-word paragraph detailing the *operational mechanism* of a modern hyperscale data centre (power, cooling, server redundancy) using precise technical terms.
+
+---
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4
+```json
+{"status":"rated","paper":"GS-III","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

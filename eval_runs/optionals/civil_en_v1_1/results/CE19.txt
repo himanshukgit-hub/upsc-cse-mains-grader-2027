@@ -1,0 +1,49 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass.
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** `Asked=[Muskingum Flood Routing] | Answer=[Muskingum Routing & Coefficients] | Match=Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section A (Hydrology & Water Resources Engineering).
+- **Topic:** Muskingum Channel Flood Routing.
+- **Marks:** 20M.
+- **Directive:** Verify stability criterion, compute coefficients ($C_0, C_1, C_2$), tabulate outflows, and state peak attenuation and time lag.
+- **Audit:** Exceptional computational rigour. All stability checks, coefficient derivations, tabulated routing steps, peak attenuation, and time lag calculations match exact theoretical formulations. SI units (`m³/s`, `h`) are consistent throughout.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `20.0 / 20` *(Topper Tier)*
+- **Breakdown:** Demand (`5.0`), Accuracy (`4.0`), Analysis (`5.0`), Evidence (`3.0`), Clarity (`2.0`), Synthesis (`1.0`)
+- **Tags:** None (Flawless execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Stability Verification:** The candidate correctly verified the Muskingum linear reservoir criterion $2Kx \le \Delta t \le 2K(1-x)$, plugging in $K = 12\text{ h}$, $x = 0.20$, and $\Delta t = 6\text{ h}$ to obtain $4.8\text{ h} \le 6.0\text{ h} \le 19.2\text{ h}$, proving stability and non-negative routing coefficients ($C_i > 0$).
+2. **Coefficient Computations:** Denominator $D = K - Kx + 0.5\Delta t = 12 - 2.4 + 3.0 = 12.6\text{ h}$ is spot-on. Resulting coefficients $C_0 = 0.04762$, $C_1 = 0.42857$, $C_2 = 0.52381$ sum exactly to $1.00000$.
+3. **Routing Table Execution:** Step-by-step routing calculations using $O_{j+1} = C_0 I_{j+1} + C_1 I_j + C_2 O_j$ are mathematically pristine with zero propagation errors.
+4. **Hydrological Metrics:** Peak inflow $120.00\text{ m}^3\text{/s}$ at $t = 12\text{ h}$ and peak outflow $81.91\text{ m}^3\text{/s}$ at $t = 24\text{ h}$ yield exact peak attenuation ($38.09\text{ m}^3\text{/s}$) and time lag ($12\text{ h}$).
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks
+The candidate's solution represents a benchmark exemplar for 20-mark numerical questions in UPSC Civil Engineering Optional Paper II. No adjustments or corrections are required.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; maintain this exact level of systematic layout and decimal precision in the main exam.
+- **Full-Marks Blueprint:** (1) State stability condition clearly; (2) Derive $C_0, C_1, C_2$ with explicit sum verification; (3) Present routing equation and step-by-step table cleanly; (4) Conclude with peak attenuation, time lag, and a boxed final answer.
+- **5-Min Drill:** Always perform the $C_0 + C_1 + C_2 = 1.000$ check immediately after computing coefficients to prevent compounding arithmetic errors in the routing table.
+
+---
+
+JSON Math Check: Final_Score=20, Max=20 -> target_r=(20/20)*4 = 4.00
+
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

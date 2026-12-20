@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Typed text provided).
+- **Gate 2 (Question Available):** `No` (Question text fully available).
+- **Gate 3 (Complete Submission):** `3a: Yes` (`"This is the complete submission."`), `3b: Yes` (Derivation finishes cleanly).
+- **Gate 4 (Topic Match):** `Asked = [Beta & Gamma integral evaluation AND identity proof] | Answer = [Beta & Gamma integral evaluation, but omitted the identity proof] | Match = [Yes, partial/sub-part omitted]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section A (Calculus).
+- **Topic:** Definite Integrals, Beta & Gamma Functions.
+- **Marks:** 15M.
+- **Directive:** Evaluate integral AND prove Beta–Gamma identity.
+- **Sub-Parts:** 
+  1. Evaluate $I = \int_0^1 x^3(1-x)^4\,dx$.
+  2. Prove $B(m, n) = \frac{\Gamma(m)\Gamma(n)}{\Gamma(m+n)}$ for $m, n > 0$.
+- **Audit:** The candidate successfully evaluated the integral part using Beta and Gamma functions with correct arithmetic ($1/140$), **but completely omitted the second sub-part** (*"and prove the Beta-Gamma identity"*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` (Tier 3: Capped / Omitted Sub-Part)
+- **Step-Marking Breakdown:**
+  - Integral setup & parameter identification ($m=4, n=5$): `3.0 / 3.0`
+  - Conversion to Gamma functions & arithmetic evaluation ($1/140$): `4.5 / 4.5`
+  - Proof of Beta–Gamma identity $B(m,n) = \frac{\Gamma(m)\Gamma(n)}{\Gamma(m+n)}$: `0.0 / 7.5` *(Omitted)*
+- **Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Hypothesis & Setup Check:** The candidate correctly identified the domain $[0,1]$ and matched the integral to the standard Beta function definition $B(m,n) = \int_0^1 x^{m-1}(1-x)^{n-1}\,dx$. Conditions $m=4 > 0$ and $n=5 > 0$ are satisfied.
+2. **Integral Evaluation & Arithmetic:** 
+   - $I = B(4,5) = \frac{\Gamma(4)\Gamma(5)}{\Gamma(9)}$
+   - $\Gamma(4) = 3! = 6$, $\Gamma(5) = 4! = 24$, $\Gamma(9) = 8! = 40320$.
+   - $\frac{6 \times 24}{40320} = \frac{144}{40320} = \frac{1}{140}$. Arithmetic is completely accurate.
+3. **Omitted Proof Sub-Part:** The prompt explicitly required: *"...and prove the Beta-Gamma identity $B(m, n) = \frac{\Gamma(m)\Gamma(n)}{\Gamma(m+n)}$ for $m, n > 0$"*. As per UPSC Mathematics Optional marking guardrails, omitting an entire requested proof sub-part caps the total score at **$\le 50\%$** (`7.5/15`), regardless of the perfection of the solved numerical portion.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps (Beta–Gamma Identity Proof)
+To earn full marks for this 15M question, the candidate must include the standard integral proof for the identity:
+1. Start with the Gamma function definition:
+   $$\Gamma(n) = \int_0^\infty e^{-t} t^{n-1} dt$$
+   Substitute $t = x^2 z$ (or $t = u x$) to establish the double integral form.
+2. Consider the product of two Gamma functions:
+   $$\Gamma(m)\Gamma(n) = \left(\int_0^\infty e^{-x} x^{m-1} dx\right) \left(\int_0^\infty e^{-y} y^{n-1} dy\right) = \int_0^\infty \int_0^\infty e^{-(x+y)} x^{m-1} y^{n-1} dx dy$$
+3. Transform to polar coordinates by setting $x = r^2 \cos^2\theta$ and $y = r^2 \sin^2\theta$, with Jacobian $J = 4r^3 \cos\theta \sin\theta$:
+   $$\Gamma(m)\Gamma(n) = \left( \int_0^\infty e^{-r^2} r^{2m+2n-1} dr \right) \left( 2 \int_0^{\pi/2} \cos^{2m-1}\theta \sin^{2n-1}\theta d\theta \right)$$
+4. Recognize the first integral as $\frac{1}{2}\Gamma(m+n)$ and the second integral as $\frac{1}{2} B(m,n)$:
+   $$\Gamma(m)\Gamma(n) = \left( \frac{1}{2}\Gamma(m+n) \right) (2 B(m,n)) = \Gamma(m+n) B(m,n)$$
+5. Rearrange to yield the identity:
+   $$B(m,n) = \frac{\Gamma(m)\Gamma(n)}{\Gamma(m+n)}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Read Sub-Parts Completely:** Always underline all conjunctives (*"Evaluate... AND prove..."*) in the exam hall so proofs aren't accidentally skipped.
+  2. **Allocate Time Proportionally:** For a 15M question, allocate ~7 minutes for the theoretical proof and ~3 minutes for the numerical evaluation.
+  3. **State Hypotheses:** Explicitly mention convergence conditions ($m, n > 0$) for Beta and Gamma integrals before applying them.
+- **Full-Marks Blueprint:** State Beta definition $\to$ Match parameters $m, n \to$ Write Beta-Gamma relation $\to$ Provide standard double-integral polar transformation proof for $\Gamma(m)\Gamma(n) = \Gamma(m+n)B(m,n) \to$ Substitute $m=4, n=5$ to evaluate $1/140$.
+- **Next-Attempt Drill (5 Min):** Write out from memory the 5-step polar transformation proof of the Beta-Gamma identity without looking at notes.
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

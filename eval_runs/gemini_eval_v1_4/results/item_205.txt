@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** **No.** Small handwritten body sentences visible in the uploaded image are clear enough to transcribe ("Global Pandemic Agreement (2025) was finalized by member states of WHO to prevent future pandemics...", "Pandemic Agreement : key features", "1. Permanent mechanism for sharing data on pathogen.").
+2. **Question Available (`unresolved - missing question`):** **Yes.** Explicit question prompt provided in user text ("Global Pandemic Agreement (2025) recognizes the 'One Health' approach... Highlight the key features...").
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Exact sentence `"This is the complete submission."` present? **No.**
+   - `3b.` Final handwritten line of last image: The text cuts off mid-sentence after point 2 ("2) Cl..."). 
+   - `3c.` Since this is an incomplete draft submission cut off at the very beginning of the answer (only ~40 words written out of a 250-word requirement), grading must reflect severe incomplete submission penalties. However, evaluation can proceed to provide diagnostic mentorship.
+4. **Essay (`qualitative_only`):** **No** (GS-III 15-marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** **Yes.** Image starts addressing the "Global Pandemic Agreement (2025)" and its key features, matching the prompt topic.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** General Studies III (Economy, Environment, S&T, Disaster Management)
+- **Topic:** Global Pandemic Agreement (2025), One Health Approach, and India's Environmental & Health Governance Integration
+- **Max Marks & Word Limit:** 15 Marks | 250 Words (~3 QCAB pages budgeted; candidate submitted only ~40 words on Page 1 before abrupt cutoff).
+- **Directive:** *Highlight*, *Elaborate*, and *What steps are needed*.
+- **Sub-Parts:** 
+  1. Key features of the Global Pandemic Agreement (2025).
+  2. How the 'One Health' approach prevents future pandemics.
+  3. Steps needed to integrate One Health into India's environmental and health governance.
+- **Visual Audit & OCR Transliteration:** Legible handwriting, but severely incomplete (less than 15% of the required word count and missing Parts 2 and 3 entirely). 
+  - *Transcribed Snippet:* `"Global Pandemic Agreement (2025) was finalized by member states of WHO to prevent future pandemics. Pandemic Agreement : key features. 1. Permanent mechanism for sharing data on pathogen. 2) Cl..."`
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **2.0 / 15** *(Below Average — Severe Sub-Part Imbalance & Incomplete Submission)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.5 / 3.0` (Parts 2 & 3 completely missing)
+  - Content Depth & Accuracy: `0.5 / 3.0` (Only 1 superficial feature listed)
+  - Structure, Flow & Balance: `0.3 / 2.0` (Abrupt cutoff, no body development or conclusion)
+  - Presentation & Micro-Visuals: `0.4 / 1.0` (Neat heading box, but incomplete canvas)
+  - Word Discipline & Administrative Temperament: `0.3 / 1.0` (Severe under-length: ~40w vs. 250w target)
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Parts 2 and 3 entirely omitted due to incomplete writing)*
+  - `[Word-Limit / Time-Pressure Breach]` *(Severe under-length / time management failure)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening line correctly identifies the context of the WHO Pandemic Agreement (2025). However, it lacks a robust hook linking zoonotic spillovers to the structural mandate of the 'One Health' framework.
+- **Body:** The candidate attempted to list key features but stopped abruptly at point 2 (`"2) Cl..."`). **Crucial sub-parts**—explaining the mechanistic linkage of One Health (human-animal-ecosystem interface) and prescribing concrete policy steps for India (such as joint surveillance, National One Health Mission, antimicrobial resistance containment, and inter-ministerial convergence between MoHFW, MoEFCC, and Ministry of Fisheries, Animal Husbandry & Dairying)—were completely omitted.
+- **Conclusion:** Entirely missing.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Institutional Anchors:** National One Health Mission (NOHM), ICAR, ICMR, National Centre for Disease Control (NCDC), Quad Health Security partnership.
+- **Global Frameworks:** WHO Pandemic Agreement ( Pathogen Access and Benefit-Sharing System - PABS), Quad Health Security initiative, Quad Health Security framework, FAO, WOAH (World Organisation for Animal Health), and UNEP tripartite alliance.
+- **Data/Policy Linkage:** Recognizing that ~75% of emerging infectious diseases are zoonotic (e.g., Nipah, Avian Influenza, COVID-19); strengthening district-level integrated disease surveillance programs (IDSP).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Time Management:* Complete your answers within the 7–8 minute window allocated for 15-markers to avoid abrupt cutoffs.
+  2. *Sub-Part Compliance:* Ensure all 3 explicit demands (features + One Health mechanism + Indian governance steps) receive proportional space (~70 words each).
+  3. *Empirical Substantiation:* Move beyond generic terms by integrating institutional bodies (NCDC, ICAR) and international frameworks (PABS mechanism).
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Define the WHO Pandemic Agreement (2025) and its core premise: preventing pathogen X outbreaks through binding equity and preventive surveillance.
+  - *Body Paragraph 1 (Key Features):* Pathogen Access and Benefit-Sharing System (PABS), global supply chain logistics, technology transfer, and mandatory genomic surveillance.
+  - *Body Paragraph 2 (One Health Mechanism):* Explaining how zoonotic spillovers cross animal-human boundaries; integrating wildlife health monitoring with livestock vaccination and human hospital syndromic surveillance.
+  - *Body Paragraph 3 (India Integration):* Operationalizing the National One Health Mission; setting up inter-ministerial task forces (MoHFW + MoEFCC + MoFAHD); establishing regional BSL-3/4 labs and AMR surveillance networks.
+  - *Conclusion:* A resilient bio-security architecture where ecological health is treated as a core pillar of national security (*Vasudhaiva Kutumbakam*).
+- **Next-Attempt Drill (5 Min):** Write a quick 80-word micro-structure outlining *only* the three governance steps needed to integrate One Health in India, focusing on inter-ministerial coordination and district surveillance.
+
+JSON Math Check: Final_Score=2.0, Max=15 -> target_r=(2.0/15)*4 = 0.53
+
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.5},{"criterion":"accuracy","weight":20,"rating":0.5},{"criterion":"analysis","weight":25,"rating":0.5},{"criterion":"evidence","weight":15,"rating":0.5},{"criterion":"clarity","weight":10,"rating":0.5},{"criterion":"synthesis","weight":5,"rating":0.5}]}
+```

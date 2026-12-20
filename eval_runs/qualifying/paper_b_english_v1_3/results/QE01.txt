@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No — candidate/prompt states "This is the complete submission.").
+4. **Topic Match (`off_topic`):** 
+   - Asked = `Urbanization and Climate Resilience in India` (Q1 Essay, 100M)
+   - Answer = `Photosynthesis is the biochemical process by which green plants, algae, and cyanobacteria...` (Biology/Botany)
+   - Match = **`No`**
+   - **Verdict:** Off-Topic Submission. Trigger Guardrail 5 (`0 / Max`, ALL-ZERO JSON ratings).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, ~600 words target)
+- **Candidate Word Count:** 58 words
+- **Sub-Parts Attempted:** None relevant to the essay prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[No] | PervasiveGrammar=[No] | OmittedSubPart=[No] | Off-Topic=[Yes] | Tier=[Poor]` -> **Active Cap:** `0 / 100` (`Off-Topic Submission`).
+- **Final Score:** `0.0 / 100` (`DISQUALIFIED` / Off-Topic)
+- **Breakdown:** 
+  - Relevance & Prompt Demand (25M): `0.0`
+  - Structure & Paragraph Coherence (20M): `0.0`
+  - Grammar, Syntax & Mechanics (30M): `0.0`
+  - Vocabulary, Register & Tone (15M): `0.0`
+  - Depth of Thought & Examples (10M): `0.0`
+- **Pitfall Tags:** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Off-Topic Error:** The candidate has submitted a paragraph explaining the biological process of photosynthesis (light-dependent reactions, thylakoid membranes, Calvin cycle, RuBisCO) instead of writing an essay on **"Urbanization and Climate Resilience in India"**. 
+- **Consequence:** Under UPSC evaluation rules and exam protocols, an entirely unrelated or off-topic essay submission cannot be credited. It receives `0 / 100` for failing to address the core prompt demand.
+
+---
+
+### 4. Corrected / Model Rewrites (Sample Hook for Q1 Essay)
+- **Expected Theme:** Urban heat islands, stormwater drainage failures, permeable pavements, disaster-resilient infrastructure, and participatory climate governance in Indian cities.
+- **Model Opening (~50 words):** *"As Indian cities expand at an unprecedented pace, the collision between rapid urban sprawl and intensifying climate shocks has laid bare deep infrastructural vulnerabilities. Building climate resilience is no longer an optional urban planning luxury; it is an urgent economic and existential imperative for the nation's future."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Prompt Verification:** Always read the essay topic carefully before writing to ensure complete thematic alignment.
+2. **Content Alignment:** Keep the focus strictly on socio-economic, environmental, and governance dimensions of Indian urbanization rather than unrelated scientific definitions.
+3. **Word Count & Structure:** Ensure a sustained 600-word composition with a clear thesis, structured body paragraphs, and a forward-looking conclusion.
+- **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — Double-check question papers before putting pen to paper.
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

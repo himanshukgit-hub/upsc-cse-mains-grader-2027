@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes` - readable typed candidate answer).
+- **2. Question Available:** Pass (`Yes` - valid mock question).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes` - complete submission).
+- **4. Topic Match & Fabrication Guard:** Asked = Control Systems (State-Space Controllability, Observability & State Transition Matrix) | Answer = State-Space Controllability, Observability & State Transition Matrix | Match = Yes.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC Electrical Engineering Paper II, Section A (`Control Systems`).
+- **Topic:** State-Space Analysis (Controllability, Observability, and State Transition Matrix $e^{At}$).
+- **Marks:** 10 Marks.
+- **Directive:** Test for complete state controllability and observability, and compute the state transition matrix $e^{At}$.
+- **Sub-Parts:** 3 parts: (1) Controllability test, (2) Observability test, (3) State transition matrix computation.
+- **Schematic / Plot / Unit Audit:** Clean matrix multiplication, determinant evaluation, Laplace inversion via partial fractions, and time-domain matrix components correctly structured.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 10`** (Topper Tier)
+- **Breakdown:** 
+  - Controllability Setup & Rank Test: `3.0 / 3.0`
+  - Observability Setup & Rank Test: `3.0 / 3.0`
+  - State Transition Matrix $e^{At}$ Derivation & Inversion: `3.5 / 4.0` (Minor omission of final matrix assembly notation, though individual elements are correctly computed)
+- **Tags (`02`):** None (Flawless STEM execution with Topper-level physical verification of pole-zero cancellation).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Controllability Analysis:**
+   - System matrices: $A = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix}$, $B = \begin{bmatrix} 0 \\ 1 \end{bmatrix}$, $C = \begin{bmatrix} 1 & 1 \end{bmatrix}$.
+   - Controllability matrix $\mathcal{C} = \begin{bmatrix} B & AB \end{bmatrix}$.
+   - $AB = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} \begin{bmatrix} 0 \\ 1 \end{bmatrix} = \begin{bmatrix} 1 \\ -3 \end{bmatrix}$.
+   - $\mathcal{C} = \begin{bmatrix} 0 & 1 \\ 1 & -3 \end{bmatrix} \implies \det(\mathcal{C}) = 0( -3 ) - (1)(1) = -1 \neq 0$.
+   - **Verdict:** Rank $(\mathcal{C}) = 2 = n \implies$ **Completely State Controllable**. (Correct!)
+
+2. **Observability Analysis:**
+   - Observability matrix $\mathcal{O} = \begin{bmatrix} C \\ CA \end{bmatrix}$.
+   - $CA = \begin{bmatrix} 1 & 1 \end{bmatrix} \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} = \begin{bmatrix} -2 & -2 \end{bmatrix}$.
+   - $\mathcal{O} = \begin{bmatrix} 1 & 1 \\ -2 & -2 \end{bmatrix} \implies \det(\mathcal{O}) = (1)(-2) - (1)(-2) = 0$.
+   - **Verdict:** Rank $(\mathcal{O}) = 1 < 2 \implies$ **Unobservable**. (Correct!)
+   - **Topper Insight:** The candidate correctly notes pole-zero cancellation at $s = -1$ as the physical reason for unobservability, matching the transfer function $G(s) = C(sI-A)^{-1}B = \frac{s+1}{(s+1)(s+2)} = \frac{1}{s+2}$.
+
+3. **State Transition Matrix $e^{At}$ Computation:**
+   - Resolvent matrix $(sI - A) = \begin{bmatrix} s & -1 \\ 2 & s+3 \end{bmatrix}$.
+   - Characteristic polynomial: $\det(sI - A) = s(s+3) - (-1)(2) = s^2 + 3s + 2 = (s+1)(s+2)$.
+   - Inverse resolvent $(sI - A)^{-1} = \frac{1}{(s+1)(s+2)} \begin{bmatrix} s+3 & 1 \\ -2 & s \end{bmatrix}$.
+   - Partial fraction expansion of each element:
+     - Element $(1,1)$: $\frac{s+3}{(s+1)(s+2)} = \frac{2}{s+1} - \frac{1}{s+2} \implies 2e^{-t} - e^{-2t}$.
+     - Element $(1,2)$: $\frac{1}{(s+1)(s+2)} = \frac{1}{s+1} - \frac{1}{s+2} \implies e^{-t} - e^{-2t}$.
+     - Element $(2,1)$: $\frac{-2}{(s+1)(s+2)} = \frac{-2}{s+1} + \frac{2}{s+2} \implies -2e^{-t} + 2e^{-2t}$.
+     - Element $(2,2)$: $\frac{s}{(s+1)(s+2)} = \frac{-1}{s+1} + \frac{2}{s+2} \implies -e^{-t} + 2e^{-2t}$.
+   - **Result:** $e^{At} = \begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \end{bmatrix}$. (Flawless!)
+
+---
+
+### 4. Exact Correct Derivation & Presentation
+To achieve absolute perfection (10/10), format the final matrix clearly:
+$$e^{At} = \mathcal{L}^{-1}\{(sI-A)^{-1}\} = \begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \end{bmatrix}$$
+Verification at $t=0$: $e^{A(0)} = \begin{bmatrix} 2-1 & 1-1 \\ -2+2 & -1+2 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix} = I$ (Identity matrix verified).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Assemble the 4 scalar inverse Laplace components explicitly into a 2x2 matrix $e^{At}$ for visual clarity.
+  2. State the Popov-Belevitch-Hautus (PBH) rank test or transfer function pole-zero cancellation as an optional cross-check.
+  3. Verify $e^{A(0)} = I$ at the end of the calculation as a self-check.
+- **Full-Marks Blueprint:** Setup $\mathcal{C}$ and $\mathcal{O}$ matrices $\rightarrow$ Compute determinants $\rightarrow$ State rank vs system dimension $n=2 \rightarrow$ Compute $(sI-A)^{-1}$ via adjugate / determinant $\rightarrow$ Apply partial fraction expansion $\rightarrow$ Take inverse Laplace transform $\rightarrow$ Box final matrix $e^{At}$.
+- **5-Min Drill:** Practice finding $e^{At}$ for $2 \times 2$ matrices with repeated eigenvalues (using Cayley-Hamilton theorem or spectral expansion) to complement resolvent matrix inversions.
+
+---
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

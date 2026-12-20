@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (typed text).
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Yes (`Asked = RBI MPC role & challenges in controlling inflation | Answer = RBI monetary tools, food inflation, supply constraints | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Economics Paper II, Section B (Macro, Money & Banking / Indian Economy).
+- **Topic:** RBI Monetary Policy Committee (MPC) & Inflation Control.
+- **Marks & Limit:** 10 Marks, 150 Words.
+- **Directive:** Analyze.
+- **Sub-Parts:** Role of MPC in inflation control; Challenges faced (supply shocks, transmission, growth trade-off).
+- **Diagram/Equation & Scholar/Data Audit:** Zero Paper I models, zero named economists, zero committees, and zero quantitative macroeconomic frameworks used. Completely reliant on general descriptive prose (*GS-III style*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / GS-III Capped Tier)*
+- **5-Dimension Breakdown:**
+  - Demand Fulfillment: `1.4 / 4.0`
+  - Factual / Model Accuracy: `1.4 / 4.0`
+  - Critical Analysis: `1.4 / 4.0`
+  - Empirical Evidence: `1.4 / 4.0`
+  - Clarity & Presentation: `1.4 / 4.0`
+- **Pitfall Tags:** `[GS-III-ification]`, `[Missing Paper I Theoretical Framework]`, `[Missing P1-P2 Bridge]`, `[Stale / Generic Data]`.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens with a standard list of RBI monetary instruments (*repo, reverse repo, CRR, SLR*) and mentions vegetable price spikes. This reads entirely like a General Studies Paper III economy answer. There is no mention of the **Urjit Patel Committee (2014)**, the **Flexible Inflation Targeting (FIT) `4% ± 2%` mandate**, or the **Expectations-augmented Phillips Curve**.
+- **Body & Analysis:** The discussion correctly identifies that interest rate hikes curb consumer demand and credits the supply-side nature of Indian food inflation (*monsoons, cold storages*). However, it lacks economic machinery: there is no formal linkage of **headline vs. core inflation persistence**, **transmission lags via the credit/interest-rate channel**, or the **Taylor Rule**.
+- **Conclusion:** The closing note on buffer stocks and fiscal coordination is practical and accurate in real-world policy terms, but in an Economics Optional script, it fails to evaluate the structural trade-off between anchoring inflation expectations and sustaining the growth momentum using formal macroeconomic models.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Theoretical Framework:** **Expectations-augmented Phillips Curve** ($\pi_t = \pi_t^e - \alpha(u_t - u_n)$) to explain how the MPC anchors sticky inflation expectations despite supply shocks.
+2. **Institutional Anchor:** **Urjit Patel Committee (2014)** recommendation establishing the `4% ± 2%` CPI Headline FIT framework.
+3. **Structural Reality:** **Food-weight in CPI (`~45.9%`)** creating a structural wedge between volatile cost-push food shocks and subdued core inflation, complicating standard interest-rate responses.
+4. **Policy Instrument:** The introduction of the **Standing Deposit Facility (SDF)** as the floor of the liquidity corridor.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Ban GS-III prose:* Never write an Economics Optional answer without invoking at least one Paper I theoretical model (*Phillips Curve, IS–LM, Taylor Rule*).
+  2. *Incorporate Named Committees & Frameworks:* Always cite the **Urjit Patel Committee FIT mandate (`4% ± 2%`)**.
+  3. *Distinguish Core vs. Headline Inflation:* Explain why monetary policy operating on aggregate demand struggles against cost-push food shocks.
+- **Topper Skeleton (150w):**
+  - *Heading / Intro:* RBI MPC & FIT Mandate (`4% ± 2%`, Urjit Patel Committee).
+  - *Model Mechanism:* Expectations-augmented Phillips Curve ($\pi_t = \pi_t^e - \alpha(u_t - u_n)$) & Taylor Rule.
+  - *Challenges:* High food weight (`~45.9%`), supply-side cost-push shocks (*El Nino / monsoons*), transmission lags.
+  - *Conclusion:* Policy mix requiring fiscal-monetary coordination (*Economic Survey 2024–25*).
+- **Next-Attempt Drill (5 Min):** Rewrite this exact answer in 150 words ensuring the words *Phillips Curve*, *FIT `4% ± 2%`*, and *food-weight wedge* appear explicitly.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r = (3.5 / 10) * 4 = 1.40.
+
+```json
+{"status":"rated","paper":"ECON-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

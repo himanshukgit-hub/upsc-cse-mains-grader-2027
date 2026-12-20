@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text).
+2. **Question Available:** `No` (Question is explicitly provided).
+3. **Complete Submission:** `Yes` (Candidate answer provided, and user states complete submission).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [Isostasy, Airy's and Pratt's hypotheses, Himalayan gravity anomalies] 
+   - Answer = [Hicks-Hansen IS-LM Keynesian macroeconomics, monetary/fiscal policy] 
+   - Match = [No]
+
+**Result:** Topic Match = `No` (Completely unrelated academic subject — macroeconomics instead of geological isostasy). Triggering Off-Topic Guardrail: Score is `0 / 10` and JSON criteria rated `0`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Geology Optional Paper I, Section A (General Geology & Geomorphology)
+- **Topic:** Isostasy (Airy vs Pratt hypotheses, Himalayan gravity anomalies)
+- **Marks & Limit:** 10 Marks, 150 Words
+- **Directive:** Explain & Compare
+- **Sub-Parts:** (i) Concept of Isostasy, (ii) Airy's hypothesis, (iii) Pratt's hypothesis, (iv) Himalayan gravity anomalies.
+- **OCR Audit:** The candidate's text is fully legible but describes Keynesian macroeconomic IS-LM curves (*Hicks-Hansen model*) instead of geophysical isostasy (*Airy-Heiskanen, Pratt-Hayford, negative gravity anomalies over the Himalayas*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **Breakdown:** Demand: 0/25 | Accuracy: 0/20 | Analysis: 0/25 | Evidence: 0/15 | Clarity: 0/10 | Synthesis: 0/5
+- **Tags (`03`):** `[Off-Topic / Complete Subject Mismatch]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate completely misinterprets "IS" in the prompt as the macroeconomic "IS curve" rather than Isostatic compensation in geophysics.
+- **Body:** The text discusses monetary-fiscal equilibrium, liquidity preference $L(Y, r)$, and central bank bond purchases. There is zero mention of crustal root formation under mountains (Airy), lateral density variation (Pratt), or the negative free-air/bouguer gravity anomalies observed over the Himalayan orogen due to crustal low-density compensation.
+- **Conclusion:** Entirely absent of any geological conclusion or connection to plate tectonics and gravity compensation.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Airy's Hypothesis:** Uniform density ($\rho = 2.67 \text{ g/cm}^3$) crust floating on denser mantle ($\rho_m = 3.3 \text{ g/cm}^3$) with variable root depth ($H = h \cdot \frac{\rho}{\rho_m - \rho}$).
+2. **Pratt's Hypothesis:** Uniform depth of compensation ($D$) with lateral density variations ($\rho \cdot h = \text{constant}$).
+3. **Himalayan Gravity Anomalies:** Substantial negative Bouguer anomalies over the Himalayas proving mass deficiency compensated by a deep crustal root (`~70–80 km` Moho depth underneath the Tibetan plateau).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the Geology syllabus and question prompts carefully before writing; never substitute geological optional questions with GS-III economics or general essays.
+  2. Master geophysical compensation models (Airy vs Pratt) and their mathematical formulations.
+  3. Link isostatic models directly to geodetic and gravity survey data across Indian tectonic domains (Himalayas, Ganga Basin, Aravallis).
+- **Topper Skeleton:**
+  - *Definition:* Isostasy as gravitational equilibrium of Earth's lithosphere on the asthenosphere.
+  - *Airy Model:* Mountain roots ($H = 5.3h$), block diagram of equal density/unequal depth.
+  - *Pratt Model:* Crustal blocks of varying density terminating at a uniform compensation depth $D$.
+  - *Himalayan Application:* Airy's root model successfully explains large negative Bouguer anomalies over the Himalayas, confirmed by deep seismic sounding (DSS) and receiver function Moho profiles.
+- **Next-Attempt Drill (5 Min):** Draw Airy and Pratt compensation schematics side-by-side with labelled density ($\rho$), crustal height ($h$), and root depth ($r$), and write down the Airy root equation.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.0
+
+```json
+{"status":"rated","paper":"GEOL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

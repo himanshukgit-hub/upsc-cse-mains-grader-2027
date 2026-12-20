@@ -1,0 +1,49 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (Legible text input).
+2. **Question Available:** Pass (Q4 English to Hindi translation prompt present).
+3. **Complete Submission:** Pass (User explicitly stated: "This is the complete submission." with `3a=Yes`, `3b=Yes`).
+4. **Topic Match (`off_topic`):** 
+   - Asked = Translation of a passage regarding "Effective Panchayati Raj institutions, rural sanitation, decentralized water management, gram sabhas, and public service delivery."
+   - Answer = A historical description of the Taj Mahal built by Mughal Emperor Shah Jahan.
+   - Match = **No**. The candidate has provided a completely irrelevant, memorized essay-style paragraph on the Taj Mahal instead of translating the requested English administrative/developmental passage.
+
+---
+
+### 1. वर्गीकरण व ऑडिट (Classification & Audit)
+- **प्रश्न संख्या:** Q4 (अंग्रेज़ी से हिंदी अनुवाद — 20 अंक)
+- **विषय-वस्तु मिलान:** `Match = No` (पूर्णतः अप्रासंगिक / Off-Topic उत्तर)।
+- **दोष संख्या (`FlawsCount`):** N/A (अत्यंत गंभीर Off-Topic उल्लंघन)।
+
+---
+
+### 2. स्कोरकार्ड व टैग (Scorecard & Tags)
+- **Observed Flaws:** [प्रश्न से पूर्णतः असंबंधित उत्तर लिखना, अनुवाद के स्थान पर ताजमहल पर ऐतिहासिक विवरण देना — `[Off-Topic / Irrelevant Response]`].
+- **Active Cap:** Off-Topic होने के कारण अंक **`0 / 20`** पर सीमित हैं।
+- **अंतिम अंक:** **`0.0 / 20`**
+- **प्रमुख टैग:** `[Literal / Distorted Translation]`, `[Off-Topic / Irrelevant Response]`
+- **300M अर्हता स्थिति (Mock Context):** इस प्रकार के अप्रासंगिक उत्तर अनिवार्य प्रश्न-पत्रों में शून्य अंक दिलाते हैं, जिससे कुल प्राप्तांक अर्हता सीमा (`75/300`) से नीचे फिसलने का गंभीर जोखिम उत्पन्न होता है (`DISQUALIFIED` श्रेणी)।
+
+---
+
+### 3. समीक्षा व सुधार (Review & Correction)
+- **उल्लंघन:** परीक्षार्थी ने अंग्रेज़ी गद्यांश का हिंदी में अनुवाद करने के बजाय किसी अन्य विषय (ताजमहल) का रटा-रया उत्तर लिख दिया है। UPSC मुख्य परीक्षा में यह गंभीर दण्डनीय है और इसके लिए उस प्रश्न पर शून्य अंक दिए जाते हैं।
+- **मूल गद्यांश का आदर्श अनुवाद (राजकीय/प्रशासनिक हिंदी):**
+  > *"प्रभावी पंचायती राज संस्थाएँ ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन की आधारशिला हैं। जब ग्राम सभाएँ स्थानीय व्यय का सक्रिय रूप से लेखा-परीक्षा (ऑडिट) करती हैं, तो जनसेवा वितरण पारदर्शी और उत्तरदायी बन जाता है।"*
+
+---
+
+### 4. आदर्श उन्नयन व अभ्यास (Ideal Upgrade & Practice)
+- **महत्वपूर्ण शब्दावली सुधार:**
+  - *Cornerstone* -> आधारशिला / मुख्य प्रस्तर
+  - *Decentralized water management* -> विकेंद्रीकृत जल प्रबंधन
+  - *Gram sabhas* -> ग्राम सभाएँ
+  - *Audit local expenditure* -> स्थानीय व्यय का लेखा-परीक्षा / ऑडिट करना
+  - *Public service delivery* -> जनसेवा वितरण / लोक सेवा प्रदाय
+  - *Transparent and responsive* -> पारदर्शी और उत्तरदायी
+
+---
+JSON Math Check: Final_Score=0, Max=20 -> target_r=(0/20)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

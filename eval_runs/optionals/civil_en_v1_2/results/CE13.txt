@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Candidate script is clean text format, fully legible).
+- **2. Question Available:** Pass (Question 2a from Civil Engineering Paper I is fully specified).
+- **3. Complete Submission:** Pass (Candidate states: "This is the complete submission.").
+- **4. Topic Match & Fabrication Guard:** `Asked=[RCC Singly Reinforced Beam Design per IS 456:2000] | Answer=[RCC Singly Reinforced Beam Design per IS 456:2000] | Match=Yes`. (Valid IS 456:2000 formulas and constants used: $x_{u,\max}/d = 0.48$, $M_{u,\lim} = 0.138 f_{ck} b d^2$, Annex G quadratic formula).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper I (Section A - Design of Structures / RCC).
+- **Topic:** Limit State Design of Singly Reinforced Rectangular RC Beam (`IS 456:2000`).
+- **Marks:** `15M`
+- **Sub-Parts:** Limiting moment check, tension steel calculation ($A_{st}$), bar detailing, and minimum/maximum steel checks.
+- **Audit:** The candidate correctly computes $M_{u,\lim}$, establishes that the section is singly reinforced, uses Annex G quadratic formula for $A_{st}$, selects 5-20mm bars ($1570.80\text{ mm}^2$), and verifies $A_{st,\min}$ / $A_{st,\max}$ limits per `IS 456:2000`. However, the candidate omits the mandatory Topper Differentiators: **stress-block / strain diagram sketch** and **serviceability deflection check (`IS 456` Cl. 23.2.1 $L/d$ ratio with $p_t$ modification factor $k_t$)**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.5 / 15` *(Tier 4: Good / Solid Engineering)*
+- **Breakdown:** 
+  - Limiting Moment & Singly Reinforced Check: `3.5 / 3.5`
+  - $A_{st}$ Calculation & Bar Detailing: `5.0 / 5.5`
+  - Min/Max Steel & Code Clauses: `2.5 / 3.0`
+  - Diagrams, Serviceability & Presentation: `1.5 / 3.0`
+- **Tags:** `[Serviceability Omitted]`, `[Missing Stress-Block Sketch]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Limiting Moment of Resistance (`IS 456:2000` Cl. 38.1):**
+   - For Fe 415, $x_{u,\max}/d = 0.48$ is correct.
+   - $M_{u,\lim} = 0.138 \times 25 \times 300 \times 500^2 = 258.75 \times 10^6\text{ N-mm} = 258.75\text{ kN-m}$. Correct.
+   - $M_u = 220\text{ kN-m} < 258.75\text{ kN-m}$ $\implies$ Singly reinforced under-reinforced section. Correct.
+2. **Area of Tension Steel (`IS 456:2000` Annex G):**
+   - Annex G formula $A_{st} = \frac{0.5 f_{ck} b d}{f_y}\left[1 - \sqrt{1 - \frac{4.6 M_u}{f_{ck} b d^2}}\right]$ is correctly applied.
+   - Numerical evaluation: $A_{st} = 1452.88\text{ mm}^2$. Checked and verified.
+   - Bar selection: 5 nos. 20 mm $\phi$ ($1570.80\text{ mm}^2$). Valid.
+3. **Min/Max Steel Check (`IS 456` Cl. 26.5.1.1):**
+   - $A_{st,\min} = \frac{0.85 b d}{f_y} = 307.23\text{ mm}^2$. Correct.
+   - $A_{st,\max} = 0.04 b D = 6600\text{ mm}^2$. Correct.
+   - $307.23 < 1570.80 < 6600\text{ mm}^2$ (OK).
+4. **Omissions:** The response lacks the strain/stress block diagram and the mandatory `IS 456` Cl. 23.2.1 serviceability deflection check ($L/d$ ratio $\times k_t$).
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+To achieve full Topper credit (`15/15`), the candidate should include:
+1. **Stress-Block & Strain Diagram:** Sketch showing extreme fiber concrete strain $\varepsilon_{cu} = 0.0035$, neutral axis depth $x_u$, centroid of concrete compressive force at $0.42 x_u$, and steel stress $0.87 f_y$.
+2. **Serviceability Deflection Check (`IS 456:2000` Cl. 23.2.1):**
+   - Percentage of tension steel provided $p_t = \frac{1570.80}{300 \times 500} \times 100 = 1.047\%$.
+   - Service stress in steel $\sigma_{sl} = 0.58 f_y \times \frac{A_{st,\text{reqd}}}{A_{st,\text{prov}}} = 0.58 \times 415 \times \frac{1452.88}{1570.80} = 222.6\text{ MPa}$.
+   - Modification factor $k_t \approx 1.05$ (from Fig. 4 for $p_t = 1.05\%$ and $\sigma_{sl} = 222.6\text{ MPa}$).
+   - Permissible $(L/d)_{\text{max}} = 26 \times 1.05 = 27.3$. Actual $L/d$ for a assumed span of $5\text{ m}$ ($5000/500 = 10 \le 27.3$) $\implies$ deflection is safe.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw the rectangular-parabolic stress block and linear strain diagram alongside the design calculations.
+  2. Perform the `IS 456:2000` Cl. 23.2.1 serviceability deflection check ($L/d \le (L/d)_{\text{basic}} \times k_t$).
+  3. Specify bar detailing clearly (e.g., provide a cross-sectional sketch showing clear cover and bar spacing).
+- **Full-Marks Blueprint:** Data extraction $\to$ Limiting moment & singly reinforced check $\to$ Annex G $A_{st}$ calculation $\to$ Bar selection & detailing $\to$ Min/max steel check $\to$ Serviceability deflection check $\to$ Boxed final answer.
+- **5-Min Drill:** Practice writing out the Annex G quadratic formula and deflection modification factor lookups from memory without arithmetic slips.
+
+---
+
+JSON Math Check: Final_Score=12.5, Max=15 -> target_r=(12.5/15)*4 = 3.33.
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.33},{"criterion":"accuracy","weight":20,"rating":3.33},{"criterion":"analysis","weight":25,"rating":3.33},{"criterion":"evidence","weight":15,"rating":3.33},{"criterion":"clarity","weight":10,"rating":3.33},{"criterion":"synthesis","weight":5,"rating":3.33}]}
+```

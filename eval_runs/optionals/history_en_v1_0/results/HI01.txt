@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully legible typed text).
+2. **Question Available:** `No` (Question text is explicitly provided in the prompt).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` (Prompt explicitly states `"This is the complete submission."`).
+4. **Topic Match:**
+   - `Asked = Factors behind the decline of the Harappan Civilization (Ancient India, Paper I-A)`
+   - `Answer = Discussion of El Nino-Southern Oscillation (ENSO), Walker Circulation, Indian Ocean Dipole (IOD), and equatorial Pacific sea-surface temperatures (World Geography / Climatology [GS-I])`
+   - `Match = No`
+
+**Off-Topic Evaluation Triggered:** The candidate answer discusses modern climatology, ENSO, Walker circulation, and IOD, which is entirely unrelated to the historical decline of the Indus Valley (Harappan) Civilization. Per instructions, when `Match = No`, the script stops grading, applies an **off_topic** zero score, and emits the all-zero JSON block.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** History Optional Paper I, Section A (Ancient India — Sources, Prehistory & Indus Valley Civilization).
+- **Topic:** Decline of the Harappan Civilization.
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Assess.
+- **Sub-Parts:** Single analytical demand.
+- **Historian / Source / Map Density:** `0 / 10` (Zero historical content, zero archaeological/primary source references, zero historians).
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **5-Dimension Breakdown:** 
+  - Demand: `0.0 / 2.5`
+  - Accuracy: `0.0 / 2.0`
+  - Analysis: `0.0 / 2.5`
+  - Evidence: `0.0 / 1.5`
+  - Clarity: `0.0 / 1.0`
+- **Tags:** `[Off-Topic]`, `[GS-ification / NCERT Narration]`, `[Missing Historiographical Debate]`, `[Missing Primary Source / Inscription]`
+
+### 3. Section-by-Section Critique
+- **Introduction & Body:** The candidate has mistakenly submitted a response on modern climatology (ENSO, Walker Circulation, Indian Ocean Dipole) instead of addressing the multi-causal historical debate surrounding the de-urbanization and collapse of the Harappan Civilization (*c.* 1900–1300 BCE). There is complete absence of historical method, archaeological sites, or historiographical discourse.
+- **Conclusion:** None relevant to history optional.
+
+### 4. Missed High-Yield Historical Additions
+To properly answer a 10-mark question on Harappan decline:
+1. **Historiographical Shift:** Moving away from Mortimer Wheeler's discredited Aryan invasion theory ("Indra stands accused") toward multi-causal ecological, hydrological, and trade explanations.
+2. **Climatic & Hydrological Factors:** Citing **G.L. Possehl**, **Robert Raikes**, and **V.N. Misra** regarding the desiccation of the Ghaggar-Hakra (Sarasvati) river system and weakening monsoons.
+3. **Trade Collapse:** **Shereen Ratnagar's** thesis on the collapse of long-distance maritime trade with Bronze Age Mesopotamia (*Dilmun* and *Magan*).
+4. **Recent Archaeological Insights:** Citing **Rakhigarhi** ancient DNA studies (**Vasant Shinde**, **Niraj Rai**) demonstrating genetic continuity and indicating that decline was a socio-economic and demographic transformation rather than a sudden racial displacement.
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully read the UPSC question paper to ensure alignment with History Optional syllabus topics rather than GS Geography/Climatology notes.
+  2. Structure answers around historical historiography and archaeological data rather than modern physical geography mechanisms.
+  3. Avoid mixing up GS physical geography essays with History Optional historical-causation writing.
+- **Model Upgrade Skeleton (10M / 150w):**
+  - *Intro:* Rejecting monolithic mono-causal theories (Wheeler's Aryan invasion), modern historiography views Harappan decline as a complex ecological and socio-economic de-urbanization (*c.* 1900 BCE).
+  - *Body Paragraph 1 (Ecological/Hydrological):* Shifting river systems (Ghaggar-Hakra desiccation) and aridification (**Robert Raikes**, **G.L. Possehl**).
+  - *Body Paragraph 2 (Trade & Administrative Collapse):* Collapse of Mesopotamian trade networks (**Shereen Ratnagar**) and urban grid decay.
+  - *Conclusion:* Recent multidisciplinary studies (**Rakhigarhi aDNA**) point toward localization, migration, and ruralization rather than biological extinction.
+- **Next-Attempt Drill (5 Min):** Write a 120-word micro-structure contrasting Mortimer Wheeler's invasion thesis with Shereen Ratnagar's trade collapse model, citing at least one archaeological site (Kalibangan or Chanhu-daro).
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+```json
+{"status":"rated","paper":"HIST-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

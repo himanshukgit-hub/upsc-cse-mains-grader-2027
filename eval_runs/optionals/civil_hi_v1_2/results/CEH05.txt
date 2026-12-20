@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — पाठ स्पष्ट है।
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — प्रश्न उपलब्ध है।
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a: `"This is the complete submission."` उपस्थित है? `Yes` (`Yes/No`).
+   - 3b: स्वच्छ समापन? `Yes` (`Yes/No`). -> पास (पूर्ण सबमिशन)।
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - `Asked=[मोहोर वृत्त / मुख्य प्रतिबल, अधिकतम अपरूपण प्रतिबल एवं मुख्य तल] | Answer=[मुख्य प्रतिबल एवं अधिकतम अपरूपण प्रतिबल के मान] | Match=Yes`。
+   - Fabricated Formula / Wrong Design Check: अभ्यर्थी ने बिना किसी मध्यवर्ती व्युत्पत्ति या Mohr's circle के सीधे परिणाम लिखे हैं ($\sigma_1 = 100\text{ MPa}, \sigma_2 = 0\text{ MPa}, \tau_{\max} = 50\text{ MPa}$), जो कि **Magic Jump** ($\sigma_1 = \frac{80+20}{2} + \sqrt{30^2+40^2} = 50 + 50 = 100\text{ MPa}$, $\sigma_2 = 50 - 50 = 0$, $\tau_{\max} = R = 50\text{ MPa}$) से मेल खाते हैं, अतः मान गणितीय रूप से सही हैं किंतु मध्यवर्ती चरण एवं Mohr's circle आरेख पूरी तरह गायब हैं।
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** सिविल अभियांत्रिकी पेपर I, खंड A (पदार्थों की सामर्थ्य / Mohr's Circle)।
+- **प्रश्न:** 1c (`10 अंक`) — मुख्य प्रतिबल, अधिकतम अपरूपण प्रतिबल एवं मुख्य तलों का अभिविन्यास।
+- **आरेख/OCR स्थिति:** Mohr's circle आरेख और मुख्य तलों का अभिविन्यास ($2\theta_p$) पूरी तरह गायब है। अंतिम मान संख्यात्मक रूप से सही हैं, किंतु कोई मध्यवर्ती चरण नहीं है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Cap Check (अनिवार्य):** `Sketch=No | WrongFinal=No | MissingCode=No -> Cap=[<= 4.5/10 (Magic Jump / Missing Diagram)]`।
+- **Final Score:** **`4.0 / 10`** *(Tier 2: Capped)*
+- **Tags (`03`):** `[Magic Jump]`, `[Directive Misread / Missing Diagram]`, `[Missing Mohr's Circle / Orientation]`.
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **मुख्य प्रतिबल ($\sigma_1, \sigma_2$):**
+   - केंद्र $C = \frac{\sigma_x + \sigma_y}{2} = \frac{80 + 20}{2} = 50\text{ MPa}$।
+   - त्रिज्या $R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$।
+   - $\sigma_{1,2} = C \pm R = 50 \pm 50 \implies \sigma_1 = 100\text{ MPa}, \sigma_2 = 0\text{ MPa}$ (अभ्यर्थी के मान सही हैं)।
+2. **अधिकतम अपरूपण प्रतिबल ($\tau_{\max}$):**
+   - $\tau_{\max} = R = 50\text{ MPa}$ (मान सही है)।
+3. **मुख्य तलों का अभिविन्यास ($2\theta_p$ / $\theta_p$):**
+   - $\tan 2\theta_p = \frac{2\tau_{xy}}{\sigma_x - \sigma_y} = \frac{2(40)}{80 - 20} = \frac{80}{60} = \frac{4}{3}$ $\implies 2\theta_p = 53.13^\circ \implies \theta_{p1} = 26.56^\circ, \theta_{p2} = 116.56^\circ$ (**अभ्यर्थी द्वारा पूरी तरह छोड़ा गया**)।
+
+---
+
+### 4. सटीक व्युत्पत्ति एवं Mohr's Circle रूपरेखा
+**Mohr's Circle निर्माण विधि:**
+1. अक्ष चुनें: क्षैतिज अक्ष पर प्रतिबल ($\sigma$) तथा ऊर्ध्वाधर अक्ष पर अपरूपण प्रतिबल ($\tau$)।
+2. बिंदु $A(80, 40)$ और $B(20, -40)$ प्लॉट करें।
+3. $AB$ को मिलाने वाली रेखा क्षैतिज अक्ष को बिंदु $C(50, 0)$ पर काटती है, जो Mohr's वृत्त का केंद्र है।
+4. केंद्र $C$ और त्रिज्या $R = 50\text{ MPa}$ से वृत्त खींचें।
+5. वृत्त क्षैतिज अक्ष को $\sigma_1 = 100\text{ MPa}$ और $\sigma_2 = 0\text{ MPa}$ पर काटता है।
+6. मुख्य तलों का अभिविन्यास: $\theta_{p1} = 26.56^\circ$ तथा $\theta_{p2} = 116.56^\circ$ ($2\theta_p$ चतुर्थांश जांच सहित)।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. **Mohr's Circle आरेख अनिवार्य रूप से बनाएं:** केंद्र $C$ और त्रिज्या $R$ को स्पष्ट रूप से ग्राफ/आरेख पर दर्शाएं।
+  2. **मध्यवर्ती चरण दिखाएं:** सीधे अंतिम मान लिखने से बचें; $C$ और $R$ के सूत्र लिखकर चरणबद्ध हल करें।
+  3. **मुख्य तलों का अभिविन्यास न छोड़ें:** $\tan 2\theta_p = \frac{2\tau_{xy}}{\sigma_x - \sigma_y}$ का उपयोग करके $\theta_{p1}, \theta_{p2}$ निकालें।
+- **पूर्णांक खाका:** स्थापना व सूत्र (`1.5/3`) + Mohr वृत्त आरेख व अभिविन्यास (`0.5/3`) + अंतिम मान व बॉक्स (`2.0/4`) = `4.0 / 10`।
+- **5-मिनट अभ्यास:** किसी द्वि-विमीय प्रतिबल अवस्था ($\sigma_x = 100\text{ MPa}, \sigma_y = 40\text{ MPa}, \tau_{xy} = 30\text{ MPa}$) के लिए Mohr's circle खींचकर दोनों मुख्य प्रतिबल व $\theta_p$ की गणना 5 मिनट में अभ्यास करें।
+
+---
+
+```json
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+{"status":"rated","paper":"CIVIL-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

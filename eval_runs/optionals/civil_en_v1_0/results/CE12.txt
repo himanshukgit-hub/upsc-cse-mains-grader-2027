@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Readable text submission / OCR transcript (`No` blur, `No` illegible lines).
+- **2. Question Available:** Question 6b is fully specified (`Yes`).
+- **3. Complete Submission:** Complete submission flag is set to `Yes` (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked = [Environmental Engineering — BOD kinetics, dilution factor, ultimate BOD $L_0$, temperature correction for $k_D$]
+  - Answer = [Computed $BOD_5(20^\circ\text{C}) = 290\text{ mg/L}$, $L_0 = 424.12\text{ mg/L}$, and attempted $BOD_5(27^\circ\text{C})$ with base-$e$ confusion]
+  - Match = `Yes`. (No fabrication guard triggered; candidate correctly formulates parts (i) and (ii), but makes a base-10 vs base-$e$ consistency slip in part (iii)).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section B (Environmental Engineering)
+- **Topic:** Wastewater Engineering — BOD Kinetics & Temperature Correction
+- **Marks:** `15M` (Sub-parts: i, ii, iii)
+- **Audit:** Clean formulation for $BOD_5$ and $L_0$. In part (iii), the candidate uses base-10 rate constant $k_{10} = 0.1\text{ d}^{-1}$ (base 10) for parts (i) & (ii), but switches to exponential decay ($e^{-kt}$) for part (iii) without converting $k$ to base-$e$ ($k_e = 2.303 k_10$) or maintaining base-10 ($10^{-kt}$), resulting in an arithmetic/base slip.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.5 / 15` *(Tier 4: Good / Minor Unit-Base Slip)*
+- **Breakdown:** `Demand: 3.5 | Accuracy: 2.5 | Analysis: 3.0 | Evidence: 1.5 | Clarity: 1.0` *(Sum: 11.5)*
+- **Tags:** `[Unit / Sign / Arithmetic Slip]`, `[Base-10 vs Base-e Consistency Error]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Part (i) — $BOD_5$ at $20^\circ\text{C}$:**
+   - Dilution factor $DF = 50$. Initial DO $= 8.4$, 5-day DO $= 2.4$, blank drop $= 0.2$.
+   - Effective DO depletion $= (8.4 - 2.4) - 0.2 = 5.8\text{ mg/L}$.
+   - $BOD_5 = 5.8 \times 50 = 290.0\text{ mg/L}$. **(Fully Correct — `5.0/5M`)**
+2. **Part (ii) — Ultimate First-Stage BOD ($L_0$):**
+   - Using base-10 equation: $BOD_5 = L_0(1 - 10^{-k_D t}) \implies 290 = L_0(1 - 10^{-0.1 \times 5})$.
+   - $10^{-0.5} = 0.31623 \implies 1 - 0.31623 = 0.68377$.
+   - $L_0 = 290 / 0.68377 = 424.12\text{ mg/L}$. **(Fully Correct — `5.0/5M`)**
+3. **Part (iii) — $BOD_5$ at $27^\circ\text{C}$:**
+   - Temperature correction: $k_{27} = k_{20}(1.047)^{27-20} = 0.1 \times (1.047)^7 = 0.13793\text{ d}^{-1}$.
+   - **The Slip:** The candidate shifts to base-$e$ ($e^{-k_{27}t}$) while $k$ was defined in base 10 ($k_{10}$). If base 10 is maintained: $BOD_5(27) = 424.12 \times (1 - 10^{-0.13793 \times 5}) = 424.12 \times (1 - 0.2079) = 335.9\text{ mg/L}$. Alternatively, if base-$e$ was intended, $k_e = 2.303 \times 0.1 = 0.2303\text{ d}^{-1}$ should have been used from the start. This base mixing costs partial credit (`1.5/5M`).
+
+---
+
+### 4. Correct Derivation & Code Check
+- **Part (iii) Correct Calculation (Base-10 consistency):**
+  - $k_{27} = 0.1 \times (1.047)^7 = 0.13793\text{ d}^{-1}$ (base 10).
+  - $BOD_5(27^\circ\text{C}) = L_0(1 - 10^{-k_{27} \times 5}) = 424.12 \times (1 - 10^{-0.13793 \times 5})$
+  - $10^{-0.68965} = 0.2043 \implies 1 - 0.2043 = 0.7957$.
+  - $BOD_5(27) = 424.12 \times 0.7957 = **337.44\text{ mg/L**}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always state explicitly whether base-10 ($10^{-kt}$) or base-$e$ ($e^{-kt}$) is being used for BOD equations.
+   - When temperature correction is applied to $k$, keep the base consistent with the governing formula.
+   - Highlight final answers for each sub-part clearly.
+2. **Full-Marks Blueprint:**
+   - Step 1: Compute diluted BOD depletion using blank correction and DF.
+   - Step 2: Apply base-10 depletion formula to extract $L_0$.
+   - Step 3: Apply van 't Hoff–Arrhenius temperature coefficient ($\theta = 1.047$) to $k$, maintain base-10, and compute $BOD_5$ at the new temperature.
+3. **5-Min Drill (Base Consistency):** Practice converting base-10 rate constant $k_D = 0.1\text{ d}^{-1}$ to base-$e$ $k_e = 0.2303\text{ d}^{-1}$ and verify that computed $BOD_t$ matches regardless of base chosen.
+
+---
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.0667
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

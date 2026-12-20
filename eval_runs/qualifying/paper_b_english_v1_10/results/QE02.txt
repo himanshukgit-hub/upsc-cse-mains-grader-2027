@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = Monetary policy transmission, structural rigidities in developing economies, bank lending, and financial reforms.
+   - Answer = The Mansabdari system introduced by Emperor Akbar, zat and sawar ranks, and Mughal jagirs.
+   - Match = **No**.
+
+*Gate 4 Triggered:* The candidate submission is entirely off-topic (discussing Mughal history and the Mansabdari system instead of the monetary policy transmission passage provided). Under Exam Mode, an off-topic submission must receive `0 / Max` with ALL-ZERO JSON ratings.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Max Marks:** `75.0`
+- **Word Count vs Target:** Target ~80 words. Candidate wrote 53 words, but the content is entirely unrelated to the source passage.
+- **Sub-Parts Attempted:** 1 / 1 (Off-topic response).
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=[N]` | `Q3_Overflow>25%=[N]`
+- **Observed Flaws:** 
+  1. Complete mismatch between the passage text and the submitted answer (historical Mughal administration instead of monetary policy transmission).
+  2. Off-topic submission.
+- **Final Score:** `0.0 / 75.0`
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `0.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd`): `0.0 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice: `0.0 / 20.0`
+  - Coherence, Flow & Grammar: `0.0 / 15.0`
+- **Tags:** `[Off-Topic Submission]`
+
+### 3. Section-by-Section Critique
+- **Relevance & Content:** The response completely ignores the source text regarding central bank monetary policy transmission, structural rigidities, and credit flows. Instead, it provides a rote historical note on the Mughal Mansabdari system. 
+- **Précis Rules:** Because the submission does not summarize the provided text, it fails every core criterion of précis writing (condensation, synthesis, and fidelity to the source).
+
+### 4. Corrected / Model Rewrite (Model Précis ~80 words)
+> Central bank monetary policy transmission is often hindered in developing economies by structural barriers like shallow bond markets, sticky deposit rates, and high non-performing assets that make banks risk-averse. Supply-side food inflation further complicates rate signaling. Improving credit flow to productive sectors necessitates deeper financial inclusion, transparent benchmark lending rates, and efficient insolvency resolution frameworks. *(54 words)*
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Verify Prompt Promptly:** Always read the source passage carefully and ensure your answer addresses the exact text provided in the question paper.
+2. **Avoid Memorized Dumps:** Do not reproduce unrelated static notes (such as history or polity facts) when an objective reading comprehension, précis, or essay prompt is given.
+3. **Practice Guided Summaries:** Practice reading unseen passages and distilling their core arguments into concise 3rd-person prose.
+
+- **5-Min Drill (#1 Tag):** `[Off-Topic Submission]`
+
+---
+
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

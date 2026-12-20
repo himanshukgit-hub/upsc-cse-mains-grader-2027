@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt contains clear question and candidate answer (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`pending - incomplete submission` = No).
+4. **Topic Match:** Asked: *Fe-Fe3C eutectoid transformation & lever rule calculation for 0.40% C steel* | Answer: *Fe-Fe3C eutectoid transformation & lever rule tie-line concept for 0.40% C steel* | Match: **Yes** (`off_topic` = No).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Engineering Materials).
+- **Topic:** $\text{Fe}\text{-}\text{Fe}_3\text{C}$ Iron-Carbon phase diagram, eutectoid reaction, lever rule mass fractions.
+- **Marks:** `10M`.
+- **Candidate Performance:** Explains the eutectoid transformation accurately ($727^\circ\text{C}$, $0.77\%\text{ C}$, $\gamma \rightarrow \alpha + \text{Fe}_3\text{C}$). Correctly identifies the tie-line compositions ($0.022\%\text{ C}$ for $\alpha$-ferrite and $0.77\%\text{ C}$ for pearlite). However, the candidate **omits the exact numerical calculation** of the mass fractions using the lever rule, providing only a qualitative statement ("roughly half").
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`5.0 / 10`** (Band: Tier 2 Capped / Major Gap due to omitted numerical sub-part calculation).
+- **Breakdown:** 
+  - Eutectoid Explanation & Phase Diagram Definition: `2.5 / 3.5`
+  - Tie-line Identification ($0.022\%$ & $0.77\%$, $0.40\%$): `1.5 / 2.0`
+  - Lever Rule Numerical Calculation: `1.0 / 4.5` (Omitted explicit arithmetic steps and final percentage values).
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Numerical Evaluation]`.
+
+---
+
+### 3. Step-by-Step Verification
+- **Eutectoid Transformation Definition:** Accurately states $\gamma \rightarrow \alpha + \text{Fe}_3\text{C}$ at $727^\circ\text{C}$ ($723^\circ\text{-}727^\circ\text{C}$) and $0.77\%\text{ C}$ ($0.76\text{-}0.80\%\text{ C}$ range). **Verified.**
+- **Tie-line Setup:** Identifies boundary compositions at just below $727^\circ\text{C}$: Proeutectoid $\alpha$-ferrite at $0.022\%\text{ C}$ and pearlite (cementite + ferrite) at $0.77\%\text{ C}$ for an alloy of $C_0 = 0.40\%\text{ C}$. **Verified.**
+- **Lever Rule Calculation:** Candidate fails to apply $w_{\text{pearlite}} = \frac{C_0 - \alpha}{\text{pearlite} - \alpha} = \frac{0.40 - 0.022}{0.77 - 0.022} = \frac{0.378}{0.748} = 50.53\%$ and $w_{\text{ferrite}} = \frac{0.77 - 0.40}{0.748} = 49.47\%$. **Omitted.**
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full Topper marks (`9.0–10.0/10`), the candidate must complete the lever rule calculation explicitly:
+1. **Eutectoid Reaction:** 
+   $$\text{Austenite } (\gamma, 0.77\%\text{ C}) \xrightarrow{\text{Slow Cooling } 727^\circ\text{C}} \alpha\text{-ferrite } (0.022\%\text{ C}) + \text{Cementite } (\text{Fe}_3\text{C}, 6.67\%\text{ C})$$
+2. **Lever Rule at $726^\circ\text{C}$ (Just below eutectoid):**
+   - Alloy composition $C_0 = 0.40\%\text{ C}$ (Hypoeutectoid steel).
+   - Composition of proeutectoid $\alpha$-ferrite = $0.022\%\text{ C}$.
+   - Composition of pearlite = $0.77\%\text{ C}$.
+   - **Mass fraction of Pearlite ($W_p$):**
+     $$W_p = \frac{C_0 - C_\alpha}{C_{\text{pearlite}} - C_\alpha} = \frac{0.40 - 0.022}{0.77 - 0.022} = \frac{0.378}{0.748} = 0.5053 \text{ (or } 50.53\% \text{)}$$
+   - **Mass fraction of Proeutectoid Ferrite ($W_\alpha$):**
+     $$W_\alpha = \frac{C_{\text{pearlite}} - C_0}{C_{\text{pearlite}} - C_\alpha} = \frac{0.77 - 0.40}{0.77 - 0.022} = \frac{0.370}{0.748} = 0.4947 \text{ (or } 49.47\% \text{)}$$
+   - **Boxed Answer:** Proeutectoid Ferrite = $49.47\%$, Pearlite = $50.53\%$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never leave calculations in qualitative terms ("roughly half") when specific numerical data ($0.022\%, 0.77\%, 0.40\%$) is provided.
+  2. Write out the lever rule formula explicitly before substituting values.
+  3. Include a clean mini-sketch of the $\text{Fe}\text{-}\text{Fe}_3\text{C}$ eutectoid region showing the tie-line and lever arms.
+- **Blueprint for $10\text{M}$ Phase Diagram Questions:**
+  1. Define reaction equation & invariant temperature/composition ($1\text{M}$).
+  2. Draw clear phase region diagram schematic ($3\text{M}$).
+  3. State tie-line compositions and governing lever rule equation ($3\text{M}$).
+  4. Substitute numbers, compute exact percentages, and box final values ($3\text{M}$).
+- **5-Min Drill:** Calculate proeutectoid cementite and pearlite mass fractions for a $1.20\%\text{ hypereutectoid steel}$ at $726^\circ\text{C}$ ($C_{\text{cementite}} = 6.67\%$).
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

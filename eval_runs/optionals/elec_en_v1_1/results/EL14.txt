@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes` - readable transcript).
+- **2. Question Available:** Pass (`Yes` - exact text provided).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes` - complete student attempt).
+- **4. Topic Match & Fabrication Guard:** `Asked = [Control Systems: Controllability, Observability, State Transition Matrix e^(At)] | Answer = [Identical control systems methodology] | Match = [Yes]`. (No off-topic or fabrication; rigorous STEM derivation).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper & Section:** UPSC CSE Electrical Engineering Paper II, Section A (`Control Systems`).
+- **Topic:** State-Space Representation, Controllability, Observability, and State Transition Matrix $\Phi(t) = e^{At}$.
+- **Marks:** `10 Marks` (Compulsory Q5 sub-part).
+- **Presentation Audit:** Clean matrix multiplication, determinant evaluations, Laplace inversion via partial fractions, and physical pole-zero cancellation insight included.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Topper Tier)*
+- **Breakdown:** Demand (`2.5`) + Accuracy (`2.0`) + Analysis (`2.5`) + Evidence (`1.5`) + Clarity (`1.0`) + Synthesis (`0.5`) = `10.0 / 10`
+- **Tags:** `None` (Flawless derivation, rigorous matrix operations, and correct physical insight).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Controllability Matrix $\mathcal{C}$:**
+   - $B = \begin{bmatrix} 0 \\ 1 \end{bmatrix}$, $A = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix}$.
+   - $AB = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix}\begin{bmatrix} 0 \\ 1 \end{bmatrix} = \begin{bmatrix} 1 \\ -3 \end{bmatrix}$.
+   - $\mathcal{C} = \begin{bmatrix} B & AB \end{bmatrix} = \begin{bmatrix} 0 & 1 \\ 1 & -3 \end{bmatrix}$.
+   - $\det(\mathcal{C}) = 0( -3 ) - 1(1) = -1 \neq 0 \implies \text{rank}(\mathcal{C}) = 2 = n$. **Completely controllable.** (Correct).
+2. **Observability Matrix $\mathcal{O}$:**
+   - $C = \begin{bmatrix} 1 & 1 \end{bmatrix}$.
+   - $CA = \begin{bmatrix} 1 & 1 \end{bmatrix}\begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} = \begin{bmatrix} -2 & -2 \end{bmatrix}$.
+   - $\mathcal{O} = \begin{bmatrix} C \\ CA \end{bmatrix} = \begin{bmatrix} 1 & 1 \\ -2 & -2 \end{bmatrix}$.
+   - $\det(\mathcal{O}) = (1)(-2) - (1)(-2) = 0 \implies \text{rank}(\mathcal{O}) = 1 < 2$. **Unobservable.** (Correct).
+3. **State Transition Matrix $e^{At} = \mathcal{L}^{-1}\{(sI - A)^{-1}\}$:**
+   - $sI - A = \begin{bmatrix} s & -1 \\ 2 & s+3 \end{bmatrix}$.
+   - $\det(sI - A) = s(s+3) - (-1)(2) = s^2 + 3s + 2 = (s+1)(s+2)$.
+   - $(sI - A)^{-1} = \frac{1}{(s+1)(s+2)}\begin{bmatrix} s+3 & 1 \\ -2 & s \end{bmatrix}$.
+   - **Inverse Laplace Transforms (Component-by-Component):**
+     - Entry $(1,1)$: $\frac{s+3}{(s+1)(s+2)} = \frac{2}{s+1} - \frac{1}{s+2} \implies 2e^{-t} - e^{-2t}$.
+     - Entry $(1,2)$: $\frac{1}{(s+1)(s+2)} = \frac{1}{s+1} - \frac{1}{s+2} \implies e^{-t} - e^{-2t}$.
+     - Entry $(2,1)$: $\frac{-2}{(s+1)(s+2)} = \frac{-2}{s+1} + \frac{2}{s+2} \implies -2e^{-t} + 2e^{-2t}$.
+     - Entry $(2,2)$: $\frac{s}{(s+1)(s+2)} = \frac{-1}{s+1} + \frac{2}{s+2} \implies -e^{-t} + 2e^{-2t}$.
+   - **Matrix Form of $e^{At}$:**
+     $$e^{At} = \begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \end{bmatrix}$$
+4. **Additional Topper Insight:**
+   - Candidate correctly notes unobservability stems from pole-zero cancellation at $s = -1$ between the transfer function realization (eigenvalue $\lambda = -1$).
+
+---
+
+### 4. Exact Correct Derivation (Summary Box)
+- **Controllability:** $\det(\mathcal{C}) = -1 \neq 0 \implies$ Controllable.
+- **Observability:** $\det(\mathcal{O}) = 0 \implies$ Unobservable.
+- **State Transition Matrix:**
+  $$\Phi(t) = \begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \end{bmatrix}u(t)$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; the candidate's solution is textbook-perfect.
+- **Full-Marks Blueprint:** Define $\mathcal{C} = [B \mid AB \mid \dots \mid A^{n-1}B]$ and $\mathcal{O} = [C^T \mid A^T C^T \mid \dots \mid (A^T)^{n-1}C^T]^T$, evaluate ranks via determinants, and apply resolvent matrix $\Phi(s) = (sI-A)^{-1}$ for $e^{At}$.
+- **5-Min Drill:** Practice Cayley-Hamilton theorem method for $e^{At} = \alpha_0 I + \alpha_1 A$ as an alternative verification tool for 2nd-order systems.
+
+---
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.00
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

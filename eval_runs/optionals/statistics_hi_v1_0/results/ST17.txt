@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट, सुपाठ्य डिजिटल पाठ (`Yes`)।
+2. **Question Available:** प्रश्न स्पष्ट रूप से उपलब्ध है (`Yes`)।
+3. **Complete Submission:** 
+   - `3a`: `"This is the complete submission."` उपस्थित (`Yes`)।
+   - `3b`: स्वच्छ समापन (`Yes`)।
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked = [Bernoulli(p) CRLB, Regularity Conditions, Fisher Information, UMVUE via Lehmann-Scheffé] | Answer = [Bernoulli(p) CRLB, Regularity Conditions, Fisher Information, UMVUE via Lehmann-Scheffé] | Match = [Yes]`
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** सांख्यिकी वैकल्पिक प्रश्नपत्र I, खंड B (अनुमान सिद्धांत / Inference)
+- **विषय:** क्रैमर-राव सीमा (CRLB), फिशर सूचना, नियमितता शर्तें, और UMVUE (लेहमन-शेफे प्रमेय)
+- **अंक:** 10 अंक (`10M`)
+- **OCR व बॉक्स-उत्तर जांच:** सभी चरण, फिशर सूचना $I_n(p) = \frac{n}{p(1-p)}$, CRLB = $\frac{p(1-p)}{n}$, और $\bar{X}$ का अद्वितीय UMVUE होना पूरी तरह सही और संरचित है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `10.0 / 10` *(Topper Band)*
+- **Step-Marking Breakdown:**
+  - क्रैमर-राव नियमितता शर्तों का सत्यापन: `2.5 / 2.5`
+  - फिशर सूचना एवं CRLB व्युत्पत्ति: `3.0 / 3.0`
+  - UMVUE प्राप्ति एवं अद्वितीयता प्रमाण: `4.5 / 4.5`
+- **Tags (`02`):** कोई त्रुटि नहीं (`No Errors`) — सभी नियमितता शर्तें, फिशर सूचना, CRLB समता, और पूर्णता-पर्याप्तता (Lehmann-Scheffé) का सही अनुप्रयोग किया गया है।
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **नियमितता शर्तें:** प्राचल समष्टि $\Theta = (0,1)$ एक विवृत अंतराल है; आलंब समर्थन $\{0,1\}^n$ प्राचल $p$ से स्वतंत्र है; संभाव्यता फलन का समर्थन और अवकलन विनिमयशील हैं; स्कोर की प्रत्याशा शून्य है। सभी शर्तें पूर्णतः सही हैं।
+2. **फिशर सूचना $I_n(p)$:** log-likelihood का द्वितीय अवकलन लेकर प्रत्याशा निकालने पर सही मान $\frac{n}{p(1-p)}$ प्राप्त हुआ।
+3. **CRLB एवं UMVUE:** $\tau(p) = p$ के लिए $\tau'(p) = 1$, अतः $\mathrm{Var}(\bar{X}) = \frac{p(1-p)}{n} = \text{CRLB}$। चरघातांकी परिवार (Exponential family) के रूप में निरूपण और $T = \sum X_i$ की पूर्णता (Completeness) के आधार पर $\bar{X}$ का अद्वितीय UMVUE होना अकाट्य है।
+
+---
+
+### 4. सटीक प्रमाण / छूटे हुए चरण
+उत्तर पूर्ण, अकाट्य और आदर्श UPSC मानक के अनुरूप है। अतिरिक्त सुधार की आवश्यकता नहीं है।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:** 
+  1. उत्तर में चरघातांकी परिवार के मानक रूप $f(x,p) = \exp[A(p)T(x) + B(p) + C(x)]$ का स्पष्ट उल्लेख इसे और अधिक पेशेवर बनाता है।
+  2. नियमितता शर्तों में संवृत्त/विवृत अंतराल की शर्त को स्पष्ट करना सराहनीय है।
+  3. बॉक्स उत्तर की प्रस्तुति बहुत स्पष्ट है।
+- **पूर्णांक खाका:** 10/10 (प्रत्येक उप-खंड पर पूर्ण अंक)।
+- **अगला अभ्यास (5 Min):** $N(\mu, \sigma^2)$ दोनों प्राचल अज्ञात होने पर फिशर सूचना आव्यूह (Fisher Information Matrix) व्युत्पन्न करने का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.00
+
+```json
+{"status":"rated","paper":"STAT-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

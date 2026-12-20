@@ -1,0 +1,13 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No)
+2. **Question Available:** No (`unresolved - missing question` = No)
+3. **Complete Submission:** Yes (`pending - incomplete submission` = No; `3a=Yes`, `3b=Yes`)
+4. **Topic Match:** 
+   - Asked = `ज्ञान-कर्मियों को अभिप्रेरित करने में हर्ज़बर्ग के द्वि-कारक सिद्धांत की मास्लो के आवश्यकता पदानुक्रम से तुलना`
+   - Answer = `CRISPR-Cas9 जीनोम संपादन, Cas9 एंडोन्यूक्लिएज, NHEJ, HDR, लक्ष्य DNA`
+   - Match = **No** (प्रदत्त उत्तर पूरी तरह से बायोटेक्नोलॉजी/जीनोम संपादन से संबंधित है, जबकि प्रश्न वाणिज्य वैकल्पिक प्रश्नपत्र II — संगठनात्मक व्यवहार में हर्ज़बर्ग एवं मास्लो के अभिप्रेरणा सिद्धांतों से संबंधित है। विषय पूर्णतः असंबंधित है)।
+   - **Action:** **IMMEDIATELY STOP**, शीर्षक 1–5 छोड़ें, `Final Score: 0 / Max`, और केवल ALL-ZERO JSON दें।
+
+```json
+{"status":"rated","paper":"COM-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

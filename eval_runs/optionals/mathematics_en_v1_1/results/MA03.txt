@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Candidate Answer` provided as typed text).
+2. **Question Available (`unresolved - missing question`):** No (Question 1b is clearly specified in the prompt).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states: *"This is the complete submission."*).
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked = `Real Analysis / Limits, Continuity & Differentiability (Implication of continuity on differentiability)`
+   - Answer = `Continuity implies differentiability claim with L'Hopital / absolute value cancellation error`
+   - Match = `Yes`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Optional Paper I, Section A (Real Analysis / Calculus)
+- **Topic:** Relationship between Continuity and Differentiability
+- **Marks:** 10M
+- **Directive:** Examine, Prove rigorously (`Claim & Counterclaim Verification`)
+- **Sub-Parts:** Single integrated proof/claim evaluation.
+- **Audit:** Typed submission. Completely legible. Zero diagrams required. Contains a fatal conceptual error in reasoning.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Tier 1: Fatal Conceptual / Circular Proof)*
+- **Step-Marking Breakdown:**
+  - Understanding of Continuity Definition: `1.0 / 3.0` (Stating $\lim_{h\to 0}[f(a+h)-f(a)]=0$)
+  - Rigorous Proof / Counterexample Validity: `0.5 / 7.0` (Completely flawed algebraic cancellation and false claim)
+- **Tags (`03`):** `[Fatal Conceptual / Circular Proof]`, `[Missing Hypothesis / Domain Check]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** The candidate starts with the correct definition of continuity at $x = a$ ($\lim_{h\to 0} [f(a+h) - f(a)] = 0$). However, the subsequent claim that continuity implies differentiability is **false**.
+- **Derivation & Sign Verification:** 
+  - The candidate writes $\lim_{h\to 0} \frac{f(a+h) - f(a)}{h} = \frac{0}{0} = 1$ by applying *"L'Hopital cancellation directly to constants"*. This is a **fatal algebraic error** and a fundamental misunderstanding of limit operations and indeterminate forms ($\frac{0}{0}$ is indeterminate, not identically $1$, and L'Hopital's rule applies to differentiable functions of quotients, not arbitrary incremental ratios of continuous functions).
+  - The candidate cites $f(x) = |x|$ at $x = 0$ as supporting evidence, asserting that $\frac{|h|}{h}$ simplifies to $1$ identically from both sides. This ignores the piecewise definition of $|h|$:
+    $$\lim_{h\to 0^+} \frac{|h|}{h} = \lim_{h\to 0^+} \frac{h}{h} = +1$$
+    $$\lim_{h\to 0^-} \frac{|h|}{h} = \lim_{h\to 0^-} \frac{-h}{h} = -1$$
+    Since the Right-Hand Derivative ($RHD = +1$) $\neq$ Left-Hand Derivative ($LHD = -1$), $f(x) = |x|$ is **not** differentiable at $x = 0$, directly contradicting the candidate's claim.
+- **Boundary/Final Check:** The fundamental theorem governing this relationship states: **Differentiability $\implies$ Continuity**, but **Continuity $\not\implies$ Differentiability**. The candidate has inverted this theorem.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+**Correct Answer / Proof Structure:**
+1. **Claim:** **False.** Continuity of a function at a point does **not** imply differentiability at that point.
+2. **Theorem Statement:** If $f(x)$ is differentiable at $x = a$, then $f(x)$ is continuous at $x = a$. (The converse is false).
+3. **Rigorous Counterexample ($f(x) = |x|$ at $x = 0$):**
+   - **Continuity Check:** 
+     $$\lim_{x\to 0} |x| = 0 = f(0)$$
+     Thus, $f(x) = |x|$ is continuous at $x = 0$ (verified via $\varepsilon\text{–}\delta$ with $\delta = \varepsilon$).
+   - **Differentiability Check:** Examine the limit of the incremental ratio as $h \to 0$:
+     $$\text{RHD} = \lim_{h\to 0^+} \frac{|0+h| - |0|}{h} = \lim_{h\to 0^+} \frac{h}{h} = 1$$
+     $$\text{LHD} = \lim_{h\to 0^-} \frac{|0+h| - |0|}{h} = \lim_{h\to 0^-} \frac{-h}{h} = -1$$
+   - Since $\text{RHD} \neq \text{LHD}$, the limit $\lim_{h\to 0} \frac{|h|}{h}$ does not exist. Therefore, $f(x) = |x|$ is **not differentiable** at $x = 0$, despite being continuous there.
+4. **Additional Counterexamples:** $f(x) = x^{1/3}$ at $x = 0$ (infinite vertical tangent, continuous but not differentiable) or the Weierstrass nowhere-differentiable continuous function.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never assert false theorem converses; memorize the strict hierarchy: *Differentiable $\implies$ Continuous*, but *Continuous $\not\implies$ Differentiable*.
+  2. Avoid treating $\frac{0}{0}$ as an algebraic fraction that equals $1$; evaluate limits using proper one-sided directional limits.
+  3. Correctly evaluate piecewise absolute value functions by splitting into $h > 0$ and $h < 0$ cases.
+- **Full-Marks Blueprint:** State "False" clearly $\to$ State the true implication $\to$ Provide $f(x) = |x|$ as a canonical counterexample $\to$ Evaluate one-sided limits for RHD and LHD $\to$ Conclude formally.
+- **Next-Attempt Drill (5 Min):** Prove formally using $\varepsilon\text{–}\delta$ that $f(x) = |x|$ is continuous at $x = 0$, then compute its left and right derivatives at $0$ to show non-differentiability.
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.60},{"criterion":"accuracy","weight":20,"rating":0.60},{"criterion":"analysis","weight":25,"rating":0.60},{"criterion":"evidence","weight":15,"rating":0.60},{"criterion":"clarity","weight":10,"rating":0.60},{"criterion":"synthesis","weight":5,"rating":0.60}]}
+```

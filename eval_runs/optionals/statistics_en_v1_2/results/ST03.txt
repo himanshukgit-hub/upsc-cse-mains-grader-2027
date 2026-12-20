@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` — text submission is clear and legible).
+2. **Question Available (`unresolved - missing question`):** No (`Yes` — question text and candidate response are fully available).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` — prompt explicitly states *"This is the complete submission"*).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked=[Rao-Blackwell Theorem, Lehmann-Scheffe Theorem, UMVUE] | Answer=[Rao-Blackwell statement/proof & Lehmann-Scheffe conditions] | Match=[Yes]
+   - **Fabrication Guard Check:** The candidate has provided severely fabricated statistical theorems and inverted variance properties (claiming $\text{Var}(\phi(S)) = \text{Var}(T) + E[\text{Var}(T|S)]$ so conditioning *increases* variance, and claiming UMVUE holds via sufficiency alone *without* completeness). Under **Gate 4 / Guardrail #1**, since the candidate addresses the asked Statistics topic (*Match=Yes*) but utilizes **fatal conceptual and fabricated theorems/signs**, this is classified as a **Tier 1 / Fatal Theorem** script. **NEVER score `0.0`**.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Paper I, Section B
+- **Syllabus Unit:** Statistical Inference (Point Estimation, Rao–Blackwell Theorem, Lehmann–Scheffe Theorem, UMVUE)
+- **Question & Marks:** Q5a (`10 Marks`)
+- **Directive:** State and prove Rao–Blackwell Theorem; state additional condition for unique UMVUE under Lehmann–Scheffe.
+- **Audit:** Sub-parts addressed: Rao–Blackwell statement & proof attempted (with fatal error); Lehmann–Scheffe condition stated incorrectly (falsely claiming sufficiency alone suffices without completeness).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10`  *(Band: Tier 1: Fatal / Bogus Theorem)*
+- **Breakdown:** Setup & attempt = `2.0 / 10` (after applying Tier 1 / Guardrail #1 clamp)
+- **Tags (`02`):** `[Fatal Conceptual / Fabricated Theorem]`, `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Rao–Blackwell Statement:** The candidate correctly states that $T$ is an unbiased estimator of $\theta$ and $S$ is a sufficient statistic, defining $\phi(S) = E[T|S]$.
+2. **Rao–Blackwell Proof & Variance Identity (Fatal Error):** The candidate writes $\text{Var}(\phi(S)) = \text{Var}(T) + E[\text{Var}(T|S)]$. This is a severe mathematical fabrication. The correct law of total variance states:
+   $$\text{Var}(T) = \text{Var}(E[T|S]) + E[\text{Var}(T|S)] = \text{Var}(\phi(S)) + E[\text{Var}(T|S)]$$
+   Therefore, $\text{Var}(\phi(S)) = \text{Var}(T) - E[\text{Var}(T|S)] \le \text{Var}(T)$, showing that Rao–Blackwellization *reduces or preserves* variance, never *increases* it. The candidate's inverted sign ($\text{Var}(T) + E[\text{Var}(T|S)]$) and false claim that "conditioning on a sufficient statistic increases variance" is a **Fatal Conceptual Error**.
+3. **Lehmann–Scheffe Theorem & Completeness (Fatal Error):** The candidate claims that "any unbiased estimator $T$ that is a function of a sufficient statistic $S$ is automatically the unique UMVUE without needing completeness, because sufficiency alone guarantees uniqueness." This is false. Sufficiency guarantees reduction via Rao–Blackwell, but **completeness** of the sufficient statistic $S$ is strictly required by the Lehmann–Scheffe theorem to guarantee that the UMVUE is *unique* and uniformly minimum variance among all unbiased estimators.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Correct Rao–Blackwell Theorem & Proof:**
+  1. Let $T$ be an unbiased estimator of $\tau(\theta)$ with $E[T^2] < \infty$, and let $S$ be a sufficient statistic for $\theta$.
+  2. Define $\phi(S) = E[T|S]$. By definition, $\phi(S)$ is a statistic (free of $\theta$ because $S$ is sufficient).
+  3. **Unbiasedness:** By the law of total expectation, $E[\phi(S)] = E[E[T|S]] = E[T] = \tau(\theta)$.
+  4. **Variance Reduction:** By the law of total variance:
+     $$\text{Var}_\theta(T) = \text{Var}_\theta(E[T|S]) + E_\theta[\text{Var}_\theta(T|S)] = \text{Var}_\theta(\phi(S)) + E_\theta[\text{Var}_\theta(T|S)]$$
+     Since conditional variance $E_\theta[\text{Var}_\theta(T|S)] \ge 0$ with probability $1$, we have:
+     $$\text{Var}_\theta(\phi(S)) \le \text{Var}_\theta(T)$$
+     Equality holds iff $T = \phi(S)$ a.s. (i.e., $T$ is already a function of $S$).
+- **Lehmann–Scheffe Condition:** To obtain a **unique UMVUE**, the sufficient statistic $S$ must also be **complete** ($E_\theta[h(S)] = 0 \; \forall \theta \implies P_\theta(h(S)=0) = 1$). If $S$ is complete and sufficient, any unbiased estimator depending only on $S$ (or the Rao–Blackwellized estimator) is the unique UMVUE.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize the correct Law of Total Variance decomposition: $\text{Var}(T) = \text{Var}(\phi(S)) + E[\text{Var}(T|S)]$, which proves $\text{Var}(\phi(S)) \le \text{Var}(T)$.
+  2. Never confuse ancillary statistics (used for conditioning to recover information/eliminate nuisance parameters) with sufficient statistics (used in Rao–Blackwellization to reduce variance).
+  3. Always couple **sufficiency** with **completeness** when stating the Lehmann–Scheffe theorem for UMVUE uniqueness.
+- **Full-Marks Blueprint (`10M`):**
+  - State Rao–Blackwell theorem cleanly (`2M`).
+  - Write law of total variance and prove $\text{Var}(\phi(S)) \le \text{Var}(T)$ with equality condition (`4M`).
+  - State Lehmann–Scheffe theorem, explicitly highlighting that completeness + sufficiency $\implies$ unique UMVUE (`4M`).
+- **Next-Attempt Drill (5 Min):** Write out the three-line proof of Rao–Blackwell variance inequality and define mathematical completeness for a family of distributions from memory.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

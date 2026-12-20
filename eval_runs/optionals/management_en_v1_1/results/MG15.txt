@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass.
+2. **Question Available:** Pass.
+3. **Complete Submission:** Pass (Candidate provided complete submission for Q6b).
+4. **Topic Match:** Pass (`Asked=[Capital Budgeting: NPV, IRR, Fisher's Crossover, MIRR, Conflict Resolution] | Answer=[NPV, IRR, Fisher's Crossover, Conflict Resolution mentioned] | Match=Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management / Capital Budgeting).
+- **Question:** Q6b (Mutually exclusive projects X and Y: cash flows, NPV, IRR, Fisher's Crossover, MIRR, and ranking conflict resolution).
+- **Marks / Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Evaluate / Compute / Resolve.
+- **Audit:** The candidate correctly computes NPVs, IRRs, and Fisher's Crossover rate, correctly identifying the ranking conflict between NPV and IRR. However, MIRR is explicitly omitted ("MIRR calculation... omitted" in the text), and there is no structured working schedule, comparative DCF table, or managerial decision rule under capital rationing.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` (Average Baseline / Good Analytical Core with Sub-Part Omission)
+- **Breakdown:** 
+  - Formula & Setup (`25%`): `2.0 / 3.75`
+  - Intermediate Working & Calculations (`45%`): `3.5 / 6.75`
+  - Units, Sensitivity & MIRR Omission (`15%`): `0.5 / 2.25`
+  - Managerial Interpretation (`15%`): `1.5 / 2.25`
+- **Pitfall Tags:** `[Sub-Part Ignored]` (MIRR omitted), `[Missing Matrix / Quant Table]` (no structured cash flow / PV working table or MIRR calculation), `[No Interpretation]` (lacks deeper Fisher's Separation Theorem or Indian capex/WACC sensitivity linkage).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate immediately dives into the NPV and IRR computations without a theoretical hook regarding discounted cash flow (DCF) limitations or Fisher's Separation Theorem.
+- **Body / Calculations:** 
+  - **NPV & IRR:** $\text{NPV}_X = -100 + \frac{70}{1.1} + \frac{60}{1.21} = -100 + 63.64 + 49.59 = 13.23$ (`~13.22` lakh) and $\text{NPV}_Y = -200 + \frac{50}{1.1} + \frac{210}{1.21} = -200 + 45.45 + 173.55 = 19.00$ (`~19.01` lakh) are mathematically sound. 
+  - **Fisher's Crossover:** Incremental cash flow $\Delta(Y-X) = (-100, -20, +150)$. Setting NPV of $\Delta$ to zero: $-100 - \frac{20}{1+r^*} + \frac{150}{(1+r^*)^2} = 0$ yields $r^* \approx 12.88\%$, which is correctly identified.
+  - **Conflict & Reinvestment Assumptions:** The candidate notes that at WACC ($10\%$) < Crossover ($12.88\%$), NPV ranks Y over X, whereas IRR ranks X over Y (due to scale disparity and reinvestment rate assumptions). However, **MIRR calculation is entirely omitted**, which violates the explicit demand of the prompt.
+- **Conclusion / Governance Link:** Lacks an Indian corporate capex application (e.g., how capital allocation decisions under WACC shifts affect large infrastructure/manufacturing capex in firms like Tata Steel or Reliance Industries).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **MIRR Calculation:** Explicitly compute Modified Internal Rate of Return at WACC $10\%$ for both projects ($\text{MIRR}_X = \left(\frac{70(1.1) + 60}{100}\right)^{1/2} - 1 = 14.89\%$ vs $\text{MIRR}_Y = \left(\frac{50(1.1) + 210}{200}\right)^{1/2} - 1 = 14.70\%$ or similar based on compounding terminal value) to resolve the reinvestment rate bias.
+2. **Structured DCF Working Table:** A 5-column working schedule (`Year | CF_X | PV_X (10%) | CF_Y | PV_Y (10%)`) adds visual neatness.
+3. **Fisher's Separation Theorem:** Cite **Irving Fisher** to explain how wealth maximization (NPV) is independent of owner consumption preferences when capital markets are perfect.
+4. **Indian Capex Context:** Link project scale disparities to Indian corporate capital rationing and WACC sensitivity under RBI interest rate cycles (`2025–27`).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never omit an explicit sub-part:* Always compute MIRR when requested ($\text{MIRR} = (\text{Terminal Value / Initial Outlay})^{1/n} - 1$).
+  2. *Use structured working tables:* Present cash flows and present values in tabular format to secure full marks in the setup and working steps.
+  3. *Deepen managerial interpretation:* Conclude with Fisher's Separation Theorem and wealth maximization rules under capital rationing.
+- **Quant Blueprint (Capital Budgeting Conflict):**
+  - Columns: `[Project | Initial Outlay | Year 1 CF | Year 2 CF | NPV (@10%) | IRR | MIRR | Recommendation]`
+  - Fisher's Crossover Formula: Set $NPV_A - NPV_B = 0$ using incremental cash flows $\Delta C_t$.
+- **5-Min Drill (`[Sub-Part Ignored]`):** In a 15-mark numerical, missing a required metric like MIRR instantly caps the score at `7.5/15`. Always check off every sub-question (`NPV`, `IRR`, `Fisher Crossover`, `MIRR`, `Conflict Resolution`) before moving on.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

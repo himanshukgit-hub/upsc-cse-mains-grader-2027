@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility:** Pass (Text is clear and fully legible).
+- **Question Available:** Pass (Question and candidate answer are provided).
+- **Complete Submission:** Pass (Marked as complete submission).
+- **Topic Match & Fabrication Guard:** Asked: 1-DOF Damped Forced Vibration (Machine Foundation, EOM, $\omega_n, \zeta, X, \phi, TR$) | Answer: 1-DOF Damped Forced Vibration | Match = Yes.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Theory of Machines & Vibrations)
+- **Topic:** 1-DOF Damped Forced Harmonic Vibration & Transmissibility
+- **Marks:** 20M
+- **Directive:** Draw FBD, Derive steady-state response, determine parameters ($\omega_n, \zeta, X, \phi, TR$).
+- **Audit:** The candidate provides clear step-by-step mathematical derivations, correct governing equations, and exact parameter calculations. The FBD description is present, though an explicit ASCII or sketch diagram is missing (triggering the post-sum Tier 4 good cap). SI units are properly handled and final answers are boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **16.5 / 20** *(Tier 4: Good Rigor)*
+- **Breakdown:** 
+  - Setup & Diagram / FBD: `3.0 / 3.0`
+  - Governing Eq & Derivation: `7.0 / 8.0`
+  - Numerical & Unit Consistency: `4.5 / 5.0`
+  - Dimensionless & Limit Checks: `2.0 / 4.0`
+- **Tags:** `[Missing FBD Sketch]`, `[Missing Transient Derivation Step]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** The candidate describes the Free-Body Diagram correctly in text (mass $m$, spring $kx$, damper $c\dot{x}$, harmonic force $F_0\sin\omega t$), but lacks a physical diagram or clear sketch.
+- **Derivation & Parameters:** 
+  - $\omega_n = \sqrt{6250/10} = 25\text{ rad/s}$ — Correct.
+  - $\zeta = 100 / (2\sqrt{62500}) = 0.20$ — Correct.
+  - Frequency ratio $r = 50/25 = 2.0$ — Correct.
+- **Amplitude & Phase:**
+  - $X_{st} = 50/6250 = 0.008\text{ m} = 8.0\text{ mm}$ — Correct.
+  - $D = \sqrt{(1-2^2)^2 + (2 \cdot 0.20 \cdot 2)^2} = \sqrt{9 + 0.64} = 3.1048$ — Correct.
+  - $X = 8.0 / 3.1048 = 2.5766\text{ mm}$ — Correct.
+  - $\tan\phi = 0.8 / (-3) \implies \phi = 180^\circ - \arctan(0.8/3) = 165.07^\circ$ — Correct quadrant placement for $r > 1$.
+- **Transmissibility:**
+  - $TR = \frac{\sqrt{1 + (2\cdot 0.2\cdot 2)^2}}{3.1048} = \frac{1.2806}{3.1048} = 0.4125$ — Correct.
+  - Dimensionless isolation check ($r = 2.0 > \sqrt{2}$) is explicitly verified.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Transient + Steady-State General Solution:** While the prompt asks for the steady-state response, a Topper script explicitly writes the complete solution $x(t) = x_h(t) + x_{ss}(t) = e^{-\zeta\omega_n t}(A\cos\omega_d t + B\sin\omega_d t) + X\sin(\omega t - \phi)$ and explains how the transient term decays due to damping ($c > 0$).
+- **FBD Diagram:** Always include a neat sketch showing an isolated mass block $m$ supported by spring $k$ and dashpot $c$, acted upon by base or external harmonic force $F(t)$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a neat, labeled Free-Body Diagram (FBD) for vibration problems.
+  2. Write out the general homogeneous (transient) and particular (steady-state) solution form before plugging in numbers.
+  3. Include units explicitly at every intermediate numerical substitution step.
+- **Full-Marks Blueprint:** FBD sketch + EOM derivation from first principles + complete steady-state amplitude & phase lag proofs + clear transmissibility equation + $r > \sqrt{2}$ isolation condition + boxed SI unit answers.
+- **5-Min Drill:** Practice phase-angle quadrant rules ($\tan\phi = \frac{2\zeta r}{1-r^2}$) when $r > 1$ (adding $180^\circ$) to avoid sign slips under exam pressure.
+
+---
+JSON Math Check: Final_Score=16.5, Max=20 -> target_r=(16.5/20)*4 = 3.30
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.30},{"criterion":"accuracy","weight":20,"rating":3.30},{"criterion":"analysis","weight":25,"rating":3.30},{"criterion":"evidence","weight":15,"rating":3.30},{"criterion":"clarity","weight":10,"rating":3.30},{"criterion":"synthesis","weight":5,"rating":3.30}]}
+```

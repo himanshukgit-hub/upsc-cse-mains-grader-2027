@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Text-based submission is fully legible).
+- **2. Question Available:** Pass (Question and candidate answer are fully provided).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** `Asked=[Counterflow heat exchanger, LMTD, area, heat duty, water mass flow rate] | Answer=[Correct energy balance, LMTD, and area calculation] | Match=Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section A (Heat Transfer)
+- **Topic:** Heat Exchangers (Counterflow, LMTD, Area & Energy Balance)
+- **Marks:** 10M
+- **Sub-Parts:** Temperature profile sketch, heat duty, water mass flow rate, LMTD, heat transfer area.
+- **Audit:** The candidate provides explicit assumptions, a counterflow temperature profile description, correct energy balance equations, exact unit conversions (`kW` to `W`), and a rigorous LMTD check. All final answers are boxed with exact SI units.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 10`** (Band: Tier 5 Topper)
+- **Breakdown:** 
+  - Setup & Diagram / Assumptions: `2.0 / 2.0`
+  - Governing Equations & Energy Balance: `3.0 / 3.0`
+  - Calculations (`Q`, `m_c`, `LMTD`, `A`): `3.0 / 3.0`
+  - Units, Check & Boxed Result: `1.5 / 2.0` (Minor deduction for text-only sketch rather than graphical coordinate diagram, though fully acceptable per Topper guidelines).
+- **Tags:** `[Topper Rigor]`, `[Exact Units]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Assumptions & Diagram:** Steady-state, adiabatic shell, constant properties, and correct terminal temperature difference setup ($\Delta T_1 = 75\text{ K}, \Delta T_2 = 65\text{ K}$) for counterflow configuration.
+2. **Heat Duty & Mass Flow Rate:** 
+   - $Q = 2.0 \times 2.1 \times (150 - 90) = 252\text{ kW}$ (Correct).
+   - $\dot{m}_c = \frac{252}{4.18 \times (75 - 25)} = 1.2057\text{ kg/s}$ (Correct).
+3. **LMTD & Area:** 
+   - $\Delta T_{\text{lm}} = \frac{75 - 65}{\ln(75/65)} = 69.88\text{ K}$ with correct arithmetic-mean sanity check ($\Delta T_{\text{lm}} < \Delta T_{\text{am}}$).
+   - $A = \frac{252,000}{500 \times 69.8805} = 7.212\text{ m}^2$ (Correct).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+The candidate's solution is complete and rigorous. For absolute Topper presentation, the counterflow $T\text{–}A$ profile can be visualized as:
+$$\text{Hot Fluid: } 150^\circ\text{C} \xrightarrow{\quad\quad} 90^\circ\text{C}$$
+$$\text{Cold Fluid: } 75^\circ\text{C} \xleftarrow{\quad\quad} 25^\circ\text{C}$$
+Terminal differences: $\Delta T_1 = 150 - 75 = 75\text{ K}$ (left end), $\Delta T_2 = 90 - 25 = 65\text{ K}$ (right end).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Draw a formal coordinate-axis $T\text{–}A$ sketch with parallel linear temperature profiles for counterflow.
+  2. Explicitly state the specific heat units ($\text{kJ/kg}\cdot\text{K}$) during substitution.
+  3. Mention fouling factor ($R_f$) inclusion if extended to real-world industrial heat exchangers.
+- **Blueprint:** State assumptions $\rightarrow$ Energy balance ($Q$) $\rightarrow$ Water mass flow rate ($\dot{m}_c$) $\rightarrow$ Counterflow terminal temperatures $\rightarrow$ LMTD formula & calculation $\rightarrow$ Area ($A = Q / (U \cdot \Delta T_{\text{lm}})$) $\rightarrow$ Boxed results with SI units.
+- **5-Min Drill:** Practice parallel-flow vs. counterflow LMTD derivations from 1D energy balances on differential control volumes: $\mathrm{d}Q = U(T_h - T_c)\mathrm{dA} = -\dot{m}_h c_{ph}\mathrm{d}T_h = \pm \dot{m}_c c_{pc}\mathrm{d}T_c$.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

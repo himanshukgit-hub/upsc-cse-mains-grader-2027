@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Yes` (All text, cash flows, and formulas are fully legible).
+- **Gate 2 (Question Available):** `Yes` (Candidate answers the exact prompt on Capital Budgeting, NPV, IRR, Fisher's Crossover, MIRR, and PPP relevance).
+- **Gate 3 (Complete Submission):** `3a: Yes` (`"This is the complete submission."`) / `3b: Yes` (Candidate answer is fully written out).
+- **Gate 4 (Topic Match):** `Asked = Capital budgeting, NPV, IRR, Fisher's Crossover, MIRR, PPP relevance | Answer = Exact computations, Fisher's crossover, conflict resolution, and Indian PPP context | Match = Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce Paper I, Section B (Financial Management — Capital Budgeting).
+- **Topic:** Mutually exclusive capital budgeting projects, NPV, IRR, Fisher's Crossover Rate, MIRR, scale/timing conflict, and Indian infrastructure PPPs.
+- **Marks / Word Limit:** `15 Marks / 250 words`.
+- **Directive:** *Compute, Compare, Resolve, and Relate.*
+- **Audit:** Exceptional technical execution. The candidate provides complete working notes for NPV, IRR, MIRR, and Fisher's Crossover Rate, correctly identifies the ranking conflict, applies Fisher's Separation Theorem, and successfully connects the analysis to Indian NHAI/HAM infrastructure PPPs.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.0 / 15` *(Topper-Grade / High Good)*
+- **Breakdown:**
+  - Format & Formula Setup: `3.0 / 3.0`
+  - Computational Accuracy (NPV, IRR, Crossover, MIRR): `4.0 / 4.5`
+  - Theoretical Conflict Resolution (Fisher's Separation & Reinvestment Assumption): `2.5 / 3.0`
+  - Indian Infrastructure PPP Application: `1.5 / 4.5`
+- **Tags:** None (Clean, rigorous script without major structural errors).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Computations:** Flawless execution of PV factors, NPVs (`+14.05L` and `+18.18L`), quadratic IRR roots (`21.24%` and `15.36%`), and MIRR terminal value compounding at `10%` (`17.47%` and `14.89%`). Presenting these neatly in sub-sections earns full intermediate step-marks.
+- **Fisher's Crossover & Conflict Resolution:** Perfectly derived incremental cash flow $(B - A) = (-100, -40, +170)$, setting NPV difference to zero to arrive at $r^* = 11.91\%$. The candidate correctly explains that since $WACC < r^*$, the scale-heavy Project B is preferred by NPV while the higher-yielding Project A wins on IRR.
+- **Theoretical Grounding:** Excellent invocation of Fisher's Separation Theorem and the unrealistic reinvestment rate flaw of IRR (reinvesting at internal yield rather than cost of capital).
+- **Indian Infrastructure PPP Relevance:** Mentions back-ended cash flows in NHAI/HAM projects, but could have deepened this section by citing specific capital rationing scenarios, Profitability Index (PI), and risk-adjusted discount rates (RADR) or certainty equivalents for toll-risk adjustments.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Profitability Index (PI):** Mentioning PI ($PI = \frac{\text{PV of Inflows}}{\text{Initial Outlay}}$) under capital rationing to reinforce why Project B wins on absolute wealth creation despite lower percentage returns.
+2. **RADR & Cash-Flow Risk:** Explicitly linking infrastructure PPP cash-flow volatility to Risk-Adjusted Discount Rates (RADR) or Real Options Valuation (ROV) for toll roads.
+3. **Modified Internal Rate of Return (MIRR) nuance:** Noting that MIRR successfully eliminates multiple IRRs in unconventional cash flows, though scale disparity still requires NPV.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Expand the Indian infrastructure PPP section to discuss the role of Hybrid Annuity Model (HAM) risk-sharing.
+  2. State the Profitability Index formula alongside NPV for completeness under capital rationing.
+  3. Include a small ASCII sketch of Fisher's Crossover Graph ($Discount\ Rate\ r$ vs $NPV$) to visually anchor the intersection point ($11.91\%$).
+- **Format / Model Upgrade:** A compact 2-column comparative summary table (`Project A vs Project B`) at the start of the answer detailing Initial Outlay, NPV, IRR, MIRR, and Recommendation.
+- **5-Min Drill:** Practice quadratic IRR derivations and incremental cash-flow crossover formulas for 3-period projects under varying WACC thresholds.
+
+---
+
+JSON Math Check: Final_Score=11.0, Max=15 -> target_r=(11.0/15)*4 = 2.9333 (rounded to 2.93)
+
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.93},{"criterion":"accuracy","weight":20,"rating":2.93},{"criterion":"analysis","weight":25,"rating":2.93},{"criterion":"evidence","weight":15,"rating":2.93},{"criterion":"clarity","weight":10,"rating":2.93},{"criterion":"synthesis","weight":5,"rating":2.93}]}
+```

@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate answer provided (`Match=Yes`).
+2. **Question Available:** Valid Question 6a from Paper II (Section B: Power Systems Analysis & Fault Calculation).
+3. **Complete Submission:** Candidate answer provided and marked as complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = *Single-Line-to-Ground (SLG) fault current calculation in pu and Amperes for a synchronous generator* (`Power Systems Analysis`).
+   - Answer = *Attempts SLG fault calculation using sequence networks, base current, and fault current formulas*.
+   - Match = **Yes**.
+   - **Fabrication / Conceptual Error Detected:** The candidate claims that for an SLG fault, the sequence networks are connected in **parallel** ($Z_{eq} = X_1 \parallel X_2 \parallel X_0$), whereas fundamental symmetrical components theory dictates that for an **SLG fault**, the sequence networks must be connected in **series** ($Z_1 + Z_2 + Z_0$). Furthermore, the candidate omits the mandatory factor $3$ in $I_f = 3 I_{a1}$ and omits $\sqrt{3}$ in the 3-phase base current formula ($I_{base} = \frac{S_{base}}{\sqrt{3}V_{base}}$). This triggers **Guardrail #3 (Fatal Conceptual Inversion / Equation Fabrication)** combined with **Guardrail #5 (Late Sign/Base/Sequence Slip)**. 
+   - Applying the grading rubric for a major conceptual inversion on a 15M question: Capped strictly in Tier 1 / Tier 2 (`1.5–5.0/15`). We award **`4.0 / 15`**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Paper II, Section B (Power Systems: Analysis & Control / Faults).
+- **Topic:** Symmetrical Components & SLG Fault Current Calculation.
+- **Marks:** 15 Marks.
+- **Sub-Parts:** Single prompt requiring per-unit sequence impedance setup, sequence fault current, base current calculation, and final fault current in kA.
+- **Audit:** Missing required sequence network connection diagram ($+$, $-$, and $0$ sequence networks in series). Fundamental conceptual error in sequence network interconnection ($PARALLEL$ instead of $SERIES$). Arithmetic and base formula errors ($\sqrt{3}$ missing in $I_{base}$, factor $3$ missing in $I_f$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 15` 
+- **Band:** Tier 1/2: Fatal Conceptual Inversion & Equation Fabrication (`1.5–5.0 / 15`). Capped by Guardrail #3.
+- **Breakdown:** 
+  - Sequence Network Setup & Theory: `1.0 / 4.0` (Inverts parallel vs series connection)
+  - Sequence & Fault Current ($pu$): `1.0 / 4.0` (Invalid impedance sum and missing factor $3$)
+  - Base Current & Amperes Conversion ($kA$): `1.0 / 4.0` (Missing $\sqrt{3}$ in $I_{base}$)
+  - Sequence Diagram & Units: `1.0 / 3.0` (Missing sequence network diagram)
+- **Pitfall Tags:** `[Equation Fabrication]`, `[Fatal Conceptual / Sequence Inversion]`, `[Missing Sequence Diagram]`, `[Missing Factor of 3 & Sqrt(3)]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Sequence Network Connection:** For an SLG fault (phase $a$ to ground with zero fault impedance $Z_f = 0$), the boundary conditions are $I_b = 0, I_c = 0$, and $V_a = 0$. In symmetrical components, this requires the positive, negative, and zero sequence networks to be connected in **SERIES** at the fault point ($I_{a1} = I_{a2} = I_{a0} = \frac{V_f}{Z_1 + Z_2 + Z_0}$). The candidate incorrectly asserts they are in **parallel**.
+2. **Equivalent Impedance:** Correct series sum should be $Z_{eq} = X_1 + X_2 + X_0 = 0.25 + 0.25 + 0.08 = 0.58\text{ pu}$. The candidate incorrectly computes parallel combination ($0.0488\text{ pu}$).
+3. **Fault Current in pu:** For SLG fault, total fault current $I_f = 3 I_{a1} = \frac{3 \times 1.0}{0.58} = 5.172\text{ pu}$. The candidate computes $20.5\text{ pu}$ and omits factor $3$.
+4. **Base Current & Final Amperes:** 
+   - Correct 3-phase base current: $I_{base} = \frac{S_{base}}{\sqrt{3} V_{base}} = \frac{50 \times 10^6}{\sqrt{3} \times 13.8 \times 10^3} = 2091.24\text{ A}$.
+   - The candidate computes $I_{base} = \frac{50\times 10^6}{13.8\times 10^3} = 3623.19\text{ A}$ (omitting $\sqrt{3}$).
+   - Final fault current $I_f = 5.172 \times 2091.24 = 10.82\text{ kA}$ (whereas candidate obtains $74.28\text{ kA}$).
+
+---
+
+### 4. Exact Derivation & Correct Solution
+To achieve full marks (`15.0/15`), the solution must follow this rigorous sequence:
+1. **Sequence Network Diagram:** Draw the positive ($Z_1 = j0.25$), negative ($Z_2 = j0.25$), and zero ($Z_0 = j0.08$) sequence networks connected in **series** with pre-fault terminal voltage $V_f = 1.0\angle 0^\circ\text{ pu}$.
+2. **Sequence Current Calculation:**
+   $$I_{a1} = I_{a2} = I_{a0} = \frac{V_f}{j(X_1 + X_2 + X_0)} = \frac{1.0}{j(0.25 + 0.25 + 0.08)} = \frac{1.0}{j0.58} = -j1.7241\text{ pu}$$
+3. **Total Fault Current ($pu$):**
+   $$I_f = 3 I_{a1} = 3 \times (-j1.7241) = -j5.1724\text{ pu}$$
+4. **Base Current Calculation:**
+   $$I_{base} = \frac{S_{base}}{\sqrt{3} V_{base}} = \frac{50 \times 10^6}{\sqrt{3} \times 13.8 \times 10^3} = 2091.24\text{ A}$$
+5. **Fault Current in Amperes:**
+   $$I_{f,Actual} = |I_f| \times I_{base} = 5.1724 \times 2091.24 = 10,816.5\text{ A} = \mathbf{10.82\text{ kA}}$$
+   *(Boxed Final Answer)*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize sequence network connections for all 4 basic fault types: **SLG $\to$ Series ($Z_1+Z_2+Z_0$)**; **LL $\to$ Antiparallel ($Z_1+Z_2$)**; **LLG $\to$ Parallel ($Z_1 + (Z_2 \parallel Z_0)$)**; **3-Phase $\to$ $Z_1$ only**.
+  2. Always include factor $3$ for SLG fault current ($I_f = 3I_{a1}$) and factor $\sqrt{3}$ for LL fault current.
+  3. Never omit $\sqrt{3}$ when calculating 3-phase base current ($I_{base} = S_{base} / (\sqrt{3} V_{base})$).
+- **Full-Marks Blueprint:** Diagram sequence networks $\to$ State boundary conditions $\to$ Sum sequence reactances in series $\to$ Compute $I_{a1} \to$ Multiply by $3 \to$ Compute 3-phase $I_{base} \to$ Convert to kA with units.
+- **5-Min Drill:** Derive sequence network interconnections for SLG, LL, and LLG faults from fundamental symmetrical component equations ($V_a, V_b, V_c$ and $I_a, I_b, I_c$) without referring to notes.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=15 -> target_r=(4.0/15)*4 = 1.0667
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.07},{"criterion":"accuracy","weight":20,"rating":1.07},{"criterion":"analysis","weight":25,"rating":1.07},{"criterion":"evidence","weight":15,"rating":1.07},{"criterion":"clarity","weight":10,"rating":1.07},{"criterion":"synthesis","weight":5,"rating":1.07}]}
+```

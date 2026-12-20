@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ, कोई अस्पष्ट OCR समस्या नहीं (`No`)।
+2. **Question Available:** प्रश्न स्पष्ट रूप से उपलब्ध है (`No`)।
+3. **Complete Submission:** `This is the complete submission.` उपस्थित है (`3a: Yes`, `3b: Yes`)।
+4. **Topic Match & Fabrication Guard:**
+   - Asked = [RBD, linear model, SS partitioning, df, F-test]
+   - Answer = [RBD, linear model with interaction (incorrect), SS subtraction error, incorrect df, F-ratio inverted]
+   - **Match = Yes** (विषय RBD और ANOVA पर आधारित है, अतः `Match=Yes`, `0.0` नहीं)।
+   - **Triggered Caps:** 
+     - **Fatal Conceptual / Fabricated Result** (प्रति सेल एक प्रेक्षण वाले RBD में अन्योन्यक्रिया मॉडल लिखना और $SSE = SST - SSB - SSTr$ के स्थान पर गलत चिह्न लगाना)।
+     - **Arithmetic / df / Formula Slip** ($df(\text{Error}) = bv-b-v$ और $F = MSE / MSTr$ लिखना)।
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** सांख्यिकी वैकल्पिक, प्रश्नपत्र-II (खंड A — प्रयोगों का अभिकल्प / DOE)।
+- **प्रश्न:** 2b (15 अंक) — RBD (यादृच्छिक खंड अभिकल्प) रैखिक मॉडल, SS विभाजन, df और F-परीक्षण।
+- **तालिका/आरेख:** ANOVA सारणी अनुपस्थित; गणितीय व्यंजक पाठ रूप में।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `3.5 / 15` *(Tier 1 / Tier 2 घातक एवं संकल्पनात्मक त्रुटियां)*
+- **Step-Marking Breakdown:**
+  - रैखिक मॉडल की अवधारणा व पहचान: `0.5 / 3.0`
+  - वर्ग-योग (SS) का विभाजन व पहचान: `0.5 / 3.0`
+  - स्वातंत्र्य-कोटि (df) निर्धारण: `1.0 / 4.0`
+  - F-परीक्षण एवं निर्णय नियम: `1.5 / 5.0`
+- **Tags:** `[Fatal Conceptual / Fabricated Result]`, `[Arithmetic / df / Formula Slip]`, `[Missing Assumption / Regularity Check]`, `[Wrong Estimator / Distribution]`.
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **रैखिक मॉडल ($y_{ij}$):** उम्मीदवार ने प्रति सेल एक प्रेक्षण वाले RBD में अन्योन्यक्रिया पद $(\alpha\beta)_{ij}$ को शामिल कर लिया है, जो कि **गंभीर संकल्पनात्मक त्रुटि** है (प्रति सेल एक प्रेक्षण होने पर त्रुटि और अन्योन्यक्रिया स्वतंत्र रूप से आकलित नहीं की जा सकतीं; मॉडल $y_{ij} = \mu + \alpha_i + \beta_j + \varepsilon_{ij}$ होता है)।
+2. **वर्ग-योग (SS) विभाजन:** उम्मीदवार ने $SST = SSB + SSTr - SSE$ लिखा है, जो कि पूरी तरह गलत है। सही पहचान $SST = SSB + SSTr + SSE$ (या $SS(Total) = SS(Blocks) + SS(Treatments) + SS(Error)$) है।
+3. **स्वातंत्र्य-कोटि (df):** उम्मीदवार ने $df(\text{Blocks}) = b$, $df(\text{Treatments}) = v$, और $df(\text{Error}) = bv - b - v$ लिखा है। सही df क्रमशः $b-1$, $v-1$, और $(b-1)(v-1)$ हैं।
+4. **F-परीक्षण:** उपचार समानता $H_0$ हेतु सही सांख्यिकी $F = MSTr / MSE$ होती है, जबकि उम्मीदवार ने इसे उलट कर $F = MSE / MSTr$ लिख दिया है।
+
+---
+
+### 4. सटीक प्रमाण / छूटे हुए चरण (Correct Derivation & Formulas)
+- **सही रैखिक मॉडल (RBD):** 
+  $$y_{ij} = \mu + \alpha_i + \beta_j + \varepsilon_{ij}, \quad i = 1, 2, \dots, v; \; j = 1, 2, \dots, b$$
+  जहां $\mu$ सामान्य प्रभाव, $\alpha_i$ $i$-वें उपचार का प्रभाव, $\beta_j$ $j$-वें खंड का प्रभाव, और $\varepsilon_{ij} \sim i.i.d. \, N(0, \sigma^2)$ त्रुटि है।
+- **वर्ग-योग (SS) विभाजन:**
+  $$SST = SSTr + SSB + SSE$$
+- **स्वातंत्र्य-कोटि (df):**
+  - उपचार ($Treatments$): $v-1$
+  - खंड ($Blocks$): $b-1$
+  - त्रुटि ($Error$): $(b-1)(v-1) = bv - b - v + 1$ (उम्मीदवार का सूत्र गलत है)।
+  - कुल ($Total$): $bv - 1$
+- **F-परीक्षण (उपचारों के लिए):**
+  $$F = \frac{MSTr}{MSE} \sim F_{v-1, \, (b-1)(v-1)}$$
+  यदि $F > F_{\alpha; \, v-1, \, (b-1)(v-1)}$, तो $H_0$ (सभी उपचार प्रभाव समान हैं) को अस्वीकार किया जाता है।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रति सेल एक प्रेक्षण वाले RBD में अन्योन्यक्रिया $(\alpha\beta)_{ij}$ को कभी शामिल न करें (यह त्रुटि के साथ समरेखीय/congruent हो जाता है)।
+  2. ANOVA में वर्ग-योग (SS) हमेशा जुड़ते हैं ($SST = SSTr + SSB + SSE$), घटते नहीं।
+  3. $F$-अनुपात हमेशा $MSTr / MSE$ (या $MSB / MSE$) होता है, अंश में हमेशा बड़ी या उपचार माध्य वर्ग होती है।
+- **पूर्णांक खाका:** मॉडल लेखन (`0.5`) + SS विभाजन (`0.5`) + df (`1.0`) + F-परीक्षण (`1.5`) = `3.5 / 15`।
+- **अगला अभ्यास (5 Min):** RBD के लिए ANOVA सारणी (स्रोत, SS, df, MS, $F$) को कॉलम-वार लिखकर अभ्यास करें (`06`).
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.933
+
+```json
+{"status":"rated","paper":"STAT-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.933},{"criterion":"accuracy","weight":20,"rating":0.933},{"criterion":"analysis","weight":25,"rating":0.933},{"criterion":"evidence","weight":15,"rating":0.933},{"criterion":"clarity","weight":10,"rating":0.933},{"criterion":"synthesis","weight":5,"rating":0.933}]}
+```

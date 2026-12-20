@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear.
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** Asked = Capital Budgeting (NPV, IRR, Fisher's Crossover, MIRR, Conflict) | Answer = Exact numerical computations for Project X and Y, NPV, IRR, Crossover rate, and ranking conflict discussion | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management — Capital Budgeting).
+- **Topic:** Mutually Exclusive Projects, NPV, IRR, Fisher's Crossover Rate, MIRR, and Ranking Conflict.
+- **Marks / Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Evaluate Mutually Exclusive Projects, Compute NPV, IRR, Fisher's Crossover, MIRR, and Resolve Conflict.
+- **Sub-Parts:** (1) NPV & IRR computation for X & Y, (2) Fisher's Crossover rate, (3) MIRR computation, (4) Ranking conflict resolution.
+- **Audit:** The candidate provides exact NPV and IRR values, computes Fisher's crossover, but explicitly omits MIRR and Indian capex sensitivity (acknowledged in text: *"MIRR calculation... omitted"*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:**
+  - `OmittedSubPart = Yes` *(MIRR calculation omitted explicitly)*
+  - `Matrix/Table = No` *(Comparative DCF / Cash Flow working table omitted)*
+  - `Critique/P1-P2 = Yes` *(Reinvestment assumption & Fisher's separation theorem noted)*
+  - `IndianCase = No` *(Omitted Indian capex / infrastructure context)*
+  - `MissingCount = 3` *(Sub-part omitted, no table, no Indian case)*
+  - **Active Cap:** Due to explicitly omitting a required sub-part (MIRR), the score is **HARD-CAPPED at `<= 6.0 / 15`** under Guardrails #2 & #5.
+
+- **Final Score:** **`6.0 / 15`** (Good / Average Tier) | **Breakdown:** Demand: 2.0/5 | Accuracy: 4.5/5 | Analysis: 2.5/5 | Evidence: 1.0/5 | Clarity: 2.0/5 | Synthesis: 0.5/5
+- **Pitfall Tags:** `[Sub-Part Ignored]`, `[Missing Matrix / Quant Table]`, `[Stale Case / Regime]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro & Accuracy:** The candidate correctly computes NPV and IRR for both projects:
+  - $\text{NPV}_X = -100 + \frac{70}{1.1} + \frac{60}{1.21} = -100 + 63.64 + 49.59 = \mathbf{Rs\ 13.23\ lakh}$ (candidate: `13.22`).
+  - $\text{NPV}_Y = -200 + \frac{50}{1.1} + \frac{210}{1.21} = -200 + 45.45 + 173.55 = \mathbf{Rs\ 19.00\ lakh}$ (candidate: `19.01`).
+  - Incremental cash flows $(Y - X) = (-100, -20, +150) \to \text{IRR of incremental CF (Fisher's Crossover)} = 12.88\%$ is mathematically sound.
+- **Analysis & Conflict Resolution:** The explanation of the conflict ($WACC = 10\% < r^* = 12.88\% \implies NPV$ favors larger scale Project Y, while $IRR$ favors Project X due to percentage return on smaller outlay) correctly identifies the scale and timing disparity of cash flows.
+- **Omissions:** The candidate completely omits the **MIRR (Modified Internal Rate of Return)** calculation (which resolves reinvestment rate ambiguity by assuming cash flows are reinvested at WACC) and fails to draw a structured comparative table or link to Indian capex allocation (`Tata/Reliance` WACC hurdles).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **MIRR Calculation:** Must compute terminal value of cash inflows at WACC = 10% divided by present value of outflows to show MIRR explicitly.
+2. **Fisher's Separation Theorem:** Explicit reference to Irving Fisher separating investment decisions (NPV maximization) from consumption preferences.
+3. **Indian Corporate Context:** Grounding capital rationing and capital budgeting conflicts in real-world Indian capex allocation (e.g., `Reliance/Tata` hurdle rates vs WACC in capital-intensive manufacturing).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never omit a sub-part; always compute MIRR ($MIRR = (TV / PV_{out})^{1/n} - 1$).
+  2. Draw a structured Cash Flow / DCF Working Table comparing Year 0 to Year 2 inflows, discounted values, and cumulative cash flows.
+  3. Include an Indian corporate application (e.g., how conglomerates evaluate mutually exclusive greenfield vs brownfield capex).
+- **Matrix / Quant Blueprint:**
+  $$\begin{array}{|l|c|c|c|c|c|c|} \hline \text{Project} & \text{CF}_0 & \text{CF}_1 & \text{CF}_2 & \text{NPV @ 10\%} & \text{IRR} & \text{MIRR} \\ \hline \text{Project X} & -100 & +70 & +60 & \text{Rs } 13.23 & 20.0\% & 16.5\% \\ \hline \text{Project Y} & -200 & +50 & +210 & \text{Rs } 19.00 & 15.7\% & 14.2\% \\ \hline \Delta (Y-X) & -100 & -20 & +150 & \text{NPV}_\Delta > 0 & r^* = 12.88\% & - \\ \hline \end{array}$$
+- **5-Min Drill:** `#CapitalBudgetingConflict` — Whenever IRR and NPV rank mutually exclusive projects differently, check if $WACC < r^*$ (Crossover rate); if true, choose NPV-maximizing larger project.
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

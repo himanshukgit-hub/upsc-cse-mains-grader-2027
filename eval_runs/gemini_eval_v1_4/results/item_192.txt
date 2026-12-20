@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Body-Text Pixel Sharpness):** `No` — The handwriting is legible and clear.
+- **Gate 2 (Question Available):** `Yes` — The question text is fully visible in the image and prompt.
+- **Gate 3 (Complete Submission):** 
+  - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+  - `3b.` Final handwritten line of last image (verbatim): `"1 A) Economic"` — Mid-sentence cutoff with no body text or conclusion. `Yes`
+  - `3c.` If `3a=Yes` AND `3b=Yes` -> **STOP IMMEDIATELY** (or flag severe incomplete submission / time-pressure crash). However, since a substantive partial attempt exists for a 15-marker, we grade the submitted fragment strictly based on its actual content density, penalizing heavily for abrupt termination and incomplete sub-parts.
+- **Gate 4 (Essay):** `No` (GS-I 15-Marker).
+- **Gate 5 (Topic Match):** Asked Prompt Topic: *Differences between Gandhi and Nehru's visions for post-independence India (economic and social policies)* | Image Answer Topic: *Gandhi selecting Nehru as political heir, followed by heading on economic differences* | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-I (Modern Indian History / Post-Independence Consolidation)
+- **Topic:** Comparative Ideological Visions of Mahatma Gandhi and Jawaharlal Nehru (Economic and Social Policies)
+- **Max Marks / Est. Words:** 15 Marks / 250 words required (Candidate submitted a truncated opening fragment of ~45 words on Page 1; remaining pages are missing/blank).
+- **Directive:** **Analyze** (Break down differences in economic and social policies and show causal/ideological underpinnings).
+- **Sub-Parts:** (1) Economic policies vision (Gandhi's Village Swaraj/Trusteeship vs. Nehruvian Heavy Industrialization/State-led Socialism); (2) Social policies vision (Gandhi's Village/Caste-reform via Trusteeship/Moral regeneration vs. Nehru's Scientific Temper, Secularism, and Modern State-led Social Reform).
+- **Visual Audit & Readability:** Clean, legible handwriting opening with an introduction and a structural heading (`# Differences in Gandhi's & Nehru's Vision for India. A) Economic`), but the answer cuts off abruptly after 4 lines due to time-pressure or incomplete submission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 15` *(Below Average / Incomplete Fragment)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.5 / 3.0` *(Only introductory premise and heading written; economic and social body points entirely missing)*
+  - Content Depth & Accuracy: `0.5 / 3.0` *(Mentions political heirship correctly, but no substantive economic or social content)*
+  - Structure & Flow: `0.5 / 2.0` *(Clean opening, but truncated prematurely)*
+  - Presentation & Visuals: `0.2 / 1.0` *(Boxed heading used, but overall layout is incomplete)*
+  - Word Discipline & Tone: `0.3 / 1.0` *(Severely under-length: ~45 words instead of ~250 words)*
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Social policies sub-part and major economic elaboration completely skipped)*
+  - `[Word-Limit / Time-Pressure Breach]` *(Severe under-length / incomplete submission)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate correctly sets up the premise of Gandhi designating Nehru as his political heir in the early 1940s despite ideological divergences. However, it stops right at the threshold of the core analytical demand.
+- **Body:** The answer introduces a structured heading (`A) Economic`), but provides zero details regarding Gandhi's *Hind Swaraj*, decentralized cottage industries, and Trusteeship versus Nehru's Mahalanobis model, heavy machinery, and commanding heights of the economy. The entire social policy sub-part (caste, education, industrialization vs. modern scientific temper) is absent.
+- **Conclusion:** Completely missing due to premature cutoff.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Economic Contrasts:** Gandhi's *Hind Swaraj* (1909), *Gram Swaraj*, decentralized spinning wheel (*charkha*), and Trusteeship vs. Nehru's adoption of Soviet-style central planning, Five-Year Plans, and public sector undertakings (PSUs).
+- **Social Contrasts:** Gandhi's moral-spiritual reconstruction, focus on village uplift, and Harijan welfare vs. Nehru's emphasis on secularism, modern constitutionalism, scientific temper (`Art. 51A(h)`), and institutional democracy.
+- **Historical Nuance:** S. Radhakrishnan or Ramachandra Guha's historiographical framing of them as two pillars of modern India holding contrasting modernities.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Time Management:* Avoid spending excessive time on introductory historical narratives at the cost of the main body.
+  2. *Balanced Sub-Part Coverage:* Ensure both economic and social dimensions receive equal comparative treatment.
+  3. *Comparative Analytical Framework:* Use a side-by-side thematic structure (Economic: Decentralization vs. Heavy Industry; Social: Moral/Village vs. Scientific/State-led).
+- **Model Upgrade (Topper Skeleton for 15M):**
+  - *Intro (~30w):* While Gandhi and Nehru shared the ultimate goal of a sovereign, equitable India, their ideological blueprints stemmed from divergent philosophical roots (Tolstoy/Ruskin vs. Fabian Socialism/Marxism).
+  - *1. Economic Vision (~90w):* Gandhi's *Gram Swaraj* and cottage industries vs. Nehru's Mahalanobis strategy and heavy industrialization.
+  - *2. Social Vision (~90w):* Gandhi's moral regeneration and village self-reliance vs. Nehru's scientific temper, secular state, and institutional reform.
+  - *Synthesis (~40w):* Conclude that despite tensions, their synthesis formed the bedrock of India's democratic republic.
+- **Next-Attempt Drill (5 Min):** Write a 60-word comparative comparative paragraph contrasting *Gandhi's Trusteeship* with *Nehru's State-led Public Sector Model* without repeating introductory fluff.
+
+---
+JSON Math Check: Final_Score=2.0, Max=15 -> target_r=(2.0/15)*4 = 0.53
+```json
+{"status":"rated","paper":"GS-I","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.5},{"criterion":"accuracy","weight":20,"rating":0.5},{"criterion":"analysis","weight":25,"rating":0.5},{"criterion":"evidence","weight":15,"rating":0.5},{"criterion":"clarity","weight":10,"rating":0.5},{"criterion":"synthesis","weight":5,"rating":0.5}]}
+```

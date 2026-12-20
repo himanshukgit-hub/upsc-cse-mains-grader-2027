@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Text is completely clean and fully readable).
+- **Gate 2 (Question Available):** `No` (Question text and candidate answer are fully provided).
+- **Gate 3 (Complete Submission):** `3a: Yes`, `3b: Yes` (Candidate states "This is the complete submission" and provides full verification and matrix inversion).
+- **Gate 4 (Topic Match):** `Asked = [Verify Cayley-Hamilton theorem and find A^(-1) for [[2,1],[1,2]]] | Answer = [Verified Cayley-Hamilton and computed A^(-1)] | Match = [Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section A (Linear Algebra)
+- **Topic:** Cayley–Hamilton Theorem & Matrix Inversion
+- **Marks:** 10M
+- **Directive:** Verify and find $A^{-1}$
+- **Sub-Parts:** Part 1 (Verify C-H theorem), Part 2 (Hence find $A^{-1}$)
+- **Audit:** Exceptional handwriting/structure clarity. Trace and determinant cross-checks included. Final result boxed correctly.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` *(Topper / Complete Rigor)*
+- **Step-Marking Breakdown:**
+  - Invertibility check & characteristic polynomial setup: `2.5 / 2.5`
+  - $A^2$ computation and matrix polynomial verification $p(A) = 0$: `3.5 / 3.5`
+  - Cayley–Hamilton multiplication for $A^{-1}$ and self-check product $A A^{-1} = I$: `3.5 / 4.0`
+- **Pitfall Tags:** None (`[]`)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** The candidate correctly computed the characteristic polynomial $\det(A - \lambda I) = \lambda^2 - 4\lambda + 3 = 0$, explicitly verified the trace ($\operatorname{tr}(A) = 4$) and determinant ($\det(A) = 3$), and confirmed $\det(A) \neq 0$ prior to inversion.
+- **Derivation & Matrix Evaluation:** $A^2 = \begin{pmatrix} 5 & 4 \\ 4 & 5 \end{pmatrix}$ is calculated without arithmetic error. The substitution $A^2 - 4A + 3I = \mathbf{0}$ yields the zero matrix precisely across all four entries.
+- **Inversion via Cayley–Hamilton:** Multiplying by $A^{-1}$ yields $A - 4I + 3A^{-1} = 0 \implies A^{-1} = \frac{1}{3}(4I - A)$, resulting in $\begin{pmatrix} 2/3 & -1/3 \\ -1/3 & 2/3 \end{pmatrix}$. The candidate also performed a backward multiplication check $A A^{-1} = I$, demonstrating exemplary UPSC rigor.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*The candidate's solution is fully complete and rigorous. No corrections are required.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** None required; maintain this exact level of formatting, cross-checks, and explicit justification in all Linear Algebra problems.
+- **Full-Marks Blueprint:** 
+  1. State $\det(A - \lambda I) = 0$ with Trace/Det sanity checks.
+  2. Compute matrix powers ($A^2, A^3$) systematically.
+  3. Substitute into $p(A) = 0$ and verify every row/column entry.
+  4. Multiply by $A^{-1}$ (only after confirming $\det A \neq 0$) to isolate $A^{-1}$.
+  5. Box final matrix and verify via $A A^{-1} = I$.
+- **Next-Attempt Drill (5 Min):** Practice verifying Cayley–Hamilton for a $3 \times 3$ matrix and utilizing it to compute $A^{-1}$ and $A^4$ within strict time limits.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

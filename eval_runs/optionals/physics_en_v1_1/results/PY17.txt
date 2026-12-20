@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate response (`Yes`) -> Pass.
+2. **Question Available:** Specific prompt provided (`Yes`) -> Pass.
+3. **Complete Submission:** `"This is the complete submission."` (`3a: Yes`, `3b: Yes`) -> Pass.
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = Derivation of skin depth $\delta$ for EM wave in good conductor + numerical evaluation for copper at $1.0\text{ GHz}$.
+   - Answer = Derivation of complex wavevector, approximation check ($\sigma \gg \omega\varepsilon$), skin depth formula, dimensional check, and correct numerical computation.
+   - Match = **Yes** (Strictly valid physics derivation and calculation).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper I, Section B (Electromagnetism & EM Waves).
+- **Topic:** Plane EM Waves in Good Conductors & Skin Depth.
+- **Marks:** 10 Marks.
+- **Diagram/Unit & Boxed Result Audit:** Clear dimensional analysis included, explicit formula and numerical result boxed with correct SI units (`2.09 um`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **10.0 / 10** (Topper / Complete Rigor)
+- **Step-Marking Breakdown:**
+  - Maxwell curl equations & complex wavevector setup: `2.0 / 2.0`
+  - Good-conductor approximation & skin depth derivation ($\delta = \sqrt{2/\omega\mu\sigma}$): `4.0 / 4.0`
+  - Dimensional analysis & numerical evaluation for copper at $1.0\text{ GHz}$: `4.0 / 4.0`
+- **Pitfall Tags:** None.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Maxwell Equations:** Starts correctly from Maxwell's curl equations for harmonic time dependence $\sim e^{-i\omega t}$, substituting $\mathbf{J} = \sigma\mathbf{E}$ to derive the Helmholtz wave equation $\nabla^2\mathbf{E} - \mu\sigma\frac{\partial\mathbf{E}}{\partial t} - \mu\varepsilon\frac{\partial^2\mathbf{E}}{\partial t^2} = 0$, leading to the exact dispersion relation $k^2 = \omega^2\mu\varepsilon + i\omega\mu\sigma$.
+- **Approximation & Derivation:** Explicitly evaluates the ratio $\sigma/(\omega\varepsilon_0) \approx 1.04 \times 10^9 \gg 1$, justifying the omission of the displacement current term. Computes $k = (1+i)\sqrt{\omega\mu\sigma/2}$ using $\sqrt{i} = \frac{1+i}{\sqrt{2}}$, identifying $\alpha = \sqrt{\frac{\omega\mu\sigma}{2}}$ as the attenuation constant and $\delta = \frac{1}{\alpha} = \sqrt{\frac{2}{\omega\mu\sigma}}$.
+- **Numerical Computation:** 
+  $$\omega = 2\pi \times 10^9\text{ rad/s}, \quad \mu = 4\pi \times 10^{-7}\text{ H/m}, \quad \sigma = 5.8 \times 10^7\text{ S/m}$$
+  Denominator: $2\pi(10^9) \times (4\pi \times 10^{-7}) \times (5.8 \times 10^7) = 8\pi^2 \times 5.8 \times 10^9 \approx 4.5795 \times 10^{11}\text{ s}^{-2}$.
+  $$\delta = \sqrt{\frac{2}{4.5795 \times 10^{11}}} = \sqrt{4.367 \times 10^{-12}} = 2.09 \times 10^{-6}\text{ m} = 2.09\ \mu\text{m}$$
+  The arithmetic, dimensional check ([m]), and final evaluation are impeccably accurate.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*The candidate's response is already of topper rigor. For absolute completeness, the electric field spatial decay factor and boundary condition matching are implicitly understood.*
+
+$$\mathbf{E}(z, t) = \mathbf{E}_0 e^{-\alpha z} \cos(\beta z - \omega\dagger) \hat{x}$$
+$$\delta \equiv \frac{1}{\alpha} = \sqrt{\frac{2}{\omega\mu\sigma}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Maintain this level of explicit dimensionless ratio checking ($\sigma/\omega\varepsilon$) in all EM wave problems.
+  2. Always explicitly state the value of $\mu_0$ and $\varepsilon_0$ before plugging into numerical formulas.
+  3. Box both the symbolic expression and the numerical result with units.
+- **Full-Marks Blueprint:** 
+  1. State Maxwell's equations in conducting media.
+  2. Derive $k^2 = \omega^2\mu\varepsilon + i\omega\mu\sigma$.
+  3. Apply good-conductor approximation $\sigma \gg \omega\varepsilon$.
+  4. Extract attenuation constant $\alpha$ and invert to get $\delta$.
+  5. Substitute numerical values with correct unit conversions.
+- **Next-Attempt Drill (5 Min):** Re-derive skin depth for a plasma medium where $\omega < \omega_p$ instead of a good conductor, noting the evanescent wave behavior.
+
+---
+
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

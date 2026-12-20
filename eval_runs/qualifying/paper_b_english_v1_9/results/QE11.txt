@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; 3a: Yes, 3b: Yes).
+4. **Topic Match:** Pass (`off_topic` = No).
+   - Asked: Why did early river-valley civilizations develop centralized administrative systems?
+   - Answer: Discusses floods, need for canals, collective labor, dispute settlement, and central rulers.
+   - Match: Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0`
+- **Candidate Word Count:** `48 words` (Target: ~60–90 words; slightly under-length, but fully addresses the prompt).
+- **Sub-Parts Attempted:** 1 of 1 (Complete).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - `(a)` Omitted passage nuance: Minor (captures the core cause-and-effect well).
+  - `(b)` Word drift / length: Slightly short (`48w` vs `~60w` target).
+  - `(c)` Grammar / SVA slips: **Present** (`"for control floods"`, `"could not settled"`).
+  - `(d)` Padding / Conciseness: Clean and direct.
+  - **`FlawsCount = 1`** (due to minor grammar/tense slips in candidate's phrasing).
+- **Active Cap:** `FlawsCount = 1` -> **Good** Tier cap for a 15M question is `9.5 / 15`. 
+- **Final Score:** `7.5 / 15.0` | **Band:** Average / Borderline-to-Good (`50%`) | **Tags:** `[Pervasive Grammar / SVA Failure]` (minor structural slips).
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate correctly identifies the main drivers mentioned in the passage: unpredictable floods, the necessity of collective water management (canals/embankments), the limitation of individual household labor, and the need for third-party dispute resolution.
+- **Paraphrasing (Own Words):** Good attempt at restating the passage using original phrasing (`"villages faced regular floods"`, `"work together"`), avoiding heavy verbatim lifting.
+- **Grammar & Clarity:** Contains several grammatical errors that detract from formal register:
+  - `"for control floods"` should be `"to control floods"` or `"for controlling floods"`.
+  - `"could not settled"` should be `"could not settle"` (auxiliary verb *could* must take the bare infinitive).
+  - Phrasing like `"central rulers came up"` is slightly colloquial for a UPSC civil services paper.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate Correction:** *"Early river-valley settlements faced regular floods, requiring collective labor to build and manage canals. Because single families could not gather enough workers or settle water disputes independently, central administrative authorities emerged to manage these communal tasks."*
+- **Model Distinction Rewrite (Anchor script style):** *"Erratic river flooding necessitated shared infrastructure—such as canals and embankments—whose scale exceeded individual household capacity. Centralized governance therefore evolved to coordinate communal labor and arbitrate water-allocation disputes."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Fix Auxiliary Verbs:** Always follow modal or auxiliary verbs (*could*, *did*, *will*) with the root form of the verb (*settle*, not *settled*).
+2. **Prepositional Accuracy:** Use *"for controlling"* (gerund) or *"to control"* (infinitive) instead of mixed forms like *"for control"* followed by a noun.
+3. **Elevate Vocabulary:** Replace informal expressions like *"came up"* or *"fights"* with formal administrative terms like *"emerged"* or *"disputes"*.
+- **5-Min Drill:** Practice transforming direct cause-and-effect passages into concise, error-free 40–60 word summaries without slipping into past-tense auxiliary errors.
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

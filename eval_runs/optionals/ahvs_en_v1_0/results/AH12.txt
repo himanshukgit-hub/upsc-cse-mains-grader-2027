@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible`: No)
+2. **Question Available:** Pass (`unresolved - missing question`: No)
+3. **Complete Submission:** Pass (`pending - incomplete submission`: No) — Explicitly stated: *"This is the complete submission."*
+4. **Topic Match:** Pass (`off_topic`: No)
+   - **Asked:** Market milk processing steps, principle of pasteurization, and platform quality tests.
+   - **Answer:** Organoleptic tests, filtration/clarification, chilling, standardization, homogenization, pasteurization principles, cooling, and platform tests.
+   - **Match:** Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** AHVS Paper II, Section B (Milk & Milk Products Technology)
+- **Topic:** Market Milk Processing, Pasteurization Principles, and Platform Quality Tests
+- **Marks & Word Limit:** `15M` / `250 words`
+- **Directive:** *Describe* and *Explain*
+- **Sub-Parts:** 
+  1. Steps of market milk processing.
+  2. Principle of pasteurization.
+  3. Platform quality tests.
+- **Audit:** The candidate's response provides a sequential flow of market milk operations and touches upon pasteurization principles, but **completely omits the specific platform quality tests** (e.g., MBRT, Alcohol test, Clot-on-Boiling with exact parameters, acidity % lactic acid, sediment test) and specific pasteurization parameters (**LTLT `63°C / 30 min`**, **HTST `72°C / 15 min/sec`**, Alkaline Phosphatase test verification).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` (Average Baseline / Good hybrid tier)
+- **Breakdown:** 
+  - Demand & Structure: `2.0 / 4.0`
+  - Technical Accuracy & Mechanisms: `2.0 / 4.0`
+  - Quantitative & Parameter Rigor: `1.5 / 3.0`
+  - Diagram, FSSAI/AGMARK & P1↔P2 Link: `2.0 / 4.0`
+- **Tags:** `[Sub-Part Ignored]`, `[Descriptive / Zero Mechanism]`, `[No Quantitative / Ration / Genetic Rigor]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening sentence correctly defines the overarching goal of market milk processing (*"safe, uniform liquid milk with extended shelf life"*), anchoring the response appropriately.
+- **Body (Processing Steps & Pasteurization):** 
+  - The sequence of dock reception, organoleptic checks, clarification, chilling, standardization, and homogenization is logically structured.
+  - However, the explanation of pasteurization lacks precise technical parameters and chemical verification steps (such as the **Alkaline Phosphatase test** for HTST and **Turbidity test** for UHT). 
+  - Furthermore, while the candidate mentions platform tests in passing (*"organoleptic odour, acidity, clot-on-boiling, and sediment"*), **no actual platform quality tests** are explained in terms of procedure, reagents (e.g., `68%` alcohol test), or biochemical thresholds (e.g., titratable acidity `0.13–0.14%` lactic acid, MBRT time scales). This triggers the `[Sub-Part Ignored]` cap partially.
+- **Conclusion:** Wraps up with routine laboratory checks and pouch packaging, but lacks a forward-looking linkage to dairy plant clean-in-place (CIP) sanitation or FSSAI microbial standards.
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Platform Quality Tests (Detailed):** 
+   - *Organoleptic:* Smell, taste, temperature at dock (`<5°C`).
+   - *Clot-on-Boiling (COB):* Detects high acidity/colostrum (`>0.2%` lactic acid).
+   - *Alcohol Test:* Mixing equal parts milk and `68%` ethanol; coagulation indicates microbial instability or mastitic milk.
+   - *MBRT (Methylene Blue Reduction Time):* Microbial load indicator (`>5 h` = very good; `<30 min` = very poor).
+2. **Pasteurization Parameters:** 
+   - Target pathogen: *Coxiella burnetii* (most heat-resistant non-sporeformer). 
+   - LTLT (`63°C / 30 min`), HTST (`72°C / 15 sec`), verified via **negative Alkaline Phosphatase test**.
+3. **Processing Flow Schematic:** Dock -> Weigh Bowl -> Dump Tank -> Chilling (`4°C`) -> Clarification -> Standardization (Pearson Square for fat/SNF) -> Homogenization (`175–200 kg/cm²` at `65–70°C` to prevent cream separation) -> Pasteurization -> Packaging.
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly detail at least three platform tests with reagents and threshold values (`68%` alcohol test, COB, MBRT).
+  2. Include exact numerical time-temperature combinations for pasteurization (LTLT vs HTST) and state the Alkaline Phosphatase test principle.
+  3. Provide a clear process flow schematic rather than running text.
+- **Diagram & Equation Blueprint:**
+  - *Flowchart:* `Raw Milk Dock -> Chilling (4°C) -> Clarification -> Standardization -> Homogenization -> HTST Plate Exchanger (72°C / 15s) -> Regenerative Cooling -> Cold Storage.`
+- **5-Min Drill:** Practice drafting a comparative table of platform tests (Test, Principle, Interpretation) and memorizing FSSAI market milk compositional standards (Cow milk: `3.5%` fat, `8.5%` SNF; Buffalo milk: `6.0%` fat, `9.0%` SNF).
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+```json
+{"status":"rated","paper":"AHVS-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

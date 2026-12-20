@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, typed text).
+- **Question Available (`unresolved - missing question`):** No (Question 2a is fully specified).
+- **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, explicitly stated).
+- **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked = [Felkin-Anh vs Cram chelation models, chiral alpha-alkoxy aldehydes, Burgi-Dunitz trajectory, stereoelectronic effects, Newman TS, diastereomer prediction]
+  - Answer = [Accurate detailed treatment of Burgi-Dunitz trajectory, Anh-Eisenstein effect, Felkin-Anh vs Cram-chelation Newman TS, and syn/anti prediction]
+  - Match = **Yes**.
+
+---
+
+### 1. Classification & Chemical OCR Audit
+- **Paper / Section:** Chemistry Paper II, Section A (Stereochemistry & Asymmetric Synthesis)
+- **Question Number:** Q2a (`20 Marks`)
+- **Directive:** Contrast, Draw, Explain, Predict
+- **Sub-Parts:** Burgi-Dunitz trajectory & stereoelectronic effects; Felkin-Anh model with LiAlH4/THF; Cram's chelation model with TiCl4/MeMgBr; Newman TS projections; syn/anti diastereomer prediction.
+- **Visuals & Structural Audit:** Clear textual Newman transition states, stereoelectronic alignment descriptions, Burgi-Dunitz angle ($107^\circ$), and boxed concluding summary.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20` *(Tier 5: Topper Complete Rigor)*
+- **Breakdown:** 
+  - Burgi-Dunitz & Stereoelectronic Basis: `4.0 / 4.0`
+  - Felkin-Anh Model & Newman TS (LiAlH4): `7.5 / 8.0` (minor semantic precision note on anti vs anti-Felkin major product nomenclature)
+  - Cram's Chelation Model & Newman TS (TiCl4/MeMgBr): `7.5 / 8.0`
+- **Pitfall Tags (`04`):** `[]` (None — exceptional Topper answer with precise stereochemical, electronic, and mechanistic depth).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Burgi-Dunitz & Stereoelectronic Foundation:** The candidate correctly cites the $107^\circ$ nucleophilic attack trajectory and the stabilizing hyperconjugative overlap between the $\pi^*_{\text{C=O}}$ LUMO and the $\sigma^*_{\text{C-O}}$ orbital of the electronegative $\alpha$-substituent (Anh-Eisenstein modification of the Felkin model).
+2. **Felkin-Anh Model (Non-Chelating, LiAlH4 in THF):** The candidate properly identifies that weak coordination by $\text{Li}^+$ in THF leaves the Anh-Eisenstein stereoelectronic effect dominant. Placing the most electronegative $\alpha$-substituent ($-\text{OMe}$) perpendicular ($90^\circ$) to the $\text{C=O}$ bond aligns $\sigma^*_{\text{C-O}}$ antiperiplanar to the incoming hydride. Attack past the smallest group ($-\text{H}$) correctly yields the *anti* diastereomer.
+3. **Cram Chelation Model (Chelating, $\text{Mg}^{2+} / \text{Ti}^{4+}$):** The candidate accurately constructs the rigid 5-membered bidentate chelate ring involving the carbonyl oxygen and $\alpha$-$\text{OMe}$ oxygen, locking the conformation *syn-coplanar*. Facial delivery from the less sterically congested face yields the *syn* diastereomer with high facial selectivity.
+
+---
+
+### 4. Exact Derivation / Mechanism / Missing Steps
+The candidate's response is already at Topper rigor. For complete exhaustive completeness in a UPSC answer booklet, one could explicitly draw the 3D Newman projections:
+- **Felkin-Anh Newman TS:** 
+  $$\text{C=O} \text{ pointing forward/back, } -\text{OMe} \text{ at } 90^\circ \text{ right, } -\text{Me} \text{ bottom-left, } -\text{H} \text{ top-left. Attack at } 107^\circ \text{ past H.}$$.
+- **Chelate Newman TS:** 
+  $$\text{O}_{\text{carbonyl}} \text{ and } \text{O}_{\text{OMe}} \text{ bridged by } \text{Ti}^{n+} \text{ forming 5-membered ring, attack from the less hindered face opposite }-\text{Me}.$$\
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Excellent as written; ensure clean graphical sketches of Newman projections in the exam.
+  2. Explicitly note the role of solvent (THF vs coordinating halogenated solvents like $\text{CH}_2\text{Cl}_2$ for $\text{TiCl}_4$).
+  3. Box all final stereochemical designations ($2R,3S$ vs $2S,3S$) clearly.
+- **Full-Marks Blueprint:** Definition of Burgi-Dunitz angle $\to$ Anh-Eisenstein hyperconjugation ($\pi^*_{\text{C=O}} \leftrightarrow \sigma^*_{\text{C-O}}$) $\to$ Felkin-Anh perpendicular placement $\to$ 5-membered chelate ring $\to$ Facial stereoselectivity prediction $\to$ Boxed final comparison.
+- **5-Min Drill:** Practice drawing 3D Newman projections for chiral $\alpha$-heterosubstituted aldehydes under both Felkin-Anh and chelation conditions in under 90 seconds.
+
+---
+
+```json
+{"status":"rated","paper":"CHEM-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

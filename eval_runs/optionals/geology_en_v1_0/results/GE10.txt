@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text).
+2. **Question Available:** `No` (Question text provided).
+3. **Complete Submission:** `Yes` (Explicitly stated complete by user, conclusion/summary present).
+4. **Topic Match:** Asked = [Optical indicatrix for uniaxial minerals and optical sign determination via interference figures] | Answer = [Optical indicatrix radii, optic axis ellipsoid, conoscopic isogyres, gypsum plate sign determination] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Geology Optional Paper II, Section A (Mineralogy & Optical Mineralogy).
+- **Topic:** Uniaxial Optical Indicatrix & Conoscopic Interference Figures.
+- **Marks / Word Limit:** `10 Marks` / `150 Words`.
+- **Directive:** Explain.
+- **Sub-Parts:** (1) Optical indicatrix for uniaxial minerals; (2) Conoscopic interference figures & optic sign determination.
+- **OCR / Content Audit:** The candidate accurately defines the uniaxial indicatrix (ellipsoid of revolution, tetragonal/hexagonal/trigonal systems, $c$-axis orientation), describes the conoscopic optic-axis figure (black isogyre cross and isochromatic rings), and outlines accessory plate sign determination. However, it omits principal refractive indices ($n_\omega, n_\varepsilon$), exact $2V$ / optic axis geometry, and the quantitative interference color rule ($+$ when $\varepsilon' > \omega'$, i.e., $n_\varepsilon > n_\omega$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Interview-Grade)*
+- **Breakdown:** 
+  - Demand & Structure: `1.5 / 2.5`
+  - Geological Accuracy: `1.2 / 2.0`
+  - Process / Optical Mechanics: `1.5 / 2.5`
+  - Evidence & Terminology: `0.9 / 1.5`
+  - Clarity & Presentation: `0.6 / 1.0`
+  - P1↔P2 / Stratigraphic Integration: `0.3 / 0.5`
+- **Pitfall Tags:** `[Missing Diagram]`, `[Descriptive / Zero Mechanism]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines the optical indicatrix as a geometric surface of refractive indices. Topper-grade answers immediately specify the principal vibration directions and indices ($n_\omega$ for ordinary ray vibrating perpendicular to $c$-axis, $n_\varepsilon$ for extraordinary ray vibrating parallel to $c$-axis).
+- **Body & Mechanics:** The description of tetragonal/hexagonal/trigonal uniaxial symmetry is correct. Conoscopic identification of the optic axis (perpendicular to stage) with a centered black cross (isogyres intersecting at the melatope) is well-stated. However, it lacks the optical sign rule ($\text{Uniaxial } + \text{ when } n_\varepsilon > n_\omega$, e.g., Quartz; $\text{Uniaxial } - \text{ when } n_\varepsilon < n_\omega$, e.g., Calcite) and the specific gypsum plate (+plate) addition/subtraction subtraction quadrants (*ADD* vs *SUB*).
+- **Conclusion:** Concisely wraps up accessory plate usage without synthesizing the diagnostic utility of uniaxial optics in petrographic thin-section identification (e.g., distinguishing quartz from feldspar or nepheline).
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Indicatrix Equations:** Explicitly stating the ellipsoid equation $\frac{X^2}{n_\omega^2} + \frac{Y^2}{n_\omega^2} + \frac{Z^2}{n_\varepsilon^2} = 1$.
+2. **Refractive Index Indices:** Defining $n_\omega$ (ordinary ray, constant velocity $V_\omega$) and $n_\varepsilon$ (extraordinary ray, variable velocity depending on angle to optic axis).
+3. **Optical Sign Rule:** Detailing the gypsum plate ($550\text{ nm}$ retardation) color change: addition in quadrants where slow vibration direction of plate aligns with slow vibration direction of mineral produces higher-order interference colors (blue/second-order blue), whereas subtraction yields yellow/first-order red.
+4. **Petrographic Examples:** Citing common uniaxial minerals (Quartz $\text{Uniaxial } +$, Calcite $\text{Uniaxial } -$).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Include Principal Indices:* Always define $n_\omega$ and $n_\varepsilon$ alongside the ellipsoid geometry.
+  2. *Add Optical Sign Formula:* State the algebraic condition for uniaxial positive ($n_\varepsilon > n_\omega$) and negative ($n_\varepsilon < n_\omega$).
+  3. *Sketch Indicatrix & Interference Figure:* Draw a quick cross-section of the uniaxial ellipsoid (prolate vs oblate) and a conoscopic interference figure with isogyres and melatope.
+- **Topper Skeleton (150w):**
+  - **Def:** Uniaxial indicatrix = ellipsoid of revolution (tetragonal/hexagonal/trigonal); principal axes $n_\omega$ (equatorial radius) and $n_\varepsilon$ (polar radius along crystallographic $c$).
+  - **Optic Sign:** $n_\varepsilon > n_\omega$ (Uniaxial $+$, e.g., Quartz); $n_\varepsilon < n_\omega$ (Uniaxial $-$, e.g., Calcite).
+  - **Conoscopic Figure:** Optic axis view yields centered uniaxial cross (isogyres intersecting at melatope) with concentric isochromatic rings.
+  - **Sign Determination:** Insertion of gypsum plate ($\lambda = 550\text{ nm}$) causes subtraction (yellow) and addition (blue) quadrants; diagonal alignment confirms sign.
+- **Next-Attempt Drill (5 Min):** Practice drawing the uniaxial positive (prolate, $n_\varepsilon > n_\omega$) vs uniaxial negative (oblate, $n_\varepsilon > n_\omega$ reversed) indicatrix profiles and labelling the optical sign diagnostic quadrants under a gypsum plate.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

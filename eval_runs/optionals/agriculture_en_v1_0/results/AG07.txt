@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No — clear text submission. (`No`)
+2. **Question Available:** No — question text is explicitly provided in the prompt. (`No`)
+3. **Complete Submission:** Yes — marked as complete submission with structured response. (`Yes`)
+4. **Topic Match:** Yes — candidate directly addresses EIL, ETL, and IPM tactics for cotton bollworm. (`Yes`)
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Agriculture Optional Paper II, Section B (Plant Pathology, Entomology & Crop Protection)
+- **Topic:** Economic Injury Level (EIL), Economic Threshold Level (ETL), and Integrated Pest Management (IPM) for cotton bollworm (*Helicoverpa armigera* / Pink Bollworm *Pectinophora gossypiella*).
+- **Marks/Word Limit:** 10 Marks / 150 Words
+- **Directive:** Define (EIL & ETL) and Explain (IPM tactics for cotton bollworm).
+- **Sub-Parts:** 
+  1. Definitions and equations for EIL and ETL.
+  2. IPM tactics for cotton bollworm (*Helicoverpa armigera* / *Pectinophora gossypiella*).
+- **Audit:** The candidate provides a strong, scientifically rigorous opening with the Stern et al. (1959) EIL equation and exact variable breakdown, followed by an accurate operational definition of ETL. However, **the candidate completely omits the second explicit sub-part** ("explain Integrated Pest Management (IPM) tactics for cotton bollworm"). 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10` *(Average Baseline / Sub-Part Capped)*
+- **Breakdown:** Demand: `1.0/2.5` | Accuracy: `1.5/2.0` | Analysis: `0.5/2.5` | Evidence: `0.5/1.5` | Clarity: `0.5/1.0` | Synthesis: `0.0/0.5`
+- **Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` (Skipped the entire second half of the prompt regarding IPM tactics for cotton bollworm).
+  - `[Word-Limit / Time-Pressure Breach]` (Stopped abruptly after defining ETL, failing to write the IPM section within the 150-word limit).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Definitions:** Excellent scientific rigor. Citing Stern et al. (1959) and writing out the exact EIL equation $EIL = C / (V \cdot I \cdot D \cdot K)$ with full variable expansion ($C, V, I, D, K$) demonstrates Topper-grade knowledge of agricultural entomology. The distinction between EIL and ETL is crisp and mathematically sound.
+- **Body / IPM Tactics (Missing):** The answer terminates prematurely after defining ETL. There is zero mention of cultural, mechanical, biological (*Trichogramma chilonis*, *HaNPV*, *Bt* transgenic genes like *Cry1Ac/Cry2Ab*), or chemical tactics required for cotton bollworm management.
+- **Conclusion:** Absent due to early truncation.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Multi-Tactic IPM Framework:** Detail cultural practices (deep summer ploughing to pupae destruction, trap cropping with marigold), mechanical measures (pheromone traps @ 5/acre for mass trapping), and biological agents (*Trichogramma chilonis* egg parasitoid @ 1.5 lakh/ha, *HaNPV* @ 250 LE/ha).
+2. **Bt Resistance Management:** Highlight the mandatory use of non-Bt refugia rows around *Bt* cotton (`Cry1Ac`/`Cry2Ab`) to prevent resistance evolution in *Pectinophora gossypiella* (Pink Bollworm).
+3. **ICAR-NCIPM Surveillance:** Reference modern AI-enabled pheromone trap monitoring and real-time pest advisories under the Digital Agriculture Mission.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip sub-parts:* Always allocate at least 50% of your time and space to the second half of a multi-part prompt.
+  2. *Manage word count:* Keep definitions concise (60 words) to reserve 90 words for actionable IPM components.
+  3. *Incorporate biocontrol anchors:* Always name specific entomophagous agents (*Trichogramma*, *HaNPV*, *Bt* proteins) when discussing insect pest management.
+- **Topper Skeleton (IPM for Cotton Bollworm):**
+  - *Cultural:* Deep summer ploughing $\to$ expose pupae to avian predators; intercropping with cowpea/sorghum.
+  - *Mechanical/Behavioral:* Pheromone traps (`Gossyplure`) for monitoring and mass trapping; light traps.
+  - *Biological:* Release *Trichogramma chilonis* (1.5 lakh/ha) at squaring stage; apply *HaNPV* or *Bacillus thuringiensis* var. *kurstaki*.
+  - *Chemical (As last resort):* Flonicamid or Spinetoram based on ETL ($\ge 1$ larva/plant or 5–10% damaged bolls).
+- **5-Min Drill:** Practice writing a structured 150-word answer where Definition + EIL formula takes 50 words, and a 4-pillar IPM bulleted list takes 100 words.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"AGRI-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

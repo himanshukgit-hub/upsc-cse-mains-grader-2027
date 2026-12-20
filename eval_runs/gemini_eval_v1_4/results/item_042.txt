@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> Clear handwriting, fully legible).
+2. **Question Available (`unresolved - missing question`):** Yes (`Q6a` provided explicitly).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? (`Yes`)
+   - `3b.` Final handwritten line of last image (verbatim): `"SHG - Toilet in Kerala."` — Proper concluding example (Accepted).
+   - `3c.` If `3a=No` AND `3b=No` -> N/A (`Yes`).
+4. **Essay (`qualitative_only`):** N/A (10M Ethics Question).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = [Gendered public spaces, factors restricting women's access, and ethical governance solutions] | Image Answer Topic = [Factors restricting women's access to public spaces & Ethical governance for gender inclusivity] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section A (`10M / 150w`)
+- **Topic:** Gendered Public Spaces, Societal Patriarchy, and Ethical Governance / Inclusivity
+- **Directive:** *Examine* (Factors restricting access) & *How* (Ethical governance solutions)
+- **Sub-Parts:** (1) Factors restricting women's access to public spaces; (2) Role of ethical governance in promoting gender inclusivity.
+- **Visual Audit & OCR Transliteration:** Legible handwriting across 2 pages (~145 words). Uses bulleted tree-diagram structure. 
+  - *Page 1 excerpt:* "Despite having nearly 50% share in population, women continue to face [hard] discrimination in public sphere. Factors restricting access: patriarchal notions in society, entrenched gender biases -> passive discrimination at workplace..."
+  - *Page 2 excerpt:* "Ethical governance and gender inclusivity: Welfare schemes eg women as head of household in PDS, Using e-governance eg Mahila-e-haat, Participatory decision making eg Social Audit by women..."
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Good / Interview-Level)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `4.5 / 5` (Both sub-parts addressed clearly)
+  - Content Depth & Accuracy: `3.5 / 5` (Good examples like *Mahila-e-haat* and *Bharosa cell*, but lacks deeper ethical/philosophical vocabulary like *spatial justice, dignity, or constitutional morality*)
+  - Structure & Flow: `4.0 / 5` (Clean sub-headings and tree structure, though missing a formal concluding synthesis sentence)
+  - Presentation & Visuals: `3.5 / 5` (Neat hierarchical branching; easy for examiner to scan)
+  - Word Discipline & Tone: `4.0 / 5` (~145 words; highly concise and professional)
+- **Pitfall Tags (`03`):** `[Assertion Without Evidence]` (Some sociological points remain bullet fragments without deeper conceptual anchoring).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate jumps straight into the factors without a brief introductory hook defining "gendered spatial control" or linking it to fundamental rights (`Art. 15` & `21`). 
+- **Body:** 
+  - *Factors Restricting Access:* Accurately identifies patriarchy, workplace passive bias, domestic role stereotyping, and subconscious socialization. However, misses explicit mention of **safety/fear of crime** (Nirbhaya fallout, street lighting deficits) which is a primary driver of spatial exclusion.
+  - *Ethical Governance Solutions:* Strong administrative grounding. Citing PDS women head-of-household, *Mahila-e-haat*, social audits, and the *Bharosa cell* demonstrates practical governance awareness.
+- **Conclusion:** The answer ends abruptly with the last bullet point (`SHG - Toilet in Kerala`) without a forward-looking concluding sentence on *transformative constitutionalism* or *spatial equity*.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Articles & Constitutional Anchors:** `Art. 15(3)` (special provisions for women), `Art. 21` (right to life with dignity and safe mobility).
+- **Landmark Precedents:** *Vishaka v. State of Rajasthan (1997)*, *Lt. Col. Nitisha v. Union of India (2021)* (substantive equality).
+- **Ethics & Philosophical Thinkers:** *Amartya Sen* (capability deprivation), *Martha Nussbaum* (capabilities approach to bodily integrity and safety in public spaces).
+- **Committees / Reports:** 2nd ARC 4th Report (Ethics in Governance) / Justice Verma Committee recommendations on gender-sensitive urban planning.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Add safety dimension:* Explicitly include fear of harassment and hostile urban design as a major factor restricting women's mobility.
+  2. *Connect to Ethics/Constitution:* Use terms like *spatial justice*, *dignity*, and *constitutional morality* rather than just listing administrative schemes.
+  3. *Provide a concluding synthesis:* Always close with a 1-sentence forward-looking summary.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Public spaces reflect societal power dynamics; gendered control violates `Art. 21` (Right to safe mobility).
+  - *Factors:* (1) Safety deficit & harassment; (2) Patriarchal spatial division (private=home, public=male); (3) Unsupportive urban infrastructure (lack of public toilets, lighting).
+  - *Ethical Governance:* (1) **Gender-Responsive Budgeting** & safe urban design (*Safe Cities project, CCTVs*); (2) **Empathy & Sensitization** in law enforcement; (3) Participatory planning involving women (*Namma Metro/Bus free travel models*).
+  - *Conclusion:* True democracy requires women to co-create public life; safety and dignity in streets are tests of administrative ethics.
+- **Next-Attempt Drill (5 Min):** Rewrite the introduction and conclusion for this exact question in 40 words, incorporating the terms *spatial justice* and *substantive equality*.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4
+```json
+{"status":"rated","paper":"GS-IV","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

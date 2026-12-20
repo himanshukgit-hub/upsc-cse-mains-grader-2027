@@ -1,0 +1,77 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear.
+2. **Question Available:** Yes.
+3. **Complete Submission:** `3a: Yes` | `3b: Yes`.
+4. **Topic Match:** Asked = [EOQ computation, ABC-VED, Bullwhip Effect modification of classical EOQ] | Answer = [EOQ numerical calculation + ABC-VED / Bullwhip description] | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section A (Operations & SCM)
+- **Topic:** Inventory Management, EOQ, ABC-VED Matrix, Lee's Bullwhip Effect
+- **Marks / Word Limit:** 20 Marks / 300 Words
+- **Directive:** Compute & Examine
+- **Sub-Parts:** 3 (1. EOQ / Orders / Total Cost computation; 2. ABC-VED modification; 3. Bullwhip Effect modification)
+- **Audit:** The candidate correctly computes EOQ ($632.46$ units), annual orders ($18.97$), and total relevant inventory cost ($\text{Rs } 15,178.93$). However, the answer completely omits the required **ABC-VED 3x3 Matrix**, **named scholars** (e.g., *Harlan C. Meal, Lee, Padmanabhan & Whang*), **P1↔P2 financial bridge** (holding cost impact on working capital/WACC), and **Indian corporate applications** (e.g., *Maruti Suzuki Manesar JIT or ITC e-Choupal*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:**
+  - `OmittedSubPart = No` (all sub-parts touched)
+  - `Matrix/Table = No` (EOQ working is in line bullets; ABC-VED 3x3 matrix omitted)
+  - `Critique/P1-P2 = No` (Bullwhip is mentioned, but P1 working capital / WACC link omitted)
+  - `IndianCase = No` (No Indian supply chain anchor)
+  - `MissingCount = 3` (`Matrix/Table=No`, `Critique/P1-P2=No`, `IndianCase=No`)
+- **Active Cap:** `MissingCount >= 2` -> **Hard-capped at `10.0 / 20`** (Max allowed for average answers missing structural depth).
+- **Final Score:** **`10.0 / 20`** (Average Baseline / Good Quant Math + Incomplete Qualitative Architecture)
+- **Breakdown:** Setup/Formula (`5.0/5`) + Working/Math (`5.0/5`) + Theory/Scholars (`0.0/5`) + Matrices/Indian Case (`0.0/5`) = `10.0 / 20`.
+- **Pitfall Tags:** `[Missing Matrix / Quant Table]`, `[Missing P1-P2]`, `[Stale Case / Regime]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Numerical Math:** The candidate sets up the classical EOQ formula correctly and derives the exact numerical values ($632.46$ units, $18.97$ orders, and $\text{Rs } 15,178.93$ total relevant cost). The arithmetic verifies that ordering cost equals holding cost at the optimal point ($\text{Rs } 7,589.47$ each).
+- **ABC-VED Modification:** The candidate correctly defines ABC (Pareto consumption value) and VED (criticality), noting that vital items require safety stock buffers. However, it fails to present the **Combined ABC-VED 3x3 Matrix** (cross-tabulating *A-V, A-E, A-D, B-V...*) which is essential for Topper-tier scripts to show inventory control prioritization.
+- **Bullwhip Effect Modification:** Lee et al. (1997) is correctly invoked to highlight how upstream demand variance violates EOQ's deterministic assumption. However, the answer omits the **4 drivers of the Bullwhip Effect** (demand signal processing, order batching, price fluctuations, shortage gaming) and lacks operational remedies (VMI, CPFR, or ONDC).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **ABC-VED 3x3 Matrix:** Explicitly drawing the 9-cell matrix where *AV, AE, AD* items receive rigorous continuous review (Q-system) vs *CD* items receiving periodic review (P-system).
+2. **P1↔P2 Financial Bridge:** Linking inventory holding cost ($H$) directly to P1 Working Capital management and the firm's **WACC** (excess inventory ties up capital, elevating financing costs).
+3. **Indian Supply Chain Anchors:** Citing **Maruti Suzuki’s Manesar tiered vendor parks** (JIT delivery `< 2` hours) or **ITC e-Choupal** as empirical proofs of mitigating inventory holding and bullwhip distortions in emerging markets.
+4. **Bullwhip 4-Driver Breakdown:** Explicitly listing demand signal processing, order batching, price fluctuations, and rationing/shortage gaming.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a structured EOQ working table and an **ABC-VED 3x3 matrix** rather than writing descriptive paragraphs.
+  2. Integrate the **4 drivers of the Bullwhip Effect** when evaluating classical EOQ limitations.
+  3. Anchor qualitative operations answers in **Indian corporate supply chains** (Maruti, Tata Motors, or Delhivery).
+- **Matrix / Quant Blueprint:**
+  - *EOQ Table:* Columns for `[Parameter | Value | Unit]`. Verify $Ordering\ Cost = Holding\ Cost$.
+  - *ABC-VED Matrix (3x3):* Rows: *A (High Value), B (Moderate), C (Low)* $\times$ Columns: *V (Vital), E (Essential), D (Desirable)*.
+- **5-Min Drill:** `#1 Tag: [Missing Matrix / Quant Table]` — Never omit the ABC-VED 3x3 matrix and structured inventory working tables in operations questions.
+
+---
+
+### JSON Math Check & Output
+- Final Score: `10`, Max: `20` -> Target Ratio: `(10 / 20) * 4 = 2.00`.
+
+```json
+{
+  "status": "rated",
+  "paper": "MGMT-P2",
+  "max_marks": 20,
+  "criteria": [
+    {"criterion": "demand", "weight": 25, "rating": 2.00},
+    {"criterion": "accuracy", "weight": 20, "rating": 2.00},
+    {"criterion": "analysis", "weight": 25, "rating": 2.00},
+    {"criterion": "evidence", "weight": 15, "rating": 2.00},
+    {"criterion": "clarity", "weight": 10, "rating": 2.00},
+    {"criterion": "synthesis", "weight": 5, "rating": 2.00}
+  ]
+}
+```

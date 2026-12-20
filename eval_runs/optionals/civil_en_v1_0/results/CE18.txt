@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Passed` (Clean, structured markdown submission).
+- **Gate 2 (Question Available):** `Passed` (Question is fully specified).
+- **Gate 3 (Complete Submission):** `Passed` (Explicitly stated: *"This is the complete submission"*).
+- **Gate 4 (Topic Match & Fabrication Guard):** `Asked = Hardy Cross Moment Distribution on 2-span continuous beam | Answer = Hardy Cross Moment Distribution with modified stiffness | Match = Yes`. 
+- **Pre-Flight Status:** `rated`
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper & Section:** Civil Engineering Optional Paper I, Section A (Structural Analysis / SOM).
+- **Topic:** Hardy Cross Moment Distribution Method (Indeterminate Continuous Beam).
+- **Marks:** 15M.
+- **Sub-Parts / Directive:** Analyze continuous beam, compute support moments, verify joint equilibrium.
+- **Audit:** Excellent presentation. Candidate explicitly notes sign convention, calculates modified stiffness for the simply supported far-end ($K_{BC} = \frac{3EI}{8}$), distributes fixed-end moments correctly, accounts for joint release at C, and verifies joint equilibrium ($\sum M_B = 0$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.5 / 15` *(Tier 5: Topper / Complete Rigor)*
+- **Breakdown:** 
+  - Stiffness & Distribution Factors: `3.0 / 3.0`
+  - Fixed-End Moments: `3.0 / 3.0`
+  - Moment Distribution Iteration / Table: `5.5 / 6.0`
+  - Final Moments & Joint Equilibrium Check: `3.0 / 3.0`
+- **Tags:** None (Exemplary Topper Script matching Anchor C).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Stiffness & Distribution Factors:** 
+   - $K_{BA} = \frac{EI}{4} = 0.25EI$ (Fixed support A).
+   - $K_{BC} = \frac{3}{4} \frac{EI}{6} = 0.125EI$ (Simply supported far end C utilizes modified stiffness). Correct.
+   - $\sum K_B = 0.25 + 0.125 = 0.375EI = \frac{3EI}{8}$. Correct.
+   - $DF_{BA} = \frac{0.25}{0.375} = \frac{2}{3}$; $DF_{BC} = \frac{0.125}{0.375} = \frac{1}{3}$. $\sum DF = 1.00$. Correct.
+2. **Fixed-End Moments (FEMs):**
+   - Span AB (UDL $w=24\text{ kN/m}$, $L=4\text{ m}$): $M_{FAB} = -\frac{wL^2}{12} = -32\text{ kN-m}$, $M_{FBA} = +32\text{ kN-m}$. Correct.
+   - Span BC (Point load $W=40\text{ kN}$ at midspan, $L=6\text{ m}$): $M_{FBC} = -\frac{WL}{8} = -30\text{ kN-m}$, $M_{FCB} = +30\text{ kN-m}$. Correct.
+3. **Moment Distribution & Joint Equilibrium:**
+   - Releasing simply supported end C by applying $-30\text{ kN-m}$ and carrying over half ($+0.5 \times -30 = -15\text{ kN-m}$) to B results in adjusted $M'_{FBC} = -30 - 15 = -45\text{ kN-m}$. Correct.
+   - Imbalance at B $= +32.00 + (-45.00) = -13.00\text{ kN-m}$. Balancing moment $= +13.00\text{ kN-m}$. Distributed: $+8.67\text{ kN-m}$ to BA and $+4.33\text{ kN-m}$ to BC. Correct.
+   - Carry-over from B to fixed A $= 0.5 \times (+8.67) = +4.33\text{ kN-m}$. Correct.
+   - Final Moments: $M_{AB} = -27.67$, $M_{BA} = +40.67$, $M_{BC} = -40.67$, $M_{CB} = 0\text{ kN-m}$.
+   - Equilibrium check at B: $M_{BA} + M_{BC} = +40.67 - 40.67 = 0.00$. Perfectly satisfied.
+
+---
+
+### 4. Exact Correct Derivation / Code Check Summary
+The candidate's solution aligns perfectly with standard structural analysis principles and IS-recommended matrix/moment distribution techniques. No corrections needed.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - *Fix 1:* Include a quick qualitative Bending Moment Diagram (BMD) sketch indicating hogging moments at supports A and B to lock in absolute examiner confidence (`+0.5` presentation polish).
+   - *Fix 2:* Explicitly state the sign convention matrix in tabular format if time permits.
+   - *Fix 3:* Maintain 3 decimal places during intermediate distribution steps to prevent any cumulative rounding drift.
+2. **Full-Marks Blueprint (`15/15`):** 
+   - State structural properties ($EI$) & boundary conditions clearly.
+   - Compute modified stiffness for simply supported/pinned far-ends.
+   - Tabulate FEMs, release steps, distribution factors, balancing moments, and carry-overs systematically.
+   - Conclude with explicit joint equilibrium checks ($\sum M = 0$) and boxed final support moments with correct hogging/sagging signs.
+3. **5-Min Drill:** Practice single-bay and multi-bay continuous beam moment distribution with sinking supports or overhangs to master sign conventions under time pressure.
+
+---
+
+### JSON Contract
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.8667 (rounded to 3.87)
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.87},{"criterion":"accuracy","weight":20,"rating":3.87},{"criterion":"analysis","weight":25,"rating":3.87},{"criterion":"evidence","weight":15,"rating":3.87},{"criterion":"clarity","weight":10,"rating":3.87},{"criterion":"synthesis","weight":5,"rating":3.87}]}
+```

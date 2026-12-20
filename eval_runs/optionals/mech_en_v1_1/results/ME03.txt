@@ -1,0 +1,106 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility:** Clear text provided (`status: rated`).
+- **Question Availability:** Question is present and valid.
+- **Complete Submission:** Marked as complete (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard:** 
+  - Asked: Orthogonal metal cutting, shear angle $\phi$, shear force $F_s$.
+  - Answer: Orthogonal metal cutting formulas applied, though with inverted $r$ and incorrect sign/formula for $F_s$.
+  - **Match=Yes**. (Trigger Guardrail #3: Fatal / Fabricated Formula / Conceptual Slip on asked topic. Score strictly in Tier 1: `1.0–3.5/10`, NEVER `0.0`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section B (Manufacturing Science — Metal Cutting / Merchant's Circle).
+- **Topic:** Orthogonal Machining Mechanics.
+- **Marks:** 10M.
+- **Directive:** Determine shear angle $\phi$ and shear force $F_s$.
+- **Audit:** Candidate attempted mathematical setup but inverted the chip thickness ratio $r$ ($t_c/t$ instead of $t/t_c$) and used an incorrect trigonometric expression for $F_s$. Merchant's circle diagram is missing.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` (Tier 1: Fatal Formula / Conceptual Slip)
+- **Breakdown:** Setup & Diagram (`0.5`), Governing Equations & Substitution (`1.0`), Units & Arithmetic (`0.5`).
+- **Tags:** `[Fatal / Fabricated Formula]`, `[Missing Merchant Diagram]`, `[Inverted Chip Thickness Ratio]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Chip Thickness Ratio ($r$):**
+   - *Candidate:* $r = t_c / t = 0.50 / 0.25 = 2.0$.
+   - *Correction:* In metal cutting, uncut chip thickness $t < t_c$ (chip compression), so $r = t / t_c = 0.25 / 0.50 = 0.50$. $r$ must always be less than 1.0. Candidate's value $r = 2.0$ is physically impossible and inverts the ratio.
+2. **Shear Angle ($\phi$):**
+   - *Candidate:* $\tan\phi = \frac{r\sin\alpha}{1 - r\cos\alpha}$ (using candidate's $r=2$, resulting in $\phi = 6.67^\circ$).
+   - *Correction:* The correct Merchant relation is $\tan\phi = \frac{r\cos\alpha}{1 - r\sin\alpha}$. With $r = 0.50$ and $\alpha = 10^\circ$:
+     $$\tan\phi = \frac{0.50 \cos(10^\circ)}{1 - 0.50 \sin(10^\circ)} = \frac{0.4924}{1 - 0.0868} = \frac{0.4924}{0.9132} = 0.5392 \implies \phi = 28.33^\circ$$
+3. **Shear Force ($F_s$):**
+   - *Candidate:* $F_s = F_c\sin\phi + F_t\cos\phi = 616.1\text{ N}$.
+   - *Correction:* The correct force transformation from orthogonal cutting forces ($F_c, F_t$) to shear plane coordinates ($F_s, F_n$) is:
+     $$F_s = F_c\cos\phi - F_t\sin\phi$$
+     Using correct values ($F_c = 1200\text{ N}, F_t = 480\text{ N}, \phi = 28.33^\circ$):
+     $$F_s = 1200\cos(28.33^\circ) - 480\sin(28.33^\circ) = 1200(0.8803) - 480(0.4745) = 1056.36 - 227.76 = 828.6\text{ N}$$
+
+---
+
+### 4. Exact Correct Derivation & Steps
+- **Step 1 (Chip Thickness Ratio):** 
+  $$r = \frac{t}{t_c} = \frac{0.25\text{ mm}}{0.50\text{ mm}} = 0.50$$
+- **Step 2 (Shear Angle $\phi$):**
+  $$\tan\phi = \frac{r\cos\alpha}{1 - r\sin\alpha} = \frac{0.50 \cos 10^\circ}{1 - 0.50 \sin 10^\circ} = 0.5392 \implies \phi = 28.33^\circ$$
+- **Step 3 (Shear Force $F_s$):**
+  $$F_s = F_c\cos\phi - F_t\sin\phi = 1200\cos(28.33^\circ) - 480\sin(28.33^\circ) = 828.6\text{ N}$$
+  *(Boxed Final Answer: $\phi = 28.33^\circ, F_s = 828.6\text{ N}$)*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always remember $r = t / t_c$ (uncut over cut thickness); chips are always thicker than uncut layers ($t_c > t$), hence $r < 1$.
+   - Memorize Merchant's force equilibrium equations ($F_s = F_c\cos\phi - F_t\sin\phi$) by sketching the Merchant force circle.
+   - Verify physical sanity: Shear angle $\phi$ in metal cutting typically lies between $15^\circ$ and $45^\circ$; a value of $6.67^\circ$ indicates an inverted formula.
+2. **Full-Marks Blueprint:** Draw Merchant's circle $\rightarrow$ State $r = t/t_c < 1$ $\rightarrow$ Apply $\tan\phi$ formula $\rightarrow$ Compute $F_s$ with correct $\cos/\sin$ signs $\rightarrow$ Box final values with degrees and Newtons.
+3. **5-Min Drill:** Derive Merchant's force circle equations from first principles ($\sum F_{\text{shear}} = 0$ and $\sum F_{\text{normal}} = 0$) to permanently lock in the sign conventions.
+
+---
+
+### JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80
+
+```json
+{
+  "status": "rated",
+  "paper": "MECH-P1",
+  "max_marks": 10,
+  "criteria": [
+    {
+      "criterion": "demand",
+      "weight": 25,
+      "rating": 0.80
+    },
+    {
+      "criterion": "accuracy",
+      "weight": 20,
+      "rating": 0.80
+    },
+    {
+      "criterion": "analysis",
+      "weight": 25,
+      "rating": 0.80
+    },
+    {
+      "criterion": "evidence",
+      "weight": 15,
+      "rating": 0.80
+    },
+    {
+      "criterion": "clarity",
+      "weight": 10,
+      "rating": 0.80
+    },
+    {
+      "criterion": "synthesis",
+      "weight": 5,
+      "rating": 0.80
+    }
+  ]
+}
+```

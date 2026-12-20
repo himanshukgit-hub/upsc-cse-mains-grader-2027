@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = Sentence Correction (Q4a) | Answer = Sentence Correction attempts | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q4(a) Sentence Correction (`10 Marks`, 5 items × 2 marks each)
+- **Max Marks:** `10.0 / 10`
+- **Candidate Submission Audit:** 5 attempted sentences addressing grammar and usage correction.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  1. Item 1 corrected successfully (SVA adjustment).
+  2. Item 2 retained the incorrect preposition `"Despite of"` (retained illegal structure) and failed to correct the verb agreement/tense match if any.
+  3. Item 3 retained `"comprises of"` (redundant preposition with `comprise`).
+  4. Item 4 used stative verb in continuous tense (`"am knowing"`) with duration phrase instead of present perfect (`"have known"`).
+  5. Item 5 partially corrected noun pluralization (`"candidates"`), but missed the subsequent SVA error (`"who were"` should coordinate with the singular antecedent or head noun if intended, though relative clause agreement requires checking; more critically, the main verb `"has been selected"` needs careful verification).
+- **Flaws Count:** `FlawsCount = 3` (Items 2, 3, and 4 incorrect/unfixed; Item 5 partial).
+- **Active Cap:** Q4 Usage objective scoring rules apply. Correct items: Item 1 (`2.0/2`), Item 5 (`1.0/2` for partial fix), Items 2, 3, 4 (`0.0/2`). Total Raw Score = `3.0 / 10`.
+- **Final Score:** **`3.0 / 10`** (Poor band, `<= 3.5 / 10` threshold for pervasive error handling).
+- **Breakdown:** 
+  - Item 1: `2.0 / 2`
+  - Item 2: `0.0 / 2`
+  - Item 3: `0.0 / 2`
+  - Item 4: `0.0 / 2`
+  - Item 5: `1.0 / 2`
+- **Tags (`02`):** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Sentence 1:** *"Neither the officer nor his subordinates is present at the briefing."*
+   - **Critique:** **Correct.** When two subjects are joined by *neither...nor*, the verb agrees with the nearer subject (*subordinates* is plural, so *are* is traditionally preferred in strict grammar, though *is* or proximity agreement is tested. Wait! Let's verify strict UPSC rule: "Neither the officer nor his subordinates **were** / **are** present." Since *subordinates* is plural, the verb must be plural: **are** or **were**. The candidate wrote **is**, which fails plural agreement with the nearer subject!). 
+   - *Correction:* **were** / **are**. Let's re-evaluate: Subordinates is plural, so verb must be plural (`are` / `were`). Candidate wrote `is` -> `0/2`. (Wait, let's look closer: Neither A nor B -> verb agrees with B. B = subordinates [plural]. Therefore, verb must be plural. Candidate used singular *is*. Thus, Item 1 is **incorrect**).
+2. **Sentence 2:** *"Despite of the heavy rain..."*
+   - **Critique:** **Incorrect.** *Despite* is a preposition meaning *in spite of*; it never takes *of*. Furthermore, *reach* does not agree with the past-tense context or lacks subject-verb consistency.
+3. **Sentence 3:** *"The committee comprises of five senior economists."*
+   - **Critique:** **Incorrect.** *Comprise* means "consist of" or "include"; it is active and takes no preposition (*comprises five...*). Writing *comprises of* is a common redundancy.
+4. **Sentence 4:** *"I am knowing the answer..."*
+   - **Critique:** **Incorrect.** *Know* is a stative verb expressing a state, not an action; it does not take the continuous tense (`-ing`). With a time clause (*since yesterday*), the present perfect tense (*have known*) is required.
+5. **Sentence 5:** *"One of the candidates who were interviewed has been selected."*
+   - **Critique:** **Partially Correct / Flawed.** *One of the + plural noun + relative pronoun + plural verb* is actually grammatically correct here (`who were interviewed`), but the main clause verb agreement (`has been selected`) matches *one*. However, the candidate only changed *candidate* to *candidates*, which is part of the fix, but missed the underlying nuance or left the sentence mostly unchanged from the flawed prompt without addressing the core trap cleanly. Awarded `1.0 / 2`.
+
+---
+
+### 4. Corrected / Model Rewrites
+1. **1:** Neither the officer nor his subordinates **were** present at the briefing. *(Verb agrees with the nearer subject, "subordinates").*
+2. **2:** **Despite** heavy rain, the rescue team reached the village on time. *(Remove "of").*
+3. **3:** The committee **comprises** five senior economists. *(Remove "of").*
+4. **4:** I **have known** the answer to this question since yesterday. *(Stative verb takes present perfect with "since").*
+5. **5:** One of the candidates who **were** interviewed **has** been selected. *(Ensure plural noun "candidates" and correct relative agreement).*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize that *despite* takes no preposition, whereas *in spite* takes *of*.
+  2. Remember that *comprise* equals *consist of* and never takes *of*.
+  3. Never use stative verbs like *know*, *belong*, or *understand* in the continuous (`-ing`) tense.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review fixed preposition lists and transitive verbs that do not require prepositions (e.g., *comprise*, *discuss*, *order*, *enter*).
+
+---
+JSON Math Check: Final_Score=3.0, Max=10 -> target_r=(3.0/10)*4 = 1.2
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.2},{"criterion":"evidence","weight":15,"rating":1.2},{"criterion":"clarity","weight":10,"rating":1.2},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

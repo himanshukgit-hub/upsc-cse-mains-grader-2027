@@ -1,0 +1,80 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text submission (Candidate Answer provided). `[Pass]`
+- **Question Available:** Prompt contains full question text and student answer. `[Pass]`
+- **Complete Submission:** Yes ("This is the complete submission."). `[Pass]`
+- **Topic Match & Fabrication Guard:** 
+  - Asked: Fluid Mechanics / Pipe Flow (Reynolds number derivation, Darcy-Weisbach head loss, volume flow rate, pumping power).
+  - Answer: Derives/states Reynolds criterion, computes $Re = 2.0 \times 10^5$, head loss $h_f = 8.155\text{ m}$, flow rate $Q = 0.01571\text{ m}^3/\text{s}$, and pumping power $1.257\text{ kW}$.
+  - Match: **Yes** (`Match=Yes`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section A (Fluid Mechanics / Pipe Flow).
+- **Topic:** Internal Pipe Flow, Reynolds Number Criterion, Darcy-Weisbach Equation, Pumping Power.
+- **Marks:** 20 Marks.
+- **Directive:** Derive, compute ($Re, h_f, Q, P_{\text{pump}}$).
+- **Audit:** Clear numerical substitution, correct formulas, proper SI unit conversions (`Pa.s`, `m`, `m/s`, `kg/m^3`, `W`). Minor missing element: The formal dimensional/physical derivation of the Reynolds criterion ($Re = \rhoVD/\mu$ from Navier-Stokes or dimensional analysis via Buckingham $\Pi$ theorem) was mentioned conceptually as "ratio of inertia to viscous forces" but lacked a formal step-by-step proof/derivation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **16.5 / 20** *(Tier 4: Good Rigor)*
+- **Breakdown:** 
+  - Setup & Reynolds Criterion Derivation: `3.0/4.0` (Ratio stated, but formal Navier-Stokes/dimensional derivation omitted)
+  - Reynolds Number & Turbulence Check: `3.5/4.0` (Accurate calculation)
+  - Darcy-Weisbach Head Loss ($h_f$): `3.5/4.0` (Correct application)
+  - Volume Flow Rate & Pumping Power: `4.0/4.0` (Exact computation and units)
+  - Unit Consistency, Diagram / Control Volume & Boxing: `2.5/4.0` (Missing CV schematic or dimensional proof derivation)
+- **Tags:** `[Missing Derivation Proof]`, `[Missing CV Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Reynolds Number & Criterion:** 
+   - Candidate states $Re = \frac{\rho V D}{\mu} = \frac{1000 \times 2.0 \times 0.10}{10^{-3}} = 2 \times 10^5$. 
+   - Evaluation: Correct. However, for a 20-mark question asking to *derive* the Reynolds criterion, the response should include a brief dimensional analysis ($\Pi$-theorem) or scale analysis of the Navier-Stokes equations:
+     $$\frac{\rho(V \cdot \nabla)V}{\mu \nabla^2 V} \sim \frac{\rho V^2 / L}{\mu V / L^2} = \frac{\rho V L}{\mu} = Re$$
+   - This omission prevents a full Topper score (`18–20/20`).
+2. **Darcy-Weisbach Head Loss:**
+   - $h_f = f \frac{L}{D} \frac{V^2}{2g} = 0.02 \times \left(\frac{200}{0.10}\right) \times \left(\frac{2.0^2}{2 \times 9.81}\right) = 40 \times 0.20387 = 8.155\text{ m}$.
+   - Evaluation: Exactly correct. Darcy friction factor $f$ is correctly applied (distinguished from Fanning $C_f = f/4$).
+3. **Volume Flow Rate & Pumping Power:**
+   - $Q = \frac{\pi}{4} D^2 V = \frac{\pi}{4} (0.1)^2 \times 2.0 = 0.015708\text{ m}^3/\text{s}$.
+   - $P_{\text{pump}} = \rho g Q h_f = 1000 \times 9.81 \times 0.015708 \times 8.155 = 1256.64\text{ W} = 1.257\text{ kW}$.
+   - Evaluation: Flawless mechanical energy balance / SFEE application.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+* **Reynolds Criterion Derivation (Inclusion for Topper level):**
+  Starting from the steady incompressible Navier-Stokes momentum equation:
+  $$\rho \left( u \frac{\partial u}{\partial x} + v \frac{\partial u}{\partial y} \right) = -\frac{\partial p}{\partial x} + \mu \left( \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} \right)$$
+  Non-dimensionalizing variables using characteristic velocity $V$, length $D$, and pressure $\rho V^2$:
+  $$u^* = \frac{u}{V}, \quad x^* = \frac{x}{D}, \quad p^* = \frac{p}{\rho V^2}$$
+  Substituting into Navier-Stokes yields:
+  $$\rho \frac{V^2}{D} \left[ u^* \frac{\partial u^*}{\partial x^*}, \dots \right] = -\frac{\rho V^2}{D} \frac{\partial p^*}{\partial x^*} + \mu \frac{V}{D^2} \left[ \nabla^{*2} u^* \right]$$
+  Dividing through by $\frac{\rho V^2}{D}$:
+  $$\text{Inertia terms} = -\frac{\partial p^*}{\partial x^*} + \left( \frac{\mu}{\rho V D} \right) \nabla^{*2} u^* = -\frac{\partial p^*}{\partial x^*} + \left(\frac{1}{Re}\right) \nabla^{*2} u^*$$
+  where **Reynolds Number** $Re = \frac{\rho V D}{\mu}$ represents the dimensionless ratio of inertial forces to viscous forces.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - *Fix 1:* Always include the formal scale/dimensional derivation of dimensionless groups ($Re$) when explicitly asked to "derive the criterion".
+   - *Fix 2:* Draw a control-volume (CV) diagram of the pipe showing upstream and downstream piezometric head drop ($\Delta h_f$).
+   - *Fix 3:* Explicitly mention flow regime transition thresholds ($Re < 2300$ laminar, $2300 < Re < 4000$ transition, $Re > 4000$ fully turbulent).
+2. **Full-Marks Blueprint (`18–20/20`):**
+   - Navier-Stokes scale analysis or Buckingham $\Pi$ dimensional analysis derivation.
+   - Clean system diagram with CV boundary and energy grade line (EGL) / hydraulic grade line (HGL) slope.
+   - Step-by-step $Re$ check, Darcy-Weisbach substitution, $Q$ calculation, and SFEE power accounting with boxed SI unit answers.
+3. **5-Min Drill for Missing Proofs:** Memorize the non-dimensionalization of momentum equations so that any requested dimensionless number ($Re, Fr, Ma, We$) can be derived from governing differential equations in under 90 seconds.
+
+---
+
+JSON Math Check: Final_Score=16.5, Max=20 -> target_r=(16.5/20)*4 = 3.30
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.3},{"criterion":"accuracy","weight":20,"rating":3.3},{"criterion":"analysis","weight":25,"rating":3.3},{"criterion":"evidence","weight":15,"rating":3.3},{"criterion":"clarity","weight":10,"rating":3.3},{"criterion":"synthesis","weight":5,"rating":3.3}]}
+```

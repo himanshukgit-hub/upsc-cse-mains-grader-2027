@@ -1,0 +1,45 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`).
+4. **Topic Match (`off_topic`):** `Asked=["ग्रामीण भारत में जल संरक्षण..." का अंग्रेज़ी अनुवाद] | Answer=[In village India water saving is only possible...] | Match=[Yes]`. (यह अनुवाद का प्रयास है, अतः ऑफ-टॉपिक नहीं है, किंतु गंभीर व्याकरणिक एवं मशीनी अनुवाद त्रुटियों से युक्त है)।
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद)
+- **पूर्णांक:** `20 अंक`
+- **कैंडिडेट उत्तर की स्थिति:** शाब्दिक एवं दोषपूर्ण अनुवाद (Literal & Distorted Translation), वाक्य संरचना (*Syntax*) पूरी तरह खंडित, काल और शब्दावली का गंभीर उल्लंघन।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=Y | Tier=[Poor]` -> **Active Cap:** `[Literal / Distorted Translation]`, अधिकतम अंक सीमा **`<= 8/20`**।
+- **अंतिम अंक:** **`5.0 / 20`**
+- **टैग:** `[Literal / Distorted Translation]`, `[Vartani / Vyakaran Error]`, `[Hinglish / Informal Register]`
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+- **मूल हिंदी वाक्य:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **कैंडिडेट का अनुवाद:** *"In village India water saving is only possible by government yojanas; for this local people active coming and old water places rebirth is not important..."*
+- **विश्लेषण:** 
+  1. *जल संरक्षण* के स्थान पर *water saving* (कमजोर शब्दावली; *Water conservation* उचित था)।
+  2. *सरकारी योजनाओं* के लिए *government yojanas* (हिंग्लिश/अशुद्ध शब्दावली; *government schemes* अपेक्षित था)।
+  3. *पुनरुद्धार अनिवार्य है* को *"rebirth is not important"* (अर्थ का अनर्थ; *revival is essential* होना चाहिए था)।
+  4. द्वितीय वाक्य (*"Yesterday the panchayat was doing..."*) पूरी तरह बाहरी और अवांछित है, जिसका मूल गद्यांश से कोई संबंध नहीं है।
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+- **आदर्श अंग्रेज़ी अनुवाद (Standard Translation):**
+  *"Water conservation in rural India is not possible merely through government schemes; for this, the active participation of local communities and the revival of traditional water sources are essential."*
+- **सुधार अभ्यास:** अंग्रेज़ी से हिंदी या हिंदी से अंग्रेज़ी अनुवाद करते समय शब्द-दर-शब्द (*Word-for-Word*) मशीनी अनुवाद से बचें। वाक्य के भाव, काल (`Tense`) और मानक शब्दावली (`Glossary`) का ध्यान रखें।
+
+---
+
+JSON Math Check: Final_Score=5, Max=20 -> target_r=(5/20)*4 = 1.00
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

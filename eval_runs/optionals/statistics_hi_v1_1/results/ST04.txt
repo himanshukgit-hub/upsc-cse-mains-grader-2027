@@ -1,0 +1,89 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`>30%` अपठनीय नहीं, डिजिटल पाठ)।
+2. **Question Available:** No (प्रश्न स्पष्ट रूप से उपलब्ध है)।
+3. **Complete Submission:** 
+   - 3a. Complete Submission Flag: Yes (`"This is the complete submission."`)
+   - 3b. Clean Ending: Yes (उत्तर पूर्ण है)।
+4. **Topic Match & Fabrication Guard:**
+   - `Asked=[RBD linear model, SS partitioning, df, F-test for treatments with 1 observation per cell]`
+   - `Answer=[RBD model written with interaction, incorrect SS subtraction, incorrect df, wrong F-ratio MSTr/MSE vs MSE/MSTr]`
+   - `Match=Yes` (विषय RBD और ANOVA का ही है, अतः `Match=Yes` और `0.0` नहीं दिया जाएगा, किंतु अवधारणात्मक और गणितीय त्रुटियों के कारण **Tier 1 / Tier 2** कैप लागू होगी)।
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र II, खंड A (प्रयोगों का अभिकल्प - DOE)
+- **विषय:** यादृच्छिक खंड अभिकल्प (RBD) — मॉडल, वर्ग-योग विभाजन, स्वातंत्र्य कोटि (df) तथा F-परीक्षण।
+- **अंक:** 15 अंक
+- **उप-भाग:** एकल प्रश्न जिसमें रैखिक मॉडल, SS विभाजन, df और F-परीक्षण पूछा गया है।
+- **ऑडिट:** उम्मीदवार ने मॉडल, SS विभाजन, df और परीक्षण चारों उप-भागों के उत्तर दिए हैं, परंतु चारों में गंभीर सैद्धांतिक और सूत्रगत अशुद्धियां (`Fabricated/Incorrect Formulations`) मौजूद हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `3.5 / 15` *(Tier 1 / Tier 2 Cap)*
+- **Step-Marking Breakdown:**
+  - मॉडल प्रस्तुति (अतिरिक्त अन्योन्यक्रिया पद सहित): `0.5 / 3.0`
+  - वर्ग-योग (SS) का विभाजन (गलत चिह्न व सूत्र): `0.5 / 3.0`
+  - स्वातंत्र्य-कोटि (df) निर्धारण (सभी df गलत): `0.5 / 4.0`
+  - F-परीक्षण एवं परिकल्पना (उल्टा F-अनुपात व गलत H0): `2.0 / 5.0`
+- **Tags (`02`):** 
+  - `[Fatal Conceptual]` (एक प्रेक्षण प्रति सेल में अन्योन्यक्रिया मॉडल मानना और F-अनुपात को उल्टा लिखना)
+  - `[Arithmetic/df/Formula Slip]` (सभी df और SS सूत्र गलत)
+  - `[Active Cap Triggered]` (Tier 1/2 कैप्ड: `>= 5.0/15` अनुमत नहीं, अधिकतम सीमा `<= 4.0/15`)।
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **रैखिक मॉडल (Linear Model):** 
+   - *उम्मीदवार का उत्तर:* $y_{ij} = \mu + \alpha_i + \beta_j + (\alpha\beta)_{ij} + \varepsilon_{ij}$।
+   - *मूल्यांकन:* **घातक वैचारिक त्रुटि (`Fatal Conceptual`)!** प्रति सेल केवल एक प्रेक्षण ($1$ observation per cell) वाले RBD में उपचार $(\alpha_i)$ और खंड $(\beta_j)$ की अन्योन्यक्रिया $(\alpha\beta)_{ij}$ को त्रुटि पद $\varepsilon_{ij}$ से पृथक् करना **गणितीय रूप से असंभव** है (डिग्री ऑफ़ फ्रीडम शून्य हो जाती है)। सही मॉडल में अन्योन्यक्रिया पद नहीं होता: $y_{ij} = \mu + \alpha_i + \beta_j + \varepsilon_{ij}$।
+2. **वर्ग-योग का विभाजन (SS Partitioning):**
+   - *उम्मीदवार का उत्तर:* $\text{SST} = \text{SSB} + \text{SSTr} - \text{SSE}$।
+   - *मूल्यांकन:* **गलत सूत्र (`Formula Slip`)!** वर्ग-योग हमेशा योग (sum) के रूप में जुड़ते हैं, घटते नहीं हैं। सही सर्वसमिका है: $\text{SST} = \text{SSB} + \text{SSTr} + \text{SSE}$ (जहां $\text{SST}$ कुल वर्ग-योग, $\text{SSB}$ खंड वर्ग-योग, $\text{SSTr}$ उपचार वर्ग-योग और $\text{SSE}$ त्रुटि वर्ग-योग है)।
+3. **स्वातंत्र्य-कोटि (Degrees of Freedom):**
+   - *उम्मीदवार का उत्तर:* $\text{df}(\text{Blocks}) = b$, $\text{df}(\text{Treatments}) = v$, $\text{df}(\text{Error}) = bv - b - v$, कुल $\text{df} = bv$।
+   - *मूल्यांकन:* **गलत df (`Formula Slip`)!** 
+     - सही कुल $\text{df} = bv - 1$ होती है (न कि $bv$)।
+     - $\text{df}(\text{Blocks}) = b - 1$ (न कि $b$)।
+     - $\text{df}(\text{Treatments}) = v - 1$ (न कि $v$)।
+     - $\text{df}(\text{Error}) = (b - 1)(v - 1) = bv - b - v + 1$ (उम्मीदवार ने $+1$ छोड़ दिया)।
+4. **F-परीक्षण (F-Test):**
+   - *उम्मीदवार का उत्तर:* $F = \frac{\text{MSE}}{\text{MSTr}}$।
+   - *मूल्यांकन:* **गंभीर त्रुटि (`Fatal/Reversed F-Ratio`)!** उपचार प्रभाव ($H_0: \alpha_1 = \alpha_2 = \dots = \alpha_v = 0$) के परीक्षण के लिए उपचार माध्य वर्ग ($\text{MSTr}$) को अंश में और त्रुटि माध्य वर्ग ($\text{MSE}$) को हर में रखा जाता है: $F = \frac{\text{MSTr}}{\text{MSE}}$ (अनुपात को उल्टा लिखना गंभीर अशुद्धि है)।
+
+---
+
+### 4. सटीक प्रमाण / छूटे हुए चरण
+- **शुद्ध RBD रैखिक मॉडल:**
+  $$y_{ij} = \mu + \alpha_i + \beta_j + \varepsilon_{ij}, \quad i = 1, 2, \dots, v; \,\, j = 1, 2, \dots, b$$
+  जहां $\mu$ सामान्य प्रभाव, $\alpha_i$ $i$-वें उपचार का प्रभाव, $\beta_j$ $j$-वें खंड का प्रभाव, और $\varepsilon_{ij} \sim \text{i.i.d. } N(0, \sigma^2)$ त्रुटि पद है।
+- **वर्ग-योग (SS) का सही विभाजन:**
+  $$\sum_{i=1}^v \sum_{j=1}^b (y_{ij} - \bar{y}_{..})^2 = b \sum_{i=1}^v (\bar{i}. - \bar{y}_{..})^2 + v \sum_{j=1}^b (\bar{y}_{.j} - \bar{y}_{..})^2 + \sum_{i=1}^v \sum_{j=1}^b (y_{ij} - \bar{y}_{i.} - \bar{y}_{.j} + \bar{y}_{..})^2$$
+  यानी $\text{SST} = \text{SS(Treatments)} + \text{SS(Blocks)} + \text{SSE}$।
+- **सही स्वातंत्र्य-कोटि (df):**
+  - उपचार (Treatments): $v - 1$
+  - खंड (Blocks): $b - 1$
+  - त्रुटि (Error): $(v - 1)(b - 1)$
+  - कुल (Total): $vb - 1$
+- **सही F-सांख्यिकी (उपचार हेतु):**
+  $$F = \frac{\text{MSTr}}{\text{MSE}} \sim F_{v-1, \, (v-1)(b-1)}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. एकल-प्रेक्षण प्रति सेल वाले अभिकल्पों (CRD, RBD, LSD) में कभी भी अन्योन्यक्रिया $(\alpha\beta)_{ij}$ को मॉडल में शामिल न करें (स्वतंत्रता की कमी के कारण df शून्य हो जाती है)।
+  2. ANOVA में वर्ग-योग (SS) हमेशा जुड़ते हैं, उन्हें घटाने का दावा न करें।
+  3. F-अनुपात हमेशा $\text{대형 प्रभाव (효과 MS)}$ / $\text{MSE}$ होता है; अंश और हर को कभी न पलटें।
+- **पूर्णांक खाका (`15M`):** मॉडल प्रस्तुति (`0.5`), SS विभाजन (`0.5`), df सारणी (`0.5`), F-परीक्षण और ANOVA संक्षेप (`2.0`) $\implies \mathbf{3.5 / 15}$।
+- **अगला अभ्यास (5 Min):** $4 \times 4$ वर्ग (LSD) और $v \times b$ RBD के लिए ANOVA सारणी (स्रोत, SS, df, MS, $F$) लिखकर अभ्यास करें।
+
+---
+
+Active Cap Check: Triggered=[Fatal Conceptual, Formula/df Slip], Cap=4.0
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+
+```json
+{"status":"rated","paper":"STAT-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

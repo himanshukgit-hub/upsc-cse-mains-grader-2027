@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes — candidate response is fully legible and clear text.
+2. **Question Available:** Yes — the question prompt and candidate answer are fully provided.
+3. **Complete Submission:** Yes — explicit prompt states `"This is the complete submission."` and the answer includes a structured conclusion/escalation.
+4. **Topic Match:** `Asked = [Eclampsia emergency management & stepwise PPH protocol bridging P1 pathophysiology and pharmacology] | Answer = [Eclampsia pathophysiology, Pritchard regimen MgSO4, Labetalol/Nifedipine, PPH 4 Ts, E-MOTIVE, uterotonics with contraindications, surgical escalation] | Match = [Yes]`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper II — Section B (General Surgery, Obstetrics & Gynaecology, Community Medicine)
+- **Topic:** Obstetric Emergencies: Eclampsia & Postpartum Hemorrhage (PPH) with P1 Pathophysiological Bridge
+- **Marks / Word Limit:** 20 Marks / 300 Words
+- **Directive:** Outline emergency management, stepwise PPH protocol, and bridge Paper I pathophysiology and pharmacology.
+- **Sub-Parts Audited:** 
+  1. P1 Pathophysiology bridge (spiral artery remodeling, sFlt-1).
+  2. Eclampsia emergency protocol (Pritchard regimen, MOA, monitoring, antidote, BP management).
+  3. Stepwise PPH protocol (4 Ts, E-MOTIVE bundle, uterotonic contraindications in eclampsia like ergometrine, surgical escalation).
+- **Visuals / Diagrams Present:** Flowchart structure and 4 Ts bulleted algorithmic layout.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `15.5 / 20.0` (Topper-Grade)
+- **Breakdown:** 
+  - Demand Fulfillment: `3.1 / 4.0`
+  - Accuracy & Precision: `3.1 / 4.0`
+  - Clinical Analysis & Workup: `3.1 / 4.0`
+  - Evidence & Pharmacological Integration: `3.1 / 4.0`
+  - P1↔P2 Synthesis & Clarity: `3.1 / 4.0`
+- **Pitfall Tags:** None. (Exemplary integration of clinical guidelines, pharmacological mechanisms, and Paper I bridging).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately frames eclampsia and PPH as maternal mortality drivers in India, establishing immediate clinical gravity.
+- **Pathophysiology Bridge:** Superbly links failure of extravillous trophoblast invasion and anti-angiogenic sFlt-1 release to endothelial dysfunction and PRES—demonstrating exact Paper I bridging.
+- **Eclampsia Protocol:** Flawlessly details the Pritchard regimen (`14 g` loading, `5 g` IM maintenance), NMDA-antagonism/calcium-channel-blocking MOA, toxicity safety triad (patellar reflex, RR, urine output), and `10%` Calcium Gluconate antidote. Correctly flags contraindication of ACEi/ARBs.
+- **PPH Protocol & Pharmacology:** Correctly categorizes the 4 Ts (Tone 70%), integrates the WHO E-MOTIVE bundle and Tranexamic acid timing, and **crucially highlights the precise pharmacological contraindication of Ergometrine in hypertensive eclampsia** while selecting Carboprost/Misoprostol and surgical escalation (Bakri balloon to B-Lynch).
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Uterine Atone Specifics:** Mentioning exact doses of continuous oxytocin infusion (`40 U` in `500 mL` crystalloid at `125 mL/hr`).
+2. **Coagulopathy Lab Markers:** Rapid bedside clot observation test (WBCT-20) and fibrinogen degradation product monitoring in massive PPH.
+3. **Magnesium Sulfate Alternate:** Zuspan IV regimen (`4 g` loading over `20 min`, then `1 g/hr` IV infusion) as an alternative to deep IM injections.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Add continuous oxytocin infusion rate details for the maintenance phase.
+  2. Mention WBCT-20 as a rapid bedside screening test for hypofibrinogenemia during PPH.
+  3. Include maternal oxygen saturation and arterial blood gas monitoring parameters during severe eclampsia resuscitation.
+- **Topper Skeleton (300-Word Architecture):**
+  - *Heading 1: P1 Pathophysiology* (Spiral arteries + sFlt-1).
+  - *Heading 2: Eclampsia Protocol* (Stabilization + Pritchard MgSO4 + Labetalol).
+  - *Heading 3: PPH Management* (4 Ts + E-MOTIVE + Ergometrine Contraindication + Surgical Escalation).
+- **Next-Attempt Drill (5 Min):** Practice drawing the rapid emergency checklist connecting preeclampsia seizures to immediate MgSO4 loading and the WHO E-MOTIVE PPH algorithm within 5 minutes without missing pharmacological contraindications.
+
+---
+
+JSON Math Check: Final_Score=15.5, Max=20 -> target_r=(15.5/20)*4 = 3.10
+```json
+{"status":"rated","paper":"MED-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.1},{"criterion":"accuracy","weight":20,"rating":3.1},{"criterion":"analysis","weight":25,"rating":3.1},{"criterion":"evidence","weight":15,"rating":3.1},{"criterion":"clarity","weight":10,"rating":3.1},{"criterion":"synthesis","weight":5,"rating":3.1}]}
+```

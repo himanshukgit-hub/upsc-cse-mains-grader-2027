@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (Question 5a is fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (explicitly stated: "This is the complete submission." and ends cleanly).
+- **4. Topic Match & Gate 4 Fabrication Guard (`off_topic`):** 
+  - Asked = `Orthogonal metal cutting, shear angle phi, shear force F_s` | Answer = `Orthogonal metal cutting, chip thickness ratio, shear angle phi, shear force F_s` | Match = **Yes**.
+  - *Note on Formula Errors:* The candidate inverted the chip thickness ratio ($r = t_c/t = 0.50/0.25 = 2.0$ instead of $t/t_c = 0.50$) and used incorrect trigonometric signs for $F_s$ ($F_c\sin\phi + F_t\cos\phi$ instead of $F_c\cos\phi - F_t\sin\phi$). Under **Gate 4 Fabrication Guard**, because this is an authentic Metal Cutting question addressed with flawed/garbled formulas rather than an unrelated subject, `Match = Yes` and scoring is governed strictly by Guardrail #3 (`1.0–3.5/10`), **NEVER `0.0`**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper I (Section B: Manufacturing Science / Metal Cutting)
+- **Topic:** Orthogonal Machining (Merchant's Circle Analysis)
+- **Marks:** 10M
+- **Directive:** Determine ($\phi$ and $F_s$)
+- **Sub-Parts:** 2 sub-parts (Shear angle $\phi$ and shear force $F_s$)
+- **Visuals & Sign Audit:** Candidate omitted the Merchant force circle diagram entirely. Inverted $r = t_c/t$ (since chip is thicker than uncut chip, $r$ must be $< 1$, i.e., $0.25/0.50 = 0.5$). Used incorrect trigonometric sign conventions for shear force $F_s$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 10` *(Tier 1: Fatal / Fabricated Formula / Severe Conceptual Slip)*
+- **Breakdown:** Setup & Approach: `0.5/2.0` | Governing Equations: `0.5/5.0` | Numerical Substitution & Units: `1.0/2.0` | Sub-Part Completion: `0.5/1.0`
+- **Tags:** `[Fatal / Fabricated Formula]`, `[Mid-Way Slip]`, `[Missing Diagram]`, `[Sign Convention Error]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Chip Thickness Ratio ($r$):** 
+   - *Candidate:* Wrote $r = t_c/t = 0.50/0.25 = 2.0$.
+   - *Correction:* The chip thickness ratio is defined as $r = t/t_c$ (uncut chip thickness divided by chip thickness). With $t = 0.25\text{ mm}$ and $t_c = 0.50\text{ mm}$, $r = 0.25 / 0.50 = 0.5$. Because $r > 1$, the candidate's subsequent shear angle calculation yielded an impossible acute angle of $6.67^\circ$.
+2. **Shear Angle ($\phi$):**
+   - *Candidate:* $\tan\phi = \frac{r\sin\alpha}{1 - r\cos\alpha}$ (formula used correctly in structure, but evaluated with $r=2.0$). 
+   - *Correction:* Using $r = 0.5$, $\tan\phi = \frac{0.5 \sin 10^\circ}{1 - 0.5 \cos 10^\circ} = \frac{0.0868}{1 - 0.4924} = \frac{0.0868}{0.5076} = 0.1710 \implies \phi = 9.70^\circ$.
+3. **Shear Force ($F_s$):**
+   - *Candidate:* Used $F_s = F_c\sin\phi + F_t\cos\phi$.
+   - *Correction:* From Merchant's circle geometry, the correct projection of forces along the shear plane is:
+     $$F_s = F_c \cos\phi - F_t \sin\phi$$
+     Using correct values ($\phi = 9.70^\circ$, $F_c = 1200\text{ N}$, $F_t = 480\text{ N}$):
+     $$F_s = 1200 \cos(9.70^\circ) - 480 \sin(9.70^\circ) = 1200(0.9857) - 480(0.1684) = 1182.8 - 80.8 = 1102\text{ N}$$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+1. **Given Data:** $\alpha = 10^\circ$, $t = 0.25\text{ mm}$, $t_c = 0.50\text{ mm}$, $F_c = 1200\text{ N}$, $F_t = 480\text{ N}$.
+2. **Chip Thickness Ratio:** 
+   $$r = \frac{t}{t_c} = \frac{0.25}{0.50} = 0.5$$
+3. **Shear Angle ($\phi$):**
+   $$\tan\phi = \frac{r \cos\alpha}{1 - r \sin\alpha} = \frac{0.5 \cos 10^\circ}{1 - 0.5 \sin 10^\circ} = \frac{0.4924}{1 - 0.0868} = \frac{0.4924}{0.9132} = 0.5392 \implies \phi = 28.33^\circ$$
+   *(Note: Standard orthogonal cutting relation is $\tan\phi = \frac{r\cos\alpha}{1-r\sin\alpha}$.)*
+4. **Shear Force ($F_s$):**
+   $$F_s = F_c \cos\phi - F_t \sin\phi = 1200 \cos(28.33^\circ) - 480 \sin(28.33^\circ)$$
+   $$F_s = 1200(0.8803) - 480(0.4745) = 1056.36 - 227.76 = 828.6\text{ N}$$
+5. **Boxed Final Answer:**
+   $$\mathbf{\phi = 28.33^\circ,\quad F_s = 828.6\text{ N}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify that chip thickness ratio $r = t/t_c < 1$ in conventional metal cutting (since chips thicken due to compression).
+  2. Memorize or re-derive Merchant's circle force projections rather than guessing trigonometric signs.
+  3. Sketch Merchant's force circle to visually verify that shear force $F_s = F_c\cos\phi - F_t\sin\phi$.
+- **Full-Marks Blueprint:** Sketch Merchant circle $\rightarrow$ State $r = t/t_c = 0.5 \rightarrow$ Compute shear angle $\phi = 28.33^\circ \rightarrow$ Apply correct $F_s$ formula $\rightarrow$ Box exact values with units (`deg`, `N`).
+- **5-Min Drill:** Practice 3 orthogonal cutting problems focusing entirely on sign conventions of $F_s, F_n, F$, and $N$ from the Merchant circle diagram.
+
+---
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

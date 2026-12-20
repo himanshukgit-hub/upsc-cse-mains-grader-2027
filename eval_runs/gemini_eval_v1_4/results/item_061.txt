@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No` (Handwriting is legible throughout).
+2. **Question Available (`unresolved - missing question`):** `Yes` (Exact UPSC text missing; inferred from candidate's opening heading: *"The global distribution of flora and fauna is influenced by geographical, ecological and historical factors"*).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"Thus, implementation of Kunming-Montreal biodiversity framework of UN-CBD is essential to preserve biodiversity from accelerating climate change effects."`? `Yes`
+   - `3c.` `3a=Yes` and `3b=Yes` -> Proceed to grade.
+4. **Essay (`qualitative_only`):** `No` (GS-I 15-Marker structure assumed).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = *Global distribution of flora and fauna influenced by geographical, ecological, historical factors* | Image Answer Topic = *Global distribution of flora & fauna / factors influencing it / climate change impacts* | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Subject:** GS-I (Geography / Physical Geography & Biodiversity)
+- **Topic:** Global Distribution of Flora & Fauna and Influencing Factors
+- **Estimated Marks & Word Limit:** Assumed `15 Markers / ~250 words` (3-page handwritten QCAB span).
+- **Directive:** Implicitly *Discuss / Examine* the statement.
+- **Visual Audit:** Includes a world sketch map highlighting latitudinal zones, Wallace's/Weber's Line, and 5 geographic factor points + 5 climate-change challenge points. Underlining is well-managed (~10-15%).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 15` (Good / Interview-Level Answer)
+- **5-Dimension Breakdown:**
+  1. Demand & Directive Fulfillment: `2.0 / 3.5` (Covers factors and climate distribution, but slips slightly into biogeographical naming mix-ups).
+  2. Content Depth & Accuracy: `2.0 / 3.5` (Good use of examples like Weber's Line, Humboldt's enigma, and Kunming-Montreal GBF, but contains slight biological misclassifications).
+  3. Structure, Flow & Balance: `1.5 / 2.0` (Clean sequential sub-headings across 3 pages).
+  4. Presentation & Micro-Visuals: `0.7 / 1.0` (World sketch map adds value).
+  5. Word Discipline & Tone: `0.3 / 1.0` (A bit long-winded across 3 pages for a standard 15-marker).
+- **Pitfall Tags (`03`):** 
+  - `[Assertion Without Evidence]` (Minor biological nomenclature mix-up: *Echidna/Pangolin* placed near Wallace/Weber line; echidnas are monotremes endemic to Australasia, while pangolins are placental mammals found in Asia/Africa).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Directly adopts the prompt statement as a thematic thesis, establishing that biotic distribution is a dynamic interplay of abiotic and historical Earth processes.
+- **Body:** 
+  - *Geographical & Ecological Factors:* Well-mapped points covering insolation (Frigid/Torrid zones), tectonic drift (lemurs / Madagascar), and oceanic currents. 
+  - *Biogeographical Regions:* Good attempt at drawing Weber's Line and noting Humboldt's enigma (elevational/latitudinal biodiversity gradients in the Himalayas/North-East India).
+  - *Contemporary Climate Challenges:* Seamlessly transitions into climate change impacts (Arctic amplification, invasive alien species like *Prosopis juliflora*, monsoon shifts desiccating Western Ghats, and coral bleaching).
+- **Conclusion:** Strong forward-looking policy anchor citing the **Kunming-Montreal Global Biodiversity Framework (GBF)** under the UN-CBD.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Biogeographical Realms:** Explicitly reference Alfred Russel Wallace’s 6 major zoogeographical realms (Palearctic, Nearctic, Neotropical, Ethiopian, Oriental, Australian).
+- **Ecological Concepts:** Mention *Bergmann’s Rule* or *Allen’s Rule* regarding cold-climate morphological adaptations in fauna.
+- **Statutory Anchors:** India's *Biological Diversity Act, 2002* (and 2023 Amendment) and *Wildlife (Protection) Act, 1972*.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Factual Rigor in Biogeography:* Ensure exact mapping of endemic species (e.g., distinguishing monotremes/marsupials in the Australian realm from placental mammals).
+  2. *Condense Spacing:* Keep 15-markers strictly within 2.5 pages to avoid time-pressure bleeding into later questions in the actual exam hall.
+  3. *Incorporate Ecological Terminology:* Use terms like *endemism, relict species, latitudinal diversity gradient,* and *ecotone*.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Define biogeography as the bridge between climatology and evolutionary biology (*Humboldt's gradient*).
+  - *Body:* Matrix of Historical (Plate Tectonics/Wallace Line) + Ecological (Insolation/Altitude) + Anthropogenic drivers.
+  - *Conclusion:* Integrating biodiversity conservation with India's *Panchamrit* and *Mission LiFE* (`SDG 14 & 15`).
+- **Next-Attempt Drill (5 Min):** Redraw a clean 30-second conceptual world map showing Wallace's and Weber's lines with correct endemic faunal markers (marsupials vs. placental mammals).
+
+---
+JSON Math Check: Final_Score=6.5, Max=15 -> target_r=(6.5/15)*4 = 1.73
+```json
+{"status":"rated","paper":"GS-I","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

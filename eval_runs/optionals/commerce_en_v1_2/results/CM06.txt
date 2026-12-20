@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text, fully readable (`No`).
+2. **Question Available:** Prompt contains valid question text (`No`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`).
+4. **Topic Match:** 
+   - `Asked = Industrial Relations Code 2020, gig-worker social security, IR theories (Dunlop, Fox, Walton-McKersie)`
+   - `Answer = IR reforms, ease of doing business, gig-worker challenges, platforms, dialogue`
+   - `Match = Yes` (The candidate addresses the core subject matter, though at a superficial, generic level).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce & Accountancy Paper II, Section B (Industrial Relations & HRM)
+- **Topic:** Industrial Relations Code 2020 & Gig-Worker Social Security vs IR Theories
+- **Marks / Word Limit:** `15 Marks`, `250 Words` (Candidate length: `~135 words`)
+- **Directive:** *Critically Evaluate*
+- **Sub-Parts:** (1) Evaluation of IR Code 2020; (2) Gig-worker social security; (3) Application of IR Theories.
+- **Audit:** The submission is severely under length (`~135` vs `250` words) and lacks all named IR theorists (`Dunlop, Fox, Walton-McKersie`), specific statutory sections/thresholds of the IR Code 2020 (e.g., 300-worker retrenchment threshold, 14-day strike notice, Negotiating Union 51%), and the Code on Social Security 2020 (`1–2%` aggregator levy). 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 15` *(Low / Capped Baseline)*
+- **Breakdown:** 
+  - Demand & Structure: `1.2 / 4.5`
+  - Accuracy & Statutory Precision: `1.0 / 3.5`
+  - Theoretical Analysis: `0.5 / 4.0`
+  - Contemporary Application: `1.8 / 3.0`
+- **Pitfall Tags:** 
+  - `[Generic-MBA / GS-Essay]` (Hard-capped `≤45%` due to absence of IR theories and statutory codes)
+  - `[Sub-Part Ignored / Imbalanced]` (Ignored IR theoretical frameworks entirely)
+  - `[Missing Statutory / Ind AS Link]` (Omitted 2020 Code thresholds and aggregator levy details)
+  - `[Word-Limit / Time-Pressure Breach]` (Incomplete elaboration under length)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate begins with generic GS-III prose (*"Healthy industrial relations ensure industrial peace, higher output..."*) without anchoring in **John Dunlop's Systems Model** or **Alan Fox's Frames of Reference** as required by Paper II standards.
+- **Body:** Mentions consolidation of old labour laws and gig-app challenges (delivery partners, flexible hours, unstable pay). However, it completely omits the **Industrial Relations Code, 2020** provisions (such as the contentious raising of the prior-permission threshold for lay-offs from 100 to 300 workers, or the 14-day mandatory strike notice) and the **Code on Social Security, 2020** provisions regarding the `1–2%` aggregator turnover levy for gig and platform workers.
+- **Conclusion:** Ends with standard administrative advice on collaboration between government, platforms, and associations without offering a critical evaluation from pluralist or radical IR perspectives.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **John Dunlop's Systems Model (1958):** Analyzing how the IR Code 2020 alters the *context* (market constraints, technology) and *actors* (state, employers, trade unions) to produce new *web of rules*.
+2. **Alan Fox's Frames of Reference:** Contrasting the *Unitary* perspective (management and gig platforms sharing a single harmonious goal) with the *Pluralist* lens (inherent conflict of interest requiring collective bargaining and dispute resolution).
+3. **IR Code 2020 Thresholds:** Evaluating the `300-worker` retrenchment threshold and the `14-day strike notice` requirement across all establishments, which dilutes worker bargaining power.
+4. **Code on Social Security 2020:** Citing the formalization of gig/platform workers under Section 2(35) and the creation of the National Social Security Fund via a `1–2%` aggregator turnover levy (capped at `5%`).
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always anchor IR answers in at least two recognized theorists (**Dunlop & Fox**).
+  2. Memorize and cite exact statutory numbers from the 4 Labour Codes 2020 (300 workers, 14-day notice, 1-2% aggregator levy).
+  3. Expand the answer to meet the 250-word requirement by structuring arguments around pluralist vs. radical trade-off tensions.
+- **Format / Schematic Upgrade:** Draw a quick box-and-arrow diagram of **Dunlop's IR System** ($Actors \to Contexts \implies Web\ of\ Rules$) juxtaposed with **Alan Fox's Unitary-Pluralist-Radical spectrum**.
+- **5-Min Drill (#1 Tag):** `[Generic-MBA / GS-Essay]` — Practice converting generic management sentences into rigorous academic propositions (*e.g., replace "flexibility is good for workers" with "algorithmic management under platform capitalism necessitates redefining Fox's pluralist framework and operationalizing the Code on Social Security 2020's aggregator levy"*).
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=15 -> target_r=(4.5/15)*4 = 1.20
+
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.2},{"criterion":"evidence","weight":15,"rating":1.2},{"criterion":"clarity","weight":10,"rating":1.2},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

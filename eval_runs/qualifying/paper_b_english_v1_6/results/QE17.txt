@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (Clear text input provided).
+- **Gate 2 (Question Available):** Pass (Question & complete answer provided).
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes` — complete mock submission provided; `3b: Yes` — conclusion/completion present).
+- **Gate 4 (Topic Match):** `Asked=[Q4 Usage & Vocabulary 50M] | Answer=[Q4 Usage & Vocabulary 50M] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 Usage & Vocabulary (`50 Marks` total, 5 sub-sections × `10M` each).
+- **Sub-Parts Attempted:** All 5 sub-sections (`a`, `b`, `c`, `d`, `e`) fully answered.
+- **Accuracy Overview:** Exceptionally high syntactic and lexical precision throughout the candidate response, with only one minor tense adjustment error in Section `(e)(ii)` and a minor preposition slip in Section `(b)(v)`.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = N`
+  - `VerbatimLifting = N`
+  - `PervasiveGrammar = N`
+  - `OmittedSubPart = N`
+  - `FlawsCount = 1` (Minor slips in `b(v)` and `e(ii)`).
+  - **Active Cap:** `FlawsCount = 1` -> Good / Strong Tier (Max eligibility in Q4: `44–45 / 50`).
+- **Final Score:** **`44.0 / 50`** (`Distinction / Safe High Band`)
+- **Breakdown:**
+  - `Q4(a) Sentence Correction (10M):` **`10.0 / 10`** (All 5 fixed perfectly: `to`, `No sooner had he arrived than`, `much advice`, `If I were... I would`, `is poor`).
+  - `Q4(b) Prepositions (10M):` **`8.0 / 10`** (4 correct: `of`, `by`, `of`, `in`. Slip in `(v)`: candidate wrote `than` instead of `to` for `senior`).
+  - `Q4(c) Idioms in Sentences (10M):` **`10.0 / 10`** (All 5 original sentences clearly demonstrate the idioms' exact meanings with proper grammar).
+  - `Q4(d) Antonyms (10M):` **`10.0 / 10`** (All 5 accurate lexical antonyms: Permanent, Malevolent, Idealistic, Aggravate, Polite/Devious).
+  - `Q4(e) Rewrite as Directed (10M):` **`6.0 / 10`** (Correct: `(i)`, `(iii)`, `(iv)`. Slip in `(ii)`: reported speech tense sequence shifted `is leaving` to `is leaving then` instead of `was leaving then`. Slip in `(v)`: question tag for "Let us" is `shall we`, not `will you`).
+- **Pitfall Tags:** `[Idiom / Preposition Misuse]` (minor preposition slip in `b(v)`).
+
+---
+
+### 3. Section-by-Section Critique
+1. **Q4(a) Sentence Correction:** Exemplary identification and correction of fixed prepositions (`prefer...to`), correlative inversion (`No sooner had he arrived than`), uncountable noun singular agreement (`advice`), subjunctive conditional (`If I were... I would`), and collective head-noun SVA (`The quality... is`). Full marks (`10/10`).
+2. **Q4(b) Prepositions:** Items `(i)`, `(ii)`, `(iii)`, and `(iv)` correctly identified fixed prepositions (`oblivious of`, `abide by`, `acquitted of`, `indulge in`). However, item `(v)` incorrectly used `than` with `senior` instead of the mandatory Latin prepositional pairing `to` (`senior to me`). Score: `8/10`.
+3. **Q4(c) Idioms:** All sentences are contextually rich, grammatically pristine, and successfully prove semantic comprehension of the idioms without sounding forced or textbook-derived. Full marks (`10/10`).
+4. **Q4(d) Antonyms:** Precise lexical opposites provided with exact part-of-speech matching (`Ephemeral` $\to$ Permanent; `Benevolent` $\to$ Malevolent; `Pragmatic` $\to$ Idealistic; `Mitigate` $\to$ Aggravate; `Candid` $\to$ Polite/Reserved). Full marks (`10/10`).
+5. **Q4(e) Sentence Transformation:** Active-to-passive, `too...to` to `so...that`, and affirmative-to-negative transformations were executed accurately. However, two standard conversion rules were missed:
+   - In indirect speech `(ii)`, the reporting verb is in the past (`She said`), so the present continuous tense (`am leaving`) must shift to the past continuous (`was leaving`), not remain present (`is leaving then`).
+   - In question tags `(v)`, suggestions starting with "Let us" (Let's) always take the auxiliary **`shall we`**, never `will you`. Score: `6/10`.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Q4(b)(v) Correction:** He is **senior to** me (NOT *senior than*).
+- **Q4(e)(ii) Correction:** She said **that she was leaving then** (Tense sequence shift: present continuous $\to$ past continuous).
+- **Q4(e)(v) Correction:** Let us go for a walk, **shall we?** (Standard auxiliary rule for First-Person plural cohort suggestions).
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Master Latin Comparative Adjectives:** Remember that Latin-derived adjectives ending in *-or* (`senior`, `junior`, `superior`, `inferior`, `prior`, `posterior`) take **`to`**, never `than`.
+2. **Strict Tense Backshifting in Indirect Narration:** When the reporting verb is in the past tense, shift all present tenses in direct speech into their corresponding past equivalents.
+3. **Memorize Special Question Tags:** `Let us` (Let's) takes **`shall we`**, whereas imperative requests (`Open the door`) take **`will you / won't you`**.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review fixed preposition pairs and imperative/cohort question tags before exam day.
+
+---
+
+### JSON Math Check & Output
+- **Final Score:** `44.0`, **Max Marks:** `50`.
+- **Target Ratio Calculation:** `(44.0 / 50) * 4 = 3.52` (rounded to `3.5` for standard integer-weighted JSON criteria).
+- **Weight Distribution:** demand `25` (rating `3.5`), accuracy `20` (rating `3.5`), analysis `25` (rating `3.5`), evidence `15` (rating `3.5`), clarity `10` (rating `3.5`), synthesis `5` (rating `3.5`).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":3.5},{"criterion":"accuracy","weight":20,"rating":3.5},{"criterion":"analysis","weight":25,"rating":3.5},{"criterion":"evidence","weight":15,"rating":3.5},{"criterion":"clarity","weight":10,"rating":3.5},{"criterion":"synthesis","weight":5,"rating":3.5}]}
+```

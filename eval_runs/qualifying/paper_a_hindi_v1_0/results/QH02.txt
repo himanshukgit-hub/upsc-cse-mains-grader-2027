@@ -1,0 +1,45 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `Pass` (पाठ स्पष्ट है)।
+2. **Question Available:** `Pass` (प्रश्न उपलब्ध है)।
+3. **Complete Submission:** `3a: Yes` (पूर्ण सबमिशन)। `3b: Yes` (समापन)।
+4. **Topic Match:** **`Match=No`**
+   - **Asked:** Q4 English to Hindi Translation of a specific governance passage ("Effective Panchayati Raj institutions are...").
+   - **Answer:** Candidate provided an unrelated descriptive paragraph about the Taj Mahal ("ताजमहल का निर्माण मुगल सम्राट शाहजहाँ ने...").
+   - **Verdict:** पूर्णतः अप्रासंगिक (Off-Topic). अभ्यर्थी ने प्रश्न के अनुवाद के स्थान पर ताजमहल पर एक निबंध लिख दिया है।
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q4 (अंग्रेज़ी से हिंदी अनुवाद)
+- **पूर्णांक:** 20 अंक
+- **विषय-वस्तु मिलान:** `Match=No` (प्रश्न से पूर्णतः असंबद्ध सामग्री)।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **अंतिम अंक:** `0.0 / 20`
+- **सक्रिय कैप:** पूर्णतः ऑफ-टॉपिक होने के कारण अंक `0` पर सीमित।
+- **टैग:** `[Off-Topic / Irrelevant Response]`, `[Literal / Distorted Translation Breach]`
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+- **समीक्षा:** UPSC CSE मुख्य परीक्षा के अनिवार्य हिंदी प्रश्न-पत्र में Q4 के अंतर्गत दी गई अंग्रेज़ी सामग्री का सटीक हिंदी अनुवाद अपेक्षित होता है। किंतु अभ्यर्थी ने प्रश्न की माँग के विपरीत 'ताजमहल' पर एक सामान्य अनुच्छेद लिख दिया है। मूल्यांकन निर्देश (Step 0 - Topic Match) के अनुसार, यदि उत्तर पूर्णतः असंबद्ध हो, तो अंक `0` प्रदान किए जाते हैं।
+
+---
+
+### 4. मानक उन्नयन एवं आदर्श अनुवाद
+**मूल अंग्रेज़ी गद्यांश:**
+> *"Effective Panchayati Raj institutions are the cornerstone of rural sanitation and decentralized water management. When gram sabhas actively audit local expenditure, public service delivery becomes transparent and responsive."*
+
+**आदर्श हिंदी अनुवाद:**
+> "प्रभावी पंचायती राज संस्थाएँ ग्रामीण स्वच्छता और विकेन्द्रीकृत जल प्रबंधन की आधारशिला हैं। जब ग्राम सभाएँ सक्रिय रूप से स्थानीय व्यय का लेखा-परीक्षण (ऑडिट) करती हैं, तो जनसेवा वितरण पारदर्शी और उत्तरदायी बन जाता है।"
+
+---
+
+### JSON Math Check & Output
+JSON Math Check: Final_Score=0, Max=20 -> target_r=(0/20)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

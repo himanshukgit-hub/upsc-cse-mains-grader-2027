@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No). Text is clean and fully readable.
+2. **Question Available:** No (`unresolved - missing question` = No). Question text is explicitly provided in the prompt.
+3. **Complete Submission:** Yes (`pending - incomplete submission` = No). The candidate's answer is fully provided and marked as complete.
+4. **Topic Match:** Yes (`off_topic` = No). 
+   - Asked = `Herzberg's Two-Factor Theory and Dave Ulrich's HRBP model in retaining Gen-Z engineering talent in Indian IT/GCC enterprises`
+   - Answer = `Discusses Gen-Z engineer retention, compensation, wellness perks, and HR acting as strategic partners`
+   - Match = `Yes` *(Note: While it matches the broad topic, it lacks specific theoretical architecture and named constructs, triggering the Generic MBA Trap guardrail).*
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Paper I, Section A (OB & HRM).
+- **Topic:** Motivation (Herzberg's Two-Factor Theory) & Strategic Human Resource Management (Dave Ulrich's HRBP 4-Role Model).
+- **Marks / Word Limit:** 10 Marks / ~150 words.
+- **Directive:** Evaluate.
+- **Sub-Parts:** (1) Herzberg's Two-Factor Theory application; (2) Dave Ulrich's HRBP model application; (3) Retention of Gen-Z engineering talent in Indian IT/GCC enterprises.
+- **Audit Findings:** The response is entirely descriptive and conversational. It completely omits Herzberg's explicit constructs (*Hygiene vs. Motivators, KITA critique*) and Dave Ulrich's *4 HRBP Roles* (*Strategic Partner, Administrative Expert, Employee Champion, Change Agent*). No scholarly anchors, quantitative models, or comparative framework are present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Low / Capped / Generic MBA Trap)*
+- **Breakdown:** 
+  - Demand Fulfillment: `0.9 / 2.5`
+  - Conceptual Accuracy: `0.8 / 2.0`
+  - Analytical Depth: `0.8 / 2.5`
+  - Empirical/Case Evidence: `0.4 / 1.5`
+  - Structure & Clarity: `0.4 / 1.0`
+  - Synthesis & P1↔P2 Bridge: `0.2 / 0.5`
+- **Pitfall Tags:** 
+  - `[Generic MBA / GS-Essay Trap]` *(Capped at `<=45%` due to conversational business-school jargon without named scholarly frameworks)*
+  - `[Descriptive / Zero Mechanism]` *(Lists perks and general HR goals without explaining the causal psychological mechanism driving Gen-Z retention)*
+  - `[Missing Matrix / Quant Table]` *(Omits a comparative or functional mapping matrix between Herzberg drivers and Ulrich roles)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens with a generic business-school platitude (*"In today's fast-changing tech industry..."*) rather than defining Herzberg's content-based motivational framework or Ulrich's strategic architecture.
+- **Body & Theoretical Mechanism:** 
+  - *Herzberg:* Fails to distinguish between *Hygiene factors* (pay, hybrid schedules, wellness perks) which merely remove job dissatisfaction, and *Motivators* (challenging coding work, ownership, recognition) which drive true Gen-Z engineering engagement. 
+  - *Ulrich HRBP Model:* Vaguely mentions HR acting as "strategic partners," but completely omits Ulrich's 4-role taxonomy (*Strategic Partner, Administrative Expert, Employee Champion, Change Agent*) and how they translate to modern Indian Global Capability Centres (GCCs).
+- **Conclusion:** Ends with a generic statement on productivity and inclusive workplace culture without providing a managerial decision rule or synthesis.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Herzberg's Two-Factor Architecture:** Explicitly categorizing salary and hybrid work as *Hygiene factors* (threshold requirements for Gen-Z) vs. autonomy, tech stack mastery, and accelerated career growth as *Motivators*.
+2. **Dave Ulrich's 4 HRBP Roles Matrix:** Mapping HR functions into the 2x2 grid (*Processes vs. People* $\times$ *Operational/Transactional vs. Strategic*), emphasizing *Employee Champion* (upskilling Gen-Z) and *Strategic Partner* (aligning tech talent with business agility).
+3. **P1 ↔ P2 Bridge:** Linking P1 motivational incentives and SHRM architectures to P2 Strategic Management frameworks (*Barney's VRIO human capital resource*).
+4. **Indian IT/GCC Grounding:** Citing specific Indian tech talent dynamics (e.g., Bengaluru/Pune GCC scaling, TCS/Infosys skill-premium retention, and Gen-Z demand for continuous learning platforms over legacy appraisal cycles).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Name and Define Theorists:* Always explicitly cite Herzberg (*Hygiene vs. Motivators*) and Dave Ulrich (*4-Role HRBP Taxonomy*) in the opening 30 words.
+  2. *Incorporate a 2x2 or Comparative Matrix:* Contrast Herzberg's intrinsic/extrinsic drivers against Ulrich's operational/strategic HR roles.
+  3. *Contextualize for Gen-Z and GCCs:* Replace generic wellness perks with concrete Gen-Z engineering drivers (e.g., GenAI tool access, hackathons, rapid equity/ESOP vesting, and mental health support).
+- **Matrix / Quant Blueprint:**
+  | Dimension | Herzberg's Two-Factor Theory | Dave Ulrich's HRBP Model |
+  | :--- | :--- | :--- |
+  | **Unit of Analysis** | Individual job satisfaction & motivational drivers | Enterprise HR architecture & strategic alignment |
+  | **Key Constructs** | Hygiene factors vs. Motivators | Strategic Partner, Change Agent, Admin Expert, Employee Champion |
+  | **Gen-Z Application** | Base pay/flexibility prevents attrition; technical mastery drives engagement | HR builds agile upskilling pathways and purpose-driven culture |
+- **5-Min Drill (`[Generic MBA / GS-Essay Trap]`):** Never write conversational management answers that read like General Studies essays. Every 10M/15M answer in UPSC Management Optional **must** anchor itself in named scholars, formal theoretical constructs, and Indian corporate realities.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40.
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.40},{"criterion":"accuracy","weight":20,"rating":1.40},{"criterion":"analysis","weight":25,"rating":1.40},{"criterion":"evidence","weight":15,"rating":1.40},{"criterion":"clarity","weight":10,"rating":1.40},{"criterion":"synthesis","weight":5,"rating":1.40}]}
+```

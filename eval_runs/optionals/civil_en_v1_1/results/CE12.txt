@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`status="pending - illegible"`):** Pass. Digital transcript is clear.
+- **Question Available (`status="unresolved - missing question"`):** Pass. Question text and candidate answer are fully provided.
+- **Complete Submission (`status="pending - incomplete submission"`):** Prompt explicitly states: `"This is the complete submission."` (3a: Yes, 3b: Yes). Pass.
+- **Topic Match & Fabrication Guard (`off_topic`):**
+  - `Asked = [Wastewater BOD kinetics, dilution factor, ultimate BOD L0, temperature correction k_T] | Answer = [Exact same BOD formulas and steps] | Match = [Yes]`.
+  - No fabrication guard triggered. Valid Civil Engineering environmental engineering calculation.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section B (Environmental Engineering / Wastewater Engineering).
+- **Topic:** BOD kinetics, dilution technique, ultimate carbonaceous oxygen demand ($L_0$), temperature correction ($\theta = 1.047$).
+- **Marks:** 15 Marks.
+- **Sub-Parts:** 3 sub-parts: (i) $BOD_5$ at $20^\circ\text{C}$, (ii) Ultimate BOD $L_0$, (iii) $BOD_5$ at $27^\circ\text{C}$.
+- **Audit:** Candidate computes part (i) and part (ii) correctly, but makes a base-10 vs base-$e$ consistency slip in part (iii) ($e^{-kt}$ used instead of $10^{-kt}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`11.0 / 15`** *(Tier 4: Good / Solid Engineering, minor base-$e$ vs base-10 slip in part iii)*
+- **Breakdown:** `Demand: 4.5/4.5 | Accuracy: 3.0/4.0 | Analysis: 2.0/3.0 | Evidence: 1.0/2.0 | Clarity: 0.5/1.0 | Synthesis: 0.0/0.5`
+- **Tags (`03`):** `[Unit / Sign / Arithmetic Slip]`, `[Base-10 vs Base-e Inconsistency in BOD Formula]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Part (i) — $BOD_5$ at $20^\circ\text{C}$:**
+   - Formula: $\text{BOD}_5 = [(DO_i - DO_5) - \text{blank drop}] \times \text{DF}$.
+   - Calculation: $[(8.4 - 2.4) - 0.2] \times 50 = [6.0 - 0.2] \times 50 = 5.8 \times 50 = 290.0\text{ mg/L}$. **Correct.**
+2. **Part (ii) — Ultimate First-Stage BOD ($L_0$):**
+   - Formula: $\text{BOD}_t = L_0 (1 - 10^{-k_{10} t})$ (using base-10 since $k_{10} = 0.1\text{ d}^{-1}$ is given).
+   - Calculation: $290.0 = L_0 (1 - 10^{-0.1 \times 5}) = L_0 (1 - 10^{-0.5}) = L_0 (1 - 0.31623) = 0.68377 L_0$.
+   - $L_0 = 290.0 / 0.68377 = 424.12\text{ mg/L}$. **Correct.**
+3. **Part (iii) — $BOD_5$ at $27^\circ\text{C}$:**
+   - Temperature corrected rate constant: $k_{27} = k_{20} (1.047)^{T-20} = 0.1 \times (1.047)^7 = 0.13793\text{ d}^{-1}$. **Correct.**
+   - **Slip Here:** Candidate switches from base-10 decay ($10^{-kt}$) to base-$e$ decay ($e^{-kt}$) when computing $\text{BOD}_5(27) = L_0(1 - e^{-k_{27} t})$. Because $k_{10}$ is defined explicitly for base-10 ($10^{-k_{10}t}$), consistency requires retaining base-10 throughout unless $k_e = 2.303 k_{10}$ is formally converted.
+
+---
+
+### 4. Exact Correct Derivation & Code Checks
+- For Part (iii) using base-10 consistency ($k_{10,27} = 0.13793\text{ d}^{-1}$):
+  $$\text{BOD}_5(27^\circ\text{C}) = L_0 \left(1 - 10^{-k_{27} \times 5}\right) = 424.12 \left(1 - 10^{-0.13793 \times 5}\right)$$
+  $$\text{BOD}_5(27^\circ\text{C}) = 424.12 \left(1 - 10^{-0.68965}\right) = 424.12 (1 - 0.20434) = 424.12 \times 0.79566 = 337.44\text{ mg/L}$$
+- *(Note: If base-$e$ rate $k_e = 0.2303\text{ d}^{-1}$ was used from the start, candidate's method would align, but $k_{10}$ explicitly denotes base-10).*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain base-10 ($10^{-kt}$) consistently throughout when $k_{10}$ is specified in base-10.
+  2. Clearly state CPHEEO / IS standards for wastewater strength (e.g., normal domestic sewage $BOD_5 \approx 200\text{–}300\text{ mg/L}$).
+  3. Box final answers for all three sub-parts clearly with units ($\text{mg/L}$).
+- **Full-Marks Blueprint:** Flawless execution of dilution technique, stoichiometric carbonaceous oxygen demand conversion, and temperature coefficient theta application without base conversion slips.
+- **5-Min Drill:** Re-verify base-10 vs base-$e$ equations: $\text{BOD}_t = L_0(1 - 10^{-k_D t})$ where $k_D$ is base-10, versus $L_0(1 - e^{-k_e t})$ where $k_e = 2.303 k_D$.
+
+---
+JSON Math Check: Final_Score=11.0, Max=15 -> target_r=(11.0/15)*4 = 2.933
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.93},{"criterion":"accuracy","weight":20,"rating":2.93},{"criterion":"analysis","weight":25,"rating":2.93},{"criterion":"evidence","weight":15,"rating":2.93},{"criterion":"clarity","weight":10,"rating":2.93},{"criterion":"synthesis","weight":5,"rating":2.93}]}
+```

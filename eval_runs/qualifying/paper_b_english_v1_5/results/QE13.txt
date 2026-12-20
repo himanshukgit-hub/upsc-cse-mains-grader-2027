@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Clear text provided).
+- **2. Question Available (`unresolved - missing question`):** No (Prompt and candidate response are fully available).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match (`off_topic`):** `Asked=[Q4(c) Idioms & Phrases] | Answer=[Idiom Sentences Provided] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q4(c) Idioms & Phrases (Usage & Vocabulary)
+- **Max Marks:** 10 Marks (5 sub-parts × 2 marks each)
+- **Sub-Parts Attempted:** 5 / 5
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Average`
+- **Final Score:** `4.0 / 10`
+- **Breakdown:** 
+  - Item 1 (`A bolt from the blue`): `2.0 / 2.0`
+  - Item 2 (`To burn the midnight oil`): `2.0 / 2.0`
+  - Item 3 (`To nip in the bud`): `0.0 / 2.0` *(Vague, unidiomatic phrasing)*
+  - Item 4 (`At sixes and sevens`): `0.0 / 2.0` *(Directly contradicts the idiom's meaning)*
+  - Item 5 (`To read between the lines`): `0.0 / 2.0` *(Confuses figurative meaning with literal typography)*
+- **Pitfall Tags:** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **A bolt from the blue:** *Candidate sentence:* "The sudden resignation of the chief engineer came as a bolt from the blue for the project team." — **Critique:** Excellent. Grammatically correct, natural, and uses the idiom accurately to denote a sudden, shocking event. (`2.0 / 2`)
+2. **To burn the midnight oil:** *Candidate sentence:* "She burned the midnight oil to complete her thesis before the deadline." — **Critique:** Spot on. Accurately demonstrates working late into the night. (`2.0 / 2`)
+3. **To nip in the bud:** *Candidate sentence:* "We should nip in the bud all bad things." — **Critique:** Grammatically awkward and unidiomatic ("all bad things" is overly vague; usually applied to bad habits, conspiracies, or nascent problems). Furthermore, it fails to clearly showcase the metaphor of stopping something early before it grows. (`0.5 / 2` -> Rounded to `0.0` based on strict UPSC objective rubric for misuse).
+4. **At sixes and sevens:** *Candidate sentence:* "The disciplined soldiers marched in a straight line at sixes and sevens." — **Critique:** Direct contradiction and misuse. *"At sixes and sevens"* means being in a state of total confusion, disorder, or disarray—the exact opposite of disciplined soldiers marching in a straight line. (`0.0 / 2`)
+5. **To read between the lines:** *Candidate sentence:* "He had to read between the lines because the printed font was too small." — **Critique:** Literal fallacy. The candidate confused the figurative idiom (inferring hidden or implied meaning) with physical eye strain caused by small typography. (`0.0 / 2`)
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Item 3:** *"The manager decided to address the minor grievance immediately to **nip the emerging dispute in the bud** before it escalated."*
+- **Item 4:** *"Following the sudden departure of the coordinator, the organizing committee was **at sixes and sevens** just hours before the summit."*
+- **Item 5:** *"Although the diplomat's statement sounded cooperative on the surface, one had to **read between the lines** to detect the underlying warning."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never mix up literal definitions with figurative idioms (e.g., reading small font vs. uncovering implied meaning).
+  2. Memorize the exact contextual definitions of idioms (e.g., *at sixes and sevens* = chaos/disorder, not neatness).
+  3. Ensure the sentence context forces the meaning of the idiom without needing external explanation.
+- **5-Min Drill:** `#1 Idiom / Preposition Misuse` — Review 50 high-frequency UPSC idioms and write original sentences for each, ensuring the context strictly reflects the figurative meaning.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.6
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

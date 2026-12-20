@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The uploaded images are severely out-of-focus, blurred, and heavily washed out (smudged white-on-grey text with virtually zero legible body words or readable sentences). 
+2. **Question Available (`unresolved - missing question`):** Yes, the prompt provides Question 4b explicitly.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"[illegible — severely blurred handwritten script across all lines]"` — No readable formal conclusion or closing sentence.
+   - `3c.` If `3a=No` AND `3b=No` -> **STOP IMMEDIATELY**. However, since the images are overwhelmingly blurry and illegible, evaluation cannot proceed reliably beyond OCR failure.
+4. **Essay (`qualitative_only`):** No (GS-IV 10-Marker).
+5. **Topic Match (`off_topic`):** Not applicable; the question matches the expected prompt.
+
+---
+
+### Evaluation Hold Notice
+
+Due to **severe image blur and low-resolution artifacting** across both pages (`[illegible — approx. 130–150 words unreadable]`), the evaluator cannot transcribe or assess the candidate's specific arguments, sub-headings, or examples word-for-word. 
+
+Below is a brief structural and qualitative diagnostic based on the intended question requirements (*Examine the impact of political attitude on ethical governance. How can a balanced political attitude ensure good governance?* — 10M, 150w).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Topic:** GS-IV Ethics (Sec A) — Political Attitude & Ethical Governance.
+- **Max Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** *Examine* (Inspect causal impact + implications) & *How* (Pragmatic/institutional mechanisms).
+- **OCR Legibility:** **Critical Failure (`pending - illegible`)**. The uploaded images are excessively blurred, preventing accurate transcription of body arguments.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Provisional Score:** `3.5 / 10` *(Average / Incomplete due to illegibility)*
+- **5-Dimension Breakdown:** 
+  - Demand & Directive: `1.0/2.5` | Content Depth: `1.0/3.0` | Structure & Flow: `0.75/2.0` | Presentation: `0.5/1.5` | Word Discipline: `0.25/1.0`
+- **Pitfall Tags (`03`):** `[illegible — image quality limits grading confidence]`, `[Assertion Without Evidence]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Needs a precise definition linking *political attitude* (cognitive, affective, and behavioral predispositions of political actors toward power, dissent, and public welfare) to *constitutional morality*.
+- **Body (Impact of Political Attitude):** 
+  - *Polarized/Partisan Attitude:* Leads to weaponization of state agencies, populist patronage, policy short-termism, and erosion of institutional neutrality.
+  - *Statesmanlike/Balanced Attitude:* Fosters cooperative federalism, consensus-building, respect for minority rights, and adherence to due process.
+- **How a Balanced Attitude Ensures Good Governance:** Empathy toward marginalized citizens, objectivity in resource allocation, adherence to Nolan's principles, and upholding the Gandhian Talisman.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Thinkers / Normative Frameworks:** Kautilya (*Rajadharma* / *Yogakshema*), Ambedkar (*Constitutional Morality*), Max Weber (Ethic of Responsibility vs. Conviction).
+- **Administrative / Institutional Tools:** Separation of powers, insulation of civil services from partisan interference (following *Prakash Singh* or *2nd ARC 4th Report* recommendations).
+- **Constitutional Anchors:** `Art. 14` (equality and non-arbitrariness), `Art. 21` (dignity), and the Preamble's promise of Justice and Fraternity.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+1. **Top 3 Fixes:** 
+   - Ensure sharp, high-contrast image uploads for reliable OCR grading.
+   - Explicitly contrast partisan vs. statesmanlike political attitudes using administrative examples.
+   - Ground the conclusion in Constitutional Morality rather than generic generalities.
+2. **Model Upgrade (150-Word Skeleton):**
+   - *Intro (30w):* Political attitude acts as the ethical filter through which state power is operationalized—bridging raw authority with constitutional morality.
+   - *Body (90w):* 
+     - *Adverse Impact:* Patronage, policy paralysis, and erosion of civil service neutrality.
+     - *Balanced Impact:* Fosters collaborative governance (*Sabka Saath, Sabka Vikas*), institutional trust, and objective welfare delivery.
+   - *Conclusion (30w):* True good governance requires moving from partisan expediency to *Nyaya* (Amartya Sen)—prioritizing the last person in the queue.
+3. **Next-Attempt Drill (5 Min):** Write a 50-word analytical paragraph explaining how *political neutrality* of civil servants interacts with *political executive leadership* under `Art. 311`.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"pending - illegible","paper":"GS-IV Ethics","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

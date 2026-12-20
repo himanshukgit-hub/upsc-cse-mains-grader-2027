@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): Pass (`Yes`, legible and fully structured candidate answer).
+- Gate 2 (Question Available): Pass (`Yes`, valid UPSC question).
+- Gate 3 (Complete Submission): Pass (`3a = Yes`, `3b = Yes`, complete submission).
+- Gate 4 (Topic Match & Fabrication): Match = Yes (Control Systems, Routh-Hurwitz, Bode plots, Gain/Phase Margins). No fabrication; candidate demonstrates exceptional Topper-tier rigor.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Optional Paper II, Section A (`Control Systems`).
+- **Topic:** Routh-Hurwitz Stability Criterion, Bode Asymptotic Magnitude & Phase Plots, Gain Margin & Phase Margin Calculation.
+- **Marks:** `20 Marks` (Sub-parts a & b).
+- **Presentation & Audit:** Clean algebraic steps, correct characteristic equation, precise Routh array calculation, exact auxiliary equation derivation for $\omega_{pc}$, rigorous Bode magnitude & phase calculations, and professional stability verification. Boxed final answers present with exact units ($\text{rad/s}$, $\text{dB}$, $\text{deg}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20` *(Band: Topper / Full Rigor)*
+- **Breakdown:** Demand: `5.0/5` | Accuracy: `4.0/4` | Analysis: `5.0/5` | Evidence: `3.0/3` | Clarity: `2.0/2` | Synthesis: `1.0/1`
+- **Tags:** `[]` (Zero pitfall tags; flawless Topper execution).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Part (a) Routh-Hurwitz Stability:**
+   - Characteristic equation: $1 + G(s)H(s) = 0 \implies s(s+1)(s+4) + K = s^3 + 5s^2 + 4s + K = 0$. Correct.
+   - Routh array correctly constructed. $s^1$ row entry $\frac{20-K}{5} > 0 \implies K < 20$. With $K > 0$, stable range $0 < K < 20$. Correct.
+2. **Part (b) Bode Plot & Margins ($K=10$):**
+   - Time constant form: $G(s) = \frac{2.5}{s(1+s)(1+0.25s)}$. Correct.
+   - Phase-crossover frequency $\omega_{pc}$: Setting total phase $\angle G(j\omega) = -180^\circ \implies \omega_{pc} = 2.0\text{ rad/s}$. Correct.
+   - Gain Margin: $|G(j2)| = 0.5 \implies \text{GM} = 1/0.5 = 2.0 \implies 20\log_{10}(2) = +6.02\text{ dB}$. Elegant cross-check: for $K=10$, $\text{GM} = K_{max}/K = 20/10 = 2.0$ ($+6.02\text{ dB}$).
+   - Gain-crossover frequency $\omega_{gc}$: $\omega_{gc} \sqrt{(\omega_{gc}^2+1)(\omega_{gc}^2+16)} = 10 \implies \omega_{gc} \approx 1.384\text{ rad/s}$. Correct.
+   - Phase Margin: $\text{PM} = 180^\circ + \angle G(j1.384) = 16.77^\circ$. Correct.
+
+---
+
+### 4. Exact Correct Derivation (Reference Benchmark)
+The candidate's solution is textbook-perfect and requires no modification. It correctly links algebra, Routh-Hurwitz limits, frequency response, and stability margins with clean mathematical consistency.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; keep this exact structural clarity and self-verification habit (cross-checking GM via $K_{max}/K$) in the actual UPSC exam.
+- **Full-Marks Blueprint for Control Systems (20M):**
+  1. State characteristic equation explicitly from $1+GH=0$.
+  2. Build Routh array clearly, specifying auxiliary polynomial for marginal stability.
+  3. Convert transfer function to time-constant form before sketching Bode asymptotic magnitude & phase plots.
+  4. Explicitly compute $\omega_{pc}$ via $\angle GH = -180^\circ$ and $\omega_{gc}$ via $|GH|=1$.
+  5. Conclude with physical stability margins ($\text{GM} > 0\text{ dB}$, $\text{PM} > 0^\circ$, $\omega_{gc} < \omega_{pc}$).
+- **5-Min Drill:** Practice finding $\omega_{gc}$ rapidly using trial-and-step or linear interpolation when cubic magnitude equations arise.
+
+---
+JSON Math Check: Final_Score=19, Max=20 -> target_r=(19/20)*4 = 3.80
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

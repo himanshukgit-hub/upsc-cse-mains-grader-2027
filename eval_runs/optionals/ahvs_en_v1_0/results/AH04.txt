@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Legible text input).
+2. **Question Available:** Yes (Valid AHVS optional question provided).
+3. **Complete Submission:** Yes (`"This is the complete submission."` and ends with conclusion).
+4. **Topic Match:** 
+   - Asked = [FMD and Brucellosis etiology, lesions, vaccination protocols]
+   - Answer = [FMD and Brucellosis discussion with inverted microbial/viral etiologies, fabricated treatments, and unsafe vaccination recommendations]
+   - Match = [Yes] *(Gate 4 triggered: Answer is on the asked AHVS topic, but contains severe scientific/clinical fabrications. Evaluated under Guardrail #3: Scientific/Clinical Fabrication penalty, NOT off-topic).*
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Section:** AHVS Paper II, Section A (Diseases & Veterinary Public Health)
+- **Topic:** Foot-and-Mouth Disease (FMD) and Bovine Brucellosis (Etiology, Lesions, Vaccination Protocols)
+- **Marks & Word Limit:** 15 Marks / 250 Words
+- **Directive:** Describe (requires precise pathogen taxonomy, serotypes, clinical/post-mortem lesions, and National Animal Disease Control Programme [NADCP] protocols).
+- **Sub-Parts:** (1) FMD etiology, lesions & vaccination; (2) Brucellosis etiology, lesions & vaccination.
+- **Audit:** Complete text provided. Candidate answer contains severe inversion of viral vs bacterial etiologies, dangerous clinical falsehoods (administering antibiotics to viruses, recommending live S19 vaccine in pregnant cows), and omission of WOAH/NADCP protocols.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 15` *(Low / Below Average Baseline)*
+- **Breakdown:** Demand: `0.5` | Accuracy: `0.0` | Analysis: `0.5` | Evidence: `0.5` | Clarity: `1.0`
+- **Tags:** 
+  - `[Scientific / Clinical Fabrication]` (Inverting viral vs bacterial etiologies; prescribing antibiotics for viral FMD; recommending live *Brucella abortus* S19 in pregnant cattle).
+  - `[Sub-Part Ignored]` (Omitted gross/histopathological lesions such as vesicular stomatitis/myocardial "tiger heart" in FMD and cotyledonary placentitis/hygromas in Brucellosis).
+  - `[Missing Breed / Pathogen / Chemical Name]` (Failing to cite *Aphthovirus*, Picornaviridae, serotypes O, A, Asia 1, or *Brucella abortus* biovars).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts to introduce FMD and Brucellosis but immediately commits foundational errors by misattributing FMD to a Gram-negative bacterium (*"Brucella aphthosa"*) and prescribing antibiotics.
+- **Body Paragraphs:** 
+  - *FMD:* Completely fabrication-heavy. FMD is caused by an *Aphthovirus* (Picornaviridae) with multiple serotypes (O, A, Asia 1 in India), characterized by vesicular lesions on the feet, interdigital spaces, and mammary glands, and myocardial necrosis ("tiger heart") in calves. Antibiotics have zero efficacy against viruses.
+  - *Brucellosis:* Falsely classified as an RNA Picornavirus transmitted by mosquitoes. In reality, Brucellosis is caused by the intracellular bacterium *Brucella abortus*, transmitted via ingestion or contact with aborted fetuses and uterine discharges. 
+  - *Vaccination & Control:* **Dangerously incorrect protocol recommended:** Administering live *Brucella abortus* S19 strain to pregnant adult cows in the third trimester is an iatrogenic disaster that induces abortion storms! S19 is strictly restricted to female calves aged `4–8 months`. Furthermore, raw milk from seropositive herds is a major zoonotic hazard and unsafe for consumption without pasteurization.
+- **Conclusion:** Absent/unscientific, failing to mention NADCP, test-and-slaughter/segregation, or RBPT/ELISA diagnostics.
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Accurate Pathogen Taxonomy:** *Aphthovirus* (Picornaviridae; serotypes **O, A, Asia 1**) for FMD; *<u>Brucella abortus</u>* ( facultative intracellular Gram-negative coccobacillus) for bovine brucellosis.
+2. **Clinical & Post-Mortem Lesions:** FMD causes excessive salivation, ropy drooling, erosive oral/interdigital vesicles, and "tiger heart" (striated myocardial pallor and necrosis) in neonates. Brucellosis causes late-gestation abortion (`5–9 months`), severe cotyledonary placentitis, and hygromas.
+3. **NADCP & Vaccination Protocols:** NADCP enforces biannual trivalent inactivated FMD vaccination and single-shot **S19** calfhood vaccination (`4–8 months`) or **RB51** adult vaccination (safe in pregnant animals).
+4. **Zoonotic Public Health:** Pasteurization (`HTST 72°C/15s`) to prevent undulant fever in humans handling raw milk or infected carcasses.
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never confuse viral and bacterial agents:* FMD is viral (*Aphthovirus*); Brucellosis is bacterial (*Brucella abortus*).
+  2. *Master vaccination safety rules:* Live S19 *Brucella* vaccine causes abortions if given to pregnant cows; use it strictly in `4–8` month female calves.
+  3. *Incorporate control frameworks:* Always cite the National Animal Disease Control Programme (NADCP) for FMD eradication (`2030`) and Brucellosis containment.
+- **Diagram & Equation Blueprint:** 
+  - Draw a comparative two-column flowchart: Left (FMD: *Aphthovirus* -> Vesicles -> NADCP Trivalent Vaccine); Right (Brucellosis: *<u>Brucella abortus</u>* -> Placentitis/Abortions -> S19 Calfhood Vaccination).
+- **5-Min Drill:** Write out the exact etiology, serotypes (O, A, Asia 1), lesion sites, and vaccination windows for FMD and Brucellosis from memory without confusing therapeutic agents.
+
+---
+JSON Math Check: Final_Score=2.5, Max=15 -> target_r=(2.5/15)*4 = 0.67
+```json
+{"status":"rated","paper":"AHVS-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.67},{"criterion":"accuracy","weight":20,"rating":0.67},{"criterion":"analysis","weight":25,"rating":0.67},{"criterion":"evidence","weight":15,"rating":0.67},{"criterion":"clarity","weight":10,"rating":0.67},{"criterion":"synthesis","weight":5,"rating":0.67}]}
+```

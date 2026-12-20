@@ -1,0 +1,52 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes`).
+2. **Question Available (`unresolved - missing question`):** No (`Yes`).
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (`"This is the complete submission."` provided), `3b: Yes`.
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Monetary policy transmission in developing economies, structural rigidities, banking behavior, and reform measures.] | Answer=[The Mansabdari system introduced by Emperor Akbar, zat and sawar ranks, jagirs, and Mughal military administration.] | Match=**No**
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`, ~1/3rd Length)
+- **Max Marks:** `75.0 / 75`
+- **Source Passage Word Count:** ~240 words
+- **Target Précis Word Count:** ~80 words
+- **Candidate Submission:** Discusses the Mughal Mansabdari system (Akbar, zat, sawar, jagirs).
+- **Topic Match Verdict:** **`Match=No`** (`off_topic`). The candidate has submitted an entirely unrelated answer about Mughal history instead of summarizing the provided passage on monetary policy transmission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Off-Topic` -> **Active Cap:** `Off-Topic Guardrail` -> **Final Score:** **`0.0 / 75`**.
+- **Final Score:** `0.0 / 75`
+- **Breakdown:** `0.0 / 75`
+- **Tags (`02`):** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Off-Topic Failure:** The prompt specifically required a précis of a passage detailing *monetary policy transmission, structural rigidities in developing economies, banking behavior, and financial reforms*. The candidate's submission is a historical essay on the *Mansabdari system of the Mughal Empire*. 
+- **Consequence:** Because the submission bears zero relevance to the text provided, it fails the fundamental requirement of summarizing the source passage, resulting in a score of zero across all assessment criteria under UPSC evaluation rules for off-topic or misallocated answers.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Précis (~80 words):**  
+  *Monetary policy transmission transmits central bank rate changes to the wider economy, but structural rigidities like shallow bond markets and high cash usage often impede this mechanism in developing nations. Sticky funding costs, high non-performing assets, and supply shocks further hinder credit expansion by commercial banks. Effective transmission requires deepening financial inclusion, adopting transparent benchmark rates, and strengthening insolvency frameworks to ensure smooth credit flow to productive sectors.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Verify Question Mapping:** Always cross-check the question paper prompt before writing to ensure you are answering the exact question asked.
+  2. **Strict Source Restriction:** A précis must be an objective summary of the *provided* text, not a memorized essay from General Studies history or static notes.
+  3. **Adhere to Instructions:** Maintain third-person indirect speech and stay within the ~1/3rd word limit of the specific source passage.
+- **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — Practice reading unseen passages carefully and drafting concise, text-bound summaries without drifting into unrelated subject matter.
+
+---
+
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — text is typed and fully readable.
+2. **Question Available (`unresolved - missing question`):** No — question is explicitly stated.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a (`"This is the complete submission."`): Yes
+   - 3b (Complete conclusion/end): Yes (Note: Although the candidate's answer cuts off mid-way and fails to address the second sub-part on non-positivist critiques, the submission itself is marked complete by the user prompt, so we evaluate the text as provided rather than holding on submission status).
+4. **Topic Match (`off_topic` -> ALL `0`):** Yes — asked about Positivism and its non-positivist critiques; answer addresses positivism. Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Sociology Paper I, Section A (Unit 2: Sociology as Science / Research Methods).
+- **Topic:** Positivism and Non-Positivist Methodologies.
+- **Marks & Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Explain & Discuss.
+- **Sub-Parts:** (1) Explain Positivism; (2) Discuss major non-positivist critiques.
+- **Visual & Thinker Density:** Mentions Auguste Comte (*Law of Three Stages*) and Émile Durkheim (*treat social facts as things*, *Suicide*, statistical hypothesis testing). *Critical Omission:* The candidate completely missed the second explicit sub-part (non-positivist critiques).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Sub-Part Ignored Capped)*
+- **5-Dimension Breakdown:**
+  - **Demand (25%):** `0.8 / 2.5` *(Failed to address the second explicit sub-part on non-positivist critiques)*
+  - **Accuracy (20%):** `1.0 / 2.0` *(Accurate on Comte and Durkheim's positivist mechanics)*
+  - **Analysis (25%):** `0.5 / 2.5` *(Purely descriptive explanation of positivism; zero dialectical engagement)*
+  - **Evidence (15%):** `0.6 / 1.5` *(Cited Comte's Law of Three Stages and Durkheim's Suicide)*
+  - **Clarity (10%):** `0.4 / 1.0` *(Clear prose but abrupt truncation)*
+  - **Synthesis (5%):** `0.2 / 0.5` *(No broader epistemological synthesis)*
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Omitted the entire second half on non-positivist critiques)*
+  - `[Monolithic / Uncritical]` *(Presents positivism as the sole reality without interpretive counter-paradigms)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Explanation:** The opening sentence correctly identifies Auguste Comte and Émile Durkheim, capturing the core tenets of positivism: empirical observation, causal laws, quantitative measurement, and value-free objectivity.
+- **Body & Mechanics:** Citing Comte's *Law of Three Stages* and Durkheim's injunction to *treat social facts as things* in *Suicide* demonstrates good theoretical recall and textbook accuracy for a 10M note.
+- **Critical Omission (The Second Sub-Part):** The prompt explicitly asked to **"discuss its major non-positivist critiques."** The candidate's answer stops abruptly after praising positivist rigor. Under UPSC evaluation rubrics, omitting an entire explicit sub-part triggers a hard cap (`≤ 40%` or max `4.0/10`), restricting this response to a low score regardless of how well the first half was written.
+
+---
+
+### 4. Missed High-Yield Sociological Additions
+To secure a Topper-Grade (`6.5–7.0/10`) on this question, the answer must balance the explanation of positivism with a robust discussion of non-positivist critiques:
+1. **Interpretivism & Verstehen:** Max Weber's methodological stance that social action requires subjective understanding (*Verstehen*) rather than external causal laws.
+2. **Phenomenology & Ethnomethodology:** Alfred Schutz, Peter Berger & Thomas Luckmann (*The Social Construction of Reality*), and Harold Garfinkel, arguing that social reality is socially constructed through everyday shared meanings rather than acting as external *sui generis* things.
+3. **Critical Theory / Frankfurt School:** Max Horkheimer and Theodor Adorno's critique of positivism as an instrumental, technocratic rationality that serves status-quo power structures rather than human emancipation.
+4. **Methodological Shift:** Triangulation or qualitative ethnography (e.g., Bronislaw Malinowski, Clifford Geertz) as alternative scientific strategies in sociological inquiry.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Sub-Part Discipline:* Always map out your 150-word note into equal halves when a prompt has two distinct verbs ("Explain... and discuss...").
+  2. *Incorporate Non-Positivist Schools:* Never write on sociology as science without counterposing Weberian Verstehen, Phenomenology, and Critical Theory.
+  3. *Dialectical Conclusion:* Conclude with post-positivist synthesis (e.g., modern triangulation of qualitative depth and quantitative breadth).
+- **Model Upgrade Skeleton (150 Words):**
+  - **Definition (30w):** Positivism (Comte, Durkheim) views society as governed by objective laws discoverable via natural science methods (quantitative data, value-neutrality).
+  - **Critique (80w):** Non-positivists reject treating humans as inanimate objects. **Max Weber** introduced *Verstehen* (interpretive understanding); **Phenomenologists** (Schutz) argue reality is socially constructed; **Critical Theorists** expose positivism's ideological bias (instrumental rationality).
+  - **Conclusion (40w):** Contemporary sociology transcends this dualism, favoring methodological pluralism and triangulation.
+- **Next-Attempt Drill (5 Min):** Write a timed 150-word note on *"Distinguish between Positivist and Interpretivist methodologies in sociological research"* using at least 3 thinkers (Durkheim, Weber, Schutz).
+
+---
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"SOC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

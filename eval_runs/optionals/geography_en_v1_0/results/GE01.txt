@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully legible).
+2. **Question Available:** `No` (Question text is explicitly provided in the user prompt).
+3. **Complete Submission:** `Yes` (Marked as complete by user).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [Compare Airy's and Pratt's views on Isostasy — Geomorphology, P1 Section A] | Answer = [Post-quantum cryptography, lattice-based crypto, NIST standards, Shor's and Grover's algorithms] | Match = [No]
+   - **Result:** Complete Topic Mismatch (`off_topic`). Triggering all-zero score and zeroed JSON.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Geography Optional Paper I, Section A (Geomorphology)
+- **Topic:** Isostasy: Airy vs. Pratt models
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Compare
+- **Sub-Parts:** Airy's hypothesis vs. Pratt's hypothesis of isostasy
+- **Presentation / Map Audit:** Complete off-topic submission; zero geographical diagrams (Airy's uniform density/varying depth vs. Pratt's varying density/level of compensation) or geomorphological content.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero)*
+- **5-Dimension Breakdown:** 
+  - Demand: `0.0`
+  - Accuracy: `0.0`
+  - Analysis: `0.0`
+  - Evidence: `0.0`
+  - Clarity: `0.0`
+  - Synthesis: `0.0`
+- **Tags:** `[GS-ification]`, `[Sub-Part Ignored / Imbalanced]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate has written an answer concerning post-quantum cryptography, lattice-based encryption, and NIST standardization rather than the geomorphological concept of isostasy.
+- **Body:** Zero mention of crustal equilibrium, tectonic compensation, mountain roots, density variations, or the foundational models proposed by G.B. Airy and J.H. Pratt. 
+- **Conclusion:** Entirely irrelevant to physical geography and geomorphology.
+
+---
+
+### 4. Missed High-Yield Geographical Additions
+1. **Airy's Model (1855):** Uniform density ($\approx 2.67\text{ g/cm}^3$) of crustal blocks with varying root depths floating in denser magma ($\approx 3.0\text{ g/cm}^3$)—*“Uniform density, varying depth.”*
+2. **Pratt's Model (1859):** Varying rock densities across blocks of uniform depth resting on a common level of compensation—*“Varying density, uniform depth.”*
+3. **Diagrammatic Representation:** Dual cross-sectional columns illustrating Airy's mountain roots versus Pratt's density-compensated crustal columns.
+4. **Geophysical Critique:** J.F. Hayford and William Bowie's geodetic anomalies testing isostasy, leading to modern plate-flexure (lithospheric rigidity) models.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+1. **Strictly Verify Prompt Alignment:** Ensure the uploaded answer corresponds directly to the optional subject question before drafting.
+2. **Master Geomorphological Core Models:** Always contrast Airy (uniform density, varying depth) and Pratt (varying density, uniform depth) with clean, labeled cross-sectional diagrams.
+3. **Incorporate Isostatic Mechanics:** Explain the physical basis of buoyant equilibrium in the Earth's crust (*sial* floating on *sima* / asthenosphere).
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+
+```json
+{"status":"rated","paper":"GEOG-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

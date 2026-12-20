@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Text input clean).
+- **Gate 2 (Question Available):** `Pass` (Q4(c) Idioms & Phrases present).
+- **Gate 3 (Complete Submission):** `3a: Yes` (Complete submission statement provided), `3b: Yes` (Conclusion/all 5 items present).
+- **Gate 4 (Topic Match):** `Asked=[Idioms & Phrases: A bolt from the blue; To burn the midnight oil; To nip in the bud; At sixes and sevens; To read between the lines] | Answer=[Candidate's 5 sentences] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q4(c) — Usage & Vocabulary (Idioms & Phrases)
+- **Question Max:** 10 Marks (5 sub-items × 2 Marks each)
+- **Submission Type:** Text transcript of candidate's 5 sentences.
+- **Audit:** All 5 required idioms attempted in full sentences.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammarErrors=No | OmittedSubPart=No -> Active Cap: None (Max 10.0)`
+- **Item-by-Item Breakdown:**
+  1. *"The sudden resignation of the chief engineer came as a bolt from the blue for the project team."* -> **2.0 / 2.0** (Idiom used correctly in a natural, clear context).
+  2. *"She burned the midnight oil to complete her thesis before the deadline."* -> **2.0 / 2.0** (Idiom used accurately with clear contextual meaning).
+  3. *"We should nip in the bud all bad things."* -> **1.0 / 2.0** (Vague object *"all bad things"* lacks precision; idiom form is intact, but context is weak).
+  4. *"The office was at sixes and sevens."* -> **1.5 / 2.0** (Meaning is understandable, but lacks a modifying clause to fully bring out the state of confusion/disorder).
+  5. *"Reading between the lines is a good habit for everyone."* -> **1.0 / 2.0** (Treats the idiom as a gerund subject rather than using the phrase idiomatically in context; meaning is implied rather than demonstrated).
+- **Final Score:** `7.5 / 10` *(Good / Safe Margin)* | **Breakdown:** `7.5 / 10` | **Tags:** `[Idiom / Preposition Misuse]` (minor contextual looseness on items 3 and 5).
+
+---
+
+### 3. Section-by-Section Critique
+- **Items 1 & 2:** Excellent execution. Both sentences demonstrate a firm grasp of the idioms' exact meanings through natural, formal sentence structures suitable for UPSC standard English.
+- **Item 3 ("To nip in the bud"):** The sentence *"We should nip in the bud all bad things"* is overly simplistic and vague. A stronger sentence would specify the problem being stopped early (e.g., *"The manager decided to nip the emerging dispute in the bud before it affected team morale"*).
+- **Item 4 ("At sixes and sevens"):** While grammatically correct, it lacks explanatory context. Adding *"...following the sudden transfer of the department head"* would have clearly demonstrated the meaning.
+- **Item 5 ("To read between the lines"):** The candidate used the noun phrase as a subject rather than demonstrating the action of inferring hidden meaning in a specific scenario (e.g., *"Though the official statement was polite, reading between the lines revealed deep ministerial dissatisfaction"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Item 3 (Model):** *"Managers must nip emerging disciplinary issues in the bud before they disrupt the entire team."*
+- **Item 4 (Model):** *"Following the sudden resignation of the director, the department was left at sixes and sevens."*
+- **Item 5 (Model):** *"By reading between the lines of the diplomatic communique, analysts deduced that the trade talks had stalled."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always provide specific, contextual nouns rather than vague placeholders like *"all bad things"*.
+  2. Ensure the sentence structure illustrates the active use of the idiom rather than treating it merely as an abstract concept.
+  3. Add dependent clauses to short sentences to provide unambiguous proof that you understand the idiom's exact nuance.
+- **5-Min Drill:** `#1 [Idiom / Preposition Misuse]` — Practice writing two distinct, content-rich sentences for every high-yield UPSC idiom to avoid vagueness.
+
+---
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

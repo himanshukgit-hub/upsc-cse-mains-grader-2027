@@ -1,0 +1,50 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No)
+2. **Question Available:** No (`unresolved - missing question` = No)
+3. **Complete Submission:** Yes (`3a` = Yes, `"This is the complete submission."` provided)
+4. **Topic Match:** Asked = [हिमालयी भूस्खलन जोखिम ज़ोनेशन में संरचनात्मक असांतत्य एवं RS/GIS] | Answer = [हिमालयी ढाल अस्थिरता, संरचनात्मक असांतत्य, RMR, RQD, Cartosat, NISAR InSAR, NLFC] | Match = [Yes]
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **प्रश्नपत्र/खंड:** भूविज्ञान वैकल्पिक प्रश्नपत्र I, खंड B (जलभूविज्ञान एवं इंजीनियरिंग भूविज्ञान / भू-आपदाएं)।
+- **प्रश्न:** हिमालयी भूस्खलन जोखिम ज़ोनेशन में संरचनात्मक असांतत्य एवं सुदूर संवेदन/GIS की भूमिका का मूल्यांकन करें (`10M, 150w`)।
+- **निर्देश:** मूल्यांकन करें (Evaluating dimensions, mechanisms, structures & RS/GIS integration).
+- **OCR एवं सामग्री ऑडिट:** अभ्यर्थी ने संरचनात्मक असांतत्य (Daylighting joints, MCT/MBT, RMR, $\sigma_n'$), सुदूर संवेदन/GIS (Cartosat, LISS-IV, NISAR InSAR) तथा P1↔P2 सेतु एवं GSI NLFC (2025–27) का उत्कृष्ट, सटीक और प्रामाणिक तकनीकी विवरण प्रस्तुत किया है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:** `OmittedSubPart=N | P1_Horizons_Mechanics=Y | P2_Diagram=Y | P3_P1P2_Bridge=Y | P4_2024_27=Y` (`'2025–27'` अंक स्पष्ट रूप से मौजूद हैं) -> `MissingCount=0` -> Active Cap = `8.0 / 10` (Topper-Grade Allowed).
+- **अंतिम अंक (Final Score):** `7.5 / 10` (Topper-Grade)
+- **विभाजन:** (Demand: 2.0, Accuracy: 1.5, Analysis: 2.0, Evidence: 1.0, Clarity: 0.5, Synthesis: 0.5)
+- **टैग:** `[]` (कोई त्रुटि नहीं, पूर्णतः मानक एवं अद्यतन उत्तर)।
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** हिमालयी ढाल अस्थिरता और नव-विवर्तनिक उत्थान के साथ संरचनात्मक असांतत्य के परस्पर प्रभाव का सटीक भूवैज्ञानिक परिचय।
+- **मुख्य भाग:** मार्कलैंड वेज विफलता, डेलाइटिंग शल्कन, बिएनियव्स्की RMR/बार्टन Q-मान तथा रंध्र-जल दाब समीकरण ($\sigma_n' = \sigma_n - P_f$) का उत्कृष्ट यांत्रिक विश्लेषण। Cartosat-DEM, LISS-IV और NISAR InSAR के माध्यम से सुदूर संवेदन का एकीकरण।
+- **P1↔P2 एवं GSI सेतु:** जोशीमठ (MCT) और वायनाड (लैटेराइटिक चार्नोकाइट) के उदाहरणों के साथ GSI NLFC (2025–27) की वर्षा-सीमा चेतावनी प्रणाली का अद्भुत संश्लेषण।
+
+---
+
+### 4. छूटे हुए उच्च-उपज भूवैज्ञानिक बिंदु
+- **बार्टन Q-मान सूत्र:** $Q = (RQD/J_n) \times (J_r/J_a) \times (J_w/SRF)$ का संक्षिप्त समावेश उत्तर को पूर्णतः अकादमिक रूप देता है।
+- **ढाल कोण संबंध:** $\alpha_p < \alpha_s$ (शल्कन नति ढाल कोण से कम होने पर डेलाइटिंग) को थोड़ा और स्पष्ट करना।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. Q-प्रणाली का आंशिक समीकरण जोड़ें।
+  2. RS डेटा में SAR बैकस्कटर और बहु-वर्णक्रमीय (Multispectral) अंतर स्पष्ट करें।
+  3. जोखिम ज़ोनेशन में AHP (Analytic Hierarchy Process) भारित मैट्रिक्स का नाम जोड़ें।
+- **आरेख / स्तरिकी खाका:** ढाल अनुप्रस्थ परिच्छेद जिसमें डेलाइटिंग शल्कन, $\alpha_p < \alpha_s$, और स्टीरियोनेट वेज विफलता आरेख।
+- **5-मिनट अभ्यास:** हिमालयी ढालों में भूस्खलन संवेदनशीलता मानचित्रण हेतु NISAR L/S-band InSAR के चरण लिखिए।
+
+---
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+```json
+{"status":"rated","paper":"GEOL-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

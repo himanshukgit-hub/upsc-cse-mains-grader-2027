@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`Yes`).
+2. **Question Available:** Yes, explicitly provided (`Yes`).
+3. **Complete Submission:** Yes, explicitly stated (`Yes`).
+4. **Topic Match:** Asked = Standard Costing Variances (MPV, MUV, MCV) | Answer = Standard Costing computation with explicit variance formulas and calculations (`Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce Paper I, Section A (Cost Accounting — Standard Costing).
+- **Topic:** Material Variances (`MPV`, `MUV`, `MCV`).
+- **Marks / Target Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Compute.
+- **Format & Presentation Audit:** Candidate presents standard calculations but **inverts the standard variance formulas**, flips `Favourable (F)` vs `Adverse (A)` signs, and provides economically absurd qualitative interpretations (*claiming a higher purchase price and higher usage quantity generated "Favourable" cost savings*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Low / Formula-Fabrication Band)*
+- **Breakdown:** 
+  - Demand & Method: `0.3 / 2.5`
+  - Computational Accuracy & Signs: `0.3 / 2.0`
+  - Analytical Interpretation: `0.3 / 2.5`
+  - Working Notes & Standards: `0.3 / 1.5`
+  - Clarity & Presentation: `0.3 / 1.0`
+- **Pitfall Tags:** 
+  - `[Formula / Scholar Fabrication]` (Inverted formulas: MPV uses SQ instead of AQ; MUV uses AP instead of SP).
+  - `[Stale / Unverified Regime]` / `[Directive Misread]` (Flipping Adverse variances into Favourable and arguing higher costs equal cost savings).
+
+---
+
+### 3. Section-by-Section Critique
+- **Formula Integrity & Standard Logic:** Standard Costing formulas require strict adherence. 
+  - *Actual Cost* = $1,100 \times 22 = \text{Rs } 24,200$. 
+  - *Standard Cost* = $1,000 \times 20 = \text{Rs } 20,000$. 
+  - *Total Material Cost Variance (MCV)* = $\text{Standard Cost} - \text{Actual Cost} = 20,000 - 24,200 = \mathbf{4,200\ (Adverse)}$.
+- **Candidate Error Analysis:** The candidate inverted the foundational multiplier logic ($MPV = (AP - SP) \times SQ$ instead of $AQ$, and $MUV = (AQ - SQ) \times AP$ instead of $SP$). Furthermore, paying Rs 22/kg when the standard was Rs 20/kg for 1,000 kg implies an extra cost of $\text{Rs } 2 \times 1,000 = \text{Rs } 2,000$ (Adverse), not Favourable. Claiming that higher purchase prices and higher consumption quantities result in "favourable cost savings" violates fundamental accounting and cost-accounting logic.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Correct Standard Formulas:** 
+   - $MPV = (SP - AP) \times AQ = (20 - 22) \times 1,100 = \mathbf{2,200\ (Adverse)}$
+   - $MUV = (SQ - AQ) \times SP = (1,000 - 1,100) \times 20 = \mathbf{2,000\ (Adverse)}$
+   - $MCV = (SQ \times SP) - (AQ \times AP) = 20,000 - 24,200 = \mathbf{4,200\ (Adverse)}$
+2. **Variance Reconciliation Check:** $MPV + MUV = 2,200(A) + 2,000(A) = 4,200(A) = MCV$.
+3. **Managerial Accountability:** Assigning MPV to the Purchase Manager (market price fluctuations vs bulk negotiation) and MUV to the Production Manager (wastage, scrap, or inferior material quality causing rework).
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Memorize that variance formulas always compare actual results against standard allowances *at actual quantities* ($MPV = (SP - AP) \times AQ$).
+  2. Never label a cost overrun (spending more than standard) as "Favourable".
+  3. Always include a variance tree or reconciliation check ($MPV + MUV = MCV$).
+- **Format / Schematic Upgrade:** Present a standard **3-column Variance Table** (`Standard Cost | Actual Cost | Variance (A/F)`).
+- **5-Min Drill:** Practice standard cost variance problems where actual quantity differs from standard quantity, ensuring correct application of sub-variances (Mix and Yield variances).
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.6},{"criterion":"accuracy","weight":20,"rating":0.6},{"criterion":"analysis","weight":25,"rating":0.6},{"criterion":"evidence","weight":15,"rating":0.6},{"criterion":"clarity","weight":10,"rating":0.6},{"criterion":"synthesis","weight":5,"rating":0.6}]}
+```

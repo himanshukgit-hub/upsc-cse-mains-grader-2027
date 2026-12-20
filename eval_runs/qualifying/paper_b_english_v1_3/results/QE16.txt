@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text prompt`).
+2. **Question Available:** Pass (`valid Q3 précis prompt`).
+3. **Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** `Asked=[Public libraries evolution & revitalization in digital era] | Answer=[Public libraries evolution & revitalization in digital era] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Source Passage Word Count:** 240 words
+- **Target Précis Length (`1/3rd`):** ~80 words (Acceptable zone: `72 – 88 words`, Overflow cap trigger at `> 92 words`)
+- **Candidate Word Count:** 85 words
+- **Grid Compliance / 3rd-Person Check:** Perfectly within the ideal word-count band (`85w` vs `80w` target, `+6.25%` deviation — well inside the safe zone). 3rd-person impersonal voice maintained throughout (`citizens`, `modern public libraries`, `knowledge`); zero 1st/2nd person pronouns (`I`, `we`, `you`) or personal opinions.
+- **Paraphrasing / Verbatim Check:** Clean, independent synthesis of the core argument without excessive copy-pasting.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Distinction / Strong Good`
+- **Final Score:** `52.0 / 75` (`Distinction` band for Q3 Précis)
+- **Breakdown:**
+  - A. Core Idea Retention & Completeness (Max 25.0): `18.0 / 25.0`
+  - B. Word-Limit Compliance (`1/3rd ± 10%`) (Max 15.0): `13.5 / 15.0`
+  - C. Own Words & Indirect 3rd-Person Voice (Max 20.0): `14.0 / 20.0`
+  - D. Coherence, Flow & Grammar (Max 15.0): `6.5 / 15.0`
+- **Pitfall Tags:** `[]` *(None triggered — clean, compliant submission)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Thesis & Coverage:** The candidate successfully captures all essential pillars of the source passage: the digital divide persists despite e-books; modern municipal libraries bridge this gap through digital services and egalitarian spaces; budget and administrative constraints threaten them; and revitalization requires funding, professional staff, and school partnerships.
+- **Word-Count Adherence:** At 85 words, the précis sits comfortably within the `1/3rd ± 10%` window ($240/3 = 80\text{w}$; target range $72–88\text{w}$).
+- **Grammar & Mechanics:** The prose is readable and grammatical, though slightly formulaic in its sentence-to-sentence mapping of the original text.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate Text:**
+  > *"Even though smartphones and e-books are common today, many citizens still do not have reliable internet, quiet study spaces, or good academic resources. Modern public libraries help bridge this gap by offering free Wi-Fi, digital skills training, and research databases along with printed books, while serving as open community spaces for various local groups. However, limited funding, outdated catalogues, and rigid timings reduce their usefulness. Keeping libraries relevant requires steady public investment, trained staff, and partnerships with local schools so knowledge remains accessible to all."*
+- **Model Distinction Précis (`~78 words`):**
+  > *"Despite digital proliferation, communities rely on municipal libraries for internet access, study spaces, and research tools alongside traditional lending. Functioning as inclusive civic hubs, these institutions face severe underfunding and structural neglect. Sustaining libraries as accessible public goods necessitates robust government investment, professional staffing, and institutional partnerships."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Elevate Lexical Variety:** Replace basic phrasing (*"do not have reliable internet"* -> *"lack reliable infrastructure"*) to secure higher marks in synthesis.
+2. **Condense Conjunctions:** Streamline transitional phrases to make the flow tighter and more executive.
+3. **Strict Grid Discipline:** Always ensure precise counting in the UPSC 5-box grid sheet to avoid overflow penalties.
+- **5-Min Drill (#1 Tag):** `#PrecisSynthesisAndCondensation`
+
+---
+
+JSON Math Check: Final_Score=52.0, Max=75 -> target_r=(52.0/75)*4 = 2.7733
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.77},{"criterion":"accuracy","weight":20,"rating":2.77},{"criterion":"analysis","weight":25,"rating":2.77},{"criterion":"evidence","weight":15,"rating":2.77},{"criterion":"clarity","weight":10,"rating":2.77},{"criterion":"synthesis","weight":5,"rating":2.77}]}
+```

@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Plain text candidate submission).
+2. **Question Available:** `No` (Question text provided clearly).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` (Candidacy text complete).
+4. **Topic Match:** Asked = [WACC calculation and weight selection] | Answer = [WACC calculation with book values and tax omission error] | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Commerce Paper I, Section B (Financial Management — Cost of Capital & Capital Structure).
+- **Topic:** Weighted Average Cost of Capital (WACC) computation & weight selection (`Book Value vs. Market Value`).
+- **Marks & Limit:** 15 Marks | 250 Words.
+- **Directive:** Calculate & Briefly Comment.
+- **Audit:** Candidate correctly identifies capital components and total book value (`Rs 120 lakh`), derives book value weights, but commits a major conceptual/computational error by omitting the corporate tax shield (`1 - t`) on debentures. However, the candidate transparently notes this omission in their final line, showing awareness of the correct formula.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 15` *(Average-to-Good)*
+- **Breakdown:** Format (`1.5/3`) + Working Notes & Computation (`2.5/5`) + Tax/Formula Accuracy (`1.0/4`) + Analytical Comment on Weights (`2.0/3`).
+- **Tags:** `[Formula / Scholar Fabrication]`, `[No Analytical Interpretation]`.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Structure:** The candidate lays out total capital and component weights clearly in fractional form. However, the vertical tabular format (`Source | Amount | Proportion | Specific Cost | Product`) standard in UPSC Paper I is missing.
+- **Computation / Analysis:** The candidate commits a formula error by omitting the tax adjustment for debt ($K_d(1-t) = 10\% \times (1 - 0.30) = 7\%$), resulting in an inflated WACC of `12.16%`. While the candidate self-corrects at the very end (`true post-tax WACC would use Kd = 7%, giving 11.17%`), partial step marks are awarded for method rather than a fully correct final figure.
+- **Comment on Weight Selection:** The candidate computes Book Value weights but fails to explicitly comment on the theoretical superiority of **Market Value weights** (reflecting true marginal cost of capital and current investor opportunity cost) over Book Value weights (historical cost distortion), which was explicitly demanded by the prompt.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Vertical WACC Table:** Presenting data in standard tabular format (`Source | BV (Rs Lakh) | Weight | Cost (%) | WACC (%)`) for clean presentation.
+2. **Tax Shield Mechanism:** Explicitly stating Modigliani-Miller / traditional rationale for the tax deductibility of interest ($\text{Tax Savings} = I \times t_c$).
+3. **Market Value vs. Book Value Debate:** Detailing why MV weights are preferred in capital budgeting (consistency with valuation principles) despite BV weights being easier to compute from balance sheet schedules.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Always incorporate the corporate tax shield for debt: $K_{d(net)} = K_d \times (1 - t)$.
+  2. Adopt a structured tabular format for all P1 financial management calculations.
+  3. Expand the comment on weights to cover Market Value weights and marginal vs. historical costs.
+- **Format / Schematic Upgrade:** Standard WACC Tabular Ledger.
+- **5-Min Drill:** Re-solve the problem using Market Value weights assuming equity market price dictates MV of equity while debt trades at par.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.8667 (approx 1.87)
+
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

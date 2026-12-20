@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (text-based clean transcript provided).
+- **2. Question Available:** Pass (Question 1d from Paper I Section A).
+- **3. Complete Submission:** Pass (`3a: Yes` — explicitly stated as "This is the complete submission", clean end).
+- **4. Topic Match & Fabrication Guard:** `Asked=[Simply supported beam reactions, SFD, BMD ordinates, and max bending moment] | Answer=[Reactions and SFD ordinates computed, but BMD ordinates and maximum bending moment omitted] | Match=[Yes]`. Fabrication Guard check: Valid equations used, no bogus formulas. **Pass**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section A (SOM & Structural Analysis).
+- **Topic:** Determinate Beam SFD, BMD & Reactions.
+- **Marks:** 10 Marks.
+- **Directive:** Compute reactions, draw/tabulate SFD and BMD ordinates, find maximum bending moment.
+- **Sub-Parts & Omissions:** The candidate accurately computes support reactions ($R_A = R_B = 75\text{ kN}$) and SFD ordinates. However, **the candidate completely omits the BMD ordinates and the calculation/location of the maximum bending moment**, committing an **Omitted Sub-Part** error. Furthermore, no SFD/BMD diagram is sketched.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Capped — Omitted Sub-Part & Missing Diagram)*
+- **Breakdown:** Demand: `2.0` | Accuracy: `1.5` | Analysis: `1.0` | Evidence: `0.5` | Clarity: `0.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Directive Misread / Missing Diagram]`, `[Serviceability Omitted]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Reactions:** Total load $= (20\text{ kN/m} \times 6\text{ m}) + 30\text{ kN} = 150\text{ kN}$. By symmetry, $R_A = R_B = 75\text{ kN}$. **Correct.**
+2. **SFD Ordinates:** $V_A = +75\text{ kN}$, $V_{C-} = +15\text{ kN}$, $V_{C+} = -15\text{ kN}$, $V_B = -75\text{ kN}$. **Correct.** Zero shear occurs at mid-span ($x = 3\text{ m}$), which is where the maximum bending moment is located.
+3. **BMD & Max BM Omission:** The candidate stops after the SFD section, failing to provide the BMD ordinates at $x = 0, 1.5, 3, 4.5, 6\text{ m}$ and failing to compute the maximum bending moment $M_{\max} = M_C = (75 \times 3) - (20 \times 3^2 / 2) = 225 - 90 = 135\text{ kN}\cdot\text{m}$. Per **Guardrail #2**, omitting a major sub-part (BMD and max BM) caps the score strictly at `<= 5.0 / 10`.
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks
+To achieve a Topper score (`9.5–10/10`), the complete analysis must be presented:
+1. **Reactions:** $\sum M_A = 0 \implies R_B \times 6 - (20 \times 6 \times 3) - (30 \times 3) = 0 \implies R_B = 75\text{ kN}; R_A = 75\text{ kN}$.
+2. **SFD:** Linear variation from $+75\text{ kN}$ at $A$ to $+15\text{ kN}$ just left of $C$; drops by $30\text{ kN}$ to $-15\text{ kN}$; varies linearly to $-75\text{ kN}$ at $B$. Zero shear at $x = 3\text{ m}$.
+3. **BMD Ordinates ($M_x = R_A x - \frac{w x^2}{2} - 30\langle x - 3\rangle$):**
+   - At $x = 0\text{ m}$: $M = 0\text{ kN}\cdot\text{m}$.
+   - At $x = 1.5\text{ m}$: $M = (75 \times 1.5) - (20 \times 1.5^2 / 2) = 112.5 - 22.5 = 90\text{ kN}\cdot\text{m}$.
+   - At $x = 3\text{ m}$ (Mid-span $C$, Max BM): $M_C = (75 \times 3) - (20 \times 3^2 / 2) = 225 - 90 = 135\text{ kN}\cdot\text{m}$.
+   - At $x = 4.5\text{ m}$: $M = (75 \times 4.5) - (20 \times 4.5^2 / 2) - (30 \times 1.5) = 337.5 - 202.5 - 45 = 90\text{ kN}\cdot\text{m}$.
+   - At $x = 6\text{ m}$: $M = 0\text{ kN}\cdot\text{m}$.
+4. **Max Bending Moment:** $M_{\max} = 135\text{ kN}\cdot\text{m}$ at mid-span $C$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never leave out the second half of a question (BMD ordinates and max BM when SFD is asked).
+  2. Always sketch companion SFD and BMD diagrams with key ordinate callouts.
+  3. Clearly state bending moment equations using Macaulay's brackets or section cuts for explicit step-marking.
+- **Full-Marks Blueprint:** Reactions $\to$ Shear force expressions & key points $\to$ Bending moment expressions & parabolic/linear curve verification $\to$ Location of zero shear ($V=0$) $\to$ Maximum bending moment evaluation $\to$ Boxed final answers.
+- **5-Min Drill:** Practice simultaneous rapid calculation of SFD and BMD ordinates for mixed UDL + point load simply supported beams under time pressure.
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00.
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

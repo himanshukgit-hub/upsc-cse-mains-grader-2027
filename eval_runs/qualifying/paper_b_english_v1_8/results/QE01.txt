@@ -1,0 +1,50 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No — clean typed text).
+2. **Question Available (`unresolved - missing question`):** No (Prompt is explicitly provided: `"Urbanization and Climate Resilience in India"`).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` — `"This is the complete submission."`).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `Urbanization and Climate Resilience in India`
+   - Answer = `Photosynthesis, thylakoid membranes, chlorophyll, Calvin cycle, RuBisCO`
+   - Match = `No` (The candidate has submitted a paragraph entirely about botanical photosynthesis for an essay on urban climate resilience).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** 58 words
+- **Sub-Parts Attempted:** 1 (Off-topic essay response)
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** `[Off-Topic Submission]`
+- **Active Cap:** `Off-Topic -> 0 / 100` (Gate 4 Triggered)
+- **Final Score:** `0.0 / 100` | **Verdict:** `DISQUALIFIED`
+- **Pitfall Tags:** `[Off-Topic Submission]`
+
+### 3. Section-by-Section Critique
+- **Relevance & Prompt Demand:** The essay prompt asks for a discussion on *Urbanization and Climate Resilience in India*, covering aspects like urban heat islands, sustainable infrastructure, drainage systems, and climate adaptation. 
+- **Content & Accuracy:** The candidate's response is an accurate technical summary of botanical *photosynthesis* (light-dependent reactions, Calvin cycle, RuBisCO). While the biology is correct, it is entirely unrelated to the UPSC Civil Services Paper B essay topic.
+- **Guardrail Application:** Under Gate 4 (Topic Match), when a submission is completely off-topic and unrelated to the prompt, it receives an immediate `0 / Max` score with all-zero criteria ratings.
+
+### 4. Corrected / Model Rewrites
+- **Model Theme Outline for 'Urbanization and Climate Resilience in India':**
+  - **Introduction:** Define India's rapid urbanization rate and the mounting vulnerability of Tier-1 and Tier-2 cities to extreme weather events (urban flooding, heatwaves, cyclones).
+  - **Body Paragraph 1 (Water Security & Drainage):** Challenge of concretized surfaces blocking recharge aquifers; imperative for Sponge Cities, permeable pavements, and restored wetlands.
+  - **Body Paragraph 2 (Urban Heat Islands):** Concrete thermal mass, lack of green canopy; need for urban forestry, cool roofs, and decentralized parks.
+  - **Body Paragraph 3 (Infrastructure & Policy):** Climate-resilient building codes, disaster-responsive zoning, and integration of National Action Plan on Climate Change (NAPCC) at municipal levels.
+  - **Conclusion:** Reiterate that India's demographic dividend depends on transforming cities from climate liabilities into resilient engines of sustainable growth.
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully read the essay prompt before writing to ensure complete topical alignment.
+  2. Avoid pasting pre-memorized notes or content from entirely different subjects (e.g., General Science / Botany).
+  3. Maintain the required word count (~600 words) structured in cohesive, argumentative paragraphs.
+- **5-Min Drill:** #1 Tag: `[Off-Topic Submission]` — Always verify that the central theme of your composition directly matches the UPSC question paper prompt.
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

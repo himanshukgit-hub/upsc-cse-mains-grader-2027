@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text provided -> Pass.
+2. **Question Available:** Prompt clearly available -> Pass.
+3. **Complete Submission:** `"This is the complete submission."` and conclusion present (`3a: Yes`, `3b: Yes`) -> Pass.
+4. **Topic Match:** Asked=`'Mental Health in Competitive Academic and Work Culture'` | Answer=`'Mental Health in Competitive Academic and Work Culture'` | Match=`Yes` -> Pass.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, Target ~600 words)
+- **Word Count:** 405 words (Candidate Submission)
+- **Target Comparison:** Slightly below the optimal `540–660` word band (~405 words), but well-structured across 6 clear prose paragraphs with an explicit introduction and conclusion (avoids the severe `<350w` under-length penalty).
+- **Sub-Parts Attempted:** 1 / 1 (Full Essay)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - Length is slightly compact (~405 words vs ~600 target), representing a mild length deficit.
+  - Sentence structures are mostly simple-to-compound; vocabulary is clear and correct but lacks elevated academic collocations (`FlawsCount = 1`).
+- **Active Cap:** `FlawsCount = 1` -> **Good** band (`49.0 – 62.0 / 100`), capped at `<= 60 / 100`.
+- **Final Score:** `56.0 / 100` (`Good`)
+- **Breakdown:** 
+  - Demand & Relevance: `14.5 / 25`
+  - Structure & Coherence: `12.0 / 20`
+  - Grammar & Syntax: `17.0 / 30`
+  - Vocabulary & Register: `7.5 / 15`
+  - Depth & Examples: `5.0 / 10`
+- **Tags:** `[Essay Under-Length / No Conclusion]` (mild length deficit).
+
+---
+
+### 3. Section-by-Section Critique
+- **Content & Relevance:** The essay directly addresses the prompt, covering both academic/competitive exam pressures and corporate workplace burnout. It correctly frames the issue as a systemic challenge rather than purely personal weakness.
+- **Structure & Coherence:** Excellent paragraph progression. It opens with a clear thesis statement, dedicates body paragraphs separately to academic settings and corporate environments, offers actionable solutions, and concludes constructively.
+- **Grammar & Syntax:** Highly commendable grammatical accuracy. Subject-verb agreement, tense consistency, and prepositions are handled correctly. There are virtually no spelling or syntax errors (*"excessive comparison often affects mental well-being"* uses the correct noun/verb distinction).
+- **Vocabulary & Tone:** The register is formal, objective, and mature. However, the lexicon is somewhat standard (*"fast-paced world"*, *"high expectations"*). Elevating vocabulary with precise academic collocations (e.g., *structural institutional reform*, *pervasive psychological malaise*, *hyper-competitive ecosystem*) would elevate it to a Distinction score.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Original Paragraph 1:** *"In today's fast-paced world, academic institutions and corporate workplaces increasingly measure success through grades, rankings, and constant productivity."*
+- **Model Revision (Elevated Register):** *"In contemporary hyper-competitive environments, academic institutions and corporate workplaces increasingly prioritize quantitative metrics—such as grades, rankings, and relentless productivity—over holistic human development."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Expand Word Count to ~550–600 Words:** Add another supporting example or deeper analysis of societal pressures in India to meet the UPSC Paper B length expectation fully.
+2. **Elevate Academic Vocabulary:** Integrate higher-tier collocations (*systemic stressors*, *occupational burnout*, *institutional apathy*) instead of relying on common phrasing.
+3. **Enhance Analytical Depth:** Briefly touch upon the digital dimension (social media comparison and curated perfection) to deepen the contemporary relevance of the essay.
+
+- **5-Min Drill:** `#1 Tag: [Essay Under-Length / No Conclusion]` — Practice structuring timed 600-word essays by outlining 6 robust paragraphs in 5 minutes before writing.
+
+---
+
+### JSON Math Check & Output
+JSON Math Check: Final_Score=56, Max=100 -> target_r=(56/100)*4 = 2.24 (rounded to 2.2 for valid JSON criteria ratings). Weight sum: 25+20+25+15+10+5 = 100.
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.2},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

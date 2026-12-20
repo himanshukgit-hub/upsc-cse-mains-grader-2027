@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text submission (`No`).
+- **Question Available:** Yes, Question 1d provided (`No`).
+- **Complete Submission:** Marked complete in prompt (`Yes`).
+- **Topic Match:** Asked = Linear Algebra (Eigenvalues & Eigenvectors of Matrix $A$) | Answer = Eigenvalues & Eigenvectors of Matrix $A$ | Match = `Yes`.
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section A (Linear Algebra)
+- **Topic:** Eigenvalues and Eigenvectors of a Real Symmetric Matrix
+- **Marks:** `10M`
+- **Directive:** Find eigenvalues and corresponding eigenvectors.
+- **Audit:** The candidate correctly formulates the characteristic polynomial, determines the eigenvalues $\lambda_1 = 3$ and $\lambda_2 = -1$, and correctly sets up the homogeneous system for each eigenvalue. However, a fatal eigenvector linear dependence error occurs at $\lambda_2 = -1$, producing identical eigenvectors for distinct eigenvalues of a real symmetric matrix (violating orthogonal diagonalization).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Partial Step-Credit with Calculation/Sign Slip)*
+- **Step-Marking Breakdown:**
+  - Characteristic polynomial & eigenvalues: `3.5 / 3.5`
+  - Setup for $\lambda_1 = 3$ and eigenvector $v^{(1)} = [1, 1]^T$: `2.0 / 2.0`
+  - Setup for $\lambda_2 = -1$ and eigenvector calculation: `0.5 / 4.5` *(Sign/Algebra slip in row reduction leading to identical eigenvectors)*
+- **Tags (`03`):** `[Computational / Sign Error]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Characteristic Equation:**
+   $$\det(A - \lambda I) = \begin{vmatrix} 1 - \lambda & 2 \\ 2 & 1 - \lambda \end{vmatrix} = (1 - \lambda)^2 - 4 = \lambda^2 - 2\lambda - 3 = 0$$
+   Factoring gives $(\lambda - 3)(\lambda + 1) = 0$, yielding exact eigenvalues $\lambda_1 = 3$ and $\lambda_2 = -1$. **[Correct]**
+
+2. **Eigenvector for $\lambda_1 = 3$:**
+   $$(A - 3I)v = \begin{pmatrix} 1-3 & 2 \\ 2 & 1-3 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \begin{pmatrix} -2 & 2 \\ 2 & -2 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}$$
+   $-2v_1 + 2v_2 = 0 \implies v_1 = v_2$, giving $v^{(1)} = \begin{pmatrix} 1 \\ 1 \end{pmatrix}$. **[Correct]**
+
+3. **Eigenvector for $\lambda_2 = -1$:**
+   $$(A - (-1)I)v = (A + I)v = \begin{pmatrix} 1+1 & 2 \\ 2 & 1+1 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}$$
+   The matrix equation is $2v_1 + 2v_2 = 0 \implies v_1 + v_2 = 0 \implies v_1 = -v_2$, **not** $v_1 = v_2$. The candidate wrote $2v_1 - 2v_2 = 0$ incorrectly (sign slip) and concluded $v_1 = v_2$. This yields $v^{(2)} = \begin{pmatrix} 1 \\ -1 \end{pmatrix}$ rather than $\begin{pmatrix} 1 \\ 1 \end{pmatrix}$. **[Major Sign/Algebra Slip]**
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- For $\lambda_2 = -1$, the row equation is $2v_1 + 2v_2 = 0 \implies v_1 = -v_2$. Choosing $v_2 = 1$ gives $v_1 = -1$, so the correct orthogonal eigenvector is $v^{(2)} = \begin{pmatrix} 1 \\ -1 \end{pmatrix}$.
+- **Sanity Check:** Since $A$ is real symmetric, eigenvectors corresponding to distinct eigenvalues ($3$ and $-1$) *must* be orthogonal:
+  $$v^{(1)} \cdot v^{(2)} = \begin{pmatrix} 1 \\ 1 \end{pmatrix} \cdot \begin{pmatrix} 1 \\ -1 \end{pmatrix} = (1)(1) + (1)(-1) = 0 \quad (\text{Orthogonal Verified})$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always verify row equations independently for each distinct eigenvalue instead of copying pattern structures.
+   - For real symmetric matrices, always check orthogonality ($v_1^T v_2 = 0$) as a final sanity check.
+   - Pay close attention to matrix addition/subtraction signs when substituting negative eigenvalues ($\lambda = -1 \implies A - (-1)I = A + I$).
+2. **Full-Marks Blueprint:**
+   - State characteristic polynomial and compute roots cleanly.
+   - Solve $(A - \lambda_i I)v = 0$ with explicit row operations.
+   - Write down normalized or integer-scaled independent eigenvectors and verify orthogonality.
+3. **Next-Attempt Drill (5 Min):**
+   - Re-solve for $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ (eigenvalues $3, 1$) and confirm orthogonal eigenvectors $v^{(1)} = [1, 1]^T$ and $v^{(2)} = [1, -1]^T$.
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / OCR:** Clear text transcript, fully legible.
+- **Question Available:** Valid Paper II Control Systems question (`Q6a`, 20 Marks).
+- **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard:** Asked=[Control Systems - Routh-Hurwitz, Bode Asymptotes, GM, PM] | Answer=[Routh-Hurwitz, Bode calculation, phase-crossover, gain-crossover, GM, PM] | Match=Yes.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper & Section:** Paper II, Section A (`Control Systems`).
+- **Topic:** Routh-Hurwitz stability criterion, asymptotic Bode plots, gain margin, and phase margin.
+- **Marks:** 20 Marks (Sub-parts `a` and `b`).
+- **Audit:** Excellent analytical depth. The candidate correctly sets up the characteristic equation, derives the Routh array, finds $K_{max} = 20$, converts to time-constant form, analytically solves for $\omega_{pc}$ and Gain Margin (corroborating with $K_{max}/K$), solves for $\omega_{gc}$ and Phase Margin, and states a complete stability verdict with units and boxed results.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `18.5 / 20` (Band: Topper / Full Rigor Tier 5).
+- **Breakdown:** 
+  - Part (a) Routh-Hurwitz stability & range of $K$: `7.5 / 7.5`
+  - Part (b) Bode asymptotic outline, $\omega_{pc}$, GM, $\omega_{gc}$, PM & stability verdict: `11.0 / 12.5` (minor rounding notation omission on asymptotic sketch details compensated by exact analytical derivations).
+- **Tags:** None (Exemplary STEM execution).
+
+---
+
+### 3. Step-by-Step Verification
+- **Characteristic Equation:** $1 + G(s) = 0 \implies s^3 + 5s^2 + 4s + K = 0$. Correct.
+- **Routh Array:** 
+  - $s^3: 1, 4$
+  - $s^2: 5, K$
+  - $s^1: \frac{20-K}{5}, 0$
+  - $s^0: K$
+  Stability condition yields $0 < K < 20$. Correct.
+- **Phase-Crossover Frequency:** $\angle G(j\omega_{pc}) = -180^\circ \implies \omega_{pc} = 2.0\text{ rad/s}$. Correct.
+- **Gain Margin:** $|G(j2)| = 0.5 \implies \text{GM} = 2.0 \implies 20\log_{10}(2) = +6.02\text{ dB}$. Beautiful check against $K_{max}/K = 20/10 = 2$. Correct.
+- **Gain-Crossover Frequency & Phase Margin:** $\omega_{gc} = 1.384\text{ rad/s}$, $\text{PM} = +16.77^\circ$. Correct.
+
+---
+
+### 4. Exact Derivation & Evaluation
+The candidate's derivation is exceptionally thorough and mathematically sound. 
+- In Part (a), the Routh array is correctly constructed without arithmetic errors. 
+- In Part (b), the trigonometric identity for $\arctan A + \arctan B = 90^\circ \implies AB = 1$ is brilliantly utilized to find $\omega_{pc} = 2.0\text{ rad/s}$ instantly without tedious trial-and-error. 
+- The numerical solution for $\omega_{gc} = 1.384\text{ rad/s}$ and the resulting phase margin of $+16.77^\circ$ are verified to be exact.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly sketch the straight-line asymptotic magnitude plot on a mini log-dec grid to secure absolute visual completeness.
+  2. State the phase-margin formula $\text{PM} = 180^\circ + \angle G(j\omega_{gc})$ explicitly before substitution.
+  3. Box individual sub-part answers for rapid evaluation.
+- **Full-Marks Blueprint:** Characteristic Equation $\to$ Routh Array $\to K$ Range $\to$ Time-Constant Form $\to \omega_{pc} \to \text{GM} \to \omega_{gc} \to \text{PM} \to$ Stability Verdict.
+- **5-Min Drill:** Practice the identity $\arctan x + \arctan y = \pi/2 \implies xy = 1$ to quickly solve phase-crossover frequencies for third-order systems.
+
+---
+JSON Math Check: Final_Score=18.5, Max=20 -> target_r=(18.5/20)*4 = 3.70
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.70},{"criterion":"accuracy","weight":20,"rating":3.70},{"criterion":"analysis","weight":25,"rating":3.70},{"criterion":"evidence","weight":15,"rating":3.70},{"criterion":"clarity","weight":10,"rating":3.70},{"criterion":"synthesis","weight":5,"rating":3.70}]}
+```

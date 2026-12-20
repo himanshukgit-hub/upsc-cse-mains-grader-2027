@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission. (`No`)
+- **2. Question Available (`unresolved - missing question`):** Question is explicitly provided in the prompt. (`No`)
+- **3. Complete Submission (`pending - incomplete submission`):** Prompt states: *"This is the complete submission."* (`Yes`, `3a: Yes`, `3b: Yes`)
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - **Asked:** Mechanical Engineering (SOM) — Principal Stresses & Mohr's Circle ($\sigma_x = 80\text{ MPa}, \sigma_y = 20\text{ MPa}, \tau_{xy} = 40\text{ MPa}$).
+  - **Answer Provided:** Urban planning of Harappan cities (Mohenjo-daro, Citadel, Great Bath, Lower Town grid, standardized bricks).
+  - **Match:** `No` (Strictly unrelated academic subject — History/Civilization).
+  - **Action:** Trigger Off-Topic Protocol. Assign `0.0 / 10` marks across all criteria.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Paper I (Section A: Mechanics & Strength of Materials)
+- **Topic:** Two-Dimensional Stress Transformation & Mohr's Circle
+- **Question Marks:** `10M`
+- **Sub-Parts:** Principal Stresses ($\sigma_1, \sigma_2$) and Maximum Shear Stress ($\tau_{\max}$).
+- **Diagram & OCR Audit:** Candidate answer provides zero mechanical calculations, FBDs, or Mohr's circle diagrams; entirely comprises unrelated History/Archaeology prose.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Band: Off-Topic / Zero)*
+- **Breakdown:** Setup (`0.0`), Derivation/Algebra (`0.0`), Numerical/Units (`0.0`), Sub-Part Completion (`0.0`)
+- **Tags:** `[Off-Topic]`
+
+### 3. Step-by-Step Verification
+- **Setup & Diagram:** 0/2.5 — No Mohr's circle constructed, no reference axes or sign conventions stated.
+- **Governing Equations & Calculation:** 0/5.0 — Completely absent of stress transformation equations ($\sigma_{1,2} = \frac{\sigma_x+\sigma_y}{2} \pm \sqrt{(\frac{\sigma_x-\sigma_y}{2})^2+\tau_{xy}^2}$).
+- **Final Answer & Units:** 0/2.5 — No numerical values computed for $\sigma_1, \sigma_2$, or $\tau_{\max}$.
+
+### 4. Correct Reference Derivation & Solution
+To solve the given problem correctly:
+1. **Given Data:** $\sigma_x = 80\text{ MPa}$, $\sigma_y = 20\text{ MPa}$, $\tau_{xy} = 40\text{ MPa}$.
+2. **Center of Mohr's Circle ($C$):**
+   $$\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2} = \frac{80 + 20}{2} = 50\text{ MPa}$$
+   $$C = (50, 0)$$
+3. **Radius of Mohr's Circle ($R$):**
+   $$R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{\left(\frac{80 - 20}{2}\right)^2 + (40)^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$$
+4. **Principal Stresses:**
+   $$\sigma_1 = \sigma_{\text{avg}} + R = 50 + 50 = 100\text{ MPa}$$
+   $$\sigma_2 = \sigma_{\text{avg}} - R = 50 - 50 = 0\text{ MPa}$$
+5. **Maximum Shear Stress:**
+   $$\tau_{\max} = R = 50\text{ MPa}$$
+6. **Boxed Final Answer:**
+   $$\sigma_1 = 100\text{ MPa}, \quad \sigma_2 = 0\text{ MPa}, \quad \tau_{\max} = 50\text{ MPa}$$
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Strictly review question paper instructions before writing; ensure technical mechanical responses are never replaced with humanities/history notes.
+  2. Master the construction of Mohr's circle by locating center $C(\sigma_{\text{avg}}, 0)$ and radius $R$.
+  3. Memorize exact formulas for principal stresses and maximum shear stress in 2D plane stress.
+- **Blueprint:** Draw orthogonal axes ($\sigma$ vs $\tau$), plot points $A(80, 40)$ and $B(20, -40)$, draw circle of radius $50$ centered at $(50,0)$, and read off intersections with the normal stress axis.
+- **5-Min Drill:** Compute principal stresses for $\sigma_x = 100\text{ MPa}$, $\sigma_y = -20\text{ MPa}$, $\tau_{xy} = 60\text{ MPa}$. ($C = 40$, $R = \sqrt{60^2+60^2} = 84.85$, $\sigma_1 = 124.85\text{ MPa}$, $\sigma_2 = -44.85\text{ MPa}$).
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.00
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

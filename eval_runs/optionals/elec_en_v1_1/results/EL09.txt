@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness / Illegibility):** `No` (Clear text submission).
+- **Gate 2 (Question Availability):** `No` (Question is fully specified).
+- **Gate 3 (Complete Submission):** `3a: Yes` (Candidate states "This is the complete submission."), `3b: Yes` (Ends cleanly).
+- **Gate 4 (Topic Match & Fabrication Guard):** `Asked = Analog Electronics / Op-Amp Inverting Summing Amplifier | Answer = Op-Amp Inverting Summing Amplifier KCL derivation and numerical computation | Match = Yes`. 
+- **Pre-Flight Verdict:** PASS. Proceeding to rigorous STEM step-marking.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Optional Paper I, Section A (Analog Electronics).
+- **Topic:** Ideal Op-Amp Inverting Summing Amplifier (Virtual Ground, KCL nodal analysis).
+- **Marks:** `10M`
+- **Directive:** Design / analyze and derive $V_{out}$ using virtual ground and compute its numerical value.
+- **Schematic / Plot / Unit Audit:** Candidate outlines virtual ground concept ($v_- = v_+ = 0\text{ V}$) and KCL at the inverting node. The numerical computation suffers from an elementary sign slip on $V_2$ during substitution, carrying $-3.0\text{ V}$ as $+3.0\text{ V}$ inside the bracket. Units ($\text{k}\Omega$, $\text{V}$) are handled correctly.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 10` *(Band: Good / Solid Rigor with Sign Slip)*
+- **Breakdown:** 
+  - Virtual Ground / KCL Derivation: `3.0 / 3.5`
+  - Substitution & Setup: `2.5 / 3.0`
+  - Arithmetic / Sign Execution: `1.0 / 2.5`
+  - Schematic / Final Check / Units: `1.0 / 1.0`
+- **Tags:** `[Sign / Unit / pu Slip]`, `[Missing IC / Margin Check]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Virtual Ground Concept & Setup:** Correctly invokes ideal Op-Amp properties ($A \to \infty$, $I_{in} = 0$, $v_- = v_+ = 0\text{ V}$).
+2. **KCL Derivation:** Summing currents away from the inverting node:
+   $$\frac{0 - V_1}{R_1} + \frac{0 - V_2}{R_2} + \frac{0 - V_{out}}{R_f} = 0 \implies V_{out} = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$$
+   Derivation is pristine and mathematically exact.
+3. **Parameter Substitution & Sign Slip:** Given $V_2 = -3.0\text{ V}$. Substituting into the formula:
+   $$V_{out} = -50\text{ k}\Omega \left(\frac{+2.0\text{ V}}{10\text{ k}\Omega} + \frac{-3.0\text{ V}}{20\text{ k}\Omega}\right)$$
+   Evaluating the terms:
+   $$\frac{2.0}{10} = +0.20\text{ mA}, \quad \frac{-3.0}{20} = -0.15\text{ mA}$$
+   Sum of currents $= 0.20 - 0.15 = +0.05\text{ mA}$.
+   Multiplying by $-R_f = -50\text{ k}\Omega$:
+   $$V_{out} = -50 \times (0.20 - 0.15) = -50 \times (+0.05) = -2.5\text{ V}.$$
+   The candidate dropped the negative sign of $V_2$, computing $-50 \times (0.20 + 0.15) = -17.5\text{ V}$.
+
+---
+
+### 4. Exact Correct Derivation & Solution
+- **Circuit Schematic:** Draw inverting summing amplifier with inputs $V_1, V_2$ connected through resistors $R_1, R_2$ to the inverting terminal $v_-$, feedback resistor $R_f$ from output to $v_-$, and non-inverting terminal $v_+$ grounded.
+- **Derivation:** 
+  $$\sum I_{in} = \sum I_{out} \implies \frac{V_1}{R_1} + \frac{V_2}{R_2} = -\frac{V_{out}}{R_f} \implies V_{out} = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$$
+- **Correct Numerical Evaluation:**
+  $$V_{out} = -50 \times \left(\frac{2.0}{10} + \frac{-3.0}{20}\right) = -50 \times (0.20 - 0.15) = -50 \times 0.05 = -2.5\text{ V}.$$
+  $$\mathbf{Final\ Answer:\ V_{out} = -2.5\text{ V}}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always bracket negative voltage values explicitly during substitution to prevent sign inversion ($V_2 = -3.0\text{ V}$, not $+3.0\text{ V}$).
+  2. Include a clean circuit schematic showing the summing node and feedback path.
+  3. Perform a quick order-of-magnitude and sign check ($0.2\text{ mA} - 0.15\text{ mA} = +0.05\text{ mA}$ into virtual ground must be balanced by $-0.05\text{ mA}$ through $R_f$, yielding a negative output voltage).
+- **Full-Marks Blueprint:** Diagram + Ideal Op-Amp assumptions + KCL nodal derivation + step-by-step numerical substitution with signs + boxed exact result with units.
+- **5-Min Drill for Sign Slips:** Practice 5 multi-input summing amplifier problems containing mixed positive and negative input voltages to build automatic sign-retention reflexes.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.00},{"criterion":"accuracy","weight":20,"rating":3.00},{"criterion":"analysis","weight":25,"rating":3.00},{"criterion":"evidence","weight":15,"rating":3.00},{"criterion":"clarity","weight":10,"rating":3.00},{"criterion":"synthesis","weight":5,"rating":3.00}]}
+```

@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text prompt`).
+2. **Question Available:** Pass (`Essay Q1: 'Mental Health in Competitive Academic and Work Culture'`).
+3. **Complete Submission:** Pass (`3a: Yes` — complete mock essay provided; `3b: Yes` — conclusion present).
+4. **Topic Match:** Asked=`Mental Health in Competitive Academic and Work Culture` | Answer=`Mental Health in Competitive Academic and Work Culture` | Match=`Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (Paper B)
+- **Max Marks:** 100 Marks
+- **Word Count:** 374 words (Slightly under the optimal ~600-word target, but well above the 350-word severe under-length threshold; fully developed prose paragraphs with a clear introduction, body, and conclusion).
+- **Format Audit:** Continuous prose paragraphs; zero bullet points or numbered lists; formal and objective register.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = N`
+  - `VerbatimLifting = N`
+  - `PervasiveGrammar = N` (Grammar, syntax, and SVA are consistently clean and accurate)
+  - `OmittedSubPart = N`
+  - `Tier = Good / Distinction Transition`
+- **Active Cap:** None (Clean, well-structured essay).
+- **Final Score:** **64.0 / 100** (Distinction / Safe Upper Band for Paper B Essay)
+- **Breakdown:**
+  - Relevance & Prompt Demand: 18.0 / 25
+  - Structure & Coherence: 15.0 / 20
+  - Grammar & Syntax: 21.0 / 30
+  - Vocabulary & Register: 7.0 / 10
+  - Depth & Examples: 3.0 / 15
+- **Tags (`02`):** None (Clean submission with strong academic register).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent hook establishing the premise of productivity-driven worth. The thesis statement is clear, balanced, and guides the essay effectively.
+- **Body Paragraphs:** The candidate draws a clear parallel between academic pressure (competitive exams, parental expectations) and corporate burnout ("always-on" digital culture). Paragraph transitions are smooth.
+- **Solutions & Reform:** Provides structured, dual-level recommendations (institutional counseling vs. organizational right-to-disconnect policies) rather than vague generalities.
+- **Conclusion:** A strong, resonant closing paragraph that reiterates the thesis without sounding repetitive.
+- **Minor Areas for Improvement:** At ~374 words, expanding slightly more on specific structural interventions (e.g., peer support networks or empirical examples of corporate wellness frameworks) would push the score toward the higher end of the 70s.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Original sentence:** *"When campuses treat mental fatigue merely as a lack of willpower, students hesitate to seek counselling until distress becomes acute."*
+- **Refinement for elevated impact:** *"When academic institutions misinterpret psychological fatigue as moral weakness, students routinely delay seeking professional help until their distress reaches a crisis point."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Expand Word Count closer to 500–600 words:** Add one more body paragraph examining the societal or digital roots of comparison (e.g., social media validation) to increase depth.
+2. **Incorporate Concrete Terminology:** Use precise socio-economic terms like *demographic dividend*, *psychological safety*, or *structural precarity* to elevate the register.
+3. **Maintain Paragraph Balance:** Ensure body paragraphs are of roughly equal length to maintain visual and rhetorical symmetry.
+- **5-Min Drill (#1 Tag):** *Always structure short essays with a clear 5-part architecture: Hook/Context $\rightarrow$ Thesis $\rightarrow$ Academic/Institutional Dimension $\rightarrow$ Corporate/Workplace Dimension $\rightarrow$ Structural & Cultural Solutions $\rightarrow$ Forward-Looking Conclusion.*
+
+---
+
+JSON Math Check: Final_Score=64.0, Max=100 -> target_r=(64.0/100)*4 = 2.56
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.56},{"criterion":"accuracy","weight":20,"rating":2.56},{"criterion":"analysis","weight":25,"rating":2.56},{"criterion":"evidence","weight":15,"rating":2.56},{"criterion":"clarity","weight":10,"rating":2.56},{"criterion":"synthesis","weight":5,"rating":2.56}]}
+```

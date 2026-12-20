@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Body handwriting is legible.
+2. **Question Available (`unresolved - missing question`):** Yes (`Yes/No`). Question text and marks (10M) are present.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"ASEAN needs to develop itself as a credible partner for developing nation; to gain global significance"`? Yes.
+   - `3c.` If `3a=No` AND `3b=No` -> Stop. (Here `3a=Yes` and `3b=Yes`, so we proceed to grade).
+4. **Essay (`qualitative_only`):** No (This is a 10M GS-II question).
+5. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked Prompt Topic = ASEAN centrality and preventing great power hegemony in Asia.
+   - Image Answer Topic = ASEAN's engagement, preventing hegemony, challenges, and regional partnership.
+   - Match = Yes (`Yes/No`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS Paper II (International Relations)
+- **Topic:** ASEAN Centrality, Indo-Pacific Security & Great Power Rivalry
+- **Max Marks & Word Limit:** 10 Marks | 150 Words
+- **Directive:** Discuss (Debate multiple angles: how ASEAN centrality acts as a diplomatic anchor, its limitations/challenges, and a synthesis).
+- **Sub-Parts:** (1) How ASEAN centrality can be deployed to prevent great power domination in Asia; (2) Challenges and limitations in actual execution.
+- **Visual Audit:** Neat cursive handwriting with clear numbered points and headings (*"Deployment of ASEAN"*, *"Challenges"*). Lacks a structural map or schematic diagram of multilateral architecture (ARF, EAS, ADMM-Plus). Underlining is moderate. Estimated word count: ~165 words (within bounds).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` (Average / Below Average)
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment (30%): `1.0 / 3.0`
+  - Content Depth, Accuracy & Value Addition (30%): `1.0 / 3.0`
+  - Structure, Flow & Balance (20%): `0.8 / 2.0`
+  - Presentation & Micro-Visuals (10%): `0.4 / 1.0`
+  - Word Discipline & Administrative Temperament (10%): `0.3 / 1.0`
+- **Pitfall Tags:** 
+  - `[Assertion Without Evidence]` (Generic points on Central Asia projects and technology transfer lack factual accuracy regarding ASEAN's actual mandate).
+  - `[Sub-Part Ignored / Imbalanced]` (Over-focus on loose bullet points with weak analytical connection to *how* centrality counters great power hegemony).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Defines ASEAN broadly, but phrasing (*"ASEAN, a grouping of 10 south east Asian countries have seen increasing higher levels of engagement"*) is grammatically loose and lacks a sharp strategic hook regarding *ASEAN Centrality* in the Indo-Pacific architecture.
+- **Body:** 
+  - The points intended to show deployment against hegemony contain factual anomalies (e.g., ASEAN does not fund major projects in Central Asia; that is led by ADB, AIIB, or India-Central Asia frameworks). 
+  - Point 3 touches upon hedging between the US and China, which is correct in essence but lacks institutional mechanisms like the **East Asia Summit (EAS)** or **ADMM-Plus**.
+  - The challenges section correctly identifies internal fragmentation and South China Sea pressures, but phrasing (*"financial vulnerability w.r.t US"*) is economically inaccurate for ASEAN economies.
+- **Conclusion:** Ends abruptly with a generic statement about developing as a credible partner rather than synthesizing a forward-looking diplomatic roadmap for India and the Indo-Pacific.
+
+---
+
+### 4. Missed High-Yield Value Additions
+1. **Institutional Anchors:** Explicitly mention ASEAN-led mechanisms—**East Asia Summit (EAS), ASEAN Regional Forum (ARF), and ADMM-Plus**—as the diplomatic platforms maintaining Asian architectural neutrality.
+2. **Strategic Concepts:** Reference **Indo-Pacific Oceans Initiative (IPOI)** and *ASEAN Outlook on the Indo-Pacific (AOIP)* showing synergy with India's Act East Policy.
+3. **Geopolitical Reality:** Highlight the dilemma of **South China Sea (SCS) Code of Conduct (CoC)** negotiations stalling due to superpower coercion and internal ASEAN consensus paralysis (*ASEAN Way*).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ground arguments in actual regional institutions (EAS, ADMM-Plus) rather than inaccurate external domains (Central Asia).
+  2. Replace vague bullet points with rigorous international relations terminology (*strategic autonomy, hedging, minilateralism*).
+  3. Balance the *Discuss* directive by pairing positive diplomatic leverage with internal consensus limitations.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Define ASEAN Centrality as the anchoring principle preventing the Indo-Pacific from becoming a theater of bipolar hegemony.
+  - *Body Paragraph 1 (Deployment):* Institutional convening power (EAS, ADMM-Plus) forcing great powers to engage via inclusive multilateral rules rather than exclusive minilateral blocs.
+  - *Body Paragraph 2 (Economic & Diplomatic Hedging):* RCEP integration and balancing trade dependencies between Washington and Beijing.
+  - *Body Paragraph 3 (Challenges):* Principle of non-interference and consensus voting leading to paralysis in the South China Sea disputes.
+  - *Conclusion:* India-ASEAN synergy as a third-pillar stabilizer ensuring a *free, open, and inclusive* Indo-Pacific.
+- **Next-Attempt Drill (5 Min):** Rewrite Point 1 & 2 of the deployment mechanism in 50 words using precise IR terms (*ASEAN Outlook on the Indo-Pacific, inclusive regional architecture, consensus-based hedging*).
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"GS-II","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Clear candidate text provided).
+- **2. Question Available:** Pass (`Question 6a` fully specified).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked = [Inverting Op-Amp circuit, ideal assumptions, derivation of closed-loop gain $A_v$, calculation of $V_{out}$] | Answer = [Inverting Op-Amp circuit, ideal assumptions, nodal KCL derivation, gain and output voltage calculation] | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Paper II, Section B (Electronics & Solid State Physics)
+- **Topic:** Operational Amplifier (Inverting Configuration)
+- **Marks:** 15M
+- **Sub-Parts:** 4 parts: (i) Circuit diagram description/setup, (ii) Ideal Op-Amp assumptions, (iii) Derivation of $A_v$, (iv) Numerical calculation of $V_{out}$ for $V_{in} = +0.20\text{ V}$.
+- **Diagram/OCR Audit:** Candidate describes the circuit setup textually but **omits drawing the schematic Op-Amp circuit diagram**. Furthermore, a **fatal sign slip** is introduced in the gain derivation (missing the negative sign for inverting gain).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 15` *(Tier 2: Capped / Sign Slip & Missing Diagram)*
+- **Step-Marking Breakdown:**
+  - Circuit setup & ideal Op-Amp assumptions: `3.0 / 4.0`
+  - Derivation of $A_v$ (ruined by sign slip $+R_f/R_1$): `2.5 / 6.0`
+  - Numerical computation ($V_{out}$) and values: `1.5 / 5.0`
+- **Pitfall Tags:** 
+  - `[Sign / Dimensional / Arithmetic Slip]` (Inverting gain derived as $+4.7$ instead of $-4.7$)
+  - `[Missing Diagram / FBD / Circuit]` (Op-Amp schematic diagram omitted)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Ideal Assumptions & Setup:** The candidate correctly lists the two fundamental ideal Op-Amp conditions ($A_{OL} \to \infty \implies v_- = v_+ = 0$ via virtual short with negative feedback; $R_{in} \to \infty \implies i_- = 0$). However, no schematic circuit diagram was sketched.
+2. **Derivation of $A_v$ (Sign Slip):** Applying KCL at the inverting node:
+   $$\frac{V_{in} - 0}{R_1} + \frac{V_{out} - 0}{R_f} = 0$$
+   The candidate wrote $(V_{in} - v_-)/R_1 = (V_{out} - v_-)/R_f$ without accounting for the current flowing away from the node through $R_f$ toward $V_{out}$ (or equivalently, summing currents leaving the node: $\frac{0 - V_{in}}{R_1} + \frac{0 - V_{out}}{R_f} = 0$). This resulted in the incorrect positive gain $A_v = +\frac{R_f}{R_1} = +4.7$.
+3. **Numerical Computation:** Based on their incorrect positive gain, they computed $V_{out} = (+4.7) \times (+0.20\text{ V}) = +0.94\text{ V}$. For an inverting amplifier with $V_{in} = +0.20\text{ V}$, the correct output must be negative ($V_{out} = -0.94\text{ V}$). Under Guardrail `#4` (Sign/Dimensional Slip), the score must be capped at `<= 9.5/15` (awarded `7.0/15` for correct setup and nodal attempt).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Correct Derivation:**
+  Let input voltage be $V_{in}$ connected to the inverting terminal through $R_1$, non-inverting terminal grounded ($v_+ = 0$). Due to negative feedback and infinite open-loop gain ($A_{OL} \to \infty$), the virtual ground condition yields:
+  $$v_- = v_+ = 0\text{ V}$$
+  Applying Kirchhoff's Current Law (KCL) at the inverting node (sum of currents leaving node = 0, noting $i_- = 0$):
+  $$\frac{0 - V_{in}}{R_1} + \frac{0 - V_{out}}{R_f} = 0 \implies \frac{V_{in}}{R_1} + \frac{V_{out}}{R_f} = 0$$
+  $$\frac{V_{out}}{R_f} = -\frac{V_{in}}{R_1} \implies A_v = \frac{V_{out}}{V_{in}} = -\frac{R_f}{R_1}$$
+  Substituting values ($R_1 = 10\text{ k}\Omega, R_f = 47\text{ k}\Omega$):
+  $$A_v = -\frac{47\text{ k}\Omega}{10\text{ k}\Omega} = -4.7$$
+- **Numerical Calculation:**
+  For $V_{in} = +0.20\text{ V}$:
+  $$V_{out} = A_v \cdot V_{in} = (-4.7) \times (+0.20\text{ V}) = -0.94\text{ V}$$
+  **Final Boxed Answer:** 
+  $$\mathbf{A_v = -4.7, \quad V_{out} = -0.94\text{ V}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Always draw the schematic circuit diagram* showing Op-Amp terminals (+, -), supply rails (optional), $R_1$, $R_f$, $V_{in}$, and $V_{out}$.
+  2. *Strictly enforce current conservation signs:* Currents leaving a node must sum to zero ($\sum I_{out} = 0$), ensuring the correct negative sign for inverting amplifiers.
+  3. *Verify physical expectations:* An inverting amplifier with a positive input voltage MUST yield a negative output voltage.
+- **Full-Marks Blueprint:**
+  1. Labeled Op-Amp circuit schematic with virtual ground node marked.
+  2. Statement of ideal Op-Amp rules ($A_{OL} \to \infty, R_{in} \to \infty, i_- = 0, v_- = v_+$).
+  3. Proper nodal KCL equation yielding $A_v = -R_f / R_1$.
+  4. Substitution of numerical values with correct sign and units.
+- **Next-Attempt Drill (5 Min):** Rederive the closed-loop gain for a *non-inverting* Op-Amp ($V_{in}$ connected to $+$ terminal, $R_1$ grounded from $-$ terminal) and verify why its gain is $A_v = 1 + (R_f / R_1)$.
+
+---
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

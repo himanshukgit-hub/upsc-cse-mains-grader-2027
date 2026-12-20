@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No). Text is fully readable.
+2. **Question Available:** Pass (`unresolved - missing question` = No). Prompt and answer text are present.
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No). Prompt states `"This is the complete submission."` (`3a: Yes`, `3b: Yes` via short essay structure).
+4. **Topic Match:** Pass (`off_topic` = No). 
+   - Asked = `Digital Public Infrastructure and Financial Inclusion in India`
+   - Answer = `Digital Public Infrastructure (DPI) are very big thing...`
+   - Match = **Yes** (Strictly on topic; candidate touches upon UPI, Aadhaar, financial inclusion, and challenges like digital literacy and cyber fraud).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~155 words (Severely under-length, and improperly formatted with a bulleted list).
+- **Sub-Parts Attempted:** Single essay prompt (with an improper bulleted list format).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste` = N/A
+  - `VerbatimLifting` = N/A
+  - `PervasiveGrammar` = **Yes** (Frequent, recurring Subject-Verb Agreement, tense, and article errors across almost every sentence).
+  - `OmittedSubPart / Essay Under-Length` = **Yes** (~155 words vs ~600-word target; uses bullet points instead of continuous prose paragraphs).
+  - `Tier` = Poor / Fail (`<= 35%`)
+- **Active Cap:** Pervasive grammar breakdown + severely under-length essay (< 350 words without conclusion) triggers **Guardrail 3 & 4** -> **HARD CAP `<= 35.0 / 100`**.
+- **Final Score:** `28.0 / 100` (`Poor` band)
+- **Tags (`02`):** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length / No Conclusion]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Demand & Relevance (7.0 / 25):** The candidate touches upon relevant themes (UPI, Aadhaar, financial inclusion, rural challenges, cyber fraud), but the treatment is extremely brief, telegraphic, and superficial for a 100-mark essay.
+2. **Structure & Paragraph Coherence (4.0 / 20):** **Critical Flaw:** The candidate resorts to a bulleted list (`1, 2, 3, 4`) in the middle of the text. UPSC Paper B essays must be written in continuous, cohesive prose paragraphs. Furthermore, there is no proper introduction or conclusion—it cuts off abruptly.
+3. **Grammar, Syntax & Mechanics (8.0 / 30):** Pervasive, severe Subject-Verb Agreement and tense errors. 
+   - *"Digital Public Infrastructure (DPI) **are**..."* (Plural verb with singular acronym treated as plural incorrectly; DPI is singular concept/collective -> *is*).
+   - *"Lots of **peoples** is..."* (`peoples` is incorrect here; `people` is already plural. Also, plural subject requires plural verb: *are*).
+   - *"...poor **peoples was** not having..."* (Incorrect plural, wrong past continuous usage: *poor people did not have*).
+   - *"...UPI **have** made..."* (`UPI` is singular -> *has*).
+   - *"...vegetable seller and shopkeepers..."* (Lack of parallelism/articles: *vegetable sellers and shopkeepers*).
+   - *"...Aadhaar **have** helped..."* (`Aadhaar` is singular -> *has*).
+   - *"...account of farmers."* (Missing article: *the accounts of farmers*).
+   - *"...Many **peoples** in village still **does not knows**..."* (Double error: `peoples`, `does not know`).
+   - *"...Cyber frauds **is**..."* (Plural subject -> *are*).
+   - *"...Government **have launch** many **scheme** which **is** helping **peoples**, but still digital literacy **are** needed..."* (Multiple SVA and tense errors: *The government has launched many schemes which are helping people... digital literacy is needed*).
+4. **Vocabulary, Register & Tone (5.0 / 15):** The register is overly conversational, colloquial, and simplistic (*"very big thing"*, *"doing money transfer"*, *"tech stuff"*).
+5. **Depth of Thought & Examples (4.0 / 10):** Mentions UPI and Aadhaar, but lacks analytical depth, economic context, or institutional evaluation.
+
+---
+
+### 4. Corrected / Model Rewrites
+**Original:** *"Digital Public Infrastructure (DPI) are very big thing for India today. Lots of peoples is using UPI and Aadhaar for doing money transfer every day."*
+**Corrected:** *"Digital Public Infrastructure (DPI) is a transformative catalyst for India today. Millions of citizens use UPI and Aadhaar to conduct digital transactions daily."*
+
+**Original:** *"Government have launch many scheme which is helping peoples, but still digital literacy are needed..."*
+**Corrected:** *"The government has launched numerous schemes that are aiding the public, but enhanced digital literacy is still required..."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Eliminate Bullet Points:** Write exclusively in continuous, well-structured prose paragraphs with proper topic sentences and transitions.
+  2. **Master Subject-Verb Agreement (SVA):** Ensure singular subjects take singular verbs (*DPI is*, *UPI has*, *the government has*) and avoid double plurals like *peoples*.
+  3. **Expand Word Count and Depth:** Aim for ~500–600 words to adequately develop arguments, provide concrete examples, and write a robust conclusion.
+- **5-Min Drill:** `#1 Tag: [Pervasive Grammar / SVA Failure]` — Practice correcting singular/plural mismatches and dropping redundant auxiliary verbs in Indian-English sentence structures.
+
+---
+JSON Math Check: Final_Score=28, Max=100 -> target_r=(28/100)*4 = 1.12
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.12},{"criterion":"accuracy","weight":20,"rating":1.12},{"criterion":"analysis","weight":25,"rating":1.12},{"criterion":"evidence","weight":15,"rating":1.12},{"criterion":"clarity","weight":10,"rating":1.12},{"criterion":"synthesis","weight":5,"rating":1.12}]}
+```

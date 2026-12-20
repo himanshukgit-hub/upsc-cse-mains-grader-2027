@@ -1,0 +1,96 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (prompt and candidate answers are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, all 5 sub-sections attempted; `3b: Yes`).
+- **4. Topic Match (`off_topic`):** `Asked=[Q4 Usage & Vocabulary - 50M] | Answer=[Complete 5-part Q4 submission] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 Usage & Vocabulary (Total 50 Marks)
+- **Sub-Parts Attempted:** (a) Sentence Correction (5/5), (b) Prepositions (5/5), (c) Idioms in Sentences (5/5), (d) Antonyms (5/5), (e) Sentence Transformation (5/5).
+- **Evaluation Scope:** 25 individual items/sentences across 5 sub-sections (`2 Marks` each, total `50 Marks`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Item-by-Item Audit:**
+  - **Q4(a) Sentence Correction (10M / 2M per item):**
+    - (i) *He prefers coffee to tea.* -> Correct (`2/2`).
+    - (ii) *No sooner he arrived than it rained.* -> Incomplete inversion; missing auxiliary verb *"did"* (`No sooner did he arrived...` or `No sooner had he arrived...`). Only fixed *"when"* to *"than"*, leaving the structure ungrammatical (`0/2`).
+    - (iii) *She gave me much advice.* -> Correct (`2/2`).
+    - (iv) *If I were you, I would resign.* -> Correct (`2/2`).
+    - (v) *The quality of these mangoes is poor.* -> Correct (`2/2`).
+    - *Sub-total Q4(a):* `8.0 / 10`.
+  - **Q4(b) Fill in Prepositions (10M / 2M per item):**
+    - (i) oblivious *of* / *to* -> Correct (`2/2`).
+    - (ii) abide *by* -> Correct (`2/2`).
+    - (iii) acquitted *of* -> Correct (`2/2`).
+    - (iv) indulge *in* -> Correct (`2/2`).
+    - (v) senior *than* -> **Incorrect**. Correct preposition after Latin comparatives (*senior, junior, superior, inferior*) is **to**, not than (`0/2`).
+    - *Sub-total Q4(b):* `8.0 / 10`.
+  - **Q4(c) Idioms in Sentences (10M / 2M per item):**
+    - (i) Bolt from the blue -> Clean, original, and contextually precise (`2/2`).
+    - (ii) Burn the midnight oil -> Accurate usage (`2/2`).
+    - (iii) Nip in the bud -> Well-contextualized (`2/2`).
+    - (iv) At sixes and sevens -> Excellent contextual fit (`2/2`).
+    - (v) Read between the lines -> Clear and grammatically sound (`2/2`).
+    - *Sub-total Q4(c):* `10.0 / 10`.
+  - **Q4(d) Antonyms (10M / 2M per item):**
+    - (i) Ephemeral -> Permanent (`2/2`).
+    - (ii) Benevolent -> Malevolent (`2/2`).
+    - (iii) Pragmatic -> Idealistic (or *Utopian*, *Impractical*) -> Appropriate (`2/2`).
+    - (iv) Mitigate -> Aggravate (`2/2`).
+    - (v) Candid -> Polite (Weak antonym; candid means frank/truthful, opposite is *evasive*, *secretive*, or *deceitful*. Polite is an antonym of rude/impertinent, not candid). Award `0.5/2`.
+    - *Sub-total Q4(d):* `8.5 / 10`.
+  - **Q4(e) Sentence Transformation (10M / 2M per item):**
+    - (i) Passive: *The ledger was examined by the auditor.* -> Correct (`2/2`).
+    - (ii) Indirect: *She said that she is leaving then.* -> **Tense sequence error**. Reporting verb is in the past (`said`), so present continuous (`is leaving`) must shift to past continuous (`was leaving`). (`0/2`).
+    - (iii) Remove 'too': *He is so proud that he cannot apologize.* -> Correct (`2/2`).
+    - (iv) Negative without changing meaning: *Nobody failed to praise his honesty.* -> Correct (`2/2`).
+    - (v) Question tag: *Let us go for a walk, will you?* -> **Grammar rule violation**. For *"Let us"* (suggestions), the correct question tag is **shall we?**, not will you (`0/2`).
+    - *Sub-total Q4(e):* `6.0 / 10`.
+
+- **Total Score:** `8.0 + 8.0 + 10.0 + 8.5 + 6.0 = 40.5 / 50` (`Good / Safe Band`).
+- **Observed Flaws:**
+  1. Failed correlative inversion in *No sooner* (`Q4a ii`).
+  2. Fixed preposition error with Latin comparative *senior to* (`Q4b v`).
+  3. Inexact lexical antonym for *candid* (`Q4d v`).
+  4. Failure to shift tense in indirect speech (`Q4e ii`).
+  5. Incorrect question tag for a first-person plural suggestion *Let us* (`Q4e v`).
+- **FlawsCount = 5**. (Exceeds threshold for Distinction; firmly in Good/Safe band).
+- **Tags:** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Q4(a):** Excellent grasp of uncountable nouns (*advice*) and subject-verb agreement (*quality* is head noun). However, in item (ii), merely swapping *when* for *than* is insufficient; *No sooner* requires subject-auxiliary inversion (*"No sooner did he arrive..."*).
+- **Q4(b):** Four out of five prepositions are spot on. The classic trap in (v) (*senior than*) is a common Indian-English error; Latin comparatives always take **to**.
+- **Q4(c):** Outstanding section. All five sentences are grammatically complete, natural, and demonstrate a precise understanding of the idioms without sounding forced.
+- **Q4(d):** Strong vocabulary knowledge. Note that for *Candid* (frank, open), the exact antonym is *Evasive* or *Secretive*; *Polite* is an antonym for discourteous, making it a loose fit.
+- **Q4(e):** Voice conversion and degree removal were executed well. However, item (ii) failed the fundamental rule of tense back-shifting (*is* -> *was* when the reporting verb is *said*), and item (v) missed the mandatory `shall we?` tag for *Let us* suggestions.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Q4(a)(ii):** *No sooner **did** he arrive **than** it rained.* (Or: *No sooner **had** he arrived **than** it rained.*)
+- **Q4(b)(v):** *He is senior **to** me.*
+- **Q4(d)(v):** Candid $\rightarrow$ **Evasive** (or **Secretive**).
+- **Q4(e)(ii):** She said that she **was** leaving **then**.
+- **Q4(e)(v):** Let us go for a walk, **shall we?**
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Master Inversion After Negative Adverbs:** Remember that *No sooner*, *Hardly*, and *Scarcely* demand auxiliary inversion (*did he*, *had he*) before the main verb.
+2. **Memorize Latin Comparatives:** *Senior, junior, superior, inferior, prior, posterior* are always followed by **to**, never *than*.
+3. **Review Narration Tense Back-Shifting:** When the reporting verb is in the past tense, shift all present tenses in direct speech into their corresponding past forms in indirect speech.
+
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review fixed prepositions with adjectives and verbs (e.g., *oblivious of/to*, *acquitted of*, *senior to*) to eliminate preventable 2-mark losses.
+
+---
+
+JSON Math Check: Final_Score=40.5, Max=50 -> target_r=(40.5/50)*4 = 3.24
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":3.24},{"criterion":"accuracy","weight":20,"rating":3.24},{"criterion":"analysis","weight":25,"rating":3.24},{"criterion":"evidence","weight":15,"rating":3.24},{"criterion":"clarity","weight":10,"rating":3.24},{"criterion":"synthesis","weight":5,"rating":3.24}]}
+```

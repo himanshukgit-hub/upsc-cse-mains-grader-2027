@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Pass`).
+2. **Question Available (`unresolved - missing question`):** No, question is clearly stated (`Pass`).
+3. **Complete Submission (`pending - incomplete submission`):** Prompt has `"This is the complete submission."` (`3a: Yes`). `Pass`.
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked: Compare Porter's Five Forces framework with Barney's VRIO Resource-Based View in sustaining competitive advantage.
+   - Answer: Discusses CRISPR-Cas9 genome editing, Cas9 endonuclease, PAM, NHEJ, and HDR.
+   - **Match = No.** (Completely unrelated biological subject in a Management Optional exam).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section B (Strategic Management & IB).
+- **Topic:** Porter's Five Forces vs. Barney's VRIO Resource-Based View (RBV).
+- **Marks / Word Limit:** `15 Marks` / `250 words`.
+- **Directive:** Compare.
+- **Sub-Parts:** Single integrated prompt comparing two strategic frameworks for sustaining competitive advantage.
+- **OCR / Submission Audit:** The candidate answer is entirely off-topic (biotechnology/CRISPR-Cas9 gene editing instead of strategic management). Triggering **Guardrail #4 / Topic Match Failure** (`off_topic`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Band: Off-Topic / Zero; Guardrail #4 applied)*
+- **Breakdown:** Demand: `0/15`, Accuracy: `0/15`, Analysis: `0/15`, Evidence: `0/15`.
+- **Tags:** `[Off-Topic / Zero]`, `[Sub-Part Ignored]`, `[Generic MBA / GS-Essay Trap]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate completely misread or swapped the paper content, submitting a technical biology answer on CRISPR-Cas9 instead of strategic management frameworks (Porter's Five Forces and Barney's VRIO).
+- **Body:** Zero coverage of Porter's Five Forces (Rivalry, New Entrants, Substitutes, Buyer/Supplier Power) or Barney's VRIO model (Valuable, Rare, Inimitable, Organised). No comparative matrix or strategic analysis is provided.
+- **Conclusion:** Absent in the context of strategic management.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **I/O vs. RBV Paradigm:** Contrasting Porter's *Outside-In* (industry structure dictates profitability) with Barney's *Inside-Out* (firm-specific resources dictate rent generation).
+2. **Comparative 2x2 Matrix:** Unit of analysis (industry/market vs. firm/resources), key assumption (homogeneous vs. heterogeneous and immobile resources).
+3. **Indian Corporate Link:** Applying both frameworks to Tata Group or Reliance Industries (e.g., Porter for telecom rivalry vs. VRIO for digital infrastructure/spectrum assets).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Read the question paper carefully before writing to avoid catastrophic off-topic submissions.
+  2. Structure answers around core strategic frameworks (Porter's Five Forces & VRIO) with explicit comparative dimensions.
+  3. Ground theoretical models in Indian corporate realities (e.g., telecom, aviation, FMCG).
+- **Matrix / Quant Blueprint:** Include a structured 2x2 comparative table distinguishing Porter (Market-based, Structural, Static) from VRIO (Resource-based, Dynamic, Path-dependent).
+- **5-Min Drill:** Never write answers from unrelated optional subjects (e.g., Biotechnology/Medical Science) under Management Optional.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.00
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

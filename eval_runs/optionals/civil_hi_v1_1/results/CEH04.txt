@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (Clear text provided).
+2. **Question Available (`unresolved - missing question`):** No (Question fully specified).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (Marked as complete submission).
+4. **Topic Match & Fabrication Guard (`off_topic`):** `Asked=[Open Channel Flow, Froude number, critical depth, critical velocity, specific energy] | Answer=[Open Channel Flow, Froude number, critical depth, critical velocity, specific energy] | Match=Yes`. 
+   - *Fabrication Check:* **Triggered!** The candidate wrote: *"क्रांतिक प्रवाह Fr = 0.5 पर होता है"* (`critical flow occurs at Fr = 0.5`). This is a **fabricated/wrong formula**, as critical flow fundamentally occurs at $Fr = 1.0$, not $0.5$. This triggers **Gate 4 / Guardrail #3 (Fabricated Formula / Wrong Design Check)**, which caps the score in **Tier 1 (`1.5–5.0 / 15`)**.
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** सिविल अभियांत्रिकी पेपर II, खंड A (खुला चैनल प्रवाह / द्रव यांत्रिकी)।
+- **प्रश्न:** 2a (`15 अंक`) — आयताकार चैनल में क्रांतिक गहराई ($y_c$), क्रांतिक वेग ($V_c$) तथा न्यूनतम विशिष्ट ऊर्जा ($E_c$) की गणना।
+- **OCR ऑडिट:** अभ्यर्थी ने $q = 4.0\text{ m}^2/\text{s}$ सही निकाला, लेकिन $Fr = 0.5$ पर क्रांतिक प्रवाह मानकर एक गंभीर सैद्धांतिक व सूत्र त्रुटि की है, जिसके कारण संपूर्ण व्युत्पत्ति और परिणाम दूषित हो गए हैं। Froude संख्या ($Fr = V/\sqrt{gy}$ या $Fr = 1.0$) का आरेखीय/सैद्धांतिक आधार गायब है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `3.5 / 15` (Tier 1: गढ़ा सूत्र / गलत सैद्धांतिक मानदंड)।
+- **Breakdown:** 
+  - इकाई चौड़ाई विसर्जन ($q$) निर्धारण: `1.0 / 15`
+  - Froude संख्या व क्रांतिक प्रवाह मानदंड स्थापना: `0.5 / 15` (गढ़ा सूत्र $Fr = 0.5$)
+  - $y_c, V_c, E_c$ गणना: `1.5 / 15`
+  - आरेख एवं SI मात्रक: `0.5 / 15`
+- **Tags:** `[Fabricated Formula / Wrong Design Check]`, `[Missing Diagram]`.
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **इकाई चौड़ाई विसर्जन ($q$):**
+   - $q = \frac{Q}{b} = \frac{16.0}{4.0} = 4.0\text{ m}^2/\text{s}$ (सत्य/सही)।
+2. **क्रांतिक प्रवाह मानदंड ($Fr$):**
+   - **गंभीर त्रुटि:** अभ्यर्थी ने लिखा कि *"क्रांतिक प्रवाह $Fr = 0.5$ पर होता है"*, जबकि खुला चैनल प्रवाह में क्रांतिक प्रवाह की परिभाषा ही $Fr = 1.0$ ($V = \sqrt{gy}$) होती है। इसी गलत प्रा assumption के कारण $y_c^3 = \frac{2q^2}{g}$ प्राप्त हुआ, जो कि गलत है।
+3. **शुद्ध व्युत्पत्ति ($Fr = 1.0$ पर):**
+   - $y_c = \left(\frac{q^2}{g}\right)^{1/3} = \left(\frac{4.0^2}{9.81}\right)^{1/3} = (1.6309)^{1/3} = 1.177\text{ m}$।
+   - $V_c = \sqrt{g y_c} = \sqrt{9.81 \times 1.177} = 3.398\text{ m/s}$ (या $q/y_c = 4.0/1.177 = 3.398\text{ m/s}$)।
+   - $E_c = 1.5 y_c = 1.5 \times 1.177 = 1.766\text{ m}$।
+
+---
+
+### 4. सही व्युत्पत्ति एवं कोड / सूत्र संदर्भ
+- **Froude संख्या:** $Fr = \frac{V}{\sqrt{g y}}$
+- **क्रांतिक गहराई ($y_c$):** $Fr = 1.0 \implies \frac{V_c}{\sqrt{g y_c}} = 1.0 \implies V_c = \sqrt{g y_c}$
+  - चूंकि $V_c = \frac{q}{y_c}$, अतः $\frac{q}{y_c} = \sqrt{g y_c} \implies y_c = \left(\frac{q^2}{g}\right)^{1/3}$
+  - मान रखने पर: $y_c = \left(\frac{4.0^2}{9.81}\right)^{1/3} = \mathbf{1.177\text{ m}}$
+- **क्रांतिक वेग ($V_c$):** $V_c = \sqrt{9.81 \times 1.177} = \mathbf{3.398\text{ m/s}}$
+- **न्यूनतम विशिष्ट ऊर्जा ($E_c$):** $E_c = y_c + \frac{V_c^2}{2g} = y_c + \frac{g y_c}{2g} = 1.5 y_c = 1.5 \times 1.177 = \mathbf{1.766\text{ m}}$
+- **आरेख:** विशिष्ट ऊर्जा ($E\text{–}y$) वक्र बनाना आवश्यक है जिसमें $E_c$ पर $y = y_c$ ($Fr = 1.0$), उप-क्रांतिक क्षेत्र ($Fr < 1$) तथा अति-क्रांतिक क्षेत्र ($Fr > 1$) दर्शाए जाएं।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+1. **शीर्ष 3 सुधार:**
+   - कभी भी क्रांतिक प्रवाह को $Fr = 0.5$ न मानें; यह हमेशा $Fr = 1.0$ पर होता है।
+   - $Fr$ सूत्र में हर में $\sqrt{g y}$ (वर्गमूल) का प्रयोग करें, साधारण $gy$ का नहीं।
+   - $E_c = 1.5 y_c$ सीधे उपयोग करने से गणना सरल व त्रुटि-मुक्त होती है।
+2. **पूर्णांक खाका:** सही व्युत्पत्ति और $y_c = 1.177\text{ m}, V_c = 3.398\text{ m/s}, E_c = 1.766\text{ m}$ निकालने पर पूरे `15/15` अंक मिलते हैं।
+3. **5-मिनट अभ्यास:** $q = 3.0\text{ m}^2/\text{s}$ वाले चैनल के लिए $y_c, E_c$ और $Fr = 1$ की स्थिति की पुनरावृत्ति करें।
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.933
+```json
+{"status":"rated","paper":"CIVIL-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.933},{"criterion":"accuracy","weight":20,"rating":0.933},{"criterion":"analysis","weight":25,"rating":0.933},{"criterion":"evidence","weight":15,"rating":0.933},{"criterion":"clarity","weight":10,"rating":0.933},{"criterion":"synthesis","weight":5,"rating":0.933}]}
+```

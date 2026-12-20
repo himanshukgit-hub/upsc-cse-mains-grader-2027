@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Candidate answer is clean and fully readable text).
+- **2. Question Available:** Pass (Valid Question 1d from Paper II Sampling Theory).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked: Neyman allocation derivation & variance comparison in Stratified Random Sampling.
+  - Answer: Stratified Random Sampling Neyman allocation calculation and variance comparison.
+  - Match: **Yes**.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Paper II, Section A (Sampling Theory)
+- **Topic:** Stratified Random Sampling (Proportional vs Neyman Allocation)
+- **Marks:** 10M
+- **Sub-Parts:** Derivation of Neyman allocation + Proportional vs Neyman sample sizes and variance comparison.
+- **Audit:** Clear notation ($N_h, S_h, W_h, n_h$). Lagrange multiplier derivation was omitted by the candidate, substituting the standard optimal formula directly.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` (Band: Good / Capped by Missing Derivation)
+- **Breakdown:** 
+  - Proportional Allocation (Sizes & Variance): `2.5 / 3.0`
+  - Neyman Allocation (Sizes & Variance): `2.5 / 3.0`
+  - Derivation of Neyman allocation formula (Lagrange multiplier optimization): `1.5 / 4.0` (Omitted / quoted directly)
+- **Tags:** `[Unjustified Step / Magic Jump]`, `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Stratified Population Parameters:** 
+   - $N_1 = 200, S_1 = 10 \implies N_1 S_1 = 2000$
+   - $N_2 = 300, S_2 = 20 \implies N_2 S_2 = 6000$
+   - Total $N = 500$, $W_1 = 200/500 = 0.4$, $W_2 = 300/500 = 0.6$, total $n = 80$.
+2. **Proportional Allocation:** 
+   - $n_1 = 80 \times 0.4 = 32$, $n_2 = 80 \times 0.6 = 48$.
+   - $\text{Var}_{\text{prop}} = \frac{1}{n} \sum W_h S_h^2 = \frac{0.4(100) + 0.6(400)}{80} = \frac{40 + 240}{80} = \frac{280}{80} = 3.50$. (Correct arithmetic).
+3. **Neyman Allocation:** 
+   - $n_h = n \frac{N_h S_h}{\sum N_k S_k} \implies n_1 = 80 \times \frac{2000}{8000} = 20$, $n_2 = 80 \times \frac{6000}{8000} = 60$.
+   - $\text{Var}_{\text{Ney}} = \frac{1}{n} \left(\sum W_h S_h\right)^2 = \frac{(0.4(10) + 0.6(20))^2}{80} = \frac{(4 + 12)^2}{80} = \frac{256}{80} = 3.20$. (Correct arithmetic, $3.20 < 3.50$).
+4. **Derivation Deficit:** 
+   - The candidate *quoted* the optimal allocation formula without setting up the constrained optimization problem (minimizing $\sum \frac{W_h^2 S_h^2}{n_h}$ subject to $\sum n_h = n$ using Lagrange multiplier $\lambda$ and verifying second-order conditions). This loses full marks for the derivation component.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`10/10`), the derivation of Neyman allocation must be explicitly shown:
+- **Objective:** Minimize $\text{Var}(\bar{y}_{st}) \approx \sum_{h=1}^L \frac{W_h^2 S_h^2}{n_h}$ subject to the cost constraint $\sum n_h = n$ (or fixed total sample size $n$).
+- **Lagrangian Function:**
+  $$\phi(n_1, n_2, \dots, n_L, \lambda) = \sum_{h=1}^L \frac{W_h^2 S_h^2}{n_h} + \lambda \left(\sum_{h=1}^L n_h - n\right)$$
+- **Partial Differentiation:** Setting $\frac{\partial \phi}{\partial n_h} = -\frac{W_h^2 S_h^2}{n_h^2} + \lambda = 0 \implies n_h = \frac{W_h S_h}{\sqrt{\lambda}}$.
+- **Summation Constraint:** Summing over $h$, $\sqrt{\lambda} = \frac{\sum W_h S_h}{n}$, which yields:
+  $$n_h = n \frac{W_h S_h}{\sum_{k=1}^L W_k S_k} = n \frac{N_h S_h}{\sum_{k=1}^L N_k S_k}$$
+- **Second-Order Condition:** $\frac{\partial^2 \phi}{\partial n_h^2} = \frac{2 W_h^2 S_h^2}{n_h^3} > 0$, guaranteeing a strict minimum.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always write out the Lagrange optimization setup for optimal allocation proofs.
+  2. State the variance formulas clearly both with and without finite population correction (fpc).
+  3. Explicitly verify the second-order Hessian / convexity condition in optimization questions.
+- **Full-Marks Blueprint:** Define stratum weights $\to$ Set up Lagrange multiplier minimization for Neyman allocation $\to$ Derive $n_h$ formula $\to$ Compute Proportional allocation sizes and variance $\to$ Compute Neyman allocation sizes and variance $\to$ Compare $\text{Var}_{\text{Ney}} \le \text{Var}_{\text{prop}}$ with proof/numerical verification.
+- **Next-Attempt Drill (5 Min):** Re-derive Neyman allocation and cost-optimal allocation ($c_h$ costs) from scratch on paper without quoting formulas directly.
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.5},{"criterion":"accuracy","weight":20,"rating":2.5},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":1.5},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

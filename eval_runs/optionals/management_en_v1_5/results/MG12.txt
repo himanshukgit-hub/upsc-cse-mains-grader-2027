@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text / digital transcript (`Pass`)
+2. **Question Available:** Prompt clearly states question and text (`Pass`)
+3. **Complete Submission:** `3a: Yes` ("This is the complete submission.") & `3b: Yes` (Conclusion present) (`Pass`)
+4. **Topic Match:** Asked = Bartlett-Ghoshal I-R Grid & Perlmutter EPRG framework | Answer = Bartlett-Ghoshal I-R Grid & Perlmutter EPRG framework | Match = `Yes`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section B (International Business & Strategic Management)
+- **Topic:** International Business Frameworks (Bartlett & Ghoshal I-R Grid, Perlmutter's EPRG Framework)
+- **Marks / Word Limit:** `15M` / `250 words`
+- **Directive:** Explain
+- **Sub-Parts:** Two explicit sub-parts (1. Bartlett & Ghoshal I-R Grid; 2. Perlmutter's EPRG Framework).
+- **Matrix / Quant Table Audit:** Missing drawn 2x2 matrices or comparative summary tables (`Matrix/Table = No`).
+- **Scholar / Regulatory Audit:** Correctly cites Bartlett & Ghoshal and Howard Perlmutter, but lacks deeper theoretical critique, P1↔P2 organizational behavior bridges, or modern Indian multinational cases (e.g., *Tata Motors/JLR, TCS, Dr. Reddy's*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:**
+  - `OmittedSubPart`: `No` (both frameworks addressed)
+  - `Matrix/Table`: `No` (paragraphs used instead of 2x2 grids)
+  - `Critique/P1-P2`: `No` (descriptive summaries without institutional or behavioral friction critique)
+  - `IndianCase`: `No` (missing Indian MNC context like *Tata JLR* or *Bharat Forge*)
+  - `MissingCount`: `3` (`Matrix/Table=No`, `Critique/P1-P2=No`, `IndianCase=No`)
+  - **Active Cap:** `MissingCount >= 2` triggers the Average baseline cap of **`<= 7.5 / 15`**.
+- **Final Score:** **`6.5 / 15`**
+- **Breakdown:** `Demand: 2.5/4 | Accuracy: 2.0/3 | Analysis: 1.0/4 | Evidence: 0.5/2 | Structure: 0.5/2`
+- **Pitfall Tags:** `[Descriptive / Zero Mechanism]`, `[Missing Matrix / Quant Table]`, `[Missing P1-P2]`, `[Stale Case / Regime]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate immediately opens with Bartlett & Ghoshal's dual pressures, correctly identifying global integration versus local responsiveness. However, it lacks a strategic hook linking international expansion motives (*Dunning's OLI paradigm*) to organisational architecture.
+- **Body Paragraphs:** 
+  - The four quadrants of the I-R Grid (International, Multidomestic, Global, Transnational) are accurately named, and the core definition of Transnational strategy as balancing efficiency, responsiveness, and global learning is sound.
+  - Perlmutter's EPRG framework is introduced cleanly with all four orientations (Ethnocentric, Polycentric, Regiocentric, Geocentric) correctly attributed.
+  - *Critique:* The answer reads entirely like a textbook summary. It omits the operational mechanisms, structural tensions (e.g., dual-reporting matrix management friction in Transnational firms), and empirical difficulties of shifting from Ethnocentric HQ control to Geocentric networks.
+- **Conclusion:** Abruptly ends without synthesizing how these frameworks guide modern Indian multinational corporations facing "China+1" supply chain shifts and geopolitical fragmentation.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **2x2 Matrix Visuals:** Drawing the Bartlett-Ghoshal I-R Grid (Pressures for Cost Reduction/Global Integration vs. Pressures for Local Responsiveness) and Perlmutter's EPRG orientation matrix.
+2. **P1↔P2 Organizational Bridge:** Linking Perlmutter's Ethnocentric-to-Geocentric evolution with **Schein's Cultural Assumptions** and **Ulrich's HRBP** global talent deployment.
+3. **Indian MNC Application:** Citing **Tata Motors / JLR** as a classic application of Bartlett-Ghoshal's *Transnational Strategy* (leveraging British design/engineering with Indian cost-manufacturing scale) and **Dr. Reddy's Laboratories** or **TCS** adopting Regiocentric/Geocentric staffing models.
+4. **Theoretical Critique:** Noting that Bartlett & Ghoshal's Transnational model demands extreme managerial complexity and information-processing capacity, often leading to organizational paralysis (*bounded rationality* via **Herbert Simon**).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a 2x2 ASCII/Markdown matrix for both frameworks to anchor visual structure.
+  2. Ground theoretical definitions in real-world Indian multinational case examples (*Tata/JLR*).
+  3. Add a critical evaluation paragraph discussing the implementation barriers and governance costs of transitioning from Ethnocentric control to Geocentric networks.
+- **Matrix / Quant Blueprint:**
+  ```text
+  Bartlett & Ghoshal I-R Grid:
+  High Local Resp | Multidomestic         | Transnational
+                  | (e.g., Unilever food) | (e.g., Tata JLR / Unilever)
+  Low Local Resp  | International         | Global
+                  | (e.g., Classic export)| (e.g., Intel / Commodity)
+                  +-----------------------+--------------------------
+                    Low Global Integration  High Global Integration
+  ```
+- **5-Min Drill:** `#InternationalBusiness #BartlettGhoshal #PerlmutterEPRG #TransnationalStrategy`
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=15 -> target_r=(6.5/15)*4 = 1.73
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.73},{"criterion":"accuracy","weight":20,"rating":1.73},{"criterion":"analysis","weight":25,"rating":1.73},{"criterion":"evidence","weight":15,"rating":1.73},{"criterion":"clarity","weight":10,"rating":1.73},{"criterion":"synthesis","weight":5,"rating":1.73}]}
+```

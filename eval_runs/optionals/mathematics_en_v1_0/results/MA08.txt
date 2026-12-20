@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`No`).
+2. **Question Available:** Question explicitly provided in prompt (`No`).
+3. **Complete Submission:** Candidate answer includes `"This is the complete submission."` and finishes the core derivation (`Yes`).
+4. **Topic Match:** Asked = Vector Calculus, Green's Theorem verification | Answer = Green's theorem verification for given region and vector field | Match = `Yes`.
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Mathematics Paper I, Section B (Vector Analysis).
+- **Topic:** Vector Calculus — Green's Theorem in the Plane.
+- **Marks:** `15M`.
+- **Directive:** Verify Green's Theorem (both line integral and double integral).
+- **OCR / Presentation Audit:** Clean typed mathematical notation. The candidate correctly evaluates the double integral (RHS) side completely, but **omits the line integral ($\oint_C$) side (LHS) entirely**, representing an incomplete sub-part / one-sided verification.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` *(Tier 2: Capped / Omitted Sub-Part)*
+- **Step-Marking Breakdown:** 
+  - Identification of $M, N$ and partial derivatives $\frac{\partial N}{\partial x}, \frac{\partial M}{\partial y}$: `3.0 / 3.0`
+  - Correct region limits and evaluation of RHS double integral: `4.5 / 4.5`
+  - Evaluation of LHS line integral ($\oint_C$ along $C_1$ and $C_2$): `0.0 / 7.5`
+- **Diagnostic Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Hypothesis & Setup Check:** The candidate correctly identifies $M(x,y) = 3x^2 - 8y^2$ and $N(x,y) = 4y - 6xy$. The region $R$ is bounded by $y = x^2$ and $y = \sqrt{x}$, intersecting at $x = 0$ and $x = 1$.
+2. **Derivation & Sign Verification (RHS):**
+   - $\frac{\partial N}{\partial x} = -6y$
+   - $\frac{\partial M}{\partial y} = -16y$
+   - $\frac{\partial N}{\partial x} - \frac{\partial M}{\partial y} = -6y - (-16y) = 10y$. (Correct calculation).
+   - $\int_0^1 \int_{x^2}^{\sqrt{x}} 10y\,dy\,dx = 5 \int_0^1 (x - x^4)\,dx = 5 \left(\frac{1}{2} - \frac{1}{5}\right) = \frac{3}{2}$. (Completely accurate).
+3. **Boundary / Line Integral Verification (LHS):**
+   - **Critical Omission:** The prompt asks to *Verify* Green's Theorem, which requires evaluating **both** $\oint_C (M\,dx + N\,dy)$ and $\iint_R (\frac{\partial N}{\partial x} - \frac{\partial M}{\partial y})\,dx\,dy$ independently and showing they match. Stopping after evaluating the double integral leaves the line integral unverified, capping the maximum score at $50\%$ (`7.5/15`).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To fully verify Green's Theorem, the line integral along the positively oriented boundary $C = C_1 \cup C_2$ must be evaluated:
+- **Path $C_1$** (along $y = x^2$ from $x = 0$ to $1$):
+  $dx = dx, dy = 2x\,dx$,
+  $\int_{C_1} [(3x^2 - 8x^4)\,dx + (4x^2 - 6x^3)(2x\,dx)] = \int_0^1 (3x^2 - 8x^4 + 8x^3 - 12x^4)\,dx = \int_0^1 (3x^2 + 8x^3 - 20x^4)\,dx = [x^3 + 2x^4 - 4x^5]_0^1 = 1 + 2 - 4 = -1$.
+- **Path $C_2$** (along $y = \sqrt{x}$ from $x = 1$ to $0$):
+  $dx = dx, dy = \frac{1}{2\sqrt{x}}\,dx$,
+  $\int_{C_2} \dots = \int_1^0 \left[(3x^2 - 8x) + (4\sqrt{x} - 6x^{3/2})\left(\frac{1}{2\sqrt{x}}\right)\right] dx = \dots = \frac{5}{2}$.
+- **Summing LHS:** $\oint_C = -1 + \frac{5}{2} = \frac{3}{2}$.
+- Since $\text{LHS} = \frac{3}{2} = \text{RHS}$, Green's theorem is verified.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never treat *"Verify Theorem"* as a request to evaluate only one side. Both LHS and RHS are mandatory.
+  2. Split boundary $C$ into its constituent smooth curves ($C_1$ and $C_2$) with correct orientation limits ($0 \to 1$ and $1 \to 0$).
+  3. Substitute curve parametrizations meticulously without algebraic slip.
+- **Full-Marks Blueprint:** State Green's theorem hypotheses $\to$ Compute $\frac{\partial N}{\partial x} - \frac{\partial M}{\partial y}$ $\to$ Evaluate double integral (RHS) $\to$ Parametrize $C_1$ ($y=x^2$) and $C_2$ ($y=\sqrt{x}$) $\to$ Evaluate line integral (LHS) $\to$ Conclude LHS = RHS.
+- **Next-Attempt Drill (5 Min):** Re-solve Exemplar Anchor C (`06_MATH_Anchors_Paper1.md`) ensuring both line and double integrals are fully computed.
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

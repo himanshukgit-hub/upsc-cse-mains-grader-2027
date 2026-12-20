@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No — typed submission).
+- **2. Question Available (`unresolved - missing question`):** No (Prompt is fully available: Q1 Essay on 'Media Literacy in the Age of Disinformation').
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` — explicitly noted as complete submission).
+- **4. Topic Match (`off_topic`):** `Asked=[Media Literacy in the Age of Disinformation] | Answer=[Media Literacy in the Age of Disinformation] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Actual Word Count:** 379 words (Slightly under-length compared to the 600-word target, but sustained through a proper 6-paragraph structure with an introduction, body paragraphs, and conclusion).
+- **Sub-Parts Attempted:** 1 / 1 (Complete Essay)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N | Q3_Overflow>25%=N` (N/A for Q1 Essay)
+- **Observed Flaws:** 
+  1. Under-length submission (~379 words vs. ~600-word target).
+  2. Grammatical errors (Subject-Verb Agreement and article/preposition slips, e.g., *"smartphones... has changed"*, *"internet makes"* vs *"the internet"*, *"platforms shows"*, *"In the India"*, *"one of the major challenge"*).
+- **FlawsCount:** `N = 2` (Word length below 420 words + recurring grammar/SVA slips).
+- **Tier Clamp Applied:** `N >= 2` triggers the `Avg` hard cap (`<= 46.0 / 100`).
+- **Final Score:** `44.0 / 100` (`Average` Band)
+- **Breakdown:** 
+  - Demand & Relevance: `12.0 / 25`
+  - Structure & Coherence: `10.0 / 20`
+  - Grammar & Mechanics: `12.0 / 30`
+  - Vocabulary & Register: `6.0 / 15`
+  - Depth & Examples: `4.0 / 10`
+- **Tags (`02`):** `[Essay Under-Length / No Conclusion]` (moderately under-length), `[Pervasive Grammar / SVA Failure]` (minor-to-moderate frequency across sentences).
+
+---
+
+### 3. Section-by-Section Critique
+- **Content & Relevance:** The essay correctly identifies the core themes of media literacy, echo chambers/algorithmic bias, institutional responsibilities (tech companies and government), and rural digital vulnerability. 
+- **Structure:** Follows a logical 6-paragraph structure (Intro -> Fact-Checking -> Echo Chambers -> Institutional Roles -> Rural Vulnerability -> Conclusion). However, the paragraphs are brief due to the lower word count (~380 words).
+- **Grammar & Syntax:** Several recurring Subject-Verb Agreement (SVA) and article slips detract from the formal register required for UPSC Paper B:
+  - *"smartphones and social media **has** changed"* $\rightarrow$ *have changed* (Compound subject).
+  - *"While **internet** makes"* $\rightarrow$ *While **the** internet makes*.
+  - *"messaging apps **uses**"* $\rightarrow$ *apps **use***.
+  - *"social media platforms **shows**"* $\rightarrow$ *platforms **show***.
+  - *"In **the** India"* $\rightarrow$ *In India*.
+  - *"one of the major **challenge**"* $\rightarrow$ *one of the major **challenges***.
+
+---
+
+### 4. Model Rewrite / Improvements
+> "In the twenty-first century, smartphones and social media **have** changed how people consume news and share their views daily. While **the** internet makes information easily accessible, it also accelerates the spread of false news and rumors globally. Therefore, media literacy has become an indispensable skill for every citizen in a modern democracy.
+> 
+> First, media literacy empowers individuals to verify facts before forwarding messages. Many viral posts on messaging apps **use** emotionally charged language to provoke anger or anxiety. By checking the date and origin of a message, citizens can prevent the propagation of misinformation. Educational institutions must incorporate critical media evaluation into curricula from an early age.
+> 
+> Furthermore, algorithmic curation on social media platforms often reinforces echo chambers, exposing users exclusively to confirming viewpoints. Media-literate individuals recognize this bias and actively consult diverse sources, thereby mitigating societal polarization."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Subject-Verb Agreement (SVA):** Always check compound subjects (*"smartphones and media have"*), plural nouns (*"platforms show"*), and singular head nouns after quantifiers (*"one of the challenges"*).
+2. **Word Count & Elaboration:** Expand arguments with slightly more descriptive depth to reach the ~500–600 word optimal range for a 100-mark essay.
+3. **Articles & Prepositions:** Drop redundant articles (*"In India"* instead of *"In the India"*) and ensure proper singular/plural alignment throughout complex sentences.
+
+- **5-Min Drill (#1 Tag):** *Drill the plural noun / singular verb inversion check.* Whenever you write a sentence starting with *"One of the..."*, immediately look for the plural noun that follows and the singular verb governing the clause.
+
+---
+JSON Math Check: Final_Score=44.0, Max=100 -> target_r=(44.0/100)*4 = 1.76
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.76},{"criterion":"accuracy","weight":20,"rating":1.76},{"criterion":"analysis","weight":25,"rating":1.76},{"criterion":"evidence","weight":15,"rating":1.76},{"criterion":"clarity","weight":10,"rating":1.76},{"criterion":"synthesis","weight":5,"rating":1.76}]}
+```

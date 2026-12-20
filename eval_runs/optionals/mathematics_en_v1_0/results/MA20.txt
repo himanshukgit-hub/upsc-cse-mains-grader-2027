@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Typed text provided).
+- **Gate 2 (Question Available):** `No` (Question text and complete candidate submission are fully available).
+- **Gate 3 (Complete Submission):** `3a: Yes`, `3b: Yes` (Candidate states this is the complete submission and the derivation finishes cleanly with a boxed final answer).
+- **Gate 4 (Topic Match):** Asked = `1D Heat equation IBVP with specific trigonometric initial condition` | Answer = `Complete separation of variables, eigenvalue analysis across 3 cases, temporal solution, superposition, initial condition coefficient matching, and verification` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Optional Paper II (Section B / PDEs).
+- **Topic:** Initial Boundary Value Problem (IBVP) for the 1D Heat Equation.
+- **Marks:** `20M`.
+- **Directive:** Solve the 1D Heat equation with homogeneous Dirichlet boundary conditions and a given linear combination sine initial condition.
+- **Audit:** Excellent structured format. All three $\lambda$ cases explicitly analyzed, boundary conditions verified, superposition applied, orthogonality utilized to extract coefficients $B_1 = 3$ and $B_4 = -5$, and final answer cleanly boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `20.0 / 20` (Topper Tier)
+- **Step-Marking Breakdown:**
+  - Separation of variables & boundary condition reduction: `3.5 / 3.5`
+  - Exhaustive 3-case eigenvalue analysis ($\lambda = 0, \lambda > 0, \lambda < 0$): `5.5 / 5.5`
+  - Temporal ODE solution & Superposition principle: `4.0 / 4.0`
+  - Initial condition matching via sine series orthogonality & Final Answer: `7.0 / 7.0`
+- **Tags:** None (Flawless execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Separation of Variables Setup:** Assumes $u(x,t) = X(x)T(t) \neq 0$ and correctly substitutes into $\frac{\partial u}{\partial t} = c^2 \frac{\partial^2 u}{\partial x^2}$ to yield $\frac{X''}{X} = \frac{T'}{c^2 T} = \lambda$. Homogeneous boundary conditions $u(0,t)=0, u(L,t)=0$ correctly translated to $X(0)=0, X(L)=0$.
+2. **Eigenvalue Analysis ($\lambda$ Cases):** 
+   - **Case 1 ($\lambda = 0$):** $X'' = 0 \implies X(x) = ax + b$. Applying $X(0)=0 \implies b=0$; $X(L)=0 \implies aL=0 \implies a=0$, correctly dismissing the trivial solution.
+   - **Case 2 ($\lambda = p^2 > 0$):** $X'' - p^2 X = 0 \implies X(x) = A\cosh(px) + B\sinh(px)$. $X(0)=0 \implies A=0$; $X(L)=0 \implies B\sinh(pL)=0$. Since $p, L > 0$, $\sinh(pL) \neq 0 \implies B=0$, correctly dismissing the trivial solution.
+   - **Case 3 ($\lambda = -p^2 < 0$):** $X'' + p^2 X = 0 \implies X(x) = A\cos(px) + B\sin(px)$. $X(0)=0 \implies A=0$; $X(L)=0 \implies B\sin(pL)=0$. For non-trivial solutions ($B \neq 0$), $\sin(pL) = 0 \implies p_n = \frac{n\pi}{L}$ ($n = 1, 2, 3, \dots$). Eigenfunctions $X_n(x) = \sin\left(\frac{n\pi x}{L}\right)$ correctly derived.
+3. **Temporal Factor & Superposition:** Solves $T_n' + c^2 p_n^2 T_n = 0 \implies T_n(t) = B_n e^{-c^2 n^2 \pi^2 t / L^2}$ (noting boundedness as $t \to \infty$). Invokes linear superposition to write the general series solution.
+4. **Initial Condition & Final Match:** At $t = 0$, $u(x,0) = \sum_{n=1}^\infty B_n \sin\left(\frac{n\pi x}{L}\right) = 3\sin\left(\frac{\pi x}{L}\right) - 5\sin\left(\frac{4\pi x}{L}\right)$. By orthogonality of the sine basis on $[0, L]$, matching coefficients directly yields $B_1 = 3$, $B_4 = -5$, and all other $B_n = 0$. The boxed final answer is completely correct.
+
+---
+
+### 4. Exact Correct Derivation / Complete Solution Blueprint
+The candidate's solution is fully rigorous and complete. No additional steps are required.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** N/A (Full credit awarded).
+- **Full-Marks Blueprint:**
+  1. State product form $u = XT$ and substitute into PDE to establish separation constant $\lambda$.
+  2. Prove non-triviality by explicitly working through $\lambda = 0$, $\lambda > 0$, and $\lambda < 0$ (showing elimination of trivial cases via boundary conditions).
+  3. Solve temporal ODE and invoke superposition.
+  4. Use sine series orthogonality to equate initial condition terms and box the final closed-form transient solution.
+- **Next-Attempt Drill (5 Min):** Extend this exact workflow to solve the 1D Heat Equation with a non-homogeneous boundary condition $u(0,t) = T_1, u(L,t) = T_2$ by splitting the solution into steady-state $v(x)$ and transient $w(x,t)$ parts ($u(x,t) = v(x) + w(x,t)$).
+
+---
+JSON Math Check: Final_Score=20.0, Max=20 -> target_r=(20.0/20)*4 = 4.00
+
+```json
+{"status":"rated","paper":"MATH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.00},{"criterion":"accuracy","weight":20,"rating":4.00},{"criterion":"analysis","weight":25,"rating":4.00},{"criterion":"evidence","weight":15,"rating":4.00},{"criterion":"clarity","weight":10,"rating":4.00},{"criterion":"synthesis","weight":5,"rating":4.00}]}
+```

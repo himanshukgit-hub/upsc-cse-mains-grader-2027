@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text prompt`).
+2. **Question Available:** Pass (`valid prompt and passage provided`).
+3. **Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** Asked = [Précis of monetary policy transmission passage] | Answer = [Précis of monetary policy transmission passage] | Match = [Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (Paper B)
+- **Max Marks:** `75.0 / 75`
+- **Original Passage Length:** 240 words
+- **Target Précis Length (`1/3rd`):** ~80 words (acceptable range: `72 – 88` words)
+- **Candidate Word Count:** 72 words (Exact match for the lower bound of the `1/3rd` target)
+- **Voice & Format:** 3rd-person indirect, continuous prose, zero personal opinion, zero copy-pasting of full sentences.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = [No]`
+  - `VerbatimLifting = [No]` (Clean paraphrase used throughout)
+  - `PervasiveGrammar = [No]` (Flawless grammar and syntax)
+  - `OmittedSubPart = [No]`
+  - `Tier = [Distinction]`
+- **Active Cap:** None (Score determined by rubric merit).
+- **Final Score:** `55.0 / 75` (Distinction Band)
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `19.0 / 25`
+  - Word-Limit Compliance (`1/3rd`): `14.0 / 15`
+  - Own Words & Indirect 3rd-Person Voice: `15.0 / 20`
+  - Coherence, Flow & Grammar: `7.0 / 15`
+- **Pitfall Tags:** `[]` (None; exemplary execution).
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Ideas Captured:** The candidate successfully retains all four essential arguments from the original passage:
+  1. Structural rigidities impair monetary policy transmission in developing nations.
+  2. Sticky funding costs and high NPAs make banks reluctant to lower rates or lend to small businesses.
+  3. Supply-side food shocks complicate inflation trends.
+  4. Solutions require financial inclusion, benchmark lending rates, and stronger insolvency frameworks.
+- **Paraphrasing & Voice:** The candidate avoids verbatim copying entirely, successfully transforming complex phrases (e.g., *"hoard liquidity in safe government securities rather than extending credit"* $\rightarrow$ *"discourage commercial banks from lowering lending rates or financing small businesses"*).
+- **Word Count:** At exactly 72 words, it sits comfortably within the required `1/3rd` window (`~80 words`) without triggering any word-limit penalties.
+
+---
+
+### 4. Model / Reference Précis (For Comparison)
+> Developing economies struggle with weak monetary policy transmission due to structural constraints like shallow bond markets and rigid deposit pricing. Sticky funding costs and high bad-loan burdens make banks risk-averse, while food shocks distort inflation signals. Effective transmission necessitates deeper financial inclusion, transparent benchmark lending rates, and robust insolvency frameworks to ensure efficient credit flows. *(71 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Maintain Current Standard:* The candidate's ability to condense dense financial prose into clear, objective 3rd-person English is textbook-perfect.
+  2. *Retain Grid Discipline:* Ensure this exact conciseness and word-count tracking is practiced directly on the UPSC 5-word grid sheet.
+  3. *Avoid Minor Redundancies:* Keep monitoring sentence transitions to ensure maximum density of thought per box.
+- **5-Min Drill:** `#1 Précis Synthesis & Condensation Drill` — Practice stripping away secondary examples and anecdotes from editorial passages within 5 minutes before drafting the précis.
+
+JSON Math Check: Final_Score=55.0, Max=75 -> target_r=(55.0/75)*4 = 2.933 (rounded to 2.9)
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.9},{"criterion":"accuracy","weight":20,"rating":2.9},{"criterion":"analysis","weight":25,"rating":2.9},{"criterion":"evidence","weight":15,"rating":2.9},{"criterion":"clarity","weight":10,"rating":2.9},{"criterion":"synthesis","weight":5,"rating":2.9}]}
+```

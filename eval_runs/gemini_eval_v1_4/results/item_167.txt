@@ -1,0 +1,21 @@
+### 0. Pre-Flight Gate Check
+- **1. Body-Text Pixel Sharpness (`pending - illegible`):** No. The body text in the visible upper portion of the answer sheet is legible enough to read initial lines and determine the submission's incompleteness.
+- **2. Question Available (`unresolved - missing question`):** Yes, the question is clearly stated both in the prompt and at the top of the QCAB image ("The Indian Constitution provides a framework for urban governance... Critically analyse. (15M)").
+- **3. Complete Submission (`pending - incomplete submission`):** **YES (Triggered Stop)**. 
+  - `3a.` The prompt does not have the exact sentence "This is the complete submission."
+  - `3b.` The final handwritten line of the image cuts off mid-sentence (`"...under Schedule XII of the Constitution. ...urban local governance i"`), representing only the opening introductory block and first heading of a 15-mark answer (roughly 50–60 words out of the required ~250 words, with subsequent pages missing entirely).
+  - `3c.` `3a=No` AND `3b=No`. **STOP IMMEDIATELY.** As per instructions for an incomplete submission, grading is held pending the remaining pages.
+- **4. Essay (`qualitative_only`):** N/A (GS-II).
+- **5. Topic Match (`off_topic`):** Match = Yes.
+
+---
+
+### Evaluation Hold: Incomplete Submission (`pending - incomplete submission`)
+
+**Diagnostic Feedback:**
+- **Status:** The uploaded image contains only the opening lines and the first sub-heading of a 15-mark answer (approx. 50 words). The core body analysis, challenges, critique, and conclusion are missing. 
+- **Guidance:** Please upload the complete answer booklet pages (all 2–3 pages) to receive a full rubric evaluation, score out of 15, and detailed performance breakdown.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-II","max_marks":15,"criteria":[]}
+```

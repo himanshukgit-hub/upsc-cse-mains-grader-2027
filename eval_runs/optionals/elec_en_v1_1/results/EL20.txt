@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes`). Scanned/transcribed text is fully legible, well-structured, and mathematically rigorous.
+- **2. Question Available:** Pass (`Yes`). Question 8b (20 marks) is explicitly stated with clear numerical values and sub-parts.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`). The candidate explicitly notes `"This is the complete submission."` and answers both parts (a) and (b) cleanly.
+- **4. Topic Match & Fabrication Guard:** `Asked = [Power Systems: Symmetrical Components & Fault Analysis, SLG fault, neutral grounding reactance] | Answer = [Exact base calculation, 3-phase fault current, SLG fault current, neutral grounding reactance derivation] | Match = [Yes]`. No equation fabrication or off-topic narrative found.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Paper II (Section B).
+- **Unit / Topic:** Power Systems Analysis & Control — Symmetrical Components, Unsymmetrical Faults (SLG), and Neutral Grounding Reactance.
+- **Marks:** 20M.
+- **Sub-Parts:** Part (a) [Fault currents in pu and Amperes for 3-phase and SLG faults]; Part (b) [Minimum neutral grounding reactance $X_n$ in pu and Ohms to limit SLG fault current].
+- **Schematic / Phasor / Unit Audit:** 
+  - Sequence network interconnection diagrams correctly understood (+, -, 0 series for SLG).
+  - Base quantities correctly computed ($S_{base}$, $V_{base}$, $Z_{base}$).
+  - Units (`A`, `kA`, `pu`, $\Omega$) explicitly stated throughout and boxed at the conclusion.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `20.0 / 20` *(Topper Tier)*
+- **Breakdown:** 
+  - Base Quantities & 3-Phase Fault: `5.0 / 5`
+  - SLG Fault Analysis & Amperes: `7.0 / 7`
+  - Neutral Grounding Reactance Derivation & Units: `8.0 / 8`
+- **Tags:** None (Flawless derivation, rigorous physical verification, and exact arithmetic).
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Base Quantities:** 
+  - $S_{base} = 50\text{ MVA}$, $V_{L,base} = 13.8\text{ kV}$, star-connected generator.
+  - $I_{base} = \frac{50 \times 10^6}{\sqrt{3} \times 13.8 \times 10^3} = 2091.85\text{ A}$. Verified.
+  - $Z_{base} = \frac{(13.8)^2}{50} = 3.8088\,\Omega$. Verified.
+- **3-Phase Symmetrical Fault:**
+  - $I_{f,3ph} = \frac{V_f}{jX_1} = \frac{1.0}{j0.25} = -j4.0\text{ pu}$.
+  - Magnitude in Amperes: $4.0 \times 2091.85 = 8367.40\text{ A} = 8.367\text{ kA}$. Verified.
+- **Solid SLG Fault:**
+  - Sequence networks in series for SLG: $Z_1 + Z_2 + Z_0 = j0.25 + j0.25 + j0.08 = j0.58\text{ pu}$.
+  - $I_{a1} = I_{a2} = I_{a0} = \frac{1.0}{j0.58} = -j1.7241\text{ pu}$.
+  - $I_{f,SLG} = 3 I_{a1} = -j5.1724\text{ pu}$.
+  - Magnitude in Amperes: $5.1724 \times 2091.85 = 10819.91\text{ A} = 10.820\text{ kA}$.
+  - Physical check: $5.172\text{ pu} > 4.0\text{ pu}$ because $X_0 < X_1$ ($0.08 < 0.25$). Excellent physical insight.
+- **Minimum Neutral Grounding Reactance $X_n$:**
+  - Zero-sequence impedance with neutral reactance $X_n$: $X_{0,\text{eff}} = X_0 + 3X_n = 0.08 + 3X_n$.
+  - Total sequence impedance sum: $X_1 + X_2 + X_{0,\text{eff}} = 0.25 + 0.25 + 0.08 + 3X_n = 0.58 + 3X_n$.
+  - Requiring $|I_{f,SLG}| \le |I_{f,3\phi}| \implies \frac{3}{0.58 + 3X_n} \le 4.0$.
+  - $0.58 + 3X_n \ge \frac{3}{4.0} = 0.75 \implies 3X_n \ge 0.17 \implies X_n \ge 0.05667\text{ pu}$.
+  - In Ohms: $X_n \ge 0.05667 \times 3.8088 = 0.2158\,\Omega$. Verified.
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's response is fully correct, mathematically rigorous, and follows all professional power-systems conventions required for UPSC CSE Electrical Engineering Optional. No corrections or additions are needed.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. *Maintain rigorous notation* (explicitly denoting per-unit quantities with `pu` and amperes with `A`/`kA`, as done here).
+  2. *Always include physical verification notes* (e.g., explaining why SLG fault exceeds 3-phase fault when $X_0 < X_1$).
+  3. *Box final answers clearly* with appropriate engineering units.
+- **Full-Marks Blueprint for Fault Analysis:**
+  1. State base equations and convert machine ratings to per-unit on a common system base.
+  2. Draw or clearly state sequence network interconnections for the specified fault type (3-phase: parallel/single-phase loop; SLG: series connection of $+$, $-$, $0$ sequence networks).
+  3. Compute fault current in per-unit, convert to physical amperes using base current, and apply grounding impedance modifications ($3Z_n$) directly into the zero-sequence network.
+- **5-Min Drill:** Re-verify the sequence network interconnection for a Line-to-Line (LL) fault ($I_{a1} = -I_{a2}$, $I_{a0} = 0$, parallel connection of positive and negative sequence networks) to ensure fluency across all fault types.
+
+---
+JSON Math Check: Final_Score=20.0, Max=20 -> target_r=(20.0/20)*4 = 4.00
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.00},{"criterion":"accuracy","weight":20,"rating":4.00},{"criterion":"analysis","weight":25,"rating":4.00},{"criterion":"evidence","weight":15,"rating":4.00},{"criterion":"clarity","weight":10,"rating":4.00},{"criterion":"synthesis","weight":5,"rating":4.00}]}
+```

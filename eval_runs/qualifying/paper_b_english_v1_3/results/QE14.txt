@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Clear text provided).
+- **2. Question Available (`unresolved - missing question`):** No (Prompt is clear).
+- **3. Complete Submission (`pending - incomplete submission`):** `3a: Yes` ("This is the complete submission"), `3b: Yes` (Has a proper conclusion).
+- **4. Topic Match (`off_topic`):** `Asked=[Mental Health in Competitive Academic and Work Culture] | Answer=[Mental Health in Competitive Academic and Work Culture] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~375 words
+- **Sub-Parts Attempted:** 1 essay (completed with introduction, body paragraphs, and conclusion)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = N`
+  - `VerbatimLifting = N`
+  - `PervasiveGrammar = N`
+  - `OmittedSubPart = N`
+  - `Essay Under-Length = Y` (Candidate wrote ~375 words against the ~600-word target, though well-structured and above the severe under-length floor of 350 words).
+  - `Tier = Good` (Solid structure, clean grammar, formal register, and sound argumentation, but slightly under-length for a 600-word essay).
+- **Active Cap:** `75.0 / 100` (Distinction ceiling / Good band ceiling for length)
+- **Final Score:** `52.0 / 100` (`Good` / `Safe Margin`)
+- **Breakdown:** 
+  - Relevance & Prompt Demand: `14.0 / 25`
+  - Structure & Coherence: `13.0 / 20`
+  - Grammar & Syntax: `15.0 / 30`
+  - Vocabulary & Register: `6.0 / 15`
+  - Depth & Examples: `4.0 / 10`
+- **Tags:** `[Essay Under-Length / No Conclusion]` (Slightly short of the ideal 540–660 word window).
+
+---
+
+### 3. Section-by-Section Critique
+- **Strengths:** The essay maintains a formal, objective register throughout, completely avoiding slang, bullet points, and conversational filler. The paragraphing is logical: Introduction -> Academic Pressure -> Workplace Burnout -> Institutional Reforms -> Societal Shifts -> Conclusion. Grammar and Subject-Verb Agreement (SVA) are exceptionally clean, with virtually no mechanical errors.
+- **Weaknesses:** At ~375 words, the essay is notably shorter than the standard UPSC ~600-word target (`Q1` format). While it covers all necessary points, the depth of analysis and illustrative examples remain somewhat surface-level due to the condensed length. Expanding on specific socio-economic drivers or psychological frameworks would elevate the depth score.
+
+---
+
+### 4. Corrected / Model Enhancements
+*No major grammatical errors to correct; however, to reach the ~600-word target and enhance depth, the following expansion strategies are recommended:*
+- **Body Paragraph 1 (Academic):** Elaborate on the structural flaws of high-stakes entrance exam ecosystems (e.g., Kota coaching culture, multi-year isolation).
+- **Body Paragraph 2 (Workplace):** Discuss the intersection of the "gig economy," remote work cultures, and the erosion of statutory labour boundaries.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Word-Count Expansion:** Practice writing extended drafts to consistently hit the 540–660 word window.
+2. **Substantive Illustration:** Incorporate specific policy frameworks (e.g., India's National Mental Health Programme, institutional peer-support models) rather than generalized assertions.
+3. **Lexical Variety:** Enhance collocations (e.g., using terms like *hyper-competitive nexus*, *structural systemic alienation*, *psychological resilience*).
+- **5-Min Drill:** `#1 Tag: [Essay Under-Length / No Conclusion]` — Always outline at least 5 distinct body paragraphs before writing to ensure sustainable length and comprehensive depth.
+
+---
+
+### JSON Math Check & Output
+- **Final Score:** `52.0`, **Max Marks:** `100`
+- **Target Rating Calculation:** `(52.0 / 100) * 4 = 2.08`
+- **Criteria Weights:** Demand (25), Accuracy (20), Analysis (25), Evidence (15), Clarity (10), Synthesis (5). All criteria rated uniformly at `2.08`.
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.08},{"criterion":"accuracy","weight":20,"rating":2.08},{"criterion":"analysis","weight":25,"rating":2.08},{"criterion":"evidence","weight":15,"rating":2.08},{"criterion":"clarity","weight":10,"rating":2.08},{"criterion":"synthesis","weight":5,"rating":2.08}]}
+```

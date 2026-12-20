@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Pass (`Yes`) — candidate text is clean and fully legible.
+- **Question Available:** Pass (`Yes`) — Question 8a text is explicitly stated in the prompt.
+- **Complete Submission:** Pass (`Yes`) — Prompt explicitly states *"This is the complete submission"* and the candidate answer has a complete conclusion/bridge.
+- **Topic Match:** Pass (`Yes`) — Asked: Molecular mechanisms, resistance mutations, toxicities of 1st-line ATDs and BPaLM MDR-TB regimen bridging to NTEP 2025–27. Answer: Covers all required components precisely.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Paper I (Section B: Pharmacology, Microbiology & Pathology bridging to Paper II PSM/NTEP).
+- **Topic:** Anti-Tubercular Drugs (DS-TB & BPaLM MDR-TB).
+- **Marks / Word Limit:** 20 Marks / 300 Words.
+- **Directive:** Explain (Molecular MOA, resistance mutations, toxicities, and NTEP clinical protocol bridge).
+- **Sub-Parts Audited:** (1) First-Line ATD MOA, Resistance & ADRs; (2) BPaLM 4-Drug Regimen Components & Toxicities; (3) NTEP 2025–27 operational bridge.
+- **Visuals / Diagrams / Pathways:** Implicitly structured around enzyme/receptor targets (*katG, inhA, rpoB, F0F1-ATP synthase, arabinosyl transferase*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **14.5 / 20** *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand Fulfillment: 3.6 / 4.0
+  - Preclinical / Pharmacological Accuracy: 3.6 / 4.0
+  - Pathological & Molecular Depth: 2.9 / 4.0
+  - Clinical & NTEP Protocol Integration: 2.9 / 4.0
+  - Structure, Flow & P1↔P2 Bridge: 1.5 / 2.0
+- **Pitfall Tags:** None (`[Clean, High-Yield Script]`).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening establishing the structural basis of mycobacterial resistance (*mycolic acid cell wall and cord factor trehalose dimycolate*), providing an immediate pre-clinical hook.
+- **Body — First-Line ATDs:** Precise and exhaustive. Correctly links **Isoniazid** activation via catalase-peroxidase (`katG`) to mycolic acid synthesis inhibition (`inhA`) and `katG`/`inhA` resistance mutations. Accurately details **Rifampicin** (`rpoB` mutation, CYP450 induction), **Pyrazinamide** (`pncA`, acidic phagosome energetics), and **Ethambutol** (`embB` arabinosyl transferase, retrobulbar optic neuritis).
+- **Body — BPaLM MDR-TB Regimen:** Outstanding contemporary alignment with 2025–27 NTEP guidelines. Explains **Bedaquiline** ($F_0F_1$-ATP synthase inhibition and QTc monitoring), **Pretomanid** (nitroimidazole/NO donor), **Linezolid** (50S ribosomal blockade and myelosuppression), and **Moxifloxacin** (DNA gyrase).
+- **Conclusion / P1↔P2 Bridge:** Seamlessly bridges preclinical pharmacology to public health execution by citing upfront **CBNAAT/Truenat** and **Line Probe Assays (LPA)**, the 26-week all-oral duration replacing legacy 18-month regimens, and **Ni-kshay Poshan Yojana (`Rs 1,000/month`)**.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Ziehl–Neelsen Stain Mechanism:** Acid-fast staining relies on mycolic acid lipid retention resisting 20% $H_2SO_4$ decolorization.
+2. **Pyridoxine Prophylaxis:** Explicitly note `10 mg/day` Pyridoxine for all adults on isoniazid to prevent peripheral neuropathy (especially in diabetics, pregnant women, and malnourished patients).
+3. **QTc Cutoff Threshold:** Specify exact ECG monitoring rule for Bedaquiline and Moxifloxacin combination (*QTcF $>500\text{ ms}$ requires holding drugs*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Include a compact ASCII flow schematic of the mycobacterial cell wall synthesis pathway (*Arabinogalactan - Peptidoglycan - Mycolic Acid*) to visually anchor Ethambutol and Isoniazid.
+  2. Explicitly mention baseline LFT and visual acuity testing (Ishihara color plates) for Ethambutol.
+  3. Detail the exact dosing bands or weight-band categories under NTEP for BPaLM.
+- **Topper Skeleton (20M / 300w):**
+  - *Heading 1:* Mycobacterial Cell Wall & Intrinsic Resistance (*Mycolic acid, cord factor, cell wall permeability barrier*).
+  - *Heading 2:* First-Line Regimen (`2HRZE + 4HRE`) — Target enzymes (`katG`, `rpoB`, `pncA`, `embB`), resistance genes, and core ADRs in a comparative matrix.
+  - *Heading 3:* BPaLM Regimen Mechanics (*Bedaquiline, Pretomanid, Linezolid, Moxifloxacin*) — MoA, cardiotoxicity (QTc), and bone marrow suppression.
+  - *Heading 4:* NTEP 2025–27 Operational Bridge — Upfront CBNAAT/Truenat + LPA, 26-week duration, and Ni-kshay Poshan Yojana support.
+- **Next-Attempt Drill (5 Min):** Practice drawing the exact mechanism of action of Bedaquiline on mycobacterial ATP synthase and listing the precise resistance mutations (`rpoB`, `katG`, `inhA`, `pncA`) from memory.
+
+---
+JSON Math Check: Final_Score=14.5, Max=20 -> target_r=(14.5/20)*4 = 2.90
+
+```json
+{"status":"rated","paper":"MED-P1","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.9},{"criterion":"accuracy","weight":20,"rating":2.9},{"criterion":"analysis","weight":25,"rating":2.9},{"criterion":"evidence","weight":15,"rating":2.9},{"criterion":"clarity","weight":10,"rating":2.9},{"criterion":"synthesis","weight":5,"rating":2.9}]}
+```

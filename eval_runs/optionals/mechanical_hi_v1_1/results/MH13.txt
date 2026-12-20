@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` अपठनीय नहीं है; पाठ स्पष्ट रूप से उपलब्ध है)।
+- **2. Question Available (`unresolved - missing question`):** No (`not available` या `not known` नहीं है; प्रश्न पाठ स्पष्ट है)।
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (Candidate answer provided, and prompt explicitly states: *"This is the complete submission."*).
+- **4. Topic Match & Fabrication Guard (`off_topic`):**
+  - `Asked=[SOM / Mohr's Circle / Principal Stresses (P1-A)]`
+  - `Answer=[Mohr's circle radius, principal stresses sigma_1, sigma_2, max shear stress tau_max, and principal plane orientation theta_p]`
+  - `Match=[Yes]`
+
+---
+
+### 1. वर्गीकरण व आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I, खंड A (SOM / पदार्थ सामर्थ्य)
+- **विषय:** मुख्य प्रतिबल, अधिकतम कर्तन प्रतिबल एवं मुख्य तलों का अभिविन्यास (मोर वृत्त विधि)
+- **अंक:** 10 अंक (`10M`)
+- **उप-भाग:** 1 (मुख्य प्रतिबल), 2 (अधिकतम कर्तन प्रतिबल), 3 (मुख्य तलों का अभिविन्यास)
+- **ऑडिट:** अभ्यर्थी ने सभी आवश्यक मान सही सूत्र से निकाले हैं। यद्यपि मोर वृत्त का रेखाचित्र (Sketch) उत्तर में स्पष्ट रूप से आरेखित नहीं है, तथापि बीजगणितीय और विश्लेषणात्मक गणनाएँ पूरी तरह से सही हैं। SI मात्रक (`MPa`, `deg`) सही ढंग से दिए गए हैं।
+
+---
+
+### 2. स्कोर कार्ड व त्रुटि टैग
+- **Final Score:** `8.5 / 10` *(Tier 4: अच्छा स्तर — गार्डरेल #5 के अनुसार, आरेख/स्कैच के अभाव में अधिकतम `8.5/10` कैप)*
+- **Breakdown:** स्थापना/सूत्र: `2.0/2.0` | गणना व मान: `3.5/4.0` | मात्रक व स्पष्टता: `2.0/2.0` | आरेख/अतिरिक्त जांच: `1.0/2.0`
+- **Tags:** `[Missing Mohr's Circle Sketch]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+- **केंद्र व त्रिज्या:** $\sigma_{\text{avg}} = \frac{80+20}{2} = 50\text{ MPa}$, त्रिज्या $R = \sqrt{(\frac{80-20}{2})^2 + 40^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$ — **पूर्णतः सही**।
+- **मुख्य प्रतिबल व अधिकतम कर्तन प्रतिबल:** $\sigma_1 = 50 + 50 = 100\text{ MPa}$, $\sigma_2 = 50 - 50 = 0\text{ MPa}$, $\tau_{\max} = R = 50\text{ MPa}$ — **पूर्णतः सही**।
+- **मुख्य तल कोण:** $\tan 2\theta_p = \frac{2\times 40}{80-20} = \frac{80}{60} = \frac{4}{3} \implies 2\theta_p = 53.13^\circ \implies \theta_{p1} = 26.57^\circ$, $\theta_{p2} = 116.57^\circ$ — **पूर्णतः सही**।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **छूटा हुआ तत्व:** परीक्षा में मोहर वृत्त (Mohr's Circle) का स्वच्छ आरेख खींचने और निश्चरता जांच ($\sigma_1 + \sigma_2 = \sigma_x + \sigma_y \implies 100 + 0 = 80 + 20$) को दर्शाने से उत्तर पूर्णता को प्राप्त करता है।
+- **बॉक्स अंतिम उत्तर:**
+$$\sigma_1 = 100\text{ MPa}, \quad \sigma_2 = 0\text{ MPa}, \quad \tau_{\max} = 50\text{ MPa}, \quad \theta_{p1} = 26.57^\circ$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+1. **शीर्ष 3 सुधार:**
+   - (क) न्यूमेरिकल प्रश्नों में हमेशा **मोर वृत्त का रफ स्केच (Mohr's Circle sketch)** बनाएं।
+   - (ख) परिणाम लिखने के बाद **निश्चरता जांच (Invariance Check)** अवश्य दिखाएं (`\sigma_1 + \sigma_2 = \sigma_x + \sigma_y`).
+   - (ग) मुख्य तलों के दोनों अभिविन्यास ($\theta_{p1}$ और $\theta_{p2}$) स्पष्ट रूप से बॉक्स में बंद करें।
+2. **खाका (Structure):** दिया गया मान $\rightarrow$ मोर वृत्त केंद्र व त्रिज्या सूत्र $\rightarrow$ मुख्य प्रतिबल सूत्र व गणना $\rightarrow$ अधिकतम कर्तन प्रतिबल $\rightarrow$ मुख्य तल कोण $\rightarrow$ बॉक्स उत्तर।
+3. **5-मिनट अभ्यास:** यदि $\sigma_x = 100\text{ MPa}, \sigma_y = -40\text{ MPa}, \tau_{xy} = 50\text{ MPa}$ हो, तो मुख्य प्रतिबल और अधिकतम कर्तन प्रतिबल ज्ञात करने का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=8.5, Max=10 -> target_r=(8.5/10)*4 = 3.40, सभी 6 `"rating"` = 3.40.
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.4},{"criterion":"accuracy","weight":20,"rating":3.4},{"criterion":"analysis","weight":25,"rating":3.4},{"criterion":"evidence","weight":15,"rating":3.4},{"criterion":"clarity","weight":10,"rating":3.4},{"criterion":"synthesis","weight":5,"rating":3.4}]}
+```

@@ -1,0 +1,15 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Small body handwriting (*"Recently Chardam project, Ken-Betwa Interlinking project..."*) is clear and fully legible.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`). The question is explicitly provided in the prompt and visible at the top of the QCAB image.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? **Yes**.
+   - `3b.` Final handwritten line of last image (verbatim): `"cost reduction V/s Industrial progress"` — mid-sentence cutoff / incomplete thought/answer (incomplete submission).
+   - `3c.` If `3a=No` AND `3b=No` -> **STOP IMMEDIATELY**. Here, `3a=Yes` but `3b` shows a truncated/incomplete single-page submission (`pending - incomplete submission`).
+4. **Essay (`qualitative_only`):** No (GS-III, 15 Marks).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Topic = *"Is Development Opposed To Conservation? Suggest sustainable ways which address the need for both development and conservation effectively."* | Image Answer Topic = *"Recently Chardam project, Ken-Betwa Interlinking project, Kerala Silver line Project have pitted development against conservation..."* | Match = **Yes**.
+
+*Evaluation Hold Notice:* The attached submission is **incomplete** (truncated after a few introductory lines and partial bullet points, cutting off before any substantial exploration or conclusion). In accordance with the evaluation protocol for incomplete partial submissions, grading is paused for full credit, but a provisional diagnostic assessment is provided below based on the visible portion.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-III","max_marks":15,"criteria":[]}
+```

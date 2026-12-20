@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text input (`pending - illegible` = No).
+2. **Question Available:** Question prompt is fully present (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = Particle in 1D box derivation and $n=1\to 2$ transition numerical | Answer = Particle in 1D box derivation for Part (a), but completely omitted Part (b) | Match = **Yes**. Guardrail #3 does not apply (no fabrication), but Guardrail #2 (`[Omitted Sub-Part]`) is strictly triggered.
+
+---
+
+### 1. Classification & OCR Audit
+* **Paper / Section:** Chemistry Optional Paper I, Section A (Atomic Structure & Quantum Chemistry).
+* **Topic:** Particle in a 1D Box (Schrödinger Wave Equation, Boundary Conditions, Quantization, Normalization).
+* **Marks:** 10M (Split: ~5M for Part (a) Derivation & Normalization; ~5M for Part (b) Numerical $\Delta E$ and $\lambda$).
+* **Directive:** Derive & Compute.
+* **Audit:** Part (a) is fully and rigorously derived with exact boundary conditions, general solution, quantization, and normalization constant. Part (b) is entirely missing from the candidate submission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+* **Final Score:** **`5.0 / 10`** (Tier 2 Guardrail-Capped / Omitted Sub-Part)
+* **Breakdown:** Part (a) Derivation & Normalization = `5.0 / 5.0`; Part (b) Numerical $\Delta E$ & $\lambda$ = `0.0 / 5.0`.
+* **Pitfall Tags:** `[Omitted Sub-Part]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Hamiltonian & Setup:** Candidate correctly sets up the time-independent Schrödinger equation inside the potential well ($V=0$) as $-\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} = E\psi$ and defines $k^2 = \frac{2mE}{\hbar^2}$. (`+1.5M`)
+2. **Boundary Conditions & Quantization:** Applies $\psi(0)=0 \implies B=0$ and $\psi(L)=0 \implies \sin(kL)=0 \implies k = \frac{n\pi}{L}$, yielding $E_n = \frac{n^2 h^2}{8mL^2}$. (`+2.0M`)
+3. **Normalization:** Sets $\int_0^L A^2 \sin^2\left(\frac{n\pi x}{L}\right)dx = A^2 \left(\frac{L}{2}\right) = 1 \implies A = \sqrt{\frac{2}{L}}$ and writes final normalized wavefunctions $\psi_n(x)$. (`+1.5M`)
+4. **Part (b) Numerical:** Completely omitted. (`0.0M`, capped by Guardrail #2 at `<= 5.0/10`).
+
+---
+
+### 4. Exact Derivation / Missing Steps (Part b Completion)
+To have secured full marks (`10.0/10`), the candidate must have completed Part (b):
+* **Energy Difference:** 
+  $$\Delta E = E_2 - E_1 = \frac{(2^2 - 1^2)h^2}{8mL^2} = \frac{3h^2}{8mL^2}$$
+* **Substitution:**
+  * $h = 6.626\times 10^{-34}\text{ J s}$
+  * $m_e = 9.109\times 10^{-31}\text{ kg}$
+  * $L = 1.00\text{ nm} = 1.00\times 10^{-9}\text{ m}$
+  $$\Delta E = \frac{3 \times (6.626\times 10^{-34})^2}{8 \times (9.109\times 10^{-31}) \times (1.00\times 10^{-9})^2} = \frac{3 \times 4.390\times 10^{-67}}{7.287\times 10^{-48}} = 1.808\times 10^{-19}\text{ J}$$
+* **Conversion to eV:**
+  $$\Delta E = \frac{1.808\times 10^{-19}\text{ J}}{1.602\times 10^{-19}\text{ J eV}^{-1}} = 1.13\text{ eV}$$
+* **Photon Wavelength:**
+  $$\lambda = \frac{hc}{\Delta E} = \frac{(6.626\times 10^{-34}\text{ J s})(2.998\times 10^8\text{ m s}^{-1})}{1.808\times 10^{-19}\text{ J}} = 1.10\times 10^{-6}\text{ m} = 1100\text{ nm}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+* **Top 3 Fixes:**
+  1. **Never skip sub-parts:** Always check if a question has numerical sub-parts following theoretical derivations. Skipping Part (b) automatically halves the maximum possible score under Guardrail #2.
+  2. **Include unit conversions explicitly:** When computing quantum numericals, write out $\text{J} \to \text{eV}$ and meters to nanometers conversions.
+  3. **Box final numerical results:** Always box the final $\Delta E$ and $\lambda$ values with proper SI/derived units.
+* **Full-Marks Blueprint:** Clean Schrödinger setup $\to$ BC application $\to$ normalization integral $\to$ substitution of physical constants with units $\to$ boxed $\Delta E$ and $\lambda$.
+* **5-Min Drill:** Practice 3 rapid particle-in-a-box numericals involving electron vs proton mass differences and box length variations ($0.5\text{ nm}$ to $2.0\text{ nm}$).
+
+---
+
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

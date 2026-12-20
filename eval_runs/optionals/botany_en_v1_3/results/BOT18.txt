@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No — typed/clean text provided (`Yes`).
+2. **Question Available:** No — question is fully provided (`Yes`).
+3. **Complete Submission:** Yes — candidate explicitly states `"This is the complete submission."` (`3a: Yes`).
+4. **Topic Match:** Asked = [Symbiotic nitrogen fixation biochemistry, genetics, nitrogenase protection, ammonia assimilation] | Answer = [Fabaceae-Rhizobium nod signalling, nifHDK stoichiometry, leghaemoglobin O2 protection, GS-GOGAT assimilation, 2025-27 synthetic biology] | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Botany Paper II, Section B (Physiology, Biochemistry & Plant Breeding/Biotech)
+- **Topic:** Symbiotic Nitrogen Fixation (*Fabaceae*–*Rhizobium* biochemistry, genetics, nitrogenase protection, assimilation)
+- **Marks/Word Limit:** 15 Marks / ~250 Words
+- **Directive:** Elucidate (Explain molecular/biochemical mechanisms and genetic control comprehensively)
+- **Sub-Parts:** (i) Genetics (*nod*/*nif*), (ii) Biochemistry & Nitrogenase Stoichiometry, (iii) Nitrogenase O2 Protection, (iv) Ammonia Assimilation (GS-GOGAT).
+- **Diagram/Formula / Binomial Status:** Includes named biochemical equations, gene clusters (`nodABC`, `nifHDK`), binomials (*Fabaceae*, *Cicer*, *Glycine*), and an embedded diagram blueprint.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand & Structure: `3.0 / 4.5`
+  - Biochemical & Genetic Accuracy: `3.0 / 4.5`
+  - Explanatory Depth & Stoichiometry: `2.5 / 3.0`
+  - P1↔P2 Integration & Contemporary Data: `2.0 / 3.0`
+- **Pitfall Tags:** None triggered. (Exemplary balance of classical plant physiology, enzymology, and 2025–27 synthetic biology updates).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening anchor utilizing exact family-genus pairing (*Fabaceae*–*Rhizobium*) and defining the core conversion of dinitrogen to bioavailable ammonia.
+- **Genetics & Organogenesis:** Accurately details the flavonoid–NodD–Nod factor signaling cascade and infection thread entry. Mention of cortical division and the peribacteroid symbiosome membrane displays high precision.
+- **Biochemistry & Stoichiometry:** Provides the precise, balanced nitrogenase equation (`16 ATP` cost, Mo-Fe and Fe subunits via `nifHDK`). The thermodynamic and kinetic paradox of oxygen inactivation versus ATP demand is neatly resolved through leghaemoglobin buffering.
+- **Ammonia Assimilation & Outlook:** Correctly traces primary assimilation via the GS–GOGAT pathway and distinguishes ureide exporters (*Glycine max*) from amide exporters (*Cicer arietinum*). The concluding P1↔P2 synthetic biology outlook successfully bridges classical legume physiology with 2025–27 cereal `nif` engineering targets.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Flavonoid Specificity:** Mentioning specific inducer molecules (*luteolin* or *genistein*).
+2. **Enzymatic Details:** Explicitly naming the Mo-Fe cofactor (FeMo-co) within the dinitrogenase enzyme.
+3. **Electron Donor:** Specifying reduced *ferredoxin* or *flavodoxin* as the direct immediate electron donor to the Fe-protein.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add specific plant-derived flavonoids (*luteolin*) in the signaling section.
+  2. Name the FeMo-co (iron-molybdenum cofactor) in the Mo-Fe protein.
+  3. Explicitly reference reduced *ferredoxin* as the cellular electron provider.
+- **Model Upgrade / Diagram Blueprint:** Draw a clean 3-box vertical flow: *Rhizosphere (Flavonoid -> NodD -> Lipochito-oligosaccharide)* $\rightarrow$ *Symbiosome (Leghaemoglobin O2 buffer protecting Mo-Fe/Fe proteins)* $\rightarrow$ *Cytosol (GS-GOGAT cycle exporting glutamine/asparagine and ureides/amides).*
+- **Next-Attempt Drill (5 Min):** Write out the exact stoichiometric equation for nitrogenase from memory three times, verifying the 8 electrons, 8 protons, and 16 ATP requirement.
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ, कोई अपठनीयता नहीं (`No`).
+2. **Question Available:** प्रश्न उपलब्ध है (`No`).
+3. **Complete Submission:** prompt में स्पष्ट रूप से उल्लेख है `"This is the complete submission."` तथा स्वच्छ समापन है (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked = [Rao-Blackwell Theorem statement & proof, Lehmann-Scheffe sufficient condition for unique UMVUE]`
+   - `Answer = [Rao-Blackwell statement, flawed variance inequality claim Var(phi(S)) >= Var(T), ancillary statistic confusion, Lehmann-Scheffe completeness requirement omitted/inverted]`
+   - `Match = Yes` (विषय सांख्यिकी वैकल्पिक, अनुमान सिद्धांत, Rao-Blackwell एवं Lehmann-Scheffe से संबंधित है, अतः `Match=No` नहीं है। किंतु उम्मीदवार के उत्तर में गंभीर वैचारिक त्रुटियां व उल्टे निष्कर्ष हैं)।
+   - चूंकि उत्तर में गंभीर वैचारिक त्रुटियां व गलत निष्कर्ष हैं, अतः **Tier 1 / Tier 2** गार्डरेल (`Active Cap = `<=5.0/10`) लागू होगा।
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I, खंड B (सांख्यिकीय अनुमान - Estimation Theory)।
+- **विषय:** राव-ब्लैकवेल प्रमेय (Rao-Blackwell Theorem) एवं लेहमन-शेफे प्रमेय (Lehmann-Scheffe Theorem)।
+- **अंक:** 10 अंक (`10M`)।
+- **उप-भाग:** (1) राव-ब्लैकवेल प्रमेय का कथन व प्रमाण, (2) लेहमन-शेफे प्रमेय में अद्वितीय UMVUE हेतु आवश्यक अतिरिक्त शर्त (पूर्णता / Completeness)।
+- **OCR व तालिका/आरेख ऑडिट:** उम्मीदवार के उत्तर में प्रमाण (`Var(T) = Var(E[T|S]) + E[Var(T|S)]`) के स्थान पर गलत inequality (`Var(phi(S)) = Var(T) + E[Var(T|S)]`, जिससे प्रसरण बढ़ना बताया गया है), सहायक प्रतिदर्शज (ancillary statistic) का भ्रम, और लेहमन-शेफे में 'पूर्णता' (completeness) की शर्त को नकारना जैसी गंभीर त्रुटियां हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `2.0 / 10` *(Tier 1 Fatal / Conceptual Conceptual Error Band)*
+- **Step-Marking Breakdown:**
+  - कथन व मूल परिचय: `1.0 / 4.0`
+  - सप्रतिबंध प्रसरण पहचान व सही प्रमाण: `0.0 / 4.0` (उल्टा प्रसरण असमानता और सहायक प्रतिदर्शज का भ्रम)
+  - लेहमन-शेफे एवं पूर्णता शर्त: `1.0 / 2.0` (पूर्णता की आवश्यकता को गलत तरीके से नकारा गया)
+- **Tags (`02`):** `[Fatal Conceptual / Fabricated Result]`, `[Wrong Estimator / Distribution]` (नोट: `Match=Yes` होने के कारण अंक `0` नहीं हैं, किंतु घातक वैचारिक त्रुटियों के कारण `2.0/10` कैप लागू है)।
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **स्थापना व मान्यताएं:** 
+   - राव-ब्लैकवेल प्रमेय के अनुसार, यदि $T$ एक अनभिनत अनुमापक है ($\tau(\theta)$ का) और $S$ एक पर्याप्त प्रतिदर्शज है, तो नया अनुमापक $T^* = E[T|S]$ भी अनभिनत होता है और इसका प्रसरण मूल अनुमापक से कम या बराबर होता है: $\mathrm{Var}(T^*) \le \mathrm{Var}(T)$।
+   - उम्मीदवार ने इसके विपरीत $\mathrm{Var}(\phi(S)) = \mathrm{Var}(T) + E[\mathrm{Var}(T|S)]$ लिखकर यह निष्कर्ष निकाला कि "पर्याप्त प्रतिदर्शज पर सप्रतिबंध करने से प्रसरण बढ़ जाता है"। यह **घातक वैचारिक त्रुटि** है (सप्रतिबंध प्रसरण सर्वसमिका $\mathrm{Var}(T) = \mathrm{Var}(E[T|S]) + E[\mathrm{Var}(T|S)]$ से स्पष्ट है कि $\mathrm{Var}(E[T|S]) = \mathrm{Var}(T) - E[\mathrm{Var}(T|S)] \le \mathrm{Var}(T)$)।
+2. **सहायक प्रतिदर्शज भ्रम:** उम्मीदवार ने "सहायक प्रतिदर्शज (ancillary statistic) पर सप्रतिबंध करना चाहिए" लिखा है, जो कि पूरी तरह गलत है; अनुमान सुधारने हेतु **पर्याप्त प्रतिदर्शज (sufficient statistic)** पर सप्रतिबंध किया जाता है।
+3. **लेहमन-शेफे प्रमेय:** अद्वितीय UMVUE प्राप्त करने के लिए केवल पर्याप्तता पर्याप्त नहीं है, बल्कि पर्याप्त प्रतिदर्शज का **पूर्ण (complete)** होना अनिवार्य है (Lehmann–Scheffé Theorem)। उम्मीदवार ने लिखा है कि "पूर्णता की आवश्यकता के बिना स्वतः अद्वितीय UMVUE होता है", जो कि गलत है।
+
+---
+
+### 4. सटीक प्रमाण / छूटे हुए चरण (Correct Proof & Derivation)
+- **राव-ब्लैकवेल प्रमेय का सही प्रमाण:**
+  मान लीजिए $T, \theta$ का एक अनभिनत अनुमापक है ($E[T] = \tau(\theta)$) और $S$ एक पर्याप्त प्रतिदर्शज है। परिभाषा के अनुसार, $T^* = E[T|S]$ एक सांख्यिकी है (क्योंकि इसका वितरण $\theta$ पर निर्भर नहीं करता, चूँकि $S$ पर्याप्त है)।
+  1. **अनभिनतता:** $E[T^*] = E[E[T|S]] = E[T] = \tau(\theta)$। अतः $T^*$ भी $\tau(\theta)$ का अनभिनत अनुमापक है।
+  2. **प्रसरण न्यूनीकरण:** सप्रतिबंध प्रसरण सर्वसमिका से:
+     $$\mathrm{Var}(T) = \mathrm{Var}(E[T|S]) + E[\mathrm{Var}(T|S)] = \mathrm{Var}(T^*) + E[\mathrm{Var}(T|S)]$$
+     चूँकि सप्रतिबंध प्रसरण $\mathrm{Var}(T|S) \ge 0$, इसका प्रत्याशा मान $E[\mathrm{Var}(T|S)] \ge 0$ होता है।
+     अतः, $\mathrm{Var}(T^*) \le \mathrm{Var}(T)$ (समता तभी जब $T$ स्वयं $S$ का फलन हो)।
+- **लेहमन-शेफे प्रमेय:** यदि $T^*$ एक अनभिनत अनुमापक है जो किसी **पूर्ण पर्याप्त प्रतिदर्शज** (Complete Sufficient Statistic) $S$ का फलन है, तो $T^*$ समान रूप से न्यूनतम प्रसरण अनभिनत अनुमापक (**UMVUE**) होता है और **अद्वितीय** (Unique) होता है।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. सप्रतिबंध प्रसरण सर्वसमिका ($\mathrm{Var}(T) = \mathrm{Var}(T^*) + E[\mathrm{Var}(T|S)]$) को स्पष्ट रूप से लिखकर दिखाएं कि $\mathrm{Var}(T^*) \le \mathrm{Var}(T)$ होता है, न कि प्रसरण बढ़ता है।
+  2. पर्याप्त प्रतिदर्शज (Sufficient Statistic) और सहायक प्रतिदर्शज (Ancillary Statistic) के अंतर को स्पष्ट रखें।
+  3. लेहमन-शेफे प्रमेय में **पूर्णता (Completeness)** की अनिवार्यता को कभी न छोड़ें।
+- **पूर्णांक खाका (`10M`):**
+  - सही कथन व अनभिनतता प्रमाण: `3–4 अंक`
+  - प्रसरण असमानता $\mathrm{Var}(T^*) \le \mathrm{Var}(T)$ की व्युत्पत्ति: `3–4 अंक`
+  - लेहमन-शेफे प्रमेय एवं पूर्णता की शर्त: `2–2 अंक`
+- **अगला अभ्यास (5 Min):** एक घातांकी परिवार (जैसे Poisson या Binomial) के लिए पर्याप्त प्रतिदर्शज ज्ञात कीजिए और राव-ब्लैकवेल प्रमेय का उपयोग करके किसी अनुमापक के प्रसरण को कम करने का संख्यात्मक अभ्यास कीजिए।
+
+---
+
+```json
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80
+{"status":"rated","paper":"STAT-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

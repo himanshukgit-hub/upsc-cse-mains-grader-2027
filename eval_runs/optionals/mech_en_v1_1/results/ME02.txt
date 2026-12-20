@@ -1,0 +1,52 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input. (`pending - illegible`: No)
+2. **Question Available:** Question provided. (`unresolved - missing question`: No)
+3. **Complete Submission:** Marked as complete submission. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Fabrication Guard:**
+   - Asked: Mechanical Engineering Paper II (Reheat Rankine cycle $T\text{–}s$ diagram, thermal efficiency, and specific steam consumption derivation).
+   - Answer: Constitutional law (Article 356, President's Rule, S.R. Bommai v. Union of India, 1994).
+   - `Match=No` (Strictly unrelated humanities subject: Polity/Law).
+   - **Action:** Trigger Off-Topic rule (`off_topic` -> ALL ratings `0`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Paper II, Section B (Steam Engineering & Power Plants)
+- **Topic:** Reheat Rankine Cycle ($T\text{–}s$ diagram, Thermal Efficiency, Specific Steam Consumption)
+- **Marks:** `15M`
+- **Candidate Input Audit:** Completely off-topic (Constitutional Law / Article 356 / S.R. Bommai case). Zero engineering content, equations, diagrams, or thermodynamic analysis provided.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic Tier)*
+- **Breakdown:** Setup & Diagram (`0.0`), Governing Equations (`0.0`), Unit & Numerical Consistency (`0.0`), Sub-Part Completion (`0.0`).
+- **Pitfall Tags:** `[Off-Topic / Unrelated Subject]`, `[Missing Diagram]`, `[Missing Derivation]`.
+
+### 3. Step-by-Step Verification & Critique
+- **Demand Analysis:** The question explicitly asked for a reheat Rankine cycle $T\text{–}s$ diagram, thermal efficiency expression ($\eta_{\text{th}} = \frac{(h_3 - h_4) + (h_5 - h_6) - w_p}{(h_3 - h_2) + (h_5 - h_4)}$), and specific steam consumption ($\text{SSC} = \frac{3600}{w_{\text{net}}}$).
+- **Candidate Response:** Provided a paragraph discussing Article 356 of the Constitution of India and the Supreme Court judgment in *S.R. Bommai v. Union of India (1994)*. This belongs to General Studies Paper II (Indian Polity), not Mechanical Engineering Optional Paper II.
+- **Evaluation:** As per instructions, an off-topic submission strictly receives `0.0` marks.
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Reheat Rankine Cycle Overview:**
+  1. **$T\text{–}s$ Diagram:** States $1 \to 2$ (Isentropic compression in pump), $2 \to 3$ (Heat addition in boiler to state 3), $3 \to 4$ (Expansion in high-pressure turbine), $4 \to 5$ (Reheating at constant pressure $P_r$ back to $T_5$), $5 \to 6$ (Expansion in low-pressure turbine to condenser pressure), $6 \to 1$ (Heat rejection in condenser).
+  2. **Thermal Efficiency ($\eta_{\text{th}}$):**
+     $$\eta_{\text{th}} = \frac{W_{\text{net}}}{Q_{\text{in}}} = \frac{(h_3 - h_4) + (h_5 - h_6) - (h_2 - h_1)}{(h_3 - h_2) + (h_5 - h_4)}$$
+     where pump work is $w_p = h_2 - h_1 \approx v_f(P_{\text{boiler}} - P_{\text{cond}})$.
+  3. **Specific Steam Consumption ($\text{SSC}$):**
+     $$\text{SSC} = \frac{3600}{W_{\text{net}}} \quad [\text{kg/kWh}]$$
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Verify question paper subject and section before writing answers to prevent crossing over with General Studies / Law optional.
+  2. Practice drawing the reheat Rankine cycle on a $T\text{–}s$ diagram with constant pressure lines for boiler, reheater, and condenser.
+  3. Memorize exact enthalpy balance equations for multi-stage expansion and reheating.
+- **Full-Marks Blueprint:** Clean $T\text{–}s$ plot with dome + state points $\rightarrow$ SFEE energy balance for each component $\rightarrow$ clear derivation of $\eta_{\text{th}}$ and $\text{SSC}$ $\rightarrow$ boxed final formulas.
+- **5-Min Drill:** Derive the net work output and heat input for a reheat cycle from first principles in under 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.00
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

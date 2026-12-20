@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Text is fully legible).
+- **Gate 2 (Question Available):** `No` (Question is fully provided in prompt).
+- **Gate 3 (Complete Submission):** `3a: Yes` (Prompt states: "This is the complete submission"), `3b: Yes` (Candidate answer is present, though completely off-topic).
+- **Gate 4 (Topic Match):** `Asked = Anselm's Ontological Argument & Kant's Critique | Answer = Basel III banking norms, CET1 capital ratios, LCR, and RBI PCA framework | Match = No`.
+
+**CRITICAL OFF-TOPIC STOP:** The candidate answer discusses banking regulations (Basel III, CET1, RBI PCA framework) instead of Anselm's Ontological Argument and Kant's critique. Therefore, the response triggers an immediate `off_topic` evaluation with all zero ratings.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Philosophy Paper II, Section B (Philosophy of Religion)
+- **Topic:** Anselm's Ontological Argument and Kant's Critique
+- **Marks/Words:** 15 Marks, 250 Words / Answer provided: ~75 words
+- **Directive:** Evaluate / Critique
+- **Sub-Parts:** 1. Anselm's Ontological Argument; 2. Kant's Critique of the Ontological Argument.
+- **Audit:** The submission is entirely unrelated to the philosophy syllabus, being a rote economics/banking policy note.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero Band)*
+- **5-Dimension Breakdown:**
+  - Demand: `0.0 / 3.75`
+  - Accuracy: `0.0 / 3.0`
+  - Analysis: `0.0 / 3.75`
+  - Evidence: `0.0 / 2.25`
+  - Clarity: `0.0 / 1.5`
+  - Synthesis: `0.0 / 0.75`
+- **Tags:** `[Off-Topic / Zero]`, `[GS-ification / Sermonizing]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** Entirely absent of philosophical framing; opens incorrectly with banking sector regulations.
+- **Body:** Fails to unpack Anselm's definition (*aliquid quo nihil maius cogitari possit* — "that than which nothing greater can be conceived") and his distinction between existence in *intellectu* and in *re*. Fails to explain Kant's foundational epistemological critique—that "existence is not a real predicate" (it does not add to the concept of a thing, but posits it as an instance).
+- **Conclusion:** Ends with RBI Prompt Corrective Action (PCA) frameworks instead of a philosophical resolution on a priori arguments for God's existence.
+
+---
+
+### 4. Missed High-Yield Philosophy Additions
+1. **Anselm's *Proslogion* Chapter 2 & 3:** The distinction between contingent conceptual existence and necessary existence.
+2. **Gaunilo's *In Behalf of the Fool*:** The "lost island" counter-example exposing the structural flaw of ontological transitions from thought to reality.
+3. **Kant's *Critique of Pure Reason*:** The exact refutation that adding "exists" to a hundred possible thalers does not add a single coin to its real content (*Existenz ist kein reales Predikat*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure absolute vigilance regarding question paper pairing (do not paste GS-III banking notes into a Philosophy Optional exam script).
+  2. Master Anselm's formal logical steps in the *Proslogion*.
+  3. Memorize Kant's exact formulation rejecting existence as a determinative property.
+- **Model Upgrade (Topper Skeleton):**
+  - **Thesis:** Anselm attempts an *a priori* transition from concept to reality, which Kant dismantles by proving existence is a positing position, not a perfection predicate.
+  - **Anselm's Logic:** Greatest conceivable being must exist in reality, because existing in reality is greater than existing merely in the mind.
+  - **Gaunilo & Kant's Objections:** Gaunilo's parody (island); Kant's predicate critique (*hundred thalers*).
+  - **Synthesis:** Demonstrates why modern modal ontological arguments (e.g., Plantinga) attempt to resurrect the argument via possible world semantics.
+- **Next-Attempt Drill (5 Min):** Write a 100-word paragraph defining Kant's predicate objection to Anselm without referencing any economic or non-philosophical concepts.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.0
+
+```json
+{"status":"rated","paper":"PHIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

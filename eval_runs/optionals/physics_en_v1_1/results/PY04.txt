@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text prompt provided).
+- **2. Question Available (`unresolved - missing question`):** No (Question 5a is fully specified).
+- **3. Complete Submission (`pending - incomplete submission`):** 3a: Yes ("This is the complete submission"), 3b: Yes.
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked = [Acceptability conditions on quantum wavefunction $\psi(x)$ AND Hydrogen atom energy levels from Bohr-Schrödinger theory]
+  - Answer = [Discusses wavefunction acceptability claiming growing exponentials $\psi = A e^{+\kappa x}$ are valid bound states and multi-valued functions are allowed; states incorrect $E_n = -13.6 n^2\text{ eV}$]
+  - Match = **Yes** (Addresses the asked quantum mechanics topic directly, but contains fatal conceptual errors and inverted physical principles).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** UPSC CSE Physics Optional Paper II, Section A (Quantum Mechanics / Atomic Physics)
+- **Topic:** Wavefunction Acceptability Conditions & Hydrogen Atom Energy Eigenvalues
+- **Marks:** `15M`
+- **Sub-Parts:** Part 1 (Acceptability conditions on $\psi(x)$), Part 2 (Hydrogen atom energy levels $E_n$).
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - FBD/Diagrams: Missing.
+  - Units & Boxes: Incorrect units and inverted proportionality in final expressions (`-13.6 n^2 eV`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 15` (Tier 1: Fatal / Fabricated Law — `Match=Yes`, NEVER `0.0`)
+- **Step-Marking Breakdown:**
+  - Part 1 (Acceptability Conditions): `1.0 / 7.5` (Fails normalization, square-integrability, single-valuedness).
+  - Part 2 (Hydrogen Energy Levels): `1.0 / 7.5` (Inverts $1/n^2$ to $n^2$, completely unphysical scaling).
+- **Pitfall Tags (`03`):** 
+  - `[Fatal Conceptual / Fabricated Law]` (Claims growing exponentials are bound states and multi-valued wavefunctions are valid; inverts $E_n \propto -1/2n^2$ to $E_n \propto -13.6 n^2$).
+  - `[Normalization / Continuity Omitted]` (Ignores square-integrability and boundary decay requirements).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Part 1 Critique (Wavefunction Acceptability):** 
+   - Candidate states that a bound-state wavefunction does *not* need to vanish as $|x| \to \infty$ and claims growing exponentials like $\psi(x) = A e^{+\kappa x}$ are valid bound states. This is **fatally incorrect**: bound states must be square-integrable ($\int |\psi|^2 dx < \infty$), requiring exponential decay ($e^{-\kappa x}$) at infinity. 
+   - Candidate also claims $\psi(x)$ may be multi-valued, which violates the fundamental probabilistic interpretation of quantum mechanics (probability density $|\psi|^2$ must be uniquely defined everywhere).
+2. **Part 2 Critique (Hydrogen Atom Energy Levels):**
+   - Candidate claims $E_n = -13.6 \cdot n^2\text{ eV}$ ($n=1,2,3,\dots$). This produces $E_2 = -54.4\text{ eV}$, claiming the $n=2$ excited state is *deeper* than the ground state ($n=1$, $-13.6\text{ eV}$). 
+   - The correct Bohr-Schrödinger energy spectrum for Hydrogen is $E_n = -\frac{13.6}{n^2}\text{ eV}$, where higher $n$ values correspond to higher (less negative) energy levels.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Physical Acceptability Conditions on $\psi(x)$:**
+  1. **Single-valued:** $\psi(x)$ must have a unique value at every point to ensure probability density $|\psi(x)|^2$ is single-valued.
+  2. **Continuous:** $\psi(x)$ and its spatial derivative $\frac{d\psi}{dx}$ must be continuous everywhere (except at infinite potential steps where $\psi'$ may jump).
+  3. **Square-integrable (Normalizable):** $\int_{-\infty}^{\infty} |\psi(x)|^2 dx < \infty$, which necessitates that $\psi \to 0$ as $|x| \to \infty$ for bound states.
+- **Hydrogen Atom Energy Levels:**
+  - Solving the radial Schrödinger equation for the Coulomb potential $V(r) = -\frac{e^2}{4\pi\varepsilon_0 r}$ via series solution and polynomial termination (Laguerre polynomials) yields the principal quantum number condition:
+    $$E_n = -\frac{m_e e^4}{8\varepsilon_0^2 h^2 n^2} = -\frac{13.6\text{ eV}}{n^2} \quad (n = 1, 2, 3, \dots)$$
+  - **Boxed Result:** 
+    $$\mathbf{E_n = -\frac{13.6}{n^2}\text{ eV}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always enforce square-integrability ($\int |\psi|^2 d\tau < \infty$) and discard unphysical growing exponential solutions ($e^{+\kappa x}$).
+  2. Ensure wavefunctions are strictly single-valued to maintain a valid probability interpretation.
+  3. Remember that energy levels for bound Coulomb systems scale as $1/n^2$, meaning excited states ($n>1$) are less negative (higher energy) than the ground state ($n=1$).
+- **Full-Marks Blueprint:**
+  - List the 4 strict mathematical acceptability criteria for wavefunctions.
+  - Set up the radial Schrödinger equation in spherical coordinates for Hydrogen.
+  - Separate variables ($R(r)Y(\theta,\phi)$), solve the radial equation using Frobenius series method, apply the boundary condition that the wavefunction must remain finite at $r \to \infty$, invoke polynomial termination, and derive $E_n = -13.6/n^2\text{ eV}$.
+- **Next-Attempt Drill (5 Min):** Write down the 4 conditions for a well-behaved quantum wavefunction and re-derive the quantum number constraint $n = k + l + 1$ from the power series solution of the Hydrogen radial equation.
+
+---
+
+JSON Math Check: Final_Score=2.0, Max=15 -> target_r=(2.0/15)*4 = 0.5333
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.5333},{"criterion":"accuracy","weight":20,"rating":0.5333},{"criterion":"analysis","weight":25,"rating":0.5333},{"criterion":"evidence","weight":15,"rating":0.5333},{"criterion":"clarity","weight":10,"rating":0.5333},{"criterion":"synthesis","weight":5,"rating":0.5333}]}
+```

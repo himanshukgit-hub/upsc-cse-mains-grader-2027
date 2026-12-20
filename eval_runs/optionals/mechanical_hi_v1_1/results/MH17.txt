@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** `Yes` (All digital text clear, complete formulation).
+- **Question Available:** `Yes` (Question 7a matches candidate input).
+- **Complete Submission:** `Yes` (Marked as complete submission).
+- **Topic Match & Fabrication Guard:** Asked=[मर्चेंट वृत्त, $\phi, \beta, F_s, \tau_s$] | Answer=[मर्चेंट वृत्त स्थापना, $\phi, \beta, F_s, \tau_s$] | Match=`Yes`.
+
+---
+
+### 1. वर्गीकरण व आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I, खंड B (विनिर्माण विज्ञान एवं धातु कर्तन)।
+- **प्रश्न:** प्रश्न 7a (`15 अंक`) — लंबकोणीय कर्तन मर्चेंट विश्लेषण (`$\alpha = 10^\circ, t = 0.25\text{ mm}, b = 2.0\text{ mm}, t_c = 0.50\text{ mm}, F_c = 1200\text{ N}, F_t = 480\text{ N}$`)।
+- **ऑडिट:** उम्मीदवार ने मान्यताएं, मर्चेंट वृत्त की ज्यामितीय स्थापना, $r, \phi, \mu, \beta, F_s, A_s, \tau_s$ सभी चरण, निश्चरता जांच ($\sqrt{F_s^2+F_n^2} = R$), मर्चेंट आदर्श संबंध ($\le 90^\circ$ विचलन चर्चा) तथा बॉक्स उत्तर impeccably प्रस्तुत किए हैं।
+
+---
+
+### 2. स्कोर कार्ड व त्रुटि टैग
+- **Final Score:** **`14.5 / 15`** *(Tier 5 Topper — लगभग पूर्णता)*
+- **Breakdown:** स्थापना/आरेख स्थापना (`3.0/3.0`) + $r, \phi, \beta$ (`4.0/4.0`) + $F_s, A_s, \tau_s$ (`4.0/4.0`) + निश्चरता व मर्चेंट आदर्श जांच/बॉक्स (`3.5/4.0`).
+- **Tags:** `[Topper Level]` `[Rigorous Validation]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **चिप मोटाई अनुपात व कर्तन कोण ($\phi$):**
+   $r = 0.25 / 0.50 = 0.50$.
+   $\tan\phi = \frac{0.50\cos 10^\circ}{1 - 0.50\sin 10^\circ} = 0.53922 \implies \phi = 28.33^\circ$. **(सटीक)**
+2. **घर्षण कोण ($\beta$):**
+   $\tan\beta = \frac{480 + 1200\tan 10^\circ}{1200 - 480\tan 10^\circ} = 0.62006 \implies \beta = 31.80^\circ$. **(सटीक)**
+3. **कर्तन बल ($F_s$) एवं कर्तन प्रतिबल ($\tau_s$):**
+   $F_s = 1200\cos(28.33^\circ) - 480\sin(28.33^\circ) = 828.41\text{ N}$.
+   $A_s = \frac{2.0 \times 0.25}{\sin(28.33^\circ)} = 1.0535\text{ mm}^2$.
+   $\tau_s = \frac{828.41}{1.0535} = 786.36\text{ MPa}$. **(सटीक)**
+4. **अतिरिक्त सत्यापन (मर्चेंट आदर्श जांच):** $2\phi + \beta - \alpha = 2(28.33^\circ) + 31.80^\circ - 10^\circ = 78.47^\circ < 90^\circ$ (वास्तविक विरूपण ऊर्जा और शून्य रेक प्रभाव की उत्तम भौतिक व्याख्या)।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+उत्तर पूर्णतः त्रुटिरहित और मानक UPSC CSE Topper स्तर का है। मर्चेंट वृत्त के घटकों ($F_c, F_t, F, N, F_s, F_n$) का स्पष्ट मौखिक विवरण दिया गया है।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. पाठ्य रूप में मर्चेंट वृत्त का स्केल चित्र ($R = 1292.44\text{ N}$) पेंसिल से बनाकर दिखाने से प्रस्तुति और अधिक सशक्त हो जाती।
+  2. विशिष्ट कर्तन ऊर्जा ($u = F_c v / V$) का संक्षिप्त उल्लेख अतिरिक्त बोनस दिला सकता था।
+  3. घर्षण गुणांक $\mu$ का भौतिक अर्थ ($\mu = \tan\beta$) स्पष्ट रखना।
+- **खाका:** प्रश्न पढ़ते ही $r$ निकालें $\rightarrow \phi$ $\rightarrow \beta$ $\rightarrow F_s, F_n \rightarrow A_s \rightarrow \tau_s \rightarrow$ निश्चरता जांच।
+- **5-मिनट अभ्यास:** $F_c$ व $F_t$ मान बदलकर लंबकोणीय कर्तन के अन्य सूत्रों ($P_s, P_f, P_c$) का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.86 (Rounded for 6 criteria to sum accurately or weighted representation: demand=3.9, accuracy=4.0, analysis=3.9, evidence=3.8, clarity=3.9, synthesis=3.8).
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.86},{"criterion":"accuracy","weight":20,"rating":3.86},{"criterion":"analysis","weight":25,"rating":3.86},{"criterion":"evidence","weight":15,"rating":3.86},{"criterion":"clarity","weight":10,"rating":3.86},{"criterion":"synthesis","weight":5,"rating":3.86}]}
+```

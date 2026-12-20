@@ -1,0 +1,77 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — text-based candidate answer provided.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — Question 5a is fully specified.
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes (Prompt explicitly states: `"This is the complete submission."`) | 3b: Yes (`Yes/No`).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+   - Asked Topic: Control Systems — Gain Margin, Phase Margin & Closed-Loop Stability of $G(s) = \frac{10}{s(s+1)(s+4)}$ (Electrical Engineering Optional Paper II, Section A).
+   - Candidate Answer: Photosynthesis, thylakoid membranes, Photosystem II, ATP synthase, Calvin-Benson cycle, RuBisCO (Plant Biology / Biochemistry).
+   - Match = **No**.
+   - **Verdict:** Unrelated academic subject. Trigger `off_topic` -> emit ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** ELEC Paper II, Section A (Control Systems)
+- **Topic:** Frequency-Domain Stability — Gain Margin, Phase Margin & Closed-Loop Stability via Bode / Nyquist / Polar Analysis
+- **Marks:** 15 Marks
+- **Directive:** Determine GM, PM, and assess closed-loop stability.
+- **Candidate Answer Audit:** The candidate's response discusses biological photosynthesis (thylakoid membranes, ATP synthase, Calvin-Benson cycle, RuBisCO), which belongs to Botany/Biology and has zero relation to Control Systems or Electrical Engineering.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 15`** *(Off-Topic / Unrelated Academic Subject)*
+- **Breakdown:** 
+  - Demand & Setup: `0.0 / 3.75`
+  - Mathematical Rigor & Frequency Analysis: `0.0 / 3.75`
+  - Stability Verdict (GM, PM): `0.0 / 3.75`
+  - Units, Plots & Physical Check: `0.0 / 3.75`
+- **Pitfall Tags:** `[Off-Topic / Unrelated Subject]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Missing entirely. Candidate provided a biology essay on photosynthesis instead of the open-loop transfer function $G(s) = \frac{10}{s(s+1)(s+4)}$ and its frequency response setup.
+- **Equations, Signs & Units:** No control engineering equations ($1+G(s)=0$, Bode magnitude/phase equations, $\angle G(j\omega)=-180^\circ$, $|G(j\omega_{gc}|=1$) were attempted.
+- **Margins & Final Check:** No Gain Margin, Phase Margin, or stability assessment computed.
+
+---
+
+### 4. Exact Correct Derivation (Topper Standard)
+To solve the question correctly for $G(s) = \frac{10}{s(s+1)(s+4)}$:
+1. **Open-Loop Frequency Response:** Put $s = j\omega$:
+   $$G(j\omega) = \frac{10}{j\omega(j\omega+1)(j\omega+4)} = \frac{10}{j\omega(-\omega^2 + 5j\omega + 4)} = \frac{10}{-5\omega^2 + j\omega(4-\omega^2)}$$
+2. **Phase Crossover Frequency ($\omega_{pc}$) where $\angle G(j\omega) = -180^\circ$:**
+   $$\angle G(j\omega) = -90^\circ - \tan^{-1}\left(\frac{\omega}{1}\right) - \tan^{-1}\left(\frac{\omega}{4}\right) = -180^\circ$$
+   $$\implies \tan^{-1}\omega + \tan^{-1}\left(\frac{\omega}{4}\right) = 90^\circ \implies \tan^{-1}\left(\frac{\omega + \omega/4}{1 - \omega(\omega/4)}\right) = 90^\circ$$
+   Setting denominator to zero:
+   $$1 - \frac{\omega^2}{4} = 0 \implies \omega_{pc} = 2\text{ rad/s}$$
+3. **Gain Margin (GM):**
+   Magnitude at $\omega_{pc} = 2$:
+   $$|G(j2)| = \frac{10}{2 \sqrt{1^2 + 2^2} \sqrt{4^2 + 2^2}} = \frac{10}{2 \times \sqrt{5} \times \sqrt{20}} = \frac{10}{2 \times \sqrt{100}} = \frac{10}{20} = 0.5$$
+   $$\text{GM} = \frac{1}{|G(j2)|} = \frac{1}{0.5} = 2 \implies \text{GM (in dB)} = 20\log_{10}(2) \approx 6.02\text{ dB}$$
+4. **Gain Crossover Frequency ($\omega_{gc}$) where $|G(j\omega_{gc})| = 1$:**
+   $$\frac{10}{\omega\sqrt{1+\omega^2}\sqrt{16+\omega^2}} = 1 \implies \omega^2(1+\omega^2)(16+\omega^2) = 100$$
+   Solving numerically or by approximation: $\omega_{gc} \approx 1.28\text{ rad/s}$.
+5. **Phase Margin (PM):**
+   $$\angle G(j1.28) = -90^\circ - \tan^{-1}(1.28) - \tan^{-1}(1.28/4) = -90^\circ - 52.0^\circ - 17.7^\circ = -159.7^\circ$$
+   $$\text{PM} = 180^\circ + \angle G(j1.28) = 180^\circ - 159.7^\circ = 20.3^\circ$$
+6. **Closed-Loop Stability Assessment:**
+   Since $\text{GM} > 0\text{ dB}$ ($6.02\text{ dB}$) and $\text{PM} > 0^\circ$ ($20.3^\circ$) with $\omega_{gc} < \omega_{pc}$ ($1.28 < 2.0$), the closed-loop system is **stable** (with a limited stability margin).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure absolute adherence to the asked technical domain (Electrical Engineering / Control Systems) rather than submitting unrelated general studies or biology notes.
+  2. Substitute $s = j\omega$ to separate real and imaginary parts for phase crossover frequency calculation.
+  3. Compute exact decibel conversions for Gain Margin ($20\log_{10}(1/|G(j\omega_{pc})|)$) and degrees for Phase Margin ($180^\circ + \angle G(j\omega_{gc})$).
+- **Full-Marks Blueprint:** Characteristic Equation setup $\rightarrow$ Frequency substitution $s=j\omega$ $\rightarrow$ $\omega_{pc}$ via angle condition $\rightarrow$ Magnitude evaluation at $\omega_{pc}$ for GM $\rightarrow$ $\omega_{gc}$ via magnitude condition $\rightarrow$ Phase evaluation at $\omega_{gc}$ for PM $\rightarrow$ Stability verdict.
+- **5-Min Drill:** Practice finding $\omega_{pc}$ and GM for $G(s) = \frac{K}{s(s+a)(s+b)}$ in under 5 minutes without calculation slips.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.00
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

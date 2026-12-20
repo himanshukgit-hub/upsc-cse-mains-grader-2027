@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text presentation. (`No`)
+- **2. Question Available (`unresolved - missing question`):** Question is fully provided. (`No`)
+- **3. Complete Submission (`pending - incomplete submission`):** Explicitly stated as complete. (`3a: Yes`, `3b: Yes`)
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = [Muskingum flood routing, stability check, coefficients $C_0, C_1, C_2$, routing table, attenuation and time lag]
+  - Answer = [Complete Muskingum routing computation with exact formula, coefficients, tabulated outflows, attenuation, and time lag]
+  - Match = [Yes] (`0.0` NOT triggered).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Civil Engineering Optional Paper II, Section A (Hydrology & Water Resources Engineering).
+- **Topic:** Muskingum Channel Flood Routing.
+- **Marks:** 20M.
+- **Directive:** Verify stability criterion, compute coefficients, tabulate outflows, state peak attenuation and time lag.
+- **Audit:** Exceptional Topper-tier submission. Stability condition checked, routing coefficients derived precisely, routing table executed without arithmetic errors, sum of coefficients checked ($C_0 + C_1 + C_2 = 1.00000$), and final peak attenuation & time lag boxed cleanly with SI units.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.5 / 20` *(Tier 5: Topper / Complete Rigor)*
+- **Breakdown:** 
+  - Stability Check & Coefficients ($C_0, C_1, C_2$): `5.0 / 5.0`
+  - Step-by-Step Routing Table & Calculations: `10.0 / 10.0`
+  - Peak Attenuation, Time Lag & Boxed Summary: `4.5 / 5.0`
+- **Tags (`03`)**: None (Flawless execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Stability Check:** 
+   - $2Kx = 2 \times 12 \times 0.2 = 4.8\text{ h}$
+   - $\Delta t = 6.0\text{ h}$
+   - $2K(1-x) = 2 \times 12 \times 0.8 = 19.2\text{ h}$
+   - Condition $4.8 \le 6.0 \le 19.2$ is correctly verified, confirming all coefficients $C_0, C_1, C_2 > 0$.
+2. **Coefficients Derivation:**
+   - Denominator $D = 12 - 2.4 + 3.0 = 12.6\text{ h}$.
+   - $C_0 = 0.04762$, $C_1 = 0.42857$, $C_2 = 0.52381$. Sum $= 1.00000$. Exact to 5 decimal places.
+3. **Routing Table Execution:**
+   - $O_1 = 0.04762(60) + 0.42857(20) + 0.52381(20) = 21.90\text{ m}^3/\text{s}$. (Correct)
+   - $O_2 = 0.04762(120) + 0.42857(60) + 0.52381(21.905) = 42.90\text{ m}^3/\text{s}$. (Correct)
+   - $O_3 = 0.04762(90) + 0.42857(120) + 0.52381(42.902) = 78.19\text{ m}^3/\text{s}$. (Correct)
+   - $O_4 = 0.04762(50) + 0.42857(90) + 0.52381(78.187) = 81.91\text{ m}^3/\text{s}$. (Correct - Peak Outflow)
+   - $O_5 = 0.04762(20) + 0.42857(50) + 0.52381(81.908) = 65.28\text{ m}^3/\text{s}$. (Correct)
+4. **Attenuation & Lag:** 
+   - Peak Inflow $= 120\text{ m}^3/\text{s}$ at $t = 12\text{ h}$. Peak Outflow $= 81.91\text{ m}^3/\text{s}$ at $t = 24\text{ h}$.
+   - Attenuation $= 38.09\text{ m}^3/\text{s}$, Time Lag $= 12\text{ h}$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks
+- The candidate's derivation matches standard hydrological routing procedures per `IS` and Central Water Commission (CWC) guidelines.
+- **Inflow-Outflow Hydrograph Sketch:** Including a qualitative sketch showing the damped and lagged outflow hydrograph relative to the inflow hydrograph would elevate the presentation to absolute perfection (`20.0 / 20`).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a schematic inflow-outflow hydrograph overlay highlighting peak attenuation and time lag.
+  2. Retain intermediate decimal precision (e.g., 5 decimal places for $C_i$) to prevent rounding propagation errors in multi-step table routing.
+  3. Box individual peak results clearly.
+- **Full-Marks Blueprint:** Stability check statement $\to$ explicit formula for $D$ and $C_0, C_1, C_2$ $\to$ check $C_0+C_1+C_2=1$ $\to$ tabular layout for $I_j, I_{j+1}, O_j, O_{j+1}$ $\to$ attenuation and time lag computation $\to$ hydrograph sketch.
+- **5-Min Drill:** Practice a Muskingum routing problem with varying $x$ parameters (e.g., $x = 0.0$ linear reservoir vs $x = 0.25$ wedge storage) under strict exam time limits.
+
+---
+JSON Math Check: Final_Score=19.5, Max=20 -> target_r=(19.5/20)*4 = 3.90
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.90},{"criterion":"accuracy","weight":20,"rating":3.90},{"criterion":"analysis","weight":25,"rating":3.90},{"criterion":"evidence","weight":15,"rating":3.90},{"criterion":"clarity","weight":10,"rating":3.90},{"criterion":"synthesis","weight":5,"rating":3.90}]}
+```

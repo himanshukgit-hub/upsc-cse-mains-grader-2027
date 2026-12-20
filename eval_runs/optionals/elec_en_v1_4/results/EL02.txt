@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+
+1. **Pixel Sharpness:** Clean text / readable prompt (`pass`).
+2. **Question Available:** Prompt clearly contains Question 5a (`pass`).
+3. **Complete Submission:** Prompt explicitly states: *"This is the complete submission."* (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - **Asked Topic:** Control Systems (`P2-A`) — Gain Margin, Phase Margin, and Closed-Loop Stability of $G(s) = \frac{10}{s(s+1)(s+4)}$ with unity feedback.
+   - **Candidate Answer:** Photosynthesis, thylakoid membranes, Photosystem II, Calvin-Benson cycle, RuBisCO.
+   - **Match:** `No` (Completely unrelated academic subject — Biology / Plant Physiology).
+   - **Fabrication Verdict:** `off_topic` -> **`Final Score: 0 / 15`**. Emit **ALL-ZERO JSON** with `rating: 0`.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Optional Paper II, Section A (`Control Systems`).
+- **Question Topic:** Frequency Domain Analysis (Gain Margin, Phase Margin, Bode Stability Criteria).
+- **Marks:** 15M (`15 Marks`).
+- **Candidate Answer Evaluation:** The candidate has provided an essay on the light-dependent reactions of photosynthesis and the Calvin cycle (Biology). This is completely irrelevant to Control Systems engineering.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15.0` (Band: Off-Topic / `Match=No`).
+- **Breakdown:** `0 / 15`.
+- **Tags:** `[Off-Topic]` (`Match=No`).
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Missing (biology prose substituted).
+- **Equations, Signs & Units:** None applicable to control systems.
+- **Margins & Stability:** Not computed.
+
+---
+
+### 4. Expected Standard Derivation (Topper Benchmark for 15M)
+1. **Characteristic Equation:** $1 + G(s)H(s) = 0 \implies s(s+1)(s+4) + 10 = s^3 + 5s^4...$ Wait, $s(s+1)(s+4) + 10 = s^3 + 5s^2 + 4s + 10 = 0$.
+2. **Frequency Response $G(j\omega)$:** $G(j\omega) = \frac{10}{j\omega(1+j\omega)(4+j\omega)}$.
+3. **Phase Crossover Frequency ($\omega_{pc}$):** Set $\angle G(j\omega) = -90^\circ - \tan^{-1}(\omega) - \tan^{-1}(\omega/4) = -180^\circ \implies \tan^{-1}(\omega) + \tan^{-1}(\omega/4) = 90^\circ$. Using $\tan(A+B) = \frac{\omega + \omega/4}{1 - \omega^2/4} = \infty \implies 1 - \omega^2/4 = 0 \implies \omega_{pc} = 2\text{ rad/s}$.
+4. **Gain Margin (GM):** Magnitude at $\omega_{pc}$: $|G(j2)| = \frac{10}{2\sqrt{1+2^2}\sqrt{4+2^2}} = \frac{10}{2(\sqrt{5})(\sqrt{8})} = \frac{10}{2\sqrt{40}} = \frac{5}{\sqrt{40}} \approx 0.7906$. $\text{GM} = 20\log_{10}\left(\frac{1}{|G(j\omega_{pc})|}\right) = 20\log_{10}\left(\frac{\sqrt{40}}{5}\right) = 20\log_{10}(1.265) \approx +2.04\text{ dB}$.
+5. **Gain Crossover Frequency ($\omega_{gc}$):** Solve $|G(j\omega)| = 1 \implies \frac{10}{\omega\sqrt{1+\omega^2}\sqrt{16+\omega^2}} = 1 \implies \omega \approx 1.28\text{ rad/s}$.
+6. **Phase Margin (PM):** $\text{PM} = 180^\circ + \angle G(j\omega_{gc}) = 180^\circ - \left[90^\circ + \tan^{-1}(1.28) + \tan^{-1}(1.28/4)\right] \approx 28.5^\circ$.
+7. **Stability Verdict:** Since $\text{GM} > 0\text{ dB}$ ($+2.04\text{ dB}$) and $\text{PM} > 0^\circ$ ($+28.5^\circ$), the closed-loop system is **stable** (though lightly damped).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure correct optional paper questions are attempted (do not mix Biology/General Studies into STEM optional scripts).
+  2. Master polar/Bode frequency-domain calculations ($\omega_{pc}$ via phase angle $-180^\circ$, $\omega_{gc}$ via magnitude unity).
+  3. Clearly state stability verdicts using both Gain Margin and Phase Margin criteria.
+- **Blueprint:** Write characteristic equation $\to$ determine $G(j\omega)$ $\to$ find $\omega_{pc}$ where $\angle = -180^\circ$ $\to$ compute GM $\to$ find $\omega_{gc}$ where $|G|=1$ $\to$ compute PM $\to$ conclude stability.
+- **5-Min Drill:** Compute GM and PM for $G(s) = \frac{5}{s(s+2)(s+3)}$ under unity feedback.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.0
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

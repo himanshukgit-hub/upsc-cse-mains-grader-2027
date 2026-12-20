@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clear text (`Yes`).
+- **Question Available:** Prompt contains full question (`Yes`).
+- **Complete Submission:** Marked complete submission (`Yes`), includes concluding geological summary (`Yes`).
+- **Topic Match:** Asked = Stereographic projection, pi- and beta-diagrams in folds | Answer = Stereographic projection, Wulff/Schmidt nets, beta-diagrams (great-circle intersections for fold axes), pi-diagrams (poles to bedding forming a girdle with a normal fold axis) | Match = Yes (`Match=Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Geology Optional Paper I, Section A (Structural Geology).
+- **Topic:** Stereographic Projection, $\pi$- and $\beta$-Diagrams in Fold Analysis.
+- **Marks / Word Limit:** `10M` / `150 words`.
+- **Directive:** Discuss.
+- **Sub-Parts:** (1) Stereographic projection principles; (2) $\beta$-diagrams; (3) $\pi$-diagrams.
+- **OCR & Diagram Audit:** The candidate accurately defines Schmidt (equal-area) and Wulff (equal-angle) nets, great circles, poles, $\beta$-intersection points, and $\pi$-circle girdles. However, no stereonet sketch (primitive circle, north-south/east-south axes, great-circle girdle, and $\beta$-axis) is provided (`[Missing Diagram]`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good Band)*
+- **Breakdown:**
+  - Demand & Structure: `1.8 / 3.0`
+  - Structural Mechanics / Geological Accuracy: `1.8 / 3.0`
+  - Technical Terminology & Diagram Quality: `1.2 / 2.0`
+  - Integration & Concise Precision: `1.2 / 2.0`
+- **Pitfall Tags:** `[Missing Diagram]`, `[Descriptive / Zero Mechanism]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines stereographic projection in structural geology, distinguishing equal-angle (Wulff) vs equal-area (Schmidt / Lambert) nets, where planes project as great circles and lines/poles as points.
+- **Body (§- and $\pi$-Diagrams):** Correctly explains $\beta$-diagrams (intersection of multiple great circles of folded limbs yield $\beta$-axis trend and plunge) and $\pi$-diagrams (poles to bedding falling on a girdle whose pole is the cylindrical fold axis). However, it remains purely descriptive without explaining *why* Schmidt equal-area nets are preferred for statistical orientation analysis (equal area preservation) over Wulff nets.
+- **Conclusion:** Concisely summarizes the kinematic utility of stereographic analysis in determining cylindrical fold geometry without complex mathematical unfolding.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Net Selection:** Explicitly noting that **Schmidt equal-area net** is mandatory for statistical density contouring and fabric analysis (avoiding area distortion inherent in Wulff equal-angle nets).
+2. **Cylindrical vs Conical Folds:** Mentioning how spread of $\pi$-poles away from a single great circle girdle indicates conical folding or multi-phase folding interference (Ramsay Type 1–3).
+3. **Stereonet Blueprint:** A labelled sketch of a Schmidt net primitive circle with a $\pi$-girdle and $\beta$-pole.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a clean, labelled stereonet schematic showing the primitive circle, great circle, pole to plane, and $\beta$-intersection.
+  2. Differentiate between equal-area (Schmidt) for statistical point/girdle plotting and equal-angle (Wulff) for angular measurements.
+  3. Expand on cylindrical fold assumptions and how scatter in $\pi$-poles reveals non-cylindricity or refolding.
+- **Topper Skeleton (150 words):**
+  - *Principle:* 3D spherical projection onto 2D plane via lower hemisphere; Schmidt (equal-area) vs Wulff (equal-angle).
+  - *$\beta$-Diagram:* Intersection of $\ge 3$ great circles of folded bedding ($n(n-1)/2$ intersections) $\rightarrow$ discrete $\beta$-axis (trend/plunge).
+  - *$\pi$-Diagram:* Poles to bedding lie on a great-circle girdle $\rightarrow$ pole to girdle ($\beta$-axis) represents cylindrical fold axis.
+  - *Application:* Unfolding complex stereonet data in orogenic belts (e.g., Aravalli–Delhi fold belts).
+- **Next-Attempt Drill (5 Min):** Practice drawing an equal-area net projection of a folded surface showing limb great circles intersecting at $\beta$ and pole dispersion along a $\pi$-girdle.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"GEOL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

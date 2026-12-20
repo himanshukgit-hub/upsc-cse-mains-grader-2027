@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - **Asked:** Institutional roles of MoSPI, NSO, NSC; distinction between Usual Status and Current Weekly Status (CWS) under PLFS (Paper II Section B — Official Indian Statistics).
+   - **Answer:** The Himalayan mountain system formed through the continent-continent collision between the Indian plate and the Eurasian plate along the Indus-Tsangpo Suture Zone... (Geography / Geomorphology).
+   - **Match:** `No` (Off-topic subject).
+   - **Action:** Stop grading, trigger `off_topic` strict zero-score guardrail.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Optional Paper II, Section B (Official Indian Statistics).
+- **Topic:** Institutional Architecture (MoSPI, NSO, NSC) & Employment/Labour Statistics (PLFS Reference Periods: Usual Status vs. Current Weekly Status).
+- **Marks:** `15M`.
+- **Candidate Performance:** Complete academic mismatch. The candidate wrote an essay on Himalayan geomorphology/tectonics for a core Indian Official Statistics question.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 15`**
+- **Breakdown:** 
+  - Institutional Roles of MoSPI, NSO, NSC: `0 / 7.5`
+  - PLFS Usual Status vs Current Weekly Status Distinction: `0 / 7.5`
+- **Pitfall Tags:** `[Off-Topic]` (`Match=No`)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Demand Analysis:** The question requires precise administrative and statistical definitions: MoSPI's apex role, NSO's unified wing structure (post-2019 merger of CSO and NSSO), NSC's advisory/audit mandate under Rangarajan Commission recommendations, and the exact difference in reference periods between Usual Status (365 days, principal + subsidiary) and Current Weekly Status (7 days) in the Periodic Labour Force Survey.
+- **Candidate Submission Critique:** The candidate provided a pure physical geography paragraph detailing plate tectonics, the Indus-Tsangpo Suture Zone, and thrust belts (MCT, MBT). This has zero overlap with statistical institutions, survey methodology, or labour force indicators. Consequently, step-marking yields zero credit across all evaluation criteria.
+
+---
+
+### 4. Correct Derivation / Official Statistics Reference Bank
+For a complete and rigorous answer to this question:
+1. **MoSPI:** Apex central ministry responsible for policy formulation, coordination, and statistical standards across India; oversees NSO and Programme Implementation wings.
+2. **NSO:** Formed in May 2019 by merging CSO (National Accounts, Price Statistics) and NSSO (Sample Surveys like PLFS, Consumption Expenditure); handles data collection, processing, and dissemination.
+3. **NSC (National Statistical Commission):** Established in 2006 on the recommendation of the C. Rangarajan Commission (2001) as an independent autonomous body to set core statistical standards, audit quality, and reduce political interference in official data.
+4. **PLFS Reference Periods:**
+   - **Usual Status (`ps + ss`):** Activity status of an individual determined over a long reference period of **365 days** preceding the survey date. Principal Status (`ps`) requires engagement for a major part of the year ($\ge 183$ days), while Subsidiary Status (`ss`) captures secondary economic activity pursued for $\ge 30$ days.
+   - **Current Weekly Status (`CWS`):** Activity status determined over a short reference period of **7 days** preceding the date of survey. A person is considered employed if they worked for at least **1 hour** on at least one day during those 7 days.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the optional paper syllabus carefully (Paper II Section B: Official Indian Statistics vs Paper II Geography/Geology).
+  2. Memorize the 2019 NSO merger (CSO + NSSO) and the 2006 Rangarajan Commission genesis of the NSC.
+  3. Clearly distinguish 365-day Usual Status ($\ge 183 / 30$ days) from 7-day CWS ($\ge 1$ hour).
+- **Full-Marks Blueprint:** Structure the answer with clear sub-headings for MoSPI, NSO, and NSC, followed by a comparative tabular distinction of PLFS Usual Status vs. CWS with exact reference periods and thresholds.
+- **Next-Attempt Drill (5 Min):** Write out the exact formulae and thresholds for LFPR, WPR, UR, and the precise definitions of Usual Status vs CWS under PLFS.
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

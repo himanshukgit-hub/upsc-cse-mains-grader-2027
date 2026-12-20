@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `pending - illegible` = No (Clear text provided).
+- **Gate 2 (Question Available):** `unresolved - missing question` = No (Prompt & passage provided).
+- **Gate 3 (Complete Submission):** `pending - incomplete submission` = No (Marked as complete submission `3a: Yes`, conclusion present `3b: Yes`).
+- **Gate 4 (Topic Match):** Asked = Précis of public libraries in the digital era | Answer = Précis of public libraries in the digital era | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Passage Length:** `240 words`
+- **Target Précis Length (`1/3rd`):** `80 words` (Acceptable range: `72 to 92 words`)
+- **Candidate Word Count:** `75 words`
+- **Word-Count Deviation:** `-6.25%` (Within the ideal `1/3rd ± 10%` zone — excellent adherence).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** The candidate's candidate text is almost entirely copied verbatim from the source passage (sentences 1, 3, 4, and 5 are lifted word-for-word or with trivial omission). While the word count (`75 words`) is within the target window and the 3rd-person voice is maintained, the lack of original synthesis and **verbatim lifting of source clauses** violates UPSC requirements.
+- **Active Cap:** Précis Copy-Paste / Verbatim Lifting / Missing Paraphrasing -> Capped within the Average / Poor boundary. Because the condensation is mechanically copied rather than synthesized in own words, it attracts a severe penalty under Q3 scoring guidelines.
+- **Final Score:** `24.0 / 75`
+- **Breakdown:** 
+  - Core Idea Retention: `10.0 / 25.0`
+  - Word-Limit Compliance: `12.0 / 15.0`
+  - Own Words & 3rd-Person Voice: `2.0 / 20.0` *(Heavy penalty for direct sentence lifting)*
+  - Coherence & Flow: `0.0 / 15.0` *(Fragmented stitching of lifted sentences)*
+- **Pitfall Tags (`02`):** `[Precis Copy-Paste / 1st-Person]`, `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Verbatim Lifting Violation:** The candidate copied the opening sentence (`"Public libraries in the digital era are evolving from quiet repositories of printed books into vibrant community learning hubs."`) and subsequent sentences directly from the text. UPSC strictly penalizes copy-pasting whole clauses. A précis must be written entirely in the candidate's own words.
+2. **Loss of Conclusion/Solution:** The candidate omitted the final sentence of the passage regarding the need for public investment and professional training, which is a core component of the author's thesis.
+3. **Voice & Tone:** Maintained 3rd-person impersonal tone correctly, with no 1st/2nd person pronouns or personal opinions.
+
+---
+
+### 4. Model Précis Rewrite (In Own Words)
+> Evolving beyond traditional book repositories, modern public libraries function as vital community hubs that bridge the digital divide through free internet access and literacy programs. They also serve as egalitarian spaces fostering civic engagement across diverse demographics. Despite facing challenges such as severe underfunding and outdated facilities, these institutions remain essential. Sustained financial investment and municipal support are crucial to preserving knowledge as an accessible public good. *(71 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy sentences verbatim:** Always rewrite the author's ideas using synonyms and altered sentence structures.
+  2. **Capture all major beats:** Ensure the core problem (underfunding) and solution (sustained investment) are included alongside the role of libraries.
+  3. **Synthesize logically:** Smooth out transitions so the mini-essay reads as a unified, cohesive summary rather than disconnected pasted phrases.
+- **5-Min Drill:** Practising paraphrasing exercises where you read a paragraph, close the book, and write down the core argument strictly from memory using entirely different vocabulary.
+
+---
+
+JSON Math Check: Final_Score=24.0, Max=75 -> target_r=(24.0/75)*4 = 1.28
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.28},{"criterion":"accuracy","weight":20,"rating":1.28},{"criterion":"analysis","weight":25,"rating":1.28},{"criterion":"evidence","weight":15,"rating":1.28},{"criterion":"clarity","weight":10,"rating":1.28},{"criterion":"synthesis","weight":5,"rating":1.28}]}
+```

@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (typed text prompt).
+2. **Question Available:** Yes (Asked: Dave Ulrich's HRBP model & relevance to Indian PSUs).
+3. **Complete Submission:** Yes (marked as complete).
+4. **Topic Match:** Yes (Addresses HRM, HRBP model, and Indian PSUs).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce & Accountancy Paper II, Section B (HRM & IR)
+- **Topic:** Strategic HRM — Dave Ulrich HRBP Model & Indian PSUs
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Evaluate
+- **Sub-Parts:** (1) Ulrich's HRBP model evaluation, (2) Relevance/application to Indian PSUs.
+- **Audit:** The candidate answer completely omits Dave Ulrich's 4-role framework, the 2×2 axis (Strategic vs Operational; People vs Process), historical evolution, and PSU structural constraints (DPE guidelines, CVC/audit vigilance, seniority-based promotions), reducing the response to generic MBA prose.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Low / Capped)*
+- **Breakdown:** 
+  - Demand: `0.9 / 2.5`
+  - Accuracy: `0.8 / 2.0`
+  - Analysis: `0.7 / 2.5`
+  - Evidence: `0.4 / 1.5`
+  - Clarity: `0.5 / 1.0`
+  - Synthesis: `0.2 / 0.5`
+- **Pitfall Tags:** 
+  - `[Generic-MBA / GS-Essay]` (CRITICAL GUARDRAIL TRIGGER — response lacks Ulrich's named 4 roles, 2×2 matrix, and PSU governance frameworks, reading like a GS-III essay; hard-capped at `<=45%`)
+  - `[Missing Theoretical Framework]`
+  - `[No Indian PSU Governance Link]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate begins with a generic observation about HR being the backbone of a company. *Correction:* Should anchor directly in Strategic HRM frameworks and Dave Ulrich's 1997 paradigm shift moving HR from administrative support to value-adding business partnering.
+- **Body:** The answer lists general human resource activities such as payroll, engagement workshops, appraisals, and work-life balance. *Correction:* Must explicitly present Ulrich's **2×2 matrix** intersecting *Processes vs People* and *Operational/Transactional vs Strategic/Future*, yielding the 4 distinct roles: **Strategic Partner** (aligning HR with business strategy), **Administrative Expert** (re-engineering processes), **Employee Champion** (managing employee contribution/morale), and **Change Agent** (managing transformation).
+- **PSU Context:** The candidate vaguely mentions that PSUs should adopt corporate culture and digital appraisals. *Correction:* Must address specific Indian PSU hurdles under the Department of Public Enterprises (DPE) guidelines—such as rigid pay scales, statutory vigilance/CVC oversight, seniority-driven promotions, and resistance to change—and explain how Ulrich's model can be adapted to Maharatna/Navratna PSUs (e.g., NTPC, ONGC) through competency mapping and BARS appraisals.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Ulrich's 2×2 Matrix Schematic:** Visually mapping the 4 roles (Strategic Partner, Administrative Expert, Employee Champion, Change Agent) across People/Process and Operational/Strategic axes.
+2. **Ulrich's Updated Evolution (2016/2021):** Mentioning the transition toward outside-in HR, customer-driven value, and analytics.
+3. **Competing Strategic HRM Models:** Contrasting Ulrich with the **Harvard (Beer et al.) Soft HRM model** (focusing on stakeholder interests and the 4 Cs: Competence, Commitment, Congruence, Cost-effectiveness) and the **Michigan (Fombrun) Hard HRM model**.
+4. **PSU Structural Governance Realities:** Explicitly referencing DPE guidelines, board-level autonomy, and the transition from compliance-heavy administration to strategic human capital management in Indian public enterprises.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never write generic MBA prose:* Always structure answers around named scholars and formal 2×2 matrices.
+  2. *Integrate 4 explicit roles:* Define Strategic Partner, Administrative Expert, Employee Champion, and Change Agent with distinct organizational outcomes.
+  3. *Ground in public sector realities:* Link private-sector strategic HR tools to PSU-specific constraints (CVC oversight, DPE pay norms, seniority locks).
+- **Format / Schematic Upgrade:** Draw a clean 2×2 box with axes (*Processes ↔ People* on X-axis; *Operational/Transactional ↔ Strategic/Future* on Y-axis) mapping Ulrich's 4 roles.
+- **5-Min Drill (#1 Tag):** *`[Generic-MBA / GS-Essay]`* — Memorize that every Paper II answer must feature at least 2 named theorists or formal models within the first 4 lines to cross the scoring threshold.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":10,"criteria":[{"criterion":"demand","width":25,"rating":1.40},{"criterion":"accuracy","width":20,"rating":1.40},{"criterion":"analysis","width":25,"rating":1.40},{"criterion":"evidence","width":15,"rating":1.40},{"criterion":"clarity","width":10,"rating":1.40},{"criterion":"synthesis","width":5,"rating":1.40}]}
+```

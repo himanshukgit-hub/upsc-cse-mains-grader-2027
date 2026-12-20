@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 — Pixel Sharpness:** Sharp candidate submission; all numerical values, equations, and diagrams are fully readable (`Yes`).
+- **Gate 2 — Question Available:** The question text and candidate response are fully present and valid (`Yes`).
+- **Gate 3 — Complete Submission:** Candidate submission is marked complete and ends cleanly (`Yes`).
+- **Gate 4 — Topic Match & Fabrication Guard:** Asked = *Timber beam bending/shear stress computation, FBD, SFD/BMD summary* | Answer = *Exact FBD, reaction calculations, SFD/BMD summary, flexure stress and parabolic shear stress computation* | Match = **Yes**. No fabricated formulas or wrong constants present.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Civil Engineering Optional Paper I, Section A (Strength of Materials / Structural Mechanics).
+- **Topic:** Bending and Shear Stress in Rectangular Timber Beam.
+- **Marks:** 10M.
+- **Directive:** Draw (FBD, SFD/BMD) and Compute ($\sigma_{\max}$, $\tau_{\max}$).
+- **Audit:** Free-body diagram described clearly with correct support reactions ($R_A = R_B = 12\text{ kN}$), exact SFD ($\pm 12\text{ kN}$) and BMD ($24\text{ kN-m}$ peak) summaries, exact section modulus evaluation ($2.25 \times 10^6\text{ mm}^3$), flexure stress ($\sigma_{\max} = 10.67\text{ MPa}$), and parabolic shear stress ($\tau_{\max} = 0.40\text{ MPa}$). Consistent SI units (`N`, `mm`, `MPa`, `kN-m`) and final boxed values present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`10.0 / 10`** *(Topper / Complete Rigor)*
+- **Breakdown:** 
+  - FBD & SFD/BMD summary: `2.0 / 2.0`
+  - Max Bending Stress & Section Modulus ($Z$): `4.0 / 4.0`
+  - Max Shear Stress ($1.5 \tau_{\text{avg}}$) & Units/Boxed Answer: `4.0 / 4.0`
+- **Tags:** None (Flawless execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **FBD & Reactions:** 
+   - Span $L = 4.0\text{ m}$, central load $W = 24\text{ kN}$ at $x = 2.0\text{ m}$.
+   - Equilibrium: $\sum F_y = 0 \implies R_A + R_B = 24\text{ kN}$; by symmetry, $R_A = R_B = 12.0\text{ kN}$. Correct.
+2. **SFD & BMD:**
+   - Shear force: $+12\text{ kN}$ from $A$ to $C$, $-12\text{ kN}$ from $C$ to $B$. Max shear $V_{\max} = 12\text{ kN} = 12,000\text{ N}$.
+   - Bending moment: Triangular distribution with peak at mid-span $C$: $M_{\max} = \frac{W L}{4} = \frac{24 \times 4.0}{4} = 24.0\text{ kN-m} = 24 \times 10^6\text{ N-mm}$. Correct.
+3. **Maximum Bending Stress:**
+   - Section dimensions: $b = 150\text{ mm}$, $d = 300\text{ mm}$.
+   - Section modulus: $Z = \frac{b d^2}{6} = \frac{150 \times 300^2}{6} = 2.25 \times 10^6\text{ mm}^3$.
+   - Flexure formula: $\sigma_{\max} = \frac{M_{\max}}{Z} = \frac{24 \times 10^6}{2.25 \times 10^6} = 10.67\text{ MPa}$. Correct.
+4. **Maximum Shear Stress:**
+   - Average shear stress: $\tau_{\text{avg}} = \frac{V_{\max}}{b d} = \frac{12,000}{150 \times 300} = 0.2667\text{ MPa}$.
+   - Parabolic distribution peak at neutral axis: $\tau_{\max} = 1.5 \tau_{\text{avg}} = 1.5 \times 0.2667 = 0.40\text{ MPa}$. Correct.
+
+---
+
+### 4. Exact Correct Derivation / Reference Benchmark
+- **Governing Relations:**
+  - $\frac{M}{I} = \frac{\sigma}{y} \implies \sigma_{\max} = \frac{M_{\max} (d/2)}{bd^3/12} = \frac{6 M_{\max}}{bd^2}$.
+  - $\tau_{\max} = \frac{3}{2}\frac{V}{bd}$.
+- **Calculations:**
+  - $\sigma_{\max} = \frac{6 \times (24 \times 10^6\text{ N-mm})}{150\text{ mm} \times (300\text{ mm})^2} = 10.67\text{ MPa}$.
+  - $\tau_{\max} = 1.5 \times \frac{12,000\text{ N}}{150\text{ mm} \times 300\text{ mm}} = 0.40\text{ MPa}$.
+- **Boxed Final Verification:** $\sigma_{\max} = 10.67\text{ MPa}$, $\tau_{\max} = 0.40\text{ MPa}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Maintain exact unit conversions (`kN-m` to `N-mm`) consistently.
+  2. Clearly state the parabolic shear stress variation across the rectangular cross-section.
+  3. Box final design values with units.
+- **Full-Marks Blueprint:** Flawless FBD setup $\to$ equilibrium reactions $\to$ SFD/BMD peak values $\to$ elastic section modulus $Z$ $\to$ flexure stress calculation $\to$ average and maximum parabolic shear stress evaluation $\to$ boxed numerical results.
+- **5-Min Drill:** Practice combined bending and shear stress evaluations in timber and steel beams under eccentric point loads with varying cross-sections.
+
+---
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.00
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

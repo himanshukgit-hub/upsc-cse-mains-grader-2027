@@ -1,0 +1,13 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No)
+2. **Question Available:** No (`unresolved - missing question` = No)
+3. **Complete Submission:** Yes (`3a` = Yes, `3b` = Yes)
+4. **Topic Match (`off_topic`):** 
+   - Asked = `[व्यष्टि अर्थशास्त्र: स्लट्स्की समीकरण की व्युत्पत्ति एवं कुल कीमत प्रभाव का प्रतिस्थापन व आय प्रभाव में अपघटन / Microeconomics: Slutsky equation derivation and decomposition of price effect into substitution and income effect]`
+   - Answer = `[खगोलभौतिकी: श्वेत वामन तारे, चंद्रशेखर सीमा, पाउली अपवर्जन सिद्धांत, टाइप Ia सुपरनोवा / Astrophysics: White dwarf stars, Chandrasekhar limit, Pauli exclusion principle]`
+   - Match = `No` -> **पूर्णतः असंबंधित विषय (Off-Topic)**। 
+   - **कार्यवाही:** Guardrail #4 के अनुसार तुरंत रोकें, शीर्षक 1–5 छोड़ें, केवल शून्य अंक और ALL-ZERO Off-Topic JSON ब्लॉक दें।
+
+```json
+{"status":"rated","paper":"ECON-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

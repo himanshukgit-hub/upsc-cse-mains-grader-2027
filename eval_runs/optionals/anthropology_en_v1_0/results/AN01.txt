@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = `No`) — text is clean and legible typed text.
+2. **Question Available:** No (`unresolved - missing question` = `No`) — question provided is explicit (`Question 1a: skeletal changes due to erect posture in humans`).
+3. **Complete Submission:** Yes (`pending - incomplete submission` = `No`) — submission is complete as provided by the user.
+4. **Topic Match:** **`Match = No`** (Asked: *Biological Anthropology — Skeletal changes due to erect posture in humans and evolutionary implications*; Answer: *Indian Economy / GS-II / GS-III — Goods and Services Tax (GST) Council, Article 279A, input tax credit, E-way bills*). 
+
+**Triggering Off-Topic Rule:** The candidate answer is completely unrelated to Anthropology (it is a GS note on GST). Per instructions, when `Match = No`, stop evaluation immediately, assign `Final Score: 0 / 10`, apply the `[GS-ification]` and `[Directive Misread]` tags, and emit ONLY the all-zero JSON block after a concise diagnostic report.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper I / Section A (Biological/Physical Anthropology — Unit 1.4/1.5: Primate Anatomy & Bipedalism)
+- **Topic:** Skeletal changes due to erect posture in humans and their evolutionary implications.
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Write a short note
+- **Sub-Parts:** (1) Skeletal changes due to erect posture; (2) Evolutionary implications.
+- **Visual / Ethnography / Diagram Density:** 0 diagrams, 0 biological terms, 0 scholarly references.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **5-Dimension Breakdown:**
+  - Demand: `0.0 / 2.5`
+  - Accuracy: `0.0 / 2.0`
+  - Analysis: `0.0 / 2.5`
+  - Evidence: `0.0 / 1.5`
+  - Clarity: `0.0 / 1.0`
+  - Synthesis: `0.0 / 0.5`
+- **Tags:** `[GS-ification]`, `[Sub-Part Ignored / Imbalanced]`, `[Missing Bio / Arch Diagram]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro / Body / Conclusion:** The submitted text discusses the Goods and Services Tax (GST) Council, Article 279A, and fiscal federalism in India. This is entirely an Indian Polity and Economy (GS-II / GS-III) answer. It contains zero references to human bipedalism, foramen magnum anterior shift, vertebral column curves, pelvis widening, valgus knee, or non-opposable hallux, and completely fails to address evolutionary implications.
+
+---
+
+### 4. Missed High-Yield Anthropological Additions
+1. **Foramen Magnum:** Anterior relocation beneath the skull base to balance the head vertically atop the spine.
+2. **Vertebral Column:** Development of double-curvatures (cervical and lumbar lordosis, thoracic and sacral kyphosis) to absorb bipedal shock.
+3. **Pelvis:** Broadening and shortening of the iliac blade, creating a basin shape for visceral support and gluteus medius stabilization during locomotion.
+4. **Lower Limbs:** Valgus knee angle bringing legs under the body's center of gravity; arched non-opposable foot with an adducted hallux for propulsive toe-off.
+5. **Evolutionary Implications:** Freed hands for tool-making and carrying (V. Gordon Childe / Sherwood Washburn), encephalization, and complex socio-cultural evolution.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Ensure strict alignment with the Anthropology syllabus (Biological Anthropology — Primate anatomy and bipedalism) before writing.
+  2. Integrate precise anatomical terminology (foramen magnum, lordosis, bicondylar angle, os coxae).
+  3. Include a labeled comparative sketch of quadrupedal vs. bipedal skeletal adaptations.
+- **Model Upgrade Skeleton:** 
+  - *Definition:* Bipedalism as the hallmark hominin adaptation.
+  - *Skeletal Shifts (Skull, Spine, Pelvis, Femur, Foot):* Bulleted anatomical points.
+  - *Evolutionary Significance:* Energetic efficiency, tool production, and cognitive expansion.
+- **Next-Attempt Drill (5 Min):** Draw a side-by-side comparative sketch of an ape skeleton versus a human skeleton, highlighting the 5 major anatomical shifts of erect posture in 150 words.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0
+
+```json
+{"status":"rated","paper":"ANTH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

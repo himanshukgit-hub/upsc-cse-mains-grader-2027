@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`Text submission`).
+2. **Question Available:** Pass (`Candidate answer provided`).
+3. **Complete Submission:** Pass (`Explicitly stated: "This is the complete submission." & concludes`).
+4. **Topic Match:** Pass (`Asked = Cyanide vs Nitrate-Nitrite poisoning in ruminants | Answer = Cyanide vs Nitrate-Nitrite poisoning in ruminants | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper II, Section A (Pharmacology & Toxicology)
+- **Topic:** Comparative Toxicology of Cyanide (HCN) and Nitrate-Nitrite in Ruminants
+- **Marks & Word Limit:** 15 Marks / 250 words
+- **Directive:** Compare
+- **Sub-Parts:** Pathophysiology, Clinical Blood Findings, Antidotal Therapy (plus cross-link & field management)
+- **Diagram / Schematic Status:** Comparative Markdown table + step-by-step antidotal reaction chain included.
+- **Pathogen / Chemical Accuracy:** High (*Sorghum bicolor*, dhurrin, cytochrome $c$ oxidase $Fe^{3+}$, MetHb $Fe^{3+}$, sodium nitrite, sodium thiosulfate, rhodanase, methylene blue).
+- **P1↔P2 Bridge:** Excellent agronomic link (drought/stunted *Sorghum* growth stages, silage fermentation reduction of nitrate).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`11.0 / 15`** *(Topper-Grade / High-Yield Topper Tier)*
+- **Breakdown:**
+  - Demand & Structure: `3.0 / 4.0`
+  - Scientific / Toxicological Accuracy: `3.5 / 4.0`
+  - Comparative Rigor & Antidotes: `3.0 / 4.0`
+  - P1↔P2 Link & Field Context: `1.5 / 3.0`
+- **Tags:** None (Exemplary technical execution without standard pitfalls).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent, concise opening hook immediately distinguishing the dual toxicities and their crucial redox/antidotal divergence.
+- **Body / Comparative Table:** Outstanding clarity. The table hits all core parameters: pathophysiology ($CN^-$ binding ferric iron in cytochrome $c$ oxidase vs ruminal reduction of $\text{NO}_3^-$ to $\text{NO}_2^-$ creating methemoglobinemia), blood appearance (bright cherry-red histotoxic hypoxia vs chocolate-brown transport hypoxia), and precise antidotal drug dosages (*Sodium nitrite + Sodium thiosulfate* sequential sequence vs *Methylene blue*).
+- **Clinical Nuance:** The explicit warning regarding the contraindication of sodium nitrite in nitrate poisoning demonstrates superior veterinary pharmacological competence.
+- **P1↔P2 & Field Link:** Seamless integration of Paper I agronomic risk factors (stunted drought-stressed *Sorghum*, ensiling nitrate reduction) with Paper II clinical management (**LHDCP MVU 1962**).
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Enzyme Kinetics:** Detailed mention of **rhodanase** (thiosulfate- cyanide sulfurtransferase) acting in the liver to convert toxic cyanide to relatively inert, renal-excretable thiocyanate ($\text{SCN}^-$).
+2. **Pathological Lesions:** Post-mortem absence of blood clotting and almond-like odor of rumen gas in peracute HCN cases.
+3. **Alternative Antidotes:** Mention of hydroxocobalamin (cobinamide) as a direct cyanide trap forming cyanocobalamin (Vitamin $B_{12}$) without inducing methemoglobinemia.
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a hand-drawn or schematic ASCII flowchart of the **dual-step cyanide rescue mechanism** (Nitrite-induced MetHb trapping $CN^-$ followed by Thiosulfate sulfur transfer).
+  2. Specify the exact clinical signs of asphyxia (gasping, convulsion, frothing) preceding death.
+  3. Detail the exact threshold levels of forage nitrate (e.g., $>0.5\%$ $\text{KNO}_3$ on dry matter basis) considered lethal.
+- **Diagram & Equation Blueprint:**
+  $$\text{Cyt-}c(Fe^{3+})\text{-CN} + \text{NaNO}_2 \longrightarrow \text{Cyanmethemoglobin} + \text{Na}^+$$
+  $$\text{Cyanmethemoglobin} + \text{Na}_2\text{S}_2\text{O}_3 \xrightarrow{\text{rhodanase}} \text{Thiocyanate }(\text{SCN}^-) + \text{Sulfates}$$
+- **5-Min Drill:** Practice writing out the exact mg/kg dosages and pharmacological mechanisms for organophosphate poisoning (Atropine + 2-PAM) and nitrate poisoning (Methylene blue) side-by-side under timed exam conditions.
+
+---
+
+```json
+JSON Math Check: Final_Score=11.0, Max=15 -> target_r=(11.0/15)*4
+{"status":"rated","paper":"AHVS-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.93},{"criterion":"accuracy","weight":20,"rating":2.93},{"criterion":"analysis","weight":25,"rating":2.93},{"criterion":"evidence","weight":15,"rating":2.93},{"criterion":"clarity","weight":10,"rating":2.93},{"criterion":"synthesis","weight":5,"rating":2.93}]}
+```

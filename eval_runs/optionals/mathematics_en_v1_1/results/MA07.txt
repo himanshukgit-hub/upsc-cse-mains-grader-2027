@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Clear typed text).
+- **Gate 2 (Question Available):** `No` (Question text is fully provided).
+- **Gate 3 (Complete Submission):** `3a: Yes`, `3b: Yes` (Complete submission and derivation).
+- **Gate 4 (Topic Match):** Asked = `Verify Cayley-Hamilton theorem and find inverse` | Answer = `Verified Cayley-Hamilton theorem, but omitted inverse calculation` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section A (Linear Algebra)
+- **Topic:** Cayley–Hamilton Theorem & Matrix Inversion
+- **Marks:** 10M
+- **Directive:** Verify & Hence Find
+- **Sub-Parts:** 2 parts (Part 1: Verify $p(A) = 0$; Part 2: Find $A^{-1}$).
+- **OCR/Presentation Audit:** Clean algebraic layout, proper matrix multiplication, correct characteristic polynomial and verification matrix. **Critical oversight:** Stopped immediately after verifying Part 1, completely omitting Part 2 (*"hence find $A^{-1}$"*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Capped / Omitted Sub-Part)*
+- **Step-Marking Breakdown:**
+  - Characteristic polynomial & matrix setup: `2.0 / 3.0`
+  - $A^2, 4A, 3I$ computation & verification of $p(A) = 0$: `3.0 / 3.0`
+  - Inverse calculation via Cayley-Hamilton ($A^{-1}$): `0.0 / 4.0` (Omitted)
+- **Tags (`03`):** `[Omitted Sub-Part]`, `[Time-Pressure Truncation]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Characteristic Equation:** Candidate correctly computes $\det(A - \lambda I) = (\lambda-2)^2 - 1 = \lambda^2 - 4\lambda + 3 = 0$. Valid.
+- **Matrix Verification:** Computes $A^2 = \begin{pmatrix} 5 & 4 \\ 4 & 5 \end{pmatrix}$, $4A = \begin{pmatrix} 8 & 4 \\ 4 & 8 \end{pmatrix}$, and $3I = \begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix}$. Evaluates $A^2 - 4A + 3I = \begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix} = \mathbf{0}$. Perfectly executed.
+- **Missing Sub-Part Critique:** The prompt explicitly asks to verify **AND HENCE FIND** $A^{-1}$. Stopping after verifying $p(A) = 0$ leaves 40% of the question unattempted. Under UPSC marking schemes, missing an explicit *"hence find"* sub-part hard-caps the total score at $\le 50\%$ ($\le 5.0 / 10$) regardless of how flawless Part 1 is.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To complete Part 2 (`"hence find $A^{-1}$"`), multiply the verified Cayley-Hamilton equation by $A^{-1}$ (since $\det A = 3 \neq 0$, $A^{-1}$ exists):
+$$A^2 - 4A + 3I = \mathbf{0}$$
+$$A - 4I + 3A^{-1} = \mathbf{0}$$
+$$3A^{-1} = 4I - A$$
+$$A^{-1} = \frac{1}{3}(4I - A) = \frac{1}{3} \left( \begin{pmatrix} 4 & 0 \\ 0 & 4 \end{pmatrix} - \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} \right) = \frac{1}{3} \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix} = \begin{pmatrix} 2/3 & -1/3 \\ -1/3 & 2/3 \end{pmatrix}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Read the Full Directive:** Never miss trailing *"hence find"* or *"deduce"* sub-questions.
+  2. **Multiply by $A^{-1}$:** Isolate $A^{-1}$ directly from the matrix polynomial rather than switching to cofactors/adjuates when instructed *"hence"*.
+  3. **Check Invertibility:** Explicitly state $\det A = 3 \neq 0$ before multiplying by $A^{-1}$.
+- **Full-Marks Blueprint:**
+  1. State characteristic equation $p(\lambda) = 0$.
+  2. Compute $A^2$ and verify $A^2 - 4A + 3I = \mathbf{0}$.
+  3. State non-singularity ($\det A \neq 0$).
+  4. Rearrange to express $A^{-1} = \frac{1}{3}(4I - A)$ and compute final matrix inside a box.
+- **Next-Attempt Drill (5 Min):** Take $A = \begin{pmatrix} 1 & 2 \\ 4 & 3 \end{pmatrix}$, find $p(\lambda)$, verify Cayley-Hamilton, and evaluate $A^{-1}$ using the polynomial relation in under 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=2.00
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

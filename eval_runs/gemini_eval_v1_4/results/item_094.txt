@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Pixel Sharpness:** `No` (Handwriting is clear, legible, and well-focused).
+2. **Question Available:** `No` (Question text and metadata are fully available).
+3. **Complete Submission:** 
+   - `3a.` `"This is the complete submission."` -> `Yes` (Explicitly stated in prompt).
+   - `3b.` Final handwritten line of last image: `"Development of all ."` -> `Yes` (Clean formal conclusion sentence).
+   - `3c.` `3a=Yes` and `3b=Yes` -> Proceed to grading.
+4. **Essay:** `No` (GS-III 15-marker).
+5. **Topic Match:** 
+   - *Asked Prompt Topic:* Solar power capacity increase, benefits specific to India, and policy evaluation (15M).
+   - *Image Answer Topic:* Left Wing Extremism (LWE), SAMADHAN doctrine, Naxalism, and security strategy (15M).
+   - *Match:* `No` (Severe off-topic mismatch: The candidate answered a completely different internal security question on LWE instead of the solar energy question specified in the prompt. Per instructions, prompt text overrides any different question printed inside the image).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS Paper III (Internal Security / Energy & Environment cross-theme)
+- **Topic:** Left Wing Extremism (LWE) Strategy, SAMADHAN Doctrine & 2026 Eradication Goal (vs. Solar Energy Prompt Mismatch)
+- **Max Marks / Est. Words:** 15 Marks / ~270 words (3 pages)
+- **Directive:** Evaluate
+- **Sub-Parts:** (1) Evaluate effectiveness of government's strategy in reducing LWE; (2) Evaluate the goal of eradicating LWE by 2026.
+- **Visual Audit & Handwriting:** Neatly written with clear sub-headings and bullet points. However, a major **Topic Mismatch** occurs between the prompt text provided by the user (Solar Energy) and the uploaded answer images (LWE). Per evaluation rules, **the prompt text takes precedence**, rendering this submission completely **Off-Topic (`0 / 15`)**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic Mismatch)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.0 / 3.0` *(Answered LWE instead of Solar Energy)*
+  - Content Depth & Accuracy: `0.0 / 3.0` *(Factual LWE content present, but irrelevant to the prompt)*
+  - Structure, Flow & Balance: `0.0 / 2.0`
+  - Presentation & Visuals: `0.0 / 1.0`
+  - Word Discipline & Tone: `0.0 / 1.0`
+- **Pitfall Tags:** `[Syllabus Dumping]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Discusses the debate on LWE as a social vs. security issue, outlining the SAMADHAN doctrine. While structurally neat, it entirely misses the solar energy mandate of the prompt.
+- **Body:** Details the 8 pillars of SAMADHAN, cites statistics (77.1% decline in affected areas, 35 high-LWE districts), and notes emerging challenges like urban naxalism and hybrid attacks in Bastar/Dantewada. Although the internal security content is reasonably articulated, it scores zero because it addresses the wrong question.
+- **Conclusion:** Recommends a bottom-up policy approach, PESA Act implementation, and a welfare-based approach.
+
+---
+
+### 4. Missed High-Yield Value Additions (For Solar Energy — The Actual Prompt)
+- *National Targets:* 500 GW non-fossil capacity by 2030, Net Zero by 2070 (*Panchamrit*).
+- *Policy Anchors:* Production Linked Incentive (PLI) Scheme for High-Efficiency Solar PV Modules, PM-KUSUM for solarizing agriculture, PM Surya Ghar Muft Bijli Yojana (rooftop solar).
+- *Technological & Strategic Benefits:* Decentralized grid resilience, reducing India's import dependency on critical solar wafers/cells (diversifying away from single-nation supply chains), and fulfilling International Solar Alliance (ISA) leadership goals.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Carefully match the uploaded answer booklet pages with the exact question text in the prompt before writing.
+  2. Avoid submitting pre-prepared answers to different test questions.
+  3. Ensure strict adherence to the asked thematic domain (Economy/Energy vs. Internal Security).
+- **Model Upgrade (Solar Energy Question):** 
+  - *Intro:* Highlight India's leap from 6.7 GW (2021) to over 90+ GW currently, driven by energy security and climate commitments.
+  - *Body:* Analyze socio-economic and environmental benefits (rural electrification, agricultural water security via solar pumps, decarbonizing industrial supply chains) and evaluate policies (PM-KUSUM, PLI manufacturing push, rooftop subsidies).
+- **Next-Attempt Drill (5 Min):** Outline a 6-point structural skeleton for the Solar Energy 15-marker (Benefits: Energy security, rural livelihoods, industrial competitiveness; Policy evaluation: PLI success vs. upstream wafer/polysilicon import bottlenecks).
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.00
+
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate answer. Pass.
+2. **Question Available:** Valid Question 1f (10M) from Electrical Engineering Paper I. Pass.
+3. **Complete Submission:** `3a: Yes` (*"This is the complete submission."*), `3b: Yes` (clean end with boxed results). Pass.
+4. **Topic Match & Fabrication Guard:** Asked=[Circuit Theory / Thevenin Equivalent & Max Power Transfer] | Answer=[Correct Circuit Topology, V_th, R_th, P_max, Efficiency derivation] | Match=[Yes]. Pass.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper I, Section A (Circuit Theory).
+- **Topic:** Thevenin Equivalent, Maximum Power Transfer Theorem, Efficiency.
+- **Marks:** 10M.
+- **Sub-Parts / Directive:** Find $V_{th}$, $R_{th}$, $R_L$ for max power, $P_{max}$, and transfer efficiency.
+- **Schematics, Units & Boxed Audit:** Circuit schematics described, all intermediate steps complete, units ($\text{V}, \,\Omega, \,\text{W}, \,\%$) verified and boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 10`** (Band: Topper / Full Rigor).
+- **Breakdown:** Setup & Topology (`2.5/2.5`), $V_{th}$ & $R_{th}$ Derivation (`3.0/3.0`), Max Power & $P_{max}$ (`2.5/2.5`), Efficiency & Boxed Result (`1.5/1.5`).
+- **Tags:** None (Flawless step execution, rigorous derivation, and verified efficiency check).
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Correct node analysis and source deactivation (independent $24\text{ V}$ source shorted).
+- **Equations, Signs & Units:** 
+  - $V_{th} = 24 \times \frac{3}{9} = 8.0\text{ V}$.
+  - $R_{th} = (6 \parallel 3) + 4 = 2 + 4 = 6.0\,\Omega$.
+  - $R_L = R_{th} = 6.0\,\Omega$.
+  - $P_{max} = \frac{8^2}{4 \times 6} = \frac{64}{24} = 2.67\text{ W}$.
+  - Efficiency $\eta = \frac{R_L}{R_{th}+R_L} = 50\%$.
+
+---
+
+### 4. Exact Derivation
+The candidate correctly executes all steps:
+1. **Open-Circuit Voltage ($V_{th}$):** Recognizes zero current through the $4\,\Omega$ series resistor at terminals $A\text{–}B$, applying standard voltage division across the $3\,\Omega$ shunt resistor.
+2. **Thevenin Resistance ($R_{th}$):** Correctly deactivates the independent $24\text{ V}$ source (short circuit) and computes the parallel combination of $6\,\Omega$ and $3\,\Omega$ in series with $4\,\Omega$.
+3. **Maximum Power Transfer:** Derives $R_L = R_{th}$ via differentiation ($dP_L/dR_L = 0$) and computes $P_{max} = 2.67\text{ W}$.
+4. **Efficiency:** States and confirms the $50\%$ theoretical limit for maximum power transfer efficiency.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; candidate answer is exemplary.
+- **Blueprint for 10M Circuit Questions:** (1) Clearly draw or describe deactivated schematic for $R_{th}$; (2) State KVL/KCL or voltage divider rules explicitly; (3) Box final answers with exact SI units.
+- **5-Min Drill:** Practice dependent source Thevenin problems where a test source ($V_t/I_t$) is required because $R_{th} = V_t / I_t$.
+
+---
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

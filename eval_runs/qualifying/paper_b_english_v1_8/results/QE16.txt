@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No — text is fully readable).
+- **2. Question Available (`unresolved - missing question`):** No (Question and prompt are fully available).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — explicitly marked as the complete submission).
+- **4. Topic Match (`off_topic` -> ALL `0`):** Asked=Précis of public libraries passage | Answer=Précis of public libraries passage | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Max Marks:** `75.0`
+- **Original Passage Word Count:** `240 words`
+- **Target Précis Word Count (`~1/3rd`):** `80 words` (Acceptable range: `72 to 92 words`)
+- **Candidate Word Count:** `92 words` (`+15%` drift against `80w` target, but exactly at the upper boundary of the tolerance zone; non-overflowing under `> +25%` hard overflow threshold).
+- **Voice & Format Check:** 3rd-person maintained; zero 1st/2nd person (`I`, `we`, `you`); zero personal opinion/critique; independent sentence construction (zero verbatim copying of full clauses from the source).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** `FlawsCount = 0` (Zero structural flaws, excellent condensation, perfect adherence to 3rd-person indirect voice, zero verbatim lifting, and exact landing within the acceptable word-limit zone).
+- **Active Cap:** `Q3 Verbatim/Overflow(>25%)=N -> Distinction Band eligible`.
+- **Final Score:** `56.0 / 75.0` (`Distinction` band)
+- **Breakdown:**
+  - Core Idea Retention & Completeness (25M): `20.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd ± 10%`) (15M): `11.0 / 15.0` (92 words is at the extreme upper edge)
+  - Own Words & Indirect 3rd-Person Voice (20M): `15.0 / 20.0`
+  - Coherence, Flow & Grammar (15M): `10.0 / 15.0`
+- **Pitfall Tags:** None (`[]`)
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Summary:** The candidate successfully extracts all four essential arguments of the source passage: (1) the persistence of the digital/resource divide despite e-books; (2) the modern role of libraries as tech and community hubs; (3) institutional threats like underfunding and outdated catalogues; and (4) the imperative of sustained public investment and partnerships.
+- **Paraphrasing & Voice:** The candidate avoids the verbatim-lifting trap completely. Instead of copying strings like *"democratized access to information"* or *"egalitarian civic spaces"*, the phrasing is restated cleanly in fresh vocabulary (*"widely used today"*, *"welcoming community centres"*).
+- **Word Count & Flow:** At `92 words`, the précis sits right on the edge of the acceptable upper threshold (`80 ± 12 words`). While it could be slightly tighter (trimming around `80–85 words`), the flow remains unified and reads as a single, coherent summary paragraph.
+
+---
+
+### 4. Model Rewrite / Comparison
+- **Model Précis (`~80 words`):**
+  > Despite widespread digital access, many citizens lack reliable internet and study spaces. Municipal libraries bridge this divide by offering free Wi-Fi, digital training, and scholarly databases alongside traditional books, while serving vital community functions. However, underfunding and rigid schedules threaten their survival. Preserving these libraries as accessible public goods requires consistent financial investment, professional staffing, and school partnerships. (`74 words`)
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Trim Word Count Slightly:** Aim closer to the exact `1/3rd` target (`75–82 words`) to leave a safe buffer against strict grid-sheet box counts.
+2. **Elevate Vocabulary Register:** Replace slightly conversational phrases like *"widely used today"* with more formal academic collocations (*"ubiquitous digital penetration"*).
+3. **Maintain Tight Cause-and-Effect Links:** Ensure the transition between civic utility and funding vulnerability is linked seamlessly without extra padding.
+
+- **5-Min Drill (#1 Tag):** *[Precis Word-Limit Overflow]* — Practice reducing a 300-word editorial down to exactly 100 words in 5 minutes by eliminating all secondary adjectives and subordinate clauses that do not carry the core thesis.
+
+---
+
+JSON Math Check: Final_Score=56.0, Max=75 -> target_r=(56.0/75)*4 = 2.9867 (rounded to 3.0 for strict rating scale integration).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

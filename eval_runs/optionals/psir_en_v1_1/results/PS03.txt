@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — text is typed and fully readable (`No`).
+2. **Question Available (`unresolved - missing question`):** No — question text is explicitly provided in the prompt (`No`).
+3. **Complete Submission (`pending - incomplete submission`):** No — candidate answer is provided as a complete short note submission (`No`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked = Rawls's theory of justice as fairness and core principles | Answer = Rawls, original position, two principles, Sandel — matches core PSIR political theory topic (`Yes`).
+
+*JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60*
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Section:** PSIR Paper I — Section A (Political Theory & Thought / Western Political Thought / Justice)
+- **Topic:** John Rawls's Theory of Justice as Fairness (*A Theory of Justice*, 1971)
+- **Marks & Word Budget:** 10 Marks | Target ~150 words (Candidate wrote ~110 words)
+- **Directive:** *Examine* (Requires unpacking core philosophical principles, original position, veil of ignorance, and two principles of justice)
+- **Visual & Scholarly Scan:** Severe fabrications and conceptual inversions. Attributed Robert Nozick's libertarian masterpiece (*Anarchy, State, and Utopia*, 1974) to Rawls; reversed Rawls's entire philosophical project (Rawls critique of utilitarianism vs. candidate claim defending utilitarianism); inverted Rawls's lexical priority of liberty and difference principle.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Below Average / Off-Target)*
+- **5-Dimension Breakdown:**
+  - **Demand (25%):** `0.5 / 2.5` *(Failed to explain fairness, original position mechanisms, or the two principles correctly)*
+  - **Accuracy (20%):** `0.0 / 2.0` *(Catastrophic scholar/book attribution errors and philosophical inversions)*
+  - **Analysis (25%):** `0.5 / 2.5` *(No dialectical engagement or understanding of Rawls's normative revival)*
+  - **Evidence (15%):** `0.0 / 1.5` *(Wrong book title and misattributed thinker views)*
+  - **Clarity (10%):** `0.5 / 1.0` *(Syntactically coherent sentences, but factually inverted)*
+  - **Synthesis (5%):** `0.0 / 0.5` *(No contemporary relevance or theoretical interlinking)*
+- **Pitfall Tags (`03`):** 
+  - `[Scholar / Concept Fabrication]` *(Attributed Nozick's *Anarchy, State, and Utopia* to Rawls; turned Rawls into a utilitarian defender)*
+  - `[Sub-Part Ignored / Imbalanced]` *(Omitted veil of ignorance, lexical priority, and communitarian critique mechanisms)*
+
+### 3. Section-by-Section Critique
+- **Introduction:** Completely misattributed. John Rawls wrote *A Theory of Justice* in **1971** (not 1982), and *Anarchy, State, and Utopia* is Robert Nozick's libertarian critique of Rawls. Furthermore, Rawls's entire enterprise was a deontological attack *against* utilitarianism, not a defense of it.
+- **Body:** The candidate asserts that individuals in the "original position" know their wealth, caste, and class—this is the exact opposite of Rawls's **"veil of ignorance,"** where individuals are stripped of such knowledge to ensure impartiality. The two principles are completely misstated: Rawls argued for equal basic liberties and the *Difference Principle* (social/economic inequalities arranged to benefit the least advantaged, not trickle-down for the richest).
+- **Conclusion:** Michael Sandel is cited as praising the "unencumbered self"—in reality, Sandel (*Liberalism and the Limits of Justice*) heavily criticized Rawls's unencumbered self from a communitarian standpoint, arguing that humans are socially situated and encumbered by communal ties.
+
+### 4. Missed High-Yield Scholarly Additions
+1. **Primary Text:** *A Theory of Justice* (1971) — Rawls's monumental revival of normative political philosophy.
+2. **Core Mechanisms:** The *Original Position* under the *Veil of Ignorance* (rational choice under uncertainty leading to the maximin rule).
+3. **Two Lexically Ordered Principles:** (i) Principle of Greatest Equal Liberty; (ii) Fair Equality of Opportunity + *Difference Principle*.
+4. **Communitarian Critiques:** Michael Sandel (*Liberalism and the Limits of Justice*) and Charles Taylor on atomistic individualism.
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never mix up foundational thinkers:* Keep Rawls (*A Theory of Justice*, veil of ignorance, difference principle) distinct from Nozick (*Anarchy, State, and Utopia*, entitlement theory).
+  2. *Understand Rawlsian teleology:* Rawls defended deontological liberalism and egalitarian justice *against* utilitarian aggregation.
+  3. *Accurately represent critics:* Communitarians like Sandel critique Rawls for ignoring community bonds, not praise him for an unencumbered self.
+- **Topper Model Skeleton (10M / 150w):**
+  - *Context (30w):* John Rawls (*A Theory of Justice*, 1971) revived normative political theory, rescuing it from utilitarian dominance and intuitionism.
+  - *Core Principles (70w):* Justice as fairness operates via the *Original Position* behind a *Veil of Ignorance*, yielding two lexically ordered principles: equal basic liberties and the *Difference Principle* (maximizing the welfare of the least advantaged).
+  - *Critique & Relevance (50w):* Communitarians (Michael Sandel) critique its atomistic anthropology, yet Rawlsian maximin logic underpins modern welfare states and affirmative action (Arts. 15/16).
+- **Next-Attempt Drill (5 Min):** Write a 150-word note defining Rawls's *veil of ignorance* and the *difference principle* without confusing it with Nozick's libertarianism.
+
+```json
+{"status":"rated","paper":"PSIR-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.5},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.5},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.5},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

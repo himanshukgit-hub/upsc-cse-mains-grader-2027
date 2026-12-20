@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` = 0).
+2. **Question Available (`unresolved - missing question`):** No (`Yes` = 0).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+   - Asked=[Op-Amp inverting summing amplifier, derive and calculate V_out] | Answer=[Ideal op-amp KCL analysis, formula derived, sign slip in V_2 input] | Match=[Yes]
+   - **Fabrication Guard:** Candidate correctly applies ideal op-amp assumptions (virtual ground $v_- = v_+ = 0\text{ V}$, zero input current) and sets up KCL correctly. However, a sign slip occurs when substituting $V_2 = -3.0\text{ V}$ (accidentally substituting $+3.0\text{ V}$), leading to an incorrect numerical value of $-17.5\text{ V}$ instead of $-2.5\text{ V}$. This falls under **Guardrail #5 (T3 Late Sign / Unit / Factor Slip)**.
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** विद्युत अभियांत्रिकी प्रश्नपत्र I, खंड A (एनालॉग इलेक्ट्रॉनिक्स / Op-Amp परिपथ)
+- **विषय:** आदर्श Op-Amp इन्वर्टिंग समिंग प्रवर्धक (Inverting Summing Amplifier)
+- **अंक:** 10 अंक (`10M`)
+- **उप-भाग व आरेख:** आभासी लघु (virtual ground) का उपयोग कर व्युत्पत्ति सही है; प्रवर्धक परिपथ आरेख (Op-Amp inverting summing schematic) आंशिक रूप से वर्णित है पर स्पष्ट आरेख आलेखन अनुपस्थित है।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** **`5.5 / 10`** 
+- **Band:** Tier 3: Average / Partial Credit (सही विधि व व्युत्पत्ति, पर मान प्रतिस्थापन में चिह्न त्रुटि)
+- **Active Cap:** `[Sign / Unit / pu Slip]` -> **Clamp `<=6.5/10`** (सटीक विधि पर चिह्न भूल के कारण 7.0+ से प्रतिबंधित)।
+- **Breakdown:** 
+  - Demand (25%): 1.38 / 2.5
+  - Accuracy (20%): 0.80 / 2.0
+  - Analysis (25%): 1.38 / 2.5
+  - Evidence (15%): 0.60 / 1.5
+  - Clarity (10%): 0.50 / 1.0
+  - Synthesis (5%): 0.25 / 0.5
+- **Tags:** `[Sign / Unit / pu Slip]`, `[Missing Schematic Diagram]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना व आभासी ग्राउंड:** $v_- = v_+ = 0\text{ V}$ और इन्वर्टिंग टर्मिनल पर इनपुट धारा शून्य मानना पूर्णतः सही ($\text{25\%}$).
+2. **KCL व्युत्पत्ति:** 
+   $$\frac{V_1}{R_1} + \frac{V_2}{R_2} + \frac{V_0}{R_f} = 0 \implies V_0 = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$$
+   यह व्युत्पत्ति पूर्णतः सटीक है ($\text{45\%}$).
+3. **मान प्रतिस्थापन एवं चिह्न त्रुटि:** 
+   दिए गए मान: $R_f = 50\text{ k}\Omega$, $R_1 = 10\text{ k}\Omega$ ($V_1 = +2.0\text{ V}$), $R_2 = 20\text{ k}\Omega$ ($V_2 = -3.0\text{ V}$).
+   सही गणना:
+   $$V_0 = -50\text{ k}\Omega \left(\frac{2.0\text{ V}}{10\text{ k}\Omega} + \frac{-3.0\text{ V}}{20\text{ k}\Omega}\right) = -50 \left(0.20 - 0.15\right) = -50 \left(0.05\right) = -2.5\text{ V}$$
+   अभ्यर्थी ने $V_2 = -3.0\text{ V}$ के स्थान पर $+3.0\text{ V}$ रखकर $-17.5\text{ V}$ प्राप्त किया ($\text{30\%}$).
+
+---
+
+### 4. सटीक व्युत्पत्ति एवं सुधार
+- **सही अंतिम उत्तर बॉक्स:**
+  $$\mathbf{V_{out} = -2.5\text{ V}}$$
+- **सत्यापन:** $V_1$ के कारण योगदान $= -\frac{50}{10}(2.0) = -10\text{ V}$ और $V_2$ के कारण योगदान $= -\frac{50}{20}(-3.0) = +7.5\text{ V}$। कुल $V_0 = -10 + 7.5 = -2.5\text{ V}$।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+1. **सुधार:** बहु-इनपुट समिंग एम्पलीफायर में मान रखते समय प्रत्येक स्रोत के धनात्मक/ऋणात्मक चिह्नों ($\pm$) का विशेष ध्यान रखें।
+2. **खाका:** परीक्षा में हमेशा नोडल KCL लिखने के बाद मानों को कोष्ठक में उनके मूल चिह्नों सहित प्रतिस्थापित करें।
+3. **5-मिनट अभ्यास:** $R_f = 100\text{ k}\Omega$, $R_a = 25\text{ k}\Omega$ ($V_a = -1\text{ V}$), $R_b = 50\text{ k}\Omega$ ($V_b = +4\text{ V}$) वाले इन्वर्टिंग समर के लिए $V_{out}$ निकालें ($V_{out} = -[-4 + 8] = -4\text{ V}$)।
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean markdown submission representing legible candidate script (`Yes`).
+2. **Question Available:** Prompt clearly contains the question text and candidate answer (`Yes`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked: Timber beam FBD, SFD/BMD summary, max bending stress, max shear stress | Answer: FBD, SFD, BMD, flexure formula, shear stress formula | Match = **Yes**.
+
+Asked=[Timber beam FBD, SFD/BMD, max bending stress, max shear stress] | Answer=[FBD, reactions, SFD, BMD, flexure stress, maximum parabolic shear stress] | Match=[Yes]
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper I, Section A (Strength of Materials / Structural Mechanics).
+- **Topic:** Determinate Beam Flexure, Shear Stress Distribution & FBD/SFD/BMD Summary.
+- **Marks:** 10M.
+- **Sub-Parts:** FBD & SFD/BMD summary, Maximum Bending Stress ($\sigma_{\max}$), Maximum Shear Stress ($\tau_{\max}$).
+- **Diagram & Unit Audit:** Includes clear FBD setup, support reactions, peak SFD ($12\text{ kN}$) and BMD ($24\text{ kN-m}$), exact section modulus computation ($2.25 \times 10^6\text{ mm}^3$), consistent `N-mm` units, and boxed final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`10.0 / 10`** (Topper / Complete Rigor)
+- **Breakdown:** 
+  - FBD & SFD/BMD Summary: `2.0 / 2.0`
+  - Maximum Bending Stress & Section Modulus: `4.0 / 4.0`
+  - Maximum Shear Stress ($\tau_{\max} = 1.5\tau_{\text{avg}}$) & Units: `4.0 / 4.0`
+- **Tags:** None (All required elements present with immaculate precision).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & FBDs:** The candidate correctly establishes the simply supported timber beam setup with span $L = 4.0\text{ m}$, central load $W = 24\text{ kN}$, and symmetric reactions $R_A = R_B = 12.0\text{ kN}$.
+2. **SFD & BMD Calculations:** Shear force peaks at $V_{\max} = 12.0\text{ kN} = 12,000\text{ N}$. Maximum bending moment at mid-span is evaluated as $M_{\max} = \frac{WL}{4} = \frac{24 \times 4.0}{4} = 24.0\text{ kN-m} = 24 \times 10^6\text{ N-mm}$.
+3. **Bending Stress Evaluation:** Section modulus $Z = \frac{bd^2}{6} = \frac{150 \times 300^2}{6} = 2.25 \times 10^6\text{ mm}^3$. Flexural stress $\sigma_{\max} = \frac{M_{\max}}{Z} = \frac{24 \times 10^6}{2.25 \times 10^6} = 10.67\text{ MPa}$.
+4. **Shear Stress Evaluation:** Average shear stress $\tau_{\text{avg}} = \frac{V_{\max}}{bd} = \frac{12,000}{150 \times 300} = 0.2667\text{ MPa}$. Maximum shear stress at neutral axis for a rectangular section $\tau_{\max} = 1.5 \tau_{\text{avg}} = 1.5 \times 0.2667 = 0.40\text{ MPa}$.
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+- **Governing Equations Verified:**
+  - Flexure Formula: $\frac{M}{I} = \frac{\sigma}{y} \implies \sigma_{\max} = \frac{M_{\max} c}{I} = \frac{M_{\max}}{Z}$.
+  - Shear Stress Distribution: $\tau = \frac{V Q}{Ib} = \frac{3V}{2bd}\left(1 - \frac{4y^2}{d^2}\right)$, peaking at $y=0$ ($\tau_{\max} = 1.5\tau_{\text{avg}}$).
+- **Boxed Final Verification:** 
+  $$\mathbf{M_{\max} = 24.0\text{ kN-m},\ V_{\max} = 12.0\text{ kN},\ \sigma_{\max} = 10.67\text{ MPa},\ \tau_{\max} = 0.40\text{ MPa}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; solution exhibits flawless structural mechanics rigor.
+- **Full-Marks Blueprint:** Clean FBD sketch $\to$ Symmetry reaction check $\to$ SFD/BMD equations with peak callouts $\to$ Exact section modulus calculation with unit conversion (`N-mm`) $\to$ Flexural stress evaluation $\to$ Parabolic shear stress derivation factor ($1.5$) $\to$ Boxed final answers.
+- **5-Min Drill:** For timber beam design, always note allowable bending stress ($\sigma_{at}$) and allowable shear stress ($\tau_{at}$) per `IS 883` to contextualize safety factors if required by extended sub-parts.
+
+---
+
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.00
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

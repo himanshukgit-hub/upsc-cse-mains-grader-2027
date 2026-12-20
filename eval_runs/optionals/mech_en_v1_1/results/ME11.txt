@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission (`Yes`).
+- **2. Question Available (`unresolved - missing question`):** Question text and candidate submission are fully available (`Yes`).
+- **3. Complete Submission (`pending - incomplete submission`):** Explicitly stated as complete submission (`3a: Yes`).
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = Counterflow heat exchanger heat duty, water mass flow rate, and heat transfer area using LMTD method.
+  - Answer = Correct governing energy balance, water mass flow rate, LMTD formula for counterflow, and heat transfer area calculation.
+  - Match = **Yes** (Topic is strictly Heat Transfer / Heat Exchangers).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section A (Heat Transfer).
+- **Topic:** Heat Exchangers — LMTD Method for Counterflow.
+- **Marks:** 10M.
+- **Directive:** Find heat duty ($Q$), water flow rate ($\dot{m}_c$), and heat transfer area ($A$).
+- **Sub-Parts:** 3 explicit parts ($Q$, $\dot{m}_c$, $A$).
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - Candidate correctly computes $Q = 252\text{ kW}$, $\dot{m}_c = 1.206\text{ kg/s}$, $\Delta T_{\text{lm}} = 69.88^\circ\text{C}$.
+  - **Fatal Unit Slip in Area Calculation:** Candidate computes $A = \frac{252}{500 \times 69.88} = 0.00721\text{ m}^2$. Here, $Q$ is in **kW** ($252\text{ kW} = 252,000\text{ W}$), while $U$ is in $\text{W/m}^2\cdot\text{K}$. Failing to convert $kW$ to $W$ introduces a factor of $1000$, yielding $A = 7.21\text{ m}^2$ instead of $0.00721\text{ m}^2$.
+  - Missing counterflow schematic temperature profile ($T\text{–}A$ sketch).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Tier 3: Avg Step-Credit with Mid-Way Unit Slip)*
+- **Breakdown:** Setup & Energy Balance (`2.0/2.5`) + Flow Rate (`1.5/2.0`) + LMTD Formulation (`1.5/2.0`) + Area Calculation & Unit Slip (`1.0/3.5`) = `6.0 / 10`.
+- **Tags:** `[Mid-Way Slip]`, `[Missing T-A / Temperature Profile Sketch]`, `[Unit Conversion Error (kW to W)]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Energy Balance ($Q$):** $\dot{m}_h c_{ph}(T_{h,\text{in}} - T_{h,\text{out}}) = 2.0 \times 2.1 \times (150 - 90) = 252\text{ kW}$. **Correct.**
+2. **Water Mass Flow Rate ($\dot{m}_c$):** $Q = \dot{m}_c c_{pc} (T_{c,\text{out}} - T_{c,\text{in}}) \implies 252 = \dot{m}_c \times 4.18 \times (75 - 25) \implies \dot{m}_c = 1.206\text{ kg/s}$. **Correct.**
+3. **LMTD for Counterflow:** Terminal temperatures $dT_1 = T_{h,\text{in}} - T_{c,\text{out}} = 150 - 75 = 75^\circ\text{C}$, $dT_2 = T_{h,\text{out}} - T_{c,\text{in}} = 90 - 25 = 65^\circ\text{C}$. $\Delta T_{\text{lm}} = \frac{75 - 65}{\ln(75/65)} = 69.88^\circ\text{C}$. **Correct.**
+4. **Heat Transfer Area ($A$):** $Q = U A \Delta T_{\text{lm}}$. Substituting $Q = 252\text{ kW} = 252,000\text{ W}$, $U = 500\text{ W/m}^2\cdot\text{K}$, $\Delta T_{\text{lm}} = 69.88\text{ K}$:
+   $$A = \frac{252,000}{500 \times 69.88} = 7.211\text{ m}^2$$
+   Candidate omitted the $10^3$ multiplier for kW to W, resulting in $A = 0.00721\text{ m}^2$ (a factor-of-1000 unit slip).
+
+---
+
+### 4. Exact Correct Derivation & Missing Steps
+- **Energy Balance:** $Q = 252\text{ kW}$.
+- **Water Mass Flow Rate:** $\dot{m}_c = 1.206\text{ kg/s}$.
+- **LMTD:** $\Delta T_{\text{lm}} = 69.88^\circ\text{C}$.
+- **Corrected Area:**
+  $$A = \frac{Q}{U \cdot \Delta T_{\text{lm}}} = \frac{252 \times 10^3\text{ W}}{500\text{ W/m}^2\cdot\text{K} \times 69.88\text{ K}} = 7.21\text{ m}^2$$
+- **Boxed Final Answer:** 
+  $$\mathbf{Q = 252\text{ kW},\ \dot{m}_c = 1.206\text{ kg/s},\ A = 7.21\text{ m}^2}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always convert heat duty $Q$ from $\text{kW}$ to $\text{W}$ when equating to $U A \Delta T_{\text{lm}}$ where $U$ is in $\text{W/m}^2\cdot\text{K}$.
+   - Include a quick counterflow temperature profile ($T$ vs area $A$) to secure Topper diagram credit.
+   - Double-check order-of-magnitude physical plausibility ($7.21\text{ m}^2$ is reasonable for a $252\text{ kW}$ exchanger; $0.0072\text{ m}^2$ is postage-stamp size).
+2. **Full-Marks Blueprint:** Statement of assumptions (adiabatic shell, constant $c_p$, steady state) $\rightarrow$ Energy balance $\rightarrow$ Counterflow terminal differences $\rightarrow$ LMTD derivation/formula $\rightarrow$ Consistent SI unit substitution ($\text{W}$, $\text{W/m}^2\cdot\text{K}$, $\text{K}$) $\rightarrow$ Boxed results with proper units.
+3. **5-Min Drill:** Practice 3 heat exchanger numericals ensuring strict unit conversion consistency between $\text{kW}$ ($Q$) and $\text{W}$ ($U$).
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

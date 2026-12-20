@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, clean text provided).
+2. **Question Available (`unresolved - missing question`):** No (Prompt and candidate response are fully available).
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (`"This is the complete submission."` is explicitly confirmed) | `3b: Yes` (Concludes fully).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Why early river-valley civilizations developed centralized administrative systems?] | Answer=[Explains monsoon floods, labor shortage, water disputes, and central rulers] | Match=[Yes]. (Candidate directly addresses the prompt).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0 Marks`
+- **Candidate Word Count:** `52 words` (Target: ~60–90 words; slightly under-length, but concise and self-contained).
+- **Sub-Parts Attempted:** 1 of 1 (Complete).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=[N]` | `Q3_Overflow>25%=[N]` (N/A for Q2, but no verbatim copy-pasting of full passage clauses observed).
+- **Observed Flaws:** 
+  1. Minor grammatical and lexical awkwardness (`control floods and making canals` -> `control floods and construct canals`, `could not settled` -> `could not settle`).
+  2. Slightly telegraphic sentence structure and repetitive phrasing (`could not gather... or could not settled`).
+- **FlawsCount = 2** (Fails to reach publication-grade polish due to mechanical phrasing and local grammar slips; triggers `FlawsCount = 2` cap for single comp question).
+- **Final Score:** `7.0 / 15` *(Average / Borderline Band)*
+- **Breakdown:** 
+  - Comprehension & Accuracy: `3.0 / 6.0`
+  - Paraphrasing (Own Words): `2.0 / 4.5`
+  - Grammar & Clarity: `1.5 / 3.0`
+  - Conciseness & Focus: `0.5 / 1.5`
+- **Tags (`02`):** `[Pervasive Grammar / SVA Failure]` (minor localized tense/form slips).
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate correctly captures the core reasons mentioned in the passage—the necessity of flood control, labor mobilization for canals, and the resolution of water disputes.
+- **Paraphrasing & Own Words:** The attempt to use own words is commendable (avoiding strict verbatim lifting), preventing a Guardrail 2 penalty. However, the phrasing is overly colloquial and loose for UPSC standards.
+- **Grammar & Syntax Slips:** 
+  - *"control floods and making canals"* -> Parallelism broken (should be *"control floods and construct canals"*).
+  - *"could not settled"* -> Modal auxiliary `could not` must be followed by a base verb (`settle`), not past participle `settled`.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate Rewritten (Corrected):** 
+  > *"Early river-valley settlements faced regular floods, requiring collective action to build canals and manage embankments. Because individual families lacked the necessary workforce and could not resolve water disputes independently, central authorities emerged to manage communal resources and governance."*
+- **Model Distinction Rewrite (Tier 5 - ~45 words):** 
+  > *"Erratic river flooding necessitated shared infrastructure like canals and embankments, whose scale exceeded household capacity. Centralized authorities therefore evolved to coordinate communal labor, resolve water-sharing disputes, and manage food reserves during shortages."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Fix Auxiliary Verbs:** Always follow modals (`can`, `could`, `will`, `would`) with the bare infinitive/base verb (e.g., *could not settle*, not *could not settled*).
+2. **Ensure Parallelism:** Match verb forms in a series (e.g., *to control floods and construct canals*).
+3. **Elevate Vocabulary:** Replace conversational phrases like *"water fights"* with formal equivalents like *"water-sharing disputes"* or *"conflict over resource allocation"*.
+- **5-Min Drill (#1 Tag):** *[Grammar & Tense Agreement Drill]* Practice rewriting active/passive sentences and past-tense modal constructions to eliminate auxiliary verb errors.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.8667 (rounded to 1.9 for balanced criteria weighting under max 15 conversion).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.9},{"criterion":"accuracy","weight":20,"rating":1.9},{"criterion":"analysis","weight":25,"rating":1.9},{"criterion":"evidence","weight":15,"rating":1.9},{"criterion":"clarity","weight":10,"rating":1.9},{"criterion":"synthesis","weight":5,"rating":1.9}]}
+```

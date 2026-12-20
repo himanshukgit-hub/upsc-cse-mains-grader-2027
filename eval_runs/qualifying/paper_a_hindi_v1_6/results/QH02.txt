@@ -1,0 +1,48 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** स्पष्ट (No illegible text/matras). -> **Pass (`No`)**
+2. **Question Available (`unresolved - missing question`):** प्रश्न उपलब्ध है। -> **Pass (`No`)**
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` ("This is the complete submission."). -> **Pass (`Yes`)**
+4. **Topic Match (`off_topic`):** 
+   - Asked = अंग्रेजी से हिंदी अनुवाद (`Q4`, 20 अंक): *"Effective Panchayati Raj institutions are the cornerstone of rural sanitation and decentralized water management. When gram sabhas actively audit local expenditure, public service delivery becomes transparent and responsive."*
+   - Answer = ताजमहल के निर्माण, शाहजहाँ और मुमताज महल पर एक निबंधात्मक अनुच्छेद (जो कि पूर्णतः भिन्न विषय है)।
+   - **Match = No** -> **[Off-Topic / Irrelevant Answer Triggered]**
+
+---
+
+### 1. वर्गीकरण व ऑडिट (Classification & Audit)
+- **प्रश्न:** Q4 अंग्रेज़ी से हिंदी अनुवाद (`20 अंक`)।
+- **अभ्यर्थी का उत्तर:** ताजमहल पर एक असंबंधित अनुच्छेद लिखा गया है, जो मूल प्रश्न (पंचायती राज, ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन) से पूरी तरह अप्रासंगिक और ऑफ-टॉपिक है।
+- **पठनीयता:** पठनीय (देवनागरी लिपि में), किंतु प्रश्न की माँग से सर्वथा भिन्न।
+
+---
+
+### 2. स्कोरकार्ड व टैग (Scorecard & Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=N | FlawsCount=2+` -> **Active Cap:** `0 / 20` (Off-Topic / Irrelevant Response).
+- **अंतिम अंक:** **`0.0 / 20`**
+- **प्रमुख टैग:** `[Off-Topic / Irrelevant Answer]`
+- **300M अर्हता प्रभाव:** चूँकि यह उत्तर पूरी तरह अप्रासंगिक है, इस खंड में शून्य अंक प्राप्त होगा।
+
+---
+
+### 3. समीक्षा व सुधार (Review & Correction)
+- **मूल्यांकन टिप्पणी:** अभ्यर्थी ने अंग्रेजी गद्यांश का अनुवाद करने के बजाय ताजमहल के इतिहास से संबंधित एक अलग विषय लिख दिया है। UPSC मुख्य परीक्षा में प्रश्न की माँग के विपरीत उत्तर लिखने पर शून्य अंक प्रदान किया जाता है।
+- **आदर्श हिंदी अनुवाद:**
+  > *"प्रभावी पंचायती राज संस्थाएँ ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन की आधारशिला हैं। जब ग्राम सभाएँ स्थानीय व्यय का सक्रिय रूप से लेखा-परीक्षण (ऑडिट) करती हैं, तो सार्वजनिक सेवा वितरण पारदर्शी और उत्तरदायी बन जाता है।"*
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास (Exemplar & Practice)
+- **पारिभाषिक शब्दावली:**
+  - *Institutions* -> संस्थाएँ / संस्थान
+  - *Cornerstone* -> आधारशिला / मुख्य आधार
+  - *Decentralized water management* -> विकेंद्रीकृत जल प्रबंधन
+  - *Expenditure* -> व्यय / खर्च
+  - *Transparent and responsive* -> पारदर्शी और उत्तरदायी
+
+---
+
+JSON Math Check: Final_Score=0, Max=20 -> target_r=(0/20)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

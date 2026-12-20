@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** Pass (Clean text input).
+- **Question Available (`unresolved - missing question`):** Pass (Demography demographic calculation question).
+- **Complete Submission (`pending - incomplete submission`):** Pass (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard (`off_topic`):** Asked=[Demography: TFR, GRR, NRR calculation] | Answer=[Demography: TFR, GRR, NRR calculation] | Match=Yes.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Optional Paper II, Section B (Vital Statistics & Demography).
+- **Topic:** Total Fertility Rate (TFR), Gross Reproduction Rate (GRR), and Net Reproduction Rate (NRR) computation from Abridged Life Table and ASFR schedules.
+- **Marks:** `15M`
+- **Audit:** Candidate correctly converts ASFRs per 1,000 to per woman, applies the $5$-year age-group width multiplier for TFR and GRR, but makes a major dimensional error in NRR by **omitting the $5$-year age-group width multiplier** when summing the product of ASFRs and survival ratios.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 15`
+- **Breakdown:** 
+  - TFR & GRR Derivation & Calculation: `4.5 / 5.0`
+  - NRR Setup & Summation: `3.0 / 5.0`
+  - NRR Multiplier & Interpretation: `2.0 / 5.0` (Capped due to omission of the 5-year factor).
+- **Tags:** `[Algebra / Moment / Distribution Slip]`, `[Omitted Sub-Part / Factor]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **TFR Calculation:** 
+   - ASFRs per woman: $[0.02, 0.14, 0.18, 0.10, 0.05, 0.01, 0.00]$.
+   - Sum $= 0.50$. Multiplying by interval width $5$: $TFR = 5 \times 0.50 = 2.50$ children per woman. **Correct.**
+2. **GRR Calculation:** 
+   - $GRR = TFR \times \text{Female Birth Share} = 2.50 \times 0.488 = 1.220$ daughters per woman. **Correct.**
+3. **NRR Calculation & Error Analysis:**
+   - Formula: $NRR = 5 \times (\text{Female Birth Share}) \times \sum_{i=1}^7 (f_i \cdot S_i)$ (since $f_i$ are per-year rates for 5-year age intervals, the $5$-year width must multiply the sum).
+   - Candidate computed $\sum f_i S_i = 0.4694$ and multiplied by $0.488$, obtaining $0.2291$. 
+   - **Correct NRR:** $0.488 \times 5 \times 0.4694 = 1.1465$ (or $1.220 \times \text{weighted survival average}$). 
+   - The candidate's omission of the $5$-year width factor caused NRR to drop by a factor of 5, turning a growing population regime ($NRR = 1.1465 > 1$) into an erroneously extreme declining population ($0.2291$).
+4. **Interpretation:** Although the numerical value is wrong due to the missing factor, the logical interpretation based on the computed value ($NRR < 1 \implies$ declining population) follows correctly from their intermediate figure.
+
+---
+
+### 4. Exact Derivation / Corrected Steps
+- **TFR:** $5 \times (0.02 + 0.14 + 0.18 + 0.10 + 0.05 + 0.01) = 5 \times 0.50 = 2.50$.
+- **GRR:** $2.50 \times 0.488 = 1.220$.
+- **NRR:**
+  $$\begin{aligned}
+  NRR &= 5 \times 0.488 \times [0.02(0.96) + 0.14(0.95) + 0.18(0.94) + 0.10(0.93) + 0.05(0.92) + 0.01(0.90)] \\
+  &= 2.440 \times [0.0192 + 0.1330 + 0.1692 + 0.0930 + 0.0460 + 0.0090] \\
+  &= 2.440 \times 0.4694 = 1.1453 \text{ daughters per woman.}
+  \end{aligned}$$
+- **Interpretation:** Since $NRR = 1.1453 > 1$, the population is more than replacing itself and will grow in the long run.
+- **Boxed Final Answers:** $\text{TFR} = 2.50$, $\text{GRR} = 1.220$, $\text{NRR} = 1.145$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always remember that 5-year age groups require multiplying both the ASFR sum (for TFR/GRR) and the ASFR $\times$ survival product sum (for NRR) by $5$.
+  2. Double-check that $NRR \le GRR \le TFR$; an NRR of $0.2291$ for a GRR of $1.220$ implies an unrealistic average survival ratio of $\sim 0.18$, which should immediately trigger a dimensional sanity check.
+  3. Clearly state the demographic interpretation condition ($NRR \ge 1$ vs $NRR < 1$).
+- **Full-Marks Blueprint:** Define formulas explicitly with summation indices $\to$ construct computation table with columns $(x, f_i, S_i, f_i S_i)$ $\to$ apply width multiplier $5$ $\to$ state exact replacement threshold.
+- **Next-Attempt Drill (5 Min):** Re-solve an abridged life table NRR problem ensuring the $5$-year interval factor is applied to the weighted survival sum.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":3.2},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":3.2}]}
+```

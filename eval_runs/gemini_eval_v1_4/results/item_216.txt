@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Body handwriting is legible.
+2. **Question Available (`unresolved - missing question`):** Yes (`Yes/No`). Question text is available from the prompt.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes (`Yes/No`).
+   - `3b.` Final handwritten line of last image (verbatim): `"achieve significant results in protecting our strategic interest."`? Yes (`Yes/No`).
+   - `3c.` If `3a=No` AND `3b=No` -> Pass (`Yes/No`).
+4. **Essay (`qualitative_only`):** No (`Yes/No`).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = [Soft power in Indian foreign policy] | Image Answer Topic = [Soft power in Indian foreign policy] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-II (International Relations / Foreign Policy)
+- **Topic:** Soft Power, Diaspora, Cultural Diplomacy & Strategic Autonomy
+- **Max Marks / Est. Words:** 10 Marks / ~180 words (2 pages)
+- **Directive:** Assess ("measure the extent/magnitude of impact with evidence -> net assessment")
+- **Sub-Parts:** (1) Potential/importance of soft power as a diplomatic multiplier; (2) Assessment of how far it has been leveraged in Indian foreign policy.
+- **Visual Audit & Legibility:** Clean handwritten script with clear sub-headings. Lacks diagrams or comparative matrices, but maintains good structural spacing. 
+- **Quoted Body Phrases:** *"Soft power refers to the non-conventional power emerged primarily from the Track-II diplomacy..."*; *"India's success: Indo-US civil nuclear deal, India's Yoga efforts..."*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **3.5 / 10** *(Average / Generic)*
+- **5-Dimension Breakdown:**
+  1. *Demand & Directive Fulfillment:* 1.2 / 3.0 (Defines soft power and lists generic points, but the "assessment" of extent—identifying gaps, limits, or strategic underleveraging—is missing).
+  2. *Content Depth & Accuracy:* 1.1 / 3.0 (Mentions Diaspora, Indo-US deal, Yoga, and Africa/UNSC support, but lacks depth in institutional mechanisms like ICCR, BBIN cultural corridors, or developmental aid).
+  3. *Structure & Flow:* 0.7 / 2.0 (Uses bullet points rather than analytical paragraphs; abrupt transition to India's success).
+  4. *Presentation & Visuals:* 0.3 / 1.0 (No comparative flow or structured sub-categorization).
+  5. *Word Discipline & Tone:* 0.2 / 1.0 (Good diplomatic tone, within word limits).
+- **Pitfall Tags (`03`):** 
+  - `[Directive Misread]` (Treated "Assess" as a listing exercise without evaluating the extent, limitations, or counter-gaps).
+  - `[Assertion Without Evidence]` (Broad claims like Indo-US deal signed due to soft power ignore hard-power strategic compulsions and nuclear commerce realities).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Defines soft power via Joseph Nye / Track-II diplomacy. *Critique:* A bit narrow; soft power encompasses culture, political values, and foreign policy credibility, not just Track-II.
+- **Body:** Lists importance points (positive impression, cost-effective, long-lasting) and India's successes (Yoga Day, Indo-US deal, Uganda relations, voice of Global South). *Critique:* Conflating the Indo-US nuclear deal primarily with soft power overlooks the hard-power geopolitical shift (balancing China in the Indo-Pacific). Furthermore, the answer misses the critical half of "Assess"—evaluating the *limits* of India's soft power (e.g., regional friction in South Asia, information warfare deficits, underfunded cultural diplomacy via ICCR).
+- **Conclusion:** Notes diplomacy must mix hard and soft power. *Critique:* Valid synthesis, but lacks forward-looking institutional recommendations.
+
+---
+
+### 4. Missed High-Yield Value Additions
+1. **Institutional Anchors:** Mentioning **ICCR (Indian Council for Cultural Relations)**, **Films Division / OTT outreach**, and **BRICS/SCO multilateral cultural exchanges**.
+2. **Developmental Diplomacy (Aid as Soft Power):** Lines of Credit (LOCs) by EXIM Bank, ITEC (Indian Technical and Economic Cooperation) training programs, and vaccine diplomacy (*Vaccine Maitri*).
+3. **Diaspora Integration:** Leveraging 35+ million strong diaspora (remittances + political lobbying in Western democracies).
+4. **Strategic Limits:** Recognizing that soft power cannot substitute hard power deterrence (e.g., cross-border terrorism or boundary disputes with China).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Honor the Directive:* When asked to "Assess", weigh both achievements *and* institutional/strategic limitations.
+  2. *Refine Historical Causality:* Do not attribute hard security pacts (like the Indo-US nuclear deal) purely to soft power; integrate geopolitical convergence.
+  3. *Upgrade Vocabulary:* Use IR terms like *Strategic Autonomy, Vaccine Maitri, Public Diplomacy, Developmental Assistance*, and *ITEC*.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Joseph Nye's definition + India's civilizational civil-society resonance.
+  - *Pillars of Leverage (Successes):* Cultural diplomacy (International Yoga Day, Diaspora soft-lobbies), Developmental Diplomacy (*Vaccine Maitri*, ITEC, BIMSTEC connectivity), and Global South advocacy (*Voice of Global South Summits*).
+  - *Extent & Limitations (Critical Assessment):* Resource constraints in ICCR, sub-continental friction limiting regional soft power in South Asia, and informational narrative deficits against hostile state propaganda.
+  - *Way Forward:* Institutionalizing public-private cultural partnerships and coupling hard-power deterrence with normative leadership.
+- **Next-Attempt Drill (5 Min):** Rewrite the "Assessment of Limits" paragraph for this exact question in 40 words, explicitly highlighting two bottlenecks in India's current soft power architecture.
+
+---
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"GS-II","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

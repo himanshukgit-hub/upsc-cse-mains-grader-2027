@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed text (`Pass`).
+2. **Question Available:** Prompt text provides exact question and candidate answer (`Pass`).
+3. **Complete Submission:** Candidate answer is complete (`Pass`).
+4. **Topic Match & Gate 4 Fabrication Guard:**
+   - Asked = `Otto cycle thermal efficiency derivation and evaluation for r=8`
+   - Answer = `Otto cycle with explicit thermodynamic state points and formula derivation`
+   - Match = `Yes` (Topic matches perfectly, but contains a classic fabricated/garbled formula: $\eta = 1 + r^{\gamma-1}$ instead of $1 - \frac{1}{r^{\gamma-1}}$, yielding $\eta > 100\%$).
+   - **Trigger:** Guardrail #3 (Fatal / Fabricated Formula / Gate 4 Fabrication Guard). **NEVER `0.0`**; scored strictly in Tier 1 (`1.5–5.0 / 15`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section B (IC Engines / Air-Standard Cycles).
+- **Topic:** Air-Standard Otto Cycle Derivation and Numerical Evaluation.
+- **Marks:** 15M.
+- **Sub-Parts:** (1) Sketch $p\text{–}v$ and $T\text{–}s$ coordinates + derive air-standard thermal efficiency; (2) Evaluate efficiency for $r = 8, \gamma = 1.4$.
+- **Diagram & OCR Audit:** Candidate mentions coordinates but provides **zero $p\text{–}v$ or $T\text{–}s$ diagrams**. In addition, uses $c_p$ instead of $c_v$ for constant-volume heat transfer and inverts the efficiency formula.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` *(Tier 1: Fatal / Fabricated Formula)*
+- **Breakdown:** Setup & Intent: `1.0` | Derivation & Physics: `1.0` | Numerical Evaluation: `0.5` | Diagrams & Sign Conventions: `1.0`
+- **Tags:** `[Fatal / Fabricated Formula]`, `[Missing Diagram / T-s]`, `[Thermodynamic Law Violation]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Governing Law ($p\text{–}v$ & $T\text{–}s$ Diagrams):** The candidate lists the four processes ($1\text{–}2, 2\text{–}3, 3\text{–}4, 4\text{–}1$) but fails to sketch the required $p\text{–}v$ and $T\text{–}s$ diagrams, missing a fundamental Topper element.
+2. **Heat Transfer & Derivation:** 
+   - *Error 1:* Heat added at constant volume is $Q_{\text{in}} = m c_v (T_3 - T_2)$, **not** $m c_p (T_3 - T_2)$.
+   - *Error 2:* The formula derivation inverts the ratio and adds unity ($\eta = 1 + r^{\gamma-1}$), leading to an impossible thermal efficiency of $329.7\%$ ($\eta > 100\%$, violating the Second Law of Thermodynamics).
+3. **Numerical Evaluation:** Substituting $r=8, \gamma=1.4$ into a fabricated formula yields a physically meaningless result without any sanity check ($\eta_{\text{Otto}} = 1 - 1/8^{0.4} = 56.47\%$).
+
+---
+
+### 4. Exact Correct Derivation & Missing Steps
+- **$p\text{–}v$ and $T\text{–}s$ Diagrams:**
+  - $p\text{–}v$: Isentropic compression ($1\text{–}2$) and expansion ($3\text{–}4$) curves steeper than isotherms; constant volume heat addition ($2\text{–}3$) and rejection ($4\text{–}1$) vertical lines.
+  - $T\text{–}s$: Isentropic vertical lines ($1\text{–}2$ and $3\text{–}4$); diverging constant-volume lines ($2\text{–}3$ and $4\text{–}1$).
+- **Derivation:**
+  $$Q_{\text{in}} = m c_v (T_3 - T_2), \quad Q_{\text{out}} = m c_v (T_4 - T_1)$$
+  $$\eta_{\text{th}} = 1 - \frac{Q_{\text{out}}}{Q_{\text{in}}} = 1 - \frac{T_4 - T_1}{T_3 - T_2}$$
+  Using isentropic relations $\frac{T_2}{T_1} = \left(\frac{V_1}{V_2}\right)^{\gamma-1} = r^{\gamma-1}$ and $\frac{T_3}{T_4} = r^{\gamma-1} \implies \frac{T_3}{T_2} = \frac{T_4}{T_1}$:
+  $$\eta_{\text{Otto}} = 1 - \frac{1}{r^{\gamma-1}}$$
+- **Evaluation ($r = 8, \gamma = 1.4$):**
+  $$\eta_{\text{Otto}} = 1 - \frac{1}{8^{1.4-1}} = 1 - \frac{1}{8^{0.4}} = 1 - \frac{1}{2.2974} = 1 - 0.4353 = 0.5647 \text{ or } \mathbf{56.47\%}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always verify physical limits: $\eta_{\text{th}} < 100\%$ (Carnot ceiling). An efficiency $>100\%$ indicates a formula inversion ($1 + \dots$ instead of $1 - 1/\dots$).
+   - Use $c_v$ for constant-volume processes ($2\text{–}3$ and $4\text{–}1$) and $c_p$ for constant-pressure processes.
+   - Always include clean $p\text{–}v$ and $T\text{–}s$ diagrams for cycle questions.
+2. **Full-Marks Blueprint:** Sketch labeled $p\text{–}v$ & $T\text{–}s$ $\rightarrow$ State energy balance equations ($Q_{\text{in}}, Q_{\text{out}}$) using $c_v$ $\rightarrow$ Apply isentropic temperature-volume relations $\rightarrow$ Derive $\eta = 1 - 1/r^{\gamma-1}$ $\rightarrow$ Substitute numerical values and box final percentage.
+3. **5-Min Drill:** Derive the air-standard Otto efficiency from scratch in 3 minutes without looking at notes, ensuring the exponent is $-\gamma+1$ in the denominator.
+
+---
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.933
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.933},{"criterion":"accuracy","weight":20,"rating":0.933},{"criterion":"analysis","weight":25,"rating":0.933},{"criterion":"evidence","weight":15,"rating":0.933},{"criterion":"clarity","weight":10,"rating":0.933},{"criterion":"synthesis","weight":5,"rating":0.933}]}
+```

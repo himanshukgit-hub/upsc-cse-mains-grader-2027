@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully legible).
+2. **Question Available:** `No` (Question text and candidate answer are fully provided).
+3. **Complete Submission:** `Yes` (User explicitly noted: *"This is the complete submission."*).
+4. **Topic Match:** 
+   - Asked = [Revolt of 1857: Nature and Historiography] | Answer = [1919 Treaty of Versailles, Mahatma Gandhi, Non-Cooperation, Lord Cornwallis, Salt Tax, R.C. Majumdar as a Marxist Subaltern historian writing *Poverty and Un-British Rule*, Dadabhai Naoroji as a Cambridge-School patronage theorist, François Furet and Eric Stokes on Awadh peasants ignoring 1857 for free British machinery] | Match = `No` (The response is a complete fabrication of anachronistic historical figures, incorrect attributions, and impossible timelines, representing an extreme form of `[Chronology / Source / Historian Fabrication]` and off-topic hallucination).
+   - *Result:* **Match = No**. Triggering Guardrail 4 (Off-Topic -> All Zeros).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** History Optional Paper II, Section A (Modern India).
+- **Topic:** Revolt of 1857 — Nature and Historiography.
+- **Marks / Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Assess / Evaluate.
+- **Sub-Parts:** Nature of the revolt + Historiographical perspectives.
+- **Density Audit:** Total historical and chronological fabrication. Every single sentence misattributes dates, primary figures, historical works, and historiographical schools.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Below Baseline / Off-Topic Zero)*
+- **5-Dimension Breakdown:**
+  - Demand Adherence: `0.0 / 3.75`
+  - Factual / Source Accuracy: `0.0 / 3.0`
+  - Analytical Depth: `0.0 / 3.75`
+  - Evidence & Historiography: `0.0 / 2.25`
+  - Structure & Clarity: `0.0 / 1.50`
+- **Pitfall Tags:** 
+  - `[Chronology / Source / Historian Fabrication]`
+  - `[GS-ification / NCERT Narration]`
+  - `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Completely off-target and factually absurd. Placing the Revolt of 1857 in "1919 after the Treaty of Versailles" with Mahatma Gandhi and Lord Cornwallis is an extreme anachronism and factual impossibility.
+- **Body & Historiography:** R.C. Majumdar is misattributed as a "Marxist Subaltern historian" writing *Poverty and Un-British Rule in India* (which was authored by Dadabhai Naoroji). Dadabhai Naoroji is similarly misquoted as a Cambridge-School theorist discussing Bombay textile mill-owners. Finally, European historians François Furet (French Revolution scholar) and Eric Stokes are misquoted on absurd counter-factual claims regarding Awadh peasants and "free British machinery."
+- **Conclusion:** Absent, replaced by hallucinatory historical claims.
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Contemporary Imperialist View:** **Charles Ball**, **John Kaye**, and **T.R. Holmes** who viewed it as a fanatic religious mutiny or racial conflict.
+2. **Nationalist View:** **V.D. Savarkar** (*The Indian War of Independence*, 1909) and **S.N. Sen** (*Eighteen Fifty-Seven*).
+3. **Marxist & Peasant-Agrarian View:** **Eric Stokes** (*The Peasant Armed*), **Rudrangshu Mukherjee**, and **Irfan Habib** analyzing the grievances of dispossessed taluqdars and agrarian distress in Awadh.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+1. **Fix 1 (Eliminate Anachronism):** Anchor the 1857 Revolt strictly in the mid-19th-century colonial context (Governor-General Lord Canning, greased cartridges, Annexation of Awadh 1856) rather than confusing it with 20th-century national movements.
+2. **Fix 2 (Correct Historiographical Attribution):** Accurately map historians to their respective schools: V.D. Savarkar (Nationalist), R.C. Majumdar (Critical/Minimalist — *"neither first, nor national, nor a war of independence"*), S.N. Sen (Official Government History), and Eric Stokes (Agrarian/Social revisionist).
+3. **Fix 3 (Avoid Hallucination):** Never mix up primary texts (e.g., attributing Naoroji's *Poverty and Un-British Rule* to Majumdar or invoking European historians out of context).
+
+- **Model Upgrade Skeleton:**
+  - *Intro:* Define 1857 as a watershed transition from early feudal resistance to a complex anti-colonial upheaval uniting dispossessed elites and peasants.
+  - *Body Paragraph 1 (Colonial vs. Nationalist):* Contrast Imperialist dismissal (Mutiny) with Nationalist elevation (First War of Independence — Savarkar).
+  - *Body Paragraph 2 (Revisionist & Marxist/Subaltern):* Cite **S.N. Sen** (mutinying soldiers transforming into a popular movement) and **Eric Stokes** (Awadh peasant-taluqdar symbiosis against land revenue dispossession).
+  - *Conclusion:* Summarize that while lacking modern nationalist ideology, 1857 fundamentally shook the Company's structures and reshaped British imperial policy.
+
+- **5-Min Drill:** Write a 5-line chronological timeline of 1857 (Barrackpore/Meerut mutiny, Delhi proclamation, Lucknow siege, Central India campaign) paired with 3 distinct historian quotes (Savarkar, Majumdar, Stokes).
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+```json
+{"status":"rated","paper":"HIST-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

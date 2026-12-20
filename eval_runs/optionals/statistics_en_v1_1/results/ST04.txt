@@ -1,0 +1,81 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Yes` — text transcript provided).
+- **2. Question Available (`unresolved - missing question`):** No (`Yes` — complete RBD question).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — explicitly noted as complete).
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked = `RBD linear model, SS partitioning, df, and F-test for treatment equality` | Answer = `RBD model, SS partition, df, F-test` | Match = **Yes**.
+  - *Note on Fabrication:* The candidate's answer contains multiple severe conceptual and algebraic errors (including an overparameterized model, incorrect SS partitioning sign, wrong degrees of freedom, and an inverted F-ratio). In accordance with **Guardrail #1 (Fatal Conceptual / Fabricated Theorem)** and **Guardrail #4 (Algebra / Moment / Distribution Slip)**, this script is classified as **Match=Yes** (addressing the asked topic with fundamental errors) and will be evaluated under **Tier 1 / Tier 2**, **NEVER `0.0`**.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Paper II, Section A
+- **Syllabus Unit:** Design of Experiments (DOE) — Randomized Block Design (RBD) model, Sum of Squares partitioning, degrees of freedom, and ANOVA $F$-test.
+- **Marks:** 15 Marks
+- **Audit:** Candidate attempts all sub-parts of the 15-mark question: (i) linear model, (ii) partitioning of Total Sum of Squares (SST), (iii) degrees of freedom ($df$), and (iv) $F$-test for treatment equality. However, every single mathematical and statistical component contains fatal structural or formulaic errors.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **3.0 / 15.0** 
+- **Band:** Tier 1 / Tier 2 (Capped / Major Conceptual Flaws)
+- **Breakdown:** 
+  - Linear Model Setup: `0.5 / 3.0` (included parameters but overparameterized with interaction)
+  - SS Partitioning: `0.5 / 4.0` (wrong sign / incorrect components)
+  - Degrees of Freedom: `0.5 / 4.0` (incorrect formulas and totals)
+  - $F$-test & Decision: `1.5 / 4.0` (correctly identified hypothesis structure and rejection criterion, but inverted the $F$-ratio and claimed interaction is testable with 1 obs/cell).
+- **Pitfall Tags:** 
+  - `[Fatal Conceptual / Fabricated Theorem]` (Claiming interaction $(\alpha\beta)_{ij}$ is testable with one observation per cell; inventing SST = SSB + SSTr - SSE).
+  - `[Wrong df]` (`df(Blocks) = b`, `df(Treat) = v`, `df(Error) = bv - b - v`).
+  - `[Algebra / Moment / Distribution Slip]` (Inverting $F = MSE / MSTr$).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Linear Model:** 
+   - *Candidate wrote:* $y_{ij} = \mu + \alpha_i + \beta_j + (\alpha\beta)_{ij} + e_{ij}$.
+   - *Critique:* For an RBD with $b$ blocks and $v$ treatments and **one observation per cell**, the model has only $bv$ total observations. Including the interaction term $(\alpha\beta)_{ij}$ introduces $bv$ parameters alongside $\mu$, $\alpha_i$, and $\beta_j$, resulting in an **overparameterized model with zero degrees of freedom left for error** ($bv - 1 - (v-1) - (b-1) - (v-1)(b-1) = 0$). Thus, interaction *cannot* be estimated or tested in standard RBD without replication. The correct model is $y_{ij} = \mu + \alpha_i + \beta_j + e_{ij}$.
+2. **Sum of Squares Partitioning:**
+   - *Candidate wrote:* $SST = SSB + SSTr - SSE$ ("blocks and treatments subtract error twice").
+   - *Critique:* Completely false. In standard orthogonal ANOVA, Sum of Squares are additive: $SST = SSB + SSTr + SSE$. Subtraction of error is algebraically impossible.
+3. **Degrees of Freedom:**
+   - *Candidate wrote:* $df(Blocks) = b$, $df(Treat) = v$, $df(Error) = bv - b - v$, Total $df = bv$.
+   - *Critique:* Correct $df$ values are: Total $df = bv - 1$, Blocks $df = b - 1$, Treatments $df = v - 1$, and **Error $df = (b - 1)(v - 1) = bv - b - v + 1$** (candidate missed the $+1$). Total $df$ is $bv - 1$, not $bv$.
+4. **$F$-test for Treatment Equality:**
+   - *Candidate wrote:* $F = MSE / MSTr$ and reject if $F > F_{tab}$.
+   - *Critique:* The test statistic for treatment equality is $F = MSTr / MSE$ (Treatment Mean Square divided by Error Mean Square). Inverting it to $MSE / MSTr$ tests the null hypothesis that treatments have *infinite* variance relative to error or tests error variance against treatment variance. 
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Correct RBD Linear Model:**
+  $$y_{ij} = \mu + \alpha_i + \beta_j + e_{ij}, \quad i = 1, 2, \dots, v; \; j = 1, 2, \dots, b$$
+  where $\mu$ is overall mean, $\alpha_i$ is $i$-th treatment effect ($\sum \alpha_i = 0$), $\beta_j$ is $j$-th block effect ($\sum \beta_j = 0$), and $e_{ij} \sim i.i.d. N(0, \sigma^2)$.
+- **Correct SS Partitioning:**
+  $$SST = SSB + SSTr + SSE$$
+  where $SST = \sum_{i}\sum_{j}(y_{ij} - \bar{y}_{\dots})^2$ ($df = bv - 1$), $SSB = v \sum_{j}(\bar{y}_{\cdot j} - \bar{y}_{\dots})^2$ ($df = b - 1$), $SSTr = b \sum_{i}(\bar{y}_{i\cdot} - \bar{y}_{\dots})^2$ ($df = v - 1$), and $SSE = SST - SSB - SSTr$ ($df = (b-1)(v-1)$).
+- **Correct $F$-ratio:**
+  $$F = \frac{MSTr}{MSE} \sim F_{v-1, \, (b-1)(v-1)}$$
+  Reject $H_0: \alpha_1 = \alpha_2 = \dots = \alpha_v = 0$ if $F_{calc} > F_{\alpha; \, v-1, \, (b-1)(v-1)}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Drop the interaction term $(\alpha\beta)_{ij}$ when there is only one observation per cell in RBD.
+  2. Use additive Sum of Squares: $SST = SSB + SSTr + SSE$ (never subtract error).
+  3. Formulate the $F$-ratio correctly with $MSTr$ in the numerator and $MSE$ in the denominator.
+- **Full-Marks Blueprint:**
+  1. State the linear model and constraints ($\sum \alpha_i = 0, \sum \beta_j = 0$).
+  2. Write identity $y_{ij} - \bar{y}_{\dots} = (\bar{y}_{i\cdot} - \bar{y}_{\dots}) + (\bar{y}_{\cdot j} - \bar{y}_{\dots}) + (y_{ij} - \bar{y}_{i\cdot} - \bar{y}_{\cdot j} + \bar{y}_{\dots})$.
+  3. Square and sum over $i$ and $j$ to show cross-product terms vanish, proving $SST = SSTr + SSB + SSE$.
+  4. List exact degrees of freedom and present the structured ANOVA table.
+  5. State $H_0$, define $F = MSTr / MSE$, and give decision rule.
+- **Next-Attempt Drill (5 Min):** Write down the ANOVA table for a $4 \times 5$ RBD (4 treatments, 5 blocks) showing sources, exact numeric $df$ ($3, 4, 12, 19$), SS formulas, and MS columns.
+
+---
+JSON Math Check: Final_Score=3.0, Max=15 -> target_r = (3.0 / 15.0) * 4 = 0.80.
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

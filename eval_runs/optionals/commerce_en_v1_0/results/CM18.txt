@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed candidate answer (`No` blur/illegibility).
+2. **Question Available:** Prompt explicitly provides Question 7a (`No` missing question).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`Yes` complete).
+4. **Topic Match:** Asked = Capital Budgeting (NPV, IRR, Fisher's Crossover, MIRR, Scale/Timing conflict, Fisher's Separation Theorem, Indian Infra PPP) | Answer = Exact computations for Project A & B, Crossover Rate, MIRR, Conflict resolution, Fisher's Separation, and Indian PPP context | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper I, Section B (Financial Management — Capital Budgeting).
+- **Topic:** Mutually Exclusive Projects, NPV, IRR, Fisher's Crossover Rate, MIRR, Fisher's Separation Theorem, and Indian Infrastructure PPP application.
+- **Marks & Limit:** `15 Marks` / `250 words`.
+- **Directive:** Compute, Resolve Ranking Conflict, and Note Relevance.
+- **Audit:** Exceptional computational accuracy, clean intermediate working notes, rigorous theoretical framing (Fisher's Separation Theorem, scale/timing disparity), and strong contemporary Indian infrastructure context.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.0 / 15` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand Fulfillment (Computations & Conflict Resolution): `3.0 / 3.0`
+  - Mathematical Accuracy & Formats: `3.0 / 3.0`
+  - Financial Theory & Analysis (Fisher's Separation / MIRR): `2.5 / 3.0`
+  - Statutory / Contextual Evidence (Indian Infra PPP): `1.5 / 2.0`
+  - Presentation, Structure & Clarity: `1.0 / 1.0`
+- **Pitfall Tags (`03`):** None. (Exemplary script meeting all rubric requirements).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Computations:** The candidate initiates directly with precise discounted cash flow computations at $WACC = 10\%$. Both $NPV_A$ (`Rs 14.05 L`) and $NPV_B$ (`Rs 18.18 L`) are computed correctly. The internal rates of return ($IRR_A = 21.24\%$, $IRR_B = 15.36\%$) and Modified Internal Rates of Return ($MIRR_A = 17.47\%$, $MIRR_B = 14.89\%$ using WACC as the reinvestment rate) are mathematically sound and properly formatted.
+- **Fisher's Crossover & Conflict Resolution:** The candidate correctly derives the incremental cash flow stream $(B - A)$ as $(-100, -40, +170)$, yielding a crossover rate of $11.91\%$. The analysis clearly explains why a $WACC$ below the crossover rate ($10\% < 11.91\%$) favors Project B on NPV grounds while favoring Project A on IRR grounds due to scale disparity. 
+- **Theoretical Grounding:** Invoking **Fisher's Separation Theorem** and contrasting IRR's unrealistic internal reinvestment assumption with MIRR and NPV's cost-of-capital reinvestment rate demonstrates exceptional conceptual mastery.
+- **Indian Infrastructure PPP Relevance:** The linkage to back-ended cash flows in National Highways Authority of India (NHAI) / Hybrid Annuity Model (HAM) projects and the integration of NPV with **Risk-Adjusted Discount Rates (RADR)** anchors the answer firmly in contemporary Indian financial practice.
+
+---
+
+### 4. Missed High-Yield Additions
+- To push into the absolute ceiling (`11.5–12.0/15`), the candidate could have explicitly stated the **Profitability Index ($PI$)** ($PI_A = 114.05/100 = 1.14$; $PI_B = 218.18/200 = 1.09$) to demonstrate capital rationing resolution where scale disparity conflicts with capital scarcity.
+- Brief mention of **Modified IRR explicit formula** ($FV_{inflows} / PV_{outflows} = (1 + MIRR)^n$) would further reinforce working notes.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add Profitability Index ($PI$) calculation for capital rationing completeness.
+  2. Format incremental cash flow table explicitly.
+  3. Detail RADR mathematical adjustment formula ($k = r_f + \beta \times \text{risk premium}$).
+- **Format / Schematic Upgrade:** A clean 2-column comparative table contrasting NPV, IRR, and MIRR across assumptions (Reinvestment rate, Additivity, Scale sensitivity) would enhance visual presentation.
+- **5-Min Drill (#1 Tag):** Re-verify incremental cash flow IRR calculation ($0 = -100 - \frac{40}{1+r} + \frac{170}{(1+r)^2}$) to ensure zero arithmetic drift under exam time pressure.
+
+---
+JSON Math Check: Final_Score=11.0, Max=15 -> target_r=(11.0/15)*4 = 2.933
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.933},{"criterion":"accuracy","weight":20,"rating":2.933},{"criterion":"analysis","weight":25,"rating":2.933},{"criterion":"evidence","weight":15,"rating":2.933},{"criterion":"clarity","weight":10,"rating":2.933},{"criterion":"synthesis","weight":5,"rating":2.933}]}
+```

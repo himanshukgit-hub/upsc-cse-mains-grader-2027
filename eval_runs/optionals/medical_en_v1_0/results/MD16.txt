@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): Pass (`Yes`)
+- Gate 2 (Question Available): Pass (`Yes`)
+- Gate 3 (Complete Submission): Pass (`Yes`)
+- Gate 4 (Topic Match): Pass (`Yes`, Asked: STEMI DD, workup, management | Answer: STEMI DD, workup, stepwise management | Match: Yes)
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Optional Paper II, Section A (General Medicine / Cardiology)
+- **Topic:** Acute ST-Elevation Myocardial Infarction (STEMI)
+- **Marks/Word Limit:** 20 Marks / 300 Words
+- **Directive:** Outline differential diagnosis, diagnostic workup, and stepwise management of Acute STEMI.
+- **Sub-Parts Audited:** (1) Differential Diagnosis (ACS, Aortic Dissection, PE, etc.); (2) Diagnostic Workup (ECG in 10 min, troponins, echo); (3) Stepwise Management (DAPT, anticoagulation, primary PCI vs. fibrinolysis, secondary prevention).
+- **Clinical & Preclinical Audit:** Excellent incorporation of P1↔P2 bridging (COX-1 Aspirin, P2Y12 Ticagrelor, HMG-CoA statins, ST-elevation pathophysiology), clinical triads, and gold-standard ESC/ACC guidelines.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `15.0 / 20.0` (Topper-Grade)
+- **Breakdown:**
+  - Differential Diagnosis & Life-Threatening Exclusions: `3.5 / 4.5`
+  - Diagnostic Workup (ECG time-frames & troponin rationale): `3.5 / 4.5`
+  - Stepwise Management (Antiplatelets, Reperfusion PCI/Thrombolysis, Contraindications): `5.5 / 7.0`
+  - Structure, Clinical Precision & P1↔P2 Bridge: `2.5 / 4.0`
+- **Pitfall Tags:** None (`[Topper-Grade Script]`)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Differential Diagnosis:** The candidate immediately contextualizes the clinical emergency in a 58-year-old diabetic smoker and provides a comprehensive differential diagnosis. Crucially, mentioning **Aortic Dissection** before starting anticoagulation/antiplatelets and including **Pulmonary Embolism** demonstrates sharp clinical maturity.
+- **Diagnostic Workup:** Exceptional operational precision by citing the **12-lead ECG within 10 minutes** threshold and the crucial clinical caveat: *do not delay primary PCI/reperfusion awaiting troponin results in STEMI*. Mention of contiguous lead criteria and RV infarct leads (`V3R/V4R`) elevates the script.
+- **Stepwise Management:** The pharmacological rationale is pristine, mapping exact antiplatelet agents to their molecular targets (Aspirin COX-1, Ticagrelor $P2Y_{12}$). The reperfusion window (`90–120 min` PCI vs. `30 min` tenecteplase fibrinolysis) and mention of contraindications (RV infarction nitrate avoidance, PDE-5 inhibitors) represent textbook topper-grade execution.
+- **Missing Link / Scope for Polish:** To push this script from a solid `15/20` to a maximum `16/20`, adding a small ASCII schematic of the **coronary artery occlusion / atherosclerotic plaque rupture cascade** (P1 path link) or detailing post-STEMI mechanical complications (papillary muscle rupture, ventricular septal defect) would make it faultless.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **P1 Pathophysiology Bridge:** Atherosclerotic plaque rupture exposing subendothelial collagen $\rightarrow$ tissue factor release $\rightarrow$ intrinsic/extrinsic coagulation cascade activation leading to occlusive coronary thrombosis.
+2. **Post-STEMI Mechanical Complications:** Acute mitral regurgitation (posteromedial papillary muscle rupture from single RCA blood supply) and ventricular septal rupture (pansystolic murmur with thrill at Day 3–5).
+3. **TIMI / GRACE Risk Stratification:** Mentioning formal risk scoring tools used in acute coronary syndrome decision-making.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a compact ASCII flowchart for the management pathway (*Suspected STEMI $\rightarrow$ ECG $\rightarrow$ Cath Lab vs. Thrombolysis*).
+  2. Explicitly link diabetes and smoking as major independent risk factors accelerating endothelial dysfunction and accelerated atherosclerosis.
+  3. Mention specific post-MI heart failure surveillance (Killip classification).
+- **Topper Skeleton (Clinical Flowchart):**
+  - *Emergency Triage (<10 min):* 12-Lead ECG $\rightarrow$ ST Elevation $\rightarrow$ DAPT (Aspirin 300mg + Ticagrelor 180mg) + Anticoagulation (Enoxaparin).
+  - *Reperfusion Strategy:* Door-to-Balloon <90 mins (Primary PCI) OR Door-to-Needle <30 mins (Tenecteplase if PCI unavailable within 120 mins).
+  - *Secondary Prevention:* High-intensity Atorvastatin 80mg, $\beta$-blocker, ACEi/ARB, DAPT for 12 months.
+- **Next-Attempt Drill (5 Min):** Write out the absolute and relative contraindications for fibrinolysis in STEMI (e.g., prior intracranial hemorrhage within 3 years, active bleeding, ischemic stroke within 3 months, severe uncontrolled hypertension >180/110 mmHg).
+
+---
+JSON Math Check: Final_Score=15.0, Max=20 -> target_r=(15.0/20)*4 = 3.00
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

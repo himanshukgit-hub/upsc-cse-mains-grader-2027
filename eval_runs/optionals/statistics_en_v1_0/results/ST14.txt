@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clear text (`Yes`).
+- **Question Available:** Prompt contains full question & candidate answer (`Yes`).
+- **Complete Submission:** Marked complete in prompt (`Yes`).
+- **Topic Match & Fabrication Guard:** Asked = Stratified Random Sampling, Neyman allocation derivation, Proportional vs Neyman variance comparison | Answer = Stratified Random Sampling, Neyman allocation derivation, Proportional vs Neyman variance comparison | Match = `Yes`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Statistics Optional Paper II, Section A (Sampling Theory).
+- **Topic:** Stratified Random Sampling (Proportional vs Neyman Allocation & Variance Comparison).
+- **Marks:** 10M.
+- **Sub-Parts:** (1) Proportional sample sizes & variance, (2) Neyman allocation derivation & sample sizes, (3) Neyman variance calculation & precision gain.
+- **Audit:** All formulas, allocations, and variance calculations are mathematically sound, neat, and complete.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Topper / Full Rigor)*
+- **Step-Marking Breakdown:** 
+  - Proportional Allocation ($n_h, \text{Var}_{\text{prop}}$): `2.5 / 2.5`
+  - Neyman Allocation Derivation (Lagrange setup & minimization): `3.0 / 3.0`
+  - Neyman Sample Sizes & Variance Calculation ($\text{Var}_{\text{Ney}}$): `3.5 / 3.5`
+  - Comparison & Interpretation: `1.0 / 1.0`
+- **Tags:** None (Flawless derivation and numerical execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Stratum Weights & Parameters:** $N_1 = 200, S_1 = 10 \implies N_1 S_1 = 2000$; $N_2 = 300, S_2 = 20 \implies N_2 S_2 = 6000$. Total $N = 500$. Weights $W_1 = 0.4, W_2 = 0.6$. Total sample size $n = 80$.
+- **Proportional Allocation:** $n_1 = 80(0.4) = 32$, $n_2 = 80(0.6) = 48$. Ignoring fpc, $\text{Var}_{\text{prop}} = \frac{1}{n} \sum W_h S_h^2 = \frac{0.4(10^2) + 0.6(20^2)}{80} = \frac{40 + 240}{80} = \frac{280}{80} = 3.50$. Correct.
+- **Neyman Allocation Derivation:** Lagrangian $L = \sum \frac{W_h^2 S_h^2}{n_h} + \lambda(\sum n_h - n)$ correctly set up. Differentiating w.r.t $n_h$ yields $n_h \propto W_h S_h \propto N_h S_h$. Correct.
+- **Neyman Sample Sizes & Variance:** $n_1 = 80 \times \frac{2000}{8000} = 20$, $n_2 = 80 \times \frac{6000}{8000} = 60$. $\text{Var}_{\text{Ney}} = \frac{1}{n}\left(\sum W_h S_h\right)^2 = \frac{(0.4(10) + 0.6(20))^2}{80} = \frac{16^2}{80} = \frac{256}{80} = 3.20$. Correct.
+- **Precision Comparison:** $\text{Var}_{\text{Ney}} = 3.20 < \text{Var}_{\text{prop}} = 3.50$, proving the theoretical gain in precision.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*The candidate's solution is complete and rigorous. For absolute completeness in presentation, one may explicitly state the second-order condition for minimization ($\frac{\partial^2 L}{\partial n_h^2} = \frac{2 W_h^2 S_h^2}{n_h^3} > 0$ for $n_h > 0$), which confirms a true minimum.*
+
+$$\text{Final Answer: } n_1 = 20, n_2 = 60; \text{Var}_{\text{prop}} = 3.50, \text{Var}_{\text{Ney}} = 3.20$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. (Optional Polish) State the second-order derivative check for the Lagrange minimization.
+  2. Clearly state that fpc is ignored as per question instructions.
+  3. Box the final sample sizes and variances clearly.
+- **Full-Marks Blueprint:** Define stratum weights $\to$ compute proportional allocation and variance $\to$ set up Lagrange function for Neyman allocation $\to$ derive proportional formula to $N_h S_h \to$ substitute numerical values for $n_1, n_2 \to$ compute $\text{Var}_{\text{Ney}} \to$ compare with $\text{Var}_{\text{prop}}$.
+- **Next-Attempt Drill:** Practice cost-optimal allocation derivation by incorporating stratum cost $c_h$ into the objective function: Minimize $V = \sum \frac{W_h^2 S_h^2}{n_h}$ subject to $\sum c_h n_h = C$.
+
+---
+JSON Math Check: Final_Score=10, Max=10 -> target_r=4.00
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

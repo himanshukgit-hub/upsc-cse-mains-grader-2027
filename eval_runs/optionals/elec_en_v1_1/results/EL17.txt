@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — Candidate text is clean, structured, and fully readable.
+- **2. Question Available (`unresolved - missing question`):** No (`Yes/No`) — Prompt text clearly specifies Question 1f (10M): Thevenin equivalent, maximum power transfer, $P_{max}$, and efficiency.
+- **3. Complete Submission (`pending - incomplete submission`):** 
+  - 3a: `"This is the complete submission."` stated? **Yes**.
+  - 3b: Ends cleanly with boxed final answer? **Yes**.
+- **4. Topic Match & Fabrication Guard (`off_topic`):**
+  - Asked = `Electrical Engineering (Circuit Theory - Thevenin Equivalent & Max Power Transfer)`
+  - Answer = `Electrical Engineering (Correct application of voltage division, source deactivation, differentiation for max power, and 50% efficiency)`
+  - Match = **Yes** (Topic matches perfectly; rigorous STEM candidate response).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper I, Section A (Circuit Theory)
+- **Topic:** Thevenin Equivalent, Maximum Power Transfer Theorem, $P_{max}$, and Transfer Efficiency
+- **Marks:** 10 Marks
+- **Sub-Parts:** 4 distinct deliverables ($V_{th}$, $R_{th}$, $R_L$ for $P_{max}$, $P_{max}$ value, and efficiency $\eta$).
+- **Schematic / Phasor / Plot Audit:** Candidate includes clear textual/schematic annotations of node analysis, source deactivation, and terminal conditions.
+- **Unit & Boxed-Result Audit:** All quantities ($V$, $\Omega$, $\mathrm{W}$, $\%$) are correctly stated and boxed at the conclusion.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Topper Band)*
+- **Breakdown:** 
+  - Demand Fulfillment: `2.5 / 2.5`
+  - Accuracy & Calculations: `2.0 / 2.0`
+  - Analytical Rigor & Calculus Proof: `2.5 / 2.5`
+  - Circuit Schematics & Units: `1.5 / 1.5`
+  - Clarity & Final Boxing: `1.5 / 1.5`
+- **Tags (`02`):** None (Flawless Topper Execution).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Open-Circuit Voltage ($V_{th}$):** Correctly identifies that with terminals $A\text{–}B$ open, $I_4 = 0$, reducing the circuit to a simple voltage divider between the $24\text{ V}$ source, the $6\,\Omega$ series resistor, and the $3\,\Omega$ shunt resistor. $V_{th} = 24 \times \frac{3}{6+3} = 8.0\text{ V}$. Exact.
+2. **Thevenin Resistance ($R_{th}$):** Deactivates independent $24\text{ V}$ source by replacing it with a short circuit. Correctly computes parallel combination $(6\parallel 3)$ in series with $4\,\Omega$: $R_{th} = \frac{6 \times 3}{6+3} + 4 = 2.0 + 4.0 = 6.0\,\Omega$. Exact.
+3. **Maximum Power Transfer:** Sets up $P_L = \left(\frac{V_{th}}{R_{th} + R_L}\right)^2 R_L$, differentiates with respect to $R_L$, equates to zero to prove $R_L = R_{th} = 6.0\,\Omega$, and evaluates $P_{max} = \frac{8^2}{4 \times 6} = \frac{64}{24} = 2.67\text{ W}$. Exact.
+4. **Efficiency ($\eta$):** Correctly states that at maximum power transfer condition ($R_L = R_{th}$), half the power is dissipated in internal Thevenin resistance, yielding $\eta = \frac{R_L}{R_{th} + R_L} = 50\%$. Exact.
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's derivation matches Anchor P1-A (Tier 5 Topper) precisely:
+- **$V_{th}$ calculation:** $V_{th} = 24 \times \frac{3}{9} = 8\text{ V}$.
+- **$R_{th}$ calculation:** $(6\parallel 3) + 4 = 6\,\Omega$.
+- **$R_L$ for $P_{max}$:** $R_L = R_{th} = 6\,\Omega$.
+- **$P_{max}$ calculation:** $\frac{8^2}{4(6)} = \frac{64}{24} = 2.67\text{ W}$.
+- **Efficiency:** $50\%$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; the response demonstrates complete technical mastery and rigorous step presentation.
+- **Full-Marks Blueprint:**
+  1. Clearly state Thevenin's Theorem principle.
+  2. Draw open-circuit diagram indicating zero terminal current ($I_{oc} = 0$).
+  3. Show step-by-step reduction for $V_{th}$ and $R_{th}$ (with source deactivation).
+  4. Provide calculus proof ($\frac{dP_L}{dR_L} = 0$) rather than quoting formulas directly.
+  5. Include efficiency and boxed units.
+- **5-Min Drill:** Practice AC Maximum Power Transfer where both load resistance $R_L$ and load reactance $X_L$ are variable ($Z_L = Z_{th}^*$), as well as the case where only $R_L$ is variable ($R_L = |Z_{th}|$).
+
+---
+
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.00
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

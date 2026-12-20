@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; submission is complete).
+4. **Topic Match:** Asked=Why early river-valley civilizations developed centralized administrative systems | Answer=Floods, need for joint canal work, individual families unable to mobilize labor or settle disputes | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0`
+- **Candidate Word Count:** `51 words`
+- **Sub-Parts Attempted:** 1 of 1 (15M)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N` | `Q3_Overflow>25%=N` (N/A for Q2, but no verbatim paragraph copying detected).
+- **Observed Flaws:** 
+  1. Grammatical and lexical inaccuracies: *"for control floods and making canals"* (incorrect preposition/gerund structure), *"could not settled"* (double past tense error: modal `could not` must take bare infinitive `settle`).
+  2. Register and phrasing are slightly colloquial (*"water fights"*, *"came up to manage"*).
+- **FlawsCount:** `1` (Minor grammatical and register flaws, but core comprehension and paraphrasing are largely present).
+- **Tier Clamp Applied:** `FlawsCount = 1` -> Good / Solid tier. Cap: `<= 9.5 / 15`.
+- **Final Score:** `7.5 / 15`
+- **Breakdown:** 
+  - Comprehension & Accuracy: `3.5 / 6.0`
+  - Paraphrasing (Own Words): `2.5 / 4.5`
+  - Grammar & Clarity: `1.0 / 3.0`
+  - Conciseness & Focus: `0.5 / 1.5`
+- **Tags:** `[Pervasive Grammar / SVA Failure]` (or minor grammatical slip).
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension:** The candidate correctly identifies the core reasons from the passage: unpredictable floods requiring collective water management, and the inability of single families to mobilize labor or resolve disputes.
+- **Paraphrasing:** Written largely in the candidate's own words without lifting verbatim phrases directly from the source passage.
+- **Grammar & Syntax Errors:**
+  - *"for control floods and making canals"* -> Incorrect prepositional phrasing; should be *"to control floods and construct canals"* or *"for controlling floods"*.
+  - *"could not settled water fights"* -> Severe grammatical error; after the modal `could not`, the base verb must be used (`settle`), not the past-tense form `settled`.
+  - *"water fights"* -> Over-colloquial; *"water-sharing disputes"* or *"water disputes"* is more appropriate for formal academic prose.
+
+---
+
+### 4. Corrected / Model Rewrite
+- **Corrected Candidate Version:**  
+  *Early river-valley villages faced regular floods, so people needed to work together to control floods and build canals. Single families could not gather enough workers or settle water disputes on their own, so central rulers emerged to manage the community.*
+- **Model Distinction Rewrite (Reference Anchor):**  
+  *Erratic river flooding necessitated shared infrastructure—such as canals and embankments—whose scale exceeded household capacity. Centralized governance therefore evolved as an institutional mechanism to coordinate communal labour, arbitrate water-allocation disputes, and buffer communities against seasonal scarcity.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Fix Modal Verbs:** Never follow modal verbs (`can`, `could`, `may`, `might`, `will`, `would`, `should`) with past-tense forms (e.g., use *could not settle*, not *could not settled*).
+2. **Refine Prepositional Infinitives:** Use *"to control"* (infinitive of purpose) instead of *"for control"* when stating an action's objective.
+3. **Elevate Vocabulary:** Replace informal terms like *"water fights"* with precise academic register such as *"water disputes"* or *"resource conflicts"*.
+
+- **5-Min Drill (#1 Tag):** **Modal Verb Base-Form Rule** — Whenever you use auxiliary modals (`did`, `could`, `would`, `should`), ensure the main verb immediately following is in its bare base form.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

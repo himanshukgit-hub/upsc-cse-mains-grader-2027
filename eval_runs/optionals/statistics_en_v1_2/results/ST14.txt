@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`Pass`).
+2. **Question Available:** Available (`Pass`).
+3. **Complete Submission:** Yes, `3a: Yes`, `3b: Yes` (`Pass`).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked: Stratified Random Sampling, Neyman allocation derivation, variance comparison (Proportional vs. Neyman).
+   - Answer: Proportional allocation, Neyman derivation and calculation, variance comparison.
+   - Match: **Yes**.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Optional Paper II, Section A.
+- **Topic:** Sampling Theory — Stratified Random Sampling (Proportional vs. Neyman Allocation).
+- **Marks:** 10 Marks.
+- **Directive:** Derive Neyman allocation and compare variances.
+- **Audit:** The candidate derives the Neyman allocation formula correctly using Lagrange multipliers, computes sample sizes and variances for both allocations, and boxes the final results. However, the second-order convexity condition ($\partial^2 L / \partial n_h^2 > 0$) and the percentage gain in precision are omitted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.5 / 10**
+- **Breakdown:** 
+  - Proportional Allocation Setup & Calculation: `2.0/2.5`
+  - Neyman Allocation Derivation & Lagrange Method: `3.0/3.5`
+  - Variance Comparison & Calculation: `2.5/3.0`
+  - Missing Second-Order Convexity / Efficiency Gain Check: `-1.0` (Clamp `#5` applied for missing regularity condition / verification).
+- **Tags:** `[Missing Regularity / Assumption / Table / Diagram]` (specifically, omitting the second-order minimum condition and percentage relative efficiency).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Proportional Allocation:** $W_1 = 200/500 = 0.4$, $W_2 = 300/500 = 0.6$. Sample sizes $n_1 = 80(0.4) = 32$, $n_2 = 80(0.6) = 48$. Variance formula $\text{Var}_{prop} = \frac{1}{n} \sum W_h S_h^2 = \frac{0.4(100) + 0.6(400)}{80} = \frac{280}{80} = 3.50$. **Correct.**
+2. **Neyman Allocation Derivation:** Lagrangian setup $\mathcal{L} = \sum \frac{W_h^2 S_h^2}{n_h} + \lambda(\sum n_h - n)$. Differentiating w.r.t $n_h$ and equating to zero yields $n_h \propto W_h S_h$ or $n_h = n \frac{N_h S_h}{\sum N_k S_k}$. **Correct.**
+3. **Neyman Calculation:** $N_1 S_1 = 200 \times 10 = 2000$, $N_2 S_2 = 300 \times 20 = 6000$, sum = $8000$. $n_1 = 80(2000/8000) = 20$, $n_2 = 80(6000/8000) = 60$. $\text{Var}_{Ney} = \frac{1}{n}(\sum W_h S_h)^2 = \frac{(0.4(10) + 0.6(20))^2}{80} = \frac{16^2}{80} = \frac{256}{80} = 3.20$. **Correct.**
+4. **Regularity Check:** The candidate omits the verification that $\frac{\partial^2 \mathcal{L}}{\partial n_h^2} = \frac{2 W_h^2 S_h^2}{n_h^3} > 0$ (confirming a minimum) and does not compute the percentage gain in precision ($\frac{\text{Var}_{prop} - \text{Var}_{Ney}}{\text{Var}_{prop}} \times 100 = \frac{3.50 - 3.20}{3.50} \times 100 = 8.57\%$).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Second-Order Condition:** 
+  $$\frac{\partial^2 \mathcal{L}}{\partial n_h^2} = \frac{2 W_h^2 S_h^2}{n_h^3} > 0 \quad \forall n_h > 0$$
+  This guarantees that the stationary point corresponds to a global minimum of the variance subject to the cost/sample-size constraint.
+- **Percentage Gain in Precision:**
+  $$\text{Gain} = \frac{3.50 - 3.20}{3.50} \times 100 = 8.57\%$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Always state second-order conditions** when deriving optimal allocation formulas via Lagrange multipliers to secure full rigor.
+2. **Compute percentage efficiency gain** ($\frac{\text{Var}_{prop} - \text{Var}_{Ney}}{\text{Var}_{prop}} \times 100$) when asked to *compare* variances.
+3. **Explicitly write out fpc terms** if population sizes $N_h$ are small relative to $N$, though ignoring it here is valid per the prompt.
+
+**Next-Attempt Drill (5 Min):** Write out the complete Neyman allocation derivation including the Cauchy-Schwarz proof alternative and the second-order Hessian check in under 4 minutes.
+
+---
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्कैन/टेक्स्ट स्पष्ट है, सभी सबस्क्रिप्ट ($V_s, V_o, f_s, L, C, R$) और मात्रक सुपाठ्य हैं। (`Yes`)
+2. **Question Available:** प्रश्न उपलब्ध है व पूर्णतः सुसंगत है। (`Yes`)
+3. **Complete Submission:** हाँ, अभ्यर्थियों का उत्तर पूर्ण है (`3a: Yes`, `3b: Yes`)।
+4. **Topic Match & Fabrication Guard:**
+   - `Asked=DC-DC Buck Converter D, delta_I_L, CCM, delta_V_o | Answer=DC-DC Buck Converter D, delta_I_L, CCM, delta_V_o | Match=Yes`
+   - कोई वैचारिक त्रुटि या समीकरण गढ़न नहीं है।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** विद्युत अभियांत्रिकी वैकल्पिक, प्रश्नपत्र I, खंड B (पावर इलेक्ट्रॉनिक्स एवं ड्राइव्स)।
+- **विषय:** DC-DC Buck कन्वर्टर (सतत चालन मोड - CCM, वोल्ट-सेकंड संतुलन, धारा व वोल्टेज रिपल)।
+- **अंक:** 15 अंक (15M)।
+- **ऑडिट:** अभ्यर्थी ने परिपथ आरेख का उल्लेख किया है, वोल्ट-सेकंड संतुलन की व्युत्पत्ति दी है, ड्यूटी अनुपात ($D = 0.375$), प्रेरक धारा रिपल ($\Delta I_L = 2.25\text{ A}$), CCM सत्यापन ($I_{min} = 1.875\text{ A} > 0$), तथा निर्गत वोल्टेज रिपल ($\Delta V_o = 112.5\text{ mV}$) सही निकाले हैं। अंतिम उत्तर बॉक्स में स्पष्ट रूप से उल्लिखित है।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** **`14.5 / 15`** (Tier 5: Topper Rigor)
+- **Breakdown:** 
+  - मांग एवं व्युत्पत्ति (Demand & Derivation): `5.0/5`
+  - सटीकता एवं गणना (Accuracy): `4.5/5`
+  - विश्लेषण एवं CCM सत्यापन (Analysis & CCM): `3.0/3`
+  - प्रस्तुति एवं मात्रक (Clarity & Units): `2.0/2`
+- **Tags:** `[Topper Rigor]`, `[SI Units Verified]`, `[Boxed Final Answers]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना व आरेख:** Buck कन्वर्टर के स्विच, फ्रीव्हीलिंग डायोड, प्रेरक ($L$), और संधारित्र ($C$) का स्पष्ट उल्लेख व वोल्ट-सेकंड संतुलन की सही शुरुआत।
+2. **समीकरण, चिह्न व मात्रक:** 
+   - $D = \frac{V_o}{V_s} = \frac{18}{48} = 0.375$ (सटीक)।
+   - $\Delta I_L = \frac{(V_s - V_o)D}{L f_s} = \frac{(48-18) \times 0.375}{200\times 10^{-6} \times 25\times 10^3} = \frac{11.25}{5.0} = 2.25\text{ A}$ (सटीक)।
+   - CCM सत्यापन: $I_{min} = I_o - \frac{\Delta I_L}{2} = 3.0 - 1.125 = 1.875\text{ A} > 0$ (पूरी तरह सही)।
+   - $\Delta V_o = \frac{\Delta I_L}{8 f_s C} = \frac{2.25}{8 \times 25\times 10^3 \times 100\times 10^{-6}} = 0.1125\text{ V} = 112.5\text{ mV}$ (सटीक)।
+3. **मात्रक एवं बॉक्स:** सभी परिणाम SI मात्रकों में और बॉक्स के भीतर प्रस्तुत किए गए हैं।
+
+---
+
+### 4. सटीक व्युत्पत्ति
+- वोल्ट-सेकंड संतुलन:
+  $$\int_{0}^{T_s} v_L(t) dt = 0 \implies (V_s - V_o)DT_s - V_o(1-D)T_s = 0 \implies V_o = D V_s$$
+- संधारित्र रिपल सूत्र:
+  $$\Delta V_o = \frac{\Delta Q}{C} = \frac{\frac{1}{2} \left(\frac{\Delta I_L}{2}\right) \left(\frac{T_s}{2}\right)}{C} = \frac{\Delta I_L}{8 f_s C}$$
+  सभी मान इस मानक समीकरण में बिल्कुल सही रखे गए हैं।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+- **सुधार:** उत्तर पहले से ही उच्च स्तर का है; परीक्षा में यदि समय हो तो $v_o(t)$ और $i_L(t)$ के तरंगरूप (Waveforms) का एक छोटा आरेख और बना दें ताकि प्रस्तुति और अधिक आकर्षक हो जाए।
+- **खाका:** प्रश्न के प्रत्येक उप-भाग (ड्यूटी अनुपात $\rightarrow$ धारा रिपल $\rightarrow$ CCM $\rightarrow$ वोल्टेज रिपल) को क्रमिक रूप से हल किया गया है जो सर्वोत्तम अभ्यास है।
+- **5-मिनट अभ्यास:** इसी प्रश्न में यदि $R$ को घटाकर $2\,\Omega$ कर दिया जाए, तो CCM से असतत चालन मोड (DCM) में संक्रमण की सीमा ($L_{crit}$) की गणना का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.866
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.87},{"criterion":"accuracy","weight":20,"rating":3.87},{"criterion":"analysis","weight":25,"rating":3.87},{"criterion":"evidence","weight":15,"rating":3.87},{"criterion":"clarity","weight":10,"rating":3.87},{"criterion":"synthesis","weight":5,"rating":3.87}]}
+```

@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No — text provided directly as candidate answer (`Yes`).
+2. **Question Available:** No — candidate answer and question text are explicitly provided (`Yes`).
+3. **Complete Submission:** Yes — explicit prompt states: *"This is the complete submission."* (`3a=Yes`, `3b=Yes`).
+4. **Topic Match:** Asked = [Acute Severe Asthma clinical assessment & emergency pharmacological management; Anaphylactic Shock management] | Answer = [Acute Severe Asthma / Anaphylactic Shock] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Optional Paper II — Section A (General Medicine / Pulmonology / Emergency Medicine).
+- **Topic:** Acute Severe Asthma (Status Asthmaticus) and Anaphylactic Shock.
+- **Marks & Word Limit:** `15 Marks` | `250 words`.
+- **Directive:** Outline clinical assessment and emergency pharmacological management.
+- **Sub-Parts:** (1) Acute Severe Asthma clinical assessment; (2) Acute Severe Asthma emergency pharmacological management; (3) Anaphylactic Shock emergency management.
+- **Audit:** The candidate answer is **completely fabricated, medically hazardous, and factually inverted across every single sentence**, exhibiting fatal pharmacological errors (*e.g., claiming rising $PaCO_2$ is reassuring; treating asthma tachycardia with Propranolol; using oral cetirizine/hypotonic saline for anaphylactic shock*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 15` *(Off-Topic / Fatal Fabrication Band)*
+- **Breakdown:** 
+  - Demand Adherence: `0.5 / 3.0`
+  - Pathophysiological & Pharmacological Accuracy: `0.0 / 4.0`
+  - Clinical Structure & Differential Workup: `0.5 / 4.0`
+  - Protocol Safety & Management: `0.0 / 4.0`
+- **Pitfall Tags:** 
+  - `[Medical / Pharma / Patho Fabrication]` (Severe, hazardous reversal of basic pharmacology and clinical signs).
+  - `[Lay-Biology / GS-II-ification]` (Unsupported narrative devoid of accepted emergency protocols).
+  - `[Missing Diagram / Flowchart]` (Absence of emergency triage and treatment algorithm).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Clinical Assessment:** The answer catastrophically misinterprets life-threatening clinical signs in Status Asthmaticus, stating that a rising $PaCO_2$ (which signifies impending respiratory arrest and exhaustion) and a "silent chest" (absence of air entry) are "reassuring signs of recovery." In reality, normal or rising $PaCO_2$ in an acute asthma attack is an ominous sign requiring immediate intensive care evaluation and possible mechanical ventilation.
+- **Pharmacological Management (Asthma):** The candidate commits fatal medical errors by asserting that Salbutamol is an $M_3$ agonist (it is a $\beta_2$ agonist), recommending non-selective Propranolol (a $\beta$-blocker that induces lethal bronchospasm) for tachycardia, and claiming corticosteroids are contraindicated (when IV systemic steroids are a cornerstone of reducing airway inflammation in acute severe asthma).
+- **Anaphylactic Shock Management:** The answer completely fails the primary emergency protocol for anaphylaxis, advising against intramuscular Epinephrine (the life-saving first-line drug) and instead recommending slow oral Cetirizine monotherapy and hypotonic saline for cardiovascular collapse—a protocol that would result in patient mortality.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Acute Severe Asthma Assessment Criteria:** Inability to complete sentences in one breath, respiratory rate $>30/\text{min}$, heart rate $>120/\text{min}$, PEF $<50\%$ predicted, $SaO_2 <92\%$, and normal/raised $PaCO_2$.
+2. **Asthma Emergency Protocol:** High-flow $O_2$ (target $94–98\%$) + nebulized Salbutamol ($2.5–5\text{ mg}$) + Ipratropium bromide ($0.5\text{ mg}$) + IV/Oral systemic corticosteroids (Hydrocortisone $100\text{ mg}$ IV or Prednisolone $40–50\text{ mg}$ PO) + IV Magnesium sulfate ($2\text{ g}$ over 20 min) for refractory cases.
+3. **Anaphylactic Shock First-Line Protocol:** Immediate **Intramuscular Epinephrine ($0.5\text{ mL}$ of $1:1000$ / $0.5\text{ mg}$ IM into anterolateral thigh)** repeated every 5–10 minutes, rapid IV crystalloid resuscitation ($1–2\text{ L}$ bolus), patient positioning in recumbent position with elevated legs, followed by adjunctive H1/H2 antihistamines and IV hydrocortisone.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never invert clinical signs:* A silent chest and rising $PaCO_2$ indicate fatigue and impending respiratory arrest, not recovery.
+  2. *Master basic autonomic pharmacology:* Salbutamol is a $\beta_2$ agonist; $\beta$-blockers (Propranolol) are strictly contraindicated in asthma; Epinephrine is the non-negotiable first-line treatment for anaphylaxis.
+  3. *Structure emergency protocols:* Always outline immediate triage, ABCDE stabilization, specific drug dosages, and routes of administration.
+- **Topper Skeleton (Emergency Asthma & Anaphylaxis):**
+  - *Asthma Triad:* Definition of Status Asthmaticus -> Severity Markers (PEF $<50\%$, $PaCO_2 >45\text{ mmHg}$) -> Stepwise Management ($O_2$, Nebulizers, Systemic Steroids, $MgSO_4$, NIV/Intubation).
+  - *Anaphylaxis Triad:* Diagnostic criteria (cardiovascular collapse or airway compromise post-allergen) -> Immediate IM Epinephrine -> Fluid Resuscitation -> Adjuncts (Antihistamines, Steroids).
+- **5-Min Drill:** Memorize the Epinephrine IM dose ($0.01\text{ mg/kg}$, max $0.5\text{ mg}$) and the absolute contraindication of $\beta$-blockers in obstructive airway disease.
+
+---
+JSON Math Check: Final_Score=2.0, Max=15 -> target_r=(2.0/15)*4 = 0.533
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.53},{"criterion":"accuracy","weight":20,"rating":0.53},{"criterion":"analysis","weight":25,"rating":0.53},{"criterion":"evidence","weight":15,"rating":0.53},{"criterion":"clarity","weight":10,"rating":0.53},{"criterion":"synthesis","weight":5,"rating":0.53}]}
+```

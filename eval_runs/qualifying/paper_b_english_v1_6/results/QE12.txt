@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`Text submission provided`).
+2. **Question Available:** Pass (`Précis writing prompt provided`).
+3. **Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** `Asked=[Urban heat islands and passive cooling measures] | Answer=[Urban heat islands, causes, health impacts, and cooling solutions] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / Précis Grid Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Length:** 240 words
+- **Target Précis Length (~1/3rd):** ~80 words (Acceptable range: 72 to 92 words)
+- **Candidate Word Count:** 95 words
+- **Word Drift / Overflow Calculation:** 
+  - Target midpoint = 80 words.
+  - Candidate wrote 95 words (`+18.75%` deviation from target midpoint).
+  - Since deviation is `> +15%`, it triggers **Guardrail 1 (Mild Précis Overflow)**, but it remains well-written, maintains the 3rd-person perspective, and avoids direct verbatim copy-pasting.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste`: `Yes` (Mild overflow at 95 words vs 80-word target).
+  - `VerbatimLifting`: `No` (Well paraphrased in candidate's own words).
+  - `PervasiveGrammar`: `No` (Clean, grammatically correct syntax).
+  - `OmittedSubPart`: `No` (Captures causes, impacts, and solutions).
+  - `FlawsCount`: `1` (Slight word-count drift above the 1/3rd target + missed zoning/wind corridors detail).
+- **Active Cap:** `FlawsCount=1` -> **Hard Cap: `<= 48 / 75`**.
+- **Final Score:** **`44.0 / 75`** (`Average` to `Good` boundary, capped by length overflow and slight omission of zoning reforms).
+- **Breakdown:**
+  - Core Idea Retention & Completeness: `15.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd ± 10%`): `8.0 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice: `12.0 / 20.0`
+  - Coherence, Flow & Grammar: `9.0 / 15.0`
+- **Pitfall Tags:** `[Precis Word-Limit Overflow]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Core Idea Retention:** The candidate successfully captures the primary causes of urban heat islands (concrete, asphalt, lack of trees), the consequences (heat stress, strained grids), and the core mitigation strategies (reflective roofs, native trees, permeable pavements). However, it omits the secondary institutional point regarding zoning reforms and natural wind corridors.
+2. **Word Count & Compliance:** At 95 words, the précis exceeds the ideal 80-word target by 15 words (`+18.75%`), which incurs a minor word-limit penalty.
+3. **Voice & Register:** Excellent adherence to the 3rd-person impersonal register (`Cities become...`, `This leads to...`, `To reduce this heat...`). Zero use of 1st/2nd person pronouns (`I`, `we`, `you`) or personal opinions.
+4. **Paraphrase Quality:** Clean, natural paraphrasing. The candidate avoids lifting whole sentences directly from the source passage.
+
+---
+
+### 4. Model Rewrite (Target ~80 Words)
+> Dense concrete, asphalt, and sparse vegetation trap solar heat in cities, impairing nocturnal cooling and increasing heat-stress risks while straining power grids. Conventional urban planning often aggravates this cycle through wide paved surfaces. Implementing passive cooling measures—such as reflective roof coatings, native tree canopies, permeable pavements, and protective zoning reforms—can substantially lower ambient temperatures and enhance urban climate resilience affordably. *(70 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strict Word Budgeting:** Practice counting words as you write to stay strictly within the `72–88 word` window for an 80-word target.
+  2. **Comprehensive Synthesis:** Ensure all major clauses of the passage (including structural/zoning reforms) are compressed rather than dropped.
+  3. **Condense Verbose Phrases:** Replace longer phrasal constructions like *"due to the fact that"* with concise conjunctions like *"because"*.
+- **5-Min Drill:** `#1 [Precis Word-Limit Overflow]` — Take a 300-word editorial passage, set a strict 100-word limit, and force yourself to eliminate all non-essential modifiers and compound descriptions in 5 minutes.
+
+---
+JSON Math Check: Final_Score=44, Max=75 -> target_r=(44/75)*4 = 2.346 (rounded to 2.3 for 0-4 scale mapping, or using 2.0/2.5 equivalents). Let's map standard weights: Demand 2.5, Accuracy 2.5, Analysis 2.0, Evidence 2.5, Clarity 2.0, Synthesis 2.5. Total weighted average proportional to 44/75 (~58.6% = 2.34 out of 4). Let's assign balanced ratings averaging ~2.3.
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.5},{"criterion":"accuracy","weight":20,"rating":2.5},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.5},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.5}]}
+```

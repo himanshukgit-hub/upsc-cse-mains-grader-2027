@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `No` (Text and design notation are clear).
+- **2. Question Available:** `No` (Question is fully specified in prompt).
+- **3. Complete Submission:** `3a: Yes`, `3b: Yes` (Prompt states *"This is the complete submission"* and answer finishes cleanly with a clinical/applied conclusion).
+- **4. Topic Match:** `Asked = [Solomon Four-Group Design vs Pre-test/Post-test Control Group design] | Answer = [Solomon Four-Group Design, Pre-test/Post-test Control, 2x2 Factorial ANOVA, validity, Paper II RCT bridge] | Match = [Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Psychology Paper I, Section A (Research Methods & Designs / Methods of Psychology).
+- **Topic:** Experimental Research Designs (True Experimental Designs).
+- **Marks & Word Limit:** 10 Marks | 150 Words.
+- **Directive:** Design and Evaluate.
+- **Sub-Parts:** (1) Blueprint and mechanisms of the Solomon Four-Group design relative to Pre-test/Post-test Control; (2) Evaluation/Critique and applied methodological bridge.
+- **Methodological Audit:** Crisp formal notation (`O`, `R`, `X`), correct specification of the `2x2` Factorial ANOVA statistical approach, identification of pre-test sensitization threat, and a precise Paper II applied RCT bridge.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand & Structure: `1.75 / 2.5`
+  - Methodological Accuracy: `2.0 / 2.0`
+  - Analysis & Evaluation: `1.75 / 2.5`
+  - Empirical/Design Evidence: `1.0 / 1.5`
+  - Clarity & Presentation: `0.5 / 1.0`
+  - P1↔P2 / Applied Synthesis: `0.5 / 0.5`
+- **Pitfall Tags:** None. (Exemplary technical execution within a tight 150-word constraint).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent operational opening. Immediately identifies the Achilles' heel of the standard pre-test/post-test control design—*pre-test sensitization* (testing effect interacting with the independent variable $X$)—without wasting words on generic definitions.
+- **Body & Design Blueprint:** The formal notation of both the traditional design and the four groups in the Solomon design is flawless. Correctly identifies the analytical vehicle—a **`2x2` Factorial ANOVA** (*Pre-tested vs Un-pretested* $\times$ *Treatment vs Control*)—which mathematically parses out main effects and interaction variance, thereby maximizing **external validity** (generalizability to un-pretested populations).
+- **Critique & Synthesis:** Accurately highlights the pragmatic trade-off (doubling sample size, statistical power demands, attrition/cost overhead). The P1↔P2 bridge connecting methodological rigor to **Paper II clinical RCTs** (*e.g., UMMEED school mental health or suicide-prevention modules where baseline screening questionnaires act as active interventions*) demonstrates top-tier optional integration.
+
+---
+
+### 4. Missed High-Yield Psychology Additions
+1. **Threats to Validity Addressed:** Explicitly naming how Solomon controls for *testing* and *instrumentation* in addition to history and maturation.
+2. **Statistical Assumption Check:** Mentioning the homogeneity of variance assumption required for the `2x2` Factorial ANOVA.
+3. **Alternative Designs:** Brief nod to Campbell & Stanley's classical experimental taxonomy framework.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Visual Layout:* Enclose the design blueprint in a crisp markdown table rather than inline text for faster visual parsing by the examiner.
+  2. *Control Verification:* Explicitly state how random assignment ($R$) controls for selection and mortality across all four groups.
+  3. *Reference Anchor:* Mention Campbell & Stanley (1963) as the foundational authorities on experimental designs.
+- **Topper Skeleton (150w):**
+  - *Opening (30w):* Limitations of Pre-test/Post-test Control (sensitization).
+  - *Blueprint (60w):* 4-group notation + `2x2` Factorial ANOVA logic.
+  - *Evaluation (40w):* Internal vs External validity trade-offs + sample size overhead.
+  - *Applied Bridge (20w):* Paper II clinical/educational RCT utility.
+- **Next-Attempt Drill (5 Min):** Practice drawing the exact Campbell & Stanley Solomon Four-Group schematic with arrows and observation markers from memory in under 45 seconds.
+
+---
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+```json
+{"status":"rated","paper":"PSY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Typed candidate text).
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (Explicitly confirmed).
+4. **Topic Match:** Asked = [Torsion in Gastropoda & detorsion / evolutionary significance] | Answer = [Torsion, retractor muscle asymmetry, chiastoneury, Garstang's hypothesis] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Zoology Optional Paper I, Section A (Non-Chordata).
+- **Topic:** Torsion and Detorsion in Gastropoda.
+- **Marks/Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Describe (torsion) and Analyze (detorsion with evolutionary significance).
+- **Sub-Parts:** (1) Torsion mechanism & anatomical consequences; (2) Detorsion & evolutionary significance.
+- **Diagram & Binomial Audit:** Mentions *<u>Pila globosa</u>* and *<u>Patella</u>*, but **completely omits detorsion (*<u>Aplysia</u>*) and its evolutionary significance**, triggering a sub-part omission cap. No labelled diagram provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10` *(Average Baseline, Capped)*
+- **Breakdown:** Demand: 1.5/3.0 | Accuracy: 1.5/2.0 | Analysis: 0.5/3.0 | Presentation: 0.5/2.0
+- **Tags (`03`):** 
+  - `[Sub-Part Ignored]` (Completely omits detorsion and its evolutionary significance)
+  - `[Missing Labelled Diagram]` (No pre-/post-torsion pallial or chiastoneury schematic)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines torsion (*180° counter-clockwise rotation of visceral mass relative to head-foot during veliger stage*) and cites valid binomials (*<u>Pila globosa</u>*, *<u>Patella</u>*).
+- **Body:** Correctly identifies asymmetrical right retractor muscle contraction, anterior shift of organs (*ctenidia, osphradium, anus*), chiastoneury (figure-of-eight nerve loop), and Garstang’s larval protection hypothesis. However, **the second half of the prompt regarding detorsion and its evolutionary significance is entirely missing**.
+- **Conclusion:** Abruptly ends at Garstang's hypothesis without synthesizing detorsion (e.g., in sea hares like *<u>Aplysia</u>* for streamlining and secondary bilateral symmetry).
+
+---
+
+### 4. Missed High-Yield Zoology Additions
+1. **Detorsion Mechanism:** Uncoiling or untwisting in Opisthobranchs (*<u>Aplysia</u>*), leading to euthyneury (straightened visceral loop) and loss/reduction of shell.
+2. **Evolutionary Significance of Detorsion:** Adaptation for active swimming, crawling, or carnivorous predation where a bulky anterior mantle cavity is disadvantageous.
+3. **Alternative Hypotheses:** Morton’s hypothesis regarding adult respiratory efficiency and sanitation rather than solely larval predator avoidance.
+4. **Diagrammatic Blueprint:** Pre-torsion vs. post-torsion pallial complex vector diagram showing anus shift from posterior to anterior.
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always scan the prompt for dual directives (*Describe torsion AND analyze detorsion*). Never leave a sub-part blank.
+  2. Integrate detorsion mechanics (*opisthobranch euthyneury*) to capture full marks on the second half of the question.
+  3. Include a quick schematic of pre- and post-torsion pallial complexes showing chiastoneury.
+- **Diagram Blueprint:** Two circular cross-sections side-by-side. Left: Pre-torsion veliger (Anus posterior, gills posterior). Right: Post-torsion gastropod (Anus anterior above head, looped pleurovisceral nerves crossing in an '8').
+- **5-Min Drill:** Practice writing a 40-word summary of detorsion in *<u>Aplysia</u>* (secondary symmetry, loss of right ctenidium, euthyneury) to ensure balanced answers.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"ZOO-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

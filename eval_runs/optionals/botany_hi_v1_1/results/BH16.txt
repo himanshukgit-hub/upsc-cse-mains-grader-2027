@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pixel sharpness is fine (`No`).
+2. **Question Available:** Question text is fully available (`No`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`). Complete conclusion is present (`3b: Yes`).
+4. **Topic Match:** Asked = [MAS, QTL mapping, Agrobacterium-mediated transformation in crop improvement] | Answer = [QTL mapping, MABC, Swarna-Sub1, Agrobacterium Ti-plasmid, Ti-DNA integration, limitations, P1 totipotency bridge] | Match = [Yes].
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर/खंड:** प्रश्न-पत्र II, खंड A (आनुवंशिकी, पादप प्रजनन एवं जैव-प्रौद्योगिकी)
+- **विषय:** फसल सुधार में मार्कर-सहायता प्राप्त वरण (MAS), QTL मानचित्रण एवं *Agrobacterium*-मध्यस्थ रूपांतरण
+- **अंक/शब्द सीमा:** 20 अंक / ~300 शब्द
+- **निर्देश:** विवेचना कीजिए (Discuss/Elaborate)
+- **उप-भाग:** तीन स्पष्ट उप-भाग: (1) QTL मानचित्रण एवं MAS, (2) *Agrobacterium*-मध्यस्थ रूपांतरण, (3) सीमाएं एवं P1↔P2 सेतु
+- **दृश्य/द्विपद/पथ जांच:** *Swarna-Sub1* (*Oryza sativa*), SSR/SNP मार्कर, *Agrobacterium tumefaciens*, Ti-प्लाज्मिड (`LB/RB`, `virA/virG`), MABC और `[नामांकित आरेख/जीवन-चक्र: ...]` ब्लॉक सम्मिलित हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:** `OmittedSubPart=N | P1_Taxa/Pathways(2+)=Y (Swarna-Sub1, Agrobacterium tumefaciens, Ti-plasmid virA/virG, LB/RB) | P2_Diagram/Cycle=Y ('[नामांकित आरेख/जीवन-चक्र: ...]' ब्लॉक स्पष्ट रूप से उपस्थित है) | P3_P1P2_Applied=Y (P1 आकारजनन/पूर्णशक्तता और P2 जैव-प्रौद्योगिकी रूपांतरण के बीच स्पष्ट सेतु) | P4_2024_27=N (कोई स्पष्ट 2024–27 अंक नहीं, किंतु आधुनिक MAS एवं Ti-प्लाज्मिड अवधारणाएं सटीक हैं) -> MissingCount=1 (P4 अनुपस्थित) -> Active Cap = 12.0/20 (Good Tier)`
+- **अंतिम अंक (Final Score):** `11.5 / 20` (Good Band)
+- **विभाजन:** डिमांड (demand): `3.0`, सटीकता (accuracy): `2.5`, विश्लेषण (analysis): `2.5`, साक्ष्य (evidence): `1.5`, स्पष्टता (clarity): `1.0`, संश्लेषण (synthesis): `1.0` (योग = `11.5`)
+- **टैग (`03`):** `[Missing P1-P2 Bridge]` (अंशिक रूप से संबोधित, किंतु 2024–27 CRISPR/SDN-1 फसल अद्यतन छूटने के कारण थोड़ा निम्न), `[Word-Limit / Time Breach]` (संक्षिप्त एवं सटीक, शब्द सीमा के अंतर्गत)।
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** शास्त्रीय पादप प्रजनन में आणविक आनुवंशिकी के एकीकरण और DNA-स्तरीय लक्षीकरण का सटीक परिचय दिया गया है।
+- **मुख्य भाग:**
+  - *QTL मानचित्रण एवं MAS:* बहुजीनी मात्रात्मक विशेषक स्थलों, `F2`/RIL मानचित्रण, SSR/SNP मार्करों और MABC (पृष्ठभूमि चयन बनाम अग्रभूमि चयन) के साथ *स्वर्णा-Sub1* का शानदार उदाहरण दिया गया है।
+  - *Agrobacterium-मध्यस्थ रूपांतरण:* एसिटोसिरिन्गोन, `virA/virG`, Ti-प्लाज्मिड (`LB/RB`), और T-DNA समाकलन की आणविक क्रियाविधि स्पष्ट की गई है। आरेख ब्लॉक का सटीक समावेश है।
+  - *सीमाएं एवं P1↔P2 सेतु:* स्थिति प्रभाव, जीन मौनन और P1 पूर्णशक्तता/आकारजनन से संवर्धन अड़चनों का सुंदर जुड़ाव है।
+- **निष्कर्ष:** फसल सुधार की आधुनिक तकनीकों का संतुलित सारांश प्रस्तुत किया गया है।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु
+- **QTL मानचित्रण सटीकता:** `LOD score >= 3.0` सीमा और जीनोम-व्यापी संघ अध्ययन (GWAS) का उल्लेख।
+- **2024–27 बायोटेक अद्यतन:** हाल ही में विकसित *Pusa Basmati* (जीवाणु झुलसा सहिष्णुता हेतु *xa13 + Xa21*) या ICAR द्वारा CRISPR-Cas9 आधारित *कमला* (DRR Dhan 100) का संदर्भ `+1.0` अंक दिला सकता था।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. MAS में *LOD score* और सह-संलग्न मार्करों (*SSR*, *SNP*) की कार्यप्रणाली को एक पंक्ति में और स्पष्ट करें।
+  2. *Agrobacterium* में विसंशित Ti-प्लाज्मिड (डिसआर्म्ड वेक्टर) और बाइनरी वेक्टर प्रणाली का तकनीकी नाम जोड़ें।
+  3. P1↔P2 सेतु में P1 के ऊतक संवर्धक पुनरुद्भवन (*totipotency*) और P2 के ट्रांसजेनिक एकीकरण के मध्य आणविक कड़ी को थोड़ा और विस्तृत करें।
+- **मॉडल अपग्रेड / आरेख खाका:**
+  `[नामांकित आरेख/जीवन-चक्र: Ti-प्लाज्मिड (Vir क्षेत्र, T-DNA LB/RB, Oncogene निष्कासन) -> एसिटोसिरिन्गोन प्रेरित virA/virG संकेतन -> पादप क्रोमोसोम में T-DNA समाकलन + MABC पृष्ठभूमि चयन फ्लोचार्ट]`
+- **5-मिनट अभ्यास (#1 टैग पर):** 20M के लिए MABC (Marker-Assisted Backcrossing) के तीन चरणों (अग्रभूमि, पुनरावर्ती जनक पुनर्प्राप्ति हेतु पृष्ठभूमि, और पुनर्योगक चयन) का एक फ्लोचार्ट बनाएं।
+
+---
+
+JSON Math Check: Final_Score=11.5, Max=20 -> target_r=11.5 * 0.2 = 2.30
+
+```json
+{"status":"rated","paper":"BOT-HI","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.3},{"criterion":"accuracy","weight":20,"rating":2.3},{"criterion":"analysis","weight":25,"rating":2.3},{"criterion":"evidence","weight":15,"rating":2.3},{"criterion":"clarity","weight":10,"rating":2.3},{"criterion":"synthesis","weight":5,"rating":2.3}]}
+```

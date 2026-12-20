@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes, the question text is fully visible at the top of the image.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"shown on paper is not true"`? Yes (Note: the submission cuts off after the introductory identification of challenges, omitting all four sub-parts `a, b, c, d`).
+   - `3c.` If `3a=No` AND `3b=No` -> No. However, **Gate 3b indicates the submission is incomplete** because it abruptly terminates after a few introductory lines, leaving all four mandatory sub-parts completely unanswered.
+4. **Essay (`qualitative_only`):** N/A (GS-IV Case Study).
+5. **Topic Match (`off_topic` -> ALL `0`):** Yes, the image matches the printed question.
+
+*Administrative Enforcement:* Because the aspirant only wrote 5 lines introducing the case challenges and **completely omitted sub-parts (a), (b), (c), and (d)**, this triggers the **Mandatory Sub-Part Omission Hard Cap** (`≤ 40%` of max marks, i.e., `≤ 8.0 / 20`) and severe word-count deficiency.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Topic:** GS-IV Sec-B (Administrative Case Study — Scientific/Corporate/Political Integrity vs. Rule of Law).
+- **Max Marks & Word Limit:** 20 Marks | 250–300 words.
+- **Directive:** *Analyze, Evaluate Options, Identify Ethical Dilemmas, & Suggest Preventive Mechanisms* across 4 sub-parts `(a)`, `(b)`, `(c)`, and `(d)`.
+- **Visual Audit & Legibility:** Neat cursive handwriting, but **severe incomplete submission**. Only ~55 words written on page 1, completely stopping after identifying three initial challenges (violation of natural justice, cheating/forgery, and lack of public service delivery). Sub-parts `a, b, c, d` are entirely unaddressed.
+- **Quoted Body Span:** *"This case study presents multiple challenges like — (1) violation of principle of natural justice (by appointing close aide to post of contractor)... (3) lack of public service delivery..."*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **5.0 / 20** *(Below Average / Severe Sub-Part Imbalance & Incomplete Submission)*
+- **5-Dimension Breakdown:**
+  - *Stakeholder & Context Mapping:* `1.0 / 4.0`
+  - *Dilemma Framing:* `1.0 / 4.0`
+  - *Option Evaluation:* `0.0 / 4.0` *(Sub-part a & b missing)*
+  - *Course of Action & Safeguards:* `1.0 / 4.0` *(Sub-part c & d missing)*
+  - *Ethical Justification & Clarity:* `2.0 / 4.0`
+- **Pitfall Tags (`03`):**
+  - `[Sub-Part Ignored / Imbalanced]` *(Critical: skipped sub-parts a, b, c, and d entirely)*
+  - `[Word-Limit / Time-Pressure Breach]` *(Under-length: ~55 words written instead of 250–300)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate correctly attempts to frame the core ethical issues in the case (forgery, corruption, collusion, and delivery failure), but stops abruptly after three bullet points.
+- **Body (Missing Sub-Parts `a, b, c, d`):** 
+  - Sub-part `(a)` (Options available: e.g., comply quietly for promotion, refuse and face transfer, or whistleblower escalation) is completely missing.
+  - Sub-part `(b)` (Evaluation of options) is missing.
+  - Sub-part `(c)` (Ethical dilemmas: loyalty vs. legality, career vs. conscience) is missing.
+  - Sub-part `(d)` (Preventive mechanisms against corruption: e-procurement, independent third-party audits, whistleblower protection) is missing.
+- **Conclusion:** Entirely absent due to time-out or incomplete drafting.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Statutory & Institutional Anchors:** Prevention of Corruption Act (PCA) 1988 (amended 2018), Central Vigilance Commission (CVC) Act, Whistleblowers Protection Act.
+- **Administrative & Ethical Frameworks:** 2nd ARC 4th Report (*Ethics in Governance* — collusive bribery & whistleblower safety), Nolan Principles (Integrity, Objectivity, Accountability), and Supreme Court rulings on upright civil service transfers (*T.S.R. Subramanian case*).
+- **Proactive Safeguards:** GeM portal (Government e-Marketplace), independent geotagged digital audits for piped water schemes (Jal Jeevan Mission), and secure anonymous grievance redressal.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave sub-parts unanswered:* Always allocate your time to ensure every explicit sub-question `(a, b, c, d)` gets dedicated space.
+  2. *Structure Case Studies methodically:* Use clear headings (`Stakeholders`, `Dilemmas`, `Options`, `Action Plan`) rather than writing a single introductory paragraph.
+  3. *Avoid premature stopping:* Even under time pressure, write brief bullet points for remaining sub-parts to secure partial credit.
+
+- **Model Upgrade (Topper Skeleton for this Case):**
+  - **(a) Options:** (1) Comply and bury the report for career advancement; (2) Resign or stay silent and accept transfer; (3) Escalate through lawful statutory channels (CVC, Lokpal, Chief Secretary) while refusing illegal orders.
+  - **(b) Evaluation:** Option 1 violates civil service neutrality and PCA 1988, abetting systemic corruption. Option 2 preserves personal conscience but surrenders public space. Option 3 upholds constitutional morality despite professional friction.
+  - **(c) Dilemmas:** *Organizational Loyalty / Career Security* vs. *Public Trust / Rule of Law*; *Pragmatic Compliance* vs. *Moral Courage*.
+  - **(d) Mechanisms:** End-to-end e-procurement, third-party independent quality audits, mandatory rotation of technical engineers, and robust whistleblower protection.
+
+- **Next-Attempt Drill (5 Min):** Take 5 minutes to outline a 4-part structure for an ethics case study on political pressure and tender fraud, ensuring sub-parts `(a)` through `(d)` receive equal proportional space.
+
+JSON Math Check: Final_Score=5.0, Max=20 -> target_r=(5.0/20)*4 = 1.00
+```json
+{"status":"rated","paper":"GS-IV Sec-B","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":1.0},{"criterion":"tension","weight":20,"rating":1.0},{"criterion":"option","weight":20,"rating":1.0},{"criterion":"decision","weight":20,"rating":1.0},{"criterion":"safeguard","weight":20,"rating":1.0}]}
+```

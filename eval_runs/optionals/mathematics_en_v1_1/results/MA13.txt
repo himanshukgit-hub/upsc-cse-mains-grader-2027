@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (Typed candidate answer, perfectly clear).
+- **Gate 2 (Question Available):** Pass (Question text and candidate answer fully provided).
+- **Gate 3 (Complete Submission):** Pass (`"This is the complete submission."`).
+- **Gate 4 (Topic Match):** Pass (Real Analysis / Calculus — Lagrange's Mean Value Theorem).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Mathematics Paper I, Section A (Calculus / Real Analysis)
+- **Topic / Unit:** Mean Value Theorems (Lagrange's Mean Value Theorem)
+- **Marks:** 10 Marks
+- **Directive:** Verify LMVT for a polynomial function on a closed interval.
+- **Audit:** Clean algebraic expansion, correct endpoint evaluation, correct derivative, accurate quadratic equation setup, valid root selection within the open interval $(0, 1/2)$, and boxed final answer.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.5 / 10** *(Topper / Complete Rigor)*
+- **Step-Marking Breakdown:**
+  - Hypothesis & Continuity/Differentiability Stating: `1.5 / 2.0`
+  - Derivative & Difference Quotient Setup ($f'(c) = \frac{f(b)-f(a)}{b-a}$): `3.0 / 3.0`
+  - Quadratic Equation & Root Calculation: `3.0 / 3.0`
+  - Domain Verification ($c \in (a, b)$ selection): `2.0 / 2.0`
+- **Pitfall Tags:** `[Missing Hypothesis / Domain Check]` *(Minor deduction for not explicitly writing out the continuity on $[0, 1/2]$ and differentiability on $(0, 1/2)$ hypotheses beforehand, though implicitly used)*.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Function expansion:** $f(x) = x(x-1)(x-2) = x^3 - 3x^2 + 2x$. **Correct.**
+2. **Endpoints:** $f(0) = 0$; $f(1/2) = \frac{1}{2}(\frac{-1}{2})(\frac{-3}{2}) = \frac{3}{8}$. **Correct.**
+3. **Difference Quotient:** $\frac{f(1/2) - f(0)}{1/2 - 0} = \frac{3/8}{1/2} = \frac{3}{4}$. **Correct.**
+4. **Derivative:** $f'(x) = 3x^2 - 6x + 2$. **Correct.**
+5. **Equation for $c$:** $3c^2 - 6c + 2 = \frac{3}{4} \implies 12c^2 - 24c + 5 = 0$. **Correct.**
+6. **Quadratic Formula:** 
+   $$c = \frac{24 \pm \sqrt{(-24)^2 - 4(12)(5)}}{24} = \frac{24 \pm \sqrt{576 - 240}}{24} = \frac{24 \pm \sqrt{336}}{24} = 1 \pm \frac{\sqrt{21}}{6}$$
+   **Correct.**
+7. **Interval Check:** $c_1 = 1 + \frac{\sqrt{21}}{6} \approx 1.7638 \notin (0, 1/2)$; $c_2 = 1 - \frac{\sqrt{21}}{6} \approx 0.2362 \in (0, 1/2)$. **Correct.**
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+The candidate's solution is exceptionally rigorous and mathematically sound. To achieve a pristine `10/10` in UPSC examination conditions, candidates should explicitly state the foundational hypotheses at the very beginning:
+* *"Since $f(x)$ is a polynomial, it is continuous on $[0, 1/2]$ and differentiable on $(0, 1/2)$. Thus, Lagrange's Mean Value Theorem is applicable."*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly invoke the hypothesis statement (*continuity on $[a,b]$, differentiability on $(a,b)$*).
+  2. Retain exact radical form ($\frac{6 - \sqrt{21}}{6}$) alongside decimal approximations.
+  3. Box the final conclusion clearly.
+- **Full-Marks Blueprint:** Hypothesis check $\to$ Endpoint evaluations $\to$ Derivative computation $\to$ LMVT equating $\to$ Quadratic roots $\to$ Domain filtering $\to$ Boxed result.
+- **Next-Attempt Drill (5 Min):** Verify LMVT for $f(x) = x^3 - x$ on $[0, 1]$ and find all values of $c$.
+
+---
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

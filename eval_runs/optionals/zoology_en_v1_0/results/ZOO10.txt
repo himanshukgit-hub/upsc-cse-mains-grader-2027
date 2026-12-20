@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Typed text submission, fully legible).
+2. **Question Available:** Yes (Question text explicitly provided).
+3. **Complete Submission:** Yes (Prompt states: "This is the complete submission." Conclusion is present).
+4. **Topic Match:** Asked = [Fluid Mosaic Model and mechanisms of membrane transport] | Answer = [Singer and Nicolson, phospholipid bilayer, peripheral/integral proteins, passive/facilitated diffusion, active transport, endocytosis/exocytosis] | Match = [Yes].
+
+***
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Zoology Optional Paper II, Section A (Cell Biology)
+- **Topic:** Fluid Mosaic Model & Membrane Transport Mechanisms
+- **Marks/Limit:** 10 Marks / 150 Words
+- **Directive:** Describe (Outline structural components and physiological transport mechanisms with molecular precision)
+- **Sub-Parts:** 2 explicit sub-parts: (1) Fluid Mosaic Model architecture; (2) Mechanisms of membrane transport.
+- **Diagram & Binomial/Pathway Audit:** Candidate correctly cites Singer and Nicolson (1972) and outlines structural classes and transport modes, but *omits* a labelled diagram schematic of the fluid-mosaic bilayer (lipid asymmetry, cholesterol buffering, integral transmembrane domains) and molecular transport machinery details ($Na^+/K^+$ ATPase pump stoichiometry, channel kinetics).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Average Baseline)*
+- **Breakdown:** Demand: `1.4/2.5`, Accuracy: `1.2/2.0`, Analysis: `1.3/2.5`, Evidence: `0.8/1.5`, Clarity: `0.6/1.0`, Synthesis: `0.2/0.5`
+- **Tags (`03`):** `[Missing Labelled Diagram]`, `[Missing P1-P2 Bridge]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately attributes the model to S.J. Singer and G.L. Nicolson (1972) and correctly characterizes the phospholipid bilayer as a two-dimensional quasi-fluid matrix.
+- **Body & Mechanism:** Clearly separates peripheral (extrinsic) and integral (intrinsic/transmembrane) proteins. Outlines passive transport, facilitated diffusion, active transport, and bulk transport (endocytosis/exocytosis) at a headline level. However, the answer reads like an introductory General Studies biology response rather than an advanced UPSC Zoology Optional script: it lacks quantitative or molecular details such as membrane lipid asymmetry (phosphatidylserine inner leaflet vs. phosphatidylcholine outer leaflet), cholesterol's role in modulating fluidity at varying temperatures, specific channel kinetics, or primary vs. secondary active transport stoichiometry ($3Na^+ : 2K^+ / ATP$).
+- **Conclusion:** Ends abruptly with a standard summary statement without linking cellular transport mechanisms to broader physiological contexts (e.g., Paper I renal counter-current transport or Paper II nerve action potential propagation).
+
+---
+
+### 4. Missed High-Yield Zoology Additions
+1. **Membrane Architecture Details:** Explicit mention of lipid asymmetry, cholesterol molecules intercalating between fatty acyl chains to regulate microviscosity, and glycolipids forming the glycocalyx.
+2. **Active Transport Stoichiometry:** Detailed mechanism of the $Na^+/K^+$ ATPase electrogenic pump ($3 Na^+$ out, $2 K^+$ in per ATP hydrolyzed).
+3. **P1 ↔ P2 Bridge:** Connecting membrane transport proteins and lipid composition to Paper I physiological adaptations (e.g., homeoviscous adaptation in poikilotherms modifying fatty acid unsaturation ratios).
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always include a clean, fully labelled cross-sectional diagram of the fluid mosaic model showing polar head groups, hydrophobic tails, integral/peripheral proteins, cholesterol, and carbohydrate chains.
+  2. Differentiate between primary active transport (direct ATP hydrolysis) and secondary active transport (symporters/antiporters driven by electrochemical gradients).
+  3. Avoid surface-level prose; incorporate precise biochemical terminology (e.g., transmembrane $\alpha$-helices, lipid rafts, integral domain gating).
+- **Diagram & Pathway Blueprint:** 
+  - *Box Diagram:* Draw a horizontal bilayer with circular polar heads pointing outward and wavy hydrophobic tails pointing inward. Label: (1) Phospholipid head & fatty acid tail, (2) Cholesterol molecules embedded in core, (3) Transmembrane $\alpha$-helical integral protein, (4) Peripheral protein, (5) Oligosaccharide chain attached to glycoprotein forming glycocalyx.
+- **5-Min Drill:** Practice sketching and labeling the fluid-mosaic bilayer alongside a comparative transport table (Passive vs. Facilitated vs. Active vs. Bulk) in under 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+
+```json
+{"status":"rated","paper":"ZOO-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.2},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

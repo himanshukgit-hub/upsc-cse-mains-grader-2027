@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No.
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (explicitly stated: "This is the complete submission.").
+- **4. Topic Match (`off_topic` -> ALL `0`):** Asked=[Précis of passage on urban heat islands and passive cooling] | Answer=[Précis of passage on urban heat islands and passive cooling] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 — Précis Writing (`75 Marks`)
+- **Passage Length:** 240 words
+- **Target Précis Length (`~1/3rd`):** ~80 words (Acceptable zone: `72 – 92 words`)
+- **Candidate Word Count:** 118 words (`+47.5%` overflow over the 80-word target)
+- **Voice & Format:** 3rd-person maintained initially, but breached by 1st-person personal opinion (`"In my opinion, we must stop..."`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** 
+  - `Q3_CopyPaste=[N]` (Synthesized into own words, though structure tracks the original).
+  - `Q3_Overflow>25%=[Y]` (118 words vs 80 target = `+47.5%` overflow, triggering the strict word-limit overflow guardrail).
+  - **1st-Person Breach:** Candidate inserted personal opinion (`"In my opinion, we must stop building..."`), violating the mandatory 3rd-person rule.
+- **Observed Flaws:** 
+  1. Severe word-limit overflow (`118 words` against ~80-word target).
+  2. Insertion of personal opinion/prescriptive 1st-person phrasing (`In my opinion, we must stop...`).
+  - `FlawsCount = 2` -> **Hard Cap for 2+ flaws:** Max `35 / 75`.
+- **Final Score:** **`24.0 / 75`** (Capped by Précis Overflow & 1st-Person Violation Guardrail `<= 35%`)
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `9.0 / 25.0`
+  - Word-Limit Compliance (`~1/3rd`): `3.0 / 15.0` (Severe overflow)
+  - Own Words & 3rd-Person Voice: `4.0 / 20.0` (Incurred 1st-person penalty)
+  - Coherence, Flow & Grammar: `8.0 / 15.0`
+- **Tags:** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Core Content & Condensation:** The candidate captures the primary cause (concrete/asphalt heat trapping), the physiological consequence (heat stress), and the mitigation strategies (reflective roofs, permeable pavements, water bodies). However, at 118 words, it is far too long for an 80-word target based on a 240-word source.
+2. **Précis Constraints & Voice:** A major penalty is incurred because the candidate abandons objective 3rd-person reporting to inject personal opinion (*"In my opinion, we must stop..."*). Précis writing requires strict adherence to reported, neutral facts without editorializing.
+3. **Grammar & Flow:** The sentence structures are grammatically correct and flow smoothly, but fail length discipline and objective register requirements.
+
+---
+
+### 4. Model Précis Rewrite (~80 Words)
+> Dense concrete and asphalt trap solar radiation in cities, creating urban heat islands that impair nocturnal cooling and elevate heat-stress risks. Surging air-conditioning demand further exacerbates ambient temperatures. Mitigating this cycle requires passive cooling strategies, including high-albedo reflective roofs, permeable pavements, expanded tree canopies, and strict zoning protections for water bodies and wind corridors. When integrated into municipal codes, such cost-effective measures reduce energy consumption and build urban climate resilience. *(78 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Strictly Obey the 1/3rd Word Target:** Always calculate the exact word limit before writing and edit ruthlessly to stay within $\pm 10\%$ of the target.
+2. **Eliminate Personal Pronouns:** Never use `I`, `we`, `our`, or `my opinion`. Maintain an objective 3rd-person narrative throughout.
+3. **Omit Redundant Details:** Condense lists of examples into categorical summaries to prevent word-count bloat.
+
+- **5-Min Drill:** Practice reducing 300-word passages down to exactly 100 words in 15 minutes while stripping out all subjective commentary.
+
+---
+JSON Math Check: Final_Score=24.0, Max=75 -> target_r=(24.0/75)*4 = 1.28
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.28},{"criterion":"accuracy","weight":20,"rating":1.28},{"criterion":"analysis","weight":25,"rating":1.28},{"criterion":"evidence","weight":15,"rating":1.28},{"criterion":"clarity","weight":10,"rating":1.28},{"criterion":"synthesis","weight":5,"rating":1.28}]}
+```

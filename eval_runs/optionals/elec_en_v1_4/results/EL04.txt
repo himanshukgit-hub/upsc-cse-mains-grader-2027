@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text input / transmission. (`Pass`)
+2. **Question Available:** Valid UPSC Electrical Engineering Optional question present. (`Pass`)
+3. **Complete Submission:** `3a: Yes` (*"This is the complete submission."* provided), `3b: Yes`. (`Pass`)
+4. **Topic Match & Fabrication Guard:** 
+   - Asked=[SLG fault current calculation for a synchronous generator using symmetrical components] | Answer=[Uses symmetrical components formula for fault current with per-unit base conversion] | Match=[Yes].
+   - **Fabrication Check:** The candidate correctly identifies symmetrical components ($X_1, X_2, X_0$) and base current concepts, but commits **fatal physics conceptual inversions** (claiming SLG networks are in *parallel* instead of *series*, which is the LLG fault configuration, and missing the $\sqrt{3}$ factor in $I_{base}$ while using $3I_{a1}$ formula) and a **fatal magnitude slip** ($I_f = 3I_{a1}$ factor forgotten entirely).
+   - *Guardrail Applied:* **Guardrail #3 (Fatal Conceptual / Equation Fabrication)** & **Guardrail #5 (Post-Sum Clamps)**. Per Gate 4 / Guardrail #3 rules, because this is genuine EE content (`Match=Yes`), it is graded strictly under Tier 1 / Fatal Conceptual Error (`1.5–5.0 / 15`), **NEVER** `0.0`.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper II, Section B (`Power Systems: Analysis & Control / Symmetrical Components & Faults`).
+- **Topic:** Single-Line-to-Ground (SLG) Fault Analysis on a Synchronous Generator.
+- **Marks:** 15 Marks.
+- **Directive:** Calculate fault current in Amperes.
+- **Sub-Parts:** Single numerical task (Sequence reactances $\to$ Fault current in pu $\to$ Base conversion $\to$ Fault current in kA).
+- **Audit:** Sequence connection inverted (said parallel instead of series); factor $3$ omitted in SLG fault current ($I_f = 3I_{a1}$); $I_{base}$ computed without $\sqrt{3}$ ($S_{base}/V_{base}$ instead of $S_{base}/(\sqrt{3}V_{base})$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`3.5 / 15`** (Tier 1: Fatal Conceptual / Equation Inversion, clamped strictly under Guardrail #3: `1.5–5.0 / 15`).
+- **Breakdown:** 
+  - Sequence network topology & setup: `0.5 / 3.0` (Inverts SLG series connection to parallel).
+  - Per-unit fault current derivation ($I_{a1}$ and $I_f$): `1.0 / 5.0` (Omits factor 3; incorrect equivalent impedance).
+  - Base current calculation & Amperes conversion: `1.0 / 4.0` (Omitted $\sqrt{3}$ in $I_{base}$).
+  - Final units, phasor/sequence diagram & physical verification: `1.0 / 3.0` (Units stated as kA, but value is physically invalid due to formula errors).
+- **Tags:** `[Equation Fabrication / Conceptual Inversion]`, `[Sign / pu / Base Slip]`, `[Missing Sequence Network Diagram]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Sequence Network Connection:** For an SLG fault on phase $a$, the positive, negative, and zero sequence networks must be connected in **series** ($I_{a1} = I_{a2} = I_{a0} = V_f / (Z_1 + Z_2 + Z_0)$), *not* parallel (which governs Double Line-to-Ground / LLG faults).
+2. **Fault Current in pu:**
+   - Correct equivalent positive-sequence current: $I_{a1} = \frac{1.0}{j(0.25 + 0.25 + 0.08)} = \frac{1.0}{j0.58} = -j1.724\text{ pu}$.
+   - Correct SLG fault current: $I_f = 3 I_{a1} = 3 \times (-j1.724) = -j5.172\text{ pu}$.
+   - *(Candidate error: used parallel combination $X_1 \parallel X_2 \parallel X_0 = 0.0488\text{ pu}$, yielding $20.5\text{ pu}$, and completely omitted the factor of $3$).*
+3. **Base Current Calculation:**
+   - $I_{base} = \frac{S_{base}}{\sqrt{3} V_{base}} = \frac{50 \times 10^6}{\sqrt{3} \times 13.8 \times 10^3} = \frac{50,000,000}{23,901.47} = 2091.93\text{ A}$.
+   - *(Candidate error: omitted $\sqrt{3}$, computing $3623.19\text{ A}$)*.
+4. **Final Fault Current in kA:**
+   - Correct $I_f = 5.172\text{ pu} \times 2091.93\text{ A} = 10,826\text{ A} = 10.83\text{ kA}$.
+   - *(Candidate result: $74.28\text{ kA}$ — over 7 times higher than actual due to compounding formula errors).*
+
+---
+
+### 4. Correct Derivation & Reference Solution
+- **Step 1 (Sequence Reactances):**
+  $X_1 = 0.25\text{ pu},\quad X_2 = 0.25\text{ pu},\quad X_0 = 0.08\text{ pu}$.
+- **Step 2 (SLG Fault Sequence Interconnection):**
+  For an SLG fault on phase $a$, positive, negative, and zero sequence networks are connected in **series**:
+  $$Z_{eq} = j(X_1 + X_2 + X_0) = j(0.25 + 0.25 + 0.08) = j0.58\text{ pu}$$
+  $$I_{a1} = I_{a2} = I_{a0} = \frac{V_f}{Z_1 + Z_2 + Z_0} = \frac{1.0\angle 0^\circ}{j0.58} = -j1.7241\text{ pu}$$
+- **Step 3 (Fault Current in pu):**
+  $$I_f = I_a = 3 I_{a1} = 3 \times (-j1.7241) = -j5.1724\text{ pu}$$
+- **Step 4 (Base Current & Ampere Conversion):**
+  $$I_{base} = \frac{S_{base}}{\sqrt{3} V_{base}} = \frac{50 \times 10^6}{\sqrt{3} \times 13.8 \times 10^3} = 2091.93\text{ A}$$
+  $$I_f = 5.1724 \times 2091.93\text{ A} = 10,826\text{ A} = \mathbf{10.83\text{ kA}}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - *Never confuse fault types:* SLG = Series connection of $+,-,0$ networks with $I_f = 3I_{a1}$. LLG = Parallel connection of $-$ and $0$ networks.
+   - *Always include the factor of 3* for SLG faults when computing phase fault current from sequence components ($I_f = I_{a} = I_{a1} + I_{a2} + I_{a0} = 3I_{a1}$).
+   - *Always use $\sqrt{3}$* when calculating 3-phase base current: $I_{base} = S_{base} / (\sqrt{3} V_{base})$.
+2. **Exam Blueprint:** Draw sequence network diagram ($+,-,0$ blocks in series) $\rightarrow$ Write sequence current equation $\rightarrow$ Multiply by 3 $\rightarrow$ Compute $I_{base}$ with $\sqrt{3}$ $\rightarrow$ Box exact kA result.
+3. **5-Min Drill:** For a $100\text{ MVA}$, $33\text{ kV}$ generator with $X_1 = X_2 = 0.2\text{ pu}$ and $X_0 = 0.05\text{ pu}$, calculate SLG fault current in kA. ($Z_{eq} = 0.45\text{ pu}$, $I_{a1} = 2.222\text{ pu}$, $I_f = 6.667\text{ pu}$, $I_{base} = 1749.5\text{ A}$, $I_f = 11.66\text{ kA}$).
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

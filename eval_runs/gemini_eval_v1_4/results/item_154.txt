@@ -1,0 +1,47 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Pixel Sharpness:** `No` (Handwriting is clear, legible script with good contrast).
+2. **Question Available:** `No` — *Conflict Warning:* The prompt instructions and user text state the question is **Question 16 (15 marks): "Critically analyse the impact of the Skill India Mission on enhancing employability and economic development."**, but the attached handwritten images contain **Question 1 ("Explain the importance of the principle of 'complete justice' as outlined in the Indian Constitution... 10M")**. Per instructions, *the attached image content overrides the prompt text* for evaluation, but because the user prompt explicitly requested evaluation of Q16, and the image provides a 10M answer on Article 142 (Complete Justice), this is a **Topic/Question Mismatch**.
+3. **Complete Submission:** `3a. Yes` | `3b. Yes` (`"...toward 'Complete Justice'."`) | `3c. N/A`.
+4. **Essay:** `No` (GS-II answer).
+5. **Topic Match:** `Asked Prompt Topic = Skill India Mission (Q16, 15M) | Image Answer Topic = Constitutional Principle of Complete Justice, Article 142 (Q1, 10M) | Match = No`. 
+   - *Enforcing Off-Topic / Mismatch Protocol:* **STOP IMMEDIATELY**. Do not evaluate or praise the unrelated Art. 142 answer against the Skill India question prompt. State the mismatch clearly.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-II (Polity & Constitution)
+- **Topic Mismatch Detected:** User prompt requested **Skill India Mission (15M)**, whereas the submitted handwritten images answer **Article 142 and "Complete Justice" (10M)**.
+- **Max Marks & Word Count:** 0 / 15 (Mismatch) — *Image evaluates to a 10-marker on Art. 142 if graded independently, but under Exam Mode mismatch rules, score is capped at 0.*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 15`** *(Off-Topic / Question Mismatch)*
+- **5-Dimension Breakdown:** Demand: `0/25` | Accuracy: `0/20` | Analysis: `0/25` | Evidence: `0/15` | Clarity: `0/10` | Synthesis: `0/5`
+- **Pitfall Tags:** `[Syllabus Dumping]`, `[Directive Misread]` *(Image topic completely diverges from the prompt's Skill India Mission demand)*.
+
+---
+
+### 3. Section-by-Section Critique
+- **Mismatch Analysis:** The candidate has uploaded an answer sheet addressing **Article 142 (Complete Justice)** instead of the requested **Skill India Mission (GS-III Economy topic)**. Therefore, no academic evaluation against Q16 can be performed on these images.
+- *Note on Image Quality:* If evaluated strictly as a 10-marker for the Art. 142 question visible in the image, the candidate demonstrates good conceptual recall of landmark SC cases (*Hussainara Khatoon, Puttaswamy, Olga Tellis, M.C. Mehta, Shah Bano, Navtej Johar, Electoral Bonds, DK Basu*), but suffers from a list-heavy structure lacking deep analytical critique of judicial overreach vs. judicial activism.
+
+---
+
+### 4. Missed High-Yield Value Additions (For the Intended Skill India Prompt)
+To properly answer *Skill India Mission (PMKVY, NSDC, NCVET)*:
+- Cite **Periodic Labour Force Survey (PLFS)** data on youth unemployment and formal skill acquisition.
+- Reference **National Education Policy (NEP) 2020** vocational integration.
+- Mention 2nd ARC or Standing Committee recommendations on industry-academia linkage.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+1. **File Verification:** Always ensure the correct uploaded image corresponds to the active question prompt before submission.
+2. **Strict Alignment:** Do not mix up GS-II Polity answers with GS-III Economy prompts.
+3. **Analytical Depth:** Balance statutory/case-law listing with critical evaluation of implementation bottlenecks.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+```json
+{"status":"rated","paper":"GS-II","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

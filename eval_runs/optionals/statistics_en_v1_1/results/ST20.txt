@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean markdown candidate response. (`pass`)
+- **Question Available:** Question provided and fully specified. (`pass`)
+- **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a=Yes`, `3b=Yes`). (`pass`)
+- **Topic Match & Fabrication Guard:** 
+  - `Asked=[Time Series AR(1) stationarity, mean, variance, ACF & Index Numbers Laspeyres, Paasche, Fisher + Reversal Tests] | Answer=[Complete derivation of AR(1) properties & exact commodity index computations with reversal test proofs] | Match=[Yes]`
+  - **Verdict:** Valid high-level candidate submission matching UPSC Statistics Optional syllabus requirements.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Paper II, Section B (Time Series Analysis & Index Numbers)
+- **Topic / Unit:** AR(1) Stationary Processes & Index Number Consistency Tests (Fisher's Ideal Index)
+- **Marks:** 20M (Sub-part (a): 10M, Sub-part (b): 10M)
+- **Audit:** All sums evaluated correctly; formulas for Laspeyres, Paasche, and Fisher indices applied accurately; TRT and FRT ratios simplified cleanly with explicit ratio-form verifications; AR(1) stationarity condition, mean, $\gamma_0$, and $\rho_k$ derived rigorously using backshift operator and difference equations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **19.0 / 20** (Topper Tier)
+- **Breakdown:** 
+  - Sub-part (a) AR(1) derivation: `10.0 / 10` (Rigorously covers backshift operator, causality, mean zero, $\gamma_0 = \frac{\sigma^2}{1-\phi^2}$, and Yule-Walker ACF $\rho_k = \phi^{|k|}$).
+  - Sub-part (b) Index Numbers & Tests: `9.0 / 10` (Accurate summations, index values, and clean ratio-form proof of Fisher's Time and Factor Reversal tests; minor omission of formal index base-shifting discussion, easily overlooked).
+- **Tags (`02`):** `[]` (Zero deduction flags; exceptionally clean, mathematically rigorous submission).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a) AR(1) Process:**
+  - *Stationarity:* $(1 - \phi B)X_t = \varepsilon_t \implies |\phi| < 1$ correctly justified via the unit circle root condition $B = 1/\phi$.
+  - *Moments:* Mean $E[X_t] = 0$ and $\gamma_0 = \frac{\sigma^2}{1-\phi^2}$ derived correctly via infinite moving average representation.
+  - *ACF:* Yule-Walker difference equation solved to yield $\rho_k = \phi^{|k|}$ with full symmetry argument.
+- **Part (b) Index Numbers & Reversal Tests:**
+  - *Summations:* $\sum p_0 q_0 = 190$, $\sum p_1 q_0 = 232$, $\sum p_0 q_1 = 180$, $\sum p_1 q_1 = 219$. All arithmetic checked and verified.
+  - *Indices:* $P_{01}^L = 122.11$, $P_{01}^P = 121.67$, $P_{01}^F = 121.89$.
+  - *Reversal Tests:* Time Reversal Test $P_{01}^F \cdot P_{10}^F = 1$ and Factor Reversal Test $P_{01}^F \cdot Q_{01}^F = \frac{\sum p_1 q_1}{\sum p_0 q_0}$ demonstrated cleanly in ratio form.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*None missing.* The response represents complete, textbook-level rigor expected of a top UPSC Statistics ranker.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this level of algebraic precision and structured notation across all numerical questions.
+  2. Always explicitly state the ratio form for TRT and FRT (as done here) to avoid ambiguity with percentage multipliers.
+  3. Clearly define white noise assumptions $\varepsilon_t \sim WN(0, \sigma^2)$ at the outset of time series problems.
+- **Full-Marks Blueprint:** AR(1) operator definition $\to$ convergence condition $|\phi| < 1 \to$ spectral/moments evaluation $\to$ commodity table construction $\to$ Laspeyres/Paasche/Fisher index formulas $\to$ algebraic cancellation in TRT/FRT.
+- **Next-Attempt Drill (5 Min):** Review MA(1) invertibility and PACF cutoff properties to ensure equal mastery over moving average processes.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

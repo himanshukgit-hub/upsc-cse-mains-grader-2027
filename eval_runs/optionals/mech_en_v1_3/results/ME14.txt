@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility:** Pass (Text transcription clean).
+- **Question Availability:** Pass (Question and candidate answer fully provided).
+- **Complete Submission:** Pass (Candidate explicitly states: *"This is the complete submission."*).
+- **Topic Match & Fabrication Guard:** Asked = *Single-server M/M/1 queue performance metrics ($\rho, L_s, L_q, W_s, W_q$)* | Answer = *M/M/1 queuing formulas and calculations* | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper I, Section B (Industrial Engineering / Operations Research — Queuing Theory).
+- **Topic:** $M/M/1$ Queuing System Performance Measures.
+- **Marks:** 15M.
+- **Sub-Parts:** $\rho, P_0, L_s, L_q, W_s, W_q$.
+- **Audit:** The candidate correctly identifies the $M/M/1$ model parameters ($\lambda = 12/\text{hr}$, $\mu = 15/\text{hr}$), computes utilization $\rho = 0.80$, idle probability $P_0 = 0.20$, expected number of jobs in the system $L_s = 4.0$, and expected queue length $L_q = 3.2$. However, the candidate **completely omits** the calculation of mean time in the system $W_s$, mean waiting time in the queue $W_q$, and the Little's law verification ($W_s = L_s/\lambda, W_q = L_q/\lambda$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.0 / 15** *(Band: Tier 2 / Capped due to Omitted Sub-Part)*
+- **Breakdown:** 
+  - Model Setup & Parameters: `2.0/3.0`
+  - $\rho, P_0, L_s, L_q$ Calculations: `4.0/4.0`
+  - $W_s, W_q$ & Little's Law (Omitted): `1.0/8.0`
+- **Tags:** `[Omitted Sub-Part]`
+- **Guardrail Enforcement:** Guardrail #2 (**Omitted Sub-Part**) applies. The candidate correctly solves the first half of the question ($\rho, L_s, L_q$) but completely omits the second half ($W_s, W_q$ and Little's Law verification). Per instructions, an omitted sub-part hard-overrides the score ceiling to **`<=7.5/15`** (NEVER 8.0–10.5/15!).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Arrival & Service Rates:** $\lambda = 12/\text{hr}$, $\mu = 15/\text{hr}$. Stability condition checked: $\rho = \frac{\lambda}{\mu} = \frac{12}{15} = 0.80 < 1$ (Stable system). **[Correct]**
+2. **Idle Probability:** $P_0 = 1 - \rho = 1 - 0.80 = 0.20$. **[Correct]**
+3. **Expected Jobs in System ($L_s$):** $L_s = \frac{\rho}{1 - \rho} = \frac{0.80}{0.20} = 4.0\text{ jobs}$. **[Correct]**
+4. **Expected Queue Length ($L_q$):** $L_q = \frac{\rho^2}{1 - \rho} = \frac{0.64}{0.20} = 3.2\text{ jobs}$. **[Correct]**
+5. **Mean Time in System ($W_s$) & Queue ($W_q$):** Omitted by candidate. **[Missing Sub-Part]**
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To complete the 15-mark question fully, the remaining parameters must be calculated using Little's Law:
+- **Mean time in the system ($W_s$):**
+  $$W_s = \frac{L_s}{\lambda} = \frac{4.0\text{ jobs}}{12\text{ jobs/hour}} = \frac{1}{3}\text{ hours} = 20\text{ minutes}$$
+  *(Alternatively, via $W_s = \frac{1}{\mu - \lambda} = \frac{1}{15 - 12} = \frac{1}{3}\text{ hr}$)*
+- **Mean waiting time in the queue ($W_q$):**
+  $$W_q = \frac{L_q}{\lambda} = \frac{3.2\text{ jobs}}{12\text{ jobs/hour}} = \frac{4}{15}\text{ hours} = 16\text{ minutes}$$
+  *(Alternatively, via $W_q = W_s - \frac{1}{\mu} = \frac{1}{3} - \frac{1}{15} = \frac{4}{15}\text{ hr}$)*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Read All Sub-Parts:** Never stop after computing $L_q$. Always check the prompt for time-based metrics ($W_s, W_q$).
+2. **Apply Little's Law:** Use $W_s = L_s / \lambda$ and $W_q = L_q / \lambda$ as a fast, reliable cross-check.
+3. **Include Units:** Always append explicit units (`jobs`, `hours`, or `minutes`) to final queuing results.
+
+- **Exam Blueprint:** Model Identification ($M/M/1$) $\rightarrow$ Stability Check ($\rho < 1$) $\rightarrow$ $P_0, \rho \rightarrow L_s, L_q \rightarrow W_s, W_q \rightarrow$ Little's Law verification.
+- **5-Min Drill:** Given $\lambda = 20/\text{hr}, \mu = 30/\text{hr}$, compute $\rho, L_s, L_q, W_s, W_q$ in under 3 minutes. ($\rho = 2/3, L_s = 2, L_q = 4/3, W_s = 1/10\text{ hr}, W_q = 1/15\text{ hr}$).
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.87
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`)
+2. **Question Available (`unresolved - missing question`):** No (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`)
+4. **Topic Match (`off_topic`):** 
+   - Asked = [Slutsky equation derivation, substitution and income effects, Microeconomics Paper I] | Answer = [White dwarf stars, stellar evolution, Chandrasekhar limit, electron degeneracy pressure] | Match = [No]
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Economics Paper I, Section A (Advanced Micro Economics)
+- **Topic:** Consumer Choice & Demand Theory (Slutsky Equation)
+- **Marks/Limit:** 10 Marks / 150 Words
+- **Directive:** Derive
+- **Sub-Parts:** Single analytical derivation of the Slutsky equation (decomposition into substitution and income effects).
+- **Diagram/Equation & Scholar Audit:** Completely irrelevant astronomical text submitted. Zero economic equations, zero graphs, zero consumer theory principles.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10.0` *(Off-Topic / Zero Band)*
+- **5-Dimension Breakdown:** 
+  - Demand (25%): `0.0 / 2.5`
+  - Accuracy (20%): `0.0 / 2.0`
+  - Analysis (25%): `0.0 / 2.5`
+  - Evidence (15%): `0.0 / 1.5`
+  - Clarity (10%): `0.0 / 1.0`
+  - Synthesis (5%): `0.0 / 0.5`
+- **Pitfall Tags:** `[Off-Topic / GS-III/Science Spillover]`, `[Missing Curve / Equation]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** The candidate completely misread or misrouted the question paper, writing an essay on white dwarf stars and the Chandrasekhar limit instead of consumer choice theory.
+- **Body:** Zero mention of utility maximization, Hicksian vs. Marshallian demand functions, Slutsky compensation, or the mathematical differentiation of the expenditure function with respect to price.
+- **Conclusion:** Absent. Total mismatch with UPSC Paper I Microeconomics syllabus requirements.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Mathematical Starting Point:** Marshallian demand $x_i(p, m) = h_i(p, u(p, m))$ where utility $u$ is held constant at target level $u^0$.
+2. **Differentiation with respect to price $p_j$:** Applying the chain rule to obtain $\frac{\partial x_i}{\partial p_j} = \left.\frac{\partial x_i}{\partial p_j}\right|_{u=const} - x_j \frac{\partial x_i}{\partial m}$.
+3. **Economic Interpretation:** Total Price Effect = Substitution Effect ($\le 0$ for own-price via Negative Definiteness of Substitution Matrix) minus Income Effect ($x_j \frac{\partial x_i}{\partial m}$).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Strict adherence to question mapping before writing; ensure the response addresses Advanced Microeconomics.
+  2. Master the formal mathematical proof of the Slutsky equation using Roy's Identity and Shephard's Lemma/Expenditure Minimization.
+  3. Clearly distinguish between Hicksian (compensated) and Marshallian (uncompensated) demand derivatives.
+- **Model Upgrade / Curve Blueprint:** Draw the Slutsky decomposition graph showing original optimum $E_1$, intermediate compensated budget line pivot to $E_2$ (Substitution Effect), and parallel shift to final optimum $E_3$ (Income Effect).
+- **Next-Attempt Drill (5 Min):** Write out the Slutsky equation identity in elasticity form ($\varepsilon_{ij} = \varepsilon_{ij}^c - s_j \eta_i$) and verify the sign conditions for normal, inferior, and Giffen goods.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

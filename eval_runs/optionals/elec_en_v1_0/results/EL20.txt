@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+- Pixel Sharpness / Legibility: Pass (Typed Candidate Answer).
+- Question Available: Pass (Question present).
+- Complete Submission: Pass (`3a=Yes`, `3b=Yes`).
+- Topic Match & Fabrication Guard: Asked = Symmetrical components, 3-phase and SLG fault currents, neutral grounding reactance in power systems (`ELEC P2-B`) | Answer = Exact symmetrical component formulation, per-unit base calculations, sequence network connections, and neutral reactor sizing | Match = Yes.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper II, Section B (`Power Systems: Analysis & Control / Symmetrical Faults`).
+- **Topic:** Symmetrical Components, 3-Phase vs SLG Fault Currents, Neutral Grounding Reactance.
+- **Marks:** `20M` (Sub-parts a & b).
+- **Directives:** Compute fault currents in pu and Amperes; determine minimum neutral grounding reactance $X_n$ in pu and Ohms.
+- **Audits:** Per-unit base conversion ($I_{base}$ and $Z_{base}$), sequence network connections ($+$, $-$, $0$), series SLG network formula, inequality condition for $X_n$, units, and boxed results verified.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20` (Topper / Full Rigor)
+- **Breakdown:** 
+  - Base quantities & 3-phase fault (`5.0/5`)
+  - SLG fault currents in pu & Amperes + physical check (`7.0/7`)
+  - Neutral grounding reactance $X_n$ derivation & conversion (`7.0/8`)
+- **Tags (`02`):** None (Flawless derivation, clean sequence network logic, and rigorous inequality condition).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Base Quantities ($S_{base} = 50\text{ MVA}$, $V_{base} = 13.8\text{ kV}$):**
+   - $I_{base} = \frac{50\times 10^6}{\sqrt{3}\times 13.8\times 10^3} = 2091.85\text{ A}$. Correct.
+   - $Z_{base} = \frac{V_{base}^2}{S_{base}} = \frac{13.8^2}{50} = 3.8088\,\Omega$. Correct.
+2. **3-Phase Symmetrical Fault ($I_{f,3ph}$):**
+   - Only positive-sequence network active: $I_{a1} = \frac{1.0}{j0.25} = -j4.0\text{ pu}$.
+   - $I_{f,3ph} = 4.0\text{ pu} \times 2091.85\text{ A} = 8367.4\text{ A} = 8.367\text{ kA}$. Correct.
+3. **Solid SLG Fault ($I_{f,SLG}$):**
+   - Sequence networks connected in series: $I_{a1} = I_{a2} = I_{a0} = \frac{1.0}{j(0.25 + 0.25 + 0.08)} = \frac{1.0}{j0.58} = -j1.7241\text{ pu}$.
+   - $I_{f,SLG} = 3 I_{a1} = -j5.1724\text{ pu}$ (magnitude $5.1724\text{ pu}$).
+   - In Amperes: $5.1724 \times 2091.85\text{ A} = 10819.9\text{ A} = 10.82\text{ kA}$. Correct.
+   - Physical check ($I_{f,SLG} > I_{f,3ph}$ because $X_0 < X_1$) is stated and verified. Correct.
+4. **Minimum Neutral Grounding Reactance ($X_n$):**
+   - Effective zero-sequence reactance with neutral reactor $X_n$: $X_{0,eff} = X_0 + 3X_n = 0.08 + 3X_n$.
+   - Total sequence impedance sum: $X_{1} + X_{2} + X_{0,eff} = 0.25 + 0.25 + 0.08 + 3X_n = 0.58 + 3X_n$.
+   - Condition: $|I_{f,SLG}| \le |I_{f,3ph}| \implies \frac{3}{0.58 + 3X_n} \le 4.0 \implies 0.58 + 3X_n \ge 0.75 \implies 3X_n \ge 0.17 \implies X_n \ge 0.05667\text{ pu}$.
+   - In Ohms: $0.05667 \times 3.8088\,\Omega = 0.2158\,\Omega$. Correct.
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's solution is exemplary. For completeness, the underlying sequence network equation for SLG fault is:
+$$I_{a1} = I_{a2} = I_{a0} = \frac{V_f}{Z_1 + Z_2 + Z_0 + 3Z_n}$$
+When $Z_n = jX_n$, the denominator becomes $j(X_1 + X_2 + X_0 + 3X_n)$. Equating the SLG fault magnitude to the 3-phase fault magnitude gives:
+$$\frac{3}{\sum X_{seq} + 3X_n} \le \frac{1}{X_1} \implies 3X_1 \le \sum X_{seq} + 3X_n$$
+Substituting values ($3(0.25) \le 0.58 + 3X_n \implies 0.75 \le 0.58 + 3X_n \implies X_n \ge 0.0567\text{ pu}$), which matches the candidate's rigorous inequality derivation.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw the explicit sequence network interconnection diagram ($+$, $-$, $0$ in series for SLG) to secure full diagrammatic credit.
+  2. Clearly label the phase angle ($\angle -90^\circ$ or $-j$) for phasor currents in Amperes.
+  3. Include a concluding sentence explaining why solid SLG faults often exceed 3-phase faults in ungrounded or solidly grounded generators with low zero-sequence reactance.
+- **Full-Marks Blueprint:**
+  - Base calculations ($\text{MVA}$ and $\text{kV}$ to $I_{base}$ and $Z_{base}$).
+  - Positive-sequence network for 3-phase fault.
+  - Series sequence connection for SLG fault + phase current calculation.
+  - Inequality formulation introducing $3X_n$ into the zero-sequence path.
+  - Conversion of pu reactance to physical Ohms.
+- **5-Min Drill:** Practice boundary conditions for double-line (LL) and double-line-to-ground (LLG) faults to ensure rapid recall of sequence network parallel/series interconnections.
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

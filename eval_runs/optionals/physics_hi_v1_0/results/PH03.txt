@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+- Pixel Sharpness (`pending - illegible`): No (`3a: Yes`, `3b: Yes`).
+- Question Available (`unresolved - missing question`): No.
+- Complete Submission (`pending - incomplete submission`): Yes.
+- Topic Match & Fabrication Guard (`off_topic`): 
+  `Asked = [Simple harmonic oscillator differential equation and conservation of mechanical energy] | Answer = [Harmonic oscillator differential equation and energy conservation with sign/cosh anomalies] | Match = [Yes]`
+  **Fabrication Guard Check:** उम्मीदवार ने प्रश्न का उत्तर सरल आवर्त गति के समीकरण और ऊर्जा संरक्षण से संबंधित दिया है, यद्यपि इसमें प्रत्यानयन बल का चिह्न ($F = +kx$) और हाइपरबोलिक हल ($\cosh, \sinh$) जैसी गंभीर वैचारिक त्रुटियां/गढ़े हुए पद मौजूद हैं। निर्देशानुसार **`Match=Yes`** है, अतः `0.0` अंक न देकर **Tier 1 (Fatal Conceptual / Fabricated Law)** के अंतर्गत अंक प्रदान किए जाएंगे।
+
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80.
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I, खंड A (चिरसम्मत यांत्रिकी)
+- **विषय:** सरल आवर्त दोलक (SHM) - गति समीकरण और ऊर्जा संरक्षण
+- **अंक:** 10M
+- **OCR ऑडिट:** समीकरणों और चिह्नों का पठन स्पष्ट है। FBD (मुक्त-पिंड आरेख) और विस्थापन की दिशा दर्शाने वाला आरेख पूरी तरह अनुपस्थित है।
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `2.0 / 10` (Tier 1: घातक वैचारिक / गढ़ा नियम)
+- **Step-Marking Breakdown:**
+  - मूल संकल्पना व प्रश्न प्रयास (`Match=Yes`): `+2.0`
+  - प्रत्यानयन बल एवं अवकल समीकरण (`F = +kx` चिह्न दोष): `0.0`
+  - भौतिक हल व ऊर्जा व्यंजक (`cosh/sinh` तथा ऋणात्मक U): `0.0`
+- **सक्रिय गार्डरेल:** `[Fatal Conceptual / Fabricated Law]` (गार्डरेल #1) व `[Missing Diagram / FBD]`।
+- **त्रुटि टैग:** 
+  1. `[Fatal Conceptual / Fabricated Law]`
+  2. `[Missing Diagram / FBD]`
+  3. `[Sign / Dimensional / Arithmetic Slip]`
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **स्थापना व बल:** अभ्यर्थी ने प्रत्यानयन बल को $F = +kx$ (धनात्मक/विस्थापन की दिशा में) लिखा है, जो कि भौतिक रूप से गलत है। प्रत्यानयन बल हमेशा विस्थापन के विपरीत दिशा में ($F = -kx$) होता है ताकि निकाय साम्यावस्था की ओर लौटे।
+2. **अवकल समीकरण व हल:** गलत बल के कारण समीकरण $m\ddot{x} - kx = 0$ प्राप्त हुआ, जिसके दोलनशील हल के स्थान पर हाइपरबोलिक फलन $x(t) = A\cosh(\omega_0 t)$ का उपयोग किया गया है। यह परिबद्ध सरल आवर्त गति (SHM) के लिए अमान्य है, क्योंकि $\cosh$ समय के साथ अनंत की ओर बढ़ता है।
+3. **ऊर्जा संरक्षण:** स्थितिज ऊर्जा में ऋणात्मक चिह्न ($U = -\frac{1}{2}kA^2\cosh^2$) और कुल ऊर्जा का गलत व्यंजक भौतिक नियमों के विपरीत है।
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **सही दृष्टिकोण:**
+  1. FBD आरेख बनाएं जिसमें विस्थापन $x$ और प्रत्यानयन बल $F = -kx$ विपरीत दिशा में हों।
+  2. न्यूटन के द्वितीय नियम से: $m\frac{d^2x}{dt^2} = -kx \implies \frac{d^2x}{dt^2} + \omega_0^2 x = 0$, जहाँ $\omega_0 = \sqrt{k/m}$।
+  3. व्यापक हल: $x(t) = A\cos(\omega_0 t + \phi)$।
+  4. गतिज ऊर्जा: $K = \frac{1}{2}m\dot{x}^2 = \frac{1}{2}m\omega_0^2 A^2 \sin^2(\omega_0 t + \phi)$।
+  5. स्थितिज ऊर्जा: $U = \int_0^x kx' dx' = \frac{1}{2}kx^2 = \frac{1}{2}kA^2 \cos^2(\omega_0 t + \phi)$।
+  6. कुल ऊर्जा: $E = K + U = \frac{1}{2}kA^2 (\sin^2\theta + \cos^2\theta) = \frac{1}{2}kA^2 = \text{नियत}$ ($\frac{dE}{dt} = 0$)।
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रत्यानयन बल में हमेशा ऋणात्मक चिह्न ($F = -kx$) का प्रयोग करें क्योंकि यह पुनर्संस्थापक (restoring) बल है।
+  2. परिबद्ध दोलनों के लिए त्रिकोणमितीय फलनों ($\sin, \cos$) का उपयोग करें, न कि हाइपरबोलिक फलनों ($\sinh, \cosh$) का।
+  3. ऊर्जा संरक्षण सिद्ध करते समय स्पष्ट करें कि गतिज और स्थितिज ऊर्जा का योग समय पर निर्भर नहीं करता ($dE/dt = 0$)।
+- **पूर्णांक खाका:** सही बल और अवकल समीकरण स्थापना (`3.0`), सही त्रिकोणमितीय हल (`3.0`), ऊर्जा व्यंजक एवं $dE/dt = 0$ (`3.5`), FBD आरेख (`0.5`) $\to$ `10M`।
+- **अगला अभ्यास (5 Min):** एक क्षैतिज स्प्रिंग-द्रव्यमान निकाय के लिए लैग्रांजियन $L = \frac{1}{2}m\dot{x}^2 - \frac{1}{2}kx^2$ लिखकर यूलर-लैग्रांज समीकरण से SHM का गति समीकरण पुनः व्युत्पन्न करें।
+
+```json
+{"status":"rated","paper":"PHY-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

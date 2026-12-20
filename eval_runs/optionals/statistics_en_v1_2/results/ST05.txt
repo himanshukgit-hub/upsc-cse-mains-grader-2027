@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` — text submission is fully legible).
+2. **Question Available (`unresolved - missing question`):** No (`Yes` — question text is fully specified).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` — explicitly flagged as `"This is the complete submission."`).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - `Asked=[Joint PDF of U = X_1 + X_2 and V = X_1/(X_1+X_2) using Jacobian method and proving independence] | Answer=[Used direct transformation / skipped Jacobian step] | Match=[Yes]`
+   - *Fabrication Guard:* Addressed the correct Statistics topic (`Match=Yes`). Evaluated under Guardrail #2 (`[Unjustified Step / Magic Jump]`).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper I, Section A (Probability & Distributions)
+- **Topic:** Bivariate Transformations, Jacobian Method & Stochastic Independence
+- **Marks:** 10M
+- **Directive:** Derive joint PDF using Jacobian method & prove independence
+- **Sub-Parts:** (1) Joint PDF derivation via Jacobian, (2) Independence verification
+- **Audit:** Candidate skipped the explicit Jacobian matrix determinant computation and boundary mapping, invoking the result directly.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10`  
+- **Band:** Tier 2: Capped / Major Gap (`<=4.5/10` for `[Unjustified Step / Magic Jump]` + `[Missing Regularity / Assumption / Table / Diagram]`)
+- **Breakdown:** Setup & joint density (`2.5/3.0`), Jacobian computation (`0.0/3.0` — skipped), support mapping (`0.5/2.0`), independence conclusion (`1.0/2.0`).
+- **Pitfall Tags:** `[Unjustified Step / Magic Jump]`, `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Joint Density Setup:** Correctly stated $f(x_1, x_2) = \lambda^2 e^{-\lambda(x_1+x_2)}$ for $x_1 > 0, x_2 > 0$.
+2. **Transformation & Jacobian Step:** The candidate wrote *"by standard transformation properties... we immediately obtain"*, completely omitting the mandatory Jacobian method steps: inverting $x_1 = uv, x_2 = u(1-v)$, computing the determinant $J = \det \begin{pmatrix} v & u \\ 1-v & -u \end{pmatrix} = -u$, and taking the absolute value $|J| = u$. This triggers Guardrail #2 (`[Unjustified Step / Magic Jump]`).
+3. **Support Mapping & Independence:** While the factored form $f_{U,V}(u,v) = [\lambda^2 u e^{-\lambda u}] \cdot [1]$ for $u>0, v\in(0,1)$ implies independence, rigorous proof requires verifying that the joint support factorizes into a Cartesian product of marginal supports $A_U \times A_V = (0,\infty) \times (0,1)$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`10/10`), the solution must explicitly follow these steps:
+1. **Transformations & Inverse:** Let $U = X_1 + X_2$ and $V = \frac{X_1}{X_1 + X_2}$. Solving for $X_1$ and $X_2$:
+   $$X_1 = UV, \quad X_2 = U(1 - V)$$
+2. **Jacobian Determinant:**
+   $$J = \frac{\partial(X_1, X_2)}{\partial(U, V)} = \det \begin{pmatrix} \frac{\partial X_1}{\partial U} & \frac{\partial X_1}{\partial V} \\ \frac{\partial X_2}{\partial U} & \frac{\partial X_2}{\partial V} \end{pmatrix} = \det \begin{pmatrix} V & U \\ 1-V & -U \end{pmatrix} = -UV - U(1-V) = -U$$
+   Thus, the Jacobian determinant absolute value is $|J| = U$.
+3. **Transformed Support:** Since $X_1 > 0$ and $X_2 > 0$, we have $U = X_1 + X_2 > 0$ and $V = \frac{X_1}{X_1+X_2} \in (0,1)$. The support is $S_{U,V} = (0,\infty) \times (0,1)$, which is a Cartesian product space.
+4. **Joint PDF & Independence:**
+   $$f_{U,V}(u,v) = f_{X_1,X_2}(uv, u(1-v)) \cdot |J| = \lambda^2 e^{-\lambda(uv + u(1-v))} \cdot u = (\lambda^2 u e^{-\lambda u}) \cdot (1)$$
+   Since $f_{U,V}(u,v) = g(u)h(v)$ where $g(u) = \lambda^2 u e^{-\lambda u} I_{(0,\infty)}(u)$ is a $\text{Gamma}(2,\lambda)$ density and $h(v) = 1 \cdot I_{(0,1)}(v)$ is a $\text{Uniform}(0,1)$ density, **$U$ and $V$ are independent**.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never skip the explicit $2 \times 2$ Jacobian determinant matrix setup and absolute value $|J| = u$.
+  2. Explicitly substitute $x_1$ and $x_2$ back into the joint density expression.
+  3. Formally state and verify product support $A_U \times A_V$ to justify independence.
+- **Full-Marks Blueprint:** Define $U, V \to$ Write inverse relations $x_1(u,v), x_2(u,v) \to$ Compute $J = \det(\partial \mathbf{x}/\partial(u,v)) \to$ Substitute into $f_{U,V} = f(x_1,x_2)|J| \to$ Factorize into $g(u)h(v)$ over product support $\to$ Box final conclusion.
+- **Next-Attempt Drill (5 Min):** Rederive the joint PDF of $U = X_1 + X_2$ and $V = X_1 / (X_1 + X_2)$ when $X_1, X_2$ are i.i.d. $\text{Exponential}(\lambda_1, \lambda_2)$ with different parameters (where $U$ and $V$ are *not* independent).
+
+---
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

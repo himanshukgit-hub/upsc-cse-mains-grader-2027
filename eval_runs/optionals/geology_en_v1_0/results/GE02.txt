@@ -1,0 +1,12 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully legible).
+2. **Question Available:** `No` (Question text is explicitly provided in the prompt).
+3. **Complete Submission:** `Yes` (`"This is the complete submission."` flag present; answer concludes).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `Forsterite-Diopside-Silica ternary phase system and basaltic differentiation (Geology P2, Igneous Petrology)` | Answer = `Eukaryotic transcription, mRNA processing, translation, and CRISPR-Cas9 gene editing (Cell/Molecular Biology)` | Match = `No`.
+
+*Stop condition triggered:* **Topic Match = No (`off_topic`)**. Skipping Headings 1–5 and emitting the mandatory ALL-ZERO off-topic JSON block.
+
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

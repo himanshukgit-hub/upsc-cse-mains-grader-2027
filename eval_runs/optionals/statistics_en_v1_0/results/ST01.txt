@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — text is fully readable.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — question is explicitly stated as Chebychev's inequality and WLLN.
+3. **Complete Submission (`pending - incomplete submission`):** 3a: No, 3b: Yes (`This is the complete submission.` is provided, ends cleanly).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = `Chebychev's inequality and WLLN for i.i.d. random variables (Statistics Optional Paper I)` 
+   - Answer = `Gupta Empire's provincial administration, Bhuktis, Uparikas, Vishayas, land grants, Agrahara` 
+   - Match = `No` (Completely unrelated academic subject — History instead of Statistics).
+   - **Action:** Stop grading, assign `0 / 10`, emit ONLY the all-zero JSON.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Paper I, Section A (Probability & Limit Theorems)
+- **Topic:** Chebychev's Inequality & Weak Law of Large Numbers (WLLN)
+- **Marks:** 10M
+- **Directive:** State and Prove + Deduce WLLN
+- **Table / Diagram / OCR Audit:** Zero statistical content present. The candidate has answered an entirely different subject (Ancient Indian History — Gupta administration).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **Step-Marking Breakdown:** 
+  - Statement of Chebychev's Inequality: `0.0 / 3.0`
+  - Proof of Chebychev's Inequality: `0.0 / 3.0`
+  - Deduction of WLLN for i.i.d. random variables: `0.0 / 4.0`
+- **Tags:** `[Off-Topic]`, `[Match=No]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Regularity & Setup:** The candidate failed to provide any statistical definitions, random variable formulations, expectation operators, or variance properties required for Chebychev's inequality.
+- **Derivation / Moments Check:** The response entirely discusses historical administrative divisions (Bhuktis, Uparikas, Vishayas) and land tenure systems (Agrahara, Brahmadeya), which bear no mathematical or conceptual relation to probability limit theorems.
+- **Final Statistic Check:** No mathematical expression, inequality bound, or convergence mode (in probability $\xrightarrow{p}$) is derived.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To answer this question correctly:
+1. **Chebychev's Inequality:** Let $X$ be a random variable with finite mean $\mu = E[X]$ and finite variance $\sigma^2 = \text{Var}(X) < \infty$. Then for any $\epsilon > 0$:
+   $$P(|X - \mu| \ge \epsilon) \le \frac{\sigma^2}{\epsilon^2}$$
+   *Proof:* Using Markov's inequality on non-negative random variable $Y = (X-\mu)^2$:
+   $$P(|X-\mu| \ge \epsilon) = P((X-\mu)^2 \ge \epsilon^2) \le \frac{E[(X-\mu)^2]}{\epsilon^2} = \frac{\sigma^2}{\epsilon^2}$$
+2. **Deduction of WLLN:** Let $X_1, X_2, \dots, X_n$ be i.i.d. random variables with finite mean $\mu$ and finite variance $\sigma^2 < \infty$. Let $\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i$. Then $E[\bar{X}_n] = \mu$ and $\text{Var}(\bar{X}_n) = \frac{\sigma^2}{n}$. Applying Chebychev's inequality to $\bar{X}_n$:
+   $$P(|\bar{X}_n - \mu| \ge \epsilon) \le \frac{\text{Var}(\bar{X}_n)}{\epsilon^2} = \frac{\sigma^2}{n \epsilon^2}$$
+   Taking the limit as $n \to \infty$:
+   $$\lim_{n \to \infty} P(|\bar{X}_n - \mu| \ge \epsilon) = 0$$
+   Thus, $\bar{X}_n \xrightarrow{p} \mu$ (Weak Law of Large Numbers).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Verify question paper numbering before writing answers to prevent answering History in a Statistics Optional examination.
+  2. State exact regularity conditions ($E[X^2] < \infty$ for Chebychev; i.i.d. with finite mean and variance for WLLN).
+  3. Clearly show the application of Markov's inequality followed by the limit transition as $n \to \infty$.
+- **Full-Marks Blueprint:** Definition & assumptions $\to$ Indicator/integral splitting for Markov $\to$ Substitution for Chebychev $\to$ Mean and variance calculation for sample mean $\bar{X}_n \to$ Squeeze theorem / limit as $n \to \infty$ proving convergence in probability.
+- **Next-Attempt Drill (5 Min):** Write out from memory the statement and 4-line proof of Chebychev's inequality and its immediate application to $\bar{X}_n$ for Chebychev's WLLN.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

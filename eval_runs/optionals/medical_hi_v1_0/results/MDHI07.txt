@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No) — आरेख/पाठ स्पष्ट रूप से पठनीय है।
+2. **Question Available:** No (`unresolved - missing question` = No) — प्रश्न स्पष्ट रूप से उपलब्ध है।
+3. **Complete Submission:** Yes (`pending - incomplete submission` = No) — उम्मीदवार ने पूर्ण उत्तर प्रस्तुत किया है (UPSC शब्द सीमा `150 words` के अनुरूप)।
+4. **Topic Match:** Yes (`off_topic` = No) — उत्तर Hesselbach's triangle की सीमाओं और Direct/Indirect Inguinal Hernia के विभेद से संबंधित है।
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर/खंड:** पेपर I, खंड A (मानव शरीर रचना विज्ञान — Human Anatomy)
+- **विषय:** Hesselbach's Triangle एवं Inguinal Hernia (Direct बनाम Indirect)
+- **अंक/शब्द:** 10 अंक / 150 शब्द
+- **निर्देश (Directive):** सीमाओं का वर्णन कीजिए तथा अंतर स्पष्ट कीजिए
+- **OCR ऑडिट:** उम्मीदवार ने Hesselbach's triangle की सटीक सीमाएँ (Medial, Lateral, Inferior) और तल की संरचना (Fascia transversalis, Conjoint tendon) सही लिखी हैं। **परंतु, प्रश्न के दूसरे भाग (Direct और Indirect Inguinal Hernia में अंतर) को पूरी तरह छोड़ दिया गया है।**
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:** `OmittedSubPart=Y` (`Indirect/Direct Hernia अंतर` गायब है) | `P1_Pathophys/Clinical(2+)=N` (केवल एनाटॉमी है, कोई नैदानिक/शल्य सहसंबंध नहीं) | `P2_Diagram/Flowchart=N` | `P3_P1P2_Clinical=N` | `P4_2024_27=N` -> `MissingCount = 4` (`P1..P4` सभी `N`) -> **Active Cap = `<= 4.0 / 10`** (Guardrail #2: Omitted Sub-Part और Guardrail #5 के अनुसार)।
+- **अंतिम अंक (Final Score):** **3.5 / 10** (बैंड: निम्न / कैपेड) | **विभाजन:** `Demand: 1.0, Accuracy: 1.2, Analysis: 0.5, Evidence: 0.3, Clarity: 0.3, Synthesis: 0.2` (कुल योग = 3.5)
+- **टैग (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` (हर्निया के प्रकारों का अंतर पूर्णतः अनुपस्थित)
+  - `[Missing Diagram / Flowchart]` (त्रिकोण का ASCII/रेखा आरेख नहीं बनाया गया)
+  - `[Monolithic / Superficial]` (केवल सीमाओं की पाठ्यपुस्तक सूची, शल्य महत्व अधूरा)
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** Hesselbach's triangle की परिभाषा एवं वंक्षण नाल में इसका स्थान सही ढंग से प्रस्तुत किया गया है।
+- **मुख्य भाग:** सीमाओं का वर्णन (Medial, Lateral, Inferior) बिल्कुल सटीक और शारीरिक रूप से सही है (`linea semilunaris`, `inferior epigastric vessels`, `inguinal ligament`)। **लेकिन प्रश्न का दूसरा मुख्य भाग (Direct और Indirect Inguinal Hernia में अंतर) पूरी तरह गायब है**, जिसके कारण अंक सीधे न्यूनतम सीमा पर आ गए हैं।
+- **निष्कर्ष:** लैप्रोस्कोपिक और ओपन शल्यक्रिया का संक्षिप्त उल्लेख किया गया है, परंतु यह अपर्याप्त है।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु (जो टॉपर स्तर पर होने चाहिए थे)
+1. **डायग्राम:** Hesselbach's triangle को दर्शाने वाला रेखा आरेख (`[आरेख: Inferior epigastric vessels, Rectus abdominis, Inguinal ligament]`)।
+2. **Direct Inguinal Hernia:** Hesselbach त्रिकोण के *भीतर (Medial)* से होकर गुजरती है, वृद्ध पुरुषों में आम, हेशेलबाच त्रिकोण की कमजोरी (Acquired) के कारण।
+3. **Indirect Inguinal Hernia:** Deep inguinal ring से होकर गुजरती है (Inferior epigastric वाहिकाओं के *Lateral*), जन्मजात (Persistent processus vaginalis), युवाओं में अधिक आम, स्क्रोटम में उतर सकती है।
+4. **शल्य महत्व:** Hesselbach त्रिकोण Hesselbach's hernia (मेश रिपेयर — Bassini / Lichtenstein / TEPP) का स्थल है।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी उप-भाग न छोड़ें; यदि प्रश्न में *अंतर* पूछा है, तो उसे अनिवार्य रूप से एक तुलनात्मक सारणी में दें।
+  2. एनाटॉमी के प्रश्नों में हमेशा एक छोटा रेखा आरेख (`[आरेख: ...]`) बनाएं।
+  3. प्री-क्लिनिकल एनाटॉमी को शल्य अनुप्रयोग (Surgical Application) से जोड़ें (जैसे Direct बनाम Indirect हर्निया की पैथोफिज़ियोलॉजी)।
+- **टॉपर रूपरेखा (Top-tier Structure):**
+  - परिभाषा व महत्व (1–2 पंक्तियाँ)
+  - सटीक सीमाएँ + नामांकित आरेख ब्लॉक `[आरेख: Hesselbach's Triangle Boundary & Hernia Pathway]`
+  - Direct बनाम Indirect Hernia तुलनात्मक सारणी (`Deep ring संबंध`, `उम्र`, `कवरिंग`, `गले मिलने/अवरोध का जोखिम`)
+  - शल्य अनुप्रयुक्त रचना (Lichtenstein Tension-free Mesh Repair)
+- **5-मिनट अभ्यास:** Hesselbach's triangle की 3 सीमाओं को 30 सेकंड में आरेखित करने और Direct व Indirect हर्निया के 4 प्रमुख अंतर लिखने का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"MED-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.40},{"criterion":"accuracy","weight":20,"rating":1.40},{"criterion":"analysis","weight":25,"rating":1.40},{"criterion":"evidence","weight":15,"rating":1.40},{"criterion":"clarity","weight":10,"rating":1.40},{"criterion":"synthesis","weight":5,"rating":1.40}]}
+```

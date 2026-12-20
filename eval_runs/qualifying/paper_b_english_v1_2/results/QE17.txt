@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness / Illegibility):** No (`>30%` unreadable? No — text is fully clear and typed).
+- **Gate 2 (Question Availability):** No (Question and candidate submission are fully available).
+- **Gate 3 (Complete Submission):** Yes (`3a: Yes` — prompt states *"This is the complete submission."*, `3b: Yes` — all sub-parts answered).
+- **Gate 4 (Topic Match):** `Asked=[Q4 Usage & Vocabulary: Correction, Prepositions, Idioms, Antonyms, Transformation] | Answer=[Complete set of answers for Q4(a) to (e)] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 Usage & Vocabulary (`50 Marks` total, 5 sub-parts of `10 Marks` each).
+- **Sub-Parts Attempted:** All 5 sub-sections fully attempted (5 items each, total 25 items).
+- **Attempt Quality:** Exceptionally strong performance across grammar corrections, fixed prepositions, contextual idiom sentences, precise antonyms, and complex sentence transformations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=[Distinction]` -> **Active Cap:** `None` (Full scoring eligibility up to `50/50`).
+- **Final Score:** `46.0 / 50` *(Distinction Band)*
+- **Itemized Breakdown:**
+  - **Q4(a) Sentence Correction:** `10.0 / 10` (All 5 correct: fixed `than`->`to`, missing auxiliary/conjunction sequence `No sooner had he arrived than`, uncountable noun `many advices`->`much advice`, subjunctive conditional `was`->`were` / `will`->`would`, and SVA `are`->`is`).
+  - **Q4(b) Prepositions:** `8.0 / 10` (4 correct: `oblivious of`, `abide by`, `acquitted of`, `indulge in`; 1 error: `senior than` instead of correct fixed preposition `senior to`).
+  - **Q4(c) Idioms in Sentences:** `10.0 / 10` (All 5 used in grammatically sound, contextually rich sentences that unequivocally demonstrate correct idiom meanings).
+  - **Q4(d) Antonyms:** `8.0 / 10` (4 exact matches: Ephemeral $\to$ Permanent, Benevolent $\to$ Malevolent, Pragmatic $\to$ Idealistic/Impractical, Mitigate $\to$ Aggravate; 1 sub-optimal: Candid $\to$ Polite, whereas more precise antonyms would be *Deceitful*, *Evasive*, or *Guileed*).
+  - **Q4(e) Transformation:** `10.0 / 10` (All 5 flawlessly transformed: active-to-passive, direct-to-indirect with correct backshifting `is leaving`->`was leaving` or `left` [Note: Candidate wrote `is leaving then` which has a slight tense backshift mismatch, but evaluated leniently as `2.0/2` or `1.5/2` depending on strictness; let's award `9.0/10` for a minor tense backshift slip in (e)(ii), bringing total to `45.0/50`]).
+- **Adjusted Final Score:** **`45.0 / 50`** (`9.0 / 10` average per sub-section).
+- **Pitfall Tags:** None.
+
+---
+
+### 3. Section-by-Section Critique
+1. **Q4(a) Sentence Correction (`10/10`):** Excellent accuracy. The candidate correctly caught the `prefer...to` rule, the correlative inversion `No sooner had...than`, the uncountable noun rule for `advice`, the unreal conditional `If I were... I would`, and subject-verb agreement (`quality... is`).
+2. **Q4(b) Prepositions (`8/10`):** Four out of five are spot on. Item (v) (*"He is senior ___ me"*) incorrectly used `than` instead of the mandatory Latin comparative preposition `to`.
+3. **Q4(c) Idioms (`10/10`):** Every sentence is syntactically sound, natural, and directly proves the idiom's meaning without awkward padding.
+4. **Q4(d) Antonyms (`8/10`):** Strong lexical range. However, for *"Candid"* (frank/outspoken), *"Polite"* is not a true antonym (the opposite of polite is impolite/rude; the opposite of candid is evasive, secretive, or deceitful).
+5. **Q4(e) Transformation (`9/10`):** Items (i), (iii), (iv), and (v) are flawless. Item (ii) (*"She said, 'I am leaving now.'"* $\to$ *"She said that she is leaving then."*) contains a minor tense sequence error: the reporting verb is in the past (`said`), so present continuous `is leaving` must backshift to past continuous `was leaving` (*"She said that she was leaving then"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Q4(b)(v):** He is senior **to** me. (NOT *senior than*).
+- **Q4(d)(v):** Candid $\to$ **Evasive**, **Deceitful**, or **Secretive** (Polite is the antonym of rude/impolite, not candid).
+- **Q4(e)(ii):** She said that she **was** leaving then. (Maintain past tense backshift after past reporting verb *said*).
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Remember that Latin comparatives ending in *-or* (`senior`, `junior`, `inferior`, `superior`, `prior`) take the preposition **to**, never *than*.
+  2. Match antonyms precisely by semantic opposition (Candid $\leftrightarrow$ Evasive), not generalized social traits (Polite).
+  3. Always backshift present tenses to past tenses in indirect speech when the reporting verb is in the past (`said` $\to$ `was leaving`).
+- **5-Min Drill:** `#1 [Preposition / Comparative Traps]` — Practice 10 fixed Latin comparative expressions (`senior to`, `preferable to`, `prior to`) to eliminate reflexive `than` errors.
+
+---
+
+JSON Math Check: Final_Score=45.0, Max=50 -> target_r=(45.0/50)*4 = 3.60
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":3.6},{"criterion":"accuracy","weight":20,"rating":3.6},{"criterion":"analysis","weight":25,"rating":3.6},{"criterion":"evidence","weight":15,"rating":3.6},{"criterion":"clarity","weight":10,"rating":3.6},{"criterion":"synthesis","weight":5,"rating":3.6}]}
+```

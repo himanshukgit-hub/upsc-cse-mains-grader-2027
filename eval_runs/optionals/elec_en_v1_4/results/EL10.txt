@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission. (`No`)
+- **2. Question Available (`unresolved - missing question`):** Question is fully specified. (`No`)
+- **3. Complete Submission (`pending - incomplete submission`):** Marked as complete submission (`3a: Yes`, `3b: Yes`). (`Yes`)
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = `Maxwell-Wien AC bridge balance equations, R_1, L_1, Q-factor calculation` | Answer = `Maxwell-Wien AC bridge balance equations, R_1, L_1, Q-factor calculation` | Match = `Yes`.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Optional Paper II (Section A — Measurement & Instrumentation)
+- **Topic:** Maxwell-Wien AC Inductance Bridge
+- **Marks:** 10 Marks
+- **Directive:** Derive balance equations, find unknown $R_1$, $L_1$, and coil $Q$-factor at $f = 1\text{ kHz}$.
+- **Schematic & Unit Audit:** Candidate derives balance equations correctly, sets up $R_1$ and $L_1$ correctly. However, a **fatal physical/formula slip** occurs in the $Q$-factor calculation: the candidate writes $Q = f L_1 / R_1$ instead of the correct definition $\omega L_1 / R_1 = 2\pi f L_1 / R_1$, omitting the factor of $2\pi$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Tier 3 Average / Formula Slip)*
+- **Breakdown:** 
+  - Bridge Balance Derivation & $R_1, L_1$ Numerical: `4.0 / 5.0`
+  - $Q$-Factor Derivation & Calculation: `2.0 / 5.0`
+- **Pitfall Tags:** `[Sign / Unit / Formula Slip]`, `[Missing Q-Factor Factor of 2\pi]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Bridge Balance Derivation:** $Z_1 Y_4 = Z_2 Y_3$ (or $Z_1 Z_4 = Z_2 Z_3$) correctly sets up the complex bridge balance equation for arm 1 ($R_1 + j\omega L_1$) and parallel arm 4 ($R_4 \parallel C_4$).
+2. **Real & Imaginary Separation:** 
+   - $R_1 = \frac{R_2 R_3}{R_4} = \frac{1000 \times 500}{2000} = 250\,\Omega$. *(Correct)*
+   - $L_1 = R_2 R_3 C_4 = 1000 \times 500 \times 0.5 \times 10^{-6} = 0.25\text{ H}$. *(Correct)*
+3. **$Q$-Factor Calculation:** 
+   - Correct formula: $Q = \frac{\omega L_1}{R_1} = \frac{2\pi f L_1}{R_1}$.
+   - Candidate formula used: $Q = \frac{f L_1}{R_1} = \frac{1000 \times 0.25}{250} = 1.0$. (Omitted $2\pi \approx 6.283$).
+
+---
+
+### 4. Exact Derivation & Corrections
+- **Proper $Q$-factor computation:**
+  $$Q = \frac{2\pi f L_1}{R_1} = \frac{2 \pi (1000)(0.25)}{250} = 2\pi \approx 6.283$$
+- Maxwell-Wien bridge is specifically suited for medium-$Q$ coils ($1 < Q < 10$). The true $Q$ of $6.283$ validates this operating range, whereas the candidate's erroneous value of $1.0$ places it at the very boundary.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always include angular frequency $\omega = 2\pi f$ when computing inductive reactance $X_L = \omega L$ and coil quality factor $Q = \omega L / R$.
+  2. State the bridge suitability condition ($1 < Q < 10$ for Maxwell-Wien).
+  3. Box final units clearly.
+- **Blueprint:** Setup $Z_1 Z_4 = Z_2 Z_3 \to$ Separate real/imaginary parts $\to$ Substitute values for $R_1, L_1 \to$ Compute $Q = \omega L_1 / R_1$.
+- **5-Min Drill:** Practice deriving Hay bridge vs Maxwell-Wien bridge equations and identifying when to use series vs parallel standard components.
+
+---
+
+JSON Math Check: Final_Score=6, Max=10 -> target_r=(6/10)*4 = 2.40
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

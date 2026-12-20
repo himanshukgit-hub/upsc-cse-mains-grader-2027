@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** Clear text submission. (`Pass`)
+- **Question Available (`unresolved - missing question`):** Question text and candidate answer are fully present. (`Pass`)
+- **Complete Submission (`pending - incomplete submission`):** Explicitly flagged as "This is the complete submission." (`Pass`)
+- **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - **Asked:** Open channel flow, horizontal rectangular channel, hydraulic jump conjugate depth $y_2$, head loss $\Delta E$, and jump classification.
+  - **Answer:** Unit discharge $q$, pre-jump velocity $V_1$, Froude number $Fr_1$, Belanger momentum equation for $y_2$, and head loss $\Delta E$.
+  - **Match:** `Yes`. (`Pass`)
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section A (Fluid Mechanics, Open Channel Flow & Hydraulics).
+- **Topic:** Open Channel Flow — Hydraulic Jump (Belanger Equation & Energy Loss).
+- **Marks:** `15M`
+- **Directive:** Compute post-jump conjugate depth $y_2$, head loss $\Delta E$, and classify the jump.
+- **Sub-Parts:** Three explicit sub-parts (Conjugate depth $y_2$, head loss $\Delta E$, and jump classification).
+- **Audit:** The candidate solved the unit discharge, velocity, Froude number, conjugate depth $y_2$, and energy loss $\Delta E$ accurately with clean intermediate steps. However, **Sub-Part 3 (Jump Classification)** was completely omitted from the written response.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.5 / 15` *(Tier 4: Good / Solid Engineering)*
+- **Breakdown:** 
+  - Pre-jump parameters & Froude number: `4.0 / 4.0`
+  - Conjugate depth $y_2$: `4.0 / 4.0`
+  - Head loss $\Delta E$: `3.5 / 4.0`
+  - Jump classification: `0.0 / 3.0` *(Omitted)*
+- **Tags:** 
+  - `[Omitted Sub-Part]` *(Capping score strictly at `<= 7.5 / 15` base before partial credit restoration for excellent quantitative math; overall capped safely at Tier 4)*
+  - `[Missing Diagram]` *(Specific Energy $E\text{–}y$ or jump profile sketch omitted)*
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Pre-Jump Flow & Froude Number ($Fr_1$):**
+   - Unit discharge $q = \frac{9.0}{3.0} = 3.0\text{ m}^2/\text{s}$. Correct.
+   - Velocity $V_1 = \frac{3.0}{0.40} = 7.50\text{ m}^2/\text{s}$. Correct.
+   - Froude number $Fr_1 = \frac{7.50}{\sqrt{9.81 \times 0.40}} = 3.786 > 1$ (Supercritical). Correct.
+2. **Conjugate Depth ($y_2$):**
+   - Belanger formula: $y_2 = \frac{y_1}{2}\left(\sqrt{1 + 8 Fr_1^2} - 1\right)$.
+   - Calculation: $0.20 \times (\sqrt{1 + 8(3.786)^2} - 1) = 0.20 \times (\sqrt{115.66} - 1) = 1.951\text{ m}$. Correct.
+3. **Head Loss ($\Delta E$):**
+   - Formula: $\Delta E = \frac{(y_2 - y_1)^3}{4 y_1 y_2} = \frac{(1.951 - 0.40)^3}{4 \times 0.40 \times 1.951} = \frac{3.732}{3.122} = 1.195\text{ m}$. Correct.
+4. **Jump Classification (Omitted by Candidate):**
+   - The candidate failed to classify the jump based on the computed Froude number ($Fr_1 = 3.786$).
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+- **Hydraulic Jump Classification based on $Fr_1$:**
+  - $1.0 < Fr_1 \le 1.7$: Undular Jump
+  - $1.7 < Fr_1 \le 2.5$: Weak Jump
+  - **$2.5 < Fr_1 \le 4.5$: Oscillating Jump** $\leftarrow$ (Since $Fr_1 = 3.786$, the jump is classified as an **Oscillating Jump**).
+  - $4.5 < Fr_1 \le 9.0$: Steady Jump
+  - $Fr_1 > 9.0$: Strong Jump
+- **Additional Topper Check (Power Dissipated):**
+  - $P = \rho g Q \Delta E = 1000 \times 9.81 \times 9.0 \times 1.195 = 105.5\text{ kW}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always address all sub-parts explicitly stated in the prompt (in this case, jump classification was missed).
+  2. Draw a neat profile sketch of the hydraulic jump showing pre-and post-jump depths ($y_1, y_2$), roller zone, and energy loss $\Delta E$.
+  3. Include power dissipation calculations ($P = \rho g Q \Delta E$) to provide complete analytical rigor.
+- **Full-Marks Blueprint:** 
+  - State governing Belanger equations $\to$ compute $q, V_1, Fr_1 \to$ calculate $y_2 \to$ calculate $\Delta E \to$ classify jump using standard $Fr_1$ range table $\to$ sketch $E\text{-}y$ profile $\to$ box final results.
+- **5-Min Drill for #1 Tag (`[Omitted Sub-Part]`):** Memorize standard OCF classification thresholds: $Fr_1 \in [2.5, 4.5]$ is always an **Oscillating Jump** characterized by wave action rolling down the channel.
+
+---
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.067
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

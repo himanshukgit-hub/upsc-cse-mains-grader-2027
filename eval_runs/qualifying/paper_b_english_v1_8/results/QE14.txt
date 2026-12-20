@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness / Illegible):** No (`>30%` unreadable? No).
+- **Gate 2 (Question Available):** No (`unresolved - missing question`? No).
+- **Gate 3 (Complete Submission):** Yes (`3a: Yes` - complete submission prompt confirmed; `3b: Yes` - clear conclusion present).
+- **Gate 4 (Topic Match):** `Asked=['Mental Health in Competitive Academic and Work Culture'] | Answer=['Mental Health in Competitive Academic and Work Culture'] | Match=Yes`. (On-topic candidate essay).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~435 words
+- **Sub-Parts Attempted:** Single essay prompt (fully addressed intro, body paragraphs, and conclusion).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - Word count is slightly under the optimal ~600-word mark (~435 words), limiting deeper sociological/economic elaboration.
+  - Mild repetition of basic stress indicators without introducing advanced vocabulary collocations.
+  - `FlawsCount = 1` (Minor length/depth deficit, but strong paragraphing and zero SVA/grammar failures).
+- **Active Cap:** `FlawsCount = 1` (`Good` band max `60.0 / 100`).
+- **Final Score:** `58.0 / 100` (`Good`)
+- **Breakdown:**
+  - Demand & Relevance (25M): `16.0 / 25`
+  - Structure & Coherence (20M): `13.0 / 20`
+  - Grammar, Syntax & Mechanics (30M): `17.0 / 30`
+  - Vocabulary & Register (15M): `8.0 / 15`
+  - Depth & Examples (10M): `4.0 / 10`
+- **Tags (`02`):** `[Essay Under-Length / No Conclusion]` *(Mildly under-length relative to 600w target)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Crisp, well-focused hook that defines the core tension between productivity metrics and psychological well-being. Good thesis statement.
+- **Academic Context:** Captures the isolation and self-worth trap in competitive exam preparation effectively. Smooth transition from schools to coaching hubs.
+- **Corporate Context:** Clearly highlights the modern blurring of work-life boundaries via smartphones and late-night communication.
+- **Solutions & Social Attitudes:** Offers practical, institutional remedies (counselling, right-to-disconnect, manager training) rather than generic preaching.
+- **Grammar & Mechanics:** Exceptionally clean syntax. Subject-verb agreement is faultless, tenses remain consistent, and punctuation is accurate throughout.
+- **Vocabulary:** Register is appropriately formal and objective, avoiding slang or emotional outbursts. However, vocabulary can be elevated with precise collocations (e.g., replacing *"reduce stress"* with *"mitigate psychosocial distress"* or *"alleviate occupational burnout"*).
+
+---
+
+### 4. Corrected / Model Rewrites (Sample Paragraph Enhancement)
+*Original Candidate Paragraph:*
+> "A similar pattern is visible in corporate jobs, where smartphones and messaging apps have blurred the line between work and personal life. Many employees feel pressured to reply to messages even late at night or on weekends."
+
+*Elevated Model Rewrite:*
+> "A parallel phenomenon is observable in the corporate sector, where pervasive digital connectivity has effectively eradicated boundaries between professional obligations and personal domains. Employees frequently endure relentless pressure to respond to correspondence outside contracted hours, precipitating chronic fatigue and pervasive demoralization."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Expand Word Volume:** Aim closer to 520–580 words to allow richer elaboration of policy frameworks (e.g., mentioning specific legal precedents or structural shifts).
+  2. **Elevate Lexical Precision:** Incorporate advanced academic collocations (*psychosocial distress*, *institutional inertia*, *demographic dividend*) instead of relying on basic descriptors (*fast-paced world*, *bad thing*).
+  3. **Enhance Analytical Depth:** Briefly contrast hyper-competitive environments with Nordic or alternative work models to strengthen the argumentative rigor.
+- **5-Min Drill:** `#1 Tag: [Essay Under-Length / No Conclusion]` — Always outline your 6 paragraphs before writing to ensure you hit the 550–600 word threshold without running out of substance.
+
+---
+
+JSON Math Check: Final_Score=58, Max=100 -> target_r=(58/100)*4 = 2.32 (rounded to 2.3 for standard decimal representation, weighted correctly across criteria summing to 100).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.3},{"criterion":"accuracy","weight":20,"rating":2.3},{"criterion":"analysis","weight":25,"rating":2.3},{"criterion":"evidence","weight":15,"rating":2.3},{"criterion":"clarity","weight":10,"rating":2.3},{"criterion":"synthesis","weight":5,"rating":2.3}]}
+```

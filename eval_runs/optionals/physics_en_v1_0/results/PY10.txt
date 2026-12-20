@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (text submission).
+- **2. Question Available:** Pass (`5c` available).
+- **3. Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked = `Landé g_J factor for 2P3/2 level and Zeeman energy spacing` | Answer = `Derived Landé g_J and Zeeman splitting using quantum numbers` | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** UPSC CSE Physics Optional Paper II, Section A (Atomic & Molecular Physics).
+- **Topic:** Landé $g$-factor and Normal Zeeman Effect.
+- **Marks:** `10M`.
+- **Sub-Parts:** 2 parts (1. Compute $g_J$ for $^{2}P_{3/2}$; 2. Compute $\Delta E$).
+- **Audit:** Clean symbolic breakdown, clear substitution of $J, S, L$, arithmetic track documented, final results boxed with proper units (`eV`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 10` (Tier 4 — Good / Solid Rigor, with minor arithmetic numerator slip captured).
+- **Step-Marking Breakdown:**
+  - Spectroscopic term quantum number identification ($S, L, J$): `2.5 / 2.5`
+  - Landé $g_J$ formula & substitution setup: `3.0 / 3.0`
+  - Arithmetic evaluation of numerator ($15/4 + 3/4 - 2$): `0.5 / 2.0` *(Arithmetic slip: $18/4 - 2 = 9/2 - 2 = 1/2$, candidate wrote $5/4$)*
+  - Zeeman energy spacing $\Delta E$ computation & units: `1.5 / 2.5` *(Dependent on $g_J$ propagation)*
+- **Tags:** `[Sign / Dimensional / Arithmetic Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Quantum Number Identification:** For $^{2}P_{3/2}$, multiplicity $2S+1 = 2 \implies S = 1/2$; spectroscopic term $P \implies L = 1$; total angular momentum subscript gives $J = 3/2$. Correct.
+2. **Landé Formula & Substitution:**
+   $$g_J = 1 + \frac{J(J+1) + S(S+1) - L(L+1)}{2J(J+1)}$$
+   - $J(J+1) = \frac{3}{2}\left(\frac{5}{2}\right) = \frac{15}{4}$
+   - $S(S+1) = \frac{1}{2}\left(\frac{3}{2}\right) = \frac{3}{4}$
+   - $L(L+1) = 1(2) = 2 = \frac{8}{4}$
+3. **Arithmetic Evaluation:**
+   - Numerator: $\frac{15}{4} + \frac{3}{4} - \frac{8}{4} = \frac{10}{4} = \frac{5}{2} = 2.5$.
+   - Candidate evaluated $\frac{18}{4} - 2 = \frac{9}{2} - 2 = \frac{5}{4}$ (arithmetic slip: $15+3=18$ instead of $15+3-8=10$).
+   - Correct $g_J = 1 + \frac{5/2}{15/2} = 1 + \frac{1}{3} = \frac{4}{3} \approx 1.333$ (instead of candidate's $7/6 \approx 1.167$).
+4. **Zeeman Splitting:**
+   $$\Delta E = g_J \mu_B B = \frac{4}{3} \times (5.788 \times 10^{-5}\text{ eV/T}) \times 2.0\text{ T} \approx 1.543 \times 10^{-4}\text{ eV}.$$
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Correct Landé Factor Evaluation:**
+  $$g_J = 1 + \frac{\frac{15}{4} + \frac{3}{4} - 2}{2\left(\frac{15}{4}\right)} = 1 + \frac{\frac{10}{4}}{\frac{15}{2}} = 1 + \frac{5/2}{15/2} = 1 + \frac{1}{3} = \frac{4}{3} \approx 1.333$$
+- **Correct Zeeman Energy Spacing:**
+  $$\Delta E = \frac{4}{3} \times 5.788 \times 10^{-5}\text{ eV/T} \times 2.0\text{ T} = 1.543 \times 10^{-4}\text{ eV}$$
+- **Boxed Results:**
+  $$\mathbf{g_J = \frac{4}{3} \approx 1.333}, \quad \mathbf{\Delta E = 1.543 \times 10^{-4}\text{ eV}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always write fractions with a common denominator explicitly ($\frac{8}{4}$ instead of $2$) to avoid arithmetic slips in fractions.
+   - Double-check addition and subtraction of numerators before division.
+   - Verify consistency of $g_J$ for $P_{3/2}$ ($S=1/2, L=1 \implies g_J = 4/3$).
+2. **Full-Marks Blueprint:** State spectroscopic term $\to$ identify $S, L, J$ $\to$ write Landé formula $\to$ compute $J(J+1), S(S+1), L(L+1)$ $\to$ simplify numerator carefully $\to$ compute $g_J \to$ substitute into $\Delta E = g_J \mu_B B \to$ box final numerical value with units.
+3. **Next-Attempt Drill (5 Min):** Calculate $g_J$ and Zeeman splitting for the $^{2}S_{1/2}$ and $^{2}D_{5/2}$ states in $B = 1.5\text{ T}$.
+
+---
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.00},{"criterion":"accuracy","weight":20,"rating":3.00},{"criterion":"analysis","weight":25,"rating":3.00},{"criterion":"evidence","weight":15,"rating":3.00},{"criterion":"clarity","weight":10,"rating":3.00},{"criterion":"synthesis","weight":5,"rating":3.00}]}
+```

@@ -1,0 +1,82 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ — कोई धुंधलापन या अपठनीयता नहीं (`pending - illegible` लागू नहीं)।
+2. **Question Available:** प्रश्न स्पष्ट रूप से उपलब्ध है (`unresolved - missing question` लागू नहीं)।
+3. **Complete Submission:** उत्तर पूर्ण है (`3a: Yes`, `3b: Yes` — `pending - incomplete submission` लागू नहीं)।
+4. **Topic Match & Fabrication Guard:**
+   - Asked = *इकाई फीडबैक G(s) = 10 / [s(s+1)(s+4)] हेतु बोड परिमाण आरेख, GM, PM व स्थिरता*
+   - Answer = *बोड प्लॉट की सैद्धांतिक परिभाषा, कॉर्नर आवृत्तियों का उल्लेख, और बिना किसी संख्यात्मक गणना (GM, PM, गैन क्रॉसओवर आवृत्ति या कला क्रॉसओवर आवृत्ति) के सीधे धनात्मक मार्जिन व स्थिर होने का दावा*
+   - `Match = Yes` (विषय नियंत्रण प्रणालियाँ और बोड प्लॉट ही है)।
+   - **गार्डरेल #1 व #4:** छात्र ने बोड प्लॉट का कोई संख्यात्मक या आरेखीय विश्लेषण नहीं किया, सभी परिमाण/कला मार्जिन की गणना (जैसे $\omega_{gc}, \omega_{pc}, GM, PM$) पूरी तरह छोड़ दी और केवल सतही गद्य लिखा -> **Active Cap: `<= 6.5/15`**।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र II, खंड A (नियंत्रण प्रणालियाँ / Control Systems)
+- **विषय:** बोड प्लॉट (Bode Magnitude Plot, Gain Margin, Phase Margin & Stability)
+- **निर्दिष्ट अंक:** 15 अंक (`15M`)
+- **OCR ऑडिट:** छात्र का उत्तर पूरी तरह वर्णनात्मक गद्य है। इसमें न तो कोई संख्यात्मक व्युत्पत्ति है, न ही $\omega_{gc}$ (गैन क्रॉसओवर आवृत्ति) या $\omega_{pc}$ (फेज क्रॉसओवर आवृत्ति) की गणना, और न ही कोई बोड आरेख (या स्केच)।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** **`5.0 / 15`** (Tier 2: Capped / Major Step Gap)
+- **Active Cap:** `<= 6.5 / 15` (गार्डरेल #1: Unjustified Step / Surface Outline तथा गार्डरेल #4: Directive Misread / Missing Diagram & Numerical Analysis के कारण सख्त कैप)
+- **Breakdown:** 
+  - मांग की पूर्ति (Demand): 1.5 / 4.0
+  - शुद्धता एवं विधि (Accuracy): 1.0 / 3.0
+  - विश्लेषण एवं गणना (Analysis): 1.0 / 4.0
+  - साक्ष्य एवं आरेख (Evidence): 0.5 / 2.0
+  - स्पष्टता (Clarity): 1.0 / 2.0
+- **Tags:** `[Unjustified Step]`, `[Directive Misread / Missing Diagram]`, `[Surface Outline / No Calculation]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना व आरेख:** प्रणाली का खुला-लूप स्थानांतरण फलन $G(s) = \frac{10}{s(s+1)(s+4)}$ दिया गया है। उत्तर में बोड परिमाण आरेख का कोई स्केच या कॉर्नर आवृत्तियों ($\omega_1 = 1\text{ rad/s}, \omega_2 = 4\text{ rad/s}$) का गणितीय निर्धारण नहीं है।
+2. **गेम मार्जिन (GM) व फेज मार्जिन (PM) की गणना:** 
+   - फेज क्रॉसओवर आवृत्ति $\omega_{pc}$ ज्ञात करने के लिए $\angle G(j\omega) = -90^\circ - \tan^{-1}(\omega) - \tan^{-1}(\omega/4) = -180^\circ$ हल करना आवश्यक था।
+   - तदुपरांत $|G(j\omega_{pc})|$ से $GM = -20\log_{10}|G(j\omega_{pc})|$ निकालना था।
+   - इसी प्रकार $\omega_{gc}$ से $PM = 180^\circ + \angle G(j\omega_{gc})$ निकालना था। अभ्यर्थी ने इन तीनों चरणों को पूरी तरह छोड़ दिया है।
+3. **स्थिरता निर्धारण:** केवल मौखिक रूप से "दोनों मार्जिन धनात्मक हैं और प्रणाली स्थिर है" लिख देना बिना संख्यात्मक प्रमाण के अपर्याप्त है (चूँकि इस विशेष प्रणाली के लिए $K_{max} = 20$ पर सीमांत स्थिरता आती है, अतः $K=10$ पर GM धनात्मक व स्थिर होना संख्यात्मक रूप से सिद्ध करना अनिवार्य था)।
+
+---
+
+### 4. सटीक व्युत्पत्ति (Model Steps)
+
+#### चरण 1: खुला-लूप आवृत्ति अनुक्रिया
+$G(j\omega) = \frac{10}{j\omega(j\omega+1)(j\omega/4+1)}$
+
+#### चरण 2: कला क्रॉसओवर आवृत्ति ($\omega_{pc}$) ज्ञात करना
+$\angle G(j\omega) = -90^\circ - \tan^{-1}(\omega) - \tan^{-1}\left(\frac{\omega}{4}\right) = -180^\circ$
+$\implies \tan^{-1}(\omega) + \tan^{-1}\left(\frac{\omega}{4}\right) = 90^\circ$
+$\tan\left(\tan^{-1}(\omega) + \tan^{-1}\left(\frac{\omega}{4}\right)\right) = \tan(90^\circ) = \infty$
+$\implies \frac{\omega + \frac{\omega}{4}}{1 - \omega(\frac{\omega}{4})} = \infty \implies 1 - \frac{\omega^2}{4} = 0 \implies \omega_{pc} = 2\text{ rad/s}$
+
+#### चरण 3: गेन मार्जिन (GM) की गणना
+$\omega = 2\text{ rad/s}$ पर परिमाण:
+$|G(j2)| = \frac{10}{2 \cdot \sqrt{2^2+1^2} \cdot \sqrt{2^2+4^2}} = \frac{10}{2 \cdot \sqrt{5} \cdot \sqrt{20}} = \frac{10}{2 \cdot \sqrt{100}} = \frac{10}{20} = 0.5$
+$\text{GM} = -20\log_{10}(0.5) = +6.02\text{ dB}$  $\mathbf{[\text{बॉक्स उत्तर}]}$
+
+#### चरण 4: गैन क्रॉसओवर आवृत्ति ($\omega_{gc}$) व फेज मार्जिन (PM)
+$|G(j\omega_{gc})| = \frac{10}{\omega_{gc}\sqrt{\omega_{gc}^2+1}\sqrt{\omega_{gc}^2/16+1}} = 1$
+सन्निकटन या हल करने पर $\omega_{gc} \approx 1.28\text{ rad/s}$
+$\angle G(j\omega_{gc}) = -90^\circ - \tan^{-1}(1.28) - \tan^{-1}(1.28/4) = -90^\circ - 52.0^\circ - 17.7^\circ = -159.7^\circ$
+$\text{PM} = 180^\circ + (-159.7^\circ) = +20.3^\circ$  $\mathbf{[\text{बॉक्स उत्तर}]}$
+
+#### चरण 5: निष्कर्ष
+चूँकि $\text{GM} > 0\text{ dB}$ और $\text{PM} > 0^\circ$ ($\omega_{gc} < \omega_{pc}$), बंद-लूप प्रणाली **स्थिर (Stable)** है।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+1. **सुधार (Improvement):** नियंत्रण प्रणालियों के संख्यात्मक प्रश्नों में कभी भी केवल वर्णनात्मक गद्य न लिखें। $\omega_{pc}$, $\omega_{gc}$, GM और PM की संपूर्ण बीजगणितीय और त्रिकोणमितीय गणना चरण-दर-चरण दिखाएँ।
+2. **खाका (Blueprint):** आरेख बनाते समय कॉर्नर आवृत्तियों ($\omega=1, \omega=4$), शुरुआती ढलान ($-20\text{ dB/dec}$) तथा प्रत्येक खंड पर ढलान परिवर्तन ($-40$ व $-60\text{ dB/dec}$) को स्पष्ट रूप से अंकित करें।
+3. **5-मिनट अभ्यास (Drill):** $G(s) = \frac{K}{s(s+2)(s+6)}$ के लिए $\omega_{pc}$, $\omega_{gc}$ तथा $K_{max}$ की गणना करने का 10 मिनट का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=15 -> target_r=(5.0/15)*4 = 1.33
+
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> scanned candidate answer text is provided and fully legible).
+- **2. Question Available (`unresolved - missing question`):** No (`Yes/No` -> Question 6c is fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):**
+  - `3a`: Prompt states `"This is the complete submission."` -> Yes.
+  - `3b`: Ends cleanly with boxed final answer -> Yes.
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - Asked = `Semi-Empirical Mass Formula, derive Z_0 for odd A, evaluate for A=125, compute alpha decay Q-value for U-238`
+  - Answer = `Derives SEMF, finds Z_0 formula, computes Z_0=52, and computes Q-value = 4.270 MeV`
+  - Match = `Yes` (`Match=Yes`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper II, Section B (Nuclear & Particle Physics).
+- **Topic:** Liquid Drop Model, Weizsäcker SEMF, Beta Stability Isobar, Alpha Decay Energetics & Q-Value.
+- **Marks:** `20 Marks` (Two-part question: `~12M` for SEMF / $Z_0$ derivation & evaluation, `~8M` for $\alpha$-decay Q-value & conservation).
+- **Audit:** Complete derivation of SEMF and $Z_0$, correct arithmetic evaluation for $A=125$, exact mass-defect calculation for $^{238}\text{U}$ decay, and correct unit conversion with boxed final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20` (Topper / Complete Rigor Tier)
+- **Step-Marking Breakdown:**
+  - SEMF Definition & Atomic Mass Defrod Derivation: `5.0 / 5.0`
+  - Minimization wrt $Z$ & $Z_0$ Formula Derivation for Odd $A$: `5.0 / 5.0`
+  - Numerical Evaluation for $A = 125$ ($Z_0 = 52$): `4.0 / 4.0`
+  - $\alpha$-Decay Conservation & Q-Value Computation ($4.270\text{ MeV}$): `5.0 / 5.0`
+- **Pitfall Tags:** None (Exemplar Topper Answer).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **SEMF & Binding Energy Definition:** The candidate correctly states all 5 Weizsäcker terms (volume, surface, Coulomb, asymmetry, and pairing $\delta(A,Z) = 0$ for odd $A$).
+2. **Atomic Mass & Minimization:** Writing atomic mass in terms of nuclear binding energy, $M(A,Z) = Z M_H + (A-Z)m_n - B(A,Z)/c^2$, and differentiating with respect to $Z$ at constant $A$ is standard rigorous practice. The neglect of $(m_n - M_H)c^2$ compared to $4a_a$ is explicitly stated and justified.
+3. **Numerical Evaluation ($A = 125$):**
+   - $125^{2/3} = (5^3)^{2/3} = 25$.
+   - Ratio $a_c / (2a_a) = 0.72 / (2 \times 23.2) = 0.72 / 46.4 = 0.015517$.
+   - $Z_0 = 125 / (2 + 0.015517 \times 25) = 125 / 2.387925 = 52.347 \implies 52$. Correct!
+4. **$\alpha$-Decay Q-Value:**
+   - Mass difference $\Delta M = 238.050788 - 234.043601 - 4.002603 = 0.004584\text{ u}$.
+   - $Q = 0.004584 \times 931.494\text{ MeV/u} = 4.26997\text{ MeV} \approx 4.270\text{ MeV}$. Correct!
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*The candidate's response is already fully rigorous and complete. No additional steps are missing.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** None required; maintain this level of precision, explicit formula substitution, and dimensional/unit labeling across all nuclear physics derivations.
+- **Full-Marks Blueprint:**
+  1. Write full Weizsäcker formula with explicit signs and $\delta(A,Z)$ pairing terms.
+  2. Convert binding energy $B(A,Z)$ to atomic mass $M(A,Z)$ using hydrogen mass $M_H$ and neutron mass $m_n$.
+  3. Differentiate wrt $Z$, set $(\partial M/\partial Z)_A = 0$, and solve for $Z_0$.
+  4. Substitute numerical constants carefully, keeping track of fractional powers like $A^{2/3}$.
+  5. Apply $Q = [M_{\text{initial}} - \sum M_{\text{final}}] c^2$ with accurate mass-energy conversion factor ($931.494\text{ MeV/u}$).
+
+JSON Math Check: Final_Score=19, Max=20 -> target_r=(19/20)*4 = 3.80
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

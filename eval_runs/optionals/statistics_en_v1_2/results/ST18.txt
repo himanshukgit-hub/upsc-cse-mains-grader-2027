@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Candidate answer is clean text/LaTeX transcript).
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** `Asked=[SRSWOR Variance via Indicators & Unbiased Estimator of Var(ybar)] | Answer=[Indicator Setup, Covariance, Var(ybar) derivation, s^2 unbiasedness] | Match=Yes`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Statistics Paper II, Section A (Sampling Theory).
+- **Topic:** Simple Random Sampling Without Replacement (`SRSWOR`), Indicator Variable Methods, Sample Variance Unbiasedness.
+- **Marks:** 15M.
+- **Sub-Parts:** Two core parts: (i) Derive $\text{Var}(\bar{y}) = \frac{N-n}{Nn} S^2$ using indicators; (ii) Prove $\frac{N-n}{Nn} s^2$ is unbiased for $\text{Var}(\bar{y})$.
+- **Audit:** Excellent algebraic rigor, correct combinatorial joint probabilities for $a_i a_j$, precise expansion of sums, and rigorous sample variance expectation proof.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **14.5 / 15.0** (Band: Topper / Complete Rigor)
+- **Breakdown:** 
+  - Indicator setup & covariance derivation: `4.5 / 4.5`
+  - $\text{Var}(\bar{y})$ algebraic reduction: `5.0 / 5.0`
+  - $s^2$ unbiasedness proof & final estimator mapping: `5.0 / 5.5` (minor stylistic polishing on sample variance expansion notation, perfectly sound mathematically).
+- **Tags:** None (Flawless derivation).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Indicator Moments & Covariance:** The candidate correctly defines $a_i \in \{0,1\}$, $E[a_i] = n/N$, $\text{Var}(a_i) = \frac{n(N-n)}{N^2}$, and uses hypergeometric combinations $\frac{\binom{N-2}{n-2}}{\binom{N}{n}} = \frac{n(n-1)}{N(N-1)}$ for $E[a_i a_j]$. The covariance simplifies cleanly to $-\frac{n(N-n)}{N^2(N-1)}$.
+2. **$\text{Var}(\bar{y})$ Derivation:** Expressing $\bar{y} = \frac{1}{n} \sum a_i Y_i$ and expanding the double sum $\text{Var}(\bar{y}) = \frac{1}{n^2}\left[\sum Y_i^2 \text{Var}(a_i) + \sum_{i \neq j} Y_i Y_j \text{Cov}(a_i, a_j)\right]$ is executed without algebraic slips. The reduction to $S^2 = \frac{1}{N-1}\sum (Y_i - \bar{Y})^2$ is textbook-perfect.
+3. **Unbiased Estimator Proof:** Proving $E[s^2] = S^2$ via indicator expectation expansions and substituting $\text{Var}(\bar{y})$ confirms complete theoretical command.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*None missing.* The solution is rigorous and ready for UPSC CSE evaluation standards.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Maintain explicit distinction between $S^2$ (divisor $N-1$) and $\sigma^2$ (divisor $N$) — correctly handled by candidate.
+  2. State the finite population correction (fpc) factor $\left(1 - \frac{n}{N}\right)$ clearly.
+  3. Box final estimators cleanly.
+- **Full-Marks Blueprint:** Indicator definition $\to$ Joint probability $\to$ Double sum variance expansion $\to$ Algebraic reduction to $S^2 \to$ Expectation of sample sum squares $s^2 \to$ Boxed final conclusion.
+- **Next-Attempt Drill (5 Min):** Re-verify the covariance identity $\text{Cov}(a_i, a_j) = -\frac{n(N-n)}{N^2(N-1)}$ and check how it aggregates across $\sum_{i \neq j} Y_i Y_j$ to form $\left(\sum Y_i\right)^2 - \sum Y_i^2$.
+
+---
+
+### JSON Math Check & Output
+- `Final_Score = 14.5`, `Max = 15` $\implies$ Target rating ratio = $\frac{14.5}{15} \times 4 = 3.8667$.
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.87},{"criterion":"accuracy","weight":20,"rating":3.87},{"criterion":"analysis","weight":25,"rating":3.87},{"criterion":"evidence","weight":15,"rating":3.87},{"criterion":"clarity","weight":10,"rating":3.87},{"criterion":"synthesis","weight":5,"rating":3.87}]}
+```

@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; 3a: Yes, 3b: Yes).
+4. **Topic Match:** Asked=Why did early river-valley civilizations develop centralized administrative systems? | Answer=Explains monsoon floods, labor mobilization, and water dispute adjudication | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question 2(a))
+- **Max Marks:** 15 Marks
+- **Target Word Count:** ~60 words (~60–90 words per 15M question)
+- **Candidate Word Count:** 53 words
+- **Sub-Parts Attempted:** 1 of 1 (Complete)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N` | `Q3_Overflow>25%=N` (N/A for Q2 single question, but checked for verbatim lifting).
+- **Verbatim Lifting Audit:** The candidate's response copies almost the entire passage verbatim, stringing together original clauses with `"and because"`. Only minimal reordering was attempted, violating the strict UPSC mandate to answer reading comprehension questions *in the candidate's own words*.
+- **Observed Flaws:**
+  1. Heavy verbatim lifting and patchwork copying (`>60%` direct overlap with source excerpt).
+  2. Lack of independent paraphrasing and structural synthesis.
+- **FlawsCount:** `1` (`Good` / `Verbatim Lifting` cap applies).
+- **Final Score:** **5.0 / 15** (`Poor / Verbatim Lift Capped`)
+- **Breakdown:**
+  - Demand & Accuracy (Comprehension): 2.5 / 6.0
+  - Paraphrasing (Own Words): 0.5 / 4.5 (Severely penalized for copy-pasting)
+  - Grammar & Clarity: 1.5 / 3.0
+  - Conciseness & Focus: 0.5 / 1.5
+- **Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate correctly identifies all the core factors mentioned in the passage (unpredictable monsoon floods, inability of single households to mobilize labor, and the need to adjudicate water disputes and manage grain storage). 
+- **Paraphrasing & Own Words Failure:** This is the primary reason for the low score. Instead of processing the information and restating it in original syntax, the candidate lifted nearly the entire text word-for-word. UPSC explicitly penalizes copying consecutive sentences or clauses directly from the passage.
+- **Grammar & Sentence Flow:** While grammatically connected, the sentence is an unwieldy, run-on structure resulting directly from stitching together the author's clauses without independent rephrasing.
+
+---
+
+### 4. Model Rewrite (Own Words Paraphrase)
+> "Seasonal flooding created a pressing need for large-scale water management infrastructure—such as canals, embankments, and granaries—that individual families lacked the manpower to build. Consequently, central institutions evolved to organize communal labor, resolve water-sharing conflicts, and manage grain distribution during shortages." *(44 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never Lift Verbatim:** Always extract the core concepts and rebuild the sentences using your own synonyms and sentence structures.
+2. **Break Down Run-On Sentences:** Split complex cause-and-effect relationships into two concise, readable sentences.
+3. **Focus on Synthesis:** Translate the author's arguments into a concise summary rather than mirroring their exact phrasing.
+
+- **5-Min Drill (#1 Tag):** Practice reading a 3-sentence paragraph, closing the text, and writing down the main idea in your own words without looking back at the source vocabulary.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=15 -> target_r=(5.0/15)*4 = 1.333
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

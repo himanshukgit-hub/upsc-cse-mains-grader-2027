@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Passed (Text submission).
+2. **Question Available:** Passed (`Q5c`).
+3. **Complete Submission:** Passed (Explicitly noted as complete).
+4. **Topic Match:** Passed (`Asked = Auxins physiological roles and agricultural applications | Answer = Auxins physiological roles and agricultural applications | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Botany Optional Paper II, Section B (Plant Physiology & Biochemistry / Phytohormones).
+- **Topic:** Phytohormones — Biosynthesis, Transport, Physiological Roles & Agricultural Applications of Auxins.
+- **Marks / Word Limit:** `10 Marks` / `150 Words`.
+- **Directive:** Discuss (Examine physiological mechanisms and practical agricultural uses).
+- **Sub-Parts:** Physiological roles (cell elongation, apical dominance, rooting, parthenocarpy) AND Agricultural applications (rooting cuttings, 2,4-D herbicide).
+- **Audit Status:** Clear prose with correct biochemical identification (*Indole-3-acetic acid / IAA*, synthetic *IBA, NAA, 2,4-D*), but missing polar transport mechanism (*PIN* efflux carriers / chemiosmotic model), signalling cascade (*TIR1/AFB–AUX/IAA*), and 2025–27 agricultural biotechnology updates.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` (Good / Interview-Grade)
+- **Breakdown:** Demand: `1.5/2.5` | Accuracy: `1.2/2` | Analysis: `1.5/2.5` | Evidence: `0.9/1.5` | Clarity: `0.6/1` | Synthesis: `0.3/0.5`
+- **Pitfall Tags:** 
+  - `[Descriptive / Zero Mechanism]` (Mentions apical dominance and cell elongation without detailing the acid-growth hypothesis or *TIR1/AFB–AUX/IAA* signaling cascade).
+  - `[Missing P1-P2 Bridge]` (Treats auxin strictly as an isolated physiological molecule without linking to morphogenetic tissue culture protocols in Paper I).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines IAA as the primary endogenous auxin synthesized in shoot apical meristems (SAM) and young expanding leaves, noting its directional basipetal polar transport.
+- **Body Paragraphs:** Correctly lists core physiological roles (cell elongation, apical dominance, adventitious root initiation, parthenocarpy) and economic agricultural applications (rooting agents *IBA/NAA*, synthetic auxin weed control via *2,4-D*). However, it stops short of explaining the biochemical basis (*Acid Growth Theory* involving proton pumps and expansins, or auxin receptor complexes).
+- **Conclusion:** Concisely wraps up with agricultural relevance, though it lacks a forward-looking perspective on synthetic auxin receptor engineering or precision weed management.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Biochemical Mechanism (Acid Growth Hypothesis):** Auxin-activated plasma membrane $H^+$-ATPases drive proton extrusion into the cell wall, lowering pH (`~4.5`), activating expansins, and loosening cellulose microfibrils for turgor-driven cell elongation.
+2. **Signalling Cascade:** Core perception machinery involving **TIR1/AFB** F-box proteins, AUX/IAA repressor degradation via the 26S proteasome, and downstream auxin-response factor (**ARF**) transcription activation.
+3. **P1 ↔ P2 Morphogenesis Bridge:** Connects directly with Paper I plant tissue culture protocols where high auxin-to-cytokinin ratios determine root organogenesis in calli.
+4. **Contemporary Application:** Role of synthetic auxins and antiauxins in modern precision agriculture, herbicide resistance management, and seedless fruit induction under climate-stressed horticulture.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add the *Acid Growth Theory* to explain cell elongation.
+  2. Mention the molecular signalling core (*TIR1/AFB–AUX/IAA*).
+  3. Include a schematic flowchart of polar transport via *PIN* efflux proteins.
+- **Topper Skeleton (Model Structure):**
+  - *Heading 1:* Biosynthesis & Chemiosmotic Polar Transport (*PIN* proteins).
+  - *Heading 2:* Physiological Roles (*Acid Growth Hypothesis*, Apical Dominance via strigolactone interaction, Parthenocarpy).
+  - *Heading 3:* Agricultural Applications (*IBA* rooting, *2,4-D* selective broad-leaf herbicidal action).
+  - *Heading 4:* P1 Morphogenesis & Tissue Culture Link.
+- **5-Min Drill:** Sketch the basipetal polar transport loop and write out the core acid-growth steps in 60 seconds.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

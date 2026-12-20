@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`Pass`).
+2. **Question Available:** Prompt explicitly states Question 1a on Maximum Power Transfer Theorem (`Pass`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - **Asked Topic:** Electrical Engineering (Paper I - Circuit Theory: Maximum Power Transfer Theorem & Thevenin's equivalent).
+   - **Candidate Answer:** History / Ancient Indian Polity (Ashoka, Mauryan administrative apparatus, Arthashastra, Rock Edict XIII, Dhammaghosha).
+   - **Match:** `No`.
+   - **Evaluation:** The candidate has attempted an entirely unrelated humanities/history topic (GS Paper I History) instead of the asked Electrical Engineering question. Therefore, this triggers the off-topic protocol (`Match = No`), resulting in an all-zero score with the `off_topic` tag.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Paper I, Section A (Circuit Theory)
+- **Topic:** Maximum Power Transfer Theorem & Thevenin's Equivalent
+- **Marks:** 10M
+- **Directive:** State and Prove
+- **Candidate Submission Audit:** Complete off-topic substitution (Ancient Indian History / Mauryan administration). No electrical engineering circuit, Thevenin equivalent, derivative, or power transfer expression is present.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Complete Subject Substitution)*
+- **Breakdown:** 
+  - Statement of Theorem: `0.0 / 3.0`
+  - Thevenin Equivalent Setup & Circuit Diagram: `0.0 / 3.0`
+  - Mathematical Proof ($dP_L/dR_L = 0 \implies R_L = R_{th}$): `0.0 / 3.0`
+  - Units, Efficiency Note & Conclusion: `0.0 / 1.0`
+- **Tags:** `[Off-Topic / Complete Subject Substitution]`, `[Zero Marks Awarded]`
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Missing entirely. The candidate wrote prose on Ashoka's rock edicts.
+- **Equations, Signs & Units:** Absent. No circuit equations ($V_{th}, R_{th}, P_L = I^2 R_L$) formulated.
+- **Verdict:** Unrelated academic discipline (History).
+
+### 4. Exact Derivation (Expected Model Answer)
+1. **Statement:** Maximum power is delivered from a source to a load when the load resistance $R_L$ equals the Thevenin equivalent resistance $R_{th}$ of the network connected across the load terminals.
+2. **Thevenin Representation:** Replace any linear active DC network connected to terminals $A\text{--}B$ by its Thevenin equivalent: a voltage source $V_{th}$ in series with resistance $R_{th}$, connected to load $R_L$.
+3. **Power Derivation:**
+   $$I = \frac{V_{th}}{R_{th} + R_L}$$
+   $$P_L = I^2 R_L = \frac{V_{th}^2 R_L}{(R_{th} + R_L)^2}$$
+4. **Optimization:** Differentiating $P_L$ with respect to $R_L$ and setting to zero:
+   $$\frac{dP_L}{dR_L} = V_{th}^2 \left[ \frac{(R_{th}+R_L)^2 - R_L \cdot 2(R_{th}+R_L)}{(R_{th}+R_L)^4} \right] = 0$$
+   $$(R_{th} + R_L - 2R_L) = 0 \implies R_L = R_{th}$$
+5. **Maximum Power & Efficiency:**
+   $$P_{max} = \frac{V_{th}^2}{4 R_{th}}, \quad \eta = \frac{P_{out}}{P_{total}} = 50\%$$
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure the correct optional subject booklet (Electrical Engineering) is answered for the corresponding question number.
+  2. Always draw the Thevenin equivalent circuit with terminals $A\text{--}B$ and load $R_L$.
+  3. Show complete calculus derivation ($dP_L/dR_L = 0$) rather than merely stating the result $R_L = R_{th}$.
+- **Full-Marks Blueprint:** Statement $\to$ Thevenin circuit diagram $\to$ Power equation $\to$ First-order derivative w.r.t $R_L$ $\to$ Second-derivative negative check ($d^2P_L/dR_L^2 < 0$) $\to$ $P_{max}$ formula $\to$ Efficiency note.
+- **5-Min Drill:** Practice differentiating $P_L = \frac{V_{th}^2 R_L}{(R_{th}+R_L)^2}$ using the quotient rule and verify $R_L = R_{th}$ in under 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.00
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

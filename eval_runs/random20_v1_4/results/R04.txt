@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness:** Not applicable (typed candidate text).
+2. **Question Available:** Yes (Q2, 10 marks, 150 words).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? (`Yes`)
+   - `3b.` Final handwritten line of last image (verbatim): `"..."` — Not applicable for typed text, candidate submission is fully captured. (`Yes`)
+   - `3c.` `3a=Yes` and `3b=Yes` -> **PASS**.
+4. **Essay:** No (GS-II 10-Marker).
+5. **Topic Match:** Asked Prompt Topic = `Constitutional procedure for the impeachment of the President of India` | Candidate Answer Topic = `Impeachment procedure of the President of India under Art 61/124` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Subject:** GS-II (Indian Polity & Constitution)
+- **Topic:** Impeachment of the President of India (`Article 61`)
+- **Max Marks & Limit:** 10 Marks | 150 Words
+- **Directive:** Explain (Clarify *how* and *why* step-by-step: constitutional basis, grounds, procedural stages, and voting composition).
+- **Sub-Parts:** (1) Constitutional grounds, (2) Initiation & notice requirements, (3) Investigation/Inquiry mechanism, (4) Voting majority & bicameral passage, (5) Participation of electoral vs. impeachment college members.
+- **Visual Audit & Textual Scan:** Typed candidate response. Contains multiple severe constitutional/factual hallucinations (e.g., citing `Article 124` instead of `Article 61`, stating Lok Sabha alone can initiate, wrong notice days/signatures, denying presidential right to be heard, claiming Rajya Sabha approval is advisory, and asserting the President can dissolve Lok Sabha to nullify proceedings).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Below Average / Core Rework Required)*
+- **5-Dimension Breakdown:**
+  - *Demand & Directive Fulfillment (30%):* `0.5 / 3.0` (Fails to explain the correct constitutional procedure; misstates almost all procedural steps).
+  - *Content Depth, Accuracy & Value Addition (30%):* `0.3 / 3.0` ( riddled with severe constitutional inaccuracies and article misattribution).
+  - *Structure, Flow & Balance (20%):* `0.4 / 2.0` (Paragraph format present, but structurally chaotic due to factual falsehoods).
+  - *Presentation & Micro-Visuals (10%):* `0.2 / 1.0` (Lacks any flow schematic of the impeachment stages).
+  - *Word Discipline & Administrative Temperament (10%):* `0.1 / 1.0` (Unreliable constitutional knowledge).
+- **Pitfall Tags:** 
+  - `[Factual / Constitutional Hallucination]` (Deducted heavily for wrong Articles and procedures)
+  - `[Assertion Without Evidence]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate cites `Article 124` (which pertains to the Supreme Court, not the President) and introduces inaccurate notice periods and signature thresholds. The sole correct ground is "violation of the Constitution" (though "proven misbehavior or incapacity" applies to judges under Art. 124/217).
+- **Body & Procedural Steps:** The response contains multiple compounding errors:
+  - It claims impeachment can *only* be initiated in the Lok Sabha (Art. 61 allows initiation in *either* House).
+  - It cites 60 days' notice and 100 MPs (correct requirement is **14 days' written notice signed by at least 1/4th** of the total members of the House that tabled the resolution).
+  - It states the President has *no right* to appear or be represented (Art. 61(3) explicitly grants the right to appear and be represented).
+  - It claims Lok Sabha alone passes it by a simple majority and Rajya Sabha approval is "merely advisory" (Both Houses must pass it by a **two-thirds majority of the total membership**).
+  - It confuses the Electoral College (which includes MLAs for election) with the Impeachment College (where **elected MPs vote, nominated MPs vote, but MLAs do *not* participate**).
+- **Conclusion:** The assertion that the President can dissolve Lok Sabha midway to nullify proceedings is legally untenable and constitutionally absurd.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Article 61:** The exclusive constitutional provision detailing the procedure for Presidential impeachment.
+- **Grounds:** Sole ground under Art. 61 is *"Violation of the Constitution"*.
+- **Majority Requirement:** Special Majority of **2/3rd of the total membership** of *each* House independently.
+- **Impeachment College Composition:** Elected + Nominated MPs of both Houses; State Legislative Assemblies (MLAs) and UT assemblies (Delhi/Puducherry) participate in *election* (`Art. 54`) but **not** in *impeachment* (`Art. 61`).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize exact constitutional articles: `Art. 54/55` (Election), `Art. 56` (Term), `Art. 60` (Oath), and `Art. 61` (Impeachment). Never confuse with Supreme Court provisions (`Art. 124`).
+  2. Master the dual-House symmetry: Impeachment can start in *any* House with 14-day notice by 1/4th members, and requires 2/3rd special majority in *both* Houses.
+  3. Clearly distinguish the Electoral College (includes MLAs) from the Impeachment College (excludes MLAs; includes nominated MPs).
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Defined under **Article 61**, impeachment is a quasi-judicial parliamentary process for removing the President solely on the ground of *"violation of the Constitution"*.
+  - *Step 1 (Initiation & Notice):* Resolution can be moved in **either House of Parliament** after a 14-day written notice signed by at least **1/4th** of the total members of that House.
+  - *Step 2 (Investigation):* If passed by a 2/3rd majority in the originating House, the other House investigates the charges. The President has the right to appear and be legally represented (**Art. 61(3)**).
+  - *Step 3 (Passage):* If the investigating House sustains the charges and passes the resolution by a **2/3rd special majority of total membership**, the President stands removed from office.
+  - *Electoral Distinction:* Nominated MPs *participate* in impeachment (unlike election), while State MLAs *do not* participate in impeachment (unlike election).
+- **Next-Attempt Drill (5 Min):** Rewrite the 5 precise stages of Article 61 impeachment from memory in a 5-step flowchart without looking at notes.
+
+---
+
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"GS-II","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.6},{"criterion":"accuracy","weight":20,"rating":0.6},{"criterion":"analysis","weight":25,"rating":0.6},{"criterion":"evidence","weight":15,"rating":0.6},{"criterion":"clarity","weight":10,"rating":0.6},{"criterion":"synthesis","weight":5,"rating":0.6}]}
+```

@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible`: No)
+2. **Question Available:** Pass (`unresolved - missing question`: No)
+3. **Complete Submission:** Pass (`pending - incomplete submission`: 3a=Yes, 3b=Yes)
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `Hatch-Slack (C4) pathway and Kranz anatomy in suppressing photorespiration (Paper II, Section B)`
+   - Answer = `Plate tectonics, continental drift, seafloor spreading, asthenosphere, mantle convection, convergent subduction zones, orogenic mountain belts.`
+   - Match = **No** (Completely unrelated academic subject — Geology/Geography instead of Plant Physiology/Biochemistry).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Botany Optional Paper II, Section B (Plant Physiology & Biochemistry)
+- **Topic:** Hatch–Slack (`C4`) pathway, Kranz anatomy, and photorespiration suppression
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Explain
+- **Sub-Parts:** 2 explicit sub-parts (Hatch–Slack pathway & Kranz anatomy; suppression of photorespiration)
+- **Botanical / Diagrammatic Status:** Completely missing; candidate submitted an unrelated essay on geology and plate tectonics.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero)*
+- **Breakdown:** Demand: `0.0/5`, Accuracy: `0.0/4`, Analysis: `0.0/5`, Clarity: `0.0/1`
+- **Pitfall Tags:** 
+  - `[Off-Topic]` — Completely unrelated academic discipline (Geology / Earth Sciences instead of Botany Plant Physiology).
+  - `[Lay-Biology / GS-III Trap]` / `[Zero Subject Matter]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate has provided a paragraph detailing geological plate tectonics, lithospheric plates, and mantle convection instead of introducing the carboxylation kinetics of $C_4$ plants and the evolution of Kranz anatomy.
+- **Body:** Entirely devoid of botanical terms, biochemical pathways, subcellular compartments (mesophyll vs. bundle-sheath cells), enzymes (**PEPC** vs. **RuBisCO**), or energy stoichiometry (5 ATP + 2 NADPH per $CO_2$). No mention of malate, aspartate, or the suppression of the $C_2$ photorespiratory cycle.
+- **Conclusion:** Absent of any botanical summary or physiological significance under high-temperature/water-stress regimes.
+
+---
+
+### 4. Missed High-Yield Additions
+To score in the Topper Tier (`10.0–11.5 / 15`) for this question, a script must include:
+1. **Kranz Anatomy Blueprint:** Distinct dimorphic chloroplasts (mesophyll: grana-rich, bundle-sheath: agranal/starch-rich) enclosed by thick, suberized bundle-sheath walls impermeable to gases.
+2. **Biochemical Stoichiometry:** Atmospheric $CO_2$ converted to $HCO_3^-$ -> fixed by PEP carboxylase in mesophyll into Oxaloacetate (OAA) -> converted to Malate/Aspartate -> transported via plasmodesmata to bundle-sheath cells -> decarboxylated (NADP-ME / NAD-ME / PEPCK) to generate a high local $CO_2$ concentration around RuBisCO, competitively inhibiting oxygenase activity.
+3. **Energetic Cost & Ecological Advantage:** Energy cost of 5 ATP + 2 NADPH per $CO_2$ fixed, compensated under high light, temperature, and drought by eliminating photorespiratory carbon and nitrogen loss.
+
+---
+
+### 5. Top 3 Fixes & Model Upgrade
+- **Top 3 Fixes:**
+  1. *Verify Question Prompt Before Writing:* Ensure the candidate answer corresponds directly to the optional subject (Botany) rather than mixing up GS-I Geography/Geology notes.
+  2. *Incorporate Biochemical Flowcharts:* Draw clear compartmentalized diagrams showing the division of labor between mesophyll and bundle-sheath cells.
+  3. *Mention Exact Enzymes and Stoichiometry:* Highlight PEPC kinetics, high affinity for $HCO_3^-$, and zero affinity for $O_2$.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.0
+
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

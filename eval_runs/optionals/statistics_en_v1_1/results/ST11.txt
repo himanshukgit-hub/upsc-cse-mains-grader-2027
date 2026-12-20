@@ -1,0 +1,65 @@
+### 0. Pre-Gate Check
+- **Pixel Sharpness (`3a`):** Yes (Text transcription complete).
+- **Clean End (`3b`):** Yes.
+- **Question Available:** Yes.
+- **Topic Match & Fabrication Guard:** Asked=[Neyman-Pearson Lemma MP test for Normal mean and power computation] | Answer=[Neyman-Pearson likelihood ratio reduction, critical region setup, and power evaluation] | Match=Yes.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Statistics Optional Paper I, Section B (Statistical Inference).
+- **Topic:** Neyman–Pearson Lemma, Most Powerful (MP) Test, Normal Distribution, Power of Test.
+- **Marks:** 15 Marks.
+- **Sub-Parts:** (i) Construct MP test of size $\alpha = 0.05$ for $H_0: \mu = 10$ vs $H_1: \mu = 12$; (ii) Compute power of the test at $\mu = 12$.
+- **Audit:** The candidate correctly sets up the likelihood ratio, simplifies it to a sample mean criterion ($\bar{X} > c$), and computes the critical threshold. However, a major arithmetic and distribution division error occurs in the power calculation step.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.0 / 15**
+- **Breakdown:** 
+  - Likelihood ratio setup & simplification to $\bar{X} > c$: `4.0 / 5.0`
+  - Critical region threshold determination under $H_0$: `3.0 / 3.0`
+  - Power computation at $\mu = 12$ (Severe division error in standard error of sample mean): `0.0 / 7.0`
+- **Tags:** `[Algebra / Moment / Distribution Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Likelihood Ratio Setup:** 
+   $$\frac{L(\mu=12)}{L(\mu=10)} = \frac{(2\pi \cdot 16)^{-n/2} \exp\left(-\frac{1}{32}\sum(x_i-12)^2\right)}{(2\pi \cdot 16)^{-n/2} \exp\left(-\frac{1}{32}\sum(x_i-10)^2\right)} > k$$
+   Taking natural logs and simplifying yields:
+   $$-\frac{1}{32} \left[ \sum(x_i^2 - 24x_i + 144) - \sum(x_i^2 - 20x_i + 100) \right] > \ln k$$
+   $$-\frac{1}{32} \left[ -4\sum x_i + 16(144 - 100) \right] > \ln k \implies \frac{4\sum x_i - 16 \times 44}{32} > \ln k \implies \bar{X} > c$$
+   This setup and monotonic reduction is fully correct.
+
+2. **Critical Threshold ($c$):**
+   Under $H_0: \mu = 10$, $\bar{X} \sim N\left(10, \frac{\sigma^2}{n}\right) = N\left(10, \frac{16}{16}\right) = N(10, 1)$.
+   Size condition: $P_0(\bar{X} > c) = 0.05 \implies c = 10 + 1.645(1) = 11.645$. Correct.
+
+3. **Power Computation (Fatal Slip):**
+   Under $H_1: \mu = 12$, $\bar{X} \sim N\left(12, \frac{16}{16}\right) = N(12, 1)$, where standard deviation of $\bar{X}$ is $\frac{\sigma}{\sqrt{n}} = \frac{4}{4} = 1$.
+   The candidate wrote: `(11.645 - 12) / (4 / 16)`, which divides by $\frac{n}{\sigma}$ instead of $\frac{\sigma}{\sqrt{n}}$, yielding $-1.42$ instead of $\frac{11.645 - 12}{1} = -0.355$.
+   Consequently, the final power value ($0.9222$) is completely erroneous.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Correct Power Calculation:**
+  $$\text{Power} = P(\bar{X} > 11.645 \mid \mu = 12) = P\left(Z > \frac{11.645 - 12}{4 / \sqrt{16}}\right)$$
+  $$= P(Z > 11.645 - 12) = P(Z > -0.355) = \Phi(0.355) = 0.6387$$
+  *(Note: The prompt explicitly provided $\Phi(0.355) = 0.6387$, which was a direct hint for this exact numerical value!)*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify the standard error of the estimator $\bar{X}$ as $\frac{\sigma}{\sqrt{n}}$, never $\frac{\sigma}{n}$ or $\frac{n}{\sigma}$.
+  2. Pay attention to auxiliary values given in the question stem (e.g., $\Phi(0.355) = 0.6387$ was provided specifically to check the standardized normal deviate).
+  3. Clearly state the distribution of the test statistic under both $H_0$ and $H_1$ before substituting numerical values.
+- **Full-Marks Blueprint:** State Neyman-Pearson Lemma $\rightarrow$ Form likelihood ratio $L_1/L_0 > k \rightarrow$ Simplify to $\sum X_i > C'$ or $\bar{X} > c \rightarrow$ Determine $c$ using $P(\text{Reject } H_0 \mid \mu=10) = 0.05 \rightarrow$ Compute Power as $P(\bar{X} > c \mid \mu=12)$ using correct standard error $\sigma/\sqrt{n}$.
+- **Next-Attempt Drill (5 Min):** Redo the power calculation for $H_0: \mu = 10$ vs $H_1 = 14$ with $n=25$, $\sigma^2 = 25$, $\alpha=0.01$, ensuring proper $\sqrt{n}$ placement in the denominator.
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

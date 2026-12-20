@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (Question and candidate answer are fully provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states: *"This is the complete submission."*).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=`Mental Health in Competitive Academic and Work Culture` | Answer=`Modern academic institutions and corporate workplaces increasingly measure human worth through constant productivity...` | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, Target ~600 words)
+- **Candidate Word Count:** `~465 words`
+- **Sub-Parts Attempted:** Single continuous essay in prose paragraphs.
+- **Audit Findings:** Well-structured paragraphs, coherent flow, formal register, and directly addresses the essay prompt. Slightly below the ~600-word ideal (`465 words`), but well above the severe under-length threshold (`350 words`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammarErrors=No | OmittedSubPart=No -> Active Cap: None (Max 100)`
+- **Final Score:** **`67.0 / 100`** *(Qualification Status: **QUALIFIED — Strong / Distinction** for Paper B Q1)*
+- **Breakdown:** 
+  - Demand & Relevance (Max 25): `18.0 / 25`
+  - Structure & Coherence (Max 20): `14.5 / 20`
+  - Grammar, Syntax & Mechanics (Max 30): `21.0 / 30`
+  - Vocabulary & Register (Max 15): `9.5 / 15`
+  - Depth & Examples (Max 10): `4.0 / 10`
+- **Tags (`02`):** `None` (Clean execution)
+
+---
+
+### 3. Section-by-Section Critique
+- **Demand & Relevance:** Excellent focus on the dual pressures of competitive academia and high-pressure corporate work cultures. Stays strictly on theme without veering into generic GS governance rants.
+- **Structure & Coherence:** Strong opening hook and explicit thesis statement in paragraph 1. Body paragraphs logically separate educational stress (para 2) from corporate burnout (para 3), followed by institutional reforms (para 4) and cultural shifts (para 5). The conclusion cleanly synthesizes the argument.
+- **Grammar, Syntax & Mechanics:** Grammatically sound with robust control over complex sentence structures. Subject-verb agreement is accurate throughout (*"Productivity achieved at the cost of..."*, *"Meaningful reform must operate..."*). Only minor stylistic repetitions.
+- **Vocabulary & Register:** Professional, objective, and formal register (*"unrelenting culture"*, *"systemic exhaustion"*, *"right-to-disconnect"*). Avoids colloquialisms and slang.
+- **Depth & Examples:** Identifies structural causes clearly (always-on digital culture, parental/peer expectations, institutional stigma), though adding a bit more specific institutional or sectoral context would elevate it further.
+
+---
+
+### 4. Corrected / Model Enhancements
+- *No critical grammar errors detected.* To push from `67M` to `74M+`, ensure smoother transitional links between the academic and corporate paragraphs, and incorporate slightly more granular policy examples (e.g., mention of institutional peer-support networks or flexible working frameworks).
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Expand Word Count Slightly:** Aim closer to `540–600 words` to fully flesh out the depth and illustrative examples in body paragraphs.
+  2. **Vary Sentence Openings:** Avoid starting multiple consecutive sentences with gerunds or prepositional phrases (*"In higher education..."*, *"A similar dynamic..."*).
+  3. **Sharpen Concrete Illustrations:** Ground abstract claims with subtle references to specific structural interventions (e.g., peer mentor models in premier institutions).
+- **5-Min Drill:** `#1 Tag: [Essay Word-Count & Depth Enhancement]` — Practice drafting a 600-word outline within 8 minutes before writing to ensure balanced paragraph lengths and comprehensive coverage.
+
+---
+
+JSON Math Check: Final_Score=67.0, Max=100 -> target_r=(67.0/100)*4 = 2.68
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.68},{"criterion":"accuracy","weight":20,"rating":2.68},{"criterion":"analysis","weight":25,"rating":2.68},{"criterion":"evidence","weight":15,"rating":2.68},{"criterion":"clarity","weight":10,"rating":2.68},{"criterion":"synthesis","weight":5,"rating":2.68}]}
+```

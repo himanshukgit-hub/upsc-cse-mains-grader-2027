@@ -1,0 +1,78 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** Clear text submission. (`No`)
+2. **Question Available (`unresolved - missing question`):** Question text is fully specified. (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** Prompt explicitly states: *"This is the complete submission."* (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = PERT Expected duration, critical path variance, and project completion probability.
+   - Answer = PERT expected duration, variance summation, and $Z$-score computation.
+   - Match = **Yes**. (`Match=Yes`, not off-topic).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper II (Section A — Construction Management / CPM-PERT)
+- **Topic:** PERT probabilistic time estimation and project completion probability.
+- **Marks:** 10M
+- **Sub-Parts:** Expected completion time ($T_e$), critical path variance ($\sigma^2_{\text{path}}$), and probability of completion within 22 days ($P(T \le 22)$).
+- **Audit:** Clean formulation, correct expected duration and variance calculations. However, a major classical student slip occurs in the $Z$-score formula denominator (dividing by variance $\sigma^2$ instead of standard deviation $\sigma = \sqrt{\sigma^2}$). No AOA/AON diagram drawn.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Tier 3: Average / Mid-Way Slip)*
+- **Breakdown:** Demand and Setup: `2.0/3` | Variance Calculation: `2.0/3` | $Z$-Score & Probability Math: `1.5/4`
+- **Tags:** `[Unit / Sign / Arithmetic Slip]`, `[Missing Diagram]`, `[Variance vs Std-Dev Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Expected Durations ($t_e$):** 
+   - Activity A: $(3 + 24 + 9)/6 = 6$ days. (Correct)
+   - Activity B: $(2 + 20 + 8)/6 = 5$ days. (Correct)
+   - Activity C: $(1 + 16 + 7)/6 = 4$ days. (Correct)
+   - Activity D: $(2 + 20 + 8)/6 = 5$ days. (Correct)
+   - Total expected project duration $T_e = 6 + 5 + 4 + 5 = 20$ days. (Correct)
+2. **Critical Path Variance ($\sigma^2_{\text{path}}$):**
+   - Individual variances $\sigma_i^2 = [(t_p - t_o)/6]^2$:
+     - A: $[(9-3)/6]^2 = 1^2 = 1$
+     - B: $[(8-2)/6]^2 = 1^2 = 1$
+     - C: $[(7-1)/6]^2 = 1^2 = 1$
+     - D: $[(8-2)/6]^2 = 1^2 = 1$
+   - Total path variance $\sigma^2_{\text{path}} = 1 + 1 + 1 + 1 = 4\text{ days}^2$. (Correct)
+3. **$Z$-Score and Probability (The Slip):**
+   - Candidate writes: $Z = \frac{T_s - T_e}{V_{cp}} = \frac{22 - 20}{4} = +0.50$.
+   - **Critical Error:** The standard normal deviate formula requires dividing by the **standard deviation** ($\sigma_{\text{path}} = \sqrt{V_{cp}} = \sqrt{4} = 2\text{ days}$), **not** the variance ($V_{cp} = 4$). 
+   - Correct $Z = \frac{22 - 20}{2} = +1.00$.
+   - Correct Probability $P(Z \le 1.00) = 84.13\%$ (instead of $69.15\%$).
+
+---
+
+### 4. Exact Correct Derivation & Solution
+- **Expected Durations & Variances:**
+  - $t_{e,i} = \frac{t_o + 4t_m + t_p}{6}$
+  - $\sigma_i^2 = \left(\frac{t_p - t_o}{6}\right)^2$
+- **Path Statistics:**
+  - $T_e = \sum t_{e,i} = 6 + 5 + 4 + 5 = 20\text{ days}$.
+  - $\sigma^2_{\text{path}} = \sum \sigma_i^2 = 1 + 1 + 1 + 1 = 4\text{ days}^2$.
+  - Standard deviation of the critical path $\sigma_{\text{path}} = \sqrt{4} = 2\text{ days}$.
+- **Probability of Completion within $T_s = 22\text{ days}$:**
+  - $Z = \frac{T_s - T_e}{\sigma_{\text{path}}} = \frac{22 - 20}{2} = +1.00$.
+  - From standard normal cumulative distribution tables, $P(Z \le 1.00) = 0.8413 = \mathbf{84.13\%}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always distinguish between variance ($\sigma^2$) and standard deviation ($\sigma$) when setting up the $Z$-score formula: $Z = \frac{T_s - T_e}{\sigma_{\text{path}}}$.
+  2. Include a simple Activity-on-Arrow (AOA) or Activity-on-Node (AON) sketch showing the sequential activities A $\to$ B $\to$ C $\to$ D.
+  3. Clearly state the standard normal lookup value corresponding to $Z = +1.00$ ($84.13\%$).
+- **Full-Marks Blueprint:** 
+  - Definition of PERT beta-distribution expectations (`2M`) $\to$ Table of $t_e$ and $\sigma^2$ calculations (`3M`) $\to$ Total $T_e$ and path variance summation (`2M`) $\to$ Correct $Z$-score using $\sigma = \sqrt{\sigma^2}$ and probability lookup (`3M`).
+- **5-Min Drill for #1 Tag:** Memorize the denominator check: *"Variance is squared ($\sigma^2$), standard deviation is linear ($\sigma$). $Z$ divides by the linear standard deviation ($\sigma = \sqrt{\text{Variance}}$)."*
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

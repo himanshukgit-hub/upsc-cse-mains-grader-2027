@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट, अपठनीय अंश नहीं (`No`)।
+2. **Question Available:** उपलब्ध (`No`)।
+3. **Complete Submission:** prompt में दिया गया है (`3a: Yes`, `3b: Yes`)।
+4. **Topic Match & Fabrication Guard:** `Asked=[Poisson(theta) में Fisher Information, CRLB तथा exp(-theta) का UMVUE एवं CRLB प्राप्ति की जांच] | Answer=[भाग (a) हल किया है, भाग (b) पूरी तरह अनुपस्थित है] | Match=Yes`।
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** सांख्यिकी वैकल्पिक प्रश्नपत्र I, खंड B (अनुमान सिद्धांत - Estimation Theory)।
+- **विषय:** फिशर सूचना (Fisher Information), क्रैमर-राव निम्न परिबंध (CRLB), और UMVUE।
+- **अंक:** 15 अंक (15M)।
+- **उप-भाग:** भाग (a) CRLB व्युत्पत्ति; भाग (b) $\exp(-\theta)$ का UMVUE व CRLB प्राप्ति की जांच।
+- **OCR ऑडिट:** उम्मीदवार ने केवल भाग (a) हल किया है। भाग (b) पूरी तरह छोड़ दिया गया है (`Omitted Sub-Part`)।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `7.0 / 15` (Tier 2 Capped)
+- **Step-Marking:**
+  - भाग (a) की स्थापना, लॉग-संभाव्यता, प्रथम व द्वितीय अवकलज, तथा फिशर सूचना व्युत्पत्ति: `6.0 / 10`
+  - भाग (b) ($\exp(-\theta)$ का UMVUE एवं CRLB प्राप्ति): `1.0 / 5` (उप-भाग छूटा हुआ है)
+- **Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **भाग (a) स्थापना एवं नियमितता शर्तें:** आलंब $\theta$-स्वतंत्र है और योग-अवकलन विनिमय वैध है (नियमितता संतुष्ट)।
+2. **फिशर सूचना ($I_n(\theta)$):**
+   $$\ln L(\theta) = \sum X_i \ln\theta - n\theta - \sum \ln(X_i!)$$
+   $$\frac{\partial \ln L}{\partial \theta} = \frac{\sum X_i}{\theta} - n, \qquad \frac{\partial^2 \ln L}{\partial \theta^2} = -\frac{\sum X_i}{\theta^2}$$
+   $$I_n(\theta) = -E\left[-\frac{\sum X_i}{\theta^2}\right] = \frac{n\theta}{\theta^2} = \frac{n}{\theta}$$
+3. **CRLB:** $\tau(\theta) = \theta \implies \tau'(\theta) = 1$, अतः $\mathrm{CRLB} = \frac{1}{I_n(\theta)} = \frac{\theta}{n}$। $\bar{X}$ एक अनभिनत अनुमापक है जिसकी प्रसरण $\frac{\theta}{n}$ है, अतः यह CRLB प्राप्त करता है। यह भाग पूर्णतः सही है।
+4. **भाग (b) की अनुपस्थिति:** उम्मीदवार ने $e^{-\theta}$ का UMVUE ज्ञात करने वाला दूसरा उप-भाग बिल्कुल नहीं किया है।
+
+---
+
+### 4. सटीक प्रमाण / छूटे हुए चरण (भाग b हेतु)
+- **भाग (b) का समाधान:**
+  - हमें $P(X_1 = 0) = e^{-\theta}$ का अनभिनत अनुमापक चाहिए। 
+  - पर्याप्त और पूर्ण सांख्यिकी $S = \sum_{i=1}^n X_i \sim \text{Poisson}(n\theta)$ है।
+  - Rao–Blackwell और Lehmann–Scheffé प्रमेयों के अनुसार, $T = I(X_1 = 0)$ का $S$ पर सप्रतिबंध प्रत्याशा ($\delta(S) = E[I(X_1 = 0) | S]$) अद्वितीय UMVUE होगा।
+  - गणना करने पर:
+    $$\delta(S) = P(X_1 = 0 \mid \sum_{i=1}^n X_i = S) = \frac{P(X_1 = 0) P(\sum_{i=2}^n X_i = S)}{P(\sum_{i=1}^n X_i = S)} = \frac{e^{-\theta} \frac{((n-1)\theta)^S e^{-(n-1)\theta}}{S!}}{\frac{(n\theta)^S e^{-n\theta}}{S!}} = \left(1 - \frac{1}{n}\right)^S$$
+    अतः $e^{-\theta}$ का UMVUE $\hat{\delta} = \left(1 - \frac{1}{n}\right)^{\sum X_i}$ है।
+  - इसकी प्रसरण: $\mathrm{Var}(\hat{\delta}) = e^{-2\theta} (e^{\theta/n} - 1)$।
+  - $\tau(\theta) = e^{-\theta} \implies \tau'(\theta) = -e^{-\theta}$, और इसके लिए CRLB $\frac{[\tau'(\theta)]^2}{n I_1(\theta)} = \frac{e^{-2\theta}}{n/\theta} = \frac{\theta e^{-2\theta}}{n}$ है।
+  - चूंकि $\mathrm{Var}(\hat{\delta}) \neq \text{CRLB}$ (यह दक्षता की सीमा प्राप्त नहीं करता), अनुमापक CRLB प्राप्त नहीं करता।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी प्रश्न के उप-भाग (जैसे भाग b) को न छोड़ें; UPSC मूल्यांकन में आधे अंक कट जाते हैं।
+  2. संवितरण परिवार (Exponential Family) और पूर्णता (Completeness) का उल्लेख करें जब UMVUE पूछा जाए।
+  3. सप्रतिबंध प्रत्याशा (Conditional Expectation) के चरणों को स्पष्ट रूप से लिखें।
+- **पूर्णांक खाका:** भाग (a) पूर्णतः सही (`10/10` के समकक्ष स्केल पर), भाग (b) अनुपस्थित (`0/5`), अतः कुल `7.0 / 15` (`Active Cap <= 7.5/15` अनुपालन)।
+- **अगला अभ्यास (5 Min):** Poisson योग $S = \sum X_i$ के माध्यम से $e^{-k\theta}$ के UMVUE की व्युत्पत्ति का अभ्यास करें।
+
+---
+
+Active Cap Check: Triggered=[Omitted Sub-Part], Cap=7.5
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.87
+
+```json
+{"status":"rated","paper":"STAT-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

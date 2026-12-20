@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`This is the complete submission.` = Yes; Conclusion/Completion = Yes).
+4. **Topic Match:** Pass (`Asked=[Q2 Reading Comprehension on Scientific Paradigms] | Answer=[Direct answers to Q2(a)-(e)] | Match=Yes`).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total, 5 sub-questions × `15 Marks` each).
+- **Target Word Count:** ~60–90 words per 15M sub-question, written entirely in the candidate's own words.
+- **Candidate Submission Audit:** The candidate has **copied every single sentence verbatim** directly from the source passage for parts (a) through (e). 
+  - (a) Copied sentence 1 verbatim.
+  - (b) Copied sentence 2 verbatim.
+  - (c) Copied sentence 3 verbatim.
+  - (d) Copied sentence 4 verbatim.
+  - (e) Copied sentence 5 verbatim.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - `[Comprehension Verbatim Lifting]` (100% copy-pasting of sentences without paraphrasing or own-word synthesis across all 5 sub-parts).
+  - `FlawsCount = 2` (Verbatim copying + complete lack of paraphrase and own-word structure).
+- **Active Cap:** Guardrail 2 (Verbatim Lifting) enforces a **HARD CAP `<= 40%`** (`<= 6.0 / 15` per sub-question; `<= 30.0 / 75` for the total Q2 section). Furthermore, `FlawsCount >= 2` strictly caps the evaluation within the Poor/Fail band.
+- **Final Score:** **`25.0 / 75`** (`5.0 / 15` per sub-question).
+- **Breakdown:** 
+  - Q2(a): `5.0 / 15`
+  - Q2(b): `5.0 / 15`
+  - Q2(c): `5.0 / 15`
+  - Q2(d): `5.0 / 15`
+  - Q2(e): `5.0 / 15`
+- **Tags (`02`):** `[Comprehension Verbatim Lifting]`, `[Sub-Part Omitted]` (demonstrates zero independent linguistic comprehension).
+
+---
+
+### 3. Section-by-Section Critique
+- **General Evaluation:** UPSC Paper B explicitly mandates that candidates must answer reading comprehension questions **in their own words**. Copying sentences verbatim from the passage indicates a failure to demonstrate reading comprehension and paraphrasing skills, resulting in severe penalties under Guardrail 2.
+- **Sub-Parts (a) to (e):** While the extracted sentences accurately match the questions asked, they are direct, unedited lifts from the text. No attempt was made to restate ideas using synonyms, original syntax, or restructured phrasing. Therefore, marks are severely restricted across all five sub-questions.
+
+---
+
+### 4. Corrected / Model Rewrites (Own Words)
+
+- **Model Answer (a):** Instead of a linear path, scientific advancement moves forward in cycles where steady, cumulative problem-solving is periodically disrupted by major theoretical breakthroughs.
+- **Model Answer (b):** A paradigm acts as the established foundational framework that guides researchers on what questions are valid to investigate and what experimental benchmarks to follow.
+- **Model Answer (c):** A scientific breakdown happens when unresolved anomalies pile up to a point where the existing theoretical model can no longer account for them, shattering trust in that framework.
+- **Model Answer (d):** A newly established paradigm restructures current data by looking at them through an entirely fresh set of foundational assumptions.
+- **Model Answer (e):** Beyond pure logic, scientific agreement is influenced by factors such as the rise of younger researchers, institutional opposition, and the elegant simplicity of competing theories.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never lift sentences verbatim:** Always extract the core meaning and rewrite it using fresh vocabulary and sentence structures.
+2. **Paraphrase proactively:** Treat every comprehension question as a translation challenge from the author's voice into your own analytical voice.
+3. **Maintain conciseness:** Keep answers focused strictly on what is asked without copying whole clauses from the text.
+
+- **5-Min Drill (#1 Tag):** `[Comprehension Verbatim Lifting]` — Practice taking 3 sentences from an editorial and rewriting them in your own words in under 90 seconds without looking back at the source text.
+
+---
+
+JSON Math Check: Final_Score=25.0, Max=75 -> target_r=(25.0/75)*4 = 1.333... (rounded to 1.3 for 4-point rating scale).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.3},{"criterion":"accuracy","weight":20,"rating":1.3},{"criterion":"analysis","weight":25,"rating":1.3},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":1.3},{"criterion":"synthesis","weight":5,"rating":1.3}]}
+```

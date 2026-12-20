@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate response. (`No`)
+2. **Question Available:** Complete prompt and answer provided. (`No`)
+3. **Complete Submission:** Explicitly flagged as complete. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Fabrication Guard:** 
+   - *Asked:* Critical depth, critical velocity, minimum specific energy, and Froude number criterion verification for a rectangular open channel.
+   - *Answer:* Candidate attempts open channel flow critical depth, discharge per unit width, and specific energy calculations.
+   - *Match = Yes*. **Gate 4 Fabrication Guard Check:** The candidate writes a fabricated/wrong Froude number critical condition ($Fr = 0.5$ instead of $Fr = 1.0$), which propagates an error through $y_c^3 = 2q^2/g$. Per Rule #3 / Guardrail #3, this is a **Fabricated Formula / Wrong Design Check** on an asked Civil Engineering topic (`Match = Yes`), so **NEVER award `0.0`**—score inside Tier 1 (`1.5–5.0 / 15`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper II, Section A (Fluid Mechanics, Open Channel Flow).
+- **Topic:** Open Channel Flow — Critical Depth, Specific Energy & Froude Number.
+- **Marks:** 15M.
+- **Directive:** Determine $y_c, V_c, E_c$ and verify Froude number criterion.
+- **Diagram & OCR Audit:** Candidate omitted the required specific energy ($E\text{--}y$) profile sketch and misstated the fundamental Froude number criterion for critical flow ($Fr = 0.5$ instead of $Fr = 1.0$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` (Tier 1: Fabricated Formula / Wrong Design Check)
+- **Breakdown:** 
+  - Setup & Unit Discharge ($q$): `1.0 / 3.0`
+  - Froude Number & Critical Depth ($y_c$): `0.5 / 4.0`
+  - Critical Velocity ($V_c$) & Minimum Specific Energy ($E_c$): `1.0 / 4.0`
+  - Froude Number Verification & Diagram: `1.0 / 4.0`
+- **Pitfall Tags:** 
+  - `[Fabricated Formula / Wrong Design Check]` (Uses $Fr = 0.5$ for critical flow instead of $Fr = 1.0$)
+  - `[Missing Required Diagram]` (Omitted Specific Energy $E\text{--}y$ curve)
+  - `[Magic Jump / Qualitative Prose]` (Errors in theoretical governing condition)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Unit Discharge Calculation:** Candidate correctly calculates $q = \frac{Q}{b} = \frac{16.0}{4.0} = 4.0\text{ m}^2/\text{s}$. *(Correct)*
+2. **Critical Flow Condition (Fatal Flaw):** Candidate states "critical flow occurs when $Fr = 0.5$" and derives $y_c^3 = \frac{2q^2}{g}$. This is fundamentally incorrect; critical flow is defined strictly by $Fr = 1.0$, which yields the standard governing equation $y_c = \left(\frac{q^2}{g}\right)^{1/3}$.
+3. **Propagation of Error:** Because of the wrong starting condition ($Fr = 0.5$), the numerical values obtained ($y_c = 1.483\text{ m}$, $V_c = 2.697\text{ m/s}$, $E_c = 1.854\text{ m}$) are completely erroneous.
+4. **Froude Number Verification:** The candidate fails to verify that $Fr = 1.0$ at critical depth.
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks
+- **1. Unit Discharge:**
+  $$q = \frac{Q}{b} = \frac{16.0\text{ m}^3/\text{s}}{4.0\text{ m}} = 4.0\text{ m}^2/\text{s}$$
+- **2. Critical Depth ($y_c$):**
+  For critical flow, the Froude number is $Fr = \frac{V}{\sqrt{g y_c}} = 1.0$, which implies $V_c = \sqrt{g y_c}$ and $\frac{Q^2 T}{g A^3} = 1.0$. For a rectangular channel ($T = b, A = b y_c$):
+  $$y_c = \left(\frac{q^2}{g}\right)^{1/3} = \left(\frac{4.0^2}{9.81}\right)^{1/3} = (1.6309)^{1/3} = \mathbf{1.177\text{ m}}$$
+- **3. Critical Velocity ($V_c$):**
+  $$V_c = \frac{q}{y_c} = \frac{4.0}{1.177} = \mathbf{3.40\text{ m/s}}$$
+  *(Check via $\sqrt{g y_c} = \sqrt{9.81 \times 1.177} = 3.40\text{ m/s}$)*
+- **4. Minimum Specific Energy ($E_c$):**
+  For a rectangular channel at critical depth, $E_c = y_c + \frac{V_c^2}{2g} = 1.5 y_c$ (since $\frac{V_c^2}{2g} = \frac{y_c}{2}$):
+  $$E_c = 1.5 \times 1.177 = \mathbf{1.765\text{ m}}$$
+- **5. Froude Number Verification:**
+  $$Fr = \frac{V_c}{\sqrt{g y_c}} = \frac{3.40}{\sqrt{9.81 \times 1.177}} = 1.00 \quad (\text{Verified})$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize and apply the correct critical flow condition: $Fr = 1.0$ ($V = \sqrt{gy}$), never $0.5$.
+  2. Use the standard rectangular critical depth formula $y_c = (q^2/g)^{1/3}$.
+  3. Always sketch the Specific Energy ($E\text{--}y$) curve showing the minimum energy point $E_c$ at $y = y_c$ and asymptotic subcritical/supercritical branches.
+- **Full-Marks Blueprint:** Statement of $q$ $\rightarrow$ Derivation from $dE/dy = 0$ or $Fr = 1.0$ $\rightarrow$ Exact computation of $y_c$, $V_c$, $E_c$ with SI units $\rightarrow$ Explicit Froude number verification ($Fr = 1.0$) $\rightarrow$ Labeled $E\text{--}y$ diagram.
+- **5-Min Drill:** Re-derive $E = y + \frac{q^2}{2gy^2}$ and solve $\frac{dE}{dy} = 1 - \frac{q^2}{gy^3} = 0 \implies y_c = (q^2/g)^{1/3}$ for $q = 5, 10, 20\text{ m}^2/\text{s}$.
+
+---
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.933
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.933},{"criterion":"accuracy","weight":20,"rating":0.933},{"criterion":"analysis","weight":25,"rating":0.933},{"criterion":"evidence","weight":15,"rating":0.933},{"criterion":"clarity","weight":10,"rating":0.933},{"criterion":"synthesis","weight":5,"rating":0.933}]}
+```

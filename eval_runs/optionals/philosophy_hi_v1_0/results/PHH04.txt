@@ -1,0 +1,80 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No. (Text is clearly readable in the prompt).
+2. **Question Available (`unresolved - missing question`):** No. (Question is explicitly provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`). The prompt states *"This is the complete submission."*
+4. **Topic Match (`off_topic`):** 
+   - *Asked:* धार्मिक भाषा की संज्ञानात्मक स्थिति पर एंथनी फ्लीयू, आर.एम. हेयर और बेसिल मिचेल के बीच विमर्श का परीक्षण कीजिए। (Flew, Hare, and Mitchell on Cognitive Status of Religious Language)
+   - *Answer:* Candidate discusses Flew, Hare, and Mitchell, but contains catastrophic conceptual inversions and fabrications regarding their analogies and positions (e.g., attributing 'Gardener' to Hare instead of Flew, 'Bliks' to Hare's rejection, and Ayer's emotive theory to Mitchell).
+   - *Match:* `Yes` (Subject matter is addressed, but with severe conceptual fabrications/inversions).
+   - *Action:* Proceed to evaluate with severe penalties for `[Thinker / Concept Fabrication]` and `[Directive Misread]`, clamping the score strictly within the low/fab cap band.
+
+---
+
+### 1. वर्गीकरण एवं OCR समीक्षा
+- **प्रश्नपत्र/खंड:** प्रश्नपत्र II, खंड ब (धर्मदर्शन — Religious Language)
+- **विषय:** धार्मिक भाषा का स्वरूप: संज्ञानात्मक बनाम असंज्ञानात्मक विमर्श (फ्लीयू, हेयर, मिचेल)
+- **अंक/शब्द सीमा:** 15 अंक, 250 शब्द (अभ्यर्थी का उत्तर ~130 शब्दों में अत्यंत संक्षिप्त और गंभीर रूप से त्रुटिपूर्ण है)।
+- **संस्कृत/पारिभाषिक शब्दावली एवं आरेख:** कोई मूल पारिभाषिक पद या आरेख उपस्थित नहीं है; इसके विपरीत, दार्शनिकों के सिद्धांतों और दृष्टांतों में गंभीर विसंगतियाँ हैं।
+
+---
+
+### 2. अंक-पत्र एवं त्रुटि टैग
+- **Pillar Check:** 
+  - `OmittedSubPart = N`
+  - `P1_Philosophers/Texts(2+) = Y` (Mentioned Flew, Hare, Mitchell, Ayer, *Tractatus*).
+  - `P2_Dialectic/CounterArg = N` (The dialectic is completely inverted and factually incorrect).
+  - `P3_Applied/CrossTradition = N` (No cross-tradition or modern linguistic/Wittgensteinian bridge).
+  - `P4_2024_27 = N` (No contemporary 2024–27 digital/post-truth linguistic context).
+  - `MissingCount = 3` (`P2`, `P3`, `P4` are `N`).
+  - **Active Cap Calculation:** 
+    - `MissingCount >= 2` triggers the hard cap: **`<= 7.5 / 15`**.
+    - Furthermore, **`[Thinker / Concept Fabrication]`** and **`[Directive Misread]`** apply heavily due to completely swapping the arguments and texts of Flew, Hare, and Mitchell.
+- **अतिमंगल अंक (Final Score):** **`4.0 / 15`** 
+- **आयामवार अंक (कच्चे अंक):** मांग (Demand): 1.0/4.0 | सटीकता (Accuracy): 0.5/4.0 | विश्लेषण (Analysis): 1.0/4.0 | साक्ष्य (Evidence): 0.5/4.0 | स्पष्टता (Clarity): 0.5/4.0 | संश्लेषण (Synthesis): 0.5/4.0 *(Raw Sum = 4.0)*
+- **त्रुटि टैग (Error Tags):** 
+  - `[Thinker / Concept Fabrication]` (फ्लाॅय, हेयर, मिचेल के दृष्टांतों और सिद्धांतों को पूरी तरह उलट दिया गया है—जैसे फ्लाॅय की पुस्तक *Tractatus* बताना, 'अदृश्य माली' हेयर को और 'पक्षधर' मिचेल को देना, जबकि वास्तविकता इसके विपरीत है)।
+  - `[Directive Misread]`, `[Assertion Without Argument]`, `[Monolithic / Uncritical]`, `[Word-Limit / Time Breach]` (अधूरा व भ्रामक उत्तर)।
+
+---
+
+### 3. खंडवार समालोचना
+- **भूमिका एवं केंद्रीय विमर्श:** उत्तर की शुरुआत में ही गंभीर भूल है—एंथनी फ्लाॅय को विट्गेन्स्टाइन की पुस्तक *Tractatus* का लेखक बता दिया गया है, जबकि फ्लाॅय ने 1950 के दशक में 'अदृश्य माली' (*Invisible Gardener*) लेख के माध्यम से धार्मिक भाषा की मिथ्यापनीयता (Falsifiability) पर प्रश्न उठाया था।
+- **दार्शनिकों के सिद्धांतों का विपर्यय (Fabrication):**
+  - **एंथनी फ्लाॅय (Anthony Flew):** इन्होंने 'अदृश्य माली' दृष्टांत (जॉन विज़डम की कथा पर आधारित) का प्रयोग यह सिद्ध करने के लिए किया था कि आस्तिक अपने बयानों में इतने संशोधन करते जाते हैं कि उनका दावा *"हज़ार योग्यताओं द्वारा मौत"* (Death by a thousand qualifications) को प्राप्त होता है और वह असंज्ञानात्मक बन जाता है। अभ्यर्थी ने इसे 'पक्षधर एवं अजनबी' (जो कि बेसिल मिचेल का दृष्टांत है) से जोड़ दिया है।
+  - **आर.एम. हेयर (R.M. Hare):** इन्होंने 'ब्लिक्स' (*Bliks* — अठाहरवादिता/जीवन-दृष्टिकोण) का सिद्धांत दिया था और धार्मिक भाषा को असंज्ञानात्मक (Non-cognitive) माना था, जिसे अभ्यर्थी ने "निगमनात्मक रूप से प्रमाणित संज्ञानात्मक तथ्य" लिख दिया है।
+  - **बेसिल मिचेल (Basil Mitchell):** इन्होंने 'पक्षधर एवं अजनबी' (*Partisan and Stranger*) दृष्टांत द्वारा यह सिद्ध किया था कि धार्मिक कथन पूरी तरह संवेगात्मक ('बू-हुर्राह' — जो कि एयर का संवेगवाद है) नहीं होते, बल्कि वे आंशिक रूप से संज्ञानात्मक (Cognitive) होते हैं क्योंकि आस्तिकों के पास विश्वास के पक्ष में साक्ष्य और 'पक्षधरता' (Commitment) होती है। अभ्यर्थी ने मिचेल को एयर के संवेगवाद का समर्थक बता दिया है।
+- **निष्कर्ष:** तार्किक शुद्धता और ज्ञानमीमांसीय आधारों के अभाव में यह उत्तर दार्शनिक रूप से भ्रामक और शून्य-स्तर की समझ को प्रदर्शित करता है।
+
+---
+
+### 4. छूटे संदर्भ
+1. **एंथनी फ्लाॅय:** लेख *"Theology and Falsification"* (1950), *अदृश्य माली* दृष्टांत, मिथ्यापनीयता की चुनौती।
+2. **आर.एम. हेयर:** *ब्लिक्स* (Bliks) की अवधारणा (पागल छात्र और उसके प्रोफेसर का दृष्टांत), असंज्ञानात्मकता।
+3. **बेसिल मिचेल:** *पक्षधर एवं अजनबी* दृष्टांत, विश्वास और साक्ष्य का संतुलन (Partial Cognitive Status)।
+4. **ए.जे. एयर:** *Language, Truth and Logic*, सत्यापनीयता सिद्धांत (सबल/दुर्बल) और संवेगवाद (Emotivism)।
+5. **उत्तरवर्ती विट्गेन्स्टाइन:** भाषा-क्रीड़ा (*Language Games*) और प्रयोग के रूप में अर्थ।
+
+---
+
+### 5. शीर्ष 3 सुधार, मॉडल रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. **दार्शनिकों के नाम और उनके दृष्टांतों को न गढें:** फ्लाॅय ('अदृश्य माली'), हेयर ('ब्लिक्स'), और मिचेल ('पक्षधर') के मूल ग्रंथों और तर्कों को स्पष्ट रूप से याद रखें।
+  2. **संज्ञानात्मक बनाम असंज्ञानात्मक भेद समझें:** एयर और हेयर असंज्ञानात्मकवादी हैं; फ्लाॅय मिथ्यापनीयता चुनौती देते हैं; मिचेल और एक्विनास आंशिक संज्ञानात्मकता का समर्थन करते हैं।
+  3. **शब्द सीमा व संरचना सुधारें:** 250 शब्दों में तीनों की आपत्तियों और प्रत्युत्तरों की तुलना करें।
+
+- **मॉडल रूपरेखा (15 अंक):**
+  1. **परिचय:** तार्किक प्रत्यक्षवाद (एयर) द्वारा धार्मिक भाषा को अर्थहीन (असंज्ञानात्मक) घोषित करने की पृष्ठभूमि और इसके उत्तर में 1950 के दशक की बहस।
+  2. **एंथनी फ्लाॅय:** 'अदृश्य माली' दृष्टांत — धार्मिक कथन मिथ्यापनीय नहीं हैं; "हज़ार योग्यताओं द्वारा मृत्यु"।
+  3. **आर.एम. हेयर:** 'ब्लिक्स' (Bliks) का सिद्धांत — धार्मिक भाषा तथ्यात्मक नहीं बल्कि जीवन-दृष्टिकोण (Non-cognitive framework) व्यक्त करती है।
+  4. **बेसिल मिचेल:** 'पक्षधर एवं अजनबी' दृष्टांत — फ्लाॅय को प्रत्युत्तर; धार्मिक विश्वास पूरी तरह मनगढ़ंत नहीं बल्कि साक्ष्य और प्रतिबद्धता पर आधारित (आंशिक संज्ञानात्मक)।
+  5. **निष्कर्ष:** धार्मिक भाषा का बहुआयामी स्वरूप (प्रतीक, भाषा-क्रीड़ा और अस्तित्वगत प्रतिबद्धता)।
+
+- **5-मिनट अभ्यास:** *लिखें: "आर.एम. हेयर के 'ब्लिक्स' (Bliks) के सिद्धांत और एंथनी फ्लाॅय के 'अदृश्य माली' दृष्टांत में क्या मौलिक अंतर है? स्पष्ट कीजिए।"* (#1 टैग: `[Thinker / Concept Fabrication]`)
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=15 -> target_r=(4.0/15)*4 = 1.0667 (rounded to 1.07)
+
+```json
+{"status":"rated","paper":"PHIL-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.07},{"criterion":"accuracy","weight":20,"rating":1.07},{"criterion":"analysis","weight":25,"rating":1.07},{"criterion":"evidence","weight":15,"rating":1.07},{"criterion":"clarity","weight":10,"rating":1.07},{"criterion":"synthesis","weight":5,"rating":1.07}]}
+```

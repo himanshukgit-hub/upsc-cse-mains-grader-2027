@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`). The question is fully available from the test paper.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes (`Yes/No`).
+   - `3b.` Final handwritten line of last image (verbatim): `"Lack of probity in utilisation of public funds -> released with h.. r.. conse...."` (mid-sentence cutoff). (`Yes/No`)
+   - `3c.` If `3a=No` AND `3b=No` -> N/A. However, Image 3 cuts off mid-sentence on the very first page of the answer (`Q.10 (a)` Part 1). This is a severely incomplete submission (only ~40-50 words written out of a 250-word, 20-mark case study).
+4. **Essay (`qualitative_only`):** N/A (GS-IV Case Study).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = [GS-IV Case Study Q.10: DDPO misappropriating sanitation funds for colleague's father's liver transplant] | Image Answer Topic = [GS-IV Case Study Q.10: DDPO case study ethical issues] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section B (Case Study)
+- **Topic:** Administrative Integrity vs. Compassion / Misuse of Public Funds (DDPO diverted ₹15 lakh from a rural sanitation scheme for an ASO's father's emergency liver transplant).
+- **Max Marks / Est. Words:** 20 Marks | Word Limit: 250–300 words | **Candidate Actual Word Count:** ~45 words (Severely incomplete submission ending abruptly mid-sentence).
+- **Directive:** Discuss / Examine / React (`a. Ethical issues involved`, `b. Examine behavior of DDPO`, `c. How would you react`).
+- **Sub-Parts Addressed:** Only sub-part (a) started, and left incomplete. Sub-parts (b) and (c) completely omitted.
+- **Visual Audit & Legibility:** Neat handwriting in blue ink with standard underlining. However, the answer stops prematurely after less than a quarter of a page, violating time-management and completeness requirements.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **3.0 / 20** *(Below Average Band)*
+- **5-Dimension Breakdown (Case Study Rubric):**
+  - Stakeholder Mapping & Context: `0.5 / 3.0`
+  - Dilemma Framing: `0.5 / 4.0`
+  - Objective Option Analysis: `0.0 / 4.0`
+  - Phased Course of Action: `0.0 / 4.0`
+  - Ethical & Constitutional Justification: `1.0 / 3.0`
+  - Practical Courage & Realism: `1.0 / 2.0`
+- **Pitfall Tags (`03` / `04`):**
+  - `[Sub-Part Ignored / Imbalanced]` (Parts (b) and (c) completely missing; Part (a) cut off mid-sentence)
+  - `[Word-Limit / Time-Pressure Breach]` (Severely under-length submission, indicating severe time management or abandonment)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Context Framing:** Started with a direct identification of the case (*"The above case deals with the misuse of funds in a panchayat office for personal use"*). This is too blunt and lacks stakeholder mapping.
+- **Sub-Part (a) — Ethical Issues:** Began listing ethical issues (*"Lack of probity in utilisation of public funds"*), but cut off immediately at sub-point 1 due to lack of completion. Consequently, crucial issues like *Compassion vs. Rule of Law*, *Conflict of Interest*, *End Justifying Means*, and *Administrative Accountability* were entirely omitted.
+- **Sub-Parts (b) & (c) — DDPO Evaluation & Personal Reaction:** Completely unattempted. There is no evaluation of the DDPO's noble intent versus illegal execution, and no personal action plan (e.g., how the ASO should handle the returned funds, reporting, or institutional rectification).
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Nolan Principles:** *Integrity* (public funds misused) vs. *Selflessness / Compassion* (saving a life).
+- **Administrative / Legal Framework:** Prevention of Corruption Act, Financial Rules regarding diversion of earmarked scheme funds (rural sanitation / Swachh Bharat / AMRUT).
+- **Philosophical Anchors:** Kantian deontology (*means matter as much as ends*) vs. Utilitarianism (*greatest good of saving a life*).
+- **Institutional Safeguards:** Crowd-funding, PM CARES / Chief Minister Relief Fund / Health Minister's Discretionary Grant (HMDG) as legal, ethical avenues for emergency medical funding instead of illegal fund diversion.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Complete all sub-parts:* Never leave parts (b) and (c) blank or cut off mid-sentence. A blank or incomplete sub-part invites heavy penalty under exam guardrails.
+  2. *Structure Case Studies systematically:* Always follow the 6-point checklist: Stakeholders → Dilemmas → Options → Phased Action → Justification.
+  3. *Balance Empathy with Rule of Law:* In emergency funding cases, recognize the moral dilemma (saving a life) without condoning illegal fund diversion.
+- **Model Upgrade (Structure Skeleton for Q.10):**
+  - *Stakeholders:* ASO, DDPO, ASO's father, patients of sanitation scheme, district administration.
+  - *Dilemmas:* Legality & Probity vs. Humanitarian Compassion; Secrecy & Loyalty vs. Transparency & Accountability.
+  - *DDPO Behavior:* Noble intent (*Karuna*) but flawed means (*Niti* / illegality).
+  - *Course of Action:* ASO must maintain written records, refuse silent complicity, assist colleague in raising funds legally through HMDG/crowd-funding, and advise DDPO to regularize/repay the funds immediately to avoid criminal breach of trust.
+- **Next-Attempt Drill (5 Min):** Write a 50-word introduction and stakeholder map for a medical emergency case study, explicitly contrasting *Nyaya* (substantive justice) with *Niti* (procedural rules).
+
+JSON Math Check: Final_Score=3.0, Max=20 -> target_r=(3.0/20)*4 = 0.60
+```json
+{"status":"rated","paper":"GS-IV","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":0.6},{"criterion":"tension","weight":20,"rating":0.6},{"criterion":"option","weight":20,"rating":0.6},{"criterion":"decision","weight":20,"rating":0.6},{"criterion":"safeguard","weight":20,"rating":0.6}]}
+```

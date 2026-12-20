@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No; 3a=Yes, 3b=Yes).
+- **4. Topic Match:** Asked=[Q2 Reading Comprehension on scientific paradigms] | Answer=[Word-for-word reproduction of the source passage sentences for sub-parts (a) through (e)] | Match=[Yes]. Note: While the candidate stays strictly on topic, they have committed **complete verbatim lifting** across all five sub-parts.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total, 5 sub-questions × `15 Marks` each).
+- **Target Word Count:** ~60–90 words per sub-question (`~300–450 words` total).
+- **Candidate Submission:** Entirely copied sentences directly from the passage for every single sub-question without any paraphrasing or restructuring.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=[N/A]` | `Q3_Overflow>25%=[N/A]` | **Q2 Verbatim Lifting = [YES]**
+- **Observed Flaws (`FlawsCount = 2` across sub-parts):**
+  1. *Complete Verbatim Lifting:* Zero attempt at paraphrasing; copied whole sentences directly from the passage for all 5 sub-parts.
+  2. *Failure of Comprehension Demonstration:* By lifting text verbatim rather than translating ideas into their own words, the candidate fails to demonstrate actual reading comprehension.
+- **Guardrail Enforced:** **Guardrail 2 Triggered** (`Comprehension Verbatim Lifting`). 
+- **Per-Sub-Question Score:** `4.5 / 15` per sub-question.
+- **Final Score:** `22.5 / 75` (`Poor` band, capped under Guardrail 2).
+- **Tags:** `[Comprehension Verbatim Lifting]`, `[Sub-Part Omitted: None, but failed paraphrase mandate]`
+
+---
+
+### 3. Section-by-Section Critique
+- **(a) Trajectory of Scientific Progress (`4.5 / 15`):** The candidate copied the exact opening sentence: *"Scientific progress rarely follows a straight line; instead, it advances through periods of incremental puzzle-solving punctuated by conceptual revolutions."* While factually correct, zero marks are awarded for original expression since it is 100% copied.
+- **(b) Role of Normal Science Paradigm (`4.5 / 15`):** Copied sentence verbatim: *"Normal science operates within an accepted paradigm that defines legitimate problems and experimental standards."* Fails the "own words" mandate.
+- **(c) Occurrence of Scientific Crisis (`4.5 / 15`):** Copied sentence verbatim: *"When persistent anomalies accumulate that the prevailing framework cannot explain, confidence in the paradigm erodes, triggering a crisis."* Accurate to text, but lacks paraphrasing.
+- **(d) Accomplishment of New Paradigm (`4.5 / 15`):** Copied sentence verbatim: *"Out of this intellectual ferment emerges a new paradigm that reorganizes existing observations under fundamentally different assumptions."* Fails to synthesize or restate in original syntax.
+- **(e) Factors Influencing Consensus (`4.5 / 15`):** Copied sentence verbatim: *"Generational turnover, institutional resistance, and the aesthetic simplicity of rival theories also shape scientific consensus."* Completely lifted from the final sentence.
+
+---
+
+### 4. Model Rewrites (Paraphrased in Own Words)
+- **(a)** Science does not evolve uniformly; rather, steady phases of solving specific puzzles are periodically disrupted by radical conceptual transformations.
+- **(b)** During stable scientific periods, an established framework governs research by setting acceptable boundaries for problems and establishing standard experimental protocols.
+- **(c)** A scientific breakdown happens when unexplained contradictions pile up to a point where the existing model loses credibility.
+- **(d)** A successor paradigm resolves this turmoil by restructuring prior data through an entirely novel set of foundational assumptions.
+- **(e)** Beyond pure logic, scientific agreement is swayed by human and structural dynamics, including aging shifts in the scholarly community, organizational pushback, and the elegant appeal of competing theories.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never copy sentences verbatim:** UPSC Paper B explicitly penalizes direct copying. Always translate the core meaning into your own vocabulary and sentence structures.
+2. **Synthesize rather than extract:** Read the relevant section, close the passage, and write down the answer from memory in fresh words.
+3. **Keep it concise:** Aim for 40–70 words per sub-question that directly address the "Why" or "How" demanded by the prompt.
+
+- **5-Min Drill:** *[Comprehension Verbatim Lifting]* — Practice reading 3-sentence paragraphs and immediately writing down their essence in two simpler, entirely rephrased sentences without looking back at the source text.
+
+---
+
+JSON Math Check: Final_Score=22.5, Max=75 -> target_r=(22.5/75)*4 = 1.2
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.2},{"criterion":"evidence","weight":15,"rating":1.2},{"criterion":"clarity","weight":10,"rating":1.2},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

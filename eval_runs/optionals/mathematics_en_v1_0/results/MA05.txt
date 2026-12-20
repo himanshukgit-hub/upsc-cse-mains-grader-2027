@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — text is fully legible.
+2. **Question Available (`unresolved - missing question`):** No — question text and candidate answer are fully present.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a`: Prompt states `"This is the complete submission."` $\rightarrow$ **Yes**.
+   - `3b`: Proof/derivation finishes cleanly $\rightarrow$ **No** (candidate jumped straight to the final answer without showing the derivation).
+   - *Conclusion:* Proceed to grade with step deductions.
+4. **Topic Match (`off_topic`):** 
+   - Asked = `Linear ODE constant coefficients (CF and PI derivation)` | Answer = `Linear ODE constant coefficients solution` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section B (Ordinary Differential Equations)
+- **Topic:** Second-order linear ODE with constant coefficients (CF and PI)
+- **Marks:** `10M`
+- **Directive:** Solve ODE, showing full derivation of CF and PI.
+- **Visuals / Sign Audit:** Candidate skipped all intermediate steps (Auxiliary equation, CF calculation, PI operator / undetermined coefficients / variation of parameters). Final expression evaluated numerically has correct coefficients ($C_1, C_2, 1/2$), but the derivation is entirely missing.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10` *(Tier 2: Capped / Major Step Gap)*
+- **Step-Marking Breakdown:**
+  - Correct identification and general form of solution / final numerical coefficients: `+4.0M`
+  - Derivation of Auxiliary Equation & Complementary Function ($m^2 - 3m + 2 = 0 \implies m = 1, 2$): `0.0 / 4.0` (Missing)
+  - Derivation of Particular Integral ($\frac{1}{D^2 - 3D + 2}e^{3x} = \frac{1}{9 - 9 + 2}e^{3x} = \frac{1}{2}e^{3x}$): `0.0 / 4.0` (Missing)
+- **Tags (`03`):** `[Unjustified Step / Magic Jump]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** The differential equation is linear with constant coefficients: $y'' - 3y' + 2y = e^{3x}$.
+- **Derivation & Sign Verification:** 
+  - The candidate wrote down the final solution directly: $y(x) = C_1 e^x + C_2 e^{(2x)} + \frac{1}{2}e^{3x}$. 
+  - While the final answer happens to be correct, UPSC Mathematics Optional requires rigorous, step-by-step mathematical proofs and derivations. Writing the answer via magic jump without showing intermediate steps incurs heavy step deductions.
+- **Boundary/Final Check:** Substituting the candidate's proposed solution back into the ODE verifies it solves the equation, but lack of step-by-step working forfeits all derivation credit.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+1. **Complementary Function (CF):**
+   - Write the auxiliary equation: $m^2 - 3m + 2 = 0$.
+   - Factorize: $(m - 1)(m - 2) = 0 \implies m = 1, 2$.
+   - Form the CF: $y_c = C_1 e^x + C_2 e^{2x}$.
+2. **Particular Integral (PI):**
+   - Using the operator method: $y_p = \frac{1}{D^2 - 3D + 2} e^{3x}$.
+   - Substitute $D = 3$: $y_p = \frac{1}{3^2 - 3(3) + 2} e^{3x} = \frac{1}{9 - 9 + 2} e^{3x} = \frac{1}{2} e^{3x}$.
+3. **General Solution:**
+   - $y(x) = y_c + y_p = C_1 e^x + C_2 e^{2x} + \frac{1}{2} e^{3x}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never jump directly from the ODE to the final solution; always write out the auxiliary equation explicitly.
+  2. Show operator substitution ($D \to a$) or undetermined coefficients for the Particular Integral.
+  3. Clearly state the principle of superposition ($y = y_c + y_p$).
+- **Full-Marks Blueprint:** Auxiliary Equation $\to$ Roots $\to$ CF Form $\to$ Inverse Operator / Undetermined Coefficient Substitution $\to$ General Solution Summation.
+- **Next-Attempt Drill (5 Min):** Solve $y'' - 5y' + 6y = e^{4x}$ writing out every intermediate line of CF and PI derivation.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

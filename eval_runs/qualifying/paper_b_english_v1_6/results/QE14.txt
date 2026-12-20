@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (Question 1 essay prompt provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (Marked as complete submission with proper conclusion).
+- **4. Topic Match (`off_topic`):** `Asked=[Mental Health in Competitive Academic and Work Culture] | Answer=[Mental Health in Competitive Academic and Work Culture] | Match=[Yes]`
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, ~600 words target)
+- **Max Marks:** `100`
+- **Candidate Word Count:** `~415 words` (Slightly under-length relative to the ~600-word target, but sustained across 6 well-structured paragraphs with a clear conclusion).
+- **Sub-Parts Attempted:** Single essay prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | FlawsCount=1` (Slightly under-length word count relative to ~600 words; otherwise clean prose).
+- **Active Cap:** `FlawsCount=1` -> Capped at `Good` band (`<= 60.0 / 100`).
+- **Final Score:** `56.0 / 100` (`Good` band)
+- **Breakdown:** 
+  - **Relevance & Prompt Demand:** `16.0 / 25`
+  - **Structure & Paragraph Coherence:** `14.0 / 20`
+  - **Grammar, Syntax & Mechanics:** `16.0 / 30`
+  - **Vocabulary, Register & Tone:** `6.0 / 15`
+  - **Depth of Thought & Examples:** `4.0 / 10`
+- **Pitfall Tags:** `[Essay Under-Length / No Conclusion]` (Note: Conclusion present, but word count is on the shorter side for an extended 600-word essay).
+
+---
+
+### 3. Section-by-Section Critique
+- **Structure & Coherence:** The essay follows a sound 6-paragraph structure with a clear introduction, separate body paragraphs for academic/coaching stress and corporate burnout, proposed solutions for both sectors, societal attitude shifts, and a concluding synthesis.
+- **Grammar & Mechanics:** Exceptionally clean grammar. Subject-verb agreement, tense consistency, and prepositions are handled very well. There are virtually no glaring SVA or syntactic errors.
+- **Register & Vocabulary:** Formal and objective tone. However, the vocabulary is somewhat basic and conversational in places ("fast-paced world", "a similar pattern is visible", "practical steps are needed"). Elevating collocations (e.g., *hyper-competitive ecosystem*, *systemic burnout*, *psychological safety*, *institutional inertia*) would push this into the distinction bracket.
+- **Word Count & Depth:** At ~415 words, it is shorter than the UPSC Paper B benchmark (~600 words). Expanding the analysis with slightly more robust institutional or policy context would improve the score.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Original:** *"In today's fast-paced world, academic institutions and corporate workplaces increasingly measure success through grades, rankings, and constant productivity."*
+- **Refined (Elevated Register):** *"In contemporary hyper-competitive ecosystems, academic institutions and corporate workplaces increasingly benchmark success through narrow metrics of grades, rankings, and relentless productivity."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Expand Word Count:** Aim for 520–580 words by unpacking specific institutional mechanisms (e.g., continuous assessment models vs. high-stakes terminal exams).
+2. **Elevate Lexicon:** Replace standard transitions with precise academic collocations (*systemic pressures*, *meritocratic anxiety*, *psychological capital*).
+3. **Refine Examples:** Ground the discussion with specific structural contexts (e.g., coaching hubs, corporate attrition rates) without sounding like a bullet-point GS answer.
+- **5-Min Drill:** `#1 Tag: [Essay Under-Length]` — Always budget 5 minutes of extra planning to ensure the essay reaches the 500–600 word threshold.
+
+---
+JSON Math Check: Final_Score=56, Max=100 -> target_r=(56/100)*4 = 2.24 (approximated to 2.2 for integer scale mapping, or standard weight rating).
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.2},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`>70%` readable typed text).
+2. **Question Available:** Pass (Passage and Q2 parts a–e clearly stated).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** `Asked=[Scientific progress, paradigms, and conceptual revolutions] | Answer=[Scientific progress, paradigms, and conceptual revolutions] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q2 Reading Comprehension (`75M` total, 5 sub-questions of `15M` each).
+- **Word Count / Length:** Each sub-answer is 35–45 words (ideal concise range for a 15M comprehension question).
+- **Attempt Status:** All 5 sub-parts (a, b, c, d, e) attempted fully.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N` | `Q3_Overflow>25%=N` (N/A for Q2, but zero verbatim text-lifting observed).
+- **Observed Flaws:**
+  1. Zero verbatim lifting detected; candidate demonstrates exceptional command of lexical substitution (*"incremental puzzle-solving"* $\rightarrow$ *"routine problem-solving"*; *"generational turnover"* $\rightarrow$ *"younger cohorts replacing older scholars"*).
+  2. All 5 answers directly address the exact prompt demands with zero padding or outside knowledge.
+  3. FlawsCount = `0`.
+- **Final Score:** `58.0 / 75` (`11.5 / 15` per sub-question across all 5 parts).
+- **Breakdown:** 
+  - (a) `11.5 / 15`
+  - (b) `11.5 / 15`
+  - (c) `11.5 / 15`
+  - (d) `11.5 / 15`
+  - (e) `11.5 / 15`
+- **Tags (`02`):** None (Clean Distinction-band performance).
+
+---
+
+### 3. Section-by-Section Critique
+- **Part (a):** Excellent capture of Thomas Kuhn’s thesis from the passage. Replacing *"straight line"* with *"linearly"* and *"incremental puzzle-solving"* with *"routine problem-solving"* shows pristine paraphrase skill without altering meaning.
+- **Part (b):** Accurately defines the stabilizing and boundary-setting role of the paradigm in normal science. Syntax is formal and precise.
+- **Part (c):** Captures the accumulation of anomalies and the consequent erosion of confidence. Clear, concise, and grammatically flawless.
+- **Part (d):** Correctly explains the re-categorization of existing facts under new assumptions. Zero copy-pasting from the source text.
+- **Part (e):** Outstanding translation of the passage's concluding sentence into original academic prose, successfully unpacking *"generational turnover"* and *"aesthetic simplicity"*.
+
+---
+
+### 4. Corrected / Model Paraphrase
+- *The candidate's responses already represent the Distinction benchmark (`11.5/15` per question, `58/75` total).* No corrections needed.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Maintain Conciseness:** Keep holding to the 35–45 word sweet spot per 15M question to prevent time bleed across the paper.
+2. **Preserve Syntactic Variety:** Continue using varied sentence openings (e.g., participial phrases, prepositional phrases) rather than repeating subject-verb-object structures.
+3. **Strict Adherence to Passage Boundaries:** Never inject external philosophical or historical examples (avoid mentioning Kuhn or quantum physics explicitly if not in the passage).
+- **5-Min Drill (#1 Tag):** *[Comprehension Paraphrasing Discipline]* — Practice reading 50-word policy paragraphs and rewriting them in 20 words using 100% synonyms without changing core intent.
+
+---
+JSON Math Check: Final_Score=58.0, Max=75 -> target_r=(58.0/75)*4 = 3.09 (rounded to 3.1 or exact criteria evaluation based on weighted rubric criteria).
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":3.1},{"criterion":"accuracy","weight":20,"rating":3.1},{"criterion":"analysis","weight":25,"rating":3.1},{"criterion":"evidence","weight":15,"rating":3.1},{"criterion":"clarity","weight":10,"rating":3.1},{"criterion":"synthesis","weight":5,"rating":3.1}]}
+```

@@ -1,0 +1,45 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No blur or unreadable text detected. (`No`)
+2. **Question Available:** The prompt text provides the question clearly. (`No`)
+3. **Complete Submission:** The prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`)
+4. **Topic Match:** 
+   - Asked = `Compare Herzberg's Two-Factor Theory with Maslow's Need Hierarchy in motivating knowledge workers.`
+   - Answer = `CRISPR-Cas9 genome editing utilizes a programmable single-guide RNA molecule...`
+   - Match = `No` (Completely unrelated topic: biotechnology/genetics instead of organization theory/OB motivation models).
+
+**Stop Action:** Since `Match = No`, apply the Off-Topic rule. Total score is `0 / 15`, and all criteria ratings in the JSON must be `0`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce Paper II, Section A (Organisational Behaviour / Motivation).
+- **Topic:** Comparative analysis of Herzberg's Two-Factor Theory vs. Maslow's Need Hierarchy for knowledge workers.
+- **Marks / Limit:** 15 Marks / 250 Words.
+- **Directive:** Compare & Contrast.
+- **Sub-Parts:** Conceptual comparison of Maslow and Herzberg + specific application/implications for knowledge workers.
+- **Audit:** The candidate's submitted answer discusses biotechnology (CRISPR-Cas9 gene editing, PAM motifs, NHEJ, and HDR) which is completely irrelevant to commerce, management, and organizational behavior.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero Band)*
+- **Breakdown:** Demand: 0, Accuracy: 0, Analysis: 0, Evidence: 0, Clarity: 0, Synthesis: 0
+- **Tags (`03`):** `[Off-Topic]` (`Match = No`), `[Generic-MBA / GS-Essay]` (N/A due to total mismatch).
+
+### 3. Section-by-Section Critique
+- **Intro / Body / Conclusion:** The submitted script provides a technical biochemical description of CRISPR gene editing technology instead of addressing employee motivation, Maslow's hierarchy of needs (physiological, safety, social, esteem, self-actualization), or Herzberg's two-factor theory (hygiene vs. motivators) applied to knowledge workers. Consequently, zero marks are awarded across all evaluation criteria.
+
+### 4. Missed High-Yield Additions
+- To answer this question correctly, candidates must map Maslow’s pyramid (specifically higher-order esteem and self-actualization needs) against Herzberg’s motivators (achievement, autonomy, growth) and contrast them with hygiene factors (salary, job security) which fail to motivate knowledge workers.
+- Reference contemporary models of knowledge worker motivation such as **Hackman & Oldham's Job Characteristics Model (JCM)** (Autonomy, Skill Variety, Task Identity, Task Significance, Feedback) and **McClelland’s Need for Achievement (nAch)**.
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+1. **Read the Prompt Carefully:** Ensure the attempted answer corresponds directly to the Commerce & Accountancy optional syllabus before writing.
+2. **Structure Comparative Frameworks:** Use a structured table or comparative matrix contrasting Maslow's static hierarchy with Herzberg's dual-continuum model.
+3. **Target Knowledge Workers:** Explain why hygiene factors (office perks, base pay) are baseline requirements for tech/knowledge professionals, whereas intrinsic motivators (autonomy, mastery, purpose) drive retention and productivity.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0
+
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

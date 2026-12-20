@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (readable text)
+2. **Question Available:** Yes (Question 1d, 10 marks, 150 words)
+3. **Complete Submission:** Yes (marked as complete submission, contains introduction, body, and conclusion)
+4. **Topic Match:** Yes (matches Paper I, Section A — Animal Nutrition: Bypass protein & bypass fat)
+
+---
+
+### 1. Classification & OCR Audit
+* **Paper / Section:** Paper I, Section A (Animal Nutrition)
+* **Topic:** Bypass Protein (UDP) and Bypass Fat in High-Yielding Dairy Cows
+* **Marks / Word Limit:** 10 Marks / 150 Words
+* **Directive:** Explain (Define mechanism, metabolic rationale, and production/health benefits)
+* **Sub-Parts:** 2 explicit sub-parts (Bypass Protein concept & benefits; Bypass fat concept & benefits)
+* **Audit:** Clear and concise definitional coverage of both concepts, but lacks quantitative parameters (e.g., formaldehyde/heat treatment thresholds, DM/milk yield triggers like $>15\text{ kg/day}$), chemical formulation/saponification details, a schematic diagram, and P1↔P2 metabolic health links (negative energy balance/ketosis prevention).
+
+---
+
+### 2. Score Card & Pitfall Tags
+* **Final Score:** `5.0 / 10.0` (Average Baseline)
+* **Breakdown:** Demand: `1.5/3.0` | Accuracy: `1.5/3.0` | Presentation: `1.0/2.0` | Rigor & Synthesis: `1.0/2.0`
+* **Tags:** `[Descriptive / Zero Mechanism]`, `[Missing Labelled Diagram / Cycle]`, `[No Quantitative / Ration / Genetic Rigor]`, `[Missing P1-P2 Bridge]`
+
+---
+
+### 3. Section-by-Section Critique
+* **Introduction:** Accurately anchors on the core definition of undegradable dietary protein (UDP) escaping ruminal microbial degradation.
+* **Body:** Correctly states the functional roles of bypass protein in fulfilling amino acid deficits in high-yielding dairy cows and bypass fat in boosting energy density without disrupting cellulolytic rumen fermentation. However, it completely omits the biochemical mechanisms (e.g., formaldehyde treatment at $1\text{–}1.2\text{ g/100 g CP}$ or heat/tannin protection for UDP; calcium salts of long-chain fatty acids / saponification for bypass fat) and quantitative production thresholds.
+* **Conclusion:** Implicitly concludes with fertility and milk yield benefits, but lacks a clinical synthesis linking nutritional management to prevention of postpartum metabolic disorders (e.g., ketosis, negative energy balance).
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Biochemical Protection Mechanism:** Formaldehyde complexation (`1–1.2%` of CP) or heat/tannin treatment preventing microbial protease deamination in the rumen, releasing amino acids for enzymatic cleavage in the abomasum and small intestine.
+2. **Bypass Fat Chemistry:** Calcium salts of long-chain fatty acids (rumen-inert at $\text{pH } 5.5\text{–}7.0$) that dissociate in the acidic abomasum ($\text{pH } 2\text{–}3$), sparing cellulolytic bacteria and supplying net energy for milk fat synthesis.
+3. **Quantitative Production Trigger:** Indicated for high yielders producing $>15\text{ kg milk/day}$ where dry matter intake (DMI) capacity (`2.5–3%` BW) limits energy intake.
+4. **P1↔P2 Clinical Bridge:** Mitigating postpartum negative energy balance (NEB) to prevent clinical/subclinical ketosis and hepatic lipidosis (Paper II metabolic disorders).
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+* **Top 3 Fixes:**
+  1. Explicitly detail the chemical protection methods (formaldehyde cross-linking for UDP; calcium-soap saponification for bypass fat).
+  2. Include quantitative thresholds (e.g., milk yield $>15\text{ kg/day}$, DMI limitations in early lactation).
+  3. Draw a compact structural flowchart contrasting rumen-degradable protein (RDP) vs. rumen-undegradable protein (UDP) pathways.
+* **Diagram & Equation Blueprint:**
+  * *Schematic:* Feed Protein $\to$ Rumen $\to$ [Microbial Fermentation / $\text{NH}_3$] vs. [Bypass Protein (UDP) $\to$ Abomasum $\to$ Enzymatic digestion $\to$ Small Intestine Amino Acids].
+  * *Bypass Fat:* Dietary Ca-Soap $\xrightarrow{\text{Rumen pH } 6.0\text{ (Inert)}}$ Omasum $\xrightarrow{\text{Abomasum pH } 2.5\text{ (Dissociates)}}$ Free Fatty Acids + $\text{Ca}^{2+}$.
+* **5-Min Drill:** Write a 40-word precise addendum defining the exact chemical treatment (formaldehyde at $1\text{ g/100 g CP}$) and saponification process for bypass fat, integrating the $>15\text{ kg}$ milk yield threshold.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+
+```json
+{"status":"rated","paper":"AHVS-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

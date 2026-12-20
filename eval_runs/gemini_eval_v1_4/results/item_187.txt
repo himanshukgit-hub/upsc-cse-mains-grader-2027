@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes, the question text is fully available from the prompt and the uploaded image.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt exact sentence included? Yes ("This is the complete submission.").
+   - `3b.` Final handwritten line of last image verbatim: `"Biodiversity -> peachise consemation"` (cut off / incomplete answer). 
+   - `3c.` If `3a=No` AND `3b=No`? The prompt states "This is the complete submission", but the handwritten answer is manifestly incomplete (only 3 lines written, trailing off mid-sentence with no body development or conclusion). Therefore, we grade it as a severely truncated/incomplete submission, which caps the score strictly.
+4. **Essay (`qualitative_only`):** No (GS-III, 10 Marks).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = *"Explain the need to secure community rights for Indigenous Peoples and local communities in an effort to combat climate change and species loss."* | Image Answer Topic = *"Explain the need to secure community rights for Indigenous Peoples and local communities in an effort to combat climate change and species loss."* | Match = **Yes**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** General Studies III (Environment, Conservation & Climate Change)
+- **Topic:** Securing community rights for Indigenous Peoples and local communities (IPLCs) in combating climate change and species loss.
+- **Max Marks / Est. Words:** 10 Marks, 150 Words | *Actual Written:* ~45 words (severely truncated submission).
+- **Directive:** Explain
+- **Sub-Parts:** (1) Need to secure community rights; (2) Linkage to combating climate change; (3) Linkage to species loss.
+- **Visual Audit:** Contains one handwritten title box (*"Securing right -> Indigenous pople"*) and one bullet point, but the answer cuts off abruptly after 3 lines. Legibility is readable, but the volume is less than 30% of the required length.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` *(Below Average / Truncated)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.5 / 2.5`
+  - Content Depth & Accuracy: `0.5 / 2.5`
+  - Structure, Flow & Balance: `0.3 / 2.0`
+  - Presentation & Micro-Visuals: `0.4 / 1.5`
+  - Word Discipline & Administrative Temperament: `0.3 / 1.5`
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` (sub-parts 2 and 3 completely unaddressed due to incomplete writing)
+  - `[Word-Limit / Time-Pressure Breach]` (severe under-length; only ~45 words written)
+  - `[Assertion Without Evidence]` (missing statutory/global anchors like Forest Rights Act, IPCC, or CBD)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening line attempts to link local temperature rise and IPCC reports, but it is grammatically awkward (*"temparature is set to rise if not handled at local level..."*) and lacks a sharp definitional anchor on why IPLCs are vital carbon/biodiversity stewards.
+- **Body:** The answer stops after a single box and one incomplete bullet point (*"They have lived with forest and Biodiversity -> peachise consemation"*). It completely misses the core economic, ecological, and legal arguments required for a 10-marker (e.g., carbon sink protection, traditional ecological knowledge, FRA 2006, Kunming-Montreal Global Biodiversity Framework).
+- **Conclusion:** Entirely missing.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Statutory / Legal Anchors:** *Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006 (FRA)*, Fifth and Sixth Schedules of the Constitution.
+- **Global Frameworks:** *Kunming-Montreal Global Biodiversity Framework (Target 21)* recognizing indigenous land tenure; *IPCC Working Group II* findings on Indigenous climate resilience.
+- **Data / Concept:** FAO/IPBES findings that IPLCs manage ~80% of global biodiversity on customary lands.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Time & Content Completeness:* Never leave a 10-marker half-written; complete all sub-parts within the 150-word / 2-page limit.
+  2. *Integrate Statutory Anchors:* Explicitly cite domestic laws (FRA 2006) and global frameworks (Kunming-Montreal GBF) instead of generic prose.
+  3. *Structured Multi-Dimensionality:* Divide the answer into clear sub-headings addressing climate change mitigation and species conservation separately.
+- **Model Upgrade (Topper Skeleton for 10M):**
+  - *Intro (~25w):* Define IPLCs as guardians of ~80% of global biodiversity, citing IPCC/IPBES recognition of Traditional Ecological Knowledge (TEK).
+  - *Body 1 - Climate Change Mitigation (~50w):* Forest carbon sinks, avoiding deforestation via legally secured titles (FRA 2006), preventing slash-and-burn degradation through community stewardship.
+  - *Body 2 - Species & Biodiversity Loss (~50w):* Indigenous protected areas, sacred groves, sustainable harvesting aligned with Kunming-Montreal Target 21.
+  - *Conclusion (~25w):* Synthesis: "Securing community rights is not merely a welfare measure, but an ecological imperative for climate justice (*SDG 13 & 15*)."
+- **Next-Attempt Drill (5 Min):** Write a 150-word structured answer to this exact question incorporating the Forest Rights Act (2006) and Kunming-Montreal Target 21 within 6 minutes.
+
+---
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4
+```json
+{"status":"rated","paper":"GS-III","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (text typed directly in prompt).
+2. **Question Available:** Pass (Question 1a on Porifera canal systems is clearly defined).
+3. **Complete Submission:** Pass (explicitly marked as complete).
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked = `Evolution and functional significance of canal systems in Porifera (Phylum Porifera, Ascon-Sycon-Leucon, choanocytes, water flow)` | Answer = `Urban town planning in the Indus Valley Civilization, Mohenjo-daro, Harappa, Citadel, Lower Town, Great Bath` | Match = **[No]**
+   - *Result:* Completely unrelated academic subject (General Studies History / Ancient India IVC instead of Zoology Optional Non-Chordata). Triggering **`off_topic`** evaluation guardrail (All scores = `0`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** UPSC CSE Zoology Optional Paper I (Section A - Non-Chordata).
+- **Topic:** Porifera Canal Systems (*Leucosolenia, Sycon, Spongilla*).
+- **Marks/Limit:** 10 Marks / 150 Words.
+- **Directive:** Trace (Evolution & Functional Significance).
+- **Diagram & Binomial Audit:** 0/10 (Candidate answered entirely in GS Ancient History, writing zero zoology terms, binomials, or diagrams).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **Breakdown:** Demand: 0/2.5 | Accuracy: 0/2.0 | Analysis: 0/2.5 | Evidence: 0/1.5 | Clarity: 0/1.0 | Synthesis: 0/0.5
+- **Tags (`03`):** 
+  - `[Off-Topic / Subject Mismatch]`
+  - `[Lay-Biology / GS-III Trap]`
+  - `[Missing Labelled Diagram]`
+  - `[Missing Binomial / Underlining]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate completely misread or swapped the prompt, writing an essay on Indus Valley Civilization town planning (Mohenjo-daro, Harappa, Citadel, Great Bath) instead of invertebrate zoology.
+- **Body:** Zero biological content regarding Phylum Porifera, ostia, prosopyles, radial/incurrent canals, choanocytes, or the evolutionary transition from Asconoid (*Leucosolenia*) to Syconoid (*Sycon*) and Leuconoid (*Spongilla*) canal systems. 
+- **Conclusion:** Completely irrelevant to zoology optional evaluation standards.
+
+---
+
+### 4. Missed High-Yield Zoology Additions (`08`)
+1. **Asconoid Grade (*Leucosolenia*):** Simplest continuous water path: Ostia -> Spongocoel -> Osculum.
+2. **Syconoid Grade (*Sycon/Scypha*):** Folded body wall forming radial canals lined by flagellated choanocytes, increasing surface area for microphagous suspension feeding.
+3. **Leuconoid / Rhagon Grade (*Spongilla*):** Complex branching chambers with aphodal/prosopodal tubes, maximizing filtration efficiency in freshwater and marine sponges.
+4. **Functional Significance:** Hydrodynamic optimization, high filtration rates relative to body volume, and P2 molecular homology linking choanocytes to ancestral choanoflagellates.
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the optional subject question paper carefully before drafting answers to avoid mixing GS History with Zoology Optional.
+  2. Structure answers around phylum diagnostic characters, binomial taxa (*Spongilla*), and functional anatomical pathways.
+  3. Include clean, labelled anatomical diagrams for every invertebrate water-vascular or canal system question.
+- **Diagram Blueprint:** Draw three comparative cross-sections side by side: (1) Asconoid, (2) Syconoid, and (3) Leuconoid, using arrows to trace water current from *Ostia -> Incurrent Canal -> Prosopyle -> Radial Canal (Choanocytes) -> Apopyle -> Spongocoel -> Osculum*.
+- **5-Min Drill:** Memorize the 4 progressive stages of Poriferan canal systems (*Ascon -> Sycon -> Leucon -> Rhagon*) and their exact cellular water flow mechanics.
+
+---
+
+JSON Math Check: Final_Score=0.0, Max=10 -> target_r=0.0
+```json
+{"status":"rated","paper":"ZOO-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

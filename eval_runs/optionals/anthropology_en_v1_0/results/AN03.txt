@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully legible).
+2. **Question Available:** `No` (Question is explicitly provided in the prompt text).
+3. **Complete Submission:** `Yes` (Candidate answer provided is complete as per user prompt).
+4. **Topic Match:** `Yes` (Candidate attempts Klinefelter and Turner syndromes).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Anthropology Paper I / Section B (Human Genetics & Chromosomal Aberrations)
+- **Topic:** Genetic basis and clinical features of Klinefelter syndrome and Turner syndrome (`Unit 9.2`)
+- **Marks & Word Limit:** `10 Marks` / `150 Words`
+- **Directive:** Describe
+- **Sub-Parts:** 2 explicit sub-parts: (1) Klinefelter syndrome (genetic basis & clinical features), (2) Turner syndrome (genetic basis & clinical features).
+- **Presentation & Density Audit:** Zero diagrams included; total fabrications and scientific errors across every single sentence. Underlining absent.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.0 / 10` *(Below Average / Severe Scientific Fabrication)*
+- **5-Dimension Breakdown:**
+  - Demand: `0.2 / 2.5`
+  - Accuracy: `0.1 / 2.0`
+  - Analysis: `0.2 / 2.5`
+  - Evidence: `0.1 / 1.5`
+  - Clarity: `0.4 / 1.0`
+  - Synthesis: `0.0 / 0.5`
+- **Pitfall Tags:** `[Thinker / Scientific Fabrication]`, `[Sub-Part Ignored / Imbalanced]`, `[Missing Bio / Arch Diagram]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Klinefelter Section:** The candidate completely hallucinates the genetic basis of Klinefelter syndrome, confusing it with Down syndrome (`Trisomy 21`) and falsely asserting it affects biological females with "spontaneous hyper-fertility". (Real basis: sex-chromosome aneuploidy `47,XXY` in biological males).
+- **Turner Syndrome Section:** The candidate misattributes Turner syndrome to a "48,XXYY super-male karyotype caused by balanced reciprocal translocation", when Turner syndrome is actually monosomy X (`45,X`) affecting phenotypic females with gonadal dysgenesis. 
+- **Theoretical & Conclusion Absurdity:** The concluding sentence merges Hardy-Weinberg equilibrium, somatic diet, Franz Boas, and Trobriand Islanders into a nonsensical paragraph completely disconnected from human cytogenetics. 
+
+---
+
+### 4. Missed High-Yield Anthropological Additions
+1. **True Karyotypes & Mechanisms:** Explicitly stating `47,XXY` (Klinefelter, nondisjunction during paternal/maternal meiosis) vs. `45,X` (Turner, complete/partial absence of second X chromosome).
+2. **Clinical Features:** Klinefelter — hypogonadism, gynecomastia, tall stature, azoospermia; Turner — short stature, webbed neck, shield-like chest, primary amenorrhea / streak gonads.
+3. **Diagrammatic Representation:** A simple pedigree or chromosome bar schematic showing nondisjunction in meiotic division ($N+1, N-1$ gametes).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize exact sex-chromosome karyotypes (`47,XXY` for Klinefelter; `45,X` for Turner) and avoid confusing them with autosomal trisomies (`Trisomy 21`).
+  2. Differentiate meiotic nondisjunction from structural chromosomal aberrations (translocations).
+  3. Ground medical/genetic answers in precise cytogenetic nomenclature rather than random historical thinkers.
+- **Model Upgrade Skeleton:**
+  - *Klinefelter Syndrome:* Basis (`47,XXY`, nondisjunction) -> Clinical traits (tall stature, gynecomastia, small testes, hypergonadotropic hypogonadism).
+  - *Turner Syndrome:* Basis (`45,X` monosomy, loss of paternal/maternal X) -> Clinical traits (short stature, webbed *pterygium colli*, gonadal dysgenesis/streak ovaries).
+- **Next-Attempt Drill (5 Min):** Write a 100-word comparative table contrasting Klinefelter (`47,XXY`, male phenotype) and Turner (`45,X`, female phenotype) detailing genetic origin (nondisjunction vs. gametic loss) and clinical endocrine outcomes.
+
+---
+JSON Math Check: Final_Score=1.0, Max=10 -> target_r=(1.0/10)*4 = 0.40
+```json
+{"status":"rated","paper":"ANTH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.4},{"criterion":"accuracy","weight":20,"rating":0.4},{"criterion":"analysis","weight":25,"rating":0.4},{"criterion":"evidence","weight":15,"rating":0.4},{"criterion":"clarity","weight":10,"rating":0.4},{"criterion":"synthesis","weight":5,"rating":0.4}]}
+```

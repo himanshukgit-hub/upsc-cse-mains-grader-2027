@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No; 3a=Yes, 3b=Yes).
+- **4. Topic Match:** Asked=[Précis of public libraries passage] | Answer=[Précis of public libraries passage] | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Passage Length:** 240 words
+- **Target Word Count (`1/3rd`):** 80 words (Acceptable range: 72 to 92 words)
+- **Candidate Word Count:** 85 words
+- **Word-Count Deviation:** +6.25% (Inside the ideal zone, perfectly compliant with the `1/3rd ± 10%` rule).
+- **Sub-Parts Attempted:** 1 / 1 (Complete)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - Precis Overflow/Copy-Paste: **No** (`85 words` is well within target; candidate uses independent phrasing).
+  - Verbatim Lifting: **No** (substantial lexical restructuring and condensation).
+  - Pervasive Grammar: **No** (clean, error-free syntax).
+  - Omitted Sub-Part: **No**.
+  - Tier: **Distinction** (`54.0 / 75`).
+- **Active Cap:** None (Clean pass).
+- **Final Score:** **54.0 / 75**
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `18.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd ± 10%`): `15.0 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice: `13.0 / 20.0`
+  - Coherence, Flow & Grammar: `8.0 / 15.0`
+- **Tags:** None (Clean candidate performance).
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Idea & Completeness:** The candidate successfully captures all essential pillars of the source passage: (a) digital/resource divide addressed by modern libraries, (b) their role as non-commercial community hubs, (c) institutional threats (funding, timing), and (d) the remedy (public investment, partnerships).
+- **Word-Limit Compliance:** At 85 words (against a 240-word source and 80-word target), the candidate hits the sweet spot of the `1/3rd` constraint without padding or truncation.
+- **Voice & Paraphrasing:** Maintained in the 3rd person with zero personal commentary or 1st/2nd person pronouns (`I`, `we`, `you`). The paraphrasing is natural, avoiding mechanical word-swapping while steering clear of verbatim chunk-copying.
+- **Grammar & Flow:** The prose flows as a unified, cohesive mini-paragraph with smooth logical transitions (*"Even though..."*, *"However..."*, *"Keeping libraries relevant..."*).
+
+---
+
+### 4. Corrected / Model Rewrites
+*The candidate's submission is already of high quality and requires no substantive rewriting. For comparison against a Tier 5 model summary:*
+
+> **Model Précis (81 words):**
+> Despite digital advancements, many communities lack reliable internet and study infrastructure. Modern public libraries bridge this gap by providing free digital tools, research databases, and non-commercial civic spaces. Yet, persistent underfunding and rigid schedules threaten their vitality. Safeguarding libraries as egalitarian institutions demands robust public funding, professional staffing, and strategic school partnerships to ensure equitable access to knowledge.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Maintain Concise Synthesis:* Continue avoiding unnecessary introductory clauses to keep word counts tightly anchored to the `1/3rd` threshold.
+  2. *Elevate Lexical Register:* Swap everyday collocations (e.g., *"good academic resources"*) for more formal equivalents (*"curated academic databases"*).
+  3. *Preserve Causal Links:* Ensure that the link between institutional neglect and the commercialization of knowledge remains sharply delineated.
+- **5-Min Drill:** `#1 Tag: [Precis Word-Limit Overflow]` — Practice timing a 450-word précis down to exactly 150 words within 20 minutes on a grid sheet.
+
+---
+
+JSON Math Check: Final_Score=54.0, Max=75 -> target_r=(54.0/75)*4 = 2.88 (rounded to 2.9 for 1-decimal fixed scale).
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.9},{"criterion":"accuracy","weight":20,"rating":2.9},{"criterion":"analysis","weight":25,"rating":2.9},{"criterion":"evidence","weight":15,"rating":2.9},{"criterion":"clarity","weight":10,"rating":2.9},{"criterion":"synthesis","weight":5,"rating":2.9}]}
+```

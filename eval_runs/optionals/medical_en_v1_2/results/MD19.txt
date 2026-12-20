@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`Yes` - clean typed text).
+2. **Question Available:** Pass (`Yes` - full question provided).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes` - complete answer with structural conclusion).
+4. **Topic Match:** Pass (`Yes` - asked anti-tubercular drugs, molecular MOA, resistance, BPaLM, NTEP 2025-27; candidate answered precisely on target).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Paper I, Section B (Pharmacology / Microbiology / Pathology bridging to Paper II NTEP).
+- **Topic:** Molecular Mechanisms of Action, Resistance Mutations, Toxicities of First-Line ATDs & BPaLM MDR-TB Regimen.
+- **Marks / Target Word-Limit:** 20 Marks / ~300 Words.
+- **Directive:** Explain molecular mechanisms, resistance mutations, toxicities, regimen mechanics, and programmatic bridging.
+- **Sub-Parts Audited:** (1) First-line ATDs (H, R, Z, E) MOA + Resistance + ADRs; (2) BPaLM regimen components (B, Pa, L, M) MOA + ADRs; (3) NTEP 2025–27 programmatic & diagnostic bridge.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `15.5 / 20` *(Topper-Grade)*
+- **Breakdown:**
+  - Demand & Structure: `3.9 / 4.0`
+  - Preclinical / Molecular Accuracy: `3.9 / 4.0`
+  - Pharmacological & Resistance Precision: `3.9 / 4.0`
+  - NTEP 2025–27 & P1↔P2 Bridge: `3.8 / 4.0`
+- **Pitfall Tags Applied:** None (Exemplary script covering exact molecular targets, resistance codons/genes, ADR management, and updated 2025–27 NTEP BPaLM protocol).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent pre-clinical hook linking *M. tuberculosis* cell wall architecture (mycolic acids, trehalose dimycolate cord factor blocking phagolysosome fusion) directly to the necessity of multi-drug bactericidal chemotherapy.
+- **First-Line Regimen (DS-TB):** Exceptional precision. Details exact enzymes and targets: Isoniazid activation via catalase-peroxidase (`katG`) targeting `inhA` enoyl-ACP reductase; Rifampicin targeting DNA-dependent RNA polymerase (`rpoB`); Pyrazinamide targeting acidic phagosomal membrane energetics via `pncA`; Ethambutol inhibiting arabinosyl transferase (`embB`). Resistance mutations and critical ADRs (Pyridoxine for INH neuropathy, CYP450 induction for Rifampicin, `embB`-linked optic neuritis) are perfectly stated.
+- **BPaLM MDR-TB Regimen:** Outstanding inclusion of current 2025–27 standards. Outlines all four oral agents: Bedaquiline (F0F1-ATP synthase inhibition; QTc monitoring), Pretomanid (mycolic acid inhibition + nitric oxide release), Linezolid (50S ribosomal inhibition; myelosuppression/neuropathy), and Moxifloxacin (DNA gyrase inhibition).
+- **P1↔P2 NTEP Bridge:** Seamlessly integrates molecular diagnostics (CBNAAT/Truenat for `rpoB`, LPA for `katG/inhA`) with the 26-week all-oral BPaLM rollout and Ni-kshay Poshan Yojana (`Rs 1,000/month`), demonstrating perfect clinical-programmatic synthesis.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Enzyme Kinetics / Subcellular Compartments:** Mentioning that isoniazid acts specifically on actively dividing bacilli in the cell wall synthesis phase, whereas pyrazinamide targets semi-dormant bacilli in acidic caseous granulomas.
+2. **QTc Cutoff:** Adding that Bedaquiline and Moxifloxacin require holding therapy if QTc interval exceeds `>500 ms` to prevent Torsades de Pointes.
+3. **Linezolid Toxicity Mitigation:** Mentioning dose reduction to `600 mg` to `300 mg daily` or switching to daily-alternate dosing if myelosuppression (thrombocytopenia/anemia) develops during the 26-week BPaLM course.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a brief comparative schematic contrasting DS-TB (`2 HRZE`) daily dosing with the 26-week `BPaLM` schedule.
+  2. Explicitly note the baseline ECG and liver function test (LFT) requirements before initiating Bedaquiline.
+  3. Include the exact mutation frequency and target gene nomenclature (`rpoB` codon 507–533 mutations) for rifampicin resistance.
+- **Topper Skeleton (20M Structure):**
+  1. *Microbial Pathogenesis:* Cell wall mycolic acid barrier & cord factor.
+  2. *First-Line Drugs (H, R, Z, E):* MOA target + resistance gene (`katG`, `rpoB`, `pncA`, `embB`) + major ADR.
+  3. *MDR-TB BPaLM Regimen:* Bedaquiline, Pretomanid, Linezolid, Moxifloxacin molecular mechanisms & ECG/CBC monitoring.
+  4. *NTEP 2025–27 Protocol:* CBNAAT/Truenat + LPA up-front diagnostic algorithm + Ni-kshay Poshan Yojana.
+- **Next-Attempt Drill (5 Min):** Memorize the exact biochemical targets of BPailine (`F0F1 ATPase c-subunit`), Pretomanid (nitroreductase-mediated NO release), and Linezolid (`23S rRNA` peptidyltransferase center) to ensure faultless recall under time pressure.
+
+---
+
+JSON Math Check: Final_Score=15.5, Max=20 -> target_r=(15.5/20)*4 = 3.10
+
+```json
+{"status":"rated","paper":"MED-P1","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.1},{"criterion":"accuracy","weight":20,"rating":3.1},{"criterion":"analysis","weight":25,"rating":3.1},{"criterion":"evidence","weight":15,"rating":3.1},{"criterion":"clarity","weight":10,"rating":3.1},{"criterion":"synthesis","weight":5,"rating":3.1}]}
+```

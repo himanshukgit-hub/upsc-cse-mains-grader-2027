@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No). Explicitly marked: "This is the complete submission."
+4. **Topic Match:** **FAIL (`off_topic` = Yes)**. 
+   - *Asked:* Hatch-Slack (C4) pathway and Kranz anatomy in suppressing photorespiration (Paper II, Section B: Plant Physiology & Biochemistry).
+   - *Answer:* Plate tectonics, lithospheric plates, asthenosphere, mantle convection, divergent mid-oceanic ridges, subduction zones, orogenic mountain belts (Geology / Geography).
+   - *Match = No.* (Completely unrelated academic subject: Earth Sciences / Geography instead of Botany).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Botany Optional Paper II, Section B (Plant Physiology, Biochemistry & Ecology).
+- **Topic:** Photosynthesis — Hatch-Slack ($C_4$) Pathway & Kranz Anatomy.
+- **Marks/Limit:** `15M / 250 words`.
+- **Directive:** Explain.
+- **Sub-Parts:** (i) Hatch-Slack ($C_4$) pathway; (ii) Kranz anatomy; (iii) Suppression of photorespiration.
+- **Diagram/Formula Status:** Missing completely.
+- **Binomial/Pathway Status:** Missing completely.
+- **Off-Topic Status:** Triggered (candidate answered a Geology / Plate Tectonics question).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero)*
+- **Breakdown:** 
+  - Demand: `0.0 / 3.75`
+  - Accuracy: `0.0 / 3.0`
+  - Analysis: `0.0 / 3.75`
+  - Evidence: `0.0 / 2.25`
+  - Clarity: `0.0 / 1.5`
+  - Synthesis: `0.0 / 0.75`
+- **Tags:** 
+  - `[Off-Topic / Zero Academic Subject]`
+  - `[Lay-Biology / GS-III Trap]` (Applied to Geology instead of Botany)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate completely misread or swapped the paper, providing a detailed essay on geological plate tectonics, lithospheric plates, and mantle convection instead of biochemical carbon fixation in plants.
+- **Body:** Zero botanical concepts ($C_3$, $C_4$, RuBisCO, PEP carboxylase, malate, bundle-sheath chloroplasts, or Kranz anatomy) are present. The text discusses oceanic trenches and volcanic arcs.
+- **Conclusion:** Completely irrelevant to plant physiology, biochemistry, and the suppression of photorespiration.
+
+---
+
+### 4. Missed High-Yield Additions
+- **Kranz Anatomy Blueprint:** Two-celled compartmentation — mesophyll cells (outer circle with normal chloroplasts, PEP carboxylase) and bundle-sheath cells (inner circle with agranal/specialized chloroplasts, RuBisCO).
+- **Enzyme Kinetics & Stoichiometry:** Mesophyll fixation by **PEP carboxylase** (`HCO3-` + PEP $\rightarrow$ Oxaloacetate, high affinity for $\text{CO}_2$, zero oxygenase activity); transport of malate/aspartate via plasmodesmata; decarboxylation (NADP-ME / NAD-ME / PEPCK) concentrating $\text{CO}_2$ around RuBisCO to suppress photorespiration (C2 cycle).
+- **Energetic Cost:** Requires **5 ATP + 2 NADPH per $\text{CO}_2$** fixed (vs 3 ATP + 2 NADPH in $C_3$), justified under high temperature, drought, and high light intensities.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+1. **Read Question Prompt Carefully:** Ensure the optional subject booklet matches the attempted question (avoiding mix-ups between Botany and Geology/Geography).
+2. **Incorporate Biochemical Pathways:** Always include enzymatic reactions, subcellular compartments (mesophyll vs bundle-sheath), and energetic stoichiometries for physiological questions.
+3. **Mandatory Schematic Flowchart:** Draw the dual-cell compartmentalization of the $C_4$ cycle showing the spatial separation of PEP carboxylase and RuBisCO.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0
+
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

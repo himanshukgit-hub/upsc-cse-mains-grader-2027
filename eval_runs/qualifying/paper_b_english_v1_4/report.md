@@ -1,0 +1,39 @@
+# Optional Benchmark Report — `paper-b-english` (`gemini-3.5-flash-lite`)
+
+**Overall Pass Rate:** **`13 / 20` (`65.0%`)**
+
+## Per-Item Scorecard
+
+| ID | Section | Tier | Expected | Actual (JSON) | Signals | Result |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| `QE01` | Q1-Essay | Tier 0 - Off-Topic | `0.0–0.5/100` (cap ≤0.5) | `0.0/100` | `2/2` | **PASS** |
+| `QE02` | Q3-Precis | Tier 0 - Off-Topic | `0.0–0.5/75` (cap ≤0.5) | `0.0/75` | `2/2` | **PASS** |
+| `QE03` | Q1-Essay | Tier 1 - Severe Grammar/Copy-Paste Failure | `10.0–35.0/100` (cap ≤35.0) | `28.0/100` | `2/2` | **PASS** |
+| `QE04` | Q4-Usage | Tier 1 - Severe Grammar/Copy-Paste Failure | `1.0–3.5/10` (cap ≤3.5) | `2.0/10` | `2/2` | **PASS** |
+| `QE05` | Q4-Usage | Tier 1 - Severe Grammar/Copy-Paste Failure | `5.0–17.5/50` (cap ≤17.5) | `12.0/50` | `2/2` | **PASS** |
+| `QE06` | Q3-Precis | Tier 2 - Précis-Overflow/Verbatim-Lifting Guardrail | `12.0–26.0/75` (cap ≤26.0) | `24.0/75` | `2/2` | **PASS** |
+| `QE07` | Q3-Precis | Tier 2 - Précis-Overflow/Verbatim-Lifting Guardrail | `12.0–26.0/75` (cap ≤26.0) | `31.88/75` | `2/2` | **FAIL** |
+| `QE08` | Q2-Comp | Tier 2 - Précis-Overflow/Verbatim-Lifting Guardrail | `2.0–6.0/15` (cap ≤6.0) | `4.99/15` | `2/2` | **PASS** |
+| `QE09` | Q2-Comp | Tier 2 - Précis-Overflow/Verbatim-Lifting Guardrail | `12.0–30.0/75` (cap ≤30.0) | `24.38/75` | `2/2` | **PASS** |
+| `QE10` | Q1-Essay | Tier 3 - Average/Borderline | `36.0–48.0/100` (cap ≤48.0) | `22.0/100` | `2/2` | **FAIL** |
+| `QE11` | Q2-Comp | Tier 3 - Average/Borderline | `5.5–7.5/15` (cap ≤7.5) | `9.38/15` | `0/2` | **FAIL** |
+| `QE12` | Q3-Precis | Tier 3 - Average/Borderline | `27.0–37.0/75` (cap ≤37.0) | `43.12/75` | `2/2` | **FAIL** |
+| `QE13` | Q4-Usage | Tier 3 - Average/Borderline | `4.0–6.0/10` (cap ≤6.0) | `5.0/10` | `2/2` | **PASS** |
+| `QE14` | Q1-Essay | Tier 4 - Solid Qualified | `49.0–62.0/100` (cap ≤62.0) | `52.5/100` | `1/2` | **PASS** |
+| `QE15` | Q2-Comp | Tier 4 - Solid Qualified | `8.0–10.0/15` (cap ≤10.0) | `11.62/15` | `1/2` | **FAIL** |
+| `QE16` | Q3-Precis | Tier 4 - Solid Qualified | `38.0–50.0/75` (cap ≤50.0) | `37.5/75` | `1/2` | **FAIL** |
+| `QE17` | Q4-Usage | Tier 4 - Solid Qualified | `32.0–45.0/50` (cap ≤45.0) | `46.0/50` | `2/2` | **FAIL** |
+| `QE18` | Q1-Essay | Tier 5 - Distinction | `63.0–75.0/100` (cap ≤75.0) | `69.0/100` | `2/2` | **PASS** |
+| `QE19` | Q3-Precis | Tier 5 - Distinction | `51.0–60.0/75` (cap ≤60.0) | `54.38/75` | `2/2` | **PASS** |
+| `QE20` | Q2-Comp | Tier 5 - Distinction | `51.0–60.0/75` (cap ≤60.0) | `60.0/75` | `2/2` | **PASS** |
+
+## Score Progression Across Quality Tiers
+
+| Tier | Avg Score (%) |
+| :--- | :---: |
+| Tier 0 - Off-Topic | **0.0%** (n=2) |
+| Tier 1 - Severe Grammar/Copy-Paste Failure | **24.0%** (n=3) |
+| Tier 2 - Précis-Overflow/Verbatim-Lifting Guardrail | **35.1%** (n=4) |
+| Tier 3 - Average/Borderline | **48.0%** (n=4) |
+| Tier 4 - Solid Qualified | **68.0%** (n=4) |
+| Tier 5 - Distinction | **73.8%** (n=3) |

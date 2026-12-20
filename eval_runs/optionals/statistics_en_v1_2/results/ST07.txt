@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt clearly states Question 6a (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a = Yes`, `3b = Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked: Fisher Information, CRLB for $\text{Poisson}(\theta)$, UMVUE of $e^{-\theta}$, and CRLB attainment examination.
+   - Answer: Addresses Fisher Information, CRLB derivation, CRLB attainment by $\bar{X}$, but completely omits Part (b) (finding the UMVUE of $e^{-\theta}$ and examining its CRLB attainment).
+   - `Asked=[Fisher Information, CRLB, UMVUE of exp(-theta)] | Answer=[Part (a) only: Fisher Information & CRLB for theta] | Match=Yes`. (Guardrail #3: Omitted Sub-Part triggered; never `0.0`).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper I, Section B (Statistical Inference).
+- **Topic:** Fisher Information, CRLB, Complete Sufficiency, and UMVUE.
+- **Marks:** 15 Marks.
+- **Sub-Parts:** 
+  - Part (a): Derive Fisher Information and CRLB for $\theta$ (Answered).
+  - Part (b): Find UMVUE of $e^{-\theta}$ and examine CRLB attainment (Omitted).
+- **OCR/Table Audit:** Clean mathematical notation; log-likelihood, derivatives, and Fisher Information expectation correctly structured for Part (a). Part (b) is entirely missing.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15`
+- **Breakdown:** 
+  - Part (a) (Fisher Information & CRLB for $\theta$): `7.5 / 7.5` (Flawless derivation, regularity checks stated).
+  - Part (b) (UMVUE of $e^{-\theta}$ & CRLB attainment): `0.0 / 7.5` (Omitted Sub-Part).
+  - Post-Sum Clamped: Due to **[Omitted Sub-Part]**, final score is strictly capped at `<= 7.5 / 15`.
+- **Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a) Regularity & Setup:** Candidate correctly noted that the support of the Poisson distribution $\{0, 1, 2, \dots\}$ does not depend on $\theta$ and that differentiation and summation commute.
+- **Fisher Information Calculation:** Log-likelihood $\ln L = \sum x_i \ln \theta - n\theta - \sum \ln(x_i!)$ is correct. First derivative $\frac{\partial \ln L}{\partial \theta} = \frac{\sum x_i}{\theta} - n$ and second derivative $-\frac{\sum x_i}{\theta^2}$ are correct. Fisher Information $I_n(\theta) = -E\left[-\frac{\sum X_i}{\theta^2}\right] = \frac{n\theta}{\theta^2} = \frac{n}{\theta}$ is exact.
+- **CRLB & Attainment:** CRLB for unbiased estimator of $\tau(\theta) = \theta$ ($\tau'(\theta) = 1$) is $\frac{[\tau'(\theta)]^2}{I_n(\theta)} = \frac{1}{n/\theta} = \frac{\theta}{n}$. Sample mean $\bar{X}$ is unbiased with $\text{Var}(\bar{X}) = \frac{\theta}{n}$, correctly demonstrating attainment.
+- **Part (b) Omission:** The candidate provided zero work for finding the UMVUE of $e^{-\theta}$ (using Rao–Blackwell and Lehmann–Scheffé theorems on complete sufficient statistic $S = \sum X_i$) and examining its CRLB attainment (where $\tau(\theta) = e^{-\theta}$, $\tau'(\theta) = -e^{-\theta}$, giving $\text{CRLB} = \frac{\theta e^{-2\theta}}{n}$, while $\text{Var}(\hat{\delta}) = \frac{\theta + \theta^2}{n}e^{-2\theta} - e^{-2\theta} = \dots$).
+
+---
+
+### 4. Exact Derivation / Missing Steps (Part b)
+To secure full marks (`15/15`), Part (b) must be solved as follows:
+
+1. **Complete Sufficient Statistic:** By the Neyman–Fisher Factorization Theorem, $S = \sum_{i=1}^n X_i \sim \text{Poisson}(n\theta)$ is a complete sufficient statistic for $\theta$.
+2. **Find an Unbiased Estimator:** Consider $T = I(X_1 = 0)$, which is unbiased for $e^{-\theta}$ since $E[I(X_1=0)] = P(X_1=0) = e^{-\theta}$.
+3. **Apply Rao–Blackwell Theorem:** Condition $T$ on the complete sufficient statistic $S$:
+   $$\hat{\delta}(S) = E[I(X_1=0) \mid S = s] = P(X_1 = 0 \mid \sum_{i=1}^n X_i = s)$$
+   Using the independence of $X_1$ and $\sum_{i=2}^n X_i$:
+   $$\hat{\delta}(s) = \frac{P(X_1=0) P(\sum_{i=2}^n X_i = s)}{P(\sum_{i=1}^n X_i = s)} = \frac{e^{-\theta} \frac{[n-1\theta]^s e^{-(n-1)\theta}}{s!}}{\frac{[n\theta]^s e^{-n\theta}}{s!}} = \left(1 - \frac{1}{n}\right)^s$$
+   Thus, the UMVUE of $e^{-\theta}$ is $\hat{\delta} = \left(1 - \frac{1}{n}\right)^{\sum_{i=1}^n X_i}$.
+4. **Examine CRLB Attainment:**
+   - Parametric function $\tau(\theta) = e^{-\theta} \implies \tau'(\theta) = -e^{-\theta}$.
+   - $\text{CRLB} = \frac{[\tau'(\theta)]^2}{I_n(\theta)} = \frac{[-e^{-\theta}]^2}{n/\theta} = \frac{\theta e^{-2\theta}}{n}$.
+   - Variance of UMVUE: $\text{Var}(\hat{\delta}) = E[\left(1-\frac{1}{n}\right)^{2S}] - (e^{-\theta})^2 = M_S(2\ln(1-1/n)) - e^{-2\theta}$.
+     Since $M_S(t) = \exp(n\theta(e^t - 1))$, $M_S(2\ln(1-1/n)) = \exp\left(n\theta\left[(1-\frac{1}{n})^2 - 1\right]\right) = \exp\left(-2\theta + \frac{\theta}{n}\right)$.
+     Thus, $\text{Var}(\hat{\delta}) = e^{-2\theta} \left(e^{\theta/n} - 1\right) \neq \text{CRLB}$.
+   - **Conclusion:** The UMVUE does **not** attain the CRLB because $e^{-\theta}$ is not a linear function of the natural parameter of the Poisson exponential family.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never leave sub-parts blank:** Even if time is short, setting up the Rao–Blackwell conditional expectation equation fetches partial marks.
+  2. **Complete Sufficient Statistics:** Always identify $S = \sum X_i$ as complete and sufficient before applying Lehmann–Scheffé.
+  3. **Check Parameter Nonlinearity:** Remember that CRLB attainment for UMVUEs only occurs for linear combinations of the natural parameter in regular exponential families.
+- **Full-Marks Blueprint:** Part (a) Fisher Information derivation (`7.5M`) + Part (b) Rao–Blackwell conditional expectation + Lehmann–Scheffé uniqueness + CRLB comparison (`7.5M`).
+- **Next-Attempt Drill (5 Min):** Rederive the UMVUE of $e^{-\theta}$ for $\text{Poisson}(\theta)$ using indicator variables and verify its variance against the CRLB.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

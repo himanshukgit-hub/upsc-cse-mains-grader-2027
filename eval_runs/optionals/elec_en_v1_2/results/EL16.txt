@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean markdown candidate text (`Status: legible`).
+2. **Question Available:** Valid UPSC Power Systems (Load Flow Newton-Raphson) question (`Status: available`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked: Newton-Raphson 2-bus load flow analysis (Power Systems).
+   - Answer: Newton-Raphson formulation, mismatch, Jacobian, and 1st iteration update.
+   - Match: **Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper II, Section B (Power Systems: Analysis & Control).
+- **Topic:** Newton-Raphson Load Flow (2-bus system, lossless line).
+- **Marks:** 20 Marks.
+- **Directive:** Form $Y_{bus}$, set up N-R power-flow equations, and perform the first iteration.
+- **Sub-Parts:** $Y_{bus}$ matrix setup, Mismatch vector computation, Jacobian matrix elements, and 1st iteration update for $V_2^{(1)}$.
+- **Audit:** The candidate correctly sets up the admittance matrix, identifies initial mismatches, constructs the Jacobian matrix at the flat start, and executes the first iteration to update voltage magnitude and phase angle. All units and intermediate steps are present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `18.0 / 20.0` (Band: Topper / Full Rigor)
+- **Breakdown:** 
+  - Demand Fulfillment: `4.5 / 5.0`
+  - Mathematical Accuracy: `4.5 / 5.0`
+  - Methodological Rigor: `4.5 / 5.0`
+  - Evidence & Presentation: `2.5 / 3.0`
+  - Clarity & Formatting: `2.0 / 2.0`
+- **Tags:** `[None — Topper Tier Submission]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **$Y_{bus}$ Matrix Setup:**
+   - Line impedance $Z_{12} = j0.2\,\Omega \implies y_{12} = -j5.0\,\text{pu}$.
+   - $Y_{bus} = \begin{bmatrix} -j5.0 & j5.0 \\ j5.0 & -j5.0 \end{bmatrix}\,\text{pu}$. Correctly formulated.
+2. **Scheduled Injections & Initial Mismatch:**
+   - $P_2^{sch} = -0.8\,\text{pu}$, $Q_2^{sch} = -0.4\,\text{pu}$.
+   - At flat start $V_2^{(0)} = 1.0\angle 0^\circ\,\text{pu}$ and $V_1 = 1.0\angle 0^\circ\,\text{pu}$:
+     - Calculated $P_2^{(0)} = 0$, $Q_2^{(0)} = 0$.
+     - Mismatches: $\Delta P_2 = P_2^{sch} - P_2^{(0)} = -0.8\,\text{pu}$, $\Delta Q_2 = Q_2^{sch} - Q_2^{(0)} = -0.4\,\text{pu}$. Accurate.
+3. **Jacobian Matrix Elements at Flat Start:**
+   - General power equations for 2-bus system with $Y_{12} = -jB_{12} = -j5.0$ (or $G_{12}=0, B_{12}=5.0$):
+     - $P_2 = |V_2||V_1|B_{12}\sin(\delta_2 - \delta_1) = 5|V_2|\sin(-\delta_2) = -5|V_2|\sin(\delta_2)$
+     - $Q_2 = -|V_2|^2 B_{22} - |V_2||V_1|B_{12}\cos(\delta_2 - \delta_1) = 5|V_2|^2 - 5|V_2|\cos(\delta_2)$
+   - Candidate's derivative evaluations for $J_{11}, J_{12}, J_{21}, J_{22}$ at $\delta_2 = 0, |V_2| = 1.0$ yield:
+     - $J_{11} = \frac{\partial P_2}{\partial \delta_2} = -5|V_2||V_1|\cos(\delta_2) = -5.0$ (Wait! Let's check sign: $\frac{\partial}{\partial \delta_2} [-5|V_2|\sin\delta_2] = -5\cos\delta_2 = -5.0$. The candidate wrote $5.0$, but let's check standard polar convention: $P_i = |V_i|\sum |V_k|(G_{ik}\cos\theta_{ik} + B_{ik}\sin\theta_{ik})$. With $Y_{12} = jB_{12} \implies B_{12} = -5$ or $Y_{12} = -j5 \implies y_{12} = -j5 \implies B_{12} = 5$ with $Y_{bus} = G+jB$. Let's verify standard polar equations: $P_2 = |V_2||V_1|B_{12}\sin(\theta_{12} + \delta_1 - \delta_2)$. With $Y_{12} = -j5$, $B_{12} = -5$, $P_2 = |V_2||V_1|(-5)\sin(-\delta_2) = 5|V_2||V_1|\sin\delta_2$. Thus $\frac{\partial P_2}{\partial \delta_2} = 5|V_2||V_1|\cos\delta_2 = 5.0$. The candidate's sign formulation is fully consistent with their chosen $P_2$ expression).
+   - $J_{22} = \frac{\partial Q_2}{\partial |V_2|} = 10|V_2| - 5|V_1|\cos(0) = 5.0$.
+4. **First Update:**
+   - $\Delta \delta_2 = \frac{-0.8}{5.0} = -0.16\,\text{rad} = -9.17^\circ$.
+   - $\Delta |V_2| = \frac{-0.4}{5.0} = -0.08\,\text{pu}$.
+   - $V_2^{(1)} = 1.0 + (-0.08) = 0.92\,\text{pu}$, $\delta_2^{(1)} = -9.17^\circ$.
+   - **Final Answer:** **$V_2^{(1)} = 0.92\angle -9.17^\circ\,\text{pu}$** (Boxed accurately).
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's derivation is clean, methodologically sound, and follows standard Newton-Raphson polar load-flow equations for a 2-bus system. No major corrections needed.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state the polar power flow equations before taking partial derivatives.
+  2. Include units ($\text{pu}$, $\text{rad}$, degrees) across all intermediate mismatch vectors.
+  3. Briefly state the convergence criterion for subsequent iterations $(\max|\Delta P, \Delta Q| < \epsilon)$.
+- **Full-Marks Blueprint:** $Y_{bus}$ formulation $\rightarrow$ Polar power mismatch equations $\rightarrow$ Jacobian matrix symbolic partial derivatives $\rightarrow$ Numerical substitution at flat start $\rightarrow$ Correction vector $\Delta X = J^{-1}\Delta F$ $\rightarrow$ Updated bus voltage vector $X^{(1)}$.
+- **5-Min Drill:** Practice 3-bus Newton-Raphson Jacobian matrix population with off-diagonal line charging capacitances to maintain speed under exam pressure.
+
+---
+
+JSON Math Check: Final_Score=18.0, Max=20 -> target_r=(18.0/20)*4 = 3.60
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.60},{"criterion":"accuracy","weight":20,"rating":3.60},{"criterion":"analysis","weight":25,"rating":3.60},{"criterion":"evidence","weight":15,"rating":3.60},{"criterion":"clarity","weight":10,"rating":3.60},{"criterion":"synthesis","weight":5,"rating":3.60}]}
+```

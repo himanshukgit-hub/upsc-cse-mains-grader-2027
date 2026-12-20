@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Yes (Typed plain text submission, fully readable).
+- **Gate 2 (Question Available):** Yes (Question provided explicitly in prompt).
+- **Gate 3 (Complete Submission):** Yes (Prompt explicitly states: *"This is the complete submission."*, and it includes a clear concluding paragraph).
+- **Gate 4 (Topic Match):** Asked = [Biological rhythms in animals and social communication in honeybees] | Answer = [Biological rhythms, circadian/circannual cycles, honeybee round/waggle dances, pheromonal communication] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Zoology Paper I, Section B (Ethology & Economic Zoology)
+- **Topic:** Biological Rhythms and Ethology (Honeybee Communication)
+- **Marks / Word Limit:** 15 Marks / ~250 Words
+- **Directive:** Discuss (explain concepts, mechanisms, and functional significance with clear biological details).
+- **Sub-Parts:** Two explicit sub-parts — (1) Biological rhythms in animals, and (2) Social communication in honeybees.
+- **Diagram & Binomial Audit:** 
+  - *Binomial Nomenclature:* None used (*Apis mellifera* omitted).
+  - *Diagrams:* Missing required schematic diagrams (circadian SCN pacemaker / phase-response curve or honeybee waggle-dance angle vector diagram).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15.0` *(Average Baseline)*
+- **Breakdown:** Demand Fulfillment: 2.0/4.0 | Factual & Conceptual Accuracy: 2.0/4.0 | Analysis & Structure: 2.0/4.0 | Presentation & Terminology: 1.5/3.0
+- **Tags (`03`):** 
+  - `[Missing Labelled Diagram]`
+  - `[Missing Binomial / Underlining]`
+  - `[Uncritical / Single-Theory]` (Omitted physiological pacemakers like the SCN/melatonin axis and von Frisch’s experimental rigor).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening definition of biological rhythms as endogenous cycles synchronized with environmental Zeitgebers is accurate and concise. However, it lacks specific neuroendocrine terminology.
+- **Body Paragraph 1 (Biological Rhythms):** Correctly distinguishes between circadian (~24h) and circannual rhythms, citing migration and hibernation. However, it remains at a general-science level; it omits the suprachiasmatic nucleus (SCN), clock genes (*Per, Cry, Clock, Bmal1*), and melatonin-mediated circadian pacemaking.
+- **Body Paragraph 2 (Honeybee Communication):** Accurately describes the distinction between the round dance (close food sources, <50-100m) and the waggle dance (distance via transit duration, direction via sun-azimuth angle relative to gravity on the vertical comb). Queen mandibular pheromones (QMP) are correctly noted for colony cohesion. However, binomial nomenclature (*Apis mellifera* or *Apis cerana*) is entirely missing.
+- **Conclusion:** Summarizes social cohesion effectively, but lacks an evolutionary/adaptive perspective (e.g., kin selection, foraging efficiency, or P1 economic apiculture bridge).
+
+---
+
+### 4. Missed High-Yield Zoology Additions
+1. **Neuroendocrine Mechanism:** Mentioning the Suprachiasmatic Nucleus (SCN), pineal gland, and melatonin synthesis as the central biological clock pacemaker in vertebrates.
+2. **Taxonomic Specificity:** Underlining exact binomial nomenclature (*<u>Apis mellifera</u>*).
+3. **Ethological Rigor:** Citing Karl von Frisch’s pioneering experiments on the waggle dance and the conversion of solar angle to gravity angle on the vertical comb surface.
+4. **Molecular Circadian Clocks:** Referencing transcription-translation feedback loops (*PER/CRY* repressing *CLOCK/BMAL1*) to bridge Paper I Ethology with Paper II Molecular Genetics.
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Add Binomials:* Always italicize scientific names (*<u>Apis mellifera</u>*).
+  2. *Include Diagrams:* Sketch a quick schematic of the waggle dance (comb vertical axis, sun angle $\theta$, and figure-of-8 run) and a circadian pacemaker pathway.
+  3. *Deepen Physiological Detail:* Mention the SCN, clock genes, and von Frisch’s quantitative dance parameters (duration of waggle run $\propto$ distance).
+- **Diagram & Pathway Blueprint:** 
+  - *Waggle Dance Schematic:* Draw a vertical comb surface with gravity vector pointing UP ($0^\circ$). Draw a figure-of-8 loop with a central waggle run inclined at angle $\theta$ to the vertical, representing the angle between the food source and the anti-solar azimuth.
+- **5-Min Drill:** Practice writing a 4-bullet structural template for ethology questions: (1) Definition & Zeitgeber, (2) Neural/Endocrine Pacemaker, (3) Ethological Adaptive Value (e.g., von Frisch / Tinbergen's 4 whys), (4) Binomial Taxa.
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+```json
+{"status":"rated","paper":"ZOO-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

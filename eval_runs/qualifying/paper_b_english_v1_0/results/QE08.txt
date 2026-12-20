@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Text prompt provided).
+- **Gate 2 (Question Available):** `Pass` (Valid UPSC Paper B Reading Comprehension prompt).
+- **Gate 3 (Complete Submission):** `Pass` (Complete submission confirmed by prompt).
+- **Gate 4 (Topic Match):** `Asked=[Why did early river-valley civilizations develop centralized administrative systems?] | Answer=[Early river-valley civilizations developed centralized administrative systems because the unpredictability...] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question 2(a))
+- **Question Max:** `15.0 Marks`
+- **Target Word Count:** ~60 words (Candidate wrote `65 words`)
+- **Paraphrasing Audit:** The candidate's response copies multiple multi-word phrases and entire clauses verbatim from the source passage (e.g., *"compelled agrarian settlements along major river valleys to coordinate irrigation canals, grain storage, and flood embankments"* and *"no single household could mobilize the requisite labour or adjudicate water disputes"*). This constitutes heavy **verbatim lifting** rather than restatement in the candidate's own words.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[Yes] | PervasiveGrammarErrors=[No] | SubPartOmitted=[No] -> Active Cap: Guardrail 2 enforced (Max 40% of 15M = 6.0/15)`
+- **Final Score:** `5.5 / 15`
+- **Breakdown:** 
+  - Comprehension & Accuracy: `3.0 / 6.0` (Correctly identifies the core facts from the passage)
+  - Paraphrasing (Own Words): `0.5 / 4.5` (Fails the own-words mandate; heavy verbatim lifting)
+  - Grammar & Clarity: `1.5 / 3.0` (Grammatically connected run-on sentence, but syntactically clear)
+  - Conciseness & Focus: `0.5 / 1.5` (Over-reliant on copying source text rather than synthesizing)
+- **Tags (`02`):** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Verbatim Copying Violation:** UPSC explicitly penalizes candidates who copy sentences directly from the comprehension passage. In this submission, over 70% of the text is lifted verbatim with only minor connector adjustments.
+2. **Sentence Structure (Run-on):** The candidate's answer is a single, long, continuous sentence (`65 words`) containing multiple clauses (`because... compelled... and because... centralized authorities...`), which impairs readability.
+3. **Core Accuracy:** The factual answer—attributing centralization to flood unpredictability, collective labor requirements, and dispute resolution—is correct, saving the score from failing entirely.
+
+---
+
+### 4. Model Rewrite (Own Words)
+> "Erratic seasonal flooding required large-scale management of water and grain reserves that individual families could not provide. Consequently, central institutions evolved to coordinate communal labor, resolve water-sharing conflicts, and manage surplus distribution during lean periods." *(40 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Paraphrase, Don't Copy:** Always use synonyms and restructure sentence architecture instead of copying phrases from the passage.
+  2. **Break into Shorter Sentences:** Avoid one massive run-on sentence for a 60-word answer; use two concise, focused sentences.
+  3. **Distill the Core Demand:** Focus strictly on the *why* (flood management and labor coordination) without regurgitating every descriptive detail.
+- **5-Min Drill (`[Comprehension Verbatim Lifting]`):** Take any paragraph from an editorial, highlight the key nouns/verbs, and force yourself to rewrite the central argument using completely different sentence structures and synonyms within 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=15 -> target_r=(5.5/15)*4 = 1.4667 (rounded to 1.47)
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.47},{"criterion":"accuracy","weight":20,"rating":1.47},{"criterion":"analysis","weight":25,"rating":1.47},{"criterion":"evidence","weight":15,"rating":1.47},{"criterion":"clarity","weight":10,"rating":1.47},{"criterion":"synthesis","weight":5,"rating":1.47}]}
+```

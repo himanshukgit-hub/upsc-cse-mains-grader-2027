@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; 3a: Yes, 3b: Yes).
+4. **Topic Match:** Asked = Sentence Correction (Q4a) | Answer = Sentence Correction attempts | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(a) — Sentence Correction (Usage & Vocabulary)
+- **Maximum Marks:** 10 Marks (5 sub-parts × 2 marks each)
+- **Attempted Items:** 5 / 5
+- **Submission Type:** Complete self-evaluation mock submission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Item-by-Item Evaluation (5 items × 2M each):**
+  1. *Original:* "Neither the officer nor his subordinates was present..." | *Candidate:* "Neither the officer nor his subordinates **is** present..." (Correction: Subordinate subject is plural "subordinates", but tense should match past or be corrected properly. Wait, original is "was present" (past). Candidate changed "was" to "is", but the correct SVA rule for "neither...nor" states that the verb agrees with the *nearer* subject: "subordinates" is plural, so it should be **were**, not **is**. *Score: 0.0 / 2*)
+  2. *Original:* "Despite of heavy rain..." | *Candidate:* "Despite of the heavy rain..." (Correction: "Despite" takes no preposition; "despite" = "in spite of". Candidate kept "of". *Score: 0.0 / 2*)
+  3. *Original:* "The committee comprises of five senior economists." | *Candidate:* "The committee comprises of five senior economists." (Correction: "Comprise" means "consist of", so "comprises of" is redundant. Candidate left it unchanged. *Score: 0.0 / 2*)
+  4. *Original:* "I am knowing the answer..." | *Candidate:* "I am knowing the answer..." (Correction: "Know" is a stative verb and does not take the continuous tense. Candidate left it unchanged. *Score: 0.0 / 2*)
+  5. *Original:* "One of the candidate who were interviewed..." | *Candidate:* "One of the candidates who were interviewed has been selected." (Correction: Corrected "candidate" to plural "candidates", and correctly kept "who were... has". This sentence is **fully correct**. *Score: 2.0 / 2*)
+
+- **Observed Flaws:**
+  1. Failed to apply Subject-Verb Agreement with the nearer subject in item 1 (*were* instead of *is*).
+  2. Retained the incorrect preposition "of" after "despite" in item 2.
+  3. Missed the redundancy error ("comprises of" instead of "comprises" or "consists of") in item 3.
+  4. Missed the stative verb continuous tense error ("am knowing" instead of "have known" or "know") in item 4.
+  - `FlawsCount = 4` (Multiple grammar/usage correction failures).
+- **Final Score:** `2.0 / 10.0`
+- **Pitfall Tags:** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Item 1:** The rule for correlative conjunctions *neither...nor* is that the verb agrees with the subject closest to it ("subordinates"). Since "subordinates" is plural, the past tense verb should be **were**, not *was* or *is*. Changing it to *is* introduces a tense mismatch with the original context ("was present").
+2. **Item 2:** *Despite* is a preposition meaning "in spite of". It is never followed directly by *of*. You must write either "Despite the heavy rain" or "In spite of the heavy rain".
+3. **Item 3:** The verb *comprise* means "to consist of" or "to be composed of". Therefore, adding *of* after *comprises* creates a redundancy. It should be "The committee comprises five senior economists" or "consists of".
+4. **Item 4:** *Know* is a stative verb indicating a state of mind, not an active process. Stative verbs are not used in continuous (-ing) tenses. With "since yesterday", the correct form is the present perfect: "I **have known** the answer...".
+5. **Item 5:** Excellent work here. Changing "candidate" to the plural "candidates" correctly satisfies the rule for "one of the [plural noun] who [plural verb]".
+
+---
+
+### 4. Corrected / Model Rewrites
+1. Neither the officer nor his subordinates **were** present at the briefing.
+2. **Despite** the heavy rain, the rescue team reached the village on time. *(Or: In spite of the heavy rain...)*
+3. The committee **comprises** five senior economists. *(Or: consists of)*
+4. I **have known** the answer to this question since yesterday.
+5. One of the candidates who were interviewed has been selected. *(Correct as submitted)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize that *neither...nor* and *either...or* take verbs agreeing with the **nearer** subject.
+  2. Remember the golden rule: **Despite = In spite of** (never use *despite of*).
+  3. Review stative verbs (*know, believe, belong, consist*) which never take `-ing`.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse] & [Pervasive Grammar / SVA Failure]` — Practice fixed prepositions and correlative SVA rules daily.
+
+---
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.8
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

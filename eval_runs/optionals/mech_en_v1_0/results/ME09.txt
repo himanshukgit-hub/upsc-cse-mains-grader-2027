@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Candidate Answer` text provided cleanly).
+- **2. Question Available (`unresolved - missing question`):** No (Question 1c is fully stated).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`This is the complete submission.`, clean ending).
+- **4. Topic Match & Gate 4 Fabrication Guard (`off_topic`):** 
+  - `Asked = [Fe-Fe3C eutectoid transformation, lever rule mass fractions of proeutectoid ferrite and pearlite in 0.40% C hypoeutectoid steel] | Answer = [Fe-Fe3C eutectoid transformation explanation, lever rule calculation for proeutectoid alpha-ferrite and pearlite] | Match = [Yes]`
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper I, Section A (Engineering Materials & SOM)
+- **Topic:** Iron-Carbon Phase Diagram, Eutectoid Transformation & Lever Rule
+- **Marks:** 10M
+- **Directive:** Explain & Calculate
+- **Sub-Parts:** 2 (Explanation of transformation + Lever rule calculation of proeutectoid ferrite and pearlite fractions)
+- **Visual/Unit Audit:** Lever rule tie-line calculations correctly reference $0.022\%$ C ($\alpha$), $0.77\%$ C (eutectoid pearlite), and alloy composition $0.40\%$ C. SI/composition percentage units are properly handled. Final answers are clearly boxed/stated.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.0 / 10** *(Topper Tier)*
+- **Breakdown:** 
+  - Conceptual Explanation & Eutectoid Details: `2.5 / 3.0`
+  - Lever Rule Formula & Tie-Line Setup: `3.0 / 3.0`
+  - Calculation, Arithmetic & Percentages: `2.5 / 2.5`
+  - Clarity, Microstructure Definition & Boxed Answer: `1.0 / 1.5`
+- **Tags:** None (Clean, rigorous Topper-tier response).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Explanation:** The candidate correctly identifies the eutectoid temperature ($727^\circ\text{C}$, though $726^\circ\text{C}$ is evaluated in the prompt tie-line) and composition ($0.77\%\text{ C}$). The eutectoid reaction $\gamma \rightleftharpoons \alpha + \text{Fe}_3\text{C}$ (forming pearlite) is accurately described.
+- **Derivation & Lever Rule:** The lever rule is correctly formulated for the two-phase region $(\alpha + \text{pearlite})$ just below the eutectoid horizontal. The lever arm for proeutectoid ferrite uses the opposite segment:
+  $$\text{Fraction of proeutectoid } \alpha = \frac{0.77 - 0.40}{0.77 - 0.022} = \frac{0.37}{0.748} = 0.49465 \approx 49.5\%$$
+  $$\text{Fraction of pearlite} = 1 - 0.495 = 0.505 \approx 50.5\%$$
+- **Dimensionless & Physical Check:** Both fractions sum to $1.0$ ($100\%$), which satisfies mass conservation. The values align precisely with expected metallographic proportions for a $0.40\%\text{ C}$ hypoeutectoid steel.
+
+---
+
+### 4. Exact Correct Derivation / Notes
+- **Eutectoid Reaction Equation:** 
+  $$\text{Austenite } (\gamma, 0.77\%\text{ C}) \xrightarrow{\text{slow cooling at } 727^\circ\text{C}} \text{Ferrite } (\alpha, 0.022\%\text{ C}) + \text{Cementite } (\text{Fe}_3\text{C}, 6.67\%\text{ C})$$
+- **Microstructural constituents:** Upon cooling from the austenite field through the $\alpha + \gamma$ two-phase region, proeutectoid $\alpha$ nucleates and grows at austenite grain boundaries until the remaining austenite reaches $0.77\%\text{ C}$, at which point it transforms entirely into pearlite.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Mention the carbon concentration of cementite ($6.67\%\text{ C}$) for completeness in the phase description.
+   - Include a quick sketch of the hypoeutectoid section of the $\text{Fe}\text{–}\text{Fe}_3\text{C}$ diagram showing the tie-line at $726^\circ\text{C}$.
+   - Maintain four significant figures in intermediate steps ($0.748$) before rounding final percentages to one decimal place.
+2. **Full-Marks Blueprint:** Define eutectoid temperature/composition $\rightarrow$ Write down exact reaction $\gamma \rightarrow \alpha + \text{Fe}_3\text{C}$ $\rightarrow$ State lever rule formula clearly $\rightarrow$ Substitute $C_0 = 0.40, C_\alpha = 0.022, C_{\text{pearlite}} = 0.77$ $\rightarrow$ Box final percentage values.
+3. **5-Min Drill:** Practice lever rule calculations across different hypoeutectoid compositions ($0.2\%\text{ C}, 0.5\%\text{ C}$) under varying maximum ferrite solubility assumptions.
+
+---
+JSON Math Check: Final_Score=9.0, Max=10 -> target_r=(9.0/10)*4 = 3.60
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.6},{"criterion":"accuracy","weight":20,"rating":3.6},{"criterion":"analysis","weight":25,"rating":3.6},{"criterion":"evidence","weight":15,"rating":3.6},{"criterion":"clarity","weight":10,"rating":3.6},{"criterion":"synthesis","weight":5,"rating":3.6}]}
+```

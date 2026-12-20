@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible`: No)
+2. **Question Available:** Prompt clearly states the question and candidate answer (`unresolved - missing question`: No)
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Fabrication Guard:**
+   - Asked: Neyman-Pearson Lemma for normal mean testing ($H_0: \mu=10$ vs $H_1: \mu=12$) and power calculation.
+   - Answer: Sets up likelihood ratio, reduces to $\bar{X} > c$, finds critical value under $H_0$, but makes a standard denominator algebraic slip in the power computation step ($\sigma/\sqrt{n} = 4/\sqrt{16} = 1$, but candidate divides by $4/16$ instead of $4/\sqrt{16}$, leading to an incorrect normal standardization).
+   - Match: `Yes` (Valid statistics attempt with calculation/algebra slip; NOT off-topic).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Optional Paper I, Section B (Statistical Inference / Hypothesis Testing)
+- **Topic:** Neyman–Pearson Lemma, Most Powerful (MP) Test & Exact Power Calculation for Normal Population
+- **Marks:** 15M
+- **Sub-Parts:** Part 1: Construct MP test of size $\alpha = 0.05$ (critical region); Part 2: Compute power of the test at $\mu = 12$.
+- **Audit:** Clean mathematical derivation of the likelihood ratio and critical region boundary ($c = 11.645$). However, a critical standard error division error occurs in the power calculation step ($\sigma/\sqrt{n} = 4/\sqrt{16} = 1$, whereas candidate wrote $4/16 = 0.25$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 15`**
+- **Breakdown:** 
+  - Likelihood ratio setup & reduction to $\bar{X} > c$: `5.0 / 5.0`
+  - Critical value derivation ($c = 11.645$): `3.5 / 4.0`
+  - Power formulation & standard error standardization: `1.0 / 6.0` (severe algebra/standardization slip)
+- **Tags (`02`):** `[Algebra / Moment / Distribution Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Neyman–Pearson Setup & Monotonic Reduction:** 
+   - The candidate correctly sets up the likelihood ratio $\Lambda = \frac{L(\mu=12)}{L(\mu=10)} > k$.
+   - The algebraic expansion of $\sum (x_i-12)^2 - \sum (x_i-10)^2 = -4\sum x_i + 44n$ is correct ($n=16$). Simplifying $\exp\left(\frac{4\sum x_i - 704}{32}\right) > k \iff \bar{X} > c$ is flawlessly executed.
+2. **Critical Value ($c$):**
+   - Under $H_0: \mu = 10$, $\bar{X} \sim N\left(10, \frac{\sigma^2}{n}\right) = N\left(10, \frac{16}{16}\right) = N(10, 1)$.
+   - Size condition: $P(\bar{X} > c \mid \mu=10) = P\left(Z > \frac{c-10}{1}\right) = 0.05 \implies \frac{c-10}{1} = 1.645 \implies c = 11.645$. **Correct.**
+3. **Power Calculation at $\mu = 12$ (The Error):**
+   - Under $H_1: \mu = 12$, $\bar{X} \sim N\left(12, \frac{16}{16}\right) = N(12, 1)$. Standard deviation of $\bar{X}$ is $\frac{\sigma}{\sqrt{n}} = \frac{4}{\sqrt{16}} = 1$.
+   - Candidate erroneously writes the standard error as $\frac{4}{16} = 0.25$ in the denominator: $\frac{11.645 - 12}{4/16} = \frac{-0.355}{0.25} = -1.42$, and misuses $\Phi(1.42) = 0.9222$ (ignoring the provided $\Phi(0.355) = 0.6387$).
+   - **Correct Power Calculation:** 
+     $$\text{Power} = P(\bar{X} > 11.645 \mid \mu = 12) = P\left(Z > \frac{11.645 - 12}{1}\right) = P(Z > -0.355) = \Phi(0.355) = 0.6387.$$
+   - Because of this standard error slip, the final power value and subsequent normal deviate are incorrect, triggering **Guardrail #4** (post-sum clamp `<= 9.5/15`).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Corrected Power Step:**
+  $$\text{Power} = P(\bar{X} > 11.645 \mid \mu = 12) = P\left(\frac{\bar{X} - 12}{4/\sqrt{16}} > \frac{11.645 - 12}{1}\right)$$
+  $$= P(Z > -0.355) = \Phi(0.355) = 0.6387$$
+- **Boxed Final Answer:** 
+  $$\text{Critical Region: } \bar{X} > 11.645; \quad \text{Power at } \mu = 12 = 0.6387$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify the standard error of the sample mean: $\sigma_{\bar{x}} = \frac{\sigma}{\sqrt{n}}$, not $\frac{\sigma}{n}$.
+  2. Double-check whether $n$ is inside or outside the square root in denominator denominators.
+  3. Utilize all data provided in the question prompt (e.g., the hint $\Phi(0.355) = 0.6387$ was a direct signpost for the correct calculation).
+- **Full-Marks Blueprint:**
+  1. State NP Lemma and likelihood ratio $\Lambda = L_1/L_0 > k$.
+  2. Simplify exponent to linear function of $\bar{X}$ and establish critical region $\bar{X} > c$.
+  3. Determine $c$ using null distribution $N(\mu_0, \sigma^2/n)$ and $z_{0.05} = 1.645$.
+  4. Substitute correct standard error $\sigma/\sqrt{n}$ under alternative parameter $\mu_1$ to evaluate exact power using standard normal table / given $\Phi$ values.
+- **Next-Attempt Drill (5 Min):** Redo the power calculation for $H_0: \mu = 5$ vs $H_1: \mu = 7$ with sample size $n=25, \sigma^2=25$ and $\alpha=0.01$, ensuring $\sqrt{n} = 5$ is correctly applied in the denominator.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.5},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.5},{"criterion":"evidence","weight":15,"rating":1.5},{"criterion":"clarity","weight":10,"rating":1.5},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

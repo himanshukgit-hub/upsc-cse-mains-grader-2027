@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text input. (`No`)
+2. **Question Available:** Prompt contains full question text. (`No`)
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and ends cleanly. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Fabrication Guard:**
+   - Asked = `Electrical Engineering (Paper I - Analog Electronics: Op-Amp Inverting Summer)` | Answer = `Op-Amp Inverting Summing Amplifier analysis, KCL derivation, and calculation` | Match = `Yes`.
+   - Gate 4 Guard: Valid EE equations and KCL setup used (`Match=Yes`).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** ELEC Paper I, Section A (Analog Electronics)
+- **Topic:** Op-Amp Inverting Summing Amplifier
+- **Marks:** 10M
+- **Directive:** Derive $V_{out}$ using virtual ground and calculate its value.
+- **Circuit/Unit Audit:** 
+  - Circuit schematic implicitly understood via KCL; virtual ground concept stated.
+  - Sign/Unit audit: $R_f = 50\,\text{k}\Omega$, $R_1 = 10\,\text{k}\Omega$, $R_2 = 20\,\text{k}\Omega$, $V_1 = +2.0\text{ V}$, $V_2 = -3.0\text{ V}$.
+  - **Candidate Error Identified:** In $V_2 = -3.0\text{ V}$, the candidate dropped the negative sign during numerical substitution (`-3.0/20` instead of `(-3.0)/20`).
+  - Correct calculation: $V_{out} = -50\text{ k}\Omega \left(\frac{2.0\text{ V}}{10\text{ k}\Omega} + \frac{-3.0\text{ V}}{20\text{ k}\Omega}\right) = -50(0.20 - 0.15) = -50(0.05) = -2.5\text{ V}$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Band: Average / Partial Credit)*
+- **Breakdown:** 
+  - Demand & Theory Derivation: `2.5 / 3.5` (Correct virtual ground assumption and KCL nodal equation)
+  - Numerical Setup & Substitution: `2.0 / 3.5` (Correct formula, but sign error on $V_2$)
+  - Final Calculation & Units: `1.5 / 3.0` (Incorrect arithmetic/sign slip leading to wrong final answer $-17.5\text{ V}$ instead of $-2.5\text{ V}$)
+- **Tags:** `[Sign / Unit / pu Slip]`, `[Late Arithmetic Slip]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Setup & Virtual Ground:** The candidate correctly states that for an ideal Op-Amp with negative feedback, $A \to \infty$ ensures $v_- = v_+ = 0\text{ V}$ (virtual ground) and $i_{in} = 0$ (no input current drawn by inverting terminal).
+2. **KCL Derivation:** Applying KCL at node $v_-$:
+   $$\frac{V_1 - 0}{R_1} + \frac{V_2 - 0}{R_2} + \frac{V_{out} - 0}{R_f} = 0 \implies V_{out} = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$$
+   *(Correct derivation — full marks for analytical setup).*
+3. **Numerical Substitution & Arithmetic Slip:**
+   $$V_{out} = -50\text{ k}\Omega \left(\frac{+2.0\text{ V}}{10\text{ k}\Omega} + \frac{-3.0\text{ V}}{20\text{ k}\Omega}\right)$$
+   $$V_{out} = -50 \left(0.20 - 0.15\right) = -50 \left(0.05\right) = -2.5\text{ V}$$
+   The candidate incorrectly dropped the negative sign on $V_2$, evaluating it as $0.20 + 0.15 = 0.35$, yielding $-17.5\text{ V}$.
+
+---
+
+### 4. Exact Correct Derivation
+- **Circuit Schematic:** Draw inverting summing amplifier with inputs $V_1, V_2$ connected through resistors $R_1, R_2$ to inverting terminal $v_-$, non-inverting terminal $v_+$ grounded, and feedback resistor $R_f$ between $v_-$ and $V_{out}$.
+- **Derivation:**
+  $$\sum I_{node(-)} = 0 \implies \frac{V_1 - 0}{R_1} + \frac{V_2 - 0}{R_2} + \frac{V_{out} - 0}{R_f} = 0$$
+  $$V_{out} = -\left(\frac{R_f}{R_1}V_1 + \frac{R_f}{R_2}V_2\right) = -50\left(\frac{2.0}{10} + \frac{-3.0}{20}\right) = -50(0.20 - 0.15) = -2.5\text{ V}$$
+- **Final Answer:** $\mathbf{V_{out} = -2.5\text{ V}}$ (Boxed).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always explicitly write polarity signs when substituting signed voltage inputs ($V_2 = -3.0\text{ V}$) into algebraic expressions.
+  2. Include a simple schematic diagram of the inverting summing amplifier showing node voltages and currents.
+  3. Perform a quick order-of-magnitude and sign check on individual channel contributions ($+2\text{V}$ scaled by $-5$ gives $-10\text{V}$; $-3\text{V}$ scaled by $-2.5$ gives $+7.5\text{V}$; sum is $-2.5\text{V}$).
+- **Full-Marks Blueprint (10M):** Diagram (`25%`) $\to$ KCL nodal derivation (`35%`) $\to$ Clean substitution with signs and units (`40%`).
+- **5-Min Drill (Sign Slip Prevention):** Practice 5 multi-input summing amplifier problems containing mixed positive and negative DC/AC voltage sources to lock in sign-handling rigor under exam pressure.
+
+---
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

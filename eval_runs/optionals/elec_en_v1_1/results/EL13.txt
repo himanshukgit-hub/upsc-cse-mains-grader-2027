@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> Clear text provided).
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No` -> Question is fully specified).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a: Yes (`"This is the complete submission."` specified).
+   - 3b: Yes (Submission ends cleanly with boxed/final answers).
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - Asked = Series RC Circuit Transient Analysis ($v_C(t)$, $i(t)$, $v_C(2\text{ s})$) | Answer = Correct first-order differential equation setup, time-constant evaluation, initial condition application, and current computation | Match = **Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** UPSC CSE Electrical Engineering Paper I, Section A (`Circuit Theory` / Transients).
+- **Topic:** First-Order R-C Transients with Non-Zero Initial Conditions.
+- **Marks:** 10M.
+- **Directive:** Derive $v_C(t)$ and $i(t)$ for $t \ge 0$, and evaluate $v_C(2\text{ s})$.
+- **Sub-Parts:** 3 parts (Derive $v_C(t)$, derive $i(t)$, evaluate $v_C(2\text{ s})$).
+- **Schematic & Unit Audit:** Proper KVL setup, continuity of capacitor voltage at $t=0^+$ ($v_C(0^+) = v_C(0^-) = 2\text{ V}$), correct time constant $\tau = RC = 2\text{ s}$, and all physical units included ($\Omega, \text{F}, \text{V}, \text{A}, \text{s}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` *(Topper Tier)*
+- **Breakdown:** 
+  - KVL Setup & Time Constant ($\tau = 2\text{ s}$): `2.5 / 2.5`
+  - $v_C(t)$ Derivation & IC Application: `3.0 / 3.0`
+  - $i(t)$ Derivation: `2.0 / 2.0`
+  - $v_C(2\text{ s})$ Evaluation & Units: `2.0 / 2.5` (Minor rounding shorthand, fully correct)
+- **Tags:** None (`[Topper Tier — Rigorous derivation with clean IC verification]`).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Setup & Schematic:** 
+   - For $t > 0$, the DC source $V_s = 12\text{ V}$ is connected across the series $R\text{-}C$ combination. 
+   - Continuity condition: $v_C(0^+) = v_C(0^-) = 2\text{ V}$.
+2. **Differential Equation & Time Constant:**
+   - KVL: $R\,i(t) + v_C(t) = V_s \implies R\,C \frac{dv_C}{dt} + v_C = 12$.
+   - Given $R = 4\,\Omega$ and $C = 0.5\text{ F}$, time constant $\tau = RC = 4 \times 0.5 = 2\text{ s}$.
+   - Differential equation: $2 \frac{dv_C}{dt} + v_C = 12$.
+3. **Solution for $v_C(t)$:**
+   - Standard form: $v_C(t) = v_C(\infty) + [v_C(0^+) - v_C(\infty)] e^{-t/\tau}$.
+   - Steady-state value: $v_C(\infty) = 12\text{ V}$.
+   - Substituting values: $v_C(t) = 12 + (2 - 12) e^{-t/2} = 12 - 10 e^{-0.5t}\text{ V}$.
+4. **Solution for $i(t)$:**
+   - $i(t) = C \frac{dv_C}{dt} = 0.5 \frac{d}{dt}\left(12 - 10 e^{-0.5t}\right) = 0.5 \left(5 e^{-0.5t}\right) = 2.5 e^{-0.5t}\text{ A}$.
+   - Cross-check at $t = 0^+$: $i(0^+) = \frac{V_s - v_C(0^+)}{R} = \frac{12 - 2}{4} = \frac{10}{4} = 2.5\text{ A}$ (matches perfectly!).
+5. **Evaluation at $t = 2\text{ s}$:**
+   - $v_C(2) = 12 - 10 e^{-0.5(2)} = 12 - 10 e^{-1} = 12 - 3.67879 = 8.3212\text{ V}$.
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's derivation is exceptionally thorough, mathematically sound, and rigorously verified against boundary conditions. 
+
+$$\begin{aligned}
+v_C(t) &= 12 - 10 e^{-0.5t} \text{ V} \\
+i(t) &= 2.5 e^{-0.5t} \text{ A} \\
+v_C(2\text{ s}) &= 8.32 \text{ V}
+\end{aligned}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Explicitly state the initial condition continuity rule: $v_C(0^+) = v_C(0^-) = 2\text{ V}$.
+  2. Include the alternative Laplace transform method check ($V_C(s) = \frac{12/s + RC v_C(0^-)}{1 + RCs}$) to demonstrate dual-method mastery.
+  3. Box all final answers with clear SI units.
+- **Full-Marks Blueprint:** KVL setup $\rightarrow$ Differential equation in standard form $\rightarrow$ Initial condition substitution $\rightarrow$ General solution $\rightarrow$ Derivative for current $i(t)$ $\rightarrow$ Numerical substitution at $t=2\text{ s}$ with units.
+- **5-Min Drill:** Practice a parallel $R\text{-}L$ transient with non-zero initial inductor current $i_L(0^-) = I_0$ driven by a step current source to solidify dual energy-storage transient mechanics.
+
+---
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

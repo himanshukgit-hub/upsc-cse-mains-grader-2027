@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness / Illegible):** No (Text-based prompt).
+- **Gate 2 (Missing Question):** No (Prompt and 5 sub-questions are fully provided).
+- **Gate 3 (Complete Submission):** `3a: Yes` (`"This is the complete submission."`), `3b: Yes` (All 5 sub-parts answered).
+- **Gate 4 (Topic Match):** `Asked=Q2 Reading Comprehension on Scientific Progress | Answer=Answers to Q2 sub-parts (a) to (e) | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total, 5 sub-questions of `15 Marks` each).
+- **Format:** 5 sub-questions answered in direct prose.
+- **Verbatim Lifting Audit:** 100% Verbatim Copy-Paste across all 5 sub-parts. Every single answer lifts sentences directly and word-for-word from the source passage.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No (N/A) | VerbatimLifting=Yes | PervasiveGrammar=No | OmittedSubPart=No | Tier=Poor` -> **Active Cap:** Comprehension Verbatim Lifting Guardrail (`<= 40%` per sub-question, i.e., `<= 6.0 / 15`).
+- **Final Score:** `25.0 / 75` (`5.0 / 15` per sub-question) — **Borderline / Fail Zone** for this section.
+- **Breakdown:** 
+  - Sub-part (a): `5.0 / 15` (Capped by Verbatim Lifting)
+  - Sub-part (b): `5.0 / 15` (Capped by Verbatim Lifting)
+  - Sub-part (c): `5.0 / 15` (Capped by Verbatim Lifting)
+  - Sub-part (d): `5.0 / 15` (Capped by Verbatim Lifting)
+  - Sub-part (e): `5.0 / 15` (Capped by Verbatim Lifting)
+- **Tags (`02`):** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **The Core Flaw:** The candidate has completely ignored the fundamental instruction of UPSC Paper B Q2: *"answer all five questions **in your own words**"*. Instead, the candidate performed a lazy copy-paste exercise, lifting consecutive sentences directly from the passage text to match each question.
+- **Why UPSC Penalizes This:** UPSC tests English comprehension and paraphrasing ability. Copying sentences verbatim demonstrates zero active cognitive synthesis, even if the extracted sentences contain the correct factual information.
+- **Grammar & Mechanics:** While the sentences themselves are grammatically correct (because they were written by the original passage author), they fail to demonstrate the candidate's independent sentence-construction skills.
+
+---
+
+### 4. Model Rewrites (Own Words)
+- **(a) Trajectory of scientific progress:** Rather than moving in a linear fashion, scientific advancement alternates between steady, step-by-step problem-solving phases and sudden, revolutionary conceptual shifts.
+- **(b) Role of a paradigm during normal science:** An established paradigm serves as a guiding framework that establishes the boundaries of acceptable problems and sets standard experimental rules.
+- **(c) Occurrence of a scientific crisis:** A crisis develops when unresolvable anomalies pile up to a point where the existing theoretical model can no longer account for them, shattering trust in that framework.
+- **(d) Accomplishment of a new paradigm:** A succeeding paradigm restructures current data under entirely novel theoretical premises.
+- **(e) Factors influencing consensus besides logic:** Acceptance of a scientific theory is also driven by demographic shifts (new generations replacing older ones), organizational inertia, and the elegant simplicity of competing hypotheses.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never Copy-Paste:** Always read the sentence in the passage, close your eyes, and rewrite the core idea using completely different synonyms and sentence structures.
+2. **Paraphrase Technical Nouns:** Replace terms like *incremental puzzle-solving* with *steady, step-by-step investigation*, and *conceptual revolutions* with *radical theoretical overhauls*.
+3. **Keep Answers Concise:** Aim for 40–60 words per sub-question in your own voice rather than lifting entire sentences.
+- **5-Min Drill:** [#1 Tag: `[Comprehension Verbatim Lifting]`] Practice reading a 100-word paragraph and writing its summary in 3 bullet points without looking back at the source text.
+
+---
+
+JSON Math Check: Final_Score=25, Max=75 -> target_r=(25/75)*4 = 1.33
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

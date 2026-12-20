@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` अपठनीय नहीं है; स्पष्ट पाठ्य उपलब्ध है)।
+2. **Question Available (`unresolved - missing question`):** No (प्रश्न स्पष्ट रूप से उपलब्ध है)।
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes ("This is the complete submission." प्रदत्त है), 3b: Yes (स्पष्ट समापन)।
+4. **Topic Match & Fabrication Guard (`off_topic`):** `Asked=[SOM, Principal Stresses, Mohr's Circle] | Answer=[SOM, Principal Stresses, Mohr's Circle] | Match=Yes` (कोई Fabrication Guard ट्रिगर नहीं; सभी सूत्र सटीक हैं)।
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I, खंड A (यांत्रिकी एवं पदार्थ सामर्थ्य — SOM)
+- **विषय:** मुख्य प्रतिबल (Principal Stresses), अधिकतम कर्तन प्रतिबल (Maximum Shear Stress), एवं मुख्य तलों का अभिविन्यास (Orientation of Principal Planes)
+- **अंक:** `10`
+- **OCR एवं दृश्य ऑडिट:** उम्मीदवार का उत्तर पूरी तरह से सुपाठ्य है। प्रतिबल मान (`80 MPa, 20 MPa, 40 MPa`), सूत्र, त्रिज्या गणना ($R=50\text{ MPa}$), मुख्य प्रतिबल ($\sigma_1=100\text{ MPa}, \sigma_2=0$), और मुख्य कोण ($2\theta_p = 53.13^\circ \Rightarrow \theta_p = 26.57^\circ$) सही हैं। हालांकि, दृश्य स्पष्टता हेतु **मोर वृत्त (Mohr's Circle) का आरेख** और निश्चरता जांच ($\sigma_1 + \sigma_2 = \sigma_x + \sigma_y = 100\text{ MPa}$) उत्तर में नहीं दिए गए हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `8.0 / 10` (Tier 4 Good; गार्डरेल #5 Post-Sum Clamp लागू — मोर वृत्त स्केच व निश्चरता जांच छूटी)
+- **Breakdown:** स्थापना/औसत सूत्र `2.0` + गणना/मान `3.5` + कोण व मान `2.5` - कमी (आरेख/जांच) `0.0` (Clamp द्वारा नियंत्रित)
+- **Tags:** `[Missing Mohr's Circle Sketch]`, `[Missing Invariance Check]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+- **स्थापना/आरेख:** केंद्र $C = (50, 0)\text{ MPa}$ और त्रिज्या $R = 50\text{ MPa}$ की सही पहचान की गई है, परंतु मोर वृत्त का ज्यामितीय आरेख (`p-tau` तल पर) नहीं बनाया गया है।
+- **व्युत्पत्ति/चिह्न/मात्रक:** सभी सूत्र और अंकगणितीय चरण पूर्णतः सही हैं। `MPa` मात्रक का सही उपयोग किया गया है।
+- **सीमाएं/उप-भाग:** $\sigma_1 = 100\text{ MPa}$, $\sigma_2 = 0\text{ MPa}$, $\tau_{\max} = 50\text{ MPa}$, और $\theta_p = 26.57^\circ, 116.57^\circ$ सभी उप-भाग सटीक रूप से हल किए गए हैं।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+उम्मीदवार के समाधान में मुख्य गणनाएँ त्रुटिरहित हैं:
+- $\sigma_{\text{avg}} = \frac{80 + 20}{2} = 50\text{ MPa}$
+- $R = \sqrt{\left(\frac{80 - 20}{2}\right)^2 + 40^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$
+- $\sigma_{1,2} = 50 \pm 50 \implies \sigma_1 = 100\text{ MPa}, \sigma_2 = 0\text{ MPa}$
+- $\tau_{\max} = R = 50\text{ MPa}$
+- $\tan 2\theta_p = \frac{2\tau_{xy}}{\sigma_x - \sigma_y} = \frac{80}{60} = \frac{4}{3} \implies 2\theta_p = 53.13^\circ, 233.13^\circ \implies \theta_{p1} = 26.57^\circ, \theta_{p2} = 116.57^\circ$
+
+**छूटा हुआ टॉपर तत्व (Tier 5 बनने हेतु):**
+- मोर वृत्त का स्केच जिसमें वृत्त केंद्र $(50,0)$, त्रिज्या $50$, और प्रमुख कोण $2\theta_p$ दर्शाये गए हों।
+- निश्चरता जांच (Invariance Check): $\sigma_1 + \sigma_2 = 100\text{ MPa}$ तथा $\sigma_x + \sigma_y = 80 + 20 = 100\text{ MPa}$ (सत्यापित)।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. संख्यात्मक प्रश्नों में हमेशा **मोर वृत्त (Mohr's Circle)** का स्वच्छ आरेख बनाएँ।
+  2. परिणामों के सत्यापन हेतु **निश्चरता जांच** ($\sigma_1+\sigma_2 = \sigma_x+\sigma_y$) अवश्य लिखें।
+  3. अंतिम उत्तरों को स्पष्ट रूप से बॉक्स में बंद करें।
+- **खाका (Structure):** 
+  - मान पहचान $\rightarrow$ मोर वृत्त केंद्र एवं त्रिज्या सूत्र $\rightarrow$ मुख्य प्रतिबल एवं अधिकतम कर्तन प्रतिबल $\rightarrow$ मुख्य तल कोण व्युत्पत्ति $\rightarrow$ आरेख/जांच।
+- **5-मिनट अभ्यास:** यदि $\sigma_x = 100\text{ MPa}, \sigma_y = -20\text{ MPa}, \tau_{xy} = 60\text{ MPa}$ हो, तो मोर वृत्त विधि से $\sigma_1, \sigma_2, \tau_{\max}$ निकालें और निश्चरता जांच करें।
+
+---
+JSON Math Check: Final_Score=8.0, Max=10 -> target_r=(8.0/10)*4 = 3.20
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":3.2},{"criterion":"analysis","weight":25,"rating":3.2},{"criterion":"evidence","weight":15,"rating":3.2},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":3.2}]}
+```

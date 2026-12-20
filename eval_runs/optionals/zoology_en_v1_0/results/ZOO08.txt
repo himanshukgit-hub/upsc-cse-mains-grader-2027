@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No — clean typed text provided).
+- **2. Question Available:** Pass (`unresolved - missing question` = No — question text fully available).
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = 3a: Yes, explicit statement confirming complete submission; 3b: No conclusion present, but explicitly flagged as complete submission by user prompt).
+- **4. Topic Match:** Pass (`off_topic` = No — explicitly addresses Neo-Darwinism, Kimura's Neutral Theory, and Punctuated Equilibrium).
+  - *Asked =* Critically examine Neo-Darwinism in light of Kimura's Neutral Theory and Punctuated Equilibrium.
+  - *Answer =* Discusses Neo-Darwinism, Mendelian synthesis, random mutation, and natural selection (*Biston betularia*, Galapagos finches).
+  - *Match =* Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** UPSC CSE Zoology Optional, Paper II, Section A (Evolution & Systematics).
+- **Topic:** Neo-Darwinism (Modern Synthetic Theory), Kimura's Neutral Theory of Molecular Evolution, and Eldredge & Gould's Punctuated Equilibrium.
+- **Marks/Word Limit:** 15 Marks | 250 Words.
+- **Directive:** *Critically Examine* (present core Neo-Darwinian tenets AND evaluate them against molecular neutralism and macroevolutionary stasis/abrupt branching).
+- **Sub-Parts / Constraints:** Must cover:
+  1. Neo-Darwinian tenets (mutation + selection gradualism).
+  2. Kimura's Neutral Theory (genetic drift, molecular clocks, non-Darwinian evolution at the molecular level).
+  3. Punctuated Equilibrium (stasis + rapid cladogenesis in the fossil record vs. phyletic gradualism).
+- **Audit:** The candidate's submission provides a competent introductory and middle exposition of Neo-Darwinism (*Dobzhansky, Mayr, Huxley, Simpson*, *<u>Biston betularia</u>*, Galapagos finches), but **completely omits Kimura's Neutral Theory and Punctuated Equilibrium**, which form the core critical axis of the prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 15` *(Average / Capped Sub-Part)*
+- **Breakdown:** Demand (`1.5/4.0`) + Accuracy (`1.5/4.0`) + Analysis (`1.5/4.0`) + Clarity (`1.5/4.0`) = **`6.0 / 15`**
+- **Tags:**
+  - `[Sub-Part Ignored]` — Completely omits two-thirds of the prompt (Kimura's Neutral Theory and Punctuated Equilibrium).
+  - `[Directive Misread]` — Writes a pure description of Neo-Darwinism without any critical examination against rival macroevolutionary or molecular models.
+  - `[Missing Binomial / Underlining]` — *<u>Biston betularia</u>* is used, but missing underlining/italics in standard formatting.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens with a strong, historically accurate definition of the Modern Synthesis (*Dobzhansky, Mayr, Huxley, Simpson*), correctly anchoring Neo-Darwinism in the unification of Mendelian genetics and Darwinian selection.
+- **Body & Mechanism:** The explanation of random mutation, recombination, and natural selection acting on allelic diversity is correct. The citation of *<u>Biston betularia</u>* (industrial melanism) and Darwin's finches exemplifies microevolutionary adaptation. **However**, the response terminates abruptly after finishing the Neo-Darwinism exposition, completely ignoring Kimura's Neutral Theory ($k = \mu$, genetic drift of synonymous mutations) and Eldredge & Gould's Punctuated Equilibrium (morphological stasis followed by rapid speciation in the fossil record).
+- **Conclusion / Critical Balance:** Completely absent. A critical examination requires contrasting gradualistic adaptationism with neutral drift and episodic speciation.
+
+---
+
+### 4. Missed High-Yield Zoology Additions
+1. **Kimura's Neutral Theory (1968):** Most molecular variants (e.g., synonymous third-base substitutions in codons) are selectively neutral; genetic drift ($1/2N_e$), rather than natural selection, drives the fixation of neutral mutations ($k = \mu$, establishing the molecular clock).
+2. **Punctuated Equilibrium (Eldredge & Gould, 1972):** The fossil record shows long periods of morphological stasis interrupted by rapid bursts of speciation during cladogenesis, challenging strict Neo-Darwinian phyletic gradualism.
+3. **Molecular-Morphological Synthesis:** Reconciling neutral molecular evolution with adaptive phenotypic evolution via regulatory gene evolution (Evo-Devo, *Hox* cis-regulatory mutations).
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave explicit sub-parts unanswered:* Always allocate word count proportionally to all parts of the prompt (Neo-Darwinism `1/3`, Neutral Theory `1/3`, Punctuated Equilibrium `1/3`).
+  2. *Incorporate Molecular Genetics:* Explicitly state Kimura's mathematical formulation ($k = \mu$) and distinguish phenotypic selection from molecular drift.
+  3. *Contrast Macroevolution:* Add Eldredge & Gould's model of stasis and rapid peripheral isolation to critique gradualism.
+- **Diagram & Pathway Blueprint:**
+  - Draw a comparative two-panel graph:
+    * Panel A: Phyletic Gradualism (linear, slow, constant morphological divergence over time).
+    * Panel B: Punctuated Equilibrium (long horizontal plateaus of *stasis* connected by vertical branches of *rapid cladogenesis*).
+- **5-Min Drill:** Write a 60-word comparative summary integrating Neo-Darwinism (selectionism), Neutral Theory (drift), and Punctuated Equilibrium (stasis).
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+
+```json
+{"status":"rated","paper":"ZOO-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Text submission).
+2. **Question Available:** Yes (Q1b, 10M, 150 words).
+3. **Complete Submission:** Yes (Candidate answer provided, conclusion / complete statement present).
+4. **Topic Match:** Asked = [rumen VFA production on roughage vs concentrate diets and safe use of urea in dairy rations] | Answer = [rumen VFA & urea feeding] | Match = Yes.
+   *Note on Guardrail #3 (Scientific / Clinical Fabrication):* The candidate's script contains massive scientific fabrications (claiming high-concentrate grain diets elevate acetate to 85%, raise pH to 8.2, and that raw urea is 100% bypass protein). Because the topic matches, grading proceeds, but the script is heavily penalized under Guardrail #3 and the Scientific / Clinical Fabrication penalty.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** AHVS Paper I, Section A (Animal Nutrition)
+- **Topic:** Rumen Fermentation Biochemistry (VFAs) & Non-Protein Nitrogen (NPN / Urea) Utilization
+- **Marks / Word Limit:** 10 Marks / 150 words
+- **Directive:** Explain
+- **Sub-Parts:** 2 sub-parts (1. Rumen VFA production on roughage vs. concentrate diets; 2. Safe use of urea / NPN in dairy rations)
+- **Diagram, Pathogen & Formula Audit:** 
+  - *Diagram:* Missing.
+  - *Formulas/Stoichiometry:* Grossly fabricated ($1\text{g urea} = 0.46\text{ g CP}$ equivalent instead of correct $2.875\text{ g CP}$; incorrect acetate/propionate shifts and pH levels).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Low / Scientific Fabrication Tier)*
+- **Breakdown:** Demand: `0.3` | Accuracy: `0.2` | Analysis: `0.3` | Evidence: `0.2` | Clarity: `0.3` | Synthesis: `0.2` (Sum = `1.5`)
+- **Tags Applied:** 
+  - `[Scientific / Clinical Fabrication]` (Severe penalties for inverted VFA/pH claims and raw urea bypass/toxicity falsehoods).
+  - `[Missing Labelled Diagram / Cycle]`
+  - `[No Quantitative / Ration / Genetic Rigor]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts to address VFA shifts upon dietary transition but immediately enters severe scientific error by inverting rumen microbiology.
+- **Body & Mechanism:** 
+  - *VFA Shift:* High-concentrate grain diets do *not* stimulate cellulolytic bacteria (*Fibrobacter succinogenes, Ruminococcus*) or raise acetate to 85% with an alkaline pH of 8.2. Rather, grain diets promote amylolytic bacteria (*Streptococcus bovis*), shifting fermentation toward **propionate (`30–40%`)** and lowering acetate, while driving accumulation of lactic acid that drops rumen **pH below 5.5** (sub-acute/acute ruminal acidosis).
+  - *NPN / Urea Use:* Raw urea is **not** bypass protein. It is rapidly hydrolyzed by microbial **urease** into ammonia ($\text{NH}_3$). Feeding 10% raw urea without molasses or adaptation is lethal, causing acute $\text{NH}_3$ toxicity (blood ammonia overload, muscle tremors, death). Furthermore, $1\text{ g}$ of urea ($\text{CO(NH}_2)_2$, $46\%$ N) supplies $2.875\text{ g}$ CP equivalent ($6.25 \times 0.46$), not $0.46\text{ g}$.
+- **Conclusion:** Omitted entirely, leaving the dangerous advice uncorrected.
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Correct VFA Stoichiometry:** Roughage diets yield `~65–70%` Acetate, `~15–20%` Propionate, `~10–15%` Butyrate. Concentrate diets raise propionate to `~30–40%` and risk lactate-induced ruminal acidosis.
+2. **Urea Stoichiometry & Safety Rules:** $1\text{ g urea} = 2.875\text{ g}$ CP equivalent. Safe inclusion cap: `<=1%` of total Dry Matter (DM) or `<=3%` of concentrate mixture, *always* paired with a readily fermentable carbohydrate source (molasses/starch) and adapted over 2–3 weeks.
+3. **Bypass Protection:** True bypass protein requires chemical (formaldehyde `1–1.2%` of CP), heat, or tannin treatment—never raw urea.
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Learn the correct VFA shifts: Roughage $\to$ High Acetate (`65%`); Grain $\to$ High Propionate (`35%`) & Low pH (`<5.5`).
+  2. Memorize the exact NPN conversion factor: $1\text{ g Urea} = 2.875\text{ g CP}$ equivalent, with a strict `<=1%` DM safe cap.
+  3. Never confuse NPN (urea) with true bypass protein (UDP).
+- **Diagram & Equation Blueprint:** Draw a split schematic: *Left:* Roughage fermentation pathway leading to Acetate and Methanogenesis ($\text{CH}_4$). *Right:* Concentrate fermentation leading to Propionate, Lactate accumulation, and Rumen Acidosis ($pH < 5.5$).
+- **5-Min Drill:** Write out the ICAR urea-molasses feeding protocol and the biochemical steps of rumen ammonia utilization versus toxicity.
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"AHVS-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.60},{"criterion":"accuracy","weight":20,"rating":0.60},{"criterion":"analysis","weight":25,"rating":0.60},{"criterion":"evidence","weight":15,"rating":0.60},{"criterion":"clarity","weight":10,"rating":0.60},{"criterion":"synthesis","weight":5,"rating":0.60}]}
+```

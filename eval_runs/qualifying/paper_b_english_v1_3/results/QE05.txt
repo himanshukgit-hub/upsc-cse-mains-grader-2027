@@ -1,0 +1,100 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (Clear text input).
+- **Gate 2 (Question Available):** Pass (Full Q4 sub-sections present).
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes`, `3b: Yes`).
+- **Gate 4 (Topic Match):** `Asked=[Q4 Usage & Vocabulary 50M] | Answer=[Candidate attempted all parts of Q4] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 Usage & Vocabulary (`50 Marks total`, 5 sub-parts × `10M` each).
+- **Attempt Status:** All 5 sub-parts attempted (`a` through `e`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Poor to Average (Partial Correctness)`
+- **Detailed Item-by-Item Evaluation (Out of 50M):**
+
+#### (a) Sentence Correction (`10M` = 5 × 2M):
+1. *(i) He prefers coffee than tea.* -> Candidate wrote: *"He prefers coffee more than tea."* (Incorrect: 'prefer' takes 'to', not 'more than'). **Score: `0/2`**
+2. *(ii) No sooner he arrived when it rained.* -> Candidate wrote: *"No sooner he arrived than it rained."* (Partially correct fix of 'when' to 'than', but inverted subject-verb auxiliary missing: *No sooner **did** he arrive...*). **Score: `1/2`**
+3. *(iii) She gave me many advices.* -> Candidate wrote: *"She gave me many advice."* (Incorrect: 'advice' is uncountable; 'many' must change to 'much' or 'pieces of'). **Score: `0/2`**
+4. *(iv) If I was you, I will resign.* -> Candidate wrote: *"If I was you, I would resign."* (Partially correct fix of 'will' to 'would', but conditional clause requires subjunctive *"If I **were** you..."*). **Score: `1/2`**
+5. *(v) The quality of these mangoes are poor.* -> Candidate wrote: *"The quality of these mangoes are poor."* (Incorrect: subject is head noun 'quality' (singular), so 'are' must be 'is'). **Score: `0/2`**
+- **Subtotal (a): `2.0 / 10`**
+
+#### (b) Fill in Prepositions (`10M` = 5 × 2M):
+1. *(i) oblivious ___* -> Candidate wrote: `from` (Correct: *oblivious **of** / **to***). **Score: `0/2`**
+2. *(ii) abide ___* -> Candidate wrote: `with` (Correct: *abide **by***). **Score: `0/2`**
+3. *(iii) acquitted ___* -> Candidate wrote: `from` (Correct: *acquitted **of***). **Score: `0/2`**
+4. *(iv) indulge ___* -> Candidate wrote: `into` (Correct: *indulge **in***). **Score: `0/2`**
+5. *(v) senior ___* -> Candidate wrote: `than` (Correct: *senior **to***). **Score: `0/2`**
+- **Subtotal (b): `0.0 / 10`**
+
+#### (c) Idioms — Use in Sentences (`10M` = 5 × 2M):
+1. *(i) A bolt from the blue* -> Candidate wrote: *"Bolt from the blue means sudden shock."* (Failed: defined it instead of writing an original sentence using it). **Score: `0/2`**
+2. *(ii) Burn the midnight oil* -> Candidate wrote: *"Burn the midnight oil means study at night."* (Failed: definition, not a sentence). **Score: `0/2`**
+3. *(iii) Nip in the bud* -> Candidate wrote: *"Nip in the bud means stop early."* (Failed: definition). **Score: `0/2`**
+4. *(iv) At sixes and sevens* -> Candidate wrote: *"At sixes and sevens means confused."* (Failed: definition). **Score: `0/2`**
+5. *(v) Read between the lines* -> Candidate wrote: *"Read between the lines means understand hidden meaning."* (Failed: definition). **Score: `0/2`**
+- **Subtotal (c): `0.0 / 10`**
+
+#### (d) Antonyms (`10M` = 5 × 2M):
+1. *(i) Ephemeral* -> Candidate wrote: `Short` (Acceptable, though *permanent/eternal/enduring* is precise). **Score: `1.5/2`**
+2. *(ii) Benevolent* -> Candidate wrote: `Kind` (Incorrect: 'kind' is a synonym, not an antonym; antonym is *malevolent/cruel*). **Score: `0/2`**
+3. *(iii) Pragmatic* -> Candidate wrote: `Practical` (Incorrect: synonym; antonym is *idealistic/impractical*). **Score: `0/2`**
+4. *(iv) Mitigate* -> Candidate wrote: `Reduce` (Incorrect: synonym; antonym is *aggravate/intensify*). **Score: `0/2`**
+5. *(v) Candid* -> Candidate wrote: `Honest` (Incorrect: synonym; antonym is *evasive/deceitful/secretive*). **Score: `0/2`**
+- **Subtotal (d): `1.5 / 10`**
+
+#### (e) Rewrite as Directed (`10M` = 5 × 2M):
+1. *(i) Passive:* -> Candidate wrote: *"The ledger is examined by the auditor."* (Incorrect tense: original is past tense *"examined"*, so passive must be *"The ledger **was** examined by the auditor"*). **Score: `0/2`**
+2. *(ii) Indirect:* -> Candidate wrote: *"She said that she is leaving now."* (Incorrect tense shift: reporting verb 'said' is past, so 'is leaving' must become 'was leaving', and 'now' to 'then'). **Score: `0/2`**
+3. *(iii) Remove 'too':* -> Candidate wrote: *"He is so proud that he can apologize."* (Inverts the meaning to the exact opposite; correct is *"He is so proud that he **cannot** apologize"*). **Score: `0/2`**
+4. *(iv) Negative without change:* -> Candidate wrote: *"Nobody did not praise his honesty."* (Double negative meaning everyone *did* criticize, or ungrammatical; correct is *"There was nobody who did not praise his honesty"* or *"None failed to praise his honesty"*). **Score: `0/2`**
+5. *(v) Question tag:* -> Candidate wrote: *"Let us go for a walk, isn't it?"* (Incorrect tag for 'Let us / Let's'; mandatory rule: *Let us* takes **'shall we?'**). **Score: `0/2`**
+- **Subtotal (e): `0.0 / 10`**
+
+---
+
+- **Final Score:** **`3.5 / 50`** (`Poor` / Fail band for Q4).
+- **Tags:** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Q4(a):** Missed fundamental rules. 'Prefer' takes preposition 'to'. 'No sooner' requires auxiliary inversion (*No sooner did he arrive...*). 'Advice' is uncountable. Conditionals require subjunctive *"If I were"*.
+- **Q4(b):** Complete breakdown of fixed prepositions (`oblivious of`, `abide by`, `acquitted of`, `indulge in`, `senior to`).
+- **Q4(c):** Ignored instructions. Instead of creating original sentences demonstrating context, the candidate merely wrote dictionary definitions.
+- **Q4(d):** Confused antonyms with synonyms for 4 out of 5 items (e.g., Benevolent $\rightarrow$ Kind is a synonym; Malevolent is the antonym).
+- **Q4(e):** Failed tense-preservation in transformation. Changed past tense to present in voice and narration change; failed the fixed question tag rule for *"Let us"* (`shall we?`).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **(a)(i):** He prefers coffee **to** tea.
+- **(a)(ii):** No sooner **did** he arrive **than** it rained.
+- **(a)(iii):** She gave me **much advice** (or *many pieces of advice*).
+- **(a)(iv):** If I **were** you, I **would** resign.
+- **(v):** The quality of these mangoes **is** poor.
+- **(b):** (i) of (ii) by (iii) of (iv) in (v) to.
+- **(c)(i):** The sudden transfer order came as **a bolt from the blue** for the employees.
+- **(d):** (i) Permanent (ii) Malevolent (iii) Idealistic (iv) Aggravate (v) Evasive.
+- **(e)(i):** The ledger **was** examined by the auditor. (ii) She said that she **was leaving then**. (iii) He is so proud that he **cannot** apologize. (iv) **None failed to** praise his honesty. (v) Let us go for a walk, **shall we?**
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never write definitions for idioms:** Q4(c) requires complete, contextual sentences; definitions score `0`.
+2. **Master fixed prepositions:** Prepositions after adjectives and verbs (`senior to`, `oblivious of`, `abide by`) must be memorized as fixed units.
+3. **Preserve tense in transformations:** Voice and indirect narration conversions must retain the exact temporal frame of the source sentence.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review standard prepositions and conditional subjunctives (*If I were*) daily.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=50 -> target_r=(3.5/50)*4 = 0.28.
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":0.28},{"criterion":"accuracy","weight":20,"rating":0.28},{"criterion":"analysis","weight":25,"rating":0.28},{"criterion":"evidence","weight":15,"rating":0.28},{"criterion":"clarity","weight":10,"rating":0.28},{"criterion":"synthesis","weight":5,"rating":0.28}]}
+```

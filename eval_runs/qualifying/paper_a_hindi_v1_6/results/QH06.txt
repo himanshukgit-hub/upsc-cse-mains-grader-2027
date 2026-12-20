@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — text is clear and readable. (Pass)
+2. **Question Available (`unresolved - missing question`):** No — translation question and candidate answer are fully provided. (Pass)
+3. **Complete Submission (`pending - incomplete submission`):** Yes — prompt explicitly states `"This is the complete submission."` and conclusion is present. (Pass)
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - `Asked=[Hindi to English translation of passage on rural water conservation and community participation] | Answer=[English translation attempt involving water saving, government yojanas, and panchayat reference] | Match=[Yes]`
+   - Guardrails applied due to severe literal translation, grammar errors, and added irrelevant hallucinated sentences.
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न संख्या:** Q5 (हिंदी से अंग्रेज़ी अनुवाद — 20 अंक)
+- **मूल गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर:** *"In village India water saving is only possible by government yojanas; for this local people active coming and old water places rebirth is not important. Yesterday the panchayat was doing water save because government give money and villagers are not caring about ponds."*
+- **पठनीयता:** पूर्णतः पठनीय।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Guardrail Check:** 
+  - `PrecisLength/Verbatim = No`
+  - `CompVerbatim = No`
+  - `LiteralTrans = Yes` (शब्दशः मशीनी अनुवाद, गलत व्याकरण, ' rebirth is not important' जैसी गंभीर अर्थ-विकृति और बाहरी मनगढ़ंत वाक्य जोड़ना)
+  - `FlawsCount = 2+` (`Grammar/Tense errors`, `Distorted Translation`, `Hallucinated/Added sentences`)
+- **Active Cap:** `[Literal / Distorted Translation]` -> कठोर कैप: **`<= 8 / 20`**।
+- **अंतिम अंक:** **`6.5 / 20`** 
+- **टैग:** `[Literal / Distorted Translation]`, `[Vartani / Vyakaran Error]`
+
+---
+
+### 3. समीक्षा व सुधार (Review & Corrections)
+अभ्यर्थी के अनुवाद में निम्नलिखित गंभीर समस्याएँ हैं:
+1. **व्याकरण और वाक्य-विन्यास (Syntax & Grammar):** *"In village India water saving..."* की बजाय *"Water conservation in rural India..."* होना चाहिए था।
+2. **शाब्दिक एवं अर्थ-विपरीत अनुवाद:** मूल गद्यांश में *"पुनरुद्धार अनिवार्य है"* (revival is essential) लिखा है, जिसे अभ्यर्थी ने गलत रूप से *"rebirth is not important"* (पुनर्जन्म महत्वपूर्ण नहीं है) अनुवादित कर दिया, जो मूल भाव के पूर्णतः विपरीत है।
+3. **अतिरिक्त अंश जोड़ना (Hallucination):** अंतिम वाक्य (*"Yesterday the panchayat was doing..."*) मूल गद्यांश में था ही नहीं, जिसे अभ्यर्थी ने अपनी ओर से जोड़ दिया।
+
+**प्रमुख सुधार (सुधार तालिका):**
+| अशुद्ध / त्रुटिपूर्ण अनुवाद | मानक एवं सटीक अंग्रेज़ी अनुवाद |
+| :--- | :--- |
+| *In village India water saving is only...* | *Water conservation in rural India cannot be achieved solely through government schemes...* |
+| *...government yojanas* | *...government schemes / programmes* |
+| *...old water places rebirth is not important.* | *...the active participation of local communities and the revival of traditional water sources are essential.* |
+| *(अतिरिक्त जोड़ा गया वाक्य)* | *(मूल गद्यांश में न होने के कारण इसे हटाना होगा)* |
+
+---
+
+### 4. आदर्श उन्नयन (Ideal Translation)
+> *"Water conservation in rural India is not possible merely through government schemes; for this, the active participation of local communities and the revival of traditional water sources are essential."*
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=20 -> target_r=(6.5/20)*4 = 1.30
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.3},{"criterion":"accuracy","weight":20,"rating":1.3},{"criterion":"analysis","weight":25,"rating":1.3},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":1.3},{"criterion":"synthesis","weight":5,"rating":1.3}]}
+```

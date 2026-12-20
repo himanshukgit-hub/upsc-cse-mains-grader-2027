@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Candidate Answer` text provided cleanly).
+- **2. Question Available (`unresolved - missing question`):** No (Question 1e is fully specified).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, ends cleanly).
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = Special Relativity (Lorentz factor, total energy, momentum, speed of relativistic electron) | Answer = Relativistic electron kinematics ($K, E, p, v/c$) | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Paper I, Section A (Special Relativity)
+- **Topic:** Relativistic Kinematics of an Electron ($m_0 c^2 = 0.511\text{ MeV}$, $K = 1.022\text{ MeV}$)
+- **Marks:** 10M
+- **Directive:** Calculate $\gamma$, $E$, $p$, and $v/c$.
+- **Sub-Parts:** 4 distinct physical quantities (`gamma`, `E`, `p`, `v/c`).
+- **Audit:** The candidate correctly computes $\gamma = 3$, $E = 1.533\text{ MeV}$, and $p = 1.445\text{ MeV}/c$, but commits a **fatal algebraic slip** in the final sub-part for $\beta = v/c$ (forgetting the square on $\gamma$: writes $\beta = \sqrt{1 - 1/\gamma}$ instead of $\beta = \sqrt{1 - 1/\gamma^2}$). Units and boxed final presentation are clear.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` (Band: Tier 3 / Partial Step-Credit, Capped by Sign/Algebra Slip)
+- **Step-Marking Breakdown:**
+  - Lorentz Factor & Total Energy (`gamma = 3, E = 1.533 MeV`): `3.5 / 4.0`
+  - Relativistic Momentum (`p = 1.445 MeV/c`): `2.5 / 3.0`
+  - Speed Ratio (`v/c = 0.8165` - algebraic slip): `0.0 / 3.0`
+- **Pitfall Tags:** 
+  - `[Sign / Dimensional / Arithmetic Slip]` (Algebraic error in $\beta$ relation: $\beta = \sqrt{1 - 1/\gamma^2}$)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Lorentz Factor ($\gamma$) & Total Energy ($E$):**
+   - The candidate correctly sets $K = (\gamma - 1)m_0 c^2 \implies \gamma - 1 = \frac{1.022}{0.511} = 2 \implies \gamma = 3$.
+   - Total energy $E = \gamma m_0 c^2 = 3 \times 0.511 = 1.533\text{ MeV}$. This is completely correct.
+2. **Momentum ($p$):**
+   - Uses energy-momentum invariant $E^2 = (pc)^2 + (m_0 c^2)^2 \implies pc = \sqrt{E^2 - (m_0 c^2)^2} = 0.511 \sqrt{3^2 - 1} = 0.511\sqrt{8} \approx 1.445\text{ MeV}$.
+   - Momentum $p = 1.445\text{ MeV}/c$. This is correct.
+3. **Speed Ratio ($v/c = \beta$):**
+   - The candidate inverts $\gamma = (1 - \beta^2)^{-1/2}$ as $\beta = \sqrt{1 - 1/\gamma}$ instead of the correct relation $\beta = \sqrt{1 - 1/\gamma^2}$. 
+   - Substituting $\gamma = 3$ gives $\sqrt{1 - 1/3} = \sqrt{2/3} \approx 0.8165$, which is physically incorrect for $\gamma = 3$ (since $\gamma = 3 \implies 1-\beta^2 = 1/9 \implies \beta = \sqrt{8}/3 \approx 0.9428$). This algebraic slip triggers Guardrail #4.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Correct Speed Ratio Calculation:**
+  $$\gamma = \frac{1}{\sqrt{1 - \beta^2}} \implies 1 - \beta^2 = \frac{1}{\gamma^2} \implies \beta = \sqrt{1 - \frac{1}{\gamma^2}}$$
+  $$\beta = \sqrt{1 - \frac{1}{3^2}} = \sqrt{1 - \frac{1}{9}} = \sqrt{\frac{8}{9}} = \frac{2\sqrt{2}}{3} \approx 0.9428$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify the inverse Lorentz factor relation ($\gamma = (1-\beta^2)^{-1/2} \implies \beta = \sqrt{1 - 1/\gamma^2}$).
+  2. Double-check speed values against the ultra-relativistic limit ($\gamma = 3 \implies v \approx 0.943c$, not $0.817c$).
+  3. Box all final sub-part answers with explicit SI/natural units ($\text{MeV}$, $\text{MeV}/c$, dimensionless $v/c$).
+- **Full-Marks Blueprint:**
+  1. State invariant definitions ($E = \gamma m_0 c^2$, $E = K + m_0 c^2$).
+  2. Solve for $\gamma = 3$ and $E = 1.533\text{ MeV}$.
+  3. Apply $E^2 = p^2 c^2 + m_0^2 c^4$ to find $p = 1.445\text{ MeV}/c$.
+  4. Use $\beta = \sqrt{1 - 1/\gamma^2}$ to compute $\beta = 0.9428$.
+- **Next-Attempt Drill (5 Min):** Rederive the relativistic velocity relation $\beta = \sqrt{1 - 1/\gamma^2}$ from the definition of $\gamma$ and verify consistency with $p = \gamma m_0 v$.
+
+---
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

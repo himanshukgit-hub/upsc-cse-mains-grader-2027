@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `Pass` (clean text submission).
+2. **Question Available:** `Pass` (Valid Financial Management numerical).
+3. **Complete Submission:** `Pass` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = CAPM & WACC Computation | Answer = Candidate attempts CAPM & WACC | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management)
+- **Topic:** Cost of Capital — CAPM (`$k_e$`), After-Tax Debt (`$k_d$`), and WACC Calculation
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Compute
+- **Sub-Parts:** (1) Cost of Equity via CAPM; (2) Post-Tax WACC with given capital structure and tax rate.
+- **Audit:** The candidate's submission contains fundamental formula fabrications and arithmetic errors (omitting market risk premium in CAPM, adding instead of subtracting the tax shield on debt, and omitting a structured WACC calculation table).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:** `OmittedSubPart=No` | `Matrix/Table=No` | `Critique/P1-P2=No` | `IndianCase=No` -> `MissingCount=3` -> Active Cap: **Theory / Formula Fabrication & Average/Low Cap (`<=3.5 / 10`)** due to Guardrail #3 (Formula Fabrication).
+- **Final Score:** **`2.5 / 10`** (Low / Formula Fabrication Band)
+- **Breakdown:** 
+  - Demand (25%): 0.5 / 2.5
+  - Accuracy (20%): 0.0 / 2.0 (Fabricated formulas)
+  - Analysis (25%): 0.5 / 2.5
+  - Evidence (15%): 0.5 / 1.5
+  - Clarity (10%): 0.5 / 1.0
+  - Synthesis (5%): 0.5 / 0.5
+- **Pitfall Tags:** `[Theory / Formula Fabrication]`, `[Missing Matrix / Quant Table]`, `[No Interpretation]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Setup:** The candidate attempts to apply the Capital Asset Pricing Model (CAPM) and weighted average cost of capital formula but immediately falters on core financial principles.
+- **Body & Working Accuracy:**
+  1. **CAPM Error:** The candidate computes $k_e = R_f + \beta \times R_m = 6\% + 1.2(13\%) = 21.60\%$. In financial economics, CAPM measures equity risk premium as $\beta(R_m - R_f)$, not $\beta \times R_m$. The correct formula yields $k_e = 6\% + 1.2(13\% - 6\%) = 6\% + 1.2(7\%) = 14.40\%$.
+  2. **After-Tax Debt Error:** The candidate computes $k_d = r_d(1 + t) = 10%(1 + 0.25) = 12.50\%$. Interest is tax-deductible; corporate tax acts as a tax shield, lowering the cost of debt: $k_d = r_d(1 - t) = 10\%(1 - 0.25) = 7.50\%$. Adding the tax rate instead of subtracting it perverts standard corporate finance theory.
+  3. **WACC Calculation:** Because both inputs ($k_e$ and $k_d$) are incorrect, the resulting WACC of $17.96\%$ is severely distorted. Furthermore, no structured WACC schedule or working table was presented.
+- **Conclusion / Managerial Insight:** The answer terminates abruptly with a raw hurdle rate without discussing the economic implications of market weights, leverage, or the Modigliani-Miller tax shield.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Correct CAPM Formula:** $k_e = R_f + \beta(R_m - R_f)$ explicitly incorporating Market Risk Premium (`7%`).
+2. **Tax Shield Mechanics:** After-tax cost of debt $k_d = r_d(1 - t)$ reflecting the interest tax deductibility under Section 36(1)(iii) of the Income Tax Act.
+3. **Structured WACC Table:** A 5-column table listing Source, Market Value/Weight, Pre-Tax Cost, Tax Adjustment $(1-t)$, and Weighted Cost.
+4. **Managerial Caveat:** Linking WACC to *Fisher's Separation Theorem* and the *Trade-off Theory* of capital structure (debt tax shields offset by financial distress costs).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always use Market Risk Premium $(R_m - R_f)$ in CAPM rather than multiplying beta directly by $R_m$.
+  2. Remember that corporate debt provides an interest tax shield; always multiply pre-tax debt cost by $(1 - t)$, never $(1 + t)$.
+  3. Draw a structured WACC table to earn full step-marking points for intermediate working steps.
+- **Quant Working Table Blueprint:**
+  $$\begin{array}{|l|c|c|c|c|}
+  \hline
+  \textbf{Source} & \textbf{Weight } (w) & \textbf{Pre-Tax Cost} & \textbf{Tax / Adj} & \textbf{After-Tax Cost }(k) & \textbf{Weighted Cost } (w \times k) \\ \hline
+  \text{Equity} & 0.60 & 14.40\% & - & 14.40\% & 8.64\% \\
+  \text{Debt} & 0.40 & 10.00\% & (1 - 0.25) & 7.50\% & 3.00\% \\ \hline
+  \textbf{Total WACC} & \mathbf{1.00} & & & & \mathbf{11.64\%} \\ \hline
+  \end{array}$$
+- **5-Min Drill:** `#FormulaFabrication` — Memorize standard finance identities: $CAPM: k_e = R_f + \beta(R_m - R_f)$ and $Debt: k_d = r_d(1 - t)$.
+
+---
+
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

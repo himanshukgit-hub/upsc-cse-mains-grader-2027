@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Candidate answer text is clear and fully readable).
+- **2. Question Available:** Pass (Question prompt and text available).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked = `Newton's rings radius of curvature computation in reflected light` | Answer = `Applies Newton's rings dark ring formula r_n^2 = n*R*lambda and calculates R` | Match = `Yes`. (Not off-topic).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper I, Section A (Waves & Optics / Interference).
+- **Topic:** Newton's Rings (Radius of Curvature of Plano-Convex Lens).
+- **Marks:** `10M`.
+- **Directive:** Calculate the radius of curvature $R$.
+- **Diagram & Unit Audit:** Candidate explicitly states the air film condition ($\mu = 1$) and converts units properly ($r_{10} = 5.0 \times 10^{-3}\text{ m}$, $\lambda = 5.893 \times 10^{-7}\text{ m}$). Final answer is boxed with correct SI units (`m`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Topper Tier)*
+- **Step-Marking Breakdown:**
+  - Formula Setup & Air Film Condition: `2.0 / 2.0`
+  - Unit Conversion & Substitution: `3.0 / 3.0`
+  - Arithmetic & Calculation: `3.0 / 3.0`
+  - Final Result, Boxing & SI Units: `2.0 / 2.0`
+- **Pitfall Tags:** None. (Candidate demonstrates complete rigour, correct formula selection, clean unit handling, and precise calculation).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Formula Setup:** The candidate correctly recalls the dark ring condition in reflected light for a plano-convex lens on a glass plate with an air film ($\mu = 1$):
+   $$2\mu t_n = \left(n + \frac{1}{2}\right)\lambda \quad (\text{for bright})$$
+   $$2\mu t_n = n\lambda \quad (\text{for dark ring})$$
+   Using the geometric film thickness relation for a plano-convex lens $r_n^2 \approx R t_n$ (valid for small angles / $r \ll R$), the dark ring radius is correctly stated as:
+   $$r_n^2 = n R \lambda$$
+2. **Substitution & Units:**
+   - $n = 10$
+   - $r_{10} = 0.50\text{ cm} = 5.0 \times 10^{-3}\text{ m}$
+   - $\lambda = 589.3\text{ nm} = 5.893 \times 10^{-7}\text{ m}$
+3. **Arithmetic Evaluation:**
+   $$R = \frac{r_{10}^2}{n \lambda} = \frac{(5.0 \times 10^{-3}\text{ m})^2}{10 \times 5.893 \times 10^{-7}\text{ m}} = \frac{2.5 \times 10^{-5}\text{ m}^2}{5.893 \times 10^{-6}\text{ m}} = 4.2423\text{ m}$$
+   Rounding to appropriate significant figures yields $R = 4.24\text{ m}$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*The candidate's submission is fully complete and rigorous. For reference, the complete theoretical backbone is:*
+- Path difference between rays reflected from upper and lower surfaces of the air film is $\Delta = 2\mu t + \frac{\lambda}{2}$ (including the $\pi$ phase shift due to reflection at the denser medium boundary).
+- Minima (dark rings) occur when $\Delta = (2n + 1)\frac{\lambda}{2} \implies 2\mu t_n = n\lambda$.
+- From geometry of the Plano-convex lens, $t_n(2R - t_n) = r_n^2$. Since $R \gg t_n$, $t_n \approx \frac{r_n^2}{2R}$.
+- Substituting gives $r_n^2 = n R \lambda$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** None required; solution is pristine.
+- **Full-Marks Blueprint:** State optical conditions (air film $\mu=1$, phase change $\pi$ on reflection), write standard formula $r_n^2 = n R \lambda$, substitute with explicit SI unit conversions, perform careful exponent arithmetic, and box the final value with units.
+- **Next-Attempt Drill (5 Min):** Practice a related transmission Newton's rings problem where the central spot is bright and interference fringes are observed in transmitted light ($\mu t = (n + \frac{1}{2})\lambda$ for dark rings).
+
+---
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- Pixel Sharpness (`pending - illegible`): No (`>=90%` legible text).
+- Question Available (`unresolved - missing question`): No.
+- Complete Submission (`pending - incomplete submission`): Yes (user prompt explicitly states: *"This is the complete submission."* and conclusion is present).
+- Topic Match (`off_topic`): Yes (Question compares Pemphigus Vulgaris and Bullous Pemphigoid; answer directly addresses their clinical features and treatment).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Paper II — Section A (Dermatology)
+- **Topic:** Autoimmune Blistering Disorders: Pemphigus Vulgaris vs. Bullous Pemphigoid
+- **Marks/Word Limit:** 10 Marks / 150 Words
+- **Directive:** Compare (Clinical Features & Treatment)
+- **Sub-Parts Addressed:** (1) Clinical Features of PV; (2) Clinical Features of BP; (3) Comparative Treatment (Corticosteroids & Immunosuppressants).
+- **Audit:** Clean clinical prose covering immunopathology (implicit), exact morphological differences (flaccid/Nikolsky positive vs. tense/Nikolsky negative), age groups, mucosal involvement, and baseline immunosuppressive management. Missing explicit mention of target autoantigens (*Desmoglein 1/3* vs. *BP180/230*) and immunofluorescence diagnostic hallmarks.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Interview-Grade)*
+- **Breakdown:** Demand: `1.5/2.5` | Accuracy: `1.2/2.0` | Analysis: `1.5/2.5` | Evidence: `0.9/1.5` | Clarity: `0.6/1.0` | Synthesis: `0.3/0.5`
+- **Pitfall Tags:** `[Missing Diagram / Flowchart]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately classifies both as autoimmune blistering dermatoses affecting skin and mucous membranes.
+- **Body:** Excellent direct comparison of clinical features: PV ($40–60\text{ yrs}$, flaccid bullae, painful oral erosions, positive Nikolsky sign) vs. BP (elderly $>60\text{ yrs}$, tense bullae, pruritic urticarial plaques, rare oral involvement, negative Nikolsky sign). Treatment correctly highlights high-dose systemic corticosteroids and steroid-sparing agents (azathioprine/MMF). However, lacks microscopic/immunopathological anchoring (intraepidermal acantholysis vs. subepidermal clefting with linear IgG/C3 deposition).
+- **Conclusion:** Succinctly wraps up management goals targeting disease remission.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Target Autoantigens (Paper I Bridge):** PV targets **Desmoglein 1 and 3** (cadherin intercellular adhesion proteins); BP targets **BP180 (type XVII collagen) and BP230** (hemidesmosome structural proteins).
+2. **Diagnostic Gold Standard:** Direct Immunofluorescence (DIF) showing **"fish-net" / intercellular IgG** in PV vs. **linear IgG and C3 along the basement membrane zone** in BP.
+3. **Nikolsky Sign Pathophysiology:** Epidermal shearing caused by intraepidermal split in PV (superficial desmosome loss) vs. firm, subepidermal cleavage resisting tangential shear in BP.
+4. **Adjuvant Therapy:** Rituximab (anti-CD20 monoclonal antibody) as 1st-line biologic in severe PV; topical clobetasol propionate for localized BP.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a rapid comparison table contrasting PV and BP across 5 axes (Age, Mucosa, Blister type, Nikolsky sign, Histology/DIF).
+  2. Explicitly state the molecular targets (*Desmogleins* vs. *BP180/BP230*) to secure higher accuracy marks.
+  3. Include diagnostic workup (Tzanck smear for acantholytic cells in PV; DIF biopsy).
+- **Topper Skeleton (Micro-Matrix):**
+  - *Feature* | *Pemphigus Vulgaris* | *Bullous Pemphigoid*
+  - *Plane* | Intraepidermal (Suprabasal) | Subepidermal
+  - *Target* | Desmoglein 1 & 3 | BP180 & BP230
+  - *Blister* | Flaccid, fragile, oral erosions | Tense, pruritic, rare oral
+  - *DIF* | Intercellular IgG ("fish-net") | Linear BMZ IgG & C3
+- **Next-Attempt Drill (5 Min):** Write a 4-row comparative matrix of immunobullous disorders with molecular autoantigens and DIF findings within 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

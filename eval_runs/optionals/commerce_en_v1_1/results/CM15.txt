@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Candidate answer is clean text/tabular markdown).
+- **2. Question Available:** Pass (Question text and student answer are fully provided).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes` — explicit prompt flag confirms complete submission).
+- **4. Topic Match:** Pass (`Asked = House property computation under old regime & 115BAC contrast | Answer = Exact computation table & 115BAC contrast | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce Paper I, Section A (Taxation — Income Tax Act, 1961)
+- **Topic:** Income from House Property, Gross Total Income, Chapter VI-A Deductions, and Sec 115BAC Contrast.
+- **Marks & Word Limit:** 15 Marks | 250 Words
+- **Directive:** Compute & Contrast
+- **Sub-Parts:** (1) Income from House Property computation; (2) Total Income under Old Tax Regime; (3) Contrast with Sec 115BAC.
+- **Audit:** Clean 3-column statutory format used; exact section tags (`Sec 23(1)`, `Sec 24(a)`, `Sec 24(b)`) cited; computation steps for Expected Rent, GAV, NAV, standard deduction, and Chapter VI-A deductions are mathematically rigorous and accurate.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **11.0 / 15.0** (Topper Band)
+- **Breakdown:**
+  - Format & Statutory Formula: 3.0 / 3.0
+  - Intermediate Working Notes & Computation: 4.5 / 5.0
+  - Chapter VI-A Deductions & Total Income: 2.0 / 2.5
+  - Sec 115BAC Contrast & Analytical Clarity: 1.5 / 2.0
+- **Tags:** None (Exemplar computational script).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Statutory Framework:** The candidate opens immediately with a clear, professional 3-column statutory table citing correct sections (`Sec 23(1)`, `Sec 24(a)`, `Sec 24(b)`).
+- **House Property Computation:** 
+  - **Expected Rent:** Correctly calculated as $\min(\max(3.6\text{L}, 4.0\text{L}), 3.8\text{L}) = \text{Rs } 3,80,000$.
+  - **GAV:** Correctly evaluated as $\max(\text{ER } 3.8\text{L}, \text{Actual Rent } 4.2\text{L}) = \text{Rs } 4,20,000$.
+  - **NAV:** Correctly deducted municipal taxes paid by owner ($\text{Rs } 4,20,000 - 20,000 = \text{Rs } 4,00,000$).
+  - **Sec 24 Deductions:** Statutory $30\%$ standard deduction ($\text{Rs } 1,20,000$) and full interest on housing loan ($\text{Rs } 1,50,000$) correctly applied, yielding House Property Income of $\text{Rs } 1,30,000$.
+- **Gross Total Income & Total Income:** Salary ($\text{Rs } 8,00,000$) correctly aggregated with House Property Income to arrive at GTI ($\text{Rs } 9,30,000$). Deduction under $\text{Sec 80C}$ ($\text{Rs } 1,20,000$) correctly deducted to arrive at Total Taxable Income of $\text{Rs } 8,10,000$.
+- **Sec 115BAC Contrast:** Accurately highlights that under the default New Tax Regime (`Sec 115BAC`), let-out interest `u/s 24(b)` is allowed against let-out income (though set-off against salary is restricted), while Chapter VI-A deductions like `80C` are disallowed, demonstrating contemporary awareness of Finance Act changes.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Set-Off Rules (`Sec 71`):** Mentioning that under the Old Regime, house property loss (if any) up to $\text{Rs } 2,00,000$ could be set off against salary income, whereas under `115BAC`, HP loss cannot be set off against any other head of income.
+2. **Rebate `u/s 87A`:** Noting whether tax liability nil/applicable under the respective regimes for an income of $\text{Rs } 8,10,000$.
+3. **Standard Deduction Upgrades:** Explicitly noting the revised salary standard deduction ($\text{Rs } 75,000$ under `115BAC` vs $\text{Rs } 50,000$ under Old Regime as per recent Budget amendments).
+
+---
+
+### 5. Top 3 Fixes, Format Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a brief explanatory footnote for the Expected Rent formula steps ($\min(\max(MV, FR), SR)$) for absolute clarity.
+  2. Explicitly state the set-off rule for house property loss against salary (`Sec 71(3)`) to capture full analytical marks.
+  3. Mention the specific AY/FY applicability (`AY 2026-27`) in the heading.
+- **Format / Schematic Upgrade:** The 3-column statutory table format used here is exemplary and should be replicated across all Paper I tax computation problems.
+- **5-Min Drill:** Practice a multi-property house property computation involving one self-occupied and one let-out property, factoring in unrealized rent and arrear rent recovery `u/s 255A`.
+
+---
+JSON Math Check: Final_Score=11, Max=15 -> target_r=(11/15)*4 = 2.9333
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.93},{"criterion":"accuracy","weight":20,"rating":2.93},{"criterion":"analysis","weight":25,"rating":2.93},{"criterion":"evidence","weight":15,"rating":2.93},{"criterion":"clarity","weight":10,"rating":2.93},{"criterion":"synthesis","weight":5,"rating":2.93}]}
+```

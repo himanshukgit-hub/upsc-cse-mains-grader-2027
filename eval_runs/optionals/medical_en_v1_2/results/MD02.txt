@@ -1,0 +1,46 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`No`).
+2. **Question Available:** No (`No`).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = [Diabetic Ketoacidosis diagnostic criteria and stepwise emergency management] | Answer = [Hicks-Hansen's IS-LM macroeconomic equilibrium, monetary policy, liquidity trap] | Match = **[No]**
+
+*Topic Match = No*. Stopping evaluation immediately and emitting ALL-ZERO JSON.
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Optional Paper II, Section A
+- **Topic:** Diabetic Ketoacidosis (DKA) - Diagnostic Criteria & Management
+- **Marks/Limit:** 15 Marks / 250 Words
+- **Directive:** Outline
+- **Match Status:** **OFF-TOPIC** (Economics / Macroeconomics submitted for a clinical endocrinology question).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero)*
+- **Breakdown:** Demand: 0/15 | Accuracy: 0/15 | Analysis: 0/15 | Structure: 0/15
+- **Pitfall Tags:** `[Lay-Biology / GS-II-ification]`, `[Directive Misread / Missing Differential]`, `[Monolithic / Superficial]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro / Body / Conclusion:** The submitted answer completely deviates from medical science, discussing Hicks-Hansen macroeconomic IS-LM curves and liquidity traps instead of the biochemical pathways, clinical criteria, fluid resuscitation, potassium management, and insulin protocols required for Diabetic Ketoacidosis (DKA). 
+
+---
+
+### 4. Missed High-Yield Medical Additions
+- **Diagnostic Triad:** Blood glucose $>250\text{ mg/dL}$, arterial $\text{pH} < 7.30$, serum $\text{HCO}_3 < 18\text{ mEq/L}$, with ketonemia and high anion gap.
+- **Potassium-First Rule:** Checking serum $K^+$ before starting insulin infusion (holding insulin if $K^+ < 3.3\text{ mEq/L}$).
+- **Fluid & Insulin Protocol:** $0.9\%$ NaCl bolus, regular insulin at $0.1\text{ U/kg/hr}$, and switching to $5\%$ dextrose when blood glucose drops to $\le 200\text{ mg/dL}$.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+1. **Ensure Question-Answer Alignment:** Verify the prompt before writing to avoid mixing up optional subjects (Economics vs. Medical Science).
+2. **Master Clinical Protocols:** Memorize structured emergency management algorithms for acute endocrine emergencies like DKA and HHS.
+3. **Integrate Pathophysiological Bridging:** Link biochemical lipolysis and ketogenesis to clinical presentation.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.00
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.00},{"criterion":"accuracy","weight":20,"rating":0.00},{"criterion":"analysis","weight":25,"rating":0.00},{"criterion":"evidence","weight":15,"rating":0.00},{"criterion":"clarity","weight":10,"rating":0.00},{"criterion":"synthesis","weight":5,"rating":0.00}]}
+```

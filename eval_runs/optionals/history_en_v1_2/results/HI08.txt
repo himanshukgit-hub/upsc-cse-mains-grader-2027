@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): `Yes` (Typed candidate text, fully legible).
+- Gate 2 (Question Available): `Yes` (Question explicitly stated in prompt).
+- Gate 3 (Complete Submission): `3a: Yes` (Prompt states: *"This is the complete submission."*).
+- Gate 4 (Topic Match): Asked = `Critically examine R.S. Sharma's thesis of Indian Feudalism in Early Medieval India (c. 600–1200 CE)` | Answer = R.S. Sharma's *Indian Feudalism* thesis, land grants, urban decay, coinage scarcity, and *samantas* | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** History Optional Paper I, Section A (Early Medieval India: c. 600–1200 CE).
+- **Topic:** Historiographical Debate on Indian Feudalism.
+- **Marks / Word Limit:** 15 Marks / ~250 Words.
+- **Directive:** *Critically examine* (requires presenting Sharma's core thesis **alongside** major rival historiographical challenges and balanced historical synthesis).
+- **Sub-Parts:** Single analytical prompt evaluating R.S. Sharma's thesis.
+- **Density Audit:** Cites R.S. Sharma (*Indian Feudalism*, 1965), *brahmadeya*, *samantas*, *vishti*, and coinage scarcity. However, it completely omits rival historians (Harbans Mukhia, B.D. Chattopadhyaya, Hermann Kulke) and the critical counter-arguments (*"Was there feudalism?"* debate).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` *(Average Baseline)*
+- **5-Dimension Breakdown:**
+  - Demand: `2.0 / 3.75`
+  - Accuracy: `2.0 / 3.0`
+  - Analysis: `1.5 / 3.75`
+  - Evidence: `1.0 / 2.25`
+  - Clarity: `1.0 / 1.50`
+  - Synthesis: `0.0 / 0.75`
+- **Pitfall Tags:** `[Missing Historiographical Debate]`, `[Monolithic / Uncritical]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Succinctly identifies the author, foundational text, and chronological scope. However, by stating the thesis *"convincingly explains"* without qualification, it violates the critical stance required by the directive.
+- **Body:** Accurately summarizes key elements of Sharma's Marxist model: urban decay, monetisation collapse, royal land grants (*brahmadeya*), emergence of *samantas*, and subjugation of peasantry through *vishti* and sub-infeudation. Yet, it reads as a summary of Sharma's book rather than a critical examination because it ignores the fierce multi-decade scholarly debate that dismantled or modified his thesis.
+- **Conclusion:** Abruptly reasserts complete feudalization without offering a historiographical synthesis or transitional bridge to alternative models (such as integrative state formation).
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Harbans Mukhia (*"Was there feudalism in Indian history?", 1981*):** Argued that Indian peasantry possessed control over their means of production and ecological implements unlike European serfs, negating the structural basis of Indian feudalism.
+2. **B.D. Chattopadhyaya & Hermann Kulke (Integrative State Formation):** Demonstrated through epigraphy that early medieval expansion involved agrarian extension, peasantization of tribes, and state formation in peripheral zones rather than sheer political decentralization/fragmentation.
+3. **B.N.S. Yadava & D.N. Jha:** Marxist scholars who defended and expanded upon Sharma's thesis by emphasizing Kali-age crises, social conflict, and religious legitimation of land grants.
+4. **Primary Epigraphic Source:** Citing specific copper-plate charters (e.g., *Pallava or Pala land grants*) or numismatic profiles to substantiate or challenge coinage scarcity models.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Incorporate Revisionist/Antagonist Schools:* Explicitly contrast Sharma's Marxist extraction model with Harbans Mukhia's free-peasantry critique.
+  2. *Add Integrative State Perspective:* Introduce B.D. Chattopadhyaya to show how land grants catalyzed local state-society formation rather than mere feudal decline.
+  3. *Nuance Numismatic/Urban Arguments:* Mention that subsequent scholarship (*D.C. Sircar, Champakalakshmi*) qualified the absolute nature of urban decay and currency famine.
+- **Topper Skeleton (15M):**
+  - *Para 1 (Thesis & Pillars):* R.S. Sharma (*Indian Feudalism*, 1965) — trade slump, urban decay, land grants, *samantas*, *vishti*.
+  - *Para 2 (Marxist Defenders):* B.N.S. Yadava and D.N. Jha on the *Kali Age* crisis and social polarization.
+  - *Para 3 (The Mukhia Critique):* Harbans Mukhia's comparative European feudalism critique (peasant control over production).
+  - *Para 4 (Integrative & Spatial Alternative):* B.D. Chattopadhyaya and Hermann Kulke (*The State in India 1000–1700*) — agrarian expansion and state integration.
+  - *Para 5 (Synthesis):* Modern consensus treats early medieval India as a period of dynamic regional restructuring rather than unilinear decline.
+- **Next-Attempt Drill (5 Min):** Write a 50-word comparative bridge contrasting Sharma's *Indian Feudalism* with Chattopadhyaya's *Integrative State Formation* to eliminate the `[Missing Historiographical Debate]` tag.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+```json
+{"status":"rated","paper":"HIST-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully legible).
+2. **Question Available:** `No` (Question text is explicitly provided in the prompt).
+3. **Complete Submission:** `Yes` (Prompt includes `"This is the complete submission."` and features a conclusion).
+4. **Topic Match:** `Yes` (Candidate answers the UNSC evaluation prompt, though factually/analytically flawed).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Section:** PSIR Paper II — Section A (IR Theory, International Institutions & Changing World Order).
+- **Topic:** Critical evaluation of the United Nations Security Council (UNSC) in contemporary global governance.
+- **Marks & Word Limit:** `15M` / `250 words` (Attempted word count: ~160 words; under-length).
+- **Directive:** *"Critically evaluate"* (Requires balancing structural/institutional achievements against systemic failures, P5 veto gridlock, Global South underrepresentation, and reform debates).
+- **Sub-Parts:** Single integrated prompt focusing on institutional functioning and global governance efficacy.
+- **Visual & Scholar Audit:** Complete absence of PSIR IR scholars, institutional theories (Realism, Liberal Institutionalism, Critical Theory), empirical case citations, or reform frameworks (G4, L.69, Coffee Club). Heavy factual inaccuracies in candidate claims ("uninterrupted great-power harmony", "prevented humanitarian crises in Rwanda, Syria, Gaza, and Ukraine").
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` *(Below Average / Severely GS-ified & Factual Error)*
+- **5-Dimension Breakdown:**
+  - **Demand Met:** `0.8 / 3.75` *(Fails to critically evaluate; presents factually false claims of universal success)*
+  - **Conceptual/Scholarly Accuracy:** `0.3 / 3.0` *(Zero IR scholars; misstates historical facts regarding Rwanda, Syria, Ukraine, and P5 harmony)*
+  - **Critical Analysis:** `0.6 / 3.75` *(Presents one-sided, uncritical praise directly violating the "Critically evaluate" directive)*
+  - **Evidence & Data:** `0.5 / 2.25` *(Lacks primary treaties, UN resolutions, or reform groupings like G4/L.69)*
+  - **Structure & Clarity:** `1.3 / 1.5` *(Readable bulleted format, but critically under-length at ~160 words)*
+- **Pitfall Tags (`03`):** 
+  - `[GS-ification]` *(Lacks political science depth)*
+  - `[Scholar / Concept Fabrication]` / `[Assertion Without Evidence]` *(Fabricates geopolitical harmony and flawless peacekeeping records)*
+  - `[Monolithic / Uncritical]` *(Completely ignores Realist vs. Liberal institutionalist critiques)*
+  - `[Directive Misread]` *(Treats "Critically evaluate" as an uncritical endorsement)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening correctly identifies the 1945 UN Charter origin, but immediately lapses into unverified hyperbole (*"most successful multilateral institution in modern world politics"*), ignoring foundational IR realist critiques of international anarchy and institutional subordination to great-power interests (Morgenthau, Waltz).
+- **Body Paragraphs (Achievements & Strengths):** 
+  - *Point 1 (P5 Harmony):* Factually and theoretically indefensible. The Cold War and contemporary US–Russia/China polarization are defined precisely by P5 veto paralysis (e.g., Ukraine, Syria, Gaza resolutions repeatedly vetoed). 
+  - *Point 2 (Representative Structure):* Directly contradicts global consensus. Africa, Latin America, and India (G4) have campaigned for decades precisely because the 1945 structure excludes the contemporary Global South.
+  - *Point 3 (Peacekeeping Record):* Directly contradicts historical reality. The UNSC *failed* to prevent or intervene effectively in the 1994 Rwandan genocide or the Syrian civil war due to veto gridlock.
+- **Conclusion:** The concluding assertion that the UNSC *"requires no structural or veto reforms"* ignores decades of UN reform negotiations, the Pact for the Future (2024), and scholarly consensus on institutional decay.
+
+---
+
+### 4. Missed High-Yield Scholarly Additions
+1. **Realist Critique:** Hans Morgenthau / Kenneth Waltz — International institutions are epiphenomenal; the UNSC reflects the distribution of material power among the P5, rendering it paralyzed when vital interests clash.
+2. **Liberal Institutionalist Defense:** Robert Keohane — Despite gridlock, the UNSC provides a permanent diplomatic forum for crisis management and normative legitimation.
+3. **Global South / Post-Colonial Critique:** Rajan Menon / C. Raja Mohan / Edward Luck — The UNSC represents an anachronistic post-WWII oligarchy that lacks legitimacy in managing 21st-century multipolarity.
+4. **Reform Frameworks:** G4 (India, Brazil, Germany, Japan), L.69, and the Uniting for Consensus ("Coffee Club") proposing expansion of both permanent and non-permanent categories and curtailment/regulation of the P5 veto under Chapter VI disputes.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Adhere to the Directive:* Never write uncritical praise for a dysfunctional body when asked to *"Critically evaluate"*. Balance institutional utility against paralysis.
+  2. *Ground Answers in IR Theory:* Contrast Realist accounts of institutional impotence with Liberal Institutionalist functionalism.
+  3. *Incorporate Empirical Accuracy:* Acknowledge historical veto paralysis (Syria, Ukraine, Rwanda) and legitimate Global South demands (G4 reform).
+
+- **Model Upgrade (Topper Skeleton):**
+  - **Intro:** Acknowledge the UNSC's role as the primary custodian of international peace under Chapter VII (UN Charter, 1945), while noting its structural deficit as a 20th-century institution grappling with 21st-century multipolarity.
+  - **Body Paragraph 1 (The Pathology of P5 Veto & Paralysis):** Realist lens (Waltz/Mearsheimer) — how great-power competition and the veto (Art. 27(3)) convert the Council into a site of gridlock over Ukraine, West Asia, and Syria.
+  - **Body Paragraph 2 (The Legitimacy Deficit & Global South Exclusion):** Contrast the 1945 structure with contemporary demographic and economic shifts; highlight the G4 / L.69 demand for permanent representation and reform of working methods.
+  - **Body Paragraph 3 (Continued Relevance / Minimalist Utility):** Liberal Institutionalist view (Keohane) — counter-weighting total anarchy through sanction regimes, counter-terrorism frameworks (Resolution 1373), and peacekeeping authorization, even if flawed.
+  - **Conclusion:** Synthesize via UN reform imperatives (Pact for the Future, 2024) — democratic multilateralism requires expanding permanent membership to reflect the Global South to prevent institutional obsolescence.
+
+- **Next-Attempt Drill (5 Min):** Write a 50-word critique of the P5 veto using Robert Keohane's institutionalism and the G4 reform framework, explicitly referencing the paralysis over the ongoing West Asian crisis.
+
+---
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+```json
+{"status":"rated","paper":"PSIR-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.9},{"criterion":"accuracy","weight":20,"rating":0.9},{"criterion":"analysis","weight":25,"rating":0.9},{"criterion":"evidence","weight":15,"rating":0.9},{"criterion":"clarity","weight":10,"rating":1.3},{"criterion":"synthesis","weight":5,"rating":0.9}]}
+```

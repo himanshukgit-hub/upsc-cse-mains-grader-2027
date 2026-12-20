@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`Match=Yes`, candidate answer text is fully readable).
+2. **Question Available:** No (`Match=Yes`, question text is fully present).
+3. **Complete Submission:** Yes (marked as complete submission, clean logical flow up to the final result).
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked=[Neyman-Pearson Lemma, MP Test for N(mu, 16), H0: mu=10 vs H1: mu=12, n=16, alpha=0.05, Power at mu=12] | Answer=[Derived likelihood ratio, simplified to Xbar > c, calculated c = 11.645, but made a standard error slip in power calculation denominator (4/16 instead of 4/sqrt(16)=1)] | Match=[Yes]`
+   - Active Cap Check: Triggered `[Arithmetic / df / Formula Slip]` (`<=9.5/15`), because the critical region calculation for $c$ was correct ($11.645$), but the standard error in the power calculation denominator was erroneously written as $4/16$ instead of $4/\sqrt{16}=1$, leading to an arithmetic/formula slip in the final power value ($0.9222$ instead of the correct value $\Phi(0.355) = 0.6387$ as hinted in the question prompt).
+   - Cap applied: `Active Cap = 9.5 / 15`.
+
+---
+
+### 1. वर्गीकरण एवं तालिका/आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I — खंड B (सांख्यिकीय अनुमान एवं परिकल्पना परीक्षण)
+- **विषय:** नेमन-पियर्सन प्रमेयिका (Neyman-Pearson Lemma), सर्वाधिक शक्तिशाली (MP) परीक्षण, प्रसामान्य बंटन, शक्ति (Power) गणना।
+- **अंक:** 15 अंक
+- **उप-भाग:** दो भाग — (i) MP परीक्षण का क्रांतिक क्षेत्र ज्ञात करना, (ii) $\mu = 12$ पर शक्ति निकालना।
+- **OCR व बॉक्स-उत्तर जांच:** उम्मीदवार ने अंत में निर्णय नियम स्पष्ट लिखा है, परंतु शक्ति गणना में हर (denominator) में मानक त्रुटि का मान गलत रखा गया है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `9.0 / 15` *(Tier 3 आंशिक / Capped by Arithmetic/Formula Slip)*
+- **Step-Marking (योग = 9.0):**
+  - likelihood ratio simplification & reduction to $\bar{X} > c$: `3.5 / 4.0`
+  - Critical region boundary ($c = 11.645$) under $H_0$: `3.5 / 4.0`
+  - Power calculation setup & arithmetic execution ($\mu = 12$): `2.0 / 7.0` *(Arithmetic/Formula Slip in standard error denominator)*
+- **Tags (`02`):** `[Arithmetic / df / Formula Slip]`, `[Missing Assumption/Check]`
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **संभाविता अनुपात (Likelihood Ratio):**
+   $$\lambda = \frac{L(\mu_1)}{L(\mu_0)} = \frac{\exp\left(-\frac{1}{2\sigma^2}\sum(x_i-12)^2\right)}{\exp\left(-\frac{1}{2\sigma^2}\sum(x_i-10)^2\right)} > k$$
+   इसे सरल करने पर:
+   $$\sum (x_i-10)^2 - \sum (x_i-12)^2 = 4\sum x_i - 44n > c' \implies \bar{X} > c$$
+   यह चरण बिल्कुल सही है।
+2. **क्रांतिक क्षेत्र ($H_0: \mu = 10$ के अंतर्गत):**
+   $n = 16, \sigma^2 = 16 \implies \sigma = 4$, अतः $\bar{X} \sim N(10, 16/16) = N(10, 1)$।
+   स्तर $\alpha = 0.05$ के लिए:
+   $$P(\bar{X} > c \mid \mu = 10) = P\left(Z > \frac{c-10}{1/\sqrt{16}}\right) = P(Z > c-10) = 0.05$$
+   $c - 10 = z_{0.05} = 1.645 \implies c = 11.645$। क्रांतिक क्षेत्र $\bar{X} > 11.645$ पूर्णतः सही है।
+3. **शक्ति गणना ($\mu = 12$ पर):**
+   $\mu = 12$ के अंतर्गत $\bar{X} \sim N(12, 1)$।
+   शक्ति $= P(\bar{X} > 11.645 \mid \mu = 12) = P\left(Z > \frac{11.645 - 12}{1}\right) = P(Z > -0.355) = \Phi(0.355) = 0.6387$।
+   **उम्मीदवार की त्रुटि:** उम्मीदवार ने मानक त्रुटि हर में $\frac{4}{16}$ ($0.25$) लिख दिया, जिससे $Z$ का मान $\frac{11.645-12}{0.25} = -1.42$ हो गया और शक्ति $0.9222$ निकाली गई, जो कि प्रश्न में दिए गए मान $\Phi(0.355) = 0.6387$ से बिल्कुल भिन्न है। यह एक स्पष्ट **गणितीय/सूत्र त्रुटि (Arithmetic/Formula Slip)** है।
+
+---
+
+### 4. सटीक प्रमाण / छूटे हुए चरण
+- **सही शक्ति व्यंजक:**
+  $$\text{Power} = P\left(\bar{X} > 11.645 \mid \mu = 12\right) = P\left(Z > \frac{11.645 - 12}{4/\sqrt{16}}\right) = P(Z > -0.355) = \Phi(0.355) = 0.6387$$
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रतिदर्श माध्य की मानक त्रुटि ($\sigma/\sqrt{n} = 4/\sqrt{16} = 1$) को प्रतिदर्श आकार $n$ ($16$) से भ्रमित न करें।
+  2. शक्ति (Power) की गणना करते समय वैकल्पिक परिकल्पना ($\mu_1 = 12$) के अंतर्गत माध्य का उपयोग करें।
+  3. प्रश्न में दिए गए मानों ($\Phi(0.355) = 0.6387$) का उपयोग अपने उत्तर की पुष्टि के लिए अवश्य करें।
+- **पूर्णांक खाका (`9.0 / 15`):** Likelihood Ratio और $c = 11.645$ निकालने तक सभी चरण उत्कृष्ट हैं (`7.0` अंक), परंतु शक्ति गणना में मानक त्रुटि की अशुद्धता के कारण `2.0` अंक दिए गए हैं। अधिकतम अनुमत सीमा `9.5/15` है।
+- **अगला अभ्यास (5 Min):** $N(\mu, \sigma^2)$ के लिए Neyman-Pearson MP परीक्षण और UMP परीक्षण की शक्ति का एक अन्य संख्यात्मक प्रश्न हल करें जिसमें $n$ और $\sigma$ के मान भिन्न हों।
+
+---
+Active Cap Check: Triggered=[Arithmetic / df / Formula Slip], Cap=9.5
+JSON Math Check: Final_Score=9.0, Max=15 -> target_r=(9.0/15)*4 = 2.40 (all criteria set to 2.40)
+```json
+{"status":"rated","paper":"STAT-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

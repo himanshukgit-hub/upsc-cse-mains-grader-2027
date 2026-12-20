@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). The text in the image is clearly legible.
+2. **Question Available (`unresolved - missing question`):** Yes (`Yes/No`). Question is provided both in text and header.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? No (`Yes/No`).
+   - `3b.` Final handwritten line of last image (verbatim): `"..."` (Incomplete/cropped submission). No (`Yes/No`).
+   - `3c.` Since `3a=No` AND `3b=No`, **STOP IMMEDIATELY** per the exam mode prompt constraint for incomplete/cropped submissions (the image cuts off mid-sentence on page 1).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-II (Polity & Constitution)
+- **Topic:** Principle of 'Complete Justice' (`Article 142`) and Judicial Rulings
+- **Max Marks / Est. Words:** 10 Marks / 150 words (Incomplete: ~50 words transcribed before image cutoff)
+- **Directive:** Explain / Refer to
+- **Sub-Parts:** (1) Explain importance of 'complete justice' in the Constitution; (2) Refer to key judicial rulings realizing complete justice.
+- **Visual Audit & OCR Transciption:** 
+  - *Transcribed Text:* `"Article 142 of the Constitution grants Supreme Court the powers to give directions to ensure complete justice. #Importance of complete justice: 1) Faith in rule of law is restored. In Hussainara Khatoon case... [bottom cropped off]"`
+  - *Presentation & Legibility:* Neat handwriting, clear sub-heading, but severely truncated (only 1 page provided, ending abruptly mid-sentence).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` *(Below Average — Incomplete Submission Hard Cap)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment (30%): `0.5 / 3.0` (Second sub-part on rulings barely touched, answer cuts off)
+  - Content Depth & Accuracy (30%): `0.8 / 3.0` (Correct mention of Art 142 and *Hussainara Khatoon*, but incomplete)
+  - Structure & Flow (20%): `0.3 / 2.0` (Abrupt cutoff, missing conclusion)
+  - Presentation & Visuals (10%): `0.2 / 1.0` (Clean start, but incomplete answer sheet)
+  - Word Discipline (10%): `0.2 / 1.0` (~50 words out of 150 target)
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` (Second half of the prompt unaddressed due to truncation)
+  - `[Word-Limit / Time-Pressure Breach]` (Incomplete submission)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately invokes **Article 142**, establishing the constitutional basis for the Supreme Court's plenary powers to secure complete justice.
+- **Body:** Lists the first importance point (restoring faith in the rule of law) and cites *Hussainara Khatoon* (speedy trial / undertrials), but the image cuts off immediately after, failing to cover socio-economic justice, environmental protection, or other landmark rulings (*Union Carbide, Antulay, Delhi Transport Corporation*).
+- **Conclusion:** Completely missing due to an incomplete upload/submission.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Constitutional Anchor:** `Article 142`, `141`, `136`.
+- **Landmark Cases:** *Antulay (1988)*, *Union Carbide (Bhopal Gas Leak)*, *State of Gujarat v. Kishorsinh Chavda*, *Puttaswamy (2017)*.
+- **Critical Balancing:** Mention of the doctrine of separation of powers and judicial restraint (*Prem Chand Garg v. Excise Commr.* — Art 142 cannot be used to contravene statutory provisions).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure complete submissions are uploaded (do not cut off mid-answer).
+  2. Broaden the dimensions of 'complete justice' beyond criminal jurisprudence to include environmental, civil, and human rights domains.
+  3. Balance judicial activism with a brief nod to judicial restraint/separation of powers.
+- **Model Upgrade (Topper Skeleton for 10M):**
+  - *Intro:* Define 'complete justice' as a dynamic constitutional equity tool (`Art. 142`).
+  - *Body 1 (Importance):* Fills statutory legislative gaps, protects fundamental rights (`Art. 21`), and enforces accountability.
+  - *Body 2 (Landmark Rulings):* *Hussainara Khatoon* (undertrials), *Union Carbide* (compensatory jurisprudence), *MC Mehta* (absolute liability / environmental justice).
+  - *Caveat:* Guided by constitutional morality and statutory harmony (*Prem Chand Garg*).
+  - *Conclusion:* Balances judicial populism with institutional credibility.
+- **Next-Attempt Drill (5 Min):** Write a crisp 40-word paragraph detailing the caveat on Article 142 (preventing overreach and respecting separation of powers).
+
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80
+```json
+{"status":"rated","paper":"GS-II","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible`: No).
+2. **Question Available:** Prompt contains clear queueing parameters and candidate steps (`unresolved - missing question`: No).
+3. **Complete Submission:** Candidate answer explicitly states *"This is the complete submission."* (`pending - incomplete submission`: No).
+4. **Topic Match & Fabrication Guard:** Asked: Single-server $M/M/1$ queueing calculations ($\rho, L_s, L_q, W_s, W_q$). Candidate Answer: $M/M/1$ queueing model and all 5 derived metrics. Match = Yes.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Optional Paper I (Section B: Industrial Engineering & OR — Queueing Theory).
+- **Topic:** $M/M/1$ Single-Server Exponential Queueing Model.
+- **Marks:** 15M.
+- **Directive:** Compute 5 standard operating characteristics ($\rho, L_s, L_q, W_s, W_q$).
+- **Audit:** All formulas correctly stated and applied; numerical arithmetic is exact ($\rho=0.80, L_s=4.0, L_q=3.2, W_s=20\text{ min}, W_q=16\text{ min}$); units properly specified (`jobs`, `hours`, `minutes`); final answer boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `15.0 / 15` (Topper Tier)
+- **Breakdown:** Setup & Model Identification (`3.0`) + Utilization & State Probabilities (`3.0`) + System/Queue Lengths (`3.0`) + System/Waiting Times (`3.0`) + Unit Consistency & Final Presentation (`3.0`)
+- **Tags:** None (Flawless response).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Model Setup & Stability:** Arrival rate $\lambda = 12\text{ jobs/hr}$, service rate $\mu = 15\text{ jobs/hr}$. Utilization $\rho = \frac{\lambda}{\mu} = \frac{12}{15} = 0.80 < 1.0$, confirming system stability. (Checked & verified).
+- **Expected Number in System ($L_s$) & Queue ($L_q$):**
+  - $L_s = \frac{\rho}{1-\rho} = \frac{0.80}{0.20} = 4.0\text{ jobs}$. (Exact).
+  - $L_q = \frac{\rho^2}{1-\rho} = \frac{0.64}{0.20} = 3.2\text{ jobs}$. (Exact).
+- **Expected Waiting Times ($W_s$ and $W_q$):**
+  - $W_s = \frac{1}{\mu - \lambda} = \frac{1}{15 - 12} = \frac{1}{3}\text{ hr} = 20\text{ minutes}$. (Exact).
+  - $W_q = \frac{\rho}{\mu - \lambda} = \frac{0.80}{3} = 0.2667\text{ hr} = 16\text{ minutes}$ (or via Little's Law: $W_q = L_q/\lambda = 3.2/12 = 0.2667\text{ hr} = 16\text{ min}$). (Checked & cross-verified via Little's Law).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*The candidate's response is fully complete, rigorous, and requires no corrections.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required. Topper-tier execution.
+- **Full-Marks Blueprint:** 
+  1. Explicitly state the $M/M/1$ queueing assumptions (Poisson arrival, exponential service, FCFS).
+  2. Verify stability condition ($\rho < 1$).
+  3. List governing formulas clearly before substitution.
+  4. Perform unit conversions ($\text{hours} \rightarrow \text{minutes}$) explicitly.
+  5. Box final answers with proper units.
+- **5-Min Drill:** For advanced queueing problems ($M/M/c$ or $M/G/1$), remember Pollaczek-Khinchine formula for $M/G/1$: $L_q = \frac{\lambda^2 \sigma_s^2 + \rho^2}{2(1-\rho)}$.
+
+---
+
+JSON Math Check: Final_Score=15.0, Max=15 -> target_r=(15.0/15)*4 = 4.00
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":4.00},{"criterion":"accuracy","weight":20,"rating":4.00},{"criterion":"analysis","weight":25,"rating":4.00},{"criterion":"evidence","weight":15,"rating":4.00},{"criterion":"clarity","weight":10,"rating":4.00},{"criterion":"synthesis","weight":5,"rating":4.00}]}
+```

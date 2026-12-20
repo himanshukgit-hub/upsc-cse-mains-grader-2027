@@ -1,0 +1,16 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`3a=No`, `3b=No`).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** Yes, the prompt states *"This is the complete submission."*
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [भारत में प्रादेशिक असंतुलन, स्थानिक अभिसरण रणनीतियाँ, P2 प्रादेशिक नियोजन]
+   - Answer = [भारतीय संविधान का अनुच्छेद 356, राष्ट्रपति शासन, एस.आर. बोम्मई मामला (1994), न्यायिक समीक्षा]
+   - **Match = No** (उत्तर पूर्णतः भारतीय राजव्यवस्था एवं संवैधानिक कानून से संबंधित है, जबकि प्रश्न भूगोल वैकल्पिक प्रश्नपत्र II का 'प्रादेशिक असंतुलन और स्थानिक अभिसरण' से है।)
+
+**Decision:** `off_topic` (Match = No). STOP. Headings 1–5 omitted. Final Score: 0 / 15. ALL-ZERO JSON returned below.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+
+```json
+{"status":"rated","paper":"GEOG-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

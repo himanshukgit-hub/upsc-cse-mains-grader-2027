@@ -1,0 +1,103 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text submission. (`No`)
+2. **Question Available:** Prompt contains full question text. (`No`)
+3. **Complete Submission:** `3a: Yes` ("This is the complete submission.") & `3b: Yes` (Ends cleanly with Final Answer). (`Yes`)
+4. **Topic Match & Fabrication Guard:** Asked = `Digital Communication: (7,4) Linear Block Code Generator, Parity Matrix, H-matrix, Hamming Distance, and Syndrome Decoding` | Answer = `Constructs H-matrix, finds d_min, t, computes syndrome, and attempts decoding` | Match = `Yes`. (Not off-topic).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Paper II (Section B — Digital Communication / Coding Theory).
+- **Topic:** Linear Block Codes, Parity Check Matrix $H$, Minimum Hamming Distance $d_{min}$, Error-Correcting Capability $t$, and Syndrome Decoding.
+- **Marks:** `15M`
+- **Directive:** Construct $H$, determine $d_{min}$ and $t$, and decode received vector $r$.
+- **Audit:** Candidate correctly sets up the generator matrix $G = [I_4 \mid P]$ and constructs the parity-check matrix $H = [P^T \mid I_3]$. Determines $d_{min} = 3$ and $t = 1$. However, the candidate cuts corners during syndrome decoding by failing to compute the exact matrix multiplication $S = r H^T$ (mod 2) to identify the error vector and instead guesses/approximates the final corrected codeword without explicit vector operations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 15.0` (Band: Good / Solid Rigor with Omitted Decoding Steps)
+- **Breakdown:** 
+  - $H$-matrix Construction & $d_{min} / t$ determination: `7.0 / 8.0`
+  - Syndrome Computation & Exact Syndrome Decoding: `3.0 / 7.0`
+- **Tags:** `[Omitted Sub-Part / Step Gap]` (skipped explicit matrix syndrome calculation and error locator step), `[Good-vs-Topper Separation]` (missing full syndrome table / column matching).
+
+---
+
+### 3. Step-by-Step Verification
+
+#### Step A: Parity Check Matrix $H$ Construction
+- Given generator matrix $G = [I_4 \mid P]$ where $I_4$ is the $4 \times 4$ identity matrix and $P$ is:
+  $$P = \begin{bmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 0 & 1 \end{bmatrix}$$
+- The parity-check matrix for a systematic linear block code is given by $H = [P^T \mid I_3]$:
+  $$P^T = \begin{bmatrix} 1 & 0 & 1 & 1 \\ 1 & 1 & 1 & 0 \\ 0 & 1 & 1 & 1 \end{bmatrix}$$
+- Therefore, $H$ is a $3 \times 7$ matrix:
+  $$H = \begin{bmatrix} 
+  1 & 0 & 1 & 1 & 1 & 0 & 0 \\ 
+  1 & 1 & 1 & 0 & 0 & 1 & 0 \\ 
+  0 & 1 & 1 & 1 & 0 & 0 & 1 
+  \end{bmatrix}$$
+- **Evaluation:** *Correct.* Candidate wrote the correct $H$ matrix.
+
+#### Step B: Minimum Hamming Distance $d_{min}$ and Error Correcting Capability $t$
+- For a linear block code, $d_{min}$ equals the minimum number of columns of $H$ that are linearly dependent.
+- Candidate correctly states that since no column of $H$ is all-zero ($d_{min} \ge 2$) and no two columns are identical (which would mean two columns sum to zero, implying $d_{min} = 2$), the minimum distance is $d_{min} = 3$.
+- Error correcting capability: 
+  $$t = \left\lfloor \frac{d_{min} - 1}{2} \right\rfloor = \left\lfloor \frac{3 - 1}{2} \right\rfloor = 1$$
+- **Evaluation:** *Correct.* Sound theoretical shortcut used without enumerating all 16 codewords.
+
+#### Step C: Syndrome Decoding for $r = [1, 0, 1, 1, 0, 1, 1]$
+- The syndrome $S$ is computed as:
+  $$S = r \cdot H^T \pmod 2$$
+- Let us compute $H^T$ (dimension $7 \times 3$):
+  $$H^T = \begin{bmatrix} 
+  1 & 1 & 0 \\ 
+  0 & 1 & 1 \\ 
+  1 & 1 & 1 \\ 
+  1 & 0 & 1 \\ 
+  1 & 0 & 0 \\ 
+  0 & 1 & 0 \\ 
+  0 & 0 & 1 
+  \end{bmatrix}$$
+- Multiplying $r = \begin{bmatrix} 1 & 0 & 1 & 1 & 0 & 1 & 1 \end{bmatrix}$ by $H^T$:
+  - Bit 1: $(1\cdot 1) + (0\cdot 0) + (1\cdot 1) + (1\cdot 1) + (0\cdot 1) + (1\cdot 0) + (1\cdot 0) = 1 + 0 + 1 + 1 + 0 + 0 + 0 = 3 \equiv 1 \pmod 2$
+  - Bit 2: $(1\cdot 1) + (0\cdot 1) + (1\cdot 1) + (1\cdot 0) + (0\cdot 0) + (1\cdot 1) + (1\cdot 0) = 1 + 0 + 1 + 0 + 0 + 1 + 0 = 3 \equiv 1 \pmod 2$
+  - Bit 3: $(1\cdot 0) + (0\cdot 1) + (1\cdot 1) + (1\cdot 1) + (0\cdot 0) + (1\cdot 0) + (1\cdot 1) = 0 + 0 + 1 + 1 + 0 + 0 + 1 = 3 \equiv 1 \pmod 2$
+- Thus, Syndrome $S = [1, 1, 1]$.
+- Matching $S = [1, 1, 1]$ against the columns of $H$, we see that $[1, 1, 1]$ is identical to the **3rd column** of $H$:
+  $$\text{Column 3 of } H = \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix}$$
+- This indicates an error in the **3rd bit** ($e = [0, 0, 1, 0, 0, 0, 0]$).
+- Corrected Codeword $c = r \oplus e$:
+  $$c = [1, 0, 1, 1, 0, 1, 1] \oplus [0, 0, 1, 0, 0, 0, 0] = [1, 0, \mathbf{0}, 1, 0, 1, 1]$$
+- **Evaluation:** *Incomplete / Flawed final step.* The candidate failed to compute $S = r H^T$, stated $S \neq [0, 0, 0]$ qualitatively, and guessed an incorrect corrected codeword `[1, 0, 1, 1, 0, 1, 0]` instead of flipping the 3rd bit to $0$.
+
+---
+
+### 4. Exact Correct Derivation
+1. **$H$ Matrix Formulation:**
+   $$H = \begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\ 1 & 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 1 & 0 & 0 & 1 \end{bmatrix}$$
+2. **$d_{min}$ & $t$:**
+   - No column of $H$ is all-zero $\implies d_{min} \ge 2$.
+   - No two columns of $H$ are identical $\implies d_{min} \ge 3$.
+   - Columns 1 and 2 sum to column 3 ($\text{Col}_1 \oplus \text{Col}_2 = \text{Col}_3$), so $d_{min} = 3$.
+   - $t = \lfloor (3-1)/2 \rfloor = 1$.
+3. **Syndrome Decoding:**
+   - $S = r H^T = [1, 1, 1]$.
+   - Error vector $e$ has a single 1 at the position corresponding to column matching $S$, which is column 3.
+   - $e = [0, 0, 1, 0, 0, 0, 0]$.
+   - $c = r \oplus e = [1, 0, 0, 1, 0, 1, 1]$.
+   - Information bits (first 4 bits): $d = [1, 0, 0, 1]$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always explicitly perform matrix multiplication $S = r H^T \pmod 2$ rather than writing $S \neq [0,0,0]$ qualitatively.
+  2. Match the resulting syndrome vector column-by-column with $H$ to locate the exact error bit position.
+  3. Apply bitwise XOR $c = r \oplus e$ carefully to arrive at the verified corrected codeword.
+- **Full-Marks Blueprint:** Define $H = [P^T \mid I_{n-k}]$ clearly $\rightarrow$ State column-rank property for $d_{min}$ $\rightarrow$ Compute syndrome $S$ explicitly $\rightarrow$ Match $S$ with $H$ columns $\rightarrow$ Output exact error vector $e$ and corrected codeword $c$.
+- **5-Min Drill:** Given $r = [1, 1, 0, 1, 0, 0, 1]$ with the same $H$, compute $S$, identify error position, and find $c$.
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

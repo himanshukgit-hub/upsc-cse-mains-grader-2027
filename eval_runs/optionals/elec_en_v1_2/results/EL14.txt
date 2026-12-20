@@ -1,0 +1,77 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Valid Control Systems state-space question (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked=[State-space controllability, observability, and state transition matrix $e^{At}$] | Answer=[Complete state-space controllability matrix test, observability matrix test, and Laplace-based resolvent matrix inversion for $e^{At}$] | Match=Yes.
+- **Fabrication Guard:** Valid EE calculations and correct engineering logic.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Optional Paper II (Section A — Control Systems).
+- **Topic:** State-Space Representation, Controllability, Observability, State Transition Matrix ($e^{At}$).
+- **Marks:** 10 Marks.
+- **Directive:** Test controllability and observability, compute $e^{At}$.
+- **Schematic / Plot / Unit Audit:** Matrix dimensions and Laplace inverse transforms evaluated correctly. Final results boxed with explicit physical interpretations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` *(Band 5: Topper)*
+- **Breakdown:** 
+  - Controllability Test: `2.5 / 2.5`
+  - Observability Test: `2.5 / 2.5`
+  - State Transition Matrix $e^{At}$: `4.0 / 4.0`
+  - Presentation & Final Boxed Answer: `0.5 / 1.0` (minor layout compactness)
+- **Tags (`02`):** None (Flawless derivation and verification).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Controllability Analysis:**
+   - System matrices: $A = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix}$, $B = \begin{bmatrix} 0 \\ 1 \times 1 \end{bmatrix}$, $C = \begin{bmatrix} 1 & 1 \end{bmatrix}$.
+   - Controllability matrix $\mathcal{C} = \begin{bmatrix} B & AB \end{bmatrix}$.
+   - $AB = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} \begin{bmatrix} 0 \\ 1 \end{bmatrix} = \begin{bmatrix} 1 \\ -3 \end{bmatrix}$.
+   - $\mathcal{C} = \begin{bmatrix} 0 & 1 \\ 1 & -3 \end{bmatrix} \implies \det(\mathcal{C}) = 0 - (1)(1) = -1 \neq 0$.
+   - **Verdict:** Full rank ($n=2$), system is **completely controllable**.
+
+2. **Observability Analysis:**
+   - Observability matrix $\mathcal{O} = \begin{bmatrix} C \\ CA \end{bmatrix}$.
+   - $CA = \begin{bmatrix} 1 & 1 \end{bmatrix} \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} = \begin{bmatrix} -2 & -2 \end{bmatrix}$.
+   - $\mathcal{O} = \begin{bmatrix} 1 & 1 \\ -2 & -2 \end{bmatrix} \implies \det(\mathcal{O}) = (1)(-2) - (1)(-2) = 0$.
+   - **Verdict:** Rank = $1 < 2$, system is **unobservable** (due to pole-zero cancellation at $s = -1$).
+
+3. **State Transition Matrix $e^{At}$ via Resolvent Matrix:**
+   - Resolvent matrix $(sI - A) = \begin{bmatrix} s & -1 \\ 2 & s+3 \end{bmatrix}$.
+   - Characteristic polynomial: $\det(sI - A) = s(s+3) - (-2)(1) = s^2 + 3s + 2 = (s+1)(s+2)$.
+   - Inverse resolvent $(sI - A)^{-1} = \frac{1}{(s+1)(s+2)} \begin{bmatrix} s+3 & 1 \\ -2 & s \end{bmatrix}$.
+   - Inverse Laplace transform via partial fractions yielding $e^{At}$:
+     - Element $(1,1)$: $\frac{s+3}{(s+1)(s+2)} = \frac{2}{s+1} - \frac{1}{s+2} \implies 2e^{-t} - e^{-2t}$
+     - Element $(1,2)$: $\frac{1}{(s+1)(s+2)} = \frac{1}{s+1} - \frac{1}{s+2} \implies e^{-t} - e^{-2t}$
+     - Element $(2,1)$: $\frac{-2}{(s+1)(s+2)} = \frac{-2}{s+1} + \frac{2}{s+2} \implies -2e^{-t} + 2e^{-2t}$
+     - Element $(2,2)$: $\frac{s}{(s+1)(s+2)} = \frac{-1}{s+1} + \frac{2}{s+2} \implies -e^{-t} + 2e^{-2t}$
+   - **State Transition Matrix:**
+     $$\Phi(t) = e^{At} = \begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \end{bmatrix}$$
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's solution is mathematically pristine, rigorous, and complete. No additional steps are required.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state the rank condition rank($\mathcal{C}$) = $n = 2$ for clarity.
+  2. Mention the physical implication of unobservability (internal state dynamics decoupled from output due to pole-zero cancellation at $s=-1$).
+  3. Verify initial condition $\Phi(0) = I$ as a self-check.
+- **Full-Marks Blueprint:** Setup matrices $\to$ compute $\mathcal{C}$ and $\mathcal{O}$ with determinants $\to$ evaluate resolvent inverse $\to$ apply inverse Laplace transform $\to$ state explicit verdicts.
+- **5-Min Drill:** Practice Cayley-Hamilton theorem as an alternative method for computing $e^{At}$ ($e^{At} = \alpha_0 I + \alpha_1 A$).
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

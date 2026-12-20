@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes` - readable text transcription).
+- **2. Question Available:** Pass (`Yes` - valid question from mock pack).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes` - complete solution provided).
+- **4. Topic Match & Fabrication Guard:** Asked = [NPN BJT voltage-divider circuit Q-point, stability factor, DC load-line plot] | Answer = [Thevenin equivalent, base-emitter KVL, Q-point calculation, stability factor $S$, final answer] | Match = `Yes`. (Tier 4/5 evaluation).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Paper II, Section B (Solid State Physics & Electronics).
+- **Topic:** Bipolar Junction Transistor (BJT) Voltage-Divider Biasing, Q-point analysis, DC Load Line, and Stability Factor.
+- **Marks:** 20M.
+- **Sub-Parts:** 
+  1. Draw the biasing circuit schematic.
+  2. Compute exact Q-point $(I_{CQ}, V_{CEQ})$.
+  3. Compute stability factor $S$.
+  4. Plot the DC load line.
+- **Audits:** 
+  - *Calculations & Equations:* Excellent accuracy; Thevenin reduction, exact base-emitter loop KVL, collector-emitter KVL, and stability factor formula are correct and mathematically sound.
+  - *Diagram / Plot Audit:* **Missing** the circuit schematic diagram AND the DC load-line plot (axes, intercepts, Q-point). Under Guardrail #5, this caps the score below the maximum Topper tier.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `15.5 / 20` *(Good / Solid Rigor)*
+- **Step-Marking Breakdown:**
+  - Thevenin Equivalent ($V_{TH}, R_{TH}$) setup & derivation: `3.5 / 4.0`
+  - Base-Emitter KVL & Base/Collector/Emitter currents ($I_B, I_{CQ}, I_{EQ}$): `4.5 / 5.0`
+  - Collector-Emitter KVL & exact $V_{CEQ}$ computation: `4.0 / 4.0`
+  - Stability factor $S$ derivation & computation: `2.0 / 2.0`
+  - Circuit schematic and DC load-line plot: `1.5 / 5.0` *(Deduction of $3.5\text{M}$ for missing circuit diagram and load-line plot)*
+- **Tags:** `[Missing Boundary / Approximation Check]`, `[Missing Diagram / FBD / Circuit]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Thevenin Analysis:**
+   - $V_{TH} = V_{CC} \frac{R_2}{R_1 + R_2} = 12 \times \frac{10}{50} = 2.40\text{ V}$. Correct.
+   - $R_{TH} = R_1 \parallel R_2 = \frac{40 \times 10}{50} = 8.0\text{ k}\Omega$. Correct.
+2. **Base Loop & Q-Point:**
+   - KVL equation: $V_{TH} - I_B R_{TH} - V_{BE} - I_E R_E = 0$ with $I_E = (\beta + 1)I_B$. Correct.
+   - $I_B = \frac{2.40 - 0.70}{8.0 + 101(1.0)} = \frac{1.70}{109\text{ k}\Omega} = 15.596\ \mu\text{A}$. Correct.
+   - $I_{CQ} = \beta I_B = 100 \times 15.596\ \mu\text{A} = 1.56\text{ mA}$. Correct.
+   - $V_{CEQ} = V_{CC} - I_{CQ}R_C - I_{EQ}R_E = 12 - 1.560(2) - 1.575(1) = 7.305\text{ V}$. Correct.
+3. **Stability Factor ($S$):**
+   - $S = \frac{\partial I_C}{\partial I_{CBO}} = \frac{1+\beta}{1 + \beta \frac{R_E}{R_E + R_{TH}}} = \frac{101}{1 + \frac{100 \times 1}{1 + 8}} = \frac{101}{1 + 11.11} = 8.34$. Correct.
+4. **Omissions:** The candidate computed all numerical values flawlessly but omitted both the required circuit diagram and the graphical DC load-line plot with marked Q-point.
+
+---
+
+### 4. Exact Derivation / Missing Steps & Diagrams
+To achieve full marks (`20/20`), the candidate must include:
+1. **Circuit Schematic:** A standard NPN BJT voltage-divider biasing circuit showing $V_{CC}$, $R_1, R_2, R_C, R_E$, base, collector, and emitter terminals.
+2. **DC Load-Line Plot:**
+   - **$y$-intercept ($V_{CE} = 0$):** $I_{C,\text{max}} = \frac{V_{CC}}{R_C + R_E} = \frac{12\text{ V}}{2\text{ k}\Omega + 1\text{ k}\Omega} = 4.0\text{ mA}$.
+   - **$x$-intercept ($I_C = 0$):** $V_{CE,\text{max}} = V_{CC} = 12\text{ V}$.
+   - **Q-point:** Plotted at $(7.31\text{ V}, 1.56\text{ mA})$ on the straight line connecting $(0, 4\text{ mA})$ and $(12\text{ V}, 0)$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw the biasing schematic clearly showing nodes and component labels before writing KVL equations.
+  2. Sketch the output characteristics and the DC load line showing saturation, cutoff, and the active Q-point.
+  3. Explicitly state the active-region validation check ($V_{CEQ} > V_{CE,\text{sat}}$ and $I_{CQ} > 0$).
+- **Full-Marks Blueprint:**
+  - Circuit Diagram -> Thevenin Equivalent ($V_{TH}, R_{TH}$) -> Base-Emitter KVL -> $I_B, I_{CQ}, V_{CEQ}$ -> Stability Factor formula & calculation -> DC Load Line plot with intercepts and Q-point marked -> Boxed Final Answers.
+- **Next-Attempt Drill (5 Min):** Redraw the voltage-divider circuit from memory, write down the Thevenin equations, compute $I_{CQ}$ and $V_{CEQ}$ for $\beta = 150$ with the same resistor values, and sketch the DC load line.
+
+---
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.1},{"criterion":"accuracy","weight":20,"rating":3.1},{"criterion":"analysis","weight":25,"rating":3.1},{"criterion":"evidence","weight":15,"rating":3.1},{"criterion":"clarity","weight":10,"rating":3.1},{"criterion":"synthesis","weight":5,"rating":3.1}]}
+```

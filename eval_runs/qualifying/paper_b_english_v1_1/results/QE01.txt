@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, clear text).
+2. **Question Available (`unresolved - missing question`):** No (Question and prompt provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — explicitly stated as complete submission).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked: `Urbanization and Climate Resilience in India`
+   - Answer: `Photosynthesis is the biochemical process by which green plants...`
+   - Match: **No**
+   - *Gate 4 Triggered:* The candidate submission is entirely off-topic (writing about botanical photosynthesis instead of urban climate resilience). Under Rule 3 (Guardrail 5) and Gate 4, an off-topic submission receives an immediate `0 / Max` with ALL-ZERO JSON ratings.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, ~600 words target)
+- **Max Marks:** `100.0`
+- **Candidate Word Count:** `57 words` (Severe under-length, and completely unrelated to the prompt).
+- **Sub-Parts Attempted:** None relevant to the asked topic.
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[No] | PervasiveGrammar=[No] | OmittedSubPart=[No] | Off-Topic Submission=[Yes] | Tier=[Poor]` -> **Active Cap:** `0.0 / 100` (`Match=No`).
+- **Final Score:** **`0.0 / 100`** (`0.0%` — Fail / Disqualified)
+- **Breakdown:** 
+  - Demand & Relevance: `0.0 / 25`
+  - Structure & Coherence: `0.0 / 20`
+  - Grammar & Mechanics: `0.0 / 30`
+  - Vocabulary & Register: `0.0 / 15`
+  - Depth & Examples: `0.0 / 10`
+- **Tags (`02`):** `[Off-Topic Submission]`, `[Essay Under-Length / No Conclusion]`
+
+### 3. Section-by-Section Critique
+- **Prompt Mismatch:** The candidate wrote a concise, scientifically accurate paragraph on the biochemical process of photosynthesis (light-dependent reactions and the Calvin cycle). However, the prompt specifically asked for an essay on **'Urbanization and Climate Resilience in India'**. 
+- **Evaluation:** Because the submission does not engage with the essay prompt in any way, it fails the fundamental relevance test (Gate 4). No credit can be awarded for content, structure, or grammar applied to an entirely different subject.
+
+### 4. Model Framework / Outline (`'Urbanization and Climate Resilience in India'`)
+- **Introduction (~80w):** Define the collision of rapid urbanization with extreme weather events (heatwaves, urban flooding, erratic monsoons) in Indian cities. Thesis: Building climate resilience requires shifting from reactive disaster management to proactive, nature-based urban planning.
+- **Body Paragraph 1: The Urban Heat Island & Water Crisis (~120w):** Concrete surfaces, loss of green cover, and encroachment of wetlands. Examples: Bengaluru water crises, Delhi/Mumbai summer heat spikes.
+- **Body Paragraph 2: Infrastructure & Drainage (~120w):** Overhauling stormwater drainage, adopting permeable pavements, and restoring urban water bodies and wetlands as natural buffers.
+- **Body Paragraph 3: Green Buildings & Energy (~120w):** Promoting energy-efficient architecture, urban forestry (Miyawaki forests), and decentralized solar integration.
+- **Conclusion (~100w):** Summary of policy imperatives (Smart Cities mission aligning with National Action Plan on Climate Change) and a forward-looking call for decentralized, citizen-led urban resilience.
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Verify Prompt Before Writing:** Always double-check the essay topic before penning down the first sentence to avoid catastrophic off-topic submissions.
+2. **Sustain Essay Length (~600 Words):** A 57-sentence paragraph fails the length requirement for a 100-mark essay (~600 words across 5–6 paragraphs).
+3. **Integrate GS & Essay Themes:** Connect structural planning, economic growth, and ecological conservation rather than writing a science textbook definition.
+
+- **5-Min Drill (#1 Tag):** `#OffTopicSubmission` — Practice breaking down UPSC essay prompts into core themes (Urbanization + Climate + India) and drafting a quick 5-paragraph skeleton before writing.
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

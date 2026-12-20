@@ -1,0 +1,60 @@
+### 0. Pre-Gate Check
+1. **Pixel Sharpness:** Yes (readable text prompt).
+2. **Question Available:** Yes (Q2b, 15M, 250 words on Henry Mintzberg).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Yes (Mintzberg structural configurations and coordinating mechanisms).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce Paper II, Section A (Organisation Theory & Organisational Behaviour).
+- **Topic:** Henry Mintzberg's 5 Structural Configurations & Coordinating Mechanisms.
+- **Marks / Word Limit:** `15M` / `250 words`.
+- **Directive:** *Explain* (describe components, coordinating mechanisms, configurations, and contextual fit).
+- **Audit:** The candidate accurately names Mintzberg's 5 structural parts and 5 configurations. However, the candidate **completely omits** the second core requirement of the prompt: **the 5 coordinating mechanisms** (*Mutual Adjustment, Direct Supervision, Standardization of Work Processes, Standardization of Outputs, Standardization of Skills*). Furthermore, the answer lacks classical/contingency comparisons (*Weber, Burns & Stalker, Lawrence & Lorsch*), contemporary Indian corporate/startup application (*Tata/Reliance divisionalized vs. tech startups*), and a conceptual schematic.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` *(Average Baseline Band)*
+- **Breakdown:** 
+  - Demand & Structure: `2.0 / 4.0`
+  - Content Accuracy: `2.5 / 4.0`
+  - Analysis & Critical Depth: `1.5 / 4.0`
+  - Presentation & Integration: `1.5 / 3.0`
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` — Omitted the entire second half of the prompt (the 5 coordinating mechanisms).
+  - `[Uncritical]` — Bare textbook summary without contingency critics or organizational friction.
+  - `[Missing Schematic]` — Lacked Mintzberg's classic 5-part structural diagram or coordinating matrix.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens directly with Mintzberg’s 5 structural parts (*Strategic Apex, Middle Line, Operating Core, Technostructure, Support Staff*). While clear, it lacks a conceptual hook contrasting classical bureaucratic rigidity (*Weber*) with adaptive contingency design.
+- **Body:** The discussion of the 5 structural configurations (*Simple Structure, Machine Bureaucracy, Professional Bureaucracy, Divisionalized Form, Adhocracy*) is correct and concise. However, by ignoring the **5 coordinating mechanisms** that bind these parts together across different environments, the answer remains incomplete.
+- **Conclusion:** Ends with a brief summary statement on matching structure to environment, but misses application to modern Indian hybrid structures (e.g., legacy manufacturing adopting digital adhocracy pods).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **5 Coordinating Mechanisms:** Explicitly detail *Mutual Adjustment* (informal communication in adhocracies), *Direct Supervision* (apex control in simple structures), *Standardization of Work Processes* (technostructure rules in machine bureaucracies), *Standardization of Outputs* (divisionalized KPIs), and *Standardization of Skills* (professional training in hospitals/universities).
+2. **Contingency Synthesis:** Contrast Mintzberg's configurations with **Burns & Stalker** (*Mechanistic vs. Organic*) and **Joan Woodward’s technology types** (unit, mass, process).
+3. **Indian Corporate Grounding:** Map the *Divisionalized Form* to Indian business houses like **Tata / Reliance** and the *Adhocracy* to Bengaluru/Pune SaaS startups and AI-led digital transformation pods.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify all sub-parts of the prompt (never skip coordinating mechanisms when asked).
+  2. Integrate a quick schematic mapping parts to mechanisms.
+  3. Anchor the theory with contemporary Indian corporate examples.
+- **Format / Schematic:** Draw Mintzberg’s 5-part logo (Apex at top, Middle line, Operating core at bottom, Technostructure left, Support staff right) linked to the 5 coordinating mechanisms.
+- **5-Min Drill:** `#1 Sub-Part Ignored` — Memorize Mintzberg's twin pillars: *5 Parts + 5 Mechanisms = 5 Configurations*.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

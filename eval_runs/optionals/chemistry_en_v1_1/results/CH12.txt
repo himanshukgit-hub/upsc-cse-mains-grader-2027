@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — Text submission is fully legible.
+- **2. Question Available (`unresolved - missing question`):** No (`Yes/No`) — Question text is fully provided.
+- **3. Complete Submission (`pending - incomplete submission`):** `3a`: Yes (`Yes/No` — Prompt states "This is the complete submission.") | `3b`: Yes (`Yes/No` — Ends cleanly).
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** `Asked=[Norrish Type I & II photochemical reactions of ketones, excited-state multiplicity, biradical intermediates, competing cyclization] | Answer=[Norrish Type I alpha-cleavage, Norrish Type II gamma-H abstraction, beta-cleavage, enol/alkene formation] | Match=[Yes]`. Fabrication Guard passed (mechanistic descriptions align with organic photochemistry).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Chemistry Optional Paper II, Section A (Organic Photochemistry).
+- **Topic:** Norrish Type I and Type II Photochemical Reactions of Ketones.
+- **Marks:** 15 Marks.
+- **Directive:** Explain (excited-state multiplicity, biradical intermediates, and competing cyclization).
+- **Sub-Parts:** 
+  1. Norrish Type I ($\alpha$-cleavage, excited state, radical pair/decarbonylation).
+  2. Norrish Type II ($\gamma$-H abstraction, 6-membered TS, 1,4-biradical intermediate).
+  3. Competing cyclization (Yang cyclobutanol formation).
+- **Audit:** Text-based submission. Missing explicit discussion of excited-state multiplicity ($n \to \pi^*$ singlet $S_1 \to$ intersystem crossing $\text{ISC} \to$ triplet $T_1$), 1,4-biradical nomenclature, and Yang cyclization/cyclobutanol competing cyclization pathway.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.5 / 15.0` (Tier 3 Average / Good Boundary)
+- **Breakdown:** 
+  - *Type I Mechanism & Radicals:* `2.5 / 5.0`
+  - *Type II $\gamma$-H Abstraction & Biradical:* `3.5 / 5.0`
+  - *Excited-State Multiplicity & Competing Cyclization (Yang):* `2.5 / 5.0`
+- **Pitfall Tags:** `[Omitted Sub-Part]`, `[Missing Diagram / Jablonski / TS]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Excited-State Multiplicity ($n \to \pi^*$):** The candidate mentions UV absorption but omits the explicit mechanistic progression: excitation of a non-bonding oxygen electron into the $\pi^*$ orbital ($n \to \pi^*$), generating the $S_1$ singlet state followed rapidly by Intersystem Crossing (ISC) to the long-lived triplet state ($T_1$), which is the actual reactive species for both Type I and Type II processes.
+2. **Norrish Type I ($\alpha$-cleavage):** Correctly identifies homolytic cleavage of the $\text{C}_\alpha-\text{C}_\alpha$ bond adjacent to the carbonyl to yield acyl and alkyl radicals, and notes decarbonylation ($\text{CO}$ loss). However, lacks discussion of structural factors (e.g., stabilization of resulting radicals by tertiary/benzylic groups, ring-size effects in cyclic ketones).
+3. **Norrish Type II ($\gamma$-H Abstraction):** Correctly identifies intramolecular $\gamma$-hydrogen abstraction by the excited carbonyl oxygen. Mentions beta-cleavage to enol/alkene. However, omits the explicit 6-membered cyclic transition state geometry and the 1,4-biradical intermediate stage prior to fragmentation.
+4. **Competing Cyclization (Yang Photocyclization):** Completely omitted by the candidate. The 1,4-biradical formed in Norrish Type II does not solely undergo $\beta$-cleavage; it competes directly with ring closure (Yang cyclization) to yield substituted cyclobutanols (cyclobutanol derivatives).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Excited-State Pathway:** 
+  $$\text{R}_2\text{C=O} \xrightarrow{h\nu} [\text{R}_2\text{C=O}]^1 (S_1, n\to\pi^*) \xrightarrow{\text{ISC}} [\text{R}_2\text{C=O}]^3 (T_1)$$
+- **Norrish Type I:** 
+  $$\text{R-C}(=\text{O})-\text{R}' \xrightarrow{h\nu} [\text{R}-\dot{\text{C}}=\text{O} + \dot{\text{R}}'] \xrightarrow{-\text{CO}} \dot{\text{R}} + \dot{\text{R}}' \to \text{Coupling/Disproportionation products}$$
+- **Norrish Type II & Yang Cyclization:** 
+  $$\text{RCOCH}_2\text{CH}_2\text{CH}_2\text{R}' \xrightarrow{h\nu/T_1} [\text{6-membered TS}] \to \text{HO}-\dot{\text{C}}(\text{R})-\text{CH}_2-\text{CH}_2-\dot{\text{C}}\text{HR}' \text{ (1,4-biradical)}$$
+  - *Path A ($\beta$-cleavage):* $\text{CH}_2=\text{CH}-\text{R}' + \text{R}\text{C}(\text{OH})=\text{CH}_2 \rightleftharpoons \text{RCOCH}_3$ (enol $\to$ methyl ketone) + alkene.
+  - *Path B (Yang Cyclization):* Intramolecular radical coupling $\to$ substituted cyclobutanol.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always explicitly state the $n \to \pi^*$ excitation and Intersystem Crossing (ISC) to the triplet ($T_1$) state, as photochemical efficiency heavily depends on spin state.
+  2. Draw and label the 6-membered chair transition state and the 1,4-biradical intermediate for Norrish Type II.
+  3. Address competing pathways explicitly: $\beta$-cleavage vs Yang cyclization (cyclobutanol formation).
+- **Full-Marks Blueprint:** Introduction on ketone photophysics ($n\to\pi^*$, ISC) $\to$ Detailed Norrish Type I mechanism, radical stability, decarbonylation $\to$ Detailed Norrish Type II mechanism, 6-membered cyclic TS, 1,4-biradical $\to$ Bifurcation: $\beta$-cleavage vs Yang cyclization $\to$ Synthetic utility / solvent and chain length effects.
+- **5-Min Drill:** Write out the Jablonski excitation step for acetone, sketch the 6-membered hydrogen-bonded TS for 2-hexanone, show the 1,4-biradical, and branch into alkene + enol vs cyclobutanol.
+
+---
+```json
+{"status":"rated","paper":"CHEM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.27},{"criterion":"accuracy","weight":20,"rating":2.27},{"criterion":"analysis","weight":25,"rating":2.27},{"criterion":"evidence","weight":15,"rating":2.27},{"criterion":"clarity","weight":10,"rating":2.27},{"criterion":"synthesis","weight":5,"rating":2.27}]}
+```

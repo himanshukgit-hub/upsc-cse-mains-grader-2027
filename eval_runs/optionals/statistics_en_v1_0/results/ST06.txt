@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text submission).
+2. **Question Available:** `No` (Question is fully specified).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` (The candidate submission is complete).
+4. **Topic Match & Fabrication Guard:** Asked = `SQC: Xbar and R control charts, 3-sigma limits, process capability Cp` | Answer = `Computes Xbar and R control limits and Process Capability Cp` | Match = `Yes`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Statistics Optional Paper II, Section A (SQC & Statistical Quality Control).
+- **Topic:** Variables Control Charts ($\bar{X}$ and $R$) and Process Capability ($C_p$).
+- **Marks:** 15M.
+- **Sub-Parts:** Part (a) 3-sigma control limits for $\bar{X}$ and $R$ charts; Part (b) Estimate process standard deviation $\hat{\sigma}$, compute $C_p$ for specification limits $50 \pm 6$, and comment on process capability.
+- **Audit:** The candidate successfully solved Part (a). However, **Part (b)** (estimating $\hat{\sigma}$, computing $C_p$, and interpreting capability) is **completely omitted** from the candidate submission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` *(Tier 2: Capped / Omitted Sub-Part)*
+- **Step-Marking Breakdown:**
+  - Part (a) $\bar{X}$ and $R$ Control Limits Setup & Arithmetic: `7.5 / 7.5`
+  - Part (b) Process Standard Deviation ($\hat{\sigma}$), $C_p$, and Capability Comment: `0.0 / 7.5`
+- **Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Part (a) Control Limits ($\bar{X}$ and $R$ Charts):**
+   - $\bar{X}$ chart limits: $UCL = 50 + 0.577(4) = 52.308$, $CL = 50$, $LCL = 50 - 2.308 = 47.692$. **Correct.**
+   - $R$ chart limits: $UCL = 2.115(4) = 8.460$, $CL = 4$, $LCL = 0(4) = 0$. **Correct.**
+2. **Part (b) Process Capability ($C_p$):**
+   - **Omitted entirely.** The candidate provided no calculation for $\hat{\sigma} = \bar{R}/d_2 = 4.0 / 2.326 = 1.720$, nor for $C_p = \frac{USL - LSL}{6\hat{\sigma}} = \frac{56 - 44}{6(1.720)} = \frac{12}{10.32} = 1.163$, nor any comment on process capability ($C_p < 1.33$ implies process is not fully capable and requires tighter control).
+   - **Guardrail `#3` Enforcement:** Because Part (b) is completely omitted, the post-sum score is strictly clamped to `<= 7.5 / 15` (NEVER $8.0+$), even though Part (a) was solved flawlessly.
+
+---
+
+### 4. Exact Derivation / Missing Steps (Part b)
+- **Process Standard Deviation:** 
+  $$\hat{\sigma} = \frac{\bar{R}}{d_2} = \frac{4.0}{2.326} = 1.7197 \approx 1.720$$
+- **Specification Limits:** $USL = 50 + 6 = 56$, $LSL = 50 - 6 = 44$.
+- **Process Capability Index ($C_p$):**
+  $$C_p = \frac{USL - LSL}{6\hat{\sigma}} = \frac{56 - 44}{6 \times 1.7197} = \frac{12}{10.3182} = 1.163$$
+- **Interpretation:** Since $C_p = 1.163$ (which lies between $1.00$ and $1.33$), the process is adequate for manufacturing but requires careful monitoring as it is not highly capable ($C_p < 1.33$).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always read all sub-parts of the question before beginning your solution to avoid missing entire sections like Part (b).
+  2. Remember that process standard deviation for variable charts must be estimated using $\hat{\sigma} = \bar{R}/d_2$ *only* when the $R$-chart is in control.
+  3. Clearly state the interpretation of $C_p$ ($C_p \ge 1.33$ capable, $1.0 \le C_p < 1.33$ satisfactory/adequate, $C_p < 1.0$ incapable).
+- **Full-Marks Blueprint:** Present Part (a) with exact formula citations ($UCL = \bar{\bar{X}} + A_2\bar{R}$, etc.) followed by clearly boxed limits, then explicitly calculate $\hat{\sigma}$, write the specification interval, compute $C_p$, and conclude with a professional industrial quality interpretation.
+- **Next-Attempt Drill (5 Min):** Given $\bar{\bar{X}}=100$, $\bar{R}=6.2$, $n=4$ ($A_2=0.729, d_2=2.059$), compute control limits and $C_p$ for $100 \pm 8$.
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

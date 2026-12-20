@@ -1,0 +1,48 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`)
+2. **Question Available (`unresolved - missing question`):** No (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** 3a=Yes, 3b=Yes (`No`)
+4. **Topic Match (`off_topic`):** 
+   - Asked=[अनुवाद: "Effective Panchayati Raj institutions are the cornerstone of rural sanitation and decentralized water management. When gram sabhas actively audit local expenditure, public service delivery becomes transparent and responsive."] 
+   - Answer=[ताजमहल का निर्माण मुगल सम्राट शाहजहाँ ने...] 
+   - Match=[No]
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q4 (अंग्रेज़ी से हिंदी अनुवाद)
+- **पूर्णांक:** `20 अंक`
+- **मूल प्रश्न विषय:** पंचायती राज, ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन।
+- **अभ्यर्थी का उत्तर:** ताजमहल के ऐतिहासिक निर्माण पर एक असंबद्ध निबंध-पंक्ति (जो कि पूर्णतः भिन्न विषय है)।
+- **पठनीयता:** पठनीय (देवनागरी लिपि), किंतु विषय से पूर्णतः अप्रासंगिक (`Off-Topic`)।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=N | Tier=Poor` -> **Active Cap:** `0 / 20` (Off-Topic Match = No)
+- **अंतिम अंक:** **`0.0 / 20`**
+- **टैग:** `[Off-Topic / Unrelated Answer]`
+- **अंतिम अर्हता निर्णय (300M संदर्भ):** यदि यह संपूर्ण उत्तर-पुस्तिका की स्थिति है, तो यह अर्हक सीमा (`75/300`) को प्रभावित करेगा।
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+- **समस्या:** प्रश्न अंग्रेज़ी गद्यांश के हिंदी अनुवाद की माँग कर रहा था (पंचायती राज, जल प्रबंधन, ग्राम सभा, वित्तीय लेखा-परीक्षण आदि), जबकि अभ्यर्थी ने ताजमहल के इतिहास पर एक पूर्व-रटित अनुच्छेद लिख दिया है।
+- **मूल्यांकन:** परीक्षा के नियमों और ऑफ-टॉपिक नीति के अनुसार, जब उत्तर पूरी तरह से पूछे गए प्रश्न से मेल न खाए, तो उस खंड में शून्य (`0`) अंक दिए जाते हैं।
+
+---
+
+### 4. मानक उन्नयन एवं आदर्श अनुवाद
+**मूल अंग्रेज़ी गद्यांश:**
+> *"Effective Panchayati Raj institutions are the cornerstone of rural sanitation and decentralized water management. When gram sabhas actively audit local expenditure, public service delivery becomes transparent and responsive."*
+
+**आदर्श हिंदी अनुवाद (मानक प्रशासनिक शब्दावलीयुक्त):**
+> "प्रभावी पंचायती राज संस्थाएँ ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन की आधारशिला हैं। जब ग्राम सभाएँ स्थानीय व्यय का सक्रिय रूप से लेखा-परीक्षण (ऑडिट) करती हैं, तो सार्वजनिक सेवा वितरण पारदर्शी और उत्तरदायी बन जाता है।"
+
+---
+
+JSON Math Check: Final_Score=0, Max=20 -> target_r=(0/20)*4 = 0.00
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text / numerical submission—Pass (`Match=Yes`).
+2. **Question Available:** Available (`10M` Newton's rings numerical) — Pass.
+3. **Complete Submission:** Marked as complete submission (`3a=Yes`, `3b=Yes`) — Pass.
+4. **Topic Match & Fabrication Guard:** Asked = Newton's rings radius of curvature calculation | Answer = Uses $r_n^2 = n R \lambda$ and solves for $R$ — Match = **Yes** (Tier 5 Topper / Good level, no fabrication).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Paper I, Section A (Waves & Optics / Interference)
+- **Topic:** Newton's rings in reflected light (Plano-convex lens on glass plate)
+- **Marks:** 10 Marks
+- **Sub-Parts:** Single numerical part solving for radius of curvature $R$.
+- **Diagram & Unit Audit:** Clear identification of given parameters with appropriate SI unit conversions ($r_{10} = 5.0 \times 10^{-3}\text{ m}$, $\lambda = 5.893 \times 10^{-7}\text{ m}$). Final answer properly boxed with correct SI units `[m]`.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` *(Tier 5: Topper Rigor)*
+- **Step-Marking Breakdown:**
+  - Formula Setup & Optical Path Condition ($r_n^2 = nR\lambda$): `3.0 / 3.0`
+  - Unit Conversion & Substitution ($r_{10}, \lambda$): `3.0 / 3.0`
+  - Algebraic Rearrangement & Arithmetic Computation ($R = 4.24\text{ m}$): `3.5 / 4.0`
+- **Tags (`03`):** None (Clean, rigorous execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Boundary Conditions:** The candidate correctly invokes the dark-ring condition for reflected light in an air film ($2\mu t = n\lambda$ with destructive interference and $\pi$ phase change at the lower glass surface, yielding $r_n^2 = nR\lambda$ for air where $\mu = 1$).
+- **Derivation / Calculation:**
+  $$\text{Given: } n = 10, \quad r_{10} = 0.50\text{ cm} = 5 \times 10^{-3}\text{ m}, \quad \lambda = 589.3\text{ nm} = 5.893 \times 10^{-7}\text{ m}$$
+  $$R = \frac{r_{10}^2}{n\lambda} = \frac{(5 \times 10^{-3})^2}{10 \times 5.893 \times 10^{-7}} = \frac{2.5 \times 10^{-5}}{5.893 \times 10^{-6}} = 4.2423\text{ m}$$
+- **Limiting-Case & Unit Check:** Dimensions of $R$ are meters: $\frac{[\text{m}]^2}{[-]\cdot[\text{m}]} = [\text{m}]$. The numerical value $4.24\text{ m}$ is physically realistic for standard optical bench lenses.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To achieve absolute 10/10 perfection in a UPSC examination script, briefly stating the air-wedge film thickness condition ($t = \frac{r^2}{2R}$) alongside the reflected interference condition ($2\mu t = (n + \frac{1}{2})\lambda$ with film condition at dark center) elevates presentation:
+- Central dark spot condition ($t=0 \implies n=0$ dark ring).
+- $2t_n + \frac{\lambda}{2} = n\lambda \implies 2t_n = (n - \frac{1}{2})\lambda$ (for bright rings) or reflected dark rings $2\mu t_n = n\lambda$.
+- Since $t_n \approx \frac{r_n^2}{2R}$, $2\mu\left(\frac{r_n^2}{2R}\right) = n\lambda \implies r_n^2 = \frac{n\lambda R}{\mu}$. For air ($\mu=1$), $r_n^2 = n\lambda R$.
+- **Final Answer Box:** $\mathbf{R = 4.24\text{ m}}$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Explicit Formula Origin:** Briefly write down $2t = \frac{r^2}{R}$ and the Stokes $\pi$ phase change condition before jumping to $r_n^2 = nR\lambda$.
+2. **Significant Figures:** Maintain consistent rounding (e.g., $4.24\text{ m}$ is well-rounded from $4.2423\text{ m}$).
+3. **Diagram Inclusion:** A miniature ray-path diagram showing reflection from the upper and lower surfaces of the air film adds structural clarity.
+
+#### Full-Marks Blueprint (10M)
+1. State interference condition in reflected light ($\Delta = 2\mu t \pm \lambda/2$).
+2. Substitute geometric relation for plano-convex lens ($t \approx r^2/2R$).
+3. Obtain dark ring radius formula ($r_n^2 = n R \lambda$).
+4. Substitute values with meticulous unit conversion ($5.0\text{ cm} \to 10^{-2}\text{ m}$).
+5. Box final numerical value with units `[m]`.
+
+#### Next-Attempt Drill (5 Min)
+*Recalculate:* If the radius of the $20^{\text{th}}$ dark ring in sodium light ($\lambda = 589\text{ nm}$) is $0.32\text{ cm}$, find the radius of curvature $R$ and the thickness of the air film $t$ at that ring. ($\text{Ans: } R \approx 0.87\text{ m}, t \approx 5.89\ \mu\text{m}$).
+
+---
+
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

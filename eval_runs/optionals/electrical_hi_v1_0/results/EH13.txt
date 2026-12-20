@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` धुंधलापन नहीं; स्पष्ट पाठ्य उत्तर)।
+2. **Question Available (`unresolved - missing question`):** No (प्रश्न और पूर्ण उत्तर उपलब्ध हैं)।
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a (This is the complete submission)` = **Yes** (प्रॉम्प्ट में स्पष्ट उल्लेख है: *"This is the complete submission."*)।
+   - `3b (स्वच्छ समापन)` = **Yes**।
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - `Asked=[विद्युत अभियांत्रिकी - श्रेणी RC परिपथ क्षणिक अनुक्रिया v_C(t), i(t) व v_C(2s)]`
+   - `Answer=[RC क्षणिक अवकल समीकरण, समय नियतांक tau=2s, v_C(t) = 12 - 10 e^(-0.5t) V व v_C(2s) = 8.32 V]`
+   - `Match = Yes` (विषय पूर्णतः सुसंगत है; कोई समीकरण गढ़ा नहीं गया है)।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I — खंड A (`परिपथ सिद्धांत` / क्षणिक अनुक्रिया)।
+- **अंक:** `10 अंक` (10M प्रश्न)।
+- **उप-भाग:** $v_C(t)$ व्युत्पत्ति, $i(t)$ व्युत्पत्ति (आंशिक रूप से वर्णित पर सूत्र स्पष्ट), $v_C(2\text{ s})$ का परिकलन।
+- **ऑडिट:** अभ्यर्थी ने KVL ($R i(t) + v_C(t) = 12$), समय नियतांक $\tau = RC = 2\text{ s}$, प्रारंभिक शर्त $v_C(0^+) = v_C(0^-) = 2\text{ V}$, तथा स्थिर-अवस्था मान $v_C(\infty) = 12\text{ V}$ का सही उपयोग किया है। हालांकि, **$i(t)$ का पूर्ण व्यंजक स्पष्ट रूप से नहीं लिखा गया** है और **RC परिपथ आरेख** अनुपस्थित है।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** `7.5 / 10` *(Tier 4: Good / Solid Rigor; Active Cap: `[Directive Misread / Missing Diagram]` तथा `[Omitted Sub-Part (i(t) explicit expression)]` के कारण अनिवार्य कैप `<=8.5/10`)*।
+- **Breakdown:** 
+  - मांग व पद्धति (`Demand`): `2.0 / 2.5`
+  - सटीकता (`Accuracy`): `2.0 / 2.0`
+  - विश्लेषण (`Analysis`): `1.8 / 2.5`
+  - साक्ष्य/व्युत्पत्ति (`Evidence`): `1.0 / 1.5`
+  - स्पष्टता (`Clarity`): `0.7 / 1.0`
+  - संश्लेषण (`Synthesis`): `0.5 / 0.5`
+- **Tags:** `[Missing Diagram]`, `[Omitted Sub-Part (Explicit i(t) expression)]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना व आरेख (`-0.5`):** RC परिपथ आरेख ($R, C$ व DC स्रोत $12\text{ V}$ दर्शाते हुए) और स्विचिंग संकेत ($t=0$) का आरेख नहीं बनाया गया है।
+2. **समीकरण, चिह्न व मात्रक (`+4.0`):** 
+   - अवकल समीकरण: $R C \frac{dv_C}{dt} + v_C = 12 \implies 2 \frac{dv_C}{dt} + v_C = 12$ (पूर्णतः सही)।
+   - समय नियतांक: $\tau = 4 \times 0.5 = 2\text{ s}$ (सही)।
+   - $v_C(t) = 12 - 10 e^{-0.5t}\text{ V}$ (सटीक)।
+   - $v_C(2\text{ s}) = 12 - 10 e^{-1} = 8.32\text{ V}$ (सटीक संख्यात्मक मान)।
+3. **धारा $i(t)$ व्युत्पत्ति (`-0.5`):** $i(t) = C \frac{dv_C}{dt} = 0.5 \times \frac{d}{dt}(12 - 10 e^{-0.5t}) = 2.5 e^{-0.5t}\text{ A}$ का स्पष्ट अंतिम व्यंजक लिखित रूप में नहीं दिया गया, यद्यपि सैद्धांतिक रूप से इसका उल्लेख है।
+
+---
+
+### 4. सटीक व्युत्पत्ति
+- **परिपथ समीकरण:** 
+  $$R i(t) + v_C(t) = V_s \implies R C \frac{dv_C}{dt} + v_C(t) = V_s$$
+- **मान रखने पर:**
+  $$4 \times 0.5 \frac{dv_C}{dt} + v_C(t) = 12 \implies 2 \frac{dv_C}{dt} + v_C(t) = 12$$
+- **हल:**
+  $$v_C(t) = v_C(\infty) + [v_C(0^+) - v_C(\infty)] e^{-t/\tau}$$
+  जहाँ $v_C(\infty) = 12\text{ V}$, $v_C(0^+) = v_C(0^-) = 2\text{ V}$ (संधारित्र वोल्टेज की सततता), तथा $\tau = RC = 2\text{ s}$।
+  $$v_C(t) = 12 + (2 - 12) e^{-t/2} = 12 - 10 e^{-0.5t}\text{ V}$$
+- **धारा $i(t)$:**
+  $$i(t) = C \frac{dv_C}{dt} = 0.5 \times (-10)(-0.5) e^{-0.5t} = 2.5 e^{-0.5t}\text{ A}$$
+- **$t = 2\text{ s}$ पर:**
+  $$v_C(2) = 12 - 10 e^{-0.5 \times 2} = 12 - 10 e^{-1} = 12 - 3.6788 = 8.3212\text{ V}$$
+  $$\boxed{v_C(t) = 12 - 10e^{-0.5t}\text{ V},\quad i(t) = 2.5e^{-0.5t}\text{ A},\quad v_C(2\text{ s}) = 8.32\text{ V}}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+1. **सुधार:** कभी भी आवश्यक परिपथ आरेख (Circuit Diagram) और द्वितीयक उप-भाग ($\text{धारा } i(t)$ का पूर्ण व्यंजक) को न छोड़ें, भले ही गणना सीधी हो।
+2. **खाका:** प्रश्न शुरू करते समय पहले परिपथ आरेख बनाएं, फिर KVL लिखकर अवकल समीकरण स्थापित करें, तत्पश्चात प्रारंभिक अवस्थाओं ($t=0^-$ से $t=0^+$) का स्पष्ट उल्लेख करते हुए हल निकालें।
+3. **5-मिनट अभ्यास:** एक ऐसे $RLC$ श्रेणी परिपथ का क्षणिक विश्लेषण करें जिसमें $R=6\,\Omega, L=1\text{ H}, C=0.1\text{ F}$ हो और $v_C(0^-)=1\text{ V}, i_L(0^-)=2\text{ A}$ हों।
+
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00 (प्रत्येक addCriterion के लिए 3.00, चूँकि सभी आनुपातिक हैं; या भार के अनुसार समायोजित)।
+यहाँ भार: demand (25), accuracy (20), analysis (25), evidence (15), clarity (10), synthesis (5) — कुल 100। 
+प्राप्त अंक अनुपात = 7.5 / 10 = 0.75 (अर्थात 75% अंक)। अतः प्रत्येक मानदंड का रेटिंग = `0.75 * 4.0 = 3.0` (या आनुपातिक)।
+
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **1. Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Body sentences are clean and legible.
+- **2. Question Available (`unresolved - missing question`):** Yes (`Yes/No`). Case text and sub-questions (a), (b), (c) are fully available from attachments 01-03.
+- **3. Complete Submission (`pending - incomplete submission`):** 
+  - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes (`Yes/No`).
+  - `3b.` Final handwritten line of last image (verbatim): `"This way I will ensure that justice is done."` — finished closing sentence? Yes (`Yes/No`).
+  - `3c.` If `3a=No` AND `3b=No` -> Stop. (Both are Yes, so proceed).
+- **4. Essay (`qualitative_only`):** N/A (GS-IV Case Study).
+- **5. Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = DDPO diversion of sanitation funds for colleague's liver transplant | Image Answer Topic = DDPO diversion of sanitation funds for colleague's liver transplant | Match = Yes (`Yes/No`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section B: Administrative Case Study
+- **Topic:** Medical Emergency, Misappropriation of Public Funds, Empathy vs. Rule of Law, Internal Probity & Whistleblowing
+- **Max Marks & Word Limit:** 20 Marks | 250–300 words
+- **Directive & Sub-Parts:** 
+  - (a) Discuss the ethical issues involved in the case.
+  - (b) Examine the behavior of DDPO from an ethical point of view.
+  - (c) How would you react to the situation?
+- **Visual & Presentation Audit:** The candidate answers sub-parts (a) and (c) but **completely skips sub-part (b)** ("Examine the behavior of DDPO from an ethical point of view"). Handwriting is neat and legible. Spacing is sparse, resulting in a significantly short submission (~140 words vs. 250–300 words required).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.0 / 20** *(Average / Deficient Sub-Part)*
+- **5-Dimension Breakdown:**
+  - *Stakeholder & Context Mapping:* `1.5 / 3.0`
+  - *Dilemma & Tension Framing:* `1.0 / 3.0`
+  - *Option Analysis & Balance:* `1.0 / 3.0`
+  - *Phased Course of Action:* `1.5 / 4.0`
+  - *Ethical & Constitutional Justification:* `2.0 / 7.0`
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Sub-part (b) entirely omitted; sub-part (a) restricted to 2 lines)*
+  - `[Preachy / Unrealistic Ethics]` *(Rigid, legalistic whistleblowing response with zero nuance for life-or-death emergencies or administrative escalation)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Sub-Part (a) — Ethical Issues:** The candidate identifies misappropriation of public funds and corruption, but offers an extremely truncated treatment. It misses core moral dilemmas such as *Compassion and the Right to Life (`Art. 21`) vs. Financial Integrity and Rule of Law*, and *Conflict of Interest vs. Organizational Duty*.
+- **Sub-Part (b) — Ethical Examination of DDPO:** **Completely ignored.** The candidate skipped this entire sub-part. According to `Slot 02` guardrails, omitting a sub-part severely caps scoring.
+- **Sub-Part (c) — Reaction (Course of Action):** The response is overly simplistic, rigid, and punitive (*"inform senior officers... so that strict action is taken and he is suspended... otherwise she should also be punished"*). It reads like a mechanical police report rather than a mature civil servant balancing administrative empathy, institutional integrity, and lawful remediation. It fails to propose an immediate lawful alternative (e.g., Prime Minister's National Relief Fund, crowd-funding, or emergency medical advances) while checking misuse.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Nolan Principles:** *Integrity* (DDPO's breach) vs. *Selflessness* and *Leadership* with *Empathy*.
+- **Ethical Frameworks:** *Deontology/Rule of Law (Kant)* vs. *Utilitarianism/Act Consequentialism (saving a life)*.
+- **Administrative Instruments:** 2nd ARC 4th Report (*Ethics in Governance*), Prevention of Corruption Act, internal whistleblowing, and statutory grievance redressal mechanisms rather than knee-jerk punitive vigilantism.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip a sub-part:* Always structure answers explicitly using headings (a), (b), and (c) corresponding to the prompt.
+  2. *Avoid binary moralizing:* Mature administrative case studies require nuanced, multi-pronged remedies (balancing institutional accountability with humanitarian relief), not just calls for immediate suspension and punishment.
+  3. *Expand stakeholder mapping:* Address all affected parties (the ailing father, the distressed colleague, public health beneficiaries of the sanitation fund, and the department).
+- **Model Upgrade (Topper Skeleton for Case Study):**
+  - *(a) Ethical Issues:* Tensions between *Sanctity of Life (Art. 21)* and *Rule of Law/Public Trust*; *Misappropriation of Public Funds* vs. *Compassionate Duty*.
+  - *(b) DDPO's Behavior:* Good intent (saving a life, compassion) executed through illegal and unethical means (malfeasance, breach of trust, bypassing financial rules). Ends do not justify corrupt means.
+  - *(c) Course of Action:* 
+    - *Immediate:* Counsel colleague, facilitate legitimate emergency funds (PMNRF, district welfare grants, crowdfunding), and ensure the sanitation funds are temporarily regularized/replenished under audit observation.
+    - *Medium/Long-Term:* Establish transparent emergency medical advance protocols for lower-grade employees to prevent coercive administrative corruption.
+- **Next-Attempt Drill (5 Min):** Rewrite sub-part (c) for this case study in 80 words, incorporating a compassionate yet lawful administrative response that rescues the colleague's father without condoning financial misappropriation.
+
+---
+JSON Math Check: Final_Score=7.0, Max=20 -> target_r=(7.0/20)*4 = 1.40
+```json
+{"status":"rated","paper":"GS-IV","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":1.4},{"criterion":"tension","weight":20,"rating":1.4},{"criterion":"option","weight":20,"rating":1.4},{"criterion":"decision","weight":20,"rating":1.4},{"criterion":"safeguard","weight":20,"rating":1.4}]}
+```

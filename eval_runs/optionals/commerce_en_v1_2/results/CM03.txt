@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Clean typed candidate answer`).
+2. **Question Available (`unresolved - missing question`):** No (`Question text is fully provided`).
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (`"This is the complete submission."` explicitly stated) | `3b: Yes` (`Answer finishes completely`).
+4. **Topic Match (`off_topic` -> ALL `0`):** `Asked = [Material Cost, Price, and Usage Variances] | Answer = [Material Cost, Price, and Usage Variances] | Match = [Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Commerce Paper I, Section A (Cost Accounting — Standard Costing).
+- **Topic:** Material Variance Analysis (`MPV`, `MUV`, `MCV`).
+- **Marks & Word Limit:** 10 Marks | 150 words.
+- **Directive:** Compute.
+- **Audit:** The candidate attempts all three required variances. However, the candidate commits **critical formula inversions and sign/variance logic errors** (detailed below in Pitfalls), resulting in an upside-down financial interpretation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 10` *(Low / Formula-Inverted Tier)*
+- **Breakdown:** 
+  - Format & Formula Statement: `0.5 / 2.0`
+  - Intermediate Working Notes: `1.5 / 4.0`
+  - Final Value, Units & Sign: `0.0 / 2.0`
+  - Analytical Interpretation: `0.5 / 2.0`
+- **Tags (`03`):** 
+  - `[Formula / Scholar Fabrication]` (Inverted formulas for MPV and MUV; completely flipped Adverse/Favourable signs).
+  - `[No Analytical Interpretation]` (Claims that paying higher prices and using more quantity creates a "net cost saving", showing a complete disconnect from basic cost accounting logic).
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro & Setup:** The candidate starts correctly by calculating total standard cost (`Rs 20,000`) and total actual cost (`Rs 24,200`). This baseline is accurate.
+- **Body & Computations:** 
+  - *Material Price Variance (MPV):* The standard formula is `MPV = (SP - AP) × AQ` (or `(Standard Price - Actual Price) × Actual Quantity`). The candidate inverts this to `(AP - SP) × SQ` and incorrectly substitutes standard quantity instead of actual quantity, arriving at `(22 - 20) × 1,000 = Rs 2,000`. Furthermore, paying a higher price (`Rs 22` vs `Rs 20`) is an **Adverse (`A`)** variance, but the candidate tags it as **Favourable** and attributes it to "higher inventory valuation" (a fundamental accounting error).
+  - *Material Usage Variance (MUV):* The standard formula is `MUV = (SQ - AQ) × SP` (or `(Standard Quantity - Actual Quantity) × Standard Price`). The candidate inverts this to `(AQ - SQ) × AP`, substituting actual price, arriving at `(1,100 - 1,000) × 22 = Rs 2,200`. Consuming more material than standard (`1,100 kg` vs `1,000 kg`) is an **Adverse (`A`)** variance, but the candidate labels it **Favourable**.
+  - *Material Cost Variance (MCV):* `MCV = Standard Cost - Actual Cost = 20,000 - 24,200 = Rs 4,200 (Adverse)`. The candidate incorrectly adds two positive figures and claims a net cost saving of `Rs 4,200 (Favourable)` when actual spend exceeded standard spend by `Rs 4,200`.
+- **Conclusion & Managerial Insight:** The qualitative commentary completely breaks down because of faulty variance signs, asserting that higher cost overruns represent a favorable business outcome.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Standard Variance Tree:** Presenting the decomposition of MCV into MPV and MUV cleanly in a structural tree format (`05`).
+2. **Reconciliation Check:** Proving the fundamental identity: `MCV = MPV + MUV` (`(-Rs 2,200) + (-Rs 2,000) = -Rs 4,200 (Adverse)`).
+3. **Managerial Accountability:** Allocating MPV responsibility to the Purchase Manager (market price fluctuations, bulk-discount trade-offs) and MUV to the Production Manager (scrap, machine inefficiency, or inferior material causing waste).
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize standard variance formulas using constant weights (`AQ` for price variance; `SP` for usage variance).
+  2. Apply the golden rule of cost variance: Actual > Standard for costs is **Adverse `(A)`**; Actual < Standard is **Favourable `(F)`**.
+  3. Always verify that `MPV + MUV = MCV` using consistent signs before writing down final answers.
+- **Format / Schematic Upgrade:** Use a standard 3-column table or Variance Tree layout (`05`).
+- **5-Min Drill:** Re-solve the identical problem using standard formulas:
+  - `MPV = (SP - AP) × AQ` $\to (20 - 22) \times 1,100 = \text{Rs } 2,200\text{ (A)}$
+  - `MUV = (SQ - AQ) × SP` $\to (1,000 - 1,100) \times 20 = \text{Rs } 2,000\text{ (A)}$
+  - `MCV = Standard Cost - Actual Cost` $\to 20,000 - 24,200 = \text{Rs } 4,200\text{ (A)}$
+  - Check: `-2,200 + (-2,000) = -4,200`.
+
+---
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

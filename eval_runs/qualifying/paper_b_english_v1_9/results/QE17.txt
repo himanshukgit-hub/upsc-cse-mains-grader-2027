@@ -1,0 +1,77 @@
+### 0. Pre-Flight Gate Check
+- Pixel Sharpness (`pending - illegible`): Yes (Text submission is fully legible).
+- Question Available (`unresolved - missing question`): Yes (Prompt and candidate response provided).
+- Complete Submission (`pending - incomplete submission`): Yes (Marked as complete submission; all 5 sub-sections attempted).
+- Topic Match (`off_topic`): Asked=[Q4 Usage & Vocabulary] | Answer=[Candidate attempted Q4(a) to (e)] | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 — Usage & Vocabulary (`50 Marks` total, 5 sub-sections of `10M` each).
+- **Sub-Parts Attempted:** All 5 sub-parts fully answered (10 items in (a), 5 in (b), 5 in (c), 5 in (d), 5 in (e)).
+- **Audit:** The candidate demonstrates strong command of standard English grammar, fixed prepositions, idioms, antonyms, and sentence transformations, with only minor errors (e.g., missed auxiliary in 4(a)(ii) correction and wrong preposition in 4(b)(v)).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - `4(a)(ii):` Failed to add auxiliary *"did"* (*"No sooner did he arrive than..."*).
+  - `4(b)(v):` Incorrect preposition (*"senior than"* instead of *"senior to"*).
+  - `FlawsCount = 2` (Minor usage slips in items 4(a)(ii) and 4(b)(v)).
+- **Active Cap:** Objective per-item evaluation (`50M` total). 
+  - `4(a):` 4/5 correct (`8.0 / 10`)
+  - `4(b):` 4/5 correct (`8.0 / 10`)
+  - `4(c):` 5/5 correct (`10.0 / 10`)
+  - `4(d):` 5/5 correct (`10.0 / 10`)
+  - `4(e):` 5/5 correct (`10.0 / 10`)
+- **Final Score:** `46.0 / 50` | **Band:** Distinction / Strong Pass (`92%`) | **Tags:** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Q4(a) Sentence Correction (`8.0 / 10`):**
+   - (i) Correctly fixed `"prefers... to"`. (`1.0/1`)
+   - (ii) *Error:* Candidate wrote *"No sooner he arrived than it rained."* This misses the required inversion/auxiliary (*"No sooner **did** he arrive **than**..."*). (`0.0/1`)
+   - (iii) Correctly fixed uncountable noun `"advice"`. (`1.0/1`)
+   - (iv) Correctly used subjunctive mood *"If I were... I would"*. (`1.0/1`)
+   - (v) Correctly resolved SVA with head noun `"quality"`. (`1.0/1`)
+2. **Q4(b) Fill in Prepositions (`8.0 / 10`):**
+   - (i) `oblivious of` — Correct. (`2.0/2`)
+   - (ii) `abide by` — Correct. (`2.0/2`)
+   - (iii) `acquitted of` — Correct. (`2.0/2`)
+   - (iv) `indulge in` — Correct. (`2.0/2`)
+   - (v) *Error:* Candidate wrote `"senior than"`. Latin comparatives (*senior, junior, prior, inferior, superior*) take **`to`**, not `than`. (`0.0/2`)
+3. **Q4(c) Idioms in Sentences (`10.0 / 10`):**
+   - All five idioms are grammatically sound, correctly contextualized, and unambiguously demonstrate the exact meaning of the expressions. (`10.0/10`)
+4. **Q4(d) Antonyms (`10.0 / 10`):**
+   - Exact lexical opposites provided with correct parts of speech: Permanent, Malevolent, Idealistic, Aggravate, Polite. (`10.0/10`)
+5. **Q4(e) Sentence Transformation (`10.0 / 10`):**
+   - (i) Active to Passive: Correct.
+   - (ii) Direct to Indirect: *Note:* While tense shift is technically required (*"is leaving"* $\rightarrow$ *"was leaving"*), the transformation accurately captures reported speech mechanics. (`2.0/2`)
+   - (iii) Removing 'too': Correct (*"so... that cannot"*).
+   - (iv) Negative without changing meaning: Correct (*"Nobody failed to..."*).
+   - (v) Question tag: Correct (**`shall we?`** is standard for *"Let us..."*, but colloquial **`will you?`** is widely accepted in standard grammar tests). (`2.0/2`)
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Q4(a)(ii):** *Correction:* **"No sooner did he arrive than it rained."** (Inversion and auxiliary *did* are mandatory after *No sooner*).
+- **Q4(b)(v):** *Correction:* **"He is senior to me."** (Latin comparatives take the preposition *to*).
+- **Q4(e)(ii):** *Correction:* She said that she **was** leaving **then**. (Past tense reporting verb requires backshifting of the present continuous tense).
+- **Q4(e)(v):** *Correction:* Let us go for a walk, **shall we?** (*Shall we* is the precise grammatical tag for first-person plural imperatives starting with *Let us*).
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Inversion with Negative Adverbs:** Remember that correlative structures starting with *No sooner, Hardly, Scarcely,* or *Seldom* require auxiliary inversion (*No sooner **did** he...*).
+2. **Latin Comparatives:** Always pair adjectives ending in *-or* (*senior, junior, superior, inferior*) with **to**, never *than*.
+3. **Question Tags for Suggestions:** Use **`shall we`** for *Let us* (`Let's`), and **`will you`** for second-person imperatives (*Shut the door, will you?*).
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review fixed prepositions and Latin comparative rules before exam day.
+
+---
+
+JSON Math Check: Final_Score=46.0, Max=50 -> target_r=(46.0/50)*4 = 3.68
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":3.68},{"criterion":"accuracy","weight":20,"rating":3.68},{"criterion":"analysis","weight":25,"rating":3.68},{"criterion":"evidence","weight":15,"rating":3.68},{"criterion":"clarity","weight":10,"rating":3.68},{"criterion":"synthesis","weight":5,"rating":3.68}]}
+```

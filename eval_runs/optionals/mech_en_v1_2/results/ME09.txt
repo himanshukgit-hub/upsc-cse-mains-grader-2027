@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (text transcription clean).
+- **2. Question Available:** Pass (`1c`, 10M, $\text{Fe}\text{–}\text{Fe}_3\text{C}$ eutectoid & lever rule).
+- **3. Complete Submission:** Pass (`3a: Yes`, complete submission).
+- **4. Topic Match & Fabrication Guard:** Asked = [`Fe-Fe3C eutectoid transformation & lever rule calculation for hypoeutectoid steel`] | Answer = [`Fe-Fe3C eutectoid explanation and exact lever rule calculation for 0.40% C steel`] | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Engineering Materials / Materials Science).
+- **Topic:** $\text{Fe}\text{–}\text{Fe}_3\text{C}$ Phase Diagram, Eutectoid Reaction, Lever Rule.
+- **Marks:** 10M.
+- **Directive:** Explain + Calculate.
+- **Sub-Parts:** 2 parts (1. Explain eutectoid transformation; 2. Apply lever rule for proeutectoid $\alpha$-ferrite and pearlite fractions at $726^\circ\text{C}$ in $0.40\%\text{ C}$ steel).
+- **Diagram & Unit Audit:** Candidate clearly defines phase compositions ($0.022\%\text{ C}$ for $\alpha$, $0.77\%\text{ C}$ for eutectoid pearlite, $0.40\%\text{ C}$ alloy), uses correct tie-line fractions, and boxes final percentages. Missing explicit sketch of $\text{Fe}\text{–}\text{Fe}_3\text{C}$ partial diagram around eutectoid horizontal ($727^\circ\text{C}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`8.5 / 10`** *(Tier 4: Good Rigor)*
+- **Breakdown:** Setup & Explanation (`2.0/2.5`) + Lever Rule Setup & Math (`4.5/5.0`) + Diagram/Limit Check (`2.0/2.5` - missing phase diagram sketch).
+- **Tags:** `[Missing Fe-Fe3C Sketch]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Eutectoid Explanation:** Accurately states solid-state transformation $\gamma (0.77\%\text{ C}) \xrightarrow{727^\circ\text{C}} \alpha (0.022\%\text{ C}) + \text{Fe}_3\text{C} (6.67\%\text{ C})$ yielding pearlite (lamellar mixture). Excellent metallurgical precision.
+- **Lever Rule Calculation:** 
+  - Tie-line boundaries just below eutectoid temperature ($726^\circ\text{C}$): $\alpha$-ferrite side at $C_\alpha = 0.022\%\text{ C}$, cementite/pearlite side at eutectoid composition $C_e = 0.77\%\text{ C}$, alloy composition $C_0 = 0.40\%\text{ C}$.
+  - Mass fraction of proeutectoid $\alpha$: $W_\alpha = \frac{0.77 - 0.40}{0.77 - 0.022} = \frac{0.37}{0.748} = 0.4946 \approx 49.5\%$.
+  - Mass fraction of pearlite: $W_p = 1 - 0.4946 = 0.5054 \approx 50.5\%$.
+  - Arithmetic is verified and exact.
+- **Omissions:** Omits a small schematic diagram of the $\text{Fe}\text{–}\text{Fe}_3\text{C}$ phase diagram showing the eutectoid horizontal ($727^\circ\text{C}$) and vertical alloy line at $0.40\%\text{ C}$, which prevents this from being a full 10/10 Topper script (Guardrail #5 clamp).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Metallurgical Reaction Equation:**
+  $$\gamma_{0.77\% \text{C}} \underset{\text{heating}}{\overset{\text{cooling}}{\rightleftharpoons}} \alpha_{0.022\% \text{C}} + \text{Fe}_3\text{C}_{6.67\% \text{C}} \quad (\text{at } 727^\circ\text{C})$$
+- **Lever Rule Formula:**
+  $$W_{\text{pro-eutectoid }\alpha} = \frac{C_{\text{eutectoid}} - C_0}{C_{\text{eutectoid}} - C_\alpha} = \frac{0.77 - 0.40}{0.77 - 0.022} = \frac{0.37}{0.748} = 0.4946 \quad (49.5\%)$$
+  $$W_{\text{pearlite}} = \frac{C_0 - C_\alpha}{C_{\text{eutectoid}} - C_\alpha} = \frac{0.40 - 0.022}{0.77 - 0.022} = \frac{0.378}{0.748} = 0.5054 \quad (50.5\%)$$
+- **Final Boxed Answer:** Proeutectoid Ferrite = $49.5\%$, Pearlite = $50.5\%$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Always Include a Diagram:** Sketch the local $\text{Fe}\text{–}\text{Fe}_3\text{C}$ phase diagram around the eutectoid point ($727^\circ\text{C}, 0.77\%\text{ C}$) with a vertical line at $0.40\%\text{ C}$ to earn full Topper marks.
+2. **State Microstructure:** Explicitly mention that proeutectoid ferrite nucleates and grows along austenite grain boundaries prior to the eutectoid transformation.
+3. **Verify Mass Balance:** Ensure $W_\alpha + W_p = 1.0$ is explicitly written.
+
+- **Full-Marks Blueprint:** Definition of eutectoid reaction + phase compositions + clear lever rule formula statement + neat schematic phase diagram + step-by-step arithmetic + boxed final percentages.
+- **5-Min Drill:** Practice drawing the $\text{Fe}\text{–}\text{Fe}_3\text{C}$ invariant reactions (Peritectic, Eutectic, Eutectoid) from memory in under 90 seconds.
+
+---
+JSON Math Check: Final_Score=8.5, Max=10 -> target_r=(8.5/10)*4 = 3.40
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.4},{"criterion":"accuracy","weight":20,"rating":3.4},{"criterion":"analysis","weight":25,"rating":3.4},{"criterion":"evidence","weight":15,"rating":3.4},{"criterion":"clarity","weight":10,"rating":3.4},{"criterion":"synthesis","weight":5,"rating":3.4}]}
+```

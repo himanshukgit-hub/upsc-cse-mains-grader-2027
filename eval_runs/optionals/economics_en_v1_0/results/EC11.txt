@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (typed candidate text provided).
+2. **Question Available:** Yes (explicitly provided: Q6c, 15 marks, 250 words).
+3. **Complete Submission:** Yes (`"This is the complete submission."` specified, answer includes complete conclusion).
+4. **Topic Match:** Yes (`Asked = Harrod-Domar model & knife-edge equilibrium | Answer = Harrod-Domar model, actual/warranted/natural growth rates, knife-edge instability | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Economics Optional Paper I, Section B (Growth & Development Economics).
+- **Topic:** Harrod–Domar Growth Model & Knife-Edge Equilibrium.
+- **Marks & Word Limit:** `15M` / `250 words`.
+- **Directive:** Explain.
+- **Sub-Parts:** Dual role of investment, three growth rates ($g, g_w, g_n$), and knife-edge instability mechanism.
+- **Diagram/Equation Audit:** Explicitly states $g = s/v$, $g_w = s/v_r$, $g_n$, and $g = g_w = g_n$; clean mathematical formulation missing only the graphical representation of the knife-edge divergence or Solow neoclassical response.
+- **Scholar/Data Audit:** Cites Roy Harrod (1939) and Evsey Domar (1946).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` *(Good / Interview-Grade)*
+- **5-Dimension Breakdown:**
+  - **Demand:** `2.8 / 4.0` (Covers all sub-parts cleanly)
+  - **Accuracy:** `3.0 / 4.0` (Precise definitions of $g, g_w, g_n$ and knife-edge)
+  - **Analysis:** `2.5 / 4.0` (Good mechanistic explanation of cumulative divergence, but lacks the transition to Solow's flexible capital-output ratio critique)
+  - **Evidence:** `1.0 / 1.5` (Correct scholar attributions and historical context)
+  - **Clarity:** `0.8 / 1.0` (Crisp, well-structured academic prose)
+  - **Synthesis:** `0.4 / 0.5` (Connects short-run Keynesian multiplier to long-term growth)
+- **Tags:** `[Uncritical]` (Lacks a deep critique of the fixed coefficient assumption and the subsequent Solow–Swan neoclassical resolution).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent scholarly hook. Defining the dual role of investment (demand-generating via Keynesian multiplier and capacity-generating via capital accumulation) immediately establishes the theoretical pedigree.
+- **Body Paragraphs:** The identification of the constant saving propensity $s$, the capital-output ratio $v$, and the three distinct growth rates ($g, g_w, g_n$) is mathematically precise and follows standard economic literature without inversion errors. The explanation of the knife-edge instability ($g \neq g_w$) correctly captures the cumulative divergence mechanism.
+- **Conclusion / Ending:** Concise and accurate wrap-up. However, the answer stops short of explaining *why* the model breaks down empirically (i.e., the rigid assumption of fixed proportions $v$ and zero substitution between capital and labour), which is vital for a 15-mark question.
+
+---
+
+### 4. Missed High-Recall Additions
+1. **The Knife-Edge Mechanism:** Explicitly noting Harrod's equation $g \cdot v = s$ and explaining the Harrodian instability inequality ($\frac{dY}{dt}$ divergence when $g \neq g_w$).
+2. **Neoclassical Critique (Solow–Swan Bridge):** Highlighting how Robert Solow (1956) resolved the knife-edge rigidity by introducing variable factor proportions ($\frac{K}{L}$ substitutability) and diminishing returns to capital.
+3. **Policy Implication:** The knife-edge implies that knife-edge laissez-faire is inherently unstable, necessitating active state stabilization policy—a key departure from classical economics.
+
+---
+
+### 5. Top 3 Fixes & Model Answer Skeleton
+- **Top 3 Fixes:**
+  1. Add a brief sketch description or equation of Harrod's warranted growth equation ($gw \cdot Cr = s$).
+  2. Include the Solow-Swan counter-critique (variable $v$, factor price flexibility) to convert a "Good" answer into a "Topper" answer.
+  3. Expand slightly on the divergence paths: when $g > g_w$, entrepreneurs over-accumulate capital, leading to secular inflation and widening excess capacity.
+- **Topper Skeleton:**
+  - *Intro:* Dual role of investment + Harrod (1939) & Domar (1946).
+  - *Core Equations:* $g = s/v$, $g_w = s/v_r$, and $g_n = n + g$.
+  - *The Knife-Edge:* Equilibrium condition $g = g_w = g_n$ (Triple coincidence) vs. instability ($g > g_w \to$ boom/inflation; $g < g_w \to$ depression/unemployment).
+  - *Neoclassical Resolution:* Solow's flexible capital-output ratio ($v$) removing the knife-edge.
+- **5-Min Drill:** Practice writing out the knife-edge divergence logic and the Solow production function modification ($y = f(k)$) from memory under timed conditions.
+
+---
+
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":2.5},{"criterion":"evidence","weight":15,"rating":2.6},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

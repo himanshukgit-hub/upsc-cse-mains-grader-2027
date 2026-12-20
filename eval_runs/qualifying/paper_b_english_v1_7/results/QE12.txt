@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (`Pass`) — Clean typed submission.
+2. **Question Available:** Yes (`Pass`) — Précis writing prompt and candidate answer provided.
+3. **Complete Submission:** Yes (`Pass`) — Marked explicitly as complete (`3a: Yes`).
+4. **Topic Match:** Yes (`Pass`) — Asked: Urban heat islands & mitigation | Answer: Urban heat islands & mitigation. (`Match=Yes`).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Source Passage Length:** 240 words
+- **Target Précis Length (`1/3rd`):** 80 words (Acceptable range: `72 to 88 words`; hard overflow cap triggers at `> 92 words` [+15%]).
+- **Candidate Word Count:** 95 words (`+18.75%` over 80 words target — mild-to-moderate overflow).
+- **Voice & Perspective:** Maintained 3rd person (`Cities become...`, `This leads to...`).
+- **Verbatim Lifting Check:** Good use of own words; minor structural overlap (*"concrete buildings, dark asphalt roads"*), but not a wholesale copy-paste.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws (`FlawsCount = 2`):** 
+  1. Word count is 95 words against an 80-word target (`+18.8%` drift, slightly exceeding the ideal tolerance zone).
+  2. Omission of the passage's concluding governance/zoning aspect (zoning reforms, wind corridors, and building codes).
+- **Active Cap:** `FlawsCount = 2` triggers the `Avg` hard cap (`<= 35/75`).
+- **Final Score:** **`33.0 / 75`** (`Average`)
+- **Breakdown:** 
+  - Core Idea Retention & Completeness (Max 25): `11.0 / 25`
+  - Word-Limit Compliance (Max 15): `6.0 / 15`
+  - Own Words & Indirect 3rd-Person Voice (Max 20): `9.0 / 20`
+  - Coherence, Flow & Grammar (Max 15): `7.0 / 15`
+- **Pitfall Tags:** `[Precis Word-Limit Overflow]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Ideas:** The candidate successfully captures the primary causes (concrete, asphalt, lack of vegetation) and consequences (heat stress, grid strain), as well as immediate technical solutions (reflective roofs, trees, permeable pavements). However, it omits the secondary institutional solutions mentioned in the second half of the passage (zoning reforms, wind corridors, municipal building codes).
+- **Word Count & Flow:** At 95 words, it is slightly above the ideal 80-word target (`1/3rd` of 240 words). While it reads fluidly, tightening the phrasing would bring it closer to the word-limit threshold.
+- **Grammar & Mechanics:** Grammar and syntax are clean, with no major SVA or tense errors. The 3rd-person objective tone is maintained throughout.
+
+---
+
+### 4. Corrected / Model Précis (Reference)
+> **Model Précis (~80 words):**
+> Dense urban infrastructure traps solar radiation, creating heat islands that impair nocturnal cooling, elevate health risks, and strain power grids. Conventional planning often exacerbates this thermal stress. Mitigation requires passive cooling strategies—such as reflective coatings, urban forestry, and permeable surfaces—alongside zoning reforms protecting water bodies and wind corridors. Integrating these cost-effective measures into municipal codes enhances urban climate resilience and curtails energy consumption. *(73 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Trim Word Count:** Cut non-essential explanatory clauses (e.g., *"due to the fact that"* -> *"because"*, or shorten symptom descriptions) to stay strictly within the `1/3rd` target (`72–88 words`).
+2. **Retain Policy & Zoning Nuance:** Ensure secondary structural solutions (zoning reforms, wind corridors, building codes) are briefly condensed rather than dropped entirely.
+3. **Enhance Syntactic Density:** Combine compound sentences into tighter, complex structures to increase informational density per box.
+
+**5-Min Drill:** Practicing timed 80-word condensations of 240-word editorials while actively checking for secondary governance arguments.
+
+---
+
+JSON Math Check: Final_Score=33.0, Max=75 -> target_r=(33.0/75)*4 = 1.76
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.76},{"criterion":"accuracy","weight":20,"rating":1.76},{"criterion":"analysis","weight":25,"rating":1.76},{"criterion":"evidence","weight":15,"rating":1.76},{"criterion":"clarity","weight":10,"rating":1.76},{"criterion":"synthesis","weight":5,"rating":1.76}]}
+```

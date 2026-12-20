@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Legible text input provided).
+2. **Question Available:** Yes (Question 4a, 15M, Paper II).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes` via candidate text and prompt instruction).
+4. **Topic Match:** Asked = Eskola's metamorphic facies, ACF/AKF diagrams, and P-T-t path anomalies. | Answer = Discusses Eskola's 1915 facies concept, lists various facies, mentions Barrovian zones, but completely omits ACF/AKF chemographic diagrams, tie-line projections, and P-T-t path anomalies (clockwise vs anticlockwise loops, exhumation mechanics). | Match = Yes (On-topic geological subject, but severely incomplete sub-parts).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Geology Optional Paper II, Section A (Metamorphic Petrology)
+- **Topic:** Eskola's Metamorphic Facies, ACF/AKF Chemographic Diagrams & P-T-t Path Anomalies
+- **Marks / Word Limit:** 15 Marks / 250 Words (Candidate wrote ~135 words)
+- **Directive:** Critically Examine (Requires mechanism, chemographic projection logic, mineral assemblage stability, plus evaluation of limitations/anomalies such as bulk chemistry dependence, reaction kinetics, and P-T-t paths).
+- **Sub-Parts:** 
+  1. Explanation of Eskola's Facies concept.
+  2. ACF/AKF chemographic diagrams and their usage.
+  3. Critical evaluation of P-T-t path anomalies.
+- **Audit:** The candidate answers sub-part 1 reasonably well but **completely omits** ACF/AKF triangular projections, component calculations ($A, C, F, K$), and P-T-t path dynamics. Furthermore, the word count (~135 words) is well short of the 250-word requirement, leading to severe surface-level treatment.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 15`
+- **Breakdown:** 
+  - Demand & Structure: `1.5 / 4.0`
+  - Petrological Accuracy: `2.0 / 4.0`
+  - Analysis & Critical Evaluation: `1.0 / 4.5`
+  - Evidence & Diagrams (ACF/AKF): `0.5 / 2.5`
+- **Pitfall Tags:** `[Missing Diagram]`, `[Sub-Part Ignored]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate correctly attributes the concept to Pentti Eskola (1915) and defines metamorphic facies based on P-T equilibrium and bulk chemical control. However, it lacks the thermodynamic prerequisite (Gibbs phase rule variance in multicomponent systems).
+- **Body & Mechanism:** The candidate lists the standard facies sequence (Greenschist, Amphibolite, Granulite, Blueschist, Eclogite, etc.) and references Barrovian zones. However, it **completely fails** to construct or explain **ACF and AKF chemographic ternary diagrams** (how excess quartz, water, and albite/microcline components allow 3D mineral assemblages to be projected onto 2D planes). 
+- **Critical Examination & P-T-t Paths:** The prompt explicitly mandates an evaluation of **P-T-t path anomalies**. The candidate's response is entirely silent on retrograde metamorphism, reaction kinetics (metastable preservation of high-grade assemblages during cooling), or clockwise (collision/Barrovian) vs. anticlockwise (magmatic underplating/rifting) P-T-t loops.
+- **Conclusion:** Summary is too brief and repetitive. It praises the framework without addressing its limitations (e.g., failure in unreactive dry rocks, buffering by fluid composition $\text{X}_{\text{CO}_2}$, and overlap of facies boundaries).
+
+---
+
+### 4. Missed High-Yield Petrological Additions
+1. **ACF Calculations:** $A = (Al_2O_3 + Fe_2O_3) - (Na_2O + K_2O)$, $C = CaO - 3.3P_2O_5$, $F = FeO + MgO + MnO$ (with Al excess for pelites managed via Thompson AFM projection).
+2. **P-T-t Mechanics:** Clockwise paths driven by crustal thickening, conductive heating, and rapid erosional exhumation; anticlockwise paths driven by mantle plume/mafic underplating.
+3. **Miyashiro Paired Metamorphic Belts:** Low-$P$/high-$T$ (Ryoke/Abukuma) vs. high-$P$/low-$T$ (Sanbagawa) linked to subduction-accretion tectonics (P1-P2 bridge).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always include triangular ACF/AKF diagrams with labeled corners ($A, C, F$ and $A, K, F$) and tie-line flips during prograde reactions (e.g., chlorite + quartz $\rightarrow$ cordierite + $\text{H}_2\text{O}$).
+  2. Dedicate at least 40% of the answer to **P-T-t path anomalies** (kinematic control of mineral reaction rates and retrograde preservation).
+  3. Expand the write-up to meet the 250-word mark with precise thermodynamic terminology.
+- **Topper Skeleton:**
+  - *Para 1 (Concept):* Eskola's equilibrium facies principle + Gibbs phase rule ($F = C - P + 2$).
+  - *Para 2 (ACF/AKF):* Chemographic projection rules, matrix equations for $A, C, F$, and tie-line compatibility.
+  - *Para 3 (Critical Evaluation & P-T-t Paths):* Clockwise vs. anticlockwise loops, kinetic barriers, fluid fluxing ($\text{H}_2\text{O}-\text{CO}_2$), and regional facies series (Barrovian, Buchan, Sanbagawa).
+- **Next-Attempt Drill (5 Min):** Draw a neat $P-T$ grid showing Barrovian zones, the Al-silicate triple point (Kyanite-Andalusite-Sillimanite at ~0.4 GPa, 500°C), and a clockwise P-T-t path with peak metamorphic conditions.
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

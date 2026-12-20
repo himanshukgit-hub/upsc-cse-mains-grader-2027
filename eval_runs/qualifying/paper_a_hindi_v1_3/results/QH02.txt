@@ -1,0 +1,49 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` for unreadable text -> None).
+2. **Question Available (`unresolved - missing question`):** No (`Yes` if prompt says missing -> None).
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (Prompt states: "This is the complete submission.") | `3b: Yes`.
+4. **Topic Match (`off_topic`):** 
+   - Asked = Translation of passage about Panchayati Raj, rural sanitation, decentralized water management, gram sabhas, and transparent public service delivery.
+   - Answer = Essay snippet about the Taj Mahal built by Mughal Emperor Shah Jahan.
+   - **Match = No.** (Completely unrelated text provided by the candidate).
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q4 अंग्रेज़ी से हिंदी अनुवाद (पूर्णांक: `20`)
+- **माँग (Asked):** `"Effective Panchayati Raj institutions are the cornerstone of rural sanitation and decentralized water management. When gram sabhas actively audit local expenditure, public service delivery becomes transparent and responsive."`
+- **उत्तर (Answer):** ताजमहल का ऐतिहासिक विवरण (ताजमहल का निर्माण मुगल सम्राट शाहजहाँ ने...).
+- **पठनीयता:** पठनीय (देवनागरी लिपि में), किंतु प्रश्न की माँग से पूर्णतः असंबद्ध (`Match = No`).
+
+---
+
+### 2. स्कोरकार्ड व टैग (Off-Topic Guardrail)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=N | Tier=Off-Topic` -> **Active Cap:** `0 / 20`
+- **अंतिम अंक:** `0.0 / 20`
+- **टैग:** `[Off-Topic / Irrelevant Response]`
+- **विस्तृत मूल्यांकन:** अभ्यर्थी ने प्रश्न 4 (अंग्रेज़ी से हिंदी अनुवाद) के स्थान पर ताजमहल के निर्माण पर एक भिन्न अनुच्छेद लिख दिया है। मूल्यांकन निर्देश और विषय-मैच नियम (Topic Match Gate 4) के अनुसार, यदि उत्तर पूर्णतः असंबद्ध है, तो अंक **`0 / Max`** दिए जाते हैं।
+
+---
+
+### 3. समीक्षा व सुधार (Review & Correction)
+- **मूल अंग्रेज़ी गद्यांश:** *"Effective Panchayati Raj institutions are the cornerstone of rural sanitation and decentralized water management. When gram sabhas actively audit local expenditure, public service delivery becomes transparent and responsive."*
+- **आदर्श हिंदी अनुवाद:** 
+  > "प्रभावी पंचायती राज संस्थाएँ ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन की आधारशिला हैं। जब ग्राम सभाएँ स्थानीय व्यय का सक्रिय रूप से लेखा-परीक्षण (ऑडिट) करती हैं, तब जनसेवा वितरण (सार्वजनिक सेवा वितरण) पारदर्शी और उत्तरदायी बन जाता है।"
+
+---
+
+### 4. आदर्श उन्नयन अभ्यास (Practice Drill)
+- **शीर्षक/शब्दावली:** 
+  - *Cornerstone* -> आधारशिला
+  - *Decentralized water management* -> विकेंद्रीकृत जल प्रबंधन
+  - *Gram sabhas* -> ग्राम सभाएँ
+  - *Audit local expenditure* -> स्थानीय व्यय का लेखा-परीक्षण / ऑडिट
+  - *Public service delivery* -> लोक सेवा वितरण / सार्वजनिक सेवा वितरण
+
+---
+
+JSON Math Check: Final_Score=0, Max=20 -> target_r=(0/20)*4 = 0.00
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

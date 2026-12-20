@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Clean typed text).
+- **2. Question Available:** Pass (`Explain the optical indicatrix for uniaxial minerals and how interference figures distinguish optic sign.`).
+- **3. Complete Submission:** Pass (`3a: Yes` — prompt states "This is the complete submission", `3b: Yes` — conclusion present).
+- **4. Topic Match:** `Asked=[Uniaxial optical indicatrix & interference figure optic sign] | Answer=[Uniaxial indicatrix radii, ellipsoid of revolution, c-axis, conoscopic interference figure, gypsum plate optic sign] | Match=[Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Geology Optional Paper II, Section A (`Mineralogy & Optical Mineralogy`).
+- **Topic:** Uniaxial Optical Indicatrix & Conoscopic Interference Figures.
+- **Marks & Word Limit:** `10M` / `150 words` target.
+- **Directive:** *Explain* (Define geometric indicatrix, uniaxial geometry, and conoscopic interference sign determination).
+- **Sub-Parts:** (1) Uniaxial optical indicatrix geometry & refractive indices ($n_\omega, n_\varepsilon$); (2) Conoscopic interference figure (`uniaxial optic-axis figure`) & optic sign determination using accessory plates (gypsum plate / sensitive tint).
+- **OCR / Content Extraction:** Candidate correctly defines the optical indicatrix as a 3D ellipsoid of revolution, cites tetragonal/hexagonal/trigonal systems with optic axis parallel to $c$, describes the conoscopic optic-axis figure (isogyre cross + isochromatic rings), and mentions the gypsum plate method. However, it lacks the explicit mathematical index relationship ($n_\omega$ vs $n_\varepsilon$), the distinction between ordinary and extraordinary rays, and the exact additive/subtractive color quadrant rule.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Good Baseline / Borderline Good; clear optical fundamentals but lacks refractive index equations, optic sign diagnostic rule detail, and indicatrix sketch).*
+- **Breakdown:** 
+  - Demand & Structure: `1.2 / 2.0`
+  - Mineralogical Accuracy: `1.2 / 2.0`
+  - Petrographic Analysis: `1.1 / 2.0`
+  - Evidence & Diagrams: `1.0 / 2.0`
+  - Clarity & Precision: `0.6 / 0.8`
+  - P1-P2 Synthesis: `0.4 / 0.2` (Adjusted to total `5.5`)
+- **Tags (`03`):** `[Missing Diagram]`, `[Descriptive / Zero Mechanism]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines the optical indicatrix as a 3D surface representing principal refractive indices ($n_\alpha, n_\beta, n_\gamma$ or $n_\omega, n_\varepsilon$) as radial vectors along vibration directions.
+- **Body (Uniaxial Indicatrix & Interference Figure):** Correctly attributes uniaxial optics to tetragonal, hexagonal, and trigonal crystal systems where the indicatrix is an ellipsoid of revolution around the optic axis ($c$-axis). Mentions principal refractive indices $n_\omega$ (ordinary ray vibrating normal to $c$) and $n_\varepsilon$ (extraordinary ray vibrating parallel to $c$). Under crossed polars with a Bertrand lens (conoscopic mode), a centered optic-axis figure correctly displays a **Maltese cross** (isogyres intersecting at the melatope) surrounded by circular isochromatic rings (*isgyres*).
+- **Optic Sign Determination:** Notes that inserting a gypsum plate (first-order red / sensitive tint plate) creates addition or subtraction of retardation. However, it fails to explicitly state the diagnostic rule: **Uniaxial Positive ($n_\varepsilon > n_\omega$):** addition in NE–SW quadrants (blue) and subtraction in NW–SE (yellow); **Uniaxial Negative ($n_\varepsilon < n_\omega$, e.g., Quartz/Calcite rule reversed):** opposite color scheme.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Refractive Index Equation:** Explicit statement of birefringence $\delta = |n_\varepsilon - n_\omega|$ and how the indicatrix radius varies from $n_\omega$ (equatorial circle) to $n_\varepsilon$ (polar axis).
+2. **Ray Path & Vibration Directions:** Explicit mention of $O$-ray (vibrating perpendicular to the principal plane) and $E$-ray (vibrating in the principal plane).
+3. **Indicatrix Cross-Section Sketch:** A neat labeled 2D ellipse cross-section showing $n_\omega$ and $n_\varepsilon$ axes for uniaxial `+` vs `-` minerals.
+4. **Interference Figure Diagnostic Rule:** Detailed quadrant color change explanation (`ADD` vs `SUBTRACT` with gypsum plate $\lambda = 550\text{ nm}$).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a clean 2D slice of the uniaxial indicatrix ellipse showing $n_\omega$ and $n_\varepsilon$.
+  2. Differentiate Uniaxial Positive ($n_\varepsilon > n_\omega$, e.g., Zircon, Quartz) vs Negative ($n_\varepsilon < n_\omega$, e.g., Calcite, Tourmaline).
+  3. Detail the gypsum plate color addition/subtraction rule (`addition = blue shift`, `subtraction = yellow/red-second-order shift`).
+- **Topper Skeleton:**
+  - *Definition:* Indicatrix ellipsoid of revolution ($n_\omega, n_\varepsilon$).
+  - *Geometry:* Uniaxial systems (tetragonal, hexagonal, trigonal); optic axis parallel to $c$.
+  - *Conoscopic Figure:* Optic-axis interference figure (isogyre cross + isochromatic rings).
+  - *Optic Sign:* Gypsum plate ($\lambda$) method (`+`: NE-SW blue; `-`: NW-SE blue).
+- **Next-Attempt Drill (5 Min):** Practice sketching the uniaxial optic-axis interference figure with labeled isogyres, melatope, and gypsum plate fast-vibration direction ($\gamma'$).
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

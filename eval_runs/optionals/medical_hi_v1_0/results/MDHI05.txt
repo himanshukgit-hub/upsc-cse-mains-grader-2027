@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`No`).
+2. **Question Available:** No (`No`).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = [MDR-TB diagnostic algorithm and NTEP management protocol] | Answer = [General essay on TB socio-economic risk factors, social stigma, general lifestyle advice like eating protein-rich food and covering mouth, with zero mention of CBNAAT/Truenat, LPA, BPaLM, bedaquiline, or NTEP protocols] | Match = **Yes** (Topic matches Tuberculosis / NTEP, but the candidate answer lacks clinical depth, triggering severe `[Lay-Biology / GS-II-ification]` and `[Stale Guidelines / Law]` guardrails).
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर/खंड:** पेपर II, खंड B (सामुदायिक चिकित्सा / सामान्य चिकित्सा)
+- **विषय:** मल्टी-ड्रग रेजिस्टेंट ट्यूबरकुलोसिस (MDR-TB) नैदानिक एल्गोरिद्म एवं NTEP प्रबंधन
+- **अंक/शब्द:** 10 अंक / 150 शब्द (`10M / 150w`)
+- **निर्देश:** चर्चा कीजिए (Discuss / Protocol Elaboration)
+- **उप-भाग:** (1) नैदानिक एल्गोरिद्म (CBNAAT/Truenat, LPA), (2) NTEP प्रबंधन प्रोटोकॉल (`BPaLM` रेजिम, नि-क्षय पोषण).
+- **ऑडिट:** अभ्यर्थी का उत्तर पूरी तरह से सामान्य स्वास्थ्य जागरूकता निबंध (`GS-II-ification`) तक सीमित है। इसमें कोई भी प्री-क्लिनिकल तंत्र, आणविक जांच, `BPaLM` व्यवस्था, या NTEP परिचालन दिशानिर्देश शामिल नहीं हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:**
+  - `OmittedSubPart = Y` (नैदानिक एल्गोरिद्म और NTEP BPaLM प्रोटोकॉल दोनों अनुपस्थित)
+  - `P1_Pathophys/Clinical(2+) = N` (कोई सूक्ष्मजीव वैज्ञानिक माइकोलिक एसिड या जीन प्रतिरोध तंत्र नहीं)
+  - `P2_Diagram/Flowchart = N` (कोई नैदानिक प्रवाह-चार्ट नहीं)
+  - `P3_P1P2_Clinical = N` (केवल सामान्य जन-स्वास्थ्य बातें)
+  - `P4_2024_27 = N` (उत्तर में कोई भी 2024–2027 अंक या अद्यतन प्रोटोकॉल नहीं)
+  - `MissingCount = 4` (`MissingCount >= 2`)
+  - **Active Cap = SMALLEST triggered cap:** `[Lay-Biology / GS-II-ification]` हार्ड कैप `<=` **`4.5 / 10`** (`NEVER 5.0!`) एवं `OmittedSubPart` कैप `<= 4.0 / 10`। अतः सक्रिय सीमा **`4.0 / 10`** है।
+
+- **अंतिम अंक (Final Score):** **`3.5 / 10`** (बैंड: निम्न / Lay-GS कैप्ड)
+- **विभाजन:**
+  - माँग पूर्णता: `1.0 / 2.5`
+  - सटीकता एवं शब्दावली: `0.5 / 2.5`
+  - नैदानिक संरचना / प्रवाह: `1.0 / 2.5`
+  - प्रोटोकॉल अद्यतन: `1.0 / 2.5`
+- **त्रुटि टैग (`03`):**
+  1. `[Lay-Biology / GS-II-ification]` (सामान्य जागरूकता लेख, कोई चिकित्सीय प्रोटोकॉल नहीं)
+  2. `[Sub-Part Ignored / Imbalanced]` (नैदानिक एल्गोरिद्म व NTEP `BPaLM` प्रोटोकॉल पूरी तरह छूटे)
+  3. `[Stale Guidelines / Law]` (आधुनिक आणविक जाँच व NTEP 2025–27 अद्यतन का अभाव)
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** अभ्यर्थी ने क्षयरोग की सामाजिक-आर्थिक पृष्ठभूमि और गरीबी/कुपोषण का उल्लेख किया है, जो सामान्य निबंध में ठीक है, परंतु चिकित्सा विज्ञान वैकल्पिक में यह अपर्याप्त है। यहाँ सटीक परिभाषा (`MDR-TB` = आइसोनियाज़िड और रिफैम्पिसिन दोनों के प्रति प्रतिरोध) होनी चाहिए थी।
+- **मुख्य भाग:** उत्तर में नैदानिक एल्गोरिद्म (जैसे CBNAAT/Truenat द्वारा `rpoB` जीन उत्परिवर्तन पहचान) या NTEP के वर्तमान `BPaLM` रेजिम का कोई जिक्र नहीं है। इसके स्थान पर केवल "मुंह ढकने, हवादार कमरे और प्रोटीन युक्त भोजन" जैसी सामान्य सलाह दी गई है, जो GS-II के लिए तो ठीक है लेकिन चिकित्सा विज्ञान वैकल्पिक के लिए शून्य अंक स्तर का है।
+- **निष्कर्ष:** सामुदायिक सहभागिता और आशा कार्यकर्ताओं का सामान्य उल्लेख है, परंतु "नि-क्षय पोषण योजना" (`Rs 1,000/माह`) या "Ni-kshay" डिजिटल पोर्टल का तकनीकी संदर्भ गायब है।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु (`09` व `10` बैंक से)
+1. **आणविक नैदानिक एल्गोरिद्म:** थूक की पारंपरिक ज़ीएन स्टेनिंग के साथ-साथ त्वरित जीन-जांच **CBNAAT / GeneXpert** तथा **Line Probe Assay (LPA)** (`katG`/`inhA` व `rpoB` जीन म्यूटेशन)।
+2. **NTEP `BPaLM` रेजिम (2025–27 अद्यतन):** पुराने 18–24 महीने के इंजेक्टेबल उपचार के स्थान पर **6-माह (`26 सप्ताह`) पूर्ण-मौखिक रेजिम** (**Bedaquiline + Pretomanid + Linezolid + Moxifloxacin**)।
+3. **निगरानी एवं सुरक्षा:** बेसलाइन व मासिक ECG (**QTcF अंतराल** निगरानी) तथा LFT/CBC जाँच।
+4. **वित्तीय सहायता:** **नि-क्षय पोषण योजना** के तहत `Rs 1,000 प्रति माह` का प्रत्यक्ष लाभ अंतरण (DBT)।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. सामान्य स्वास्थ्य निबंध जैसी भाषा से बचें; हमेशा विशिष्ट नैदानिक शब्दावली (जैसे `rpoB` जीन, `BPaLM`, `QTcF` निगरानी) का प्रयोग करें।
+  2. केस या प्रश्न में स्पष्ट रूप से मांगे गए **नैदानिक एल्गोरिद्म** का फ्लोचार्ट बनाएं।
+  3. राष्ट्रीय स्वास्थ्य कार्यक्रमों के नवीनतम दिशा-निर्देशों (जैसे NTEP 2025–27) को उद्धृत करें।
+- **टॉपर रूपरेखा (Flowchart Blueprint):**
+  - *संभावित TB लक्षण (`>2 सप्ताह खांसी`)* -> **CBNAAT / Truenat** (रिफैम्पिसिन प्रतिरोध `rpoB` जांच) -> *संवेदनशील* $\rightarrow$ `2 HRZE + 4 HRE` | *प्रतिरोधी (MDR-TB)* $\rightarrow$ **LPA** -> **6-माह BPaLM व्यवस्था** (`Bedaquiline + Pretomanid + Linezolid + Moxifloxacin`) + **नि-क्षय पोषण योजना** (`Rs 1,000/माह`)।
+- **5-मिनट अभ्यास (#1 टैग):** MDR-TB के निदान में CBNAAT की भूमिका और `BPaLM` रेजिम की 4 औषधियों के नाम व उनके आणविक लक्ष्यों पर 150 शब्दों का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"MED-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

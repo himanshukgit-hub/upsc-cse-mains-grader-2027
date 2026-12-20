@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No` - Image is clear and legible).
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No` - Question is provided).
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? No.
+   - `3b.` Final handwritten line of last image (verbatim): `"1 A) Economic"` (The submission is severely incomplete, cut off after just 4 introductory/heading lines).
+   - `3c.` Since the submission is severely incomplete and cuts off mid-way through the introduction, **STOP IMMEDIATELY**.
+   - Emitting the required hold status JSON: `{"status":"pending - incomplete submission","paper":"GS-I","max_marks":15,"criteria":[]}`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-I (Modern Indian History / Post-Independence Consolidation)
+- **Topic:** Gandhian vs. Nehruvian Ideological Vision (Economic & Social Policies)
+- **Max Marks / Estimated Words:** 15 Marks / ~250 words required (`~45 words` attempted before abrupt cut-off)
+- **Directive:** Analyze
+- **Sub-Parts:** (1) Economic policies; (2) Social policies.
+- **Visual Audit & OCR Transcription:**
+  - *Transcribed Text:* *"Gandhi selected Nehru as his political heir to lead India to independence and beyond by declaring support for his candidature in early 1940s, yet the two differed in many aspects. # Differences in Gandhi's & Nehru's Vision for India. 1 A) Economic"*
+  - *Visual Assessment:* Neat handwriting inside margins, but the answer is **severely incomplete** (only contains an introduction and a heading for sub-part A). 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 15` (Below Average — Incomplete Submission)
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.5 / 3.0`
+  - Content Depth & Accuracy: `0.5 / 3.0`
+  - Structure, Flow & Balance: `0.5 / 2.0`
+  - Presentation & Micro-Visuals: `0.3 / 1.0`
+  - Word Discipline & Tone: `0.2 / 1.0`
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` (Both sub-parts completely missing due to premature cutoff).
+  - `[Word-Limit / Time-Pressure Breach]` (Incomplete answer written).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening sentence correctly identifies their political succession relationship ("Gandhi selected Nehru..."), but takes up too much introductory space relative to the total required length without setting up the core ideological contrast (Village Republics vs. Industrial Modernity).
+- **Body:** **Completely missing.** The candidate stopped writing immediately after outlining the heading for Economic policies. Neither economic models (Gandhian Trusteeship/Gram Swaraj vs. Nehruvian State-led Heavy Industrialization/Mixed Economy) nor social policies (caste/varna ashrama vs. secular scientific temper/modernization) were addressed.
+- **Conclusion:** Completely missing.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Economic Contrast:** Gandhi's *Gram Swaraj*, decentralization, khadi, cottage industries, and *Trusteeship* vs. Nehru's heavy industrialization, Mahalanobis model (2nd Five-Year Plan), and dams as "temples of modern India."
+- **Social Contrast:** Gandhi's village-centric social order, moral upliftment of *Harijans*, and Ram Rajya vs. Nehru's secularism, scientific temper (`Art. 51A(h)`), abolition of untouchability (`Art. 17`), and institutionalization of constitutional democracy.
+- **Scholarly/Historical Framing:** Citing thinkers like Sunil Khilnani (*The Idea of India*) or Bipan Chandra on the Gandhi-Nehru ideological synthesis.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Complete the Answer:* Never leave 15-marker answers hanging after the introduction; ensure both economic and social dimensions are fully fleshed out across 3 pages.
+  2. *Structure with Comparative Headings:* Use a side-by-side or clearly demarcated sub-heading structure comparing Gandhi and Nehru on key parameters.
+  3. *Time Management:* Practice timing your 15-markers to finish within 7–8 minutes.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Acknowledge their complementary partnership ("Co-architects of modern India") despite fundamental philosophical divergences.
+  - *Economic Policy:* Gandhi (Decentralized village republics, khadi, trusteeship) vs. Nehru (Centralized planning, heavy industry, PSU-led mixed economy).
+  - *Social Policy:* Gandhi (Moral regeneration, village community, Ram Rajya) vs. Nehru (Secularism, scientific temper, legal/constitutional annihilation of caste).
+  - *Synthesis:* How modern India fuses both (e.g., MGNREGA rural focus + IT/industrial growth).
+- **Next-Attempt Drill (5 Min):** Write a 60-word comparative micro-matrix contrasting Gandhian *Trusteeship* with Nehruvian *State-led Industrialization* without looking at notes.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-I","max_marks":15,"criteria":[]}
+```

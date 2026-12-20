@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No image/PDF attached; candidate text is provided as plain text. (Pass)
+2. **Question Available (`unresolved - missing question`):** Question is explicitly provided: *"Draw the T-s diagram of a reheat Rankine cycle and derive the expression for thermal efficiency and specific steam consumption."* (Pass)
+3. **Complete Submission (`pending - incomplete submission`):** Prompt states `"This is the complete submission."` (`3a: Yes`). (Pass)
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - **Asked:** Mechanical Engineering (Paper II - Section B: Reheat Rankine Cycle $T\text{–}s$ diagram, thermal efficiency, and specific steam consumption).
+   - **Candidate Answer:** Constitutional Law (Article 356, President's Rule, *S.R. Bommai v. Union of India* (1994), floor tests, judicial review).
+   - **Match = No.** (Strictly unrelated academic subject / off-topic).
+   - **Action:** Stop grading, assign `Final Score: 0 / 15`, and emit ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper II, Section B (Steam Engineering & Power Plants)
+- **Topic:** Reheat Rankine Cycle ($T\text{–}s$ diagram, thermal efficiency $\eta_{\text{th}}$, specific steam consumption SSC)
+- **Marks:** `15M`
+- **Sub-Parts:** 
+  1. Draw $T\text{–}s$ diagram of reheat Rankine cycle.
+  2. Derive thermal efficiency expression.
+  3. Derive specific steam consumption (SSC) expression.
+- **Candidate Content Audit:** Zero mechanical engineering content. Completely unrelated Law answer (Article 356 & *S.R. Bommai* case). 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` (Tier 0: Off-Topic)
+- **Breakdown:** Setup (0.0), Derivation (0.0), Units/Diagram (0.0)
+- **Tags:** `[Off-Topic]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Demand Analysis:** The question requires a thermodynamic diagram ($T\text{–}s$) and analytical derivations for thermal efficiency and specific steam consumption of a reheat Rankine cycle.
+- **Candidate Execution:** Provided a legal essay on Article 356 and federalism jurisprudence. Completely fails to address the mechanical engineering prompt.
+
+---
+
+### 4. Correct Solution & Blueprint
+- **$T\text{–}s$ Diagram Requirements:** Two pressure lines ($P_{\text{boiler}}$ and $P_{\text{condenser}}$) under the vapor dome, with an intermediate reheat pressure $P_{\text{reheat}}$, showing states $1 \rightarrow 2$ (isentropic pumping), $2 \rightarrow 3$ (boiler preheat & evaporation), $3 \rightarrow 4$ (high-pressure turbine expansion), $4 \rightarrow 5$ (reheating at constant pressure), $5 \rightarrow 6$ (low-pressure turbine expansion), and $6 \rightarrow 1$ (condenser heat rejection).
+- **Thermal Efficiency Derivation:**
+  $$\eta_{\text{th}} = \frac{W_{\text{net}}}{Q_{\text{in}}} = \frac{(h_3 - h_4) + (h_5 - h_6) - w_p}{(h_3 - h_2) + (h_5 - h_4)}$$
+  where $w_p \approx v_f(P_{\text{boiler}} - P_{\text{cond}})$.
+- **Specific Steam Consumption (SSC):**
+  $$\text{SSC} = \frac{3600}{W_{\text{net}}} \quad [\text{kg/kWh}]$$
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Verify Question Paper Code:** Ensure matching booklet numbers before writing.
+2. **Review Core Thermodynamics:** Practice drawing saturation domes with multiple pressure loops for reheat and regeneration cycles.
+3. **Memorize Standard Definitions:** Keep energy-balance expressions for power cycles memorized in terms of enthalpy state points ($h_1$ through $h_6$).
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.00
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

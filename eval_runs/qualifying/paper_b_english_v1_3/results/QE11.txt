@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Pass`)
+2. **Question Available (`unresolved - missing question`):** No (`Pass`)
+3. **Complete Submission (`pending - incomplete submission`):** Yes, explicitly provided (`Pass`)
+4. **Topic Match (`off_topic`):** Asked=Why early river-valley civilizations developed centralized administrative systems? | Answer=Explains monsoon floods, collective infrastructure, and centralized authority | Match=Yes
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0`
+- **Candidate Word Count:** `57 words` (Target: ~60–90 words; highly concise and appropriately scaled).
+- **Paraphrasing & Verbatim Audit:** Low textual overlap (`< 15%` direct copying). Successfully restated the passage's core causes (unpredictable monsoons, inability of single households to manage collective infrastructure/labour, need for arbitration and surplus management) in original syntax.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste=No` 
+  - `VerbatimLifting=No` (Clean own-words paraphrase) 
+  - `PervasiveGrammar=No` (Clean, error-free syntax) 
+  - `OmittedSubPart=No` 
+  - `Tier=Distinction / High Good` 
+  - **Active Cap:** None.
+- **Final Score:** `10.5 / 15.0` (`Good` / `Solid Distinction` band)
+- **Breakdown:**
+  - *Comprehension & Accuracy (6.0M):* `5.0 / 6.0` (Captures all essential cause-and-effect links).
+  - *Paraphrasing / Own Words (4.5M):* `3.5 / 4.5` (Clear lexical substitution without awkward phrasing).
+  - *Grammar & Clarity (3.0M):* `2.0 / 3.0` (Grammatically sound and direct).
+  - *Conciseness & Focus (1.5M):* `1.0 / 1.5` (Answers the exact prompt cleanly).
+- **Pitfall Tags:** None.
+
+---
+
+### 3. Section-by-Section Critique
+- **Strengths:** The candidate avoids the common UPSC pitfall of copying sentences verbatim from the source passage. The explanation logically connects the physical challenge of erratic monsoon floods with the structural limitations of individual households, leading correctly to the emergence of central governance.
+- **Minor Polish:** While the grammar is sound, the sentence structure is somewhat linear ("...so they needed to..."). Elevating the register slightly to connect clauses with tighter subordinate structures (e.g., *“Faced with erratic monsoon floods...”*) would push this into the top bracket (`11.5–12.0 / 15`).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate's Version:** *"Early river-valley settlements had to deal with unpredictable monsoon floods every year, so they needed to manage irrigation canals, grain storage, and flood embankments together. Since individual households could not gather enough workers or settle disputes over water on their own, central authorities developed to enforce common rules."*
+- **Model Revision (Distinction Register):** *"Erratic river flooding necessitated shared infrastructure—such as canals, embankments, and granaries—whose scale exceeded household capacity. Centralized governance therefore evolved as an institutional mechanism to coordinate communal labour, arbitrate water-allocation disputes, and buffer communities against seasonal scarcity."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Top Fix 1:** Maintain formal academic phrasing ("necessitated", "institutional mechanism") instead of conversational phrasing ("had to deal with", "needed to manage").
+2. **Top Fix 2:** Ensure smooth transitions between cause (floods/infrastructure scale) and effect (centralized authority).
+3. **Top Fix 3:** Keep word count tightly bounded within 50–70 words for a 15M sub-question.
+- **5-Min Drill:** Practicing verbatim-free paraphrasing of editorial paragraphs to master 100% own-words synthesis.
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

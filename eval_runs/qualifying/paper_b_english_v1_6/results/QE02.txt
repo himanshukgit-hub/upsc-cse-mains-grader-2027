@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No image input provided; text submission is clean and readable. (`pending - illegible` = No)
+2. **Question Available:** Prompt clearly contains Q3 Précis instructions and source passage. (`unresolved - missing question` = No)
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes` — submission is complete for grading).
+4. **Topic Match:**
+   - Asked: Précis of a passage on **Monetary Policy Transmission & Structural Rigidities in Developing Economies** (~240 words -> target ~80 words).
+   - Answer: A paragraph about the **Mansabdari System and Mughal Administration under Akbar**.
+   - **Match = No (`off_topic`)**.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (`75 Marks`, Target ~80 words)
+- **Topic Match:** **`OFF-TOPIC`** (Candidate answered with an unrelated History essay on the Mughal Mansabdari system instead of summarizing the provided passage on monetary policy transmission).
+- **Word Count:** 57 words (Mughal history text).
+- **Guardrail Triggered:** **Guardrail 5 (Off-Topic / Unrelated Submission)** -> **`0 / 75`** with **ALL-ZERO JSON ratings**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | OffTopicSubmission=Yes` -> **Active Cap:** `0 / 75`.
+- **Final Score:** **`0.0 / 75`** (`DISQUALIFIED` for this sub-question)
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `0.0 / 25.0`
+  - Word-Limit & Grid Compliance: `0.0 / 15.0`
+  - Own Words & 3rd-Person Voice: `0.0 / 20.0`
+  - Coherence & Flow: `0.0 / 15.0`
+- **Pitfall Tags:** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Total Irrelevance to Prompt:** The source passage deals strictly with central bank monetary policy transmission, structural rigidities, banking liquidity, and credit flow in developing economies. The candidate's response discusses Emperor Akbar, the Mansabdari system, *zat* and *sawar* ranks, and *jagirs*. This represents a complete mismatch between the asked prompt and the submitted text.
+- **Précis Failure:** Because the response addresses medieval Indian history rather than the provided economic text, it earns zero marks across all rubric dimensions (Demand, Accuracy, Analysis, Evidence, Clarity, Synthesis).
+
+---
+
+### 4. Model Rewrite / Précis
+*Model Précis (~80 words):*
+Central bank rate changes influence economic conditions and inflation, but structural rigidities like shallow bond markets, cash usage, and sticky funding costs often weaken this transmission in developing nations. High bad loans further make banks risk-averse, directing liquidity into government securities rather than lending. Additionally, supply shocks complicate inflation management. Effective policy transmission requires deeper financial inclusion, transparent benchmark lending rates, and robust insolvency frameworks to ensure efficient credit flow to productive sectors.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Verify Prompt Instructions:** Always check that your written response addresses the exact source text provided in the question rather than recalling memorized static notes (e.g., GS History answers).
+2. **Read Source Material Carefully:** In Q3 Précis, the summary must be derived exclusively from the provided passage.
+3. **Adhere to Constraints:** Ensure word count targets (~1/3rd) and 3rd-person objective constraints are met for the actual passage.
+
+- **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — practice reading unseen passages actively to extract core arguments before putting pen to paper.
+
+---
+
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

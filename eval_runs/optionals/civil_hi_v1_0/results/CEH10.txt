@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No. (Text provided clearly as typed candidate answer).
+2. **Question Available (`unresolved - missing question`):** No. Question is fully provided (`ISA 100 x 75 x 8 mm`, tension member design as per `IS 800:2007`).
+3. **Complete Submission (`pending - incomplete submission`):** No. The candidate explicitly stated: *"This is the complete submission."* and provided both Yielding ($T_{dg}$) and Rupture ($T_{dn}$) calculations with a boxed final answer.
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+   - `Asked=[IS 800:2007 Tension Member Design of Single Angle ISA 100x75x8 mm] | Answer=[IS 800:2007 Yielding T_dg and Rupture T_dn calculations for ISA 100x75x8] | Match=[Yes]`
+   - No fabricated formulas or wrong design codes are present; standard `IS 800:2007` Cl. 6 formulas are used correctly.
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** सिविल अभियांत्रिकी पेपर I, खंड A (संरचनात्मक स्टील अभिकヂストン / `IS 800:2007`).
+- **प्रश्न:** प्रश्न 3b (`15 अंक`) — एकल कोण तनन अवयव (`ISA 100 x 75 x 8 mm`) की अभिकल्प तनन सामर्थ्य ज्ञात करना।
+- **OCR ऑडिट:** उम्मीदवार के उत्तर में प्रतीक स्पष्ट हैं, आंशिक सुरक्षा गुणांक ($\gamma_{m0} = 1.10, \gamma_{m1} = 1.25$) सही लिए गए हैं, बोल्ट छिद्र व्यास $d_0 = 22\text{ mm}$ सही है। $T_{dg}$ और $T_{dn}$ की गणना व्यवस्थित है। ब्लॉक शीयर ($T_{db}$) की जाँच इस उत्तर में नहीं की गई है, जो कि `15M` प्रश्न के लिए एक मामूली कमी है (Tier 4 / Tier 5 सीमा पर प्रभाव)।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `12.5 / 15` *(Tier 4: अच्छा / ठोस अभियांत्रिकी)*
+- **Breakdown:** 
+  - मांग एवं सूत्र चयन (Yielding + Rupture): `5.0 / 5.0`
+  - गणना एवं मात्रक (`kN`, `mm^2`, `MPa`): `4.0 / 4.0`
+  - शीयर लैग गुणांक एवं अनुभाग क्षेत्रफल: `2.0 / 3.0`
+  - ब्लॉक शीयर जाँच ($\text{Block Shear } T_{db}$) एवं तनन अवयव की पूर्ण जाँच: `1.5 / 3.0`
+- **Tags (`03`)**: `[Serviceability Omitted]` (ब्लॉक शीयर जाँच $T_{db}$ और गसेट प्लेट कनेक्शन विवरण अनुपस्थित)।
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **सकल अनुभाग पराभव ($T_{dg}$):**
+   - सूत्र: $T_{dg} = \frac{A_g f_y}{\gamma_{m0}} = \frac{1336 \times 250}{1.10} = 303,636\text{ N} = 303.64\text{ kN}$। **(पूर्णतः सही)**
+2. **क्रिटिकल अनुभाग भंजन ($T_{dn}$):**
+   - जुड़ी भुजा का शुद्ध क्षेत्रफल: $A_{nc} = (100 - 22 - \frac{8}{2}) \times 8 = (100 - 22 - 4) \times 8 = 74 \times 8 = 592\text{ mm}^2$। **(सही)**
+   - बकाया भुजा का सकल क्षेत्रफल: $A_{go} = (75 - \frac{8}{2}) \times 8 = 71 \times 8 = 568\text{ mm}^2$। **(सही)**
+   - शीयर लैग गुणांक ($\beta$): उम्मीदवार ने मानक नियतांक $\beta = 0.70$ लिया है। `IS 800:2007` (Cl. 6.3.3) के अनुसार सटीक सूत्र $\beta = 1.4 - 0.076\left(\frac{w}{t}\right)\left(\frac{f_y}{f_u}\right)\left(\frac{b_s}{L_c}\right)$ द्वारा अधिक सटीक मान निकाला जा सकता है, परंतु प्रारंभिक मान के रूप में $\beta = 0.70$ स्वीकार्य है।
+   - $T_{dn} = \frac{0.9 \times 592 \times 410}{1.25} + \frac{0.70 \times 568 \times 250}{1.10} = 174.76 + 90.36 = 265.12\text{ kN}$। **(सटीक)**
+3. **नियंत्रक सामर्थ्य:** $\min(T_{dg}, T_{dn}) = \min(303.64, 265.12) = 265.12\text{ kN}$।
+
+---
+
+### 4. सटीक व्युत्पत्ति / कोड जांच (`IS 800:2007`)
+`IS 800:2007` के अनुसार तनन अवयव की अभिकल्प सामर्थ्य निम्नलिखित तीन अवस्थाओं में न्यूनतम होती है:
+1. **Yielding:** $T_{dg} = \frac{A_g f_y}{\gamma_{m0}} = 303.64\text{ kN}$
+2. **Rupture:** $T_{dn} = \frac{0.9 A_{nc} f_u}{\gamma_{m1}} + \frac{\beta A_{go} f_y}{\gamma_{m0}} = 265.12\text{ kN}$
+3. **Block Shear ($T_{db}$):** Cl. 6.4.1 के अनुसार ब्लॉक शीयर सामर्थ्य की जाँच भी करनी चाहिए थी (जो उम्मीदवार ने छोड़ दी, इसलिए `2.5 अंक` कम किए गए हैं)।
+$$\text{अंतिम बॉक्स उत्तर:} \quad T_d = 265.12\text{ kN}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. `IS 800:2007` Cl. 6.4.1 के तहत **ब्लॉक शीयर सामर्थ्य ($T_{db}$)** की गणना हमेशा करें, क्योंकि यह तनन अवयवों में एक अनिवार्य जाँच है।
+  2. $\beta$ के लिए सीधे मान लेने के स्थान पर Cl. 6.3.3 के empirical सूत्र का स्पष्ट उल्लेख करें।
+  3. कनेक्शन विवरण (पिच, गेज और बोल्ट लाइनों का रेखाचित्र) बनाने से प्रस्तुति टॉपर स्तर (`13.5–15/15`) पर पहुँच जाती है।
+- **पूर्णांक खाका:** प्रश्न 15 अंक का है; ठोस चरणों, सही सूत्र और सटीक संख्यात्मक मान के कारण यह **Tier 4** (`12.5 / 15`) में मूल्यांकित किया गया है।
+- **5-मिनट अभ्यास (ब्लॉक शीयर सामर्थ्य):** 
+  - शीयर खंड के लिए: $A_{vg} = [40 + 3 \times 60] \times 8 = 220\times 8 = 1760\text{ mm}^2$, $A_{vn} = [40 + 3\times 60 - 3.5 \times 22] \times 8 = 988\text{ mm}^2$।
+  - तनन खंड के लिए: $A_{tg} = 60 \times 8 = 480\text{ mm}^2$, $A_{tn} = [60 - 1 \times 22] \times 8 = 304\text{ mm}^2$।
+  - $T_{db} = \min\left(\frac{A_{vg} f_y}{\sqrt{3}\gamma_{m0}} + \frac{0.9 A_{tn} f_u}{\gamma_{m1}}, \frac{0.9 A_{vn} f_u}{\sqrt{3}\gamma_{m1}} + \frac{A_{tg} f_y}{\gamma_{m0}}\right)$।
+
+JSON Math Check: Final_Score=12.5, Max=15 -> target_r=(12.5/15)*4 = 3.33.
+
+```json
+{"status":"rated","paper":"CIVIL-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.33},{"criterion":"accuracy","weight":20,"rating":3.33},{"criterion":"analysis","weight":25,"rating":3.33},{"criterion":"evidence","weight":15,"rating":3.33},{"criterion":"clarity","weight":10,"rating":3.33},{"criterion":"synthesis","weight":5,"rating":3.33}]}
+```

@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No). Typed text submission provided.
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No). Prompt states `"This is the complete submission."` (3a = Yes).
+- **4. Topic Match:** `Asked=[Public libraries evolution & role in digital era] | Answer=[Public libraries evolution & role in digital era] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Source Passage Word Count:** 240 words
+- **Target Précis Word Count (`~1/3rd`):** 80 words (Acceptable band: `72 – 92 words`)
+- **Candidate Word Count:** 85 words (Well within the ideal `1/3rd` tolerance zone; zero overflow penalty).
+- **Voice & Perspective:** 3rd-person maintained throughout; zero 1st/2nd person pronouns (`I`, `we`, `you`).
+- **Copy-Paste Audit:** Candidate paraphrased key phrases into original sentence structures (*"democratized access" -> "common today"*, *"bridge this divide" -> "bridge this gap"*), avoiding heavy verbatim lifting.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No` (85 words is within target; paraphrasing is acceptable).
+  - `VerbatimLifting = No`
+  - `PervasiveGrammar = No`
+  - `OmittedSubPart = No`
+  - `Tier = Good / Solid`
+- **Active Cap:** None.
+- **Final Score:** **`44.0 / 75`** (`Good` band)
+- **Breakdown:**
+  - Core Idea Retention & Completeness (Max 25.0): `14.5 / 25.0`
+  - Word-Limit Compliance (`1/3rd ± 10%`) (Max 15.0): `13.5 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice (Max 20.0): `10.0 / 20.0`
+  - Coherence, Flow & Grammar (Max 15.0): `6.0 / 15.0`
+- **Tags:** `[]` (Clean attempt; minor stylistic overlaps only).
+
+---
+
+### 3. Section-by-Section Critique
+1. **Core Idea & Content:** The candidate successfully captures all four main pillars of the source passage: (a) the ongoing digital divide despite e-books, (b) libraries functioning as modern tech/community hubs, (c) institutional challenges like underfunding and rigid hours, and (d) the remedy of sustained investment and school partnerships.
+2. **Word-Count & Formatting:** At 85 words, the précis sits comfortably around the `1/3rd` target (`80 words`), demonstrating excellent structural discipline.
+3. **Paraphrasing & Voice:** While the candidate maintains a strict 3rd-person voice and avoids personal commentary, some sentence structures mirror the source text closely (e.g., *"Modern public libraries help bridge this gap..."* directly tracks the source's *"Modern municipal libraries bridge this divide..."*). Elevating the vocabulary slightly would shift this into the distinction tier.
+4. **Grammar & Flow:** The prose flows logically as a single, cohesive paragraph with smooth transitions.
+
+---
+
+### 4. Corrected / Model Rewrite
+> Despite digital expansion, many citizens lack reliable internet and study spaces. Public libraries address this shortfall by providing digital infrastructure, research databases, and egalitarian community venues alongside traditional collections. However, underfunding and outdated operations constrain their efficacy. Revitalizing these civic institutions demands robust public funding, professional staffing, and local educational partnerships to preserve knowledge as a public good. *(70 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Enhance Lexical Variety:** Avoid echoing exact phrase structures from the source (e.g., transform *"bridge this gap"* into *"ameliorate this deficit"*).
+2. **Tighten Conciseness:** Trim non-essential modifiers to bring word count closer to the exact `1/3rd` mark without losing core arguments.
+3. **Maintain Formal Register:** Ensure all transitions (like *"However"*) are backed by sharp analytical synthesis.
+
+- **5-Min Drill (`[Precis Synthesis Practice]`):** Take any 300-word editorial passage, underline the four central thesis points, cross out all illustrative examples and adjectives, and write a 100-word 3rd-person summary using entirely new synonyms.
+
+---
+JSON Math Check: Final_Score=44.0, Max=75 -> target_r=(44.0/75)*4 = 2.3467
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.35},{"criterion":"accuracy","weight":20,"rating":2.35},{"criterion":"analysis","weight":25,"rating":2.35},{"criterion":"evidence","weight":15,"rating":2.35},{"criterion":"clarity","weight":10,"rating":2.35},{"criterion":"synthesis","weight":5,"rating":2.35}]}
+```

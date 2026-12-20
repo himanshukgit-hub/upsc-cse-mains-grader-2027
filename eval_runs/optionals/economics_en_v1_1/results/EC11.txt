@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Text-based submission, perfectly legible).
+2. **Question Available:** Yes (Question 6c, Harrod-Domar and knife-edge equilibrium).
+3. **Complete Submission:** Yes (Explicitly noted as complete submission with a coherent economic progression).
+4. **Topic Match:** Yes (Matches Paper I, Section B — Growth & Development: Harrod-Domar model).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Economics Paper I, Section B (Growth & Development Economics)
+- **Topic:** Harrod-Domar Growth Model & Knife-Edge Equilibrium
+- **Marks & Word Limit:** 15 Marks / 250 Words (Target range: 220–260 words)
+- **Directive:** Explain (State assumptions, dual role of investment, exact equations, warranted vs. natural rates, and knife-edge instability mechanism).
+- **Sub-Parts:** Two explicit components: (1) Explanation of the Harrod-Domar growth model; (2) Concept of knife-edge equilibrium.
+- **Diagram/Equation Audit:** Includes $g = s/v$, $g_w = s/v_r$, $g_n$, and the triple equality $g = g_w = g_n$; missing explicit phase diagram or graphical representation of the knife-edge divergence.
+- **Scholar/Data Audit:** Accurately attributes Roy Harrod (1939) and Evsey Domar (1946).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 15.0` (Good / Interview-Grade)
+- **Breakdown:** 
+  - Demand Fulfillment: `2.5 / 3.5`
+  - Theoretical Accuracy: `3.0 / 3.5`
+  - Analytical Rigor: `2.5 / 4.0`
+  - Presentation & Structure: `2.0 / 4.0`
+- **Tags:** `[Missing Diagram]`, `[Uncritical]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent, concise hook. Correctly identifies the independent contributions of Harrod (1939) and Domar (1946) and immediately highlights the crucial Keynesian *dual role of investment* (demand-generating multiplier vs. capacity-expanding accumulation).
+- **Body:** 
+  - The behavioural assumptions ($s$ constant, $v$ fixed, zero depreciation) are stated accurately. 
+  - Equations for actual growth ($g = s/v$) and warranted growth ($g_w = s/v_r$) are correctly stated and differentiated. 
+  - The distinction between the warranted rate ($g_w$) and the natural rate ($g_n$) is clearly explained, leading into the triple equality condition for steady-state growth ($g = g_w = g_n$).
+  - **Critique:** The answer omits the underlying algebraic derivation showing *why* departures from $g_w$ are cumulative (e.g., via the accelerator mechanism $I = v(\Delta Y)$ interacting with the multiplier). Furthermore, it completely omits a diagrammatic representation of the knife-edge instability.
+- **Conclusion:** A clean, accurate summary of the knife-edge instability problem stemming from the independent determination of structural parameters. However, it lacks a transition to how neoclassical economists (Solow) resolved this knife-edge via variable factor proportions.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Algebraic Accelerator Mechanism:** Explicitly stating $I_t = v(Y_t - Y_{t-1})$ to show how an initial surplus of actual output over warranted output causes entrepreneurs to accelerate investment further, widening the divergence.
+2. **Solow's Neoclassical Resolution:** A brief concluding sentence contrasting Harrod-Domar's rigid fixed-coefficient production function with Solow's substitution between capital and labour ($K$ and $L$), which eliminates the knife-edge.
+3. **Policy Implications:** Mentioning why developing countries in the 1950s–60s (Mahalanobis planning era) relied on the Harrod-Domar framework despite its instability warnings.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a clean, labelled two-panel or trajectory graph illustrating $g_w$ vs $g_n$ and cumulative divergence.
+  2. Include the Accelerator equation ($I = v \Delta Y$) to mathematically substantiate the cumulative upward/downward spirals.
+  3. Introduce Solow's counterpoint to provide a multi-school dialectic.
+- **Topper Skeleton:**
+  - *Heading 1: Dual Role of Investment & Assumptions* ($s, v$ fixed, no depreciation).
+  - *Heading 2: The Three Growth Rates* ($g, g_w, g_n$ equations defined).
+  - *Heading 3: The Knife-Edge Instability Mechanism* (Harrod's inequality $g \neq g_w \to$ cumulative inflation/depression via multiplier-accelerator interaction).
+  - *Heading 4: Neoclassical Critique & Solow Resolution* (Variable $K/L$ substitution).
+- **Next-Attempt Drill (5 Min):** Rewrite the answer adding the accelerator equation and a 3-step bulleted mechanism of cumulative divergence, ensuring word count stays strictly under 260 words.
+
+---
+JSON Math Check: Final_Score=10.0, Max=15 -> target_r=(10.0/15)*4 = 2.6667
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

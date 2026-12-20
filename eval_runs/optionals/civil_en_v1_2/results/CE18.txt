@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`[Inferred]` from clean candidate transcript).
+- **2. Question Available:** Pass (Question prompt is fully available).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** `Asked=[Structural Analysis - Hardy Cross Moment Distribution] | Answer=[Hardy Cross continuous beam analysis with modified stiffness] | Match=Yes`. (No fabrication; rigorous engineering calculations).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper I, Section A (Structural Analysis).
+- **Topic:** Hardy Cross Moment Distribution Method (Continuous Beam with Fixed and Simple Supports).
+- **Marks:** 15 Marks.
+- **Sub-Parts:** Stiffness, FEMs, Moment Distribution Table, Final Support Moments, and Joint Equilibrium Verification.
+- **Audit:** Excellent presentation. Candidate includes beam configuration, sign convention, modified stiffness factor for the simply supported far end ($3EI/4L$), exact distribution factors, FEMs, release table, and explicit joint equilibrium check ($\sum M_B = 0$). Final answers are clearly boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`14.5 / 15`** *(Band: Tier 5 — Topper / Complete Rigor)*
+- **Breakdown:**
+  - Stiffness & Distribution Factors: `3.0 / 3.0`
+  - Fixed-End Moments (FEMs): `3.0 / 3.0`
+  - Moment Distribution Iteration / Table: `4.5 / 5.0`
+  - Final Moments & Equilibrium Check: `4.0 / 4.0`
+- **Tags:** None (Exemplary Topper execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Stiffness & Distribution Factors:** 
+   - $K_{BA} = \frac{EI}{4} = 0.25 EI$.
+   - $K_{BC} = \frac{3}{4}\frac{EI}{6} = \frac{3EI}{24} = 0.125 EI$ (correct application of modified stiffness for a simply supported far end).
+   - $\sum K_B = 0.25 EI + 0.125 EI = 0.375 EI = \frac{3}{8}EI$.
+   - $DF_{BA} = \frac{0.25}{0.375} = \frac{2}{3}$; $DF_{BC} = \frac{0.125}{0.375} = \frac{1}{3}$. Correct.
+2. **Fixed-End Moments (FEMs):**
+   - Span AB (fixed-fixed UDL $w=24\text{ kN/m}$, $L=4\text{ m}$): $M_{FAB} = -\frac{wL^2}{12} = -32\text{ kN-m}$, $M_{FBA} = +32\text{ kN-m}$. Correct.
+   - Span BC (fixed-pinned central load $W=40\text{ kN}$, $L=6\text{ m}$): $M_{FBC} = -\frac{WL}{8} = -\frac{40\times 6}{8} = -30\text{ kN-m}$, $M_{FCB} = +\frac{WL}{8} = +30\text{ kN-m}$. Correct.
+3. **Distribution & Carry-Over:**
+   - Releasing support C (which has no stiffness to resist rotation) by applying $-30\text{ kN-m}$ to nullify $M_{FCB}$ and carrying over half ($-\frac{30}{2} = -15\text{ kN-m}$) to B is the standard exact single-step procedure. Adjusted $M'_{FBC} = -30 - 15 = -45\text{ kN-m}$.
+   - Imbalance at B = $M_{FBA} + M'_{FBC} = +32 - 45 = -13\text{ kN-m}$. Balancing moment = $+13\text{ kN-m}$.
+   - Distributed moments: $\Delta_{BA} = \frac{2}{3}(+13) = +8.67\text{ kN-m}$; $\Delta_{BC} = \frac{1}{3}(+13) = +4.33\text{ kN-m}$.
+   - Carry-over to fixed A = $0.5 \times (+8.67) = +4.33\text{ kN-m}$. Correct.
+4. **Final Support Moments & Equilibrium:**
+   - $M_{AB} = -32.00 + 4.33 = -27.67\text{ kN-m}$.
+   - $M_{BA} = +32.00 + 8.67 = +40.67\text{ kN-m}$.
+   - $M_{BC} = -45.00 + 4.33 = -40.67\text{ kN-m}$.
+   - $M_{CB} = 0.00\text{ kN-m}$.
+   - Joint B equilibrium: $M_{BA} + M_{BC} = +40.67 - 40.67 = 0.00\text{ kN-m}$. Perfectly satisfied.
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+The candidate's solution matches the rigorous analytical benchmark ($\pm 0.01\text{ kN-m}$ rounding precision). No corrections required.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. *None needed.* The solution is fully complete and rigorous. (To maintain absolute perfection, candidates should always accompany moment distribution results with a rough Bending Moment Diagram sketch indicating points of contraflexure).
+- **Full-Marks Blueprint:**
+  1. State sign convention explicitly.
+  2. Compute modified stiffness for members with pinned/roller far ends ($3EI/4L$).
+  3. Determine correct FEM formulas for UDL and concentrated loads.
+  4. Release simply supported ends first with proper carry-over, then balance interior joints.
+  5. Verify joint equilibrium $\sum M = 0$ and box final answers.
+- **5-Min Drill:** Practice structural frame moment distribution with side sway (sideways displacement) to master indeterminate frame analysis under lateral loads.
+
+---
+
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.86.
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.86},{"criterion":"accuracy","weight":20,"rating":3.86},{"criterion":"analysis","weight":25,"rating":3.86},{"criterion":"evidence","weight":15,"rating":3.86},{"criterion":"clarity","weight":10,"rating":3.86},{"criterion":"synthesis","weight":5,"rating":3.86}]}
+```

@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt text provided explicitly (`unresolved - missing question` = No).
+3. **Complete Submission:** Explicitly confirmed as complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = *Electrostatic potential and electric field of an electric dipole with axial and equatorial limits* | Answer = *Derives dipole potential, spherical gradient for $\mathbf{E}$, and axial/equatorial fields* | Match = **Yes**. (Tier 4 Good / Minor Omission).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Paper I, Section B (Electricity & Magnetism / Electrostatics).
+- **Topic:** Electric Dipole Potential, Electric Field, Spherical Coordinates & Special Limits.
+- **Marks:** `15M`.
+- **Directive:** Derive $V(r,\theta)$, $\mathbf{E}(r,\theta)$, and evaluate axial/equatorial fields.
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - *Diagram:* Missing coordinate geometry / dipole schematic showing $r, \theta, r_\pm$.
+  - *Units:* SI units included in final expressions.
+  - *Boxed Result:* Clean final symbolic expressions provided at the end.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`11.5 / 15`** (Good / Solid Derivation — Capped by Missing Approximation Expansion & Diagram)
+- **Step-Marking Breakdown:**
+  - Potential setup & potential derivation: `4.0 / 5.0`
+  - Electric field derivation via spherical gradient ($\mathbf{E} = -\nabla V$): `4.0 / 4.0`
+  - Axial & equatorial limit evaluation: `2.0 / 3.0`
+  - Diagram & explicit binomial/Taylor expansion justification: `1.5 / 3.0`
+- **Pitfall Tags:** `[Missing Boundary / Approximation Check]`, `[Missing Diagram / FBD / Circuit]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Potential Derivation:** The candidate sets up the exact potential $V = \frac{q}{4\pi\varepsilon_0}\left(\frac{1}{r_+} - \frac{1}{r_-}\right)$ correctly and combines terms into $\frac{q(r_- - r_+)}{4\pi\varepsilon_0 r_+ r_-}$.
+2. **Approximation ($r \gg d$):** The candidate jumps directly from the distance difference to $r_- - r_+ = d\cos\theta$ and $r_+r_- = r^2$ *without* showing the Taylor/binomial expansion steps ($\frac{1}{r_\pm} = \frac{1}{r}(1 \mp \frac{d}{2r}\cos\theta)^{-1}$). While the final $V = \frac{p\cos\theta}{4\pi\varepsilon_0 r^2}$ is correct, skipping the derivation steps invokes Guardrail `#2` (Unjustified Step) and Guardrail `#5` (Missing Approximation Justification).
+3. **Gradient & Field Components:** Computing $\mathbf{E} = -\nabla V$ in spherical coordinates:
+   - $E_r = -\frac{\partial V}{\partial r} = \frac{2p\cos\theta}{4\pi\varepsilon_0 r^3}$ (Correct).
+   - $E_\theta = -\frac{1}{r}\frac{\partial V}{\partial \theta} = \frac{p\sin\theta}{4\pi\varepsilon_0 r^3}$ (Correct).
+4. **Axial & Equatorial Limits:** 
+   - Axial ($\theta = 0$): $E_{\text{axial}} = \frac{2p}{4\pi\varepsilon_0 r^3}\hat{r}$ (Correct).
+   - Equatorial ($\theta = \pi/2$): $E_{\text{eq}} = -\frac{p}{4\pi\varepsilon_0 r^3}\hat{\theta}$ (Candidate wrote $\hat{\theta}$ without negative sign direction clarity, but correctly identified pointing opposite to dipole moment $\mathbf{p}$).
+5. **Diagram:** Omission of a reference diagram showing point $P(r,\theta)$ relative to charges $+q$ and $-q$ separated by $d$ costs presentation marks.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve full marks (`15/15`), the candidate must explicitly include:
+1. **Geometry Diagram:** A sketch showing charges $-q$ at $(0,0,-d/2)$ and $+q$ at $(0,0,d/2)$, field point $P(r,\theta)$, and distance vectors $r_+, r_-$.
+2. **Binomial Expansion:**
+   $$r_\pm = \left(r^2 \mp rd\cos\theta + \frac{d^2}{4}\right)^{1/2} = r \left(1 \mp \frac{d}{r}\cos\theta + \frac{d^2}{4r^2}\right)^{1/2}$$
+   Using $(1 \pm x)^{-1/2} \approx 1 \mp \frac{1}{2}x$ for $r \gg d$:
+   $$\frac{1}{r_\pm} \approx \frac{1}{r}\left(1 \pm \frac{d}{2r}\cos\theta\right)$$
+   $$\frac{1}{r_+} - \frac{1}{r_-} \approx \frac{d\cos\theta}{r^2}$$
+3. **Spherical Gradient Operator:**
+   $$\nabla V = \frac{\partial V}{\partial r}\hat{r} + \frac{1}{r}\frac{\partial V}{\partial \theta}\hat{\theta}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a clear coordinate diagram showing the dipole axis and field point $P(r,\theta)$.
+  2. Never skip the binomial/Taylor expansion steps for $r \gg d$; write out $\frac{1}{r_\pm} = \frac{1}{r}(1 \mp \frac{d}{2r}\cos\theta)^{-1}$.
+  3. Explicitly state vector directions ($\hat{r}, \hat{\theta}$) and sign conventions for axial and equatorial fields.
+- **Full-Marks Blueprint:**
+  1. Define dipole $\mathbf{p} = q\mathbf{d}$ and potential $V = \frac{1}{4\pi\varepsilon_0}\sum \frac{q_i}{r_i}$.
+  2. Derive $V(r,\theta) = \frac{p\cos\theta}{4\pi\varepsilon_0 r^2}$ via binomial approximation ($r \gg d$).
+  3. Apply $\mathbf{E} = -\nabla V$ in spherical coordinates to derive $E_r$ and $E_\theta$.
+  4. Evaluate limits: Axial ($\theta=0, \pi$) and Equatorial ($\theta=\pi/2$).
+  5. Box final expressions with SI units.
+- **Next-Attempt Drill (5 Min):** Re-derive the quadrupole potential $V_{quad}(r,\theta)$ using the next higher-order term in the binomial expansion to master $r \gg d$ approximations.
+
+---
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.0667
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

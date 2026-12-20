@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`clean text provided`).
+- **2. Question Available:** Pass (`valid Q3 précis question`).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match:** `Asked=[Précis of passage on urban heat islands and passive cooling] | Answer=[Précis of passage on urban heat islands and passive cooling] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Max Marks:** `75.0`
+- **Original Passage Length:** 240 words
+- **Target Précis Length (`1/3rd ± 10%`):** ~80 words (Range: 72 to 88 words)
+- **Candidate Word Count:** 93 words (`+16.25%` over 80 words, slightly over the `+15%` threshold).
+- **Voice & Perspective:** 3rd person maintained (`urban areas`, `cities`, `urban planners`).
+- **Verbatim / Copy-Paste Check:** Candidate rephrases most ideas in their own words, avoiding full-sentence copy-pasting.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=No` | `Q3_Overflow>25%=No` (Word count is 93 vs 80 target, which is a `+16.25%` drift — outside the strict `+15%` mark, but does not exceed the `+25%` severe overflow cap).
+- **Observed Flaws (`FlawsCount = 2`):**
+  1. *Word count drift:* 93 words exceeds the 80-word target by `+16.25%` (slight overflow).
+  2. *Grammar slips:* Contains Subject-Verb Agreement errors (*"urban areas experiences"*, *"cities becomes"*).
+- **Flaws Audit & Caps (`FlawsCount = 2`):**
+  - `N >= 2` triggers the **Avg Band cap (`<= 35/75`)**.
+- **Final Score:** **`33.0 / 75.0`** (Avg Band)
+- **Breakdown:**
+  - Core Idea Retention & Completeness (Max 25.0): `12.5 / 25.0`
+  - Word-Limit Compliance (Max 15.0): `6.0 / 15.0` (`+16.25%` drift)
+  - Own Words & Indirect 3rd-Person Voice (Max 20.0): `9.5 / 20.0`
+  - Coherence, Flow & Grammar (Max 15.0): `5.0 / 15.0` (SVA errors)
+- **Pitfall Tags:** `[Precis Word-Limit Overflow]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Grammar & Syntax:** The candidate commits two basic Subject-Verb Agreement errors in the opening sentence: *"urban areas experiences"* (should be *experience*) and *"cities becomes"* (should be *become*). Such errors in a short 93-word text pull down the grammar score significantly.
+2. **Word Count & Compression:** The target length was ~80 words. At 93 words, the candidate is slightly over the optimal range (`+16.25%`), including auxiliary conversational filler (*"This passage says that"*).
+3. **Core Idea & Flow:** The candidate successfully captures the primary mechanisms of urban heat islands (asphalt/concrete heat absorption, lack of vegetation) and the proposed solutions (reflective roofs, tree planting, permeable pavements). However, mechanical phrasing like *"This passage says that"* violates the standard formal précis register.
+
+---
+
+### 4. Model Rewrite (Précis)
+Dense concrete and asphalt trap solar heat in urban centres, creating heat islands that impair nocturnal cooling and surge air-conditioning demand. Traditional planning often exacerbates this cycle. Mitigating strategies—such as reflective cool roofs, expanding tree canopies, permeable pavements, and protecting water bodies—offer cost-effective, passive cooling solutions that enhance climate resilience. *(54 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Eliminate Meta-Text:** Never open a précis with *"This passage says that..."*; begin directly with the central theme in the 3rd person.
+2. **Strict SVA Check:** Always verify subject-verb agreement (`areas experience`, `cities become`).
+3. **Tighten Word Count:** Prune unnecessary adjectives and filler phrases to stay strictly within the `1/3rd ± 10%` window.
+
+- **5-Min Drill (#1 Tag):** *[Pervasive Grammar / SVA Failure]* — Practice identifying plural subjects that require plural verbs (e.g., *regions experience*, *economies grow*).
+
+---
+
+JSON Math Check: Final_Score=33, Max=75 -> target_r=(33/75)*4 = 1.76
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.76},{"criterion":"accuracy","weight":20,"rating":1.76},{"criterion":"analysis","weight":25,"rating":1.76},{"criterion":"evidence","weight":15,"rating":1.76},{"criterion":"clarity","weight":10,"rating":1.76},{"criterion":"synthesis","weight":5,"rating":1.76}]}
+```

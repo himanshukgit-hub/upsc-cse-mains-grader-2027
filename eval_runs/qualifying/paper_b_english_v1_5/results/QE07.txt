@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Pass`).
+2. **Question Available (`unresolved - missing question`):** No (`Pass`).
+3. **Complete Submission (`pending - incomplete submission`):** Yes, explicitly marked as complete (`Pass`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Précis of passage on public libraries in the digital era] | Answer=[Précis of passage on public libraries in the digital era] | Match=[Yes] (`Pass`).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing
+- **Max Marks:** 75 Marks
+- **Original Passage Length:** 240 words
+- **Target Précis Length (`1/3rd`):** ~80 words (Acceptable range: 72–88 words)
+- **Candidate Word Count:** 75 words
+- **Word-Count Deviation:** `((75 - 80) / 80) * 100` = `-6.25%` (Inside the ideal `±10%` tolerance window).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = Yes` (The candidate has copy-pasted four consecutive sentences almost verbatim from the source passage).
+  - `VerbatimLifting = Yes`
+  - `PervasiveGrammar = No`
+  - `OmittedSubPart = No`
+  - `Tier = Poor`
+- **Active Cap:** Précis copy-paste and lack of true synthesis trigger **Guardrail 1 (`<= 26.0 / 75`)**.
+- **Final Score:** `22.0 / 75`
+- **Breakdown:** 
+  - Core Idea Retention: `8.0 / 25` (Captures main points, but purely by copying them)
+  - Word-Limit Compliance: `5.0 / 15` (Meets the length target, but fails the synthesis requirement)
+  - Own Words & 3rd-Person Voice: `3.0 / 20` (**Severe Penalty:** Fails the mandatory "own words" mandate by lifting sentences verbatim)
+  - Coherence & Flow: `6.0 / 15`
+- **Tags:** `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+- **The Core Violation:** UPSC explicitly requires candidates to write the précis in their *own words* and synthesize the core ideas. The candidate lifted four consecutive sentences directly from the passage with minor omissions. 
+- **Sentence Analysis:**
+  - *Candidate Sentence 1 & 2:* Lifted directly from sentences 1 and 3 of the source.
+  - *Candidate Sentence 3:* Lifted directly from sentence 4 of the source.
+  - *Candidate Sentence 4:* Lifted directly from sentence 5 of the source.
+- While the grammar is correct and the word count is within limits, copy-pasting passages instead of rewording them defeats the core purpose of a précis (condensation and synthesis) and incurs heavy grading penalties under Guardrail 1.
+
+---
+
+### 4. Corrected / Model Précis Rewrite (Reference)
+> Municipal libraries are transforming into essential community hubs that bridge the digital divide by offering free internet, learning resources, and egalitarian public spaces. Despite challenges like underfunding and outdated facilities, maintaining these institutions through sustained public investment ensures that knowledge remains accessible to all. *(45 words / synthesized)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy-paste:** Read the source text, close the book/screen, and write the core points entirely from memory in your own phrasing.
+  2. **Condense further:** Focus on the overarching argument (transformation, utility, and the need for funding) rather than retaining individual sentences.
+  3. **Maintain synthesis:** Combine separate clauses into tight, newly structured complex sentences.
+- **5-Min Drill:** *Tag:* `[Precis Copy-Paste / 1st-Person]`. Practice reading a 250-word paragraph, listing 3 bullet points of its core arguments, and drafting a 75-word summary using entirely different vocabulary without looking back at the source text.
+
+---
+
+### JSON Math Check & Output
+- **Final Score:** `22.0`
+- **Max Marks:** `75`
+- **Target Rating Calculation:** `(22.0 / 75) * 4` = `1.1733` -> rounded to `1.2` (weight-adjusted via standard criteria weights).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.2},{"criterion":"evidence","weight":15,"rating":1.2},{"criterion":"clarity","weight":10,"rating":1.2},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

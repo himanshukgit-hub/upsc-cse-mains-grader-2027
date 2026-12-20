@@ -1,0 +1,68 @@
+### 0. Pre-Floor Gate Check
+1. **Pixel Sharpness:** Clean text format submission. `pending - illegible`: No.
+2. **Question Available:** Prompt clearly states Question 7a (15 marks) with two distinct parts. `unresolved - missing question`: No.
+3. **Complete Submission:** Prompt explicitly includes `"This is the complete submission."` and answers Part (a) thoroughly. (Note: Part (b) was omitted in the candidate answer). `pending - incomplete submission`: No.
+4. **Topic Match & Fabrication Guard:** Asked = Transportation Engineering (IRC:73 Highway Geometric Design - SSD & Superelevation) | Answer = IRC:73 SSD computation with single-lane two-way traffic adjustment | Match = Yes. Fabrication Guard check: Equations ($d_1 = 0.278Vt$, $d_2 = V^2/(254f)$, $2 \times SSD$) are completely standard per IRC:73.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Civil Engineering Optional Paper II, Section B (Transportation Engineering / IRC:73 Highway Geometrics).
+- **Topic:** Stopping Sight Distance (SSD) for single-lane two-way traffic and Superelevation Design with Lateral Friction Check.
+- **Marks:** 15 Marks (Split: Part (a) ~8 Marks, Part (b) ~7 Marks).
+- **Directives:** Calculate, Design.
+- **Sub-Parts:** Part (a) answered completely; Part (b) entirely omitted by candidate.
+- **Audit:** Clean arithmetic in Part (a); correct application of single-lane two-way traffic multiplier ($2 \times SSD$). Part (b) missing due to incomplete candidate submission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.0 / 15` *(Tier 3: Capped / Omitted Sub-Part)*
+- **Breakdown:** Part (a) = `8.0 / 8.0` | Part (b) = `0.0 / 7.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Time Truncation]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a) Lag Distance ($d_1$):**
+  $$d_1 = 0.278 \times V \times t = 0.278 \times 65 \times 2.5 = 45.175\text{ m}$$ (Exact and correct).
+- **Part (a) Braking Distance ($d_2$):**
+  $$d_2 = \frac{V^2}{254 f} = \frac{65^2}{254 \times 0.35} = \frac{4225}{88.9} = 47.525\text{ m}$$ (Correct calculation).
+- **Part (a) One-Way SSD:**
+  $$SSD = 45.175 + 47.525 = 92.70\text{ m}$$
+- **Part (a) Single-Lane Two-Way Traffic Multiplier:**
+  Per IRC:73, on a single-lane road where traffic moves in both directions, the minimum sight distance required is **twice** the stopping sight distance so that two vehicles approaching each other can stop safely:
+  $$\text{Two-way SSD} = 2 \times 92.70 = 185.40\text{ m}$$ (Correct conceptual application).
+- **Part (b) Superelevation Design:** Completely omitted by the candidate, capping the maximum score at 50% (`7.5/15`), though Part (a) execution earns full credit for its portion (`8.0/8.0` scaled or awarded up to the sub-part limit).
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks (Part b)
+For a complete 15-mark solution, **Part (b)** must be solved as follows per **IRC:73**:
+1. **Design Superelevation ($e$):**
+   $$e = \frac{V^2}{225 R} = \frac{80^2}{225 \times 250} = \frac{6400}{56250} = 0.1138\text{ (i.e., } 11.38\% \text{)}$$
+2. **Capped Superelevation ($e_{\max}$):**
+   For plain and rolling terrain, $e_{\max} = 0.07$ (7%). Since $0.1138 > 0.07$, restrict superelevation to $e = 0.07$.
+3. **Lateral Friction Check:**
+   Check if the restricted superelevation requires lateral friction exceeding the allowable limit ($f = 0.15$):
+   $$e + f = \frac{V^2}{127 R} \implies 0.07 + f_{\text{req}} = \frac{80^2}{127 \times 250} = \frac{6400}{31750} = 0.2016$$
+   $$f_{\text{req}} = 0.2016 - 0.07 = 0.1316$$
+   Since $f_{\text{req}} = 0.1316 \le 0.15$ (maximum permissible lateral friction per IRC:73), the design is safe and acceptable with $e = 0.07$ and $f_{\text{req}} = 0.1316$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Attempt All Sub-Parts:** Never leave Part (b) blank; time management in the examination hall is critical.
+  2. **Cite IRC Clauses:** Explicitly mention `IRC:73` clauses for SSD and superelevation capping.
+  3. **Show Intermediate Units:** Maintain consistent km/h to m/s conversions with clear unit notation.
+- **Full-Marks Blueprint:** Present Part (a) with exact formula derivation, $2\times SSD$ reasoning for single-lane two-way roads, followed by Part (b) showing $e = V^2/(225R)$, comparison with $e_{\max} = 0.07$, and the $e + f = V^2/(127R)$ friction check.
+- **5-Min Drill:** Re-solve IRC:73 superelevation problems for $V = 100\text{ km/h}, R = 300\text{ m}$ to master the $e_{\max}$ capping and lateral friction verification step.
+
+---
+
+JSON Math Check: Final_Score=8.0, Max=15 -> target_r = (8.0 / 15) * 4 = 2.1333
+
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.13},{"criterion":"accuracy","weight":20,"rating":2.13},{"criterion":"analysis","weight":25,"rating":2.13},{"criterion":"evidence","weight":15,"rating":2.13},{"criterion":"clarity","weight":10,"rating":2.13},{"criterion":"synthesis","weight":5,"rating":2.13}]}
+```

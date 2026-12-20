@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Yes (`Pass — clean text input`).
+- **Gate 2 (Question Available):** Yes (`Pass — prompt text explicitly provides Q5c`).
+- **Gate 3 (Complete Submission):** Yes (`Pass — candidate answer provided`).
+- **Gate 4 (Topic Match):** Asked = `Compare Environmental Determinism and Possibilism in Human Geography` | Answer = `Environmental Determinism, Friedrich Ratzel, Ellen Churchill Semple, Ellsworth Huntington...` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Geography Paper I, Section B (Perspectives in Human Geography / Unit 6).
+- **Question:** Compare Environmental Determinism and Possibilism in Human Geography (10 Marks, 150 words).
+- **Directive:** *Compare* (requires dual-side exposition of core assumptions, key thinkers, philosophical mechanisms, and a balanced comparative summary).
+- **Sub-Parts:** Explicitly asks to compare *Environmental Determinism* AND *Possibilism*.
+- **Visual/Diagram Density Audit:** **0 maps/diagrams** included. Only half the prompt is addressed (Environmental Determinism is covered, but Possibilism is completely omitted).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Incomplete)*
+- **5-Dimension Breakdown:**
+  - Demand (25%): `0.8 / 2.5` *(omitted entire second half — Possibilism)*
+  - Accuracy (20%): `1.2 / 2.0` *(correct thinkers on determinism)*
+  - Analysis (25%): `0.5 / 2.5` *(descriptive, lacks comparative dialectic)*
+  - Evidence (15%): `0.6 / 1.5` *(cites Ratzel, Semple, Huntington)*
+  - Clarity (10%): `0.4 / 1.0` *(abruptly stops without finishing)*
+- **Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` *(triggers mandatory sub-part cap `≤ 4.0/10`)*
+  - `[Missing Map / Spatial Diagram]`
+  - `[Word-Limit / Time-Pressure Breach]` *(incomplete answer ending mid-sentence after covering only one paradigm)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Determinism Body:** The candidate correctly defines Environmental Determinism as nature dictating human society and accurately attributes it to Friedrich Ratzel (*Anthropogeographie*), Ellen Churchill Semple, and Ellsworth Huntington's climatic determinism. 
+- **Missing Possibilism (Fatal Flaw):** The candidate's answer abruptly ends after the determinism section. A question asking to *"Compare"* requires equal or balanced treatment of **Possibilism** (founded by Paul Vidal de la Blache, *genre de vie*, *pays*, and later modified by Griffith Taylor's *Stop-and-Go Determinism / Neo-determinism*). 
+- **Conclusion:** Entirely absent.
+
+---
+
+### 4. Missed High-Yield Geographical Additions
+1. **Possibilism Counter-Thesis:** Paul Vidal de la Blache (*Principes de Géographie Humaine*) — nature offers possibilities, not commands; human agency and technology select paths.
+2. **Neo-Determinism:** Griffith Taylor's *Stop-and-Go Determinism* (traffic-light metaphor reconciling the two extremes).
+3. **Philosophical Shift:** Moving from 19th-century positivist/determinist naturalism to 20th-century cultural landscape studies (*Sauer*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave sub-parts blank:* A compare question requires two-column or dialectical analysis of both schools.
+  2. *Add Possibilism:* Introduce Vidal de la Blache and *genre de vie* to complete the comparison.
+  3. *Provide a Synthesis:* Conclude with how modern geography transcends the dichotomy via human-environment systems (Ecosystem approach).
+- **Topper Skeleton (150 Words):**
+  - *Para 1 (Determinism - 40w):* Ratzel/Semple/Huntington; physical environment as absolute controller (*passivity*).
+  - *Para 2 (Possibilism - 60w):* Vidal de la Blache/Febvre; human freedom (*possibilities*), technology, and *genre de vie*.
+  - *Para 3 (Synthesis - 50w):* Taylor's Neo-determinism; anthropogenic climate change proves neither pure determinism nor possibilism holds absolute sway today.
+- **Next-Attempt Drill (5 Min):** Write a 100-word comparative matrix contrasting Determinism (Passive human, physical control, 19th c.) vs. Possibilism (Active human, choice, 20th c.) followed by a 1-sentence Neo-determinist bridge.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"GEOG-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully typed and readable).
+2. **Question Available:** `No` (Question is explicitly provided in the prompt).
+3. **Complete Submission:** `Yes` (Prompt states: "This is the complete submission" and concludes with candidate's answer).
+4. **Topic Match:** `Yes` (Topic matches: Mauryan Empire administration based on inscriptions and historiography — *Note: The candidate's answer contains massive historical fabrications and anachronisms, which triggers Hard Guardrail #3: Chronology / Source / Historian Fabrication, but the topic matched is Mauryan Administration*).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** History Optional Paper I, Section A (Ancient India — Mauryan Empire)
+- **Question:** Examine the administrative nature of the Mauryan Empire based on inscriptions and historiography.
+- **Marks/Words:** 10 Marks / 150 Words
+- **Directive:** Examine (Analyze structural components, administrative mechanics, and historiographical debates)
+- **Sub-Parts:** Inscriptions + Historiography
+- **Density Audit:** Total historical fabrications: `100%`. Zero valid primary sources, zero correct chronological anchors, zero valid historian attributions. Complete inversion of historical facts.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.0 / 10` *(Below Avg / Capped)*
+- **5-Dimension Breakdown:** 
+  - Demand (Weight 25%): `0.3 / 2.5`
+  - Accuracy (Weight 20%): `0.0 / 2.0`
+  - Analysis (Weight 25%): `0.2 / 2.5`
+  - Evidence (Weight 15%): `0.0 / 1.5`
+  - Clarity (Weight 10%): `0.5 / 1.0`
+  - Synthesis (Weight 5%): `0.0 / 0.5`
+- **Tags (`03`):** 
+  - `[Chronology / Source / Historian Fabrication]` *(Swaps 1526 CE, Babur, Abul Fazl, Uttaramerur, Ain-i-Akbari, Iqta, Romila Thapar's "Indian Feudalism", Burton Stein, Permanent Settlement, Tarikh-i-Firuz Shahi into Mauryan period)*
+  - `[GS-ification / NCERT Narration]` *(Though not NCERT, reads like an extreme randomized word-association generator)*
+  - `[Missing Historiographical Debate]` *(Fails to present Romila Thapar's actual Metropolitan-Core-Periphery model or D.D. Kosambi's centralized state)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Fails completely. Places the Mauryan Empire in 1526 CE under Babur in Magadha—an anachronism mixing up the foundation of the Mughal Empire by nearly two millennia.
+- **Body:** Cites *Ain-i-Akbari* (Abul Fazl, Mughal period) and Uttaramerur copper-plates (Chola period) for Mauryas. Confuses Kautilya's *Arthashastra* with Ashoka, and attributes *Iqta* (Delhi Sultanate) and Brahmanical sacrifice to Mauryan administration. Misattributes Romila Thapar's work (*Indian Feudalism* is by R.S. Sharma, 1965), mixes Burton Stein's Chola Segmentary State model with British Permanent Settlement collectors, and claims Megasthenes wrote *Tarikh-i-Firuz Shahi* (Ziauddin Barani, 14th century).
+- **Conclusion:** Absent, replaced by a fabricated claim about iron tools and maritime trade bans in Pataliputra.
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Actual Primary Inscriptions:** Ashoka's Major Rock Edicts (**MRE XIII** on *Dhammavijaya*), Minor Rock Edicts (**Maski, Gujarra** naming *Devanampiya Ashoka*), and **Rummindei Pillar Inscription** (*bhaga* tax reduction).
+2. **Actual Literary Sources:** Kautilya's *Arthashastra* (Saptanga theory, *adhyakshas* / superintendents) and Megasthenes' *Indica* (six committees of municipal administration in Pataliputra).
+3. **Actual Historiographical Models:** **Romila Thapar** (*Ashoka and the Decline of the Mauryas* — Metropolitan core vs. peripheral provinces) vs. **D.D. Kosambi** (centralized bureaucratic state extracting surplus).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Eradicate Anachronisms & Source Swaps:* Never attribute medieval texts (*Ain-i-Akbari*, *Tarikh-i-Firuz Shahi*, *Iqta*) or later inscriptions (Uttaramerur) to ancient Mauryas (c. 4th–2nd century BCE).
+  2. *Anchor in Epigraphy:* Use Ashokan Edicts (Maski, Rummindei) and Kautilya's *Arthashastra* to analyze the centralized yet decentralized provincial administrative tiers (Pradeshtri, Mahamattas).
+  3. *Attribute Historians Correctly:* Associate Romila Thapar with the Core-Periphery model, not R.S. Sharma's *Indian Feudalism* or Burton Stein's segmentary state.
+- **Model Upgrade (150 words):** 
+  The Mauryan administrative structure, spanning a vast pan-Indian polity, is best understood through Kautilya’s *Arthashastra* and Ashokan Edicts (e.g., *Maski*, *Rummindei*). Romila Thapar (*Ashoka and the Decline of the Mauryas*) posits a Metropolitan core (Magadha) under direct bureaucratic surveillance (*Adhyakshas*) contrasted with peripheral provinces (*Kumaras/Aryaputras*) relying on local chiefs. While D.D. Kosambi emphasized a centralized, revenue-maximizing state supported by state-controlled *sitadhyaksha* agriculture, Burton Stein and recent scholars highlight limits to central control. Epigraphic evidence from Ashoka's *Dhamma* edicts and *Mahamattas* reveals an ideological apparatus utilized to homogenize diverse socio-cultural regions, balancing royal centralisation with regional administrative autonomy.
+- **Next-Attempt Drill (5 Min):** Write a 150-word note strictly listing: (1) Kautilya's *Arthashastra* (Saptanga theory), (2) Ashoka's Edicts (Rummindei & MRE XIII), and (3) Romila Thapar's Core-Periphery model.
+
+---
+JSON Math Check: Final_Score=1.0, Max=10 -> target_r=(1.0/10)*4 = 0.40
+```json
+{"status":"rated","paper":"HIST-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.4},{"criterion":"accuracy","weight":20,"rating":0.4},{"criterion":"analysis","weight":25,"rating":0.4},{"criterion":"evidence","weight":15,"rating":0.4},{"criterion":"clarity","weight":10,"rating":0.4},{"criterion":"synthesis","weight":5,"rating":0.4}]}
+```

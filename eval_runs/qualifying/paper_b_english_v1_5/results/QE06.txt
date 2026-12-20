@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; 3a: Yes, 3b: Yes).
+4. **Topic Match:** Pass (`Match=Yes`).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Passage Word Count:** 240 words
+- **Target Word Count (`1/3rd`):** ~80 words (Acceptable zone: `72 – 88` words)
+- **Candidate Word Count:** 118 words (`+47.5%` overflow over the 80-word target)
+- **Sub-Parts Attempted:** 1 / 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - Précis Overflow (`+47.5%`, well above `+15%` limit): **YES**
+  - Copy-Paste / 1st-Person / Personal Opinion (`"In my opinion, we must stop..."`): **YES**
+  - Verbatim Lifting: **No**
+  - Pervasive Grammar: **No**
+  - Omitted Sub-Part: **No**
+  - Tier: Poor / Fail (Triggered Guardrail 1)
+- **Active Cap:** Hard cap **`<= 26.0 / 75`** (`<= 35%`).
+- **Final Score:** **`24.0 / 75`**
+- **Tags (`02`):** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+- **Breakdown:**
+  - Core Idea Retention: `8.0 / 25.0`
+  - Word-Limit Compliance (`~80w` target vs `118w` actual): `3.0 / 15.0`
+  - Own Words & 3rd-Person Voice (violated by 1st-person opinion): `4.0 / 20.0`
+  - Coherence, Flow & Grammar: `9.0 / 15.0`
+  - **Total:** `24.0 / 75` (Capped at `26.0 / 75` due to Guardrail 1)
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word-Count Overflow:** The passage is 240 words, making the exact target `80 words`. Writing 118 words is a `+47.5%` excess, which severely violates the `1/3rd` précis mandate and triggers **Guardrail 1**.
+2. **First-Person & Personal Opinion Violation:** The candidate explicitly wrote, *"In my opinion, we must stop building wide concrete roads..."* UPSC rules state that a précis must be strictly in the **third-person, reported voice** without any personal commentary or normative prescriptions (`we must`).
+3. **Synthesis & Content:** While the candidate identifies the causes (concrete, dark asphalt, trapped heat) and mitigation strategies (reflective roofs, permeable pavements, wind corridors), the inclusion of wordy conversational filler ("happen when cities have too much...", "elderly people and outdoor workers suffer...") bloat the length.
+
+---
+
+### 4. Corrected / Model Rewrite (~80 Words)
+> Urban heat islands occur when impervious surfaces and sparse vegetation trap solar radiation, impairing nocturnal cooling and elevating health risks. Increased air conditioning further strains power grids and urban microclimates. Conventional planning often exacerbates this through paved expansion. Mitigation requires passive measures—such as reflective cool roofs, native tree canopies, permeable pavements, and protective zoning for water bodies and wind corridors—which enhance climate resilience and reduce energy consumption affordably. *(75 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strictly adhere to the `1/3rd` word limit** (`~80 words` for a `240-word` source) and count words before submitting.
+  2. **Eliminate 1st/2nd-person pronouns and personal opinions** (`I`, `we`, `our`, `in my opinion`) entirely from précis writing.
+  3. **Condense clauses ruthlessly** by converting detailed descriptions into compact umbrella terms (e.g., replacing *"concrete, dark asphalt, and very little vegetation"* with *"impervious surfaces and sparse vegetation"*).
+- **5-Min Drill:** `#1 [Precis Word-Limit Overflow]` — Practice summarizing a 300-word passage into exactly 100 words in 15 minutes, ensuring zero personal commentary and strict 3rd-person voice.
+
+---
+
+JSON Math Check: Final_Score=24.0, Max=75 -> target_r=(24.0/75)*4 = 1.28
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.28},{"criterion":"accuracy","weight":20,"rating":1.28},{"criterion":"analysis","weight":25,"rating":1.28},{"criterion":"evidence","weight":15,"rating":1.28},{"criterion":"clarity","weight":10,"rating":1.28},{"criterion":"synthesis","weight":5,"rating":1.28}]}
+```

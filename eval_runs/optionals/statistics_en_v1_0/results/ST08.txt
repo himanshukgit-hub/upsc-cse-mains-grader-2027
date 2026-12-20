@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text (`No`).
+2. **Question Available:** Complete prompt and answer provided (`No`).
+3. **Complete Submission:** Explicitly confirmed as complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = Simplex Method for LPP (`Operations Research`) | Answer = Simplex Method setup and iterations | Match = `Yes`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Paper II, Section B (Operations Research)
+- **Topic:** Linear Programming Problem (Simplex Method)
+- **Marks:** 15M
+- **Audit:** Candidate correctly formulates slack variables, sets up the initial tableau, performs pivot operations, but makes a clear arithmetic/pivot ratio slip in the second iteration leading to an incorrect final solution ($Z = 39$ instead of the true optimum $Z = 33$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.0 / 15` *(Tier 3: Partial Step-Credit)*
+- **Step-Marking Breakdown:**
+  - Formulation & Initial Tableau Setup: `3.5 / 3.5`
+  - First Pivot & Second Tableau: `3.5 / 3.5`
+  - Second Pivot / Ratio Test & Final Tableau (Arithmetic/Pivot Slip): `2.0 / 8.0`
+- **Tags:** `[Algebra / Moment / Distribution Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Formulation & Initial Tableau:** Constraints $x_1 \le 4$, $2x_2 \le 12$, $3x_1 + 2x_2 \le 18$ with slacks $s_1, s_2, s_3 \ge 0$ are correctly set up. Initial basis $(s_1, s_2, s_3)$ with $x_B = (4, 12, 18)$ and objective coefficients $c = (3, 5, 0, 0, 0)$ is fully correct.
+2. **First Iteration:** Entering variable $x_2$ has most negative $z_j - c_j = -5$. Minimum ratio test $\min(4/\infty, 12/2=6, 18/2=9)$ correctly identifies $s_2$ to leave. Tableau 2 correctly places $x_2$ in the basis at level $6$.
+3. **Second Iteration & Final Slip:** In Tableau 2, $z_j - c_j = (-3, 0, 0, 5/2, 0)$, so $x_1$ enters. The minimum ratio test should be $\min(4/1 = 4, 6/0 = \infty, 6/3 = 2)$, identifying row 3 ($s_3$) to leave with pivot element $3$. The candidate confuses the row operations and incorrectly computes $x_1 = 3$ instead of $x_1 = 2$, which propagates to the final objective value $Z = 3(3) + 5(6) = 39$ instead of the correct maximum $Z = 3(2) + 5(6) = 33$.
+
+---
+
+### 4. Corrected Simplex Iteration & Solution
+- **Corrected Tableau 2 & 3:**
+  - Entering variable: $x_1$ (since $z_1 - c_1 = -3$).
+  - Minimum ratio: $\min(4/1, 6/0, 6/3) = 2$ (from row 3). Row 3 is pivoted on $3$.
+  - Updated Basic Feasible Solution: $x_1 = 2, x_2 = 6, s_1 = 2$.
+  - Check $z_j - c_j$: $(0, 0, 0, 1, 1) \ge 0$ (Optimality reached).
+- **Correct Final Answer:**
+  $$\text{Final Answer: Optimal } x_1 = 2, x_2 = 6, Z_{\max} = 3(2) + 5(6) = 33$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully re-evaluate row minimum ratio tests ($\min \{x_{Bi}/y_{ik} : y_{ik} > 0\}$) to avoid selecting incorrect leaving variables.
+  2. Perform Gaussian elimination row operations systematically without skipping intermediate matrix states.
+  3. Verify optimality conditions ($z_j - c_j \ge 0$ for maximization) and substitute back into original constraints to check feasibility ($3(2) + 2(6) = 18 \le 18$).
+- **Full-Marks Blueprint:** Formulate LPP $\to$ Standard form with slacks $\to$ Initial Tableau $\to$ Identify entering/leaving variables via minimum ratio test $\to$ Update Tableau $\to$ Test optimality $\to$ State optimal values and boxed $Z_{\max}$.
+- **Next-Attempt Drill (5 Min):** Re-solve the exact same LPP starting from Tableau 2, ensuring row 3 is divided by $3$ to yield $x_1 = 2$.
+
+---
+
+JSON Math Check: Final_Score=9.0, Max=15 -> target_r=(9.0/15)*4 = 2.40
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

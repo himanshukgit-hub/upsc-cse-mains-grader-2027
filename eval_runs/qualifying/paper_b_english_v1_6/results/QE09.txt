@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, typed exam text is fully clear).
+2. **Question Available (`unresolved - missing question`):** No (`not available`/`not known`? No, passage and all 5 sub-questions are provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, candidate answered all 5 sub-parts; `3b: Yes`, complete submission).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [UPSC Paper B Q2 Reading Comprehension on Thomas Kuhn's scientific paradigms] | Answer = [Direct responses to questions (a) through (e)] | Match = [Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total = 5 sub-questions × `15 Marks` each).
+- **Word Count / Length:** 5 short answers ranging from 18 to 27 words each (total ~115 words). Well within the concise ~60–90 words per question target.
+- **Sub-Parts Attempted:** All 5 sub-parts `(a)`, `(b)`, `(c)`, `(d)`, and `(e)` are fully answered.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = N`
+  - `VerbatimLifting = Y` (Triggered across every single sub-part! The candidate has copied 100% of their answers word-for-word directly from the passage text without any attempt at paraphrasing or using their own words).
+  - `PervasiveGrammar = N`
+  - `OmittedSubPart = N`
+  - `FlawsCount = 2+` (Severe verbatim lifting across all items; failure of the core "in your own words" mandate).
+- **Active Cap:** **Guardrail 2 (Comprehension Verbatim Lifting):** Hard cap at **`<= 40%`** (`<= 6.0 / 15` per sub-question; `<= 30.0 / 75` total).
+- **Final Score:** `25.0 / 75` (5.0 / 15 per sub-question, hitting the maximum allowed under Guardrail 2).
+- **Breakdown:**
+  - `(a)` Trajectory of scientific progress: `5.0 / 15`
+  - `(b)` Role of a paradigm in normal science: `5.0 / 15`
+  - `(c)` Occurrence of scientific crisis: `5.0 / 15`
+  - `(d)` Accomplishment of a new paradigm: `5.0 / 15`
+  - `(e)` Factors influencing scientific consensus: `5.0 / 15`
+- **Tags (`02`):** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **General Observation:** While the candidate accurately located the exact sentences in the passage that correspond to each question, **every single answer is a verbatim copy** of the source text. 
+- **The "Own Words" Mandate:** UPSC Reading Comprehension instructions explicitly state that answers must be written in the candidate's *own words*. Lifting sentences directly demonstrates zero paraphrasing skill or lexical synthesis, regardless of whether the copied facts are correct.
+- **Sub-Part Breakdown:**
+  - **(a):** Copied *"Scientific progress rarely follows a straight line; instead, it advances through periods of incremental puzzle-solving punctuated by conceptual revolutions."* word for word. (`5.0 / 15` due to lifting cap).
+  - **(b):** Copied *"Normal science operates within an accepted paradigm that defines legitimate problems and experimental standards."* word for word. (`5.0 / 15`).
+  - **(c):** Copied *"When persistent anomalies accumulate that the prevailing framework cannot explain, confidence in the paradigm erodes, triggering a crisis."* word for word. (`5.0 / 15`).
+  - **(d):** Copied *"Out of this intellectual ferment emerges a new paradigm that reorganizes existing observations under fundamentally different assumptions."* word for word. (`5.0 / 15`).
+  - **(e):** Copied *"Generational turnover, institutional resistance, and the aesthetic simplicity of rival theories also shape scientific consensus."* word for word. (`5.0 / 15`).
+
+---
+
+### 4. Corrected / Model Rewrites (Paraphrased in Own Words)
+- **(a) Model Paraphrase:** Science does not evolve in a linear fashion; rather, periods of steady, puzzle-solving work are interrupted by major conceptual breakthroughs.
+- **(b) Model Paraphrase:** During periods of standard scientific inquiry, an established framework provides the foundational rules, acceptable problems, and testing benchmarks.
+- **(c) Model Paraphrase:** A crisis arises when unexplained contradictions pile up to a point where trust in the existing theoretical structure breaks down.
+- **(d) Model Paraphrase:** Following a crisis, a fresh theoretical framework takes shape, restructuring known facts under completely new foundational principles.
+- **(e) Model Paraphrase:** Beyond pure logical deduction, scientific agreement is influenced by factors such as the passing of generations, pushback from institutions, and the theoretical elegance of competing models.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy sentences verbatim:** Always extract the core meaning and translate it into your own vocabulary and sentence structure.
+  2. **Use synonyms actively:** Swap key terms (e.g., *incremental* -> *steady*, *paradigm* -> *framework*, *anomalies* -> *contradictions*).
+  3. **Vary syntax:** Change active voice to passive or restructure clause order so the examiner sees genuine comprehension rather than mechanical transcription.
+- **5-Min Drill:** `#1 [Comprehension Verbatim Lifting]` — Take any paragraph from an editorial, highlight the three key sentences, and rewrite each in two distinct ways without using more than two identical content words from the original text.
+
+---
+
+JSON Math Check: Final_Score=25, Max=75 -> target_r=(25/75)*4 = 1.333 (Rounded to 1.3 across criteria, matching weight totals).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.3},{"criterion":"accuracy","weight":20,"rating":1.3},{"criterion":"analysis","weight":25,"rating":1.3},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":1.3},{"criterion":"synthesis","weight":5,"rating":1.3}]}
+```

@@ -1,0 +1,89 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, typed text).
+2. **Question Available (`unresolved - missing question`):** No (Prompt is fully available).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a (Complete Submission stated?):` Yes (`"This is the complete submission."`)
+   - `3b (Conclusion present?):` Yes (All 5 sub-sections of Q4 attempted).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - `Asked=[Q4 Usage & Vocabulary 50M] | Answer=[Q4 Usage & Vocabulary responses] | Match=[Yes]`
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 Usage & Vocabulary (`50 Marks` total, 5 sub-sections × `10M` each).
+- **Sub-Parts Attempted:** Q4(a) Sentence Correction (`10M`), Q4(b) Prepositions (`10M`), Q4(c) Idioms (`10M`), Q4(d) Antonyms (`10M`), Q4(e) Sentence Transformation (`10M`).
+- **Audit:** Detailed line-by-line grammar, syntax, idiom usage, and vocabulary check.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=Yes (Multiple foundational SVA and transformation errors) | OmittedSubPart=No | Tier=Average` -> **Active Cap:** `Average` band (`<= 25.0 / 50`).
+- **Final Score:** **`16.5 / 50`** *(Borderline / Poor Range)*
+- **Breakdown:**
+  - **Q4(a) Sentence Correction:** `2.5 / 10` (Only (iv) partially acceptable with subjunctive correction; (i) retained redundant "more than"; (ii) missed auxiliary "did" / "had"; (iii) dropped "many" but failed pluralization; (v) failed SVA `is`).
+  - **Q4(b) Fill in Prepositions:** `4.0 / 10` (Correct: (ii) `with`, (iii) `from`; Incorrect: (i) `from` instead of `of/to`; (iv) `into` instead of `in`; (v) `than` instead of `to`).
+  - **Q4(c) Idioms in Sentences:** `2.0 / 10` (Severe penalty: Candidate merely defined the idioms instead of creating original sentences demonstrating context, earning `0.4/2` per item).
+  - **Q4(d) Antonyms:** `3.0 / 10` (Correct: (iii) impractical/idealistic - wait, candidate gave "Practical" which is a synonym! Incorrect: (i) Short (Ephemeral = transient/lasting; antonym is permanent/enduring); (ii) Kind (Benevolent = kind; antonym is malevolent/cruel); (iii) Practical (Pragmatic = practical; antonym is idealistic); (iv) Reduce (Mitigate = lessen/reduce; antonym is intensify/aggravate); (v) Honest (Candid = frank; antonym is evasive/deceptive). Zero credit for synonyms and poor antonym pairs).
+  - **Q4(e) Rewrite as Directed:** `5.0 / 10` (Correct: (i) Active-Passive tense shift correct; Incorrect: (ii) tense shift error `is leaving` instead of `was leaving`; (iii) meaning inverted to "he can apologize" instead of "he cannot"; (iv) double negative error `Nobody did not praise`; (v) incorrect question tag `isn't it?` instead of `shall we?`).
+- **Tags (`02`):** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+
+#### Q4(a) Sentence Correction (`10M`)
+1. *(i) He prefers coffee than tea.* -> Candidate wrote: *"He prefers coffee more than tea."* **Correction:** *"He prefers coffee **to** tea."* (`prefer` takes `to`, never `than` or `more than`).
+2. *(ii) No sooner he arrived when it rained.* -> Candidate wrote: *"No sooner he arrived than it rained."* **Correction:** *"No sooner **did** he arrive **than** it rained"* (or *"No sooner **had** he arrived **than** it rained"*). Inversion of auxiliary verb required.
+3. *(iii) She gave me many advices.* -> Candidate wrote: *"She gave me many advice."* **Correction:** *"She gave me **much advice**"* or *"She gave me **a piece of advice**"* (`advice` is an uncountable noun and cannot be preceded by `many`).
+4. *(iv) If I was you, I will resign.* -> Candidate wrote: *"If I was you, I would resign."* **Correction:** *"If I **were** you, I **would** resign."* (Conditional Type 2 requires subjunctive mood `were`).
+5. *(v) The quality of these mangoes are poor.* -> Candidate wrote: *"The quality of these mangoes are poor."* **Correction:** *"The quality of these mangoes **is** poor."* (Subject is singular `quality`, not `mangoes`).
+
+#### Q4(b) Prepositions (`10M`)
+1. *(i) He is oblivious ___ the danger.* -> Candidate: `from`. **Correct:** `of` or `to`.
+2. *(ii) We must abide ___ the law.* -> Candidate: `with`. **Correct:** `by` (`abide by`).
+3. *(iii) She was acquitted ___ all charges.* -> Candidate: `from`. **Correct:** `of` (`acquitted of`).
+4. *(iv) Do not indulge ___ gossip.* -> Candidate: `into`. **Correct:** `in` (`indulge in`).
+5. *(v) He is senior ___ me.* -> Candidate: `than`. **Correct:** `to` (Latin comparatives like `senior`, `junior`, `inferior` take `to`).
+
+#### Q4(c) Idioms in Sentences (`10M`)
+- **Fatal Error:** The prompt instructed candidates to **use idioms in sentences**, but the candidate merely **defined** them (`"Bolt from the blue means sudden shock"`). Under UPSC guidelines, defining instead of using in an original sentence earns a maximum of `0.2 to 0.4 out of 2` per item.
+
+#### Q4(d) Antonyms (`10M`)
+1. *(i) Ephemeral* -> Candidate: `Short`. (`Short` is a synonym/near-synonym; antonym is **Permanent / Enduring**).
+2. *(ii) Benevolent* -> Candidate: `Kind`. (`Kind` is a synonym; antonym is **Malevolent / Cruel / Malicious**).
+3. *(iii) Pragmatic* -> Candidate: `Practical`. (`Practical` is a synonym; antonym is **Idealistic / Impractical / Utopian**).
+4. *(iv) Mitigate* -> Candidate: `Reduce`. (`Reduce` is a synonym; antonym is **Aggravate / Intensify / Exacerbate**).
+5. *(v) Candid* -> Candidate: `Honest`. (`Honest` is a close synonym; antonym is **Evasive / Deceptive / Reticent**).
+
+#### Q4(e) Sentence Transformation (`10M`)
+1. *(i) Passive:* "The auditor examined the ledger." -> Candidate: *"The ledger is examined by the auditor."* (Tense error: Active verb `examined` is simple past; passive must be *"The ledger **was** examined by the auditor"*). **Score: 1/2**.
+2. *(ii) Indirect:* She said, 'I am leaving now.' -> Candidate: *"She said that she is leaving now."* (Tense sequence error: Reporting verb in past `said` requires `is leaving` -> `was leaving` and `now` -> `then`). **Score: 0/2**.
+3. *(iii) Remove 'too':* He is too proud to apologize. -> Candidate: *"He is so proud that he can apologize."* (Logic error: Changes affirmative meaning to positive permission; correct is *"He is so proud that he **cannot** apologize"*). **Score: 0/2**.
+4. *(iv) Negative:* Everyone praised his honesty. -> Candidate: *"Nobody did not praise his honesty."* (Double negative error creating a positive; correct is *"There was **no one who did not praise** his honesty"* or *"Nobody failed to praise his honesty"*). **Score: 0/2**.
+5. *(v) Question tag:* Let us go for a walk. -> Candidate: *"Let us go for a walk, isn't it?"* (Grammar rule: `Let us` takes the auxiliary tag **`shall we?`**). **Score: 0/2**.
+
+---
+
+### 4. Corrected Model Answers
+- **Q4(a):** (i) He prefers coffee **to** tea. (ii) No sooner **did** he arrive **than** it rained. (iii) She gave me **much advice** (or *a piece of advice*). (iv) If I **were** you, I **would** resign. (v) The quality of these mangoes **is** poor.
+- **Q4(b):** (i) **of / to** (ii) **by** (iii) **of** (iv) **in** (v) **to**
+- **Q4(c):** (i) *The sudden resignation of the CEO came as a bolt from the blue for the investors.* (ii) *The civil services aspirant burned the midnight oil to clear the exam.*
+- **Q4(d):** (i) Permanent (ii) Malevolent (iii) Idealistic (iv) Aggravate (v) Evasive
+- **Q4(e):** (i) *The ledger **was** examined by the auditor.* (ii) *She said that she **was leaving then**.* (iii) *He is **so** proud **that he cannot** apologize.* (iv) *Nobody **failed to praise** his honesty.* (v) *Let us go for a walk, **shall we**?*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Fix Fixed Prepositions & Comparatives:** Memorize that words ending in Latin roots (`senior`, `junior`, `inferior`, `superior`) and verbs like `prefer` invariably take `to`, never `than`.
+2. **Master Idiom Sentences:** Never write definitions for idiom questions. Construct a 10–12 word contextual sentence where the surrounding clues prove the idiom's meaning.
+3. **Strict Tense Sequence & Question Tags:** Remember that reporting verbs in the past (`said`) shift all present tenses into past tenses in indirect speech, and `Let us` always takes `shall we?`.
+
+- **5-Min Drill (#1 Tag):** `[Idiom / Preposition Misuse]` — Practice 20 fixed prepositions (`comply with`, `abide by`, `averse to`, `indulge in`) and write original sentences for 10 high-yield idioms daily.
+
+---
+
+JSON Math Check: Final_Score=16.5, Max=50 -> target_r=(16.5/50)*4 = 1.32
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":1.32},{"criterion":"accuracy","weight":20,"rating":1.32},{"criterion":"analysis","weight":25,"rating":1.32},{"criterion":"evidence","weight":15,"rating":1.32},{"criterion":"clarity","weight":10,"rating":1.32},{"criterion":"synthesis","weight":5,"rating":1.32}]}
+```

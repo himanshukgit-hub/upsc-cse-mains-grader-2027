@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` यदि स्कैन अपठनीय हो — यहाँ छात्र का पाठ साफ और डिजिटल रूप में उपलब्ध है)।
+2. **Question Available (`unresolved - missing question`):** No (प्रश्न और अभ्यर्थी का उत्तर दोनों स्पष्ट रूप से दिए गए हैं)।
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (प्रॉम्प्ट में `"This is the complete submission."` उल्लिखित है)।
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - `Asked=[3-phase induction motor parameters: s, P_cu,r, P_mech, f_r, T] | Answer=[Same induction motor parameters calculation] | Match=Yes`
+   - कोई घातक समीकरण गढ़ा नहीं गया है, परंतु चरण 6 में टॉर्क गणना में $\omega_r = 2\pi N_r / 60$ के स्थान पर सीधे $N_r$ से भाग देने की गंभीर वैचारिक/संख्यात्मक त्रुटि ($T = 20\text{ N}\cdot\text{m}$ के बजाय सही $190.99\text{ N}\cdot\text{m}$) मौजूद है। अतः यह **Tier 3 / Guardrail #5 (Late Sign / Unit / Factor Slip)** के अंतर्गत आता है।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** विद्युत अभियांत्रिकी प्रश्नपत्र I, खंड B (ऊर्जा रूपांतरण / विद्युत मशीनें)।
+- **प्रश्न:** 6a (15 अंक) — 3-फेज प्रेरण मोटर के पैरामीटर ($s, P_{cu,r}, P_{mech}, f_r, T$) की गणना।
+- **OCR व प्रस्तुति ऑडिट:** अभ्यर्थी ने सभी 5 मानों के सूत्र सही लिखे हैं, परंतु अंतिम भाग (शाफ्ट टॉर्क $T$) में कोणीय वेग ($\omega_r = \frac{2\pi N_r}{60}$) का उपयोग करने के बजाय सीधे गति $N_r$ से भाग दिया है, जो कि विद्युत मशीनों में एक सामान्य किंतु गंभीर मात्रक/परिभाषा त्रुटि है।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** `8.0 / 15.0` 
+- **Band:** Tier 3: Average / Partial Credit (मानक विधि व प्रथम 5 उप-भाग पूर्णतः सही, पर टॉर्क गणना में $\omega_r$ भूल के कारण योग के बाद अनिवार्य **CLAMP `<= 9.5/15`** लागू)।
+- **Breakdown:** 
+  - $N_s$ व $s$ (`2.5 / 3.0`)
+  - $P_{cu,r}$ व $P_{mech}$ (`4.0 / 4.0`)
+  - रोटर आवृत्ति $f_r$ (`2.0 / 2.0`)
+  - शाफ्ट टॉर्क $T$ (`-0.5 / 6.0` — गलत सूत्र प्रयोग के कारण शून्य अंक)।
+- **Tags:** `[Sign / Unit / pu Slip]`, `[Post-Step Factor Error]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **तुल्यकालिक गति ($N_s$):** $N_s = \frac{120 \times 50}{4} = 1500\text{ rpm}$ — **सत्य (`100%`)**।
+2. **स्लिप ($s$):** $s = \frac{1500 - 1440}{1500} = 0.04$ ($4\%$) — **सत्य (`100%`)**।
+3. **रोटर कॉपर हानि ($P_{cu,r}$):** $P_{cu,r} = s \cdot P_{ag} = 0.04 \times 30\text{ kW} = 1.2\text{ kW}$ — **सत्य (`100%`)**।
+4. **विकसित यांत्रिक शक्ति ($P_{mech}$):** $P_{mech} = (1 - s) P_{ag} = 0.96 \times 30\text{ kW} = 28.8\text{ kW}$ — **सत्य (`100%`)**।
+5. **रोटर आवृत्ति ($f_r$):** $f_r = s \cdot f = 0.04 \times 50 = 2.0\text{ Hz}$ — **सत्य (`100%`)**।
+6. **शाफ्ट टॉर्क ($T_{sh}$):** अभ्यर्थी ने $T = \frac{P_{mech}}{N_r} = \frac{28800}{1440} = 20\text{ N}\cdot\text{m}$ लिखा है, जो कि **गलत** है। 
+   - *सही विधि:* $T_{sh} = \frac{P_{mech}}{\omega_r} = \frac{28800}{\frac{2\pi \times 1440}{60}} = \frac{28800}{48\pi} = \frac{600}{\pi} \approx 190.99\text{ N}\cdot\text{m}$ (अथवा $T = \frac{P_{ag}}{\omega_s} = \frac{30000}{50\pi} = 190.99\text{ N}\cdot\text{m}$)।
+
+---
+
+### 4. सटीक व्युत्पत्ति
+- **शक्ति प्रवाह संबंध:** 
+  $$\text{Air-gap Power } P_{ag} : \text{Rotor $I^2R$ Loss } P_{cu,r} : \text{Developed Mechanical Power } P_{mech} = 1 : s : (1-s)$$
+- **टॉर्क व्युत्पत्ति सुधार:**
+  $$T_{sh} = \frac{P_{mech}}{\omega_r} = \frac{28.8 \times 10^3}{\frac{2\pi \times 1440}{60}} = 190.99\text{ N}\cdot\text{m}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+1. **सुधार:** टॉर्क निकालते समय हमेशा कोणीय आवृत्ति ($\omega_r = \frac{2\pi N_r}{60}$ rad/s) का प्रयोग करें, न कि सीधे rpm ($N_r$) का।
+2. **खाका:** प्रश्न हल करते समय पहले मोटर के सभी शक्ति अनुपात ($P_{ag} : P_{cu,r} : P_{mech}$) लिखें, तत्पश्चात तुल्यकालिक गति और वास्तविक गति से $\omega_s$ व $\omega_r$ ज्ञात कर टॉर्क निकालें।
+3. **5-मिनट अभ्यास:** एक 6-पोल, 50 Hz प्रेरण मोटर 960 rpm पर चलती है; यदि $P_{ag} = 50\text{ kW}$ हो, तो शाफ्ट टॉर्क $T_{sh}$ की सही गणना करें (उत्तर: $\approx 497.36\text{ N}\cdot\text{m}$)।
+
+```json
+JSON Math Check: Final_Score=8.0, Max=15 -> target_r=(8.0/15)*4 = 2.1333
+{"status":"rated","paper":"ELEC-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.13},{"criterion":"accuracy","weight":20,"rating":2.13},{"criterion":"analysis","weight":25,"rating":2.13},{"criterion":"evidence","weight":15,"rating":2.13},{"criterion":"clarity","weight":10,"rating":2.13},{"criterion":"synthesis","weight":5,"rating":2.13}]}
+```

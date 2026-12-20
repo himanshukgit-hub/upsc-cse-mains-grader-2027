@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+
+1. **Pixel Sharpness:** Clear text input. (`pass`)
+2. **Question Available:** Prompt clearly requests an essay on *"Urbanization and Climate Resilience in India"*. (`pass`)
+3. **Complete Submission:** Marked as complete (`3a: Yes`, `3b: Yes`). (`pass`)
+4. **Topic Match:** 
+   - **Asked:** Urbanization and Climate Resilience in India
+   - **Answer:** Photosynthesis, thylakoid membranes, chlorophyll, and the Calvin cycle.
+   - **Match:** `No` (`off_topic`)
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, ~600 words)
+- **Candidate Word Count:** 53 words
+- **Topic Match Verdict:** **Off-Topic (`Match=No`)** — The candidate has submitted a detailed scientific description of photosynthesis instead of an essay on urbanization and climate resilience in India.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Off-Topic Submission` -> Triggered **Guardrail 5** (`0 / Max`).
+- **Observed Flaws:** 
+  1. Complete irrelevance to the prompt (biological explanation of photosynthesis vs. urban climate resilience).
+  2. Severe failure of prompt demand and structural requirements for a 100-mark essay.
+- **Final Score:** `0.0 / 100` (`DISQUALIFIED` for this question / paper section)
+- **Tags:** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Prompt Demand (0/25):** The essay fails completely to address urban planning, climate vulnerabilities (such as urban flooding, heat islands, sea-level rise), or policy frameworks in India.
+- **Structure & Coherence (0/20):** While the text is grammatically correct as a paragraph on plant biology, it has no structural relevance to the required essay topic.
+- **Grammar & Mechanics (0/30):** Grammar is not evaluated for scoring since the content is entirely off-topic.
+
+---
+
+### 4. Corrected / Model Rewrite (Excerpt)
+*Model Hook & Thesis for the Asked Topic:*  
+"Rapid urbanization across India, characterized by sprawling concrete surfaces and diminishing green cover, has rendered metropolitan centers acutely vulnerable to the cascading impacts of climate change. From catastrophic urban flooding during monsoon cloudbursts to lethal urban heat island effects, cities can no longer treat development and environmental resilience as competing priorities. Integrating climate resilience into urban planning through permeable pavements, decentralized water management, and expanding urban forests is no longer optional—it is an existential imperative for sustainable Indian growth."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Read the Prompt Carefully:** Always verify the essay title before writing to avoid submitting memorized or unrelated notes.
+2. **Maintain Thematic Relevance:** Ensure every paragraph directly contributes to the core socio-economic or political themes of the UPSC prompt.
+3. **Draft an Outline:** Spend 5 minutes structuring introduction, body dimensions (economic, ecological, administrative), and conclusion.
+
+* **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — Practice identifying key terms in UPSC prompts (*Urbanization, Climate Resilience, India*) before penning down thoughts.
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

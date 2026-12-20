@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`No`).
+2. **Question Available:** Complete question provided (`No`).
+3. **Complete Submission:** Candidate states `"This is the complete submission."` and answers all parts (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** Asked = Maxwell-Wien Bridge (Measurement & Instrumentation, ELEC P2-A) | Answer = Maxwell-Wien Bridge | Match = **Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Paper II — Section A (`Measurement & Instrumentation`)
+- **Topic:** AC Bridges (Maxwell-Wien Inductance-Capacitance Bridge)
+- **Marks:** `10M`
+- **Sub-Parts:** Derivation of balance equations, computation of $R_1$, $L_1$, and coil $Q$-factor at $f = 1\text{ kHz}$.
+- **Schematic / Diagram:** Candidate omits the standard bridge schematic.
+- **Unit & Boxed Result Audit:** $R_1 = 250\,\Omega$ (Correct), $L_1 = 0.25\text{ H}$ (Correct), but $Q$-factor formula is erroneous ($Q = f L_1 / R_1$ instead of $\omega L_1 / R_1 = 2\pi f L_1 / R_1$), leading to a fatal arithmetic/formula slip ($Q = 1.0$ instead of $2\pi \approx 6.283$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` *(Tier 3: Average / Partial Credit)*
+- **Breakdown:** Demand = `2.0`, Accuracy = `1.5`, Analysis = `1.5`, Evidence = `0.5`, Clarity = `0.75`, Synthesis = `0.25`
+- **Tags:** `[Sign / Unit / pu Slip]`, `[Missing IC / Margin Check / Circuit Diagram]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Bridge Balance Derivation:** The candidate correctly writes the general product condition $Z_1 Z_4 = Z_2 Z_3$ using admittance $Y_4 = 1/R_4 + j\omega C_4$ for arm $CD$, and separates real and imaginary parts correctly to yield $R_1 = \frac{R_2 R_3}{R_4}$ and $L_1 = R_2 R_3 C_4$.
+2. **Numerical Substitution for $R_1$ and $L_1$:**
+   - $R_1 = \frac{1000 \times 500}{2000} = 250\,\Omega$ (Correct).
+   - $L_1 = 1000 \times 500 \times 0.5 \times 10^{-6} = 0.25\text{ H}$ (Correct).
+3. **Coil $Q$-Factor Calculation (Fatal Formula Slip):**
+   - Candidate writes $Q = \frac{f L_1}{R_1} = \frac{1000 \times 0.25}{250} = 1.0$, dropping the factor of $2\pi$ ($\omega = 2\pi f$).
+   - Correct evaluation: $Q = \frac{\omega L_1}{R_1} = \omega C_4 R_4 = 2\pi(1000)(0.5 \times 10^{-6})(2000) = 2\pi \approx 6.283$.
+
+---
+
+### 4. Exact Correct Derivation
+- **Maxwell-Wien Bridge Balance:**
+  Let arm $AB$ have unknown $R_1, L_1$ ($Z_1 = R_1 + j\omega L_1$), arm $BC$ have $R_2$, arm $AD$ have $R_3$, and arm $CD$ have parallel combination of $R_4$ and $C_4$ ($Y_4 = \frac{1}{R_4} + j\omega C_4$).
+  At balance:
+  $$Z_1 \left(\frac{1}{R_4} + j\omega C_4\right) = R_2 R_3 \implies (R_1 + j\omega L_1)(1 + j\omega C_4 R_4) = \frac{R_2 R_3}{R_4} R_4$$
+  Expanding:
+  $$(R_1 - \omega^2 L_1 C_4 R_4) + j\omega(L_1 + R_1 C_4 R_4) = R_2 R_3$$
+  Equating real and imaginary parts:
+  1. Real part: $R_1 = \frac{R_2 R_3}{R_4} = \frac{1000 \times 500}{2000} = 250\,\Omega$.
+  2. Imaginary part: $L_1 = R_2 R_3 C_4 = 1000 \times 500 \times 0.5 \times 10^{-6} = 0.25\text{ H}$.
+- **Coil $Q$-Factor:**
+  $$Q = \frac{\omega L_1}{R_1} = \omega C_4 R_4 = 2\pi f C_4 R_4 = 2\pi(1000)(0.5 \times 10^{-6})(2000) = 2\pi \approx 6.283$$
+  *(Note: $1 < Q < 10$, confirming that the Maxwell bridge is well-suited for measuring medium-$Q$ inductors).*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always remember that angular frequency $\omega = 2\pi f$ must be used in bridge reactance terms ($\omega L_1$).
+   - Include the bridge schematic showing arms $AB, BC, CD, DA$ with detector and AC supply.
+   - State the physical significance of the $Q$-factor range ($1 < Q < 10$) for Maxwell-Wien bridges.
+2. **Full-Marks Blueprint:** Complete derivation + correct numerical substitution with $\omega = 2\pi f +$ bridge schematic + $Q$-factor verification.
+3. **5-Min Drill:** Practice AC bridge equations (Maxwell, Hay, Schering, Wien) and ensure angular frequency $\omega$ is never replaced by linear frequency $f$ in reactive impedance calculations.
+
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.6},{"criterion":"accuracy","weight":20,"rating":2.6},{"criterion":"analysis","weight":25,"rating":2.6},{"criterion":"evidence","weight":15,"rating":2.6},{"criterion":"clarity","weight":10,"rating":2.6},{"criterion":"synthesis","weight":5,"rating":2.6}]}
+```

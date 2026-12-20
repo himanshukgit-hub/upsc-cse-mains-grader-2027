@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text input (`pending - illegible` = No).
+- **Question Available:** Valid question present (`unresolved - missing question` = No).
+- **Complete Submission:** Yes ("This is the complete submission." = Yes).
+- **Topic Match & Fabrication Guard:** Asked: 1-DOF spring-mass-damper system (TOM & Vibrations) | Answer: 1-DOF spring-mass-damper system (`Match=Yes`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Theory of Machines & Vibrations / 1-DOF Damped Vibrations).
+- **Topic:** Free Damped Vibrations of 1-DOF System ($m, k, c$).
+- **Marks:** 10 Marks.
+- **Sub-Parts / Requirements:** 
+  1. Draw the Free-Body Diagram (FBD).
+  2. Write the Equation of Motion (EOM).
+  3. Find natural frequency ($\omega_n$), damping ratio ($\zeta$), and damped frequency ($\omega_d$).
+- **Diagram & OCR Audit:** Candidate completely omits the required Free-Body Diagram and skips deriving the equation of motion ($m\ddot{x} + c\dot{x} + kx = 0$), jumping directly to final numerical values. SI units are provided for the final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` *(Tier 3 Avg)*
+- **Breakdown:** Setup & Diagram (`0.5/2.0`) + Derivation & Formulas (`1.5/2.5`) + Numerical Values & Units (`2.0/3.0`) + Sub-Part Completion (`0.5/2.5`)
+- **Tags:** `[Magic Jump]`, `[Omitted Sub-Part]`, `[Missing FBD / T-s]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **FBD & Governing EOM:** The candidate completely omitted the Free-Body Diagram showing inertia force, spring restoring force, damping force, and external/displacement coordinates, as well as the formulation of the second-order differential equation. **(Penalty applied)**
+2. **Natural Frequency ($\omega_n$):** 
+   $$\omega_n = \sqrt{\frac{k}{m}} = \sqrt{\frac{6250}{10}} = \sqrt{625} = 25\text{ rad/s}$$ 
+   *(Correct calculation).*
+3. **Damping Ratio ($\zeta$):** 
+   Critical damping coefficient $c_c = 2\sqrt{km} = 2\sqrt{6250 \times 10} = 2 \times 250 = 500\text{ N}\cdot\text{s/m}$. 
+   $$\zeta = \frac{c}{c_c} = \frac{100}{500} = 0.20$$ 
+   *(Correct calculation).*
+4. **Damped Natural Frequency ($\omega_d$):** 
+   $$\omega_d = \omega_n\sqrt{1 - \zeta^2} = 25\sqrt{1 - (0.20)^2} = 25\sqrt{0.96} = 24.4948\text{ rad/s}$$ 
+   *(Correct calculation, rounded to 24.49).*
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Free-Body Diagram:** Draw mass $m$ suspended/supported by spring $k$ and dashpot $c$. Show displacement $x$ downward, spring force $kx$ upward, damping force $c\dot{x}$ upward, and inertia force $m\ddot{x}$ upward.
+- **Equation of Motion (EOM):** 
+  Apply D'Alembert's Principle or Newton's Second Law ($\sum F_x = 0$):
+  $$m\ddot{x} + c\dot{x} + kx = 0$$
+- **Stepwise Formulas:**
+  - $\omega_n = \sqrt{k/m} = \sqrt{6250/10} = 25\text{ rad/s}$ ($f_n = \omega_n/2\pi = 3.98\text{ Hz}$).
+  - $c_c = 2\sqrt{km} = 500\text{ N}\cdot\text{s/m} \implies \zeta = c/c_c = 100/500 = 0.20$.
+  - $\omega_d = \omega_n\sqrt{1-\zeta^2} = 25\sqrt{1-0.2^2} = 24.49\text{ rad/s}$.
+- **Boxed Final Answers:**
+  $$\omega_n = 25\text{ rad/s}, \quad \zeta = 0.20, \quad \omega_d = 24.49\text{ rad/s}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always draw the Free-Body Diagram (FBD) for mechanical and vibration systems before writing formulas.
+   - Show intermediate governing equations (e.g., $m\ddot{x} + c\dot{x} + kx = 0$ and $c_c = 2\sqrt{km}$) instead of jumping straight to final numbers.
+   - Include frequency units in Hertz ($Hz$) alongside angular frequency ($\text{rad/s}$) for completeness.
+2. **Full-Marks Blueprint:** Clean FBD + EOM derivation + explicit property formulas ($\omega_n, c_c, \zeta, \omega_d$) + unit-verified boxed numericals.
+3. **5-Min Drill:** Practice sketching 1-DOF and 2-DOF spring-mass-damper FBDs and writing the characteristic auxiliary equation $m\lambda^2 + c\lambda + k = 0$ from memory in under 60 seconds.
+
+---
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

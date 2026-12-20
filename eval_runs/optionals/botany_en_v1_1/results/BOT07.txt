@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed submission (`No` unreadable text).
+2. **Question Available:** Prompt clearly states Question 1c and provides the candidate's answer (`No` missing question).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`Yes` for 3a).
+4. **Topic Match:** Asked = [*Selaginella* heterospory and seed habit evolution] | Answer = [*Selaginella* sporangia, spores, strobili, and megaspore reduction] | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Botany Optional Paper I, Section A (Cryptogams: Pteridophytes).
+- **Topic:** Heterospory in *Selaginella* and its evolutionary significance in the seed habit.
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Explain & Evaluate.
+- **Sub-Parts:** (1) Explanation of heterospory (*micro/megasporangia, spores, gametophytes*); (2) Evaluation of significance in seed habit evolution.
+- **OCR / Content Audit:** Clean botanical binomials (*Selaginella*, *S. kraussiana*, *S. martensii*) and reproductive terms (*microsporophylls, megasporangia, ligule, endosporic development*). However, the second explicit sub-part (evaluation of seed habit evolution) is **omitted entirely**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10` *(Below Average / Capped)*
+- **Breakdown:** Demand: 1.2 | Accuracy: 1.2 | Analysis: 0.8 | Evidence: 0.4 | Clarity: 0.4 | Synthesis: 0.0
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` (Omitted the entire second sub-part on seed habit evolution).
+  - `[Missing Diagram / Floral Formula]` (Lacks required L.S. strobilus or life-cycle ploidy transition blueprint).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening taxonomic framing. Underlining *Selaginella* (Lycopsida; Selaginellaceae) and identifying it as a heterosporous pteridophyte establishes immediate optional-level credibility.
+- **Body Paragraphs:** The morphological and cytological description of microsporophylls/microsporangia (tetrahedral tetrads, endosporic male gametophytes, biflagellate antherozoids) and megasporophylls/megasporangia (reduction to 4 large megaspores, nutritive reserves) is accurate and well-articulated. Mentioning *S. kraussiana* and *S. martensii* alongside adaxial ligules adds good empirical depth.
+- **Critical Omission (Sub-Part 2):** The prompt explicitly demands an evaluation of its significance in the **evolution of the seed habit**. The candidate abruptly ends the answer after describing strobilus bisporangiate arrangement, completely omitting the six critical prerequisites of the seed habit (heterospory, reduction to a single functional megaspore, retention/germination of megaspore within megasporangium on parent sporophyte, endosporic female gametophyte, development of integumentary protection/micropyle, and embryo dormancy). Consequently, this triggers the mandatory sub-part omission cap (`<=4.0/10`).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **6 Seed-Habit Prerequisites:** Explicitly listing heterospory, single functional megaspore, in-situ megasporangial retention, endosporic female gametophyte development, archegonial provisioning, and lack of true integument.
+2. **Evolutionary Dead-End vs Precursor:** Contrast with fossil Progymnosperms (*Archaeopteris*) and *Lepidocarpon* where a single megaspore is permanently enclosed in an integument-like megasporangial wall.
+3. **P1 ↔ P2 Evo-Devo Bridge:** Mentioning how differential gene expression (**LEAFY / MADS-box** homologs and **KNOX/ARP** networks) governs sporangial dimorphism and spore size dimorphism.
+4. **Diagrammatic Blueprint:** A simple L.S. strobilus showing microsporangia (`n`) vs megasporangia (`n`) undergoing endosporic germination.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never leave an explicit sub-part unaddressed; allocate at least 40–50 words to evaluate seed-habit steps.
+  2. Draw a quick schematic contrasting homosporous (*Equisetum/Pteris*) vs heterosporous (*Selaginella*) spore output.
+  3. Enumerate the exact missing steps that prevent *Selaginella* from forming a true seed (*viz.* absence of a true integument and persistent megasporangial dormancy).
+- **Model Upgrade / Diagram Blueprint:**
+  - *Text Addition:* "Significance in Seed Habit: *Selaginella* achieves 4 of 6 prerequisites for a seed (heterospory, single functional megaspore, endosporic female gametophyte, fertilization in-situ), lacking only a true integument and embryo dormancy."
+- **Next-Attempt Drill:** Spend 5 minutes writing a structured 3-bullet evaluation of seed-habit evolution immediately following the morphological description of *Selaginella* strobili.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"BOT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

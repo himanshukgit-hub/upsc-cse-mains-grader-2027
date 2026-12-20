@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Text is typed cleanly).
+- **Gate 2 (Question Available):** `No` (Question text and candidate answer are fully provided).
+- **Gate 3 (Complete Submission):** `3a: Yes` (Prompt explicitly states *"This is the complete submission"*).
+- **Gate 4 (Topic Match):** `Asked = [Explain Positivism in sociological research and discuss its major non-positivist critiques.] | Answer = [Positivism, pioneered by Auguste Comte... establishes sociology as an independent scientific discipline.] | Match = [Yes]`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Sociology Paper I, Section A (Unit 2: Sociology as Science).
+- **Topic:** Positivism, scientific method, and non-positivist critiques.
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** *Explain* & *Discuss*.
+- **Sub-Parts:** (1) Explain Positivism; (2) Discuss major non-positivist critiques.
+- **Visual & Thinker Density Audit:** Auguste Comte (*Law of Three Stages*), Émile Durkheim (*Rules of Sociological Method*, *Suicide*). Zero structural diagrams. **Critical Omission:** The second explicit sub-part (non-positivist critiques) is entirely missing from the candidate's answer.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Sub-Part Omitted)*
+- **5-Dimension Breakdown:** 
+  - Demand Fulfillment: `0.5 / 2.0` (Omitted entire second sub-part)
+  - Conceptual Accuracy: `1.0 / 2.0` (Accurate on Comte and Durkheim)
+  - Critical Analysis: `0.5 / 2.0` (Zero non-positivist critique discussed)
+  - Empirical/Theoretical Evidence: `1.0 / 2.0` (Good citations for positivism, zero for interpretivism)
+  - Clarity & Presentation: `0.5 / 2.0` (Crisp writing, but incomplete answer scope)
+- **Active Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Triggers mandatory sub-part cap of `≤ 4.0/10`)*
+  - `[Monolithic / Uncritical]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Explanation:** The candidate accurately captures the core tenets of positivism, attributing it to Auguste Comte and Émile Durkheim. Mentioning *treating social facts as things* and statistical rigor demonstrates solid command over the positivist paradigm.
+- **Body & Critical Engagement:** **Major Failure.** The prompt explicitly asks to *"discuss its major non-positivist critiques"*. The candidate stops abruptly after defending positivism, completely omitting Interpretivism (Max Weber's *Verstehen*), Phenomenology (Alfred Schutz, Berger & Luckmann), Ethnomethodology (Harold Garfinkel), and Critical Theory (Frankfurt School). 
+- **Conclusion:** Absent, though excusable in a 150-word 10-marker; however, the lack of balance ruins the analytical demand of the question.
+
+---
+
+### 4. Missed High-Yield Sociological Additions
+1. **Interpretivism (Max Weber):** Emphasizing *Verstehen* (empathetic understanding) and subjective meaning over objective causal quantification.
+2. **Phenomenology & Social Constructionism (Alfred Schutz / Peter Berger & Thomas Luckmann):** Reality as socially constructed rather than an external, objective *sui generis* constraint.
+3. **Ethnomethodology (Harold Garfinkel):** Studying commonsense methods through which members actively construct social order, exposing the artificiality of positivist survey variables.
+4. **Critical Theory (Habermas / Frankfurt School):** Critique of positivism as instrumental rationality (*Zweckrationalität*) that masks ideology and serves technocratic power.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave out a sub-part:* Split word count equally (75 words on positivism, 75 words on non-positivist critiques).
+  2. *Incorporate epistemological pluralism:* Always contrast Durkheimian *social facts* with Weberian *Verstehen* when discussing sociological research methods.
+  3. *Cite non-positivist methodologists:* Mention Schutz, Garfinkel, or Weber to satisfy the "critique" requirement.
+- **Topper Skeleton (150w):**
+  - *Positivism (50w):* Comte/Durkheim (*social facts*), quantitative rigor, macro-generalizability.
+  - *Non-Positivist Critique (70w):* Weber (*Verstehen*), Interpretivism, and Phenomenology argue human action is meaningful, not reducible to mechanical external stimuli. Douglas's critique of Durkheim's suicide statistics.
+  - *Synthesis (30w):* Modern sociology moves toward methodological pluralism (triangulation).
+- **Next-Attempt Drill (5 Min):** Write a 150-word response specifically contrasting Durkheim's *Rules of Sociological Method* with Weber's *Verstehen* approach, citing one methodological counter-critique.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+
+```json
+{"status":"rated","paper":"SOC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

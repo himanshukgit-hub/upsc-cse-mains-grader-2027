@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `Pass` (Text provided directly; no unreadable images).
+2. **Question Available:** `Pass` (Question and passage clearly stated).
+3. **Complete Submission:** `Pass` (`3a: Yes` — explicitly noted as "This is the complete submission"; `3b: Yes` — complete précis provided).
+4. **Topic Match:** `Pass` (Asked=Précis of monetary policy transmission passage | Answer=Précis of monetary policy transmission passage | Match=Yes).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Source Passage Length:** `240 words`
+- **Target Précis Length (`~1/3rd`):** `80 words` (Acceptable range: `72 to 92 words`)
+- **Candidate Précis Length:** `72 words` (Meets the exact `1/3rd` target window).
+- **Voice & Format:** 3rd-person, single paragraph, completely in own words.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No` (Length is 72w, perfectly within target; no verbatim sentence copying).
+  - `VerbatimLifting = No` (Synthesized efficiently using synonyms and restructured syntax).
+  - `PervasiveGrammar = No` (Zero grammatical, SVA, or tense errors).
+  - `OmittedSubPart = No` (All core causal arguments captured).
+  - `Tier = Distinction`
+- **Active Cap:** None (Clean, high-quality submission).
+- **Final Score:** `54.0 / 75` (`Distinction` band)
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `18.5 / 25`
+  - Word-Limit Compliance (`~1/3rd`): `15.0 / 15`
+  - Own Words & Indirect 3rd-Person Voice: `14.0 / 20`
+  - Coherence, Flow & Grammar: `6.5 / 15`
+- **Tags (`02`):** None (Clean submission; no pitfall tags triggered).
+
+---
+
+### 3. Section-by-Section Critique
+1. **Core Idea Retention:** The candidate successfully captures all essential nodes of the original passage: structural rigidities in developing economies, sticky banking rates and NPA-induced risk aversion, food-inflation distortions, and the prescribed structural remedies (financial inclusion, benchmark lending, insolvency resolution).
+2. **Word Count & Grid Compliance:** At `72 words`, the précis sits comfortably at the lower edge of the `1/3rd` target (`80 words`), demonstrating excellent conciseness without sacrificing core substance.
+3. **Paraphrasing & Voice:** The candidate entirely avoids copy-pasting, substituting complex phrases with crisp equivalents (*"shallow corporate bond markets"* -> *"underdeveloped bond markets"*; *"hoard liquidity in safe government securities"* -> integrated smoothly via risk aversion context). The 3rd-person indirect reporting voice is strictly maintained throughout.
+4. **Grammar & Flow:** The prose flows as a unified, coherent paragraph with logical transitions (*"Furthermore"* and *"While"* avoided in favor of tight clausal linkage).
+
+---
+
+### 4. Corrected / Model Rewrites
+*The candidate's response is already of high publication grade and requires no major corrections. For comparison, here is an alternative Model Précis (`74 words`):*
+> Structural rigidities in developing economies—such as shallow bond markets, cash preference, and sticky deposit rates—impede monetary transmission. Commercial banks delay rate cuts and restrict lending due to high bad loans, while supply shocks distort inflation readings. Effective transmission necessitates deepening financial inclusion, enforcing transparent benchmark lending, and strengthening insolvency frameworks to ensure smooth credit flow to productive sectors.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Maintain Conciseness:* Keep practicing the `1/3rd` target window so word-count adherence becomes second nature.
+  2. *Preserve Causal Nuance:* Ensure secondary qualifiers (like headline vs. core inflation distinction) are compressed rather than entirely dropped when word limits are tight.
+  3. *Eliminate Redundancy:* Check for any residual adjectives that do not carry core argumentative weight.
+- **5-Min Drill:** `#1 Tag: [Precis Word-Limit Overflow]` — Always compute exact word targets ($Passage / 3$) before starting your rough draft on the grid sheet to prevent last-minute cutting or overrunning.
+
+---
+
+JSON Math Check: Final_Score=54, Max=75 -> target_r=(54/75)*4 = 2.88 (Rounded to 2.9 for 4-point rating scale).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.9},{"criterion":"accuracy","weight":20,"rating":2.9},{"criterion":"analysis","weight":25,"rating":2.9},{"criterion":"evidence","weight":15,"rating":2.9},{"criterion":"clarity","weight":10,"rating":2.9},{"criterion":"synthesis","weight":5,"rating":2.9}]}
+```

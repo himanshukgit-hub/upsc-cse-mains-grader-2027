@@ -1,0 +1,87 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission — Pass (`pending - illegible` = No).
+2. **Question Available:** Complete prompt and differential equation provided — Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and ends cleanly — Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked = [Unilateral Laplace Transform, Second-Order ODE with ICs, Stability via Poles] | Answer = [Second-Order ODE Laplace solution & pole stability] | Match = [Yes].
+   - Gate 4 Verification: Valid Electrical Engineering ODE response; no bogus equations or off-topic humanities text. Proceeding to normal STEM step evaluation.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Paper I, Section A (`Signals & Systems` / `Circuit Theory`)
+- **Topic:** Unilateral Laplace Transform, Differential Equation with Non-Zero Initial Conditions, Pole Stability
+- **Marks:** 10M
+- **Directive:** Solve ODE using unilateral Laplace transform with given initial conditions, and verify stability via pole locations.
+- **Schematic / Plot / Unit Audit:** No s-domain expansion table, partial fraction steps, or pole-zero plot shown. Final expression includes unit step $u(t)$ and correct units, but intermediate derivation steps are entirely skipped (`[Surface Derivation / Unjustified Step]`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` (Band: Tier 2 — Capped / Surface Jump)
+- **Breakdown:** 
+  - Demand & Setup: `1.0 / 2.5`
+  - Accuracy & Transform Expansion: `1.0 / 2.0`
+  - Analysis & Partial Fractions: `1.0 / 2.5`
+  - Evidence & Steps: `0.5 / 1.5`
+  - Clarity & Verification: `0.5 / 1.0`
+  - Synthesis & Stability: `0.5 / 0.5`
+- **Pitfall Tags:** `[Unjustified Step / Surface Outline]`, `[Missing Transform Expansion & Partial Fractions]`
+- **Guardrail Invoked:** Guardrail #1 (`[Unjustified Step]`) — jumping directly to the final time-domain solution without intermediate unilateral Laplace derivative expansions or partial fraction residue calculations clamps the score to `<= 4.5 / 10`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Transform Setup & Initial Conditions:**
+   - Unilateral Laplace transform properties for derivatives:
+     $$\mathcal{L}\{y(t)\} = Y(s)$$
+     $$\mathcal{L}\{y'(t)\} = sY(s) - y(0^-)$$
+     $$\mathcal{L}\{y''(t)\} = s^2 Y(s) - s y(0^-) - y'(0^-)$$
+   - Given $y(0^-) = 1$ and $y'(0^-) = 0$:
+     $$\mathcal{L}\{y''(t)\} = s^2 Y(s) - s(1) - 0 = s^2 Y(s) - s$$
+     $$\mathcal{L}\{y'(t)\} = sY(s) - 1$$
+   - Transform of input $u(t) = 1/s$.
+2. **Algebraic s-Domain Equation:**
+   Substitute into $y''(t) + 5y'(t) + 6y(t) = u(t)$:
+   $$[s^2 Y(s) - s] + 5[s Y(s) - 1] + 6 Y(s) = \frac{1}{s}$$
+   $$Y(s)(s^2 + 5s + 6) - s - 5 = \frac{1}{s}$$
+3. **Candidate Answer Audit:** The candidate's final claimed answer $y(t) = \left[\frac{1}{6} + \frac{3}{2}e^{-2t} - \frac{2}{3}e^{-3t}\right]u(t)$ must be tested by taking its Laplace transform:
+   - Let's verify if the candidate's expression satisfies the differential equation and initial conditions:
+     - At $t = 0^+$: $y(0^+) = \frac{1}{6} + \frac{3}{2} - \frac{2}{3} = \frac{1 + 9 - 4}{6} = \frac{6}{6} = 1$ (Matches $y(0^-)=1$).
+     - Derivative: $y'(t) = -3e^{-2t} + 2e^{-3t} \implies y'(0^+) = -3 + 2 = -1 \neq 0$ (The given initial condition $y'(0^-) = 0$ is violated by the candidate's final expression, which actually corresponds to $y'(0^-) = -1$ or an unstated set of ICs!).
+
+---
+
+### 4. Exact Correct Derivation
+1. **Rearrange $Y(s)$:**
+   $$Y(s)(s^2 + 5s + 6) = s + 5 + \frac{1}{s} = \frac{s^2 + 5s + 1}{s}$$
+   $$Y(s) = \frac{s^2 + 5s + 1}{s(s^2 + 5s + 6)} = \frac{s^2 + 5s + 1}{s(s+2)(s+3)}$$
+2. **Partial Fraction Expansion:**
+   $$Y(s) = \frac{A}{s} + \frac{B}{s+2} + \frac{C}{s+3}$$
+   - $A = \left. \frac{s^2 + 5s + 1}{(s+2)(s+3)} \right|_{s=0} = \frac{1}{6}$
+   - $B = \left. \frac{s^2 + 5s + 1}{s(s+3)} \right|_{s=-2} = \frac{4 - 10 + 1}{(-2)(1)} = \frac{-5}{-2} = \frac{5}{2}$
+   - $C = \left. \frac{s^2 + 5s + 1}{s(s+2)} \right|_{s=-3} = \frac{9 - 15 + 1}{(-3)(-1)} = \frac{-5}{3} = -\frac{5}{3}$
+   
+   Thus, correct $Y(s)$:
+   $$Y(s) = \frac{1/6}{s} + \frac{5/2}{s+2} - \frac{5/3}{s+3}$$
+3. **Inverse Laplace Transform:**
+   $$y(t) = \left[ \frac{1}{6} + \frac{5}{2}e^{-2t} - \frac{5}{3}e^{-3t} \right] u(t)$$
+4. **Stability Verification via Pole Locations:**
+   - Characteristic equation poles are roots of $s^2 + 5s + 6 = 0 \implies s = -2$ and $s = -3$.
+   - Since both poles lie strictly in the left-half of the s-plane ($\text{Re}(s) < 0$), the system is **BIBO stable**.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never write final answers directly from memory without showing unilateral derivative expansion formulas ($\mathcal{L}\{y'(t)\} = sY(s) - y(0^-)$).
+  2. Always explicitly compute partial fraction residues ($A, B, C$) rather than guessing coefficients.
+  3. Verify initial conditions ($y(0^+)$ and $y'(0^+)$) against the derived time-domain expression to catch arithmetic slips.
+- **Full-Marks Blueprint:** Unilateral Laplace expansion with ICs $\rightarrow$ Combine into single rational function $\rightarrow$ Partial fraction expansion with residues $\rightarrow$ Inverse transform with $u(s)$ $\rightarrow$ State pole locations and confirm strict left-half plane containment.
+- **5-Min Drill:** Practice 3 successive unilateral Laplace differential equation problems with non-zero initial conditions, explicitly showing the substitution of $y(0^-)$ and $y'(0^-)$.
+
+---
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

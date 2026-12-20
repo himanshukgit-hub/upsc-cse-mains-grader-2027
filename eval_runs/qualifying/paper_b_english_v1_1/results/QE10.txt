@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (Question provided).
+- **3. Complete Submission (`pending - incomplete submission`):** `3a: Yes` (marked complete), `3b: Yes` (concluded).
+- **4. Topic Match (`off_topic`):** Asked = `Media Literacy in the Age of Disinformation` | Answer = `Media Literacy in the Age of Disinformation` | Match = `Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~435 words (Slightly under-length, but structured in continuous prose paragraphs without abrupt cutoff).
+- **Sub-Parts Attempted:** 1 essay (Media literacy, echo chambers, platform regulation, vernacular vulnerability, conclusion).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = N/A`
+  - `VerbatimLifting = N/A`
+  - `PervasiveGrammar = No` (Minor grammar/article slips present, but syntax is coherent).
+  - `OmittedSubPart = No`
+  - `Tier = Good` (Solid structure, good analytical breakdown of algorithms and platform responsibility, marred only by minor preposition/article lapses).
+- **Active Cap:** `62.0 / 100` (Good band upper limit).
+- **Final Score:** **`54.0 / 100`** *(Good — Solid essay with clear structure and relevant arguments, limited by minor grammatical slips and being somewhat under the 600-word mark).*
+- **Breakdown:** 
+  - Demand & Relevance (`13.5 / 25`)
+  - Structure & Coherence (`12.0 / 20`)
+  - Grammar & Mechanics (`15.0 / 30`)
+  - Vocabulary & Register (`8.0 / 15`)
+  - Depth & Examples (`5.5 / 10`)
+- **Tags (`02`):** `[Essay Under-Length / No Conclusion]` (Moderate: ~435 words vs ~600 target; conclusion is present but brief).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Clean hook and thesis statement. Sets up the essay's scope effectively.
+- **Body Paragraph 1 (Source Verification):** Logical focus on individual verification and institutional integration. Good flow.
+- **Body Paragraph 2 (Echo Chambers & Algorithms):** Clear analysis of engagement-driven incentives and ideological polarization.
+- **Body Paragraph 3 (Platform Accountability & Regulation):** Addresses systemic solutions (content moderation vs. free speech). Well-balanced argument.
+- **Body Paragraph 4 (Vernacular Vulnerability & Errors):** 
+  - *Grammar Slip:* *"In the India..."* (Incorrect article usage; remove "the").
+  - *Grammar Slip:* *"One of the major challenge is..."* (Should be *challenges*, as it follows "One of the").
+- **Conclusion:** Summarizes the thesis well, though the prose is slightly repetitive (*"media literacy is both a boon and a necessity"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Correction 1:** *"In the India, rural and first-time internet users..."* $\rightarrow$ **"In India, rural and first-time internet users..."**
+- **Correction 2:** *"One of the major challenge is that..."* $\rightarrow$ **"One of the major challenges is that..."**
+- **Model Paragraph Expansion (Targeting ~600w depth):** Expanding on vernacular fact-checking mechanisms (e.g., WhatsApp tiplines, community radio) would elevate the depth score from Good to Distinction.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Eliminate Indian-English Preposition/Article Slips:** Watch out for superfluous articles (*"in the India"*) and pluralization rules (*"one of the challenges"*).
+  2. **Expand Word Count toward ~550–600 Words:** Elaborate slightly more on concrete institutional examples or case studies to avoid feeling truncated.
+  3. **Vary Vocabulary:** Avoid repeating phrases like *"media literacy is both a boon and..."* in the conclusion.
+- **5-Min Drill:** `#1 Tag: [Essay Under-Length / No Conclusion]` — Practice writing timed 600-word essays with structured sub-headings or clear signposts to ensure adequate depth and length before the UPSC exam bell rings.
+
+---
+
+JSON Math Check: Final_Score=54.0, Max=100 -> target_r=(54.0/100)*4 = 2.16
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.16},{"criterion":"accuracy","weight":20,"rating":2.16},{"criterion":"analysis","weight":25,"rating":2.16},{"criterion":"evidence","weight":15,"rating":2.16},{"criterion":"clarity","weight":10,"rating":2.16},{"criterion":"synthesis","weight":5,"rating":2.16}]}
+```

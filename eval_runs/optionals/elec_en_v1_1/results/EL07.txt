@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Clear text submission).
+- **Gate 2 (Question Available):** `No` (Question text and values are fully specified).
+- **Gate 3 (Complete Submission):** `3a: Yes` (Candidate stated: *"This is the complete submission."`), `3b: Yes` (Clean derivation presented).
+- **Gate 4 (Topic Match & Fabrication Guard):** Asked = `Single-phase fully controlled bridge rectifier (Power Electronics, P1-B)` | Answer = `Derivation of V_0, numerical substitution for V_0` | Match = `Yes`. (Valid Electrical Engineering power electronics derivation).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Paper I, Section B (`Power Electronics & Electric Drives`).
+- **Topic:** Single-Phase Fully Controlled Bridge Rectifier ($RL$ load, continuous conduction).
+- **Marks:** `10M` (Sub-parts: Derive $V_0$, calculate $I_0$, calculate input power factor).
+- **Audit:** The candidate correctly states the conduction intervals, derives the average output voltage formula $V_0 = \frac{2V_m}{\pi}\cos\alpha$, and computes $V_0 = 179.33\text{ V}$. However, the candidate **omits** calculating $I_0$ and the input power factor (pf), thus violating **Guardrail #2 (Omitted Sub-Part)**. Furthermore, no circuit diagram or $v_o, i_s$ waveforms were provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Capped / Omitted Sub-Part)*
+- **Breakdown:** Demand = `1.5/2.5`, Accuracy = `1.5/2.0`, Analysis = `1.0/2.5`, Evidence = `0.5/1.5`, Clarity = `0.3/1.0`, Synthesis = `0.2/0.5`.
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Diagram / Waveforms]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Derivation of $V_0$:**
+   $$\frac{1}{\pi}\int_{\alpha}^{\pi+\alpha} V_m\sin(\omega t)\,d(\omega t) = \frac{V_m}{\pi}[-\cos(\omega t)]_{\alpha}^{\pi+\alpha} = \frac{2V_m}{\pi}\cos\alpha$$
+   *Correct derivation.*
+2. **Numerical Substitution:**
+   $$V_m = \sqrt{2} \times 230 = 325.27\text{ V}$$
+   $$V_0 = \frac{2 \times 325.27}{\pi}\cos(30^\circ) = 207.073 \times 0.8660 = 179.33\text{ V}$$
+   *Accurate arithmetic.*
+3. **Omitted Sub-Parts ($I_0$ and Input Power Factor):**
+   - Candidate failed to compute $I_0 = V_0 / R = 179.33 / 10 = 17.93\text{ A}$.
+   - Candidate failed to compute input power factor $\text{pf} = \frac{P}{S} = \frac{V_0 I_0}{V_s I_s} = \frac{2\sqrt{2}}{\pi}\cos\alpha = 0.780$ lagging.
+
+---
+
+### 4. Exact Correct Derivation (Completing the Missing Parts)
+- **Calculation of $I_0$:**
+  Given $R = 10\,\Omega$ and continuous ripple-free $I_0$:
+  $$I_0 = \frac{V_0}{R} = \frac{179.33\text{ V}}{10\,\Omega} = 17.93\text{ A}$$
+- **Calculation of Input Power Factor:**
+  For a fully controlled bridge rectifier with continuous $I_0$, the source current $i_s$ is a square wave of amplitude $I_0$ and duration $\pi$ with phase shift $\alpha$.
+  RMS source current $I_s = I_0 = 17.93\text{ A}$.
+  Active power $P = V_0 I_0 = 179.33 \times 17.93 = 3216.3\text{ W}$.
+  Apparent power $S = V_s I_s = 230 \times 17.93 = 4123.9\text{ VA}$.
+  $$\text{Power Factor (pf)} = \frac{P}{S} = \frac{3216.3}{4123.9} = 0.780 \text{ lagging}$$
+  *(Alternatively, $\text{pf} = \frac{I_{s1}}{I_s}\cos\alpha = \frac{2\sqrt{2}/\pi I_0}{I_0}\cos(30^\circ) = \frac{2\sqrt{2}}{\pi}\cos(30^\circ) = 0.780$)*.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always read all sub-parts of the question before writing (`Calculate $I_0$` and `input power factor` were left blank).
+   - Draw the bridge rectifier circuit and input/output waveforms ($v_o, i_s$) to secure full presentation marks.
+   - Explicitly state final answers with units inside a boxed region (`Final Answer: ...`).
+2. **Full-Marks Blueprint (`10/10`):** Circuit diagram $\to$ Derivation of $V_0$ via integral $\to$ Substitution $V_m$ and $\alpha \to$ Computation of $I_0 = V_0/R \to$ Derivation/computation of input power factor $\text{pf} = \frac{2\sqrt{2}}{\pi}\cos\alpha \to$ Boxed answers with units.
+3. **5-Min Drill (Sub-Part Completeness):** Practice solving 3-part power electronics numericals (Voltage $\to$ Current $\to$ Power/pf/Harmonics) under a 6-minute timer.
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

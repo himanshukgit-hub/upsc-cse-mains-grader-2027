@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (clean candidate text).
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (Candidate answer provided and marked complete).
+4. **Topic Match:** Yes (`Asked = Oxygen-Hemoglobin Dissociation Curve & Bohr effect | Answer = Sigmoid curve, positive cooperativity, plateau/steep slope, Bohr effect factors & rightward shift | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Paper I, Section A (Human Physiology / Biochemistry).
+- **Topic:** Oxygen-Hemoglobin Dissociation Curve & Bohr Effect.
+- **Marks/Word Limit:** `10 Marks` / `150 Words`.
+- **Directive:** Explain Mechanism & Physiological Significance.
+- **Sub-Parts Audited:** (1) Sigmoid curve & positive cooperativity (`Yes`); (2) Plateau vs. steep unloading regions (`Yes`); (3) Bohr effect triggers and physiological shift (`Yes`).
+- **Visuals / Equations / Pathways:** Labeled diagram omitted (`[Missing Diagram / Flowchart]`), quantitative $P_{50}$ value (`26.8 mmHg`) omitted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Interview-Grade)*
+- **Breakdown:** 
+  - Braced against Topper ceiling (`7.0–7.5`) due to missing ASCII/schematic diagram and quantitative $P_{50}$ parameters.
+  - Accurate physiological mechanics without fabrication.
+- **Pitfall Tags:** 
+  - `[Missing Diagram / Flowchart]` — Prose-only response lacking a sketch of the sigmoid curve, axes ($pO_2$ vs $\% SaO_2$), and shift arrows.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines the axes of the $O_2$-$Hb$ curve and correctly identifies the physiological basis of its sigmoid shape through positive cooperativity (T-state to R-state transition).
+- **Body:** Correctly contrasts the functional significance of the upper flat plateau (pulmonary safety margin for loading at alveolar $pO_2 \approx 100\text{ mmHg}$) with the steep lower portion (efficient tissue unloading at $pO_2 \approx 20–40\text{ mmHg}$). The explanation of the Bohr effect clearly lists the physiological triggers ($\uparrow pCO_2, \uparrow H^+/\downarrow pH, \uparrow \text{temperature}, \uparrow 2,3\text{-BPG}$) and correctly specifies the rightward shift and enhanced tissue unloading.
+- **Conclusion:** Concisely summarizes the homeostatic integration between pulmonary ventilation and peripheral tissue metabolic demand.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **$P_{50}$ Parameter:** Mentioning the standard $P_{50}$ value ($26.8\text{ mmHg}$ or $\approx 27\text{ mmHg}$) as the partial pressure at which hemoglobin is $50\%$ saturated.
+2. **Haldane Effect Contrast:** Briefly linking the Bohr effect in tissues to the Haldane effect in the lungs ($O_2$ binding promoting $CO_2$ unloading).
+3. **Fetal Hemoglobin ($\text{HbF}$) Shift:** Noting that $\alpha_2\gamma_2$ lacks $2,3\text{-BPG}$ binding sites, causing a physiological left-shift for maternal-fetal oxygen transfer.
+4. **Clean ASCII Schematic:** A quick `pO2 vs %SaO2` coordinate sketch showing the normal sigmoid curve and rightward Bohr shift.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a neat ASCII line diagram of the sigmoid curve with axes labeled ($pO_2$ on X-axis, $\% SaO_2$ on Y-axis).
+  2. Quote the exact $P_{50}$ baseline value ($26.8\text{ mmHg}$).
+  3. Differentiate allosteric modulators clearly (e.g., how protons protonate specific amino acid residues to stabilize the T-state via salt bridges).
+- **Topper Skeleton:**
+  1. **Definition & Shape:** Axes, sigmoid curve, cooperative binding ($n_H \approx 2.8$).
+  2. **Physiological Zones:** Plateau ($60–100\text{ mmHg}$) vs. Steep slope ($20–40\text{ mmHg}$).
+  3. **Bohr Effect:** Mechanism ($\uparrow H^+$ binds His HC3, stabilizing T-state), right shift ($\Delta P_{50}$).
+  4. **Clinical Bridge:** Carbon monoxide poisoning (hyperbolic curve + left shift + reduced unloading) or altitude adaptation ($2,3\text{-BPG}$ upregulation).
+- **Next-Attempt Drill (5 Min):** Practice drawing the $O_2$-$Hb$ dissociation curve from memory, labeling the $P_{50}$ point, and drawing right (exercise/Bohr) and left (fetal Hb/alkalosis) shift vectors in 45 seconds.
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+
+```json
+{"status":"rated","paper":"MED-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

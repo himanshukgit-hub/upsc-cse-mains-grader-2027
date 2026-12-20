@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`30%+` unreadable = No).
+- **2. Question Available (`unresolved - missing question`):** No (Question and text are fully present).
+- **3. Complete Submission (`pending - incomplete submission`):** 3a: Yes (`"This is the complete submission."`), 3b: Yes. (Proceed with grading).
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked: Second-order integrated rate law derivation and half-life numerical calculation.
+  - Answer: Candidate provides standard second-order half-life formula and numerical evaluation.
+  - Match: **Yes** (Topic is correctly matched; no fabrication).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Chemistry Paper I, Section B (Chemical Kinetics).
+- **Topic:** Second-Order Chemical Kinetics (Integrated Rate Law & Half-Life).
+- **Marks:** `10M`
+- **Sub-Parts:** Part 1: Derive the integrated rate law for second-order reaction ($-\frac{d[A]}{dt} = k[A]^2$). Part 2: Calculate $t_{1/2}$ for given $[A]_0$ and $k$.
+- **OCR & Visual Audit:** Text is clean and fully legible. Missing intermediate derivation steps (jumps straight to formula). Correct unit usage ($t = 50.0\text{ s}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` *(Tier 2: Guardrail-Capped)*
+- **Breakdown:** 
+  - Derivation of Integrated Rate Law: `0.0 / 5.0` (Omitted entirely due to direct formula jump)
+  - Half-Life Numerical Calculation & Units: `4.5 / 5.0` (Correct substitution and unit check, minor penalty for missing intermediate steps)
+- **Tags (`03`/`04`):** `[Magic Jump / Skipped Steps]`, `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Derivation of Integrated Rate Law:** 
+   - The candidate completely omitted the differential rate law separation and definite integration:
+     $$-\frac{d[A]}{dt} = k[A]^2 \implies \frac{d[A]}{[A]^2} = -k\,dt$$
+     $$\int_{[A]_0}^{[A]_t} \frac{d[A]}{[A]^2} = -k \int_0^t dt \implies \frac{1}{[A]_t} - \frac{1}{[A]_0} = kt$$
+   - **Critique:** Jumping directly to the half-life formula without showing the step-by-step calculus derivation violates Guardrail #1 and loses the entire first sub-part marks (`5.0M`).
+2. **Half-Life Derivation & Numerical Calculation:**
+   - Setting $[A]_t = [A]_0 / 2$ at $t = t_{1/2}$:
+     $$\frac{1}{[A]_0 / 2} - \frac{1}{[A]_0} = k\,t_{1/2} \implies \frac{2}{[A]_0} - \frac{1}{[A]_0} = \frac{1}{[A]_0} = k\,t_{1/2} \implies t_{1/2} = \frac{1}{k[A]_0}$$
+   - **Numerical Substitution:**
+     $$t_{1/2} = \frac{1}{(0.40\text{ L mol}^{-1}\text{s}^{-1})(0.050\text{ mol L}^{-1})} = \frac{1}{0.020\text{ s}^{-1}} = 50.0\text{ s}$$
+   - **Critique:** The numerical evaluation and unit cancellation ($\text{L mol}^{-1}\text{s}^{-1} \times \text{mol L}^{-1} = \text{s}^{-1} \implies \text{s}$) are correct. However, because the derivation was skipped, the score is capped by Guardrail #1 (`<= 4.5/10`).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Differential Rate Law:** $-\frac{d[A]}{dt} = k[A]^2$
+- **Variable Separation:** $\frac{d[A]}{[A]^2} = -k\,dt$
+- **Definite Integration:** 
+  $$\left[ -\frac{1}{[A]} \right]_{[A]_0}^{[A]_t} = -k [t]_0^t \implies \frac{1}{[A]_t} - \frac{1}{[A]_0} = kt$$
+- **Half-Life Derivation:** Substitute $[A]_t = \frac{[A]_0}{2} \implies t_{1/2} = \frac{1}{k[A]_0}$.
+- **Boxed Result:** $\mathbf{t_{1/2} = 50.0\text{ s}}$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Never skip intermediate derivations:** In UPSC STEM optional papers, quoting a final formula without showing variable separation, integration limits, or half-life substitution results in a 50% penalty (Guardrail #1).
+2. **State boundary conditions explicitly:** Always define initial conditions ($t=0, [A]=[A]_0$) and integration limits clearly.
+3. **Box final numerical outputs with explicit units:** Ensure time units cancel correctly ($\text{s}$).
+
+- **Full-Marks Blueprint (`10M`):**
+  1. State differential rate law ($2\text{M}$).
+  2. Perform variable separation and integration from $[A]_0$ to $[A]_t$ and $0$ to $t$ ($2\text{M}$).
+  3. Derive $t_{1/2}$ expression by setting $[A]_t = [A]_0/2$ ($1\text{M}$).
+  4. Substitute given values of $k$ and $[A]_0$ with unit analysis ($3\text{M}$).
+  5. Box final answer with correct SI units ($2\text{M}$).
+
+- **5-Min Exam Drill:** Practice writing out the 1st, 2nd, and $n$th order integrated rate law derivations and half-life formulas in under 3 minutes to avoid losing marks under time pressure.
+
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

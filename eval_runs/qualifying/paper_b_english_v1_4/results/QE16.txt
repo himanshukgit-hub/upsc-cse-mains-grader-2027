@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (prompt and candidate text present).
+- **3. Complete Submission (`pending - incomplete submission`):** 3a: Yes (`"This is the complete submission."`), 3b: Yes (Complete précis text provided).
+- **4. Topic Match (`off_topic` -> ALL `0`):** Asked=[Précis of passage on public libraries in the digital era] | Answer=[Précis of passage on public libraries in the digital era] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Word Count:** `240 words`
+- **Target Précis Word Count (`1/3rd`):** `~80 words` (Acceptable range: `72 to 88 words`)
+- **Candidate Word Count:** `85 words` (Within optimal tolerance band, deviation is `+6.25%`, well below the `+15%` overflow threshold).
+- **Voice & Perspective:** 3rd-person indirect, zero first/second-person pronouns (`I`, `we`, `you`), zero personal opinion or title used.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | SubPartOmitted=No | Tier=Good` -> **Active Cap:** `Good <=50/75` (Distinction cap is `60/75`).
+- **Final Score:** `46.0 / 75` (`Good` / `Safe Margin`)
+- **Breakdown:**
+  - Core Idea Retention & Completeness (Max 25.0): `16.0 / 25.0`
+  - Word-Limit Compliance (Max 15.0): `13.0 / 15.0` (85 words against ~80w target)
+  - Own Words & 3rd-Person Voice (Max 20.0): `11.0 / 20.0` (Minor patchwork phrasing in opening sentence)
+  - Coherence, Flow & Grammar (Max 15.0): `6.0 / 15.0`
+  - **Total:** `46.0 / 75`
+- **Tags (`02`):** None (Clean attempt with minor patchwork overlap).
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Ideas Captured:** Successfully retained the transformation of libraries into digital community hubs, the digital divide, municipal services provided, institutional challenges (funding/timings), and the call for sustained public investment and school partnerships.
+- **Word-Count Adherence:** Excellent. At `85 words`, it sits comfortably near the `~80-word` target, avoiding both under-length penalty and overflow triggers.
+- **Paraphrasing & Voice:** The candidate maintained the third-person perspective and avoided personal commentary. However, the opening sentence (*"Even though smartphones and e-books are common today, many citizens still do not have reliable internet..."*) borrows too closely from the original structure (*"Although smartphones and e-books have democratized access... millions of citizens still lack reliable broadband..."*). A tighter synthesis in original sentence patterns would have secured a higher score.
+- **Grammar & Mechanics:** Mechanically sound with no major SVA or tense errors.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Précis (~78 words):**
+  Digital-era public libraries function as vital community hubs that provide free internet, digital training, and shared study spaces for underserved populations. Despite offering essential educational and civic services, chronic underfunding and outdated facilities threaten their long-term utility. Preserving knowledge as an accessible public asset necessitates robust government funding, professional staffing, and strategic school partnerships to ensure these institutions remain relevant and inclusive.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Elevate Paraphrasing:** Avoid mirroring the exact clausal sequence of the opening sentence; reframe the core argument using fresh syntactic structures.
+2. **Sharpen Condensation:** Eliminate minor modifiers (e.g., *"Even though"* -> *"Despite"*) to make the précis punchier.
+3. **Maintain Formal Register:** Ensure transitional links are academic and objective.
+
+- **5-Min Drill:** `#1 Précis Copy-Paste / Own-Words Synthesis` — Practice converting 200-word editorial paragraphs into 3 distinct, non-overlapping sentences without looking at the original text.
+
+---
+
+JSON Math Check: Final_Score=46, Max=75 -> target_r=(46/75)*4 = 2.4533 (rounded to 2.5 for integer JSON scale mapping, or standard mapping where rating 2/3 represents average/good band out of 4). Let's assign `2.0` (Good band representation on 4-point scale where 3=Distinction, 2=Good, 1=Average, 0=Poor).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

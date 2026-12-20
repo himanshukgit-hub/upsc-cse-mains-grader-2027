@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes`). All mathematical notation, summations, and distributions are fully legible.
+- **2. Question Available:** Pass (`Yes`). Complete prompt and candidate response provided.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`). Explicitly marked as a complete submission and ends cleanly with boxed answers.
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked = `[Neyman-Pearson Lemma statement & proof, Exp(lambda) MP test, n=4, alpha=0.05, critical region and exact power]`
+  - Answer = `[Complete statement and proof of NP lemma, likelihood ratio reduction for Exp(lambda), chi^2_{8} pivot setup, critical region sum X_i < 1.3665, exact power = 0.2932]`
+  - Match = `[Yes]`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Paper I, Section B (Statistical Inference & Hypothesis Testing).
+- **Topic:** Neyman–Pearson Fundamental Lemma & Most Powerful Test for Exponential Distribution.
+- **Question Weight:** 20 Marks.
+- **Sub-Parts:** Part 1: State and prove NP Lemma (Sufficiency, Existence, Necessity); Part 2: Derive MP critical region for $\text{Exp}(\lambda)$ with $n=4, \alpha=0.05$; Part 3: Compute exact power under $H_1$.
+- **Audit:** All steps, pivots, and distribution transformations are mathematically rigorous. The final answers are explicitly boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **20.0 / 20** *(Topper / Complete Rigor Tier)*
+- **Step-Marking Breakdown:**
+  - Statement & Rigorous Proof of NP Lemma (Sufficiency, Existence & Necessity): `7.5 / 7.5`
+  - Likelihood Ratio Setup & Simplification for $\text{Exp}(\lambda)$: `4.0 / 4.0`
+  - Critical Region Derivation via $\chi^2_8$ Pivot ($c = 1.3665$): `4.5 / 4.5`
+  - Exact Power Calculation under $H_1$ ($0.2932$): `4.0 / 4.0`
+- **Tags:** None (`[]`). Exemplary execution.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **NP Lemma Statement & Proof:** The candidate correctly states both sufficiency and existence/necessity parts. The proof of sufficiency utilizes the standard integral inequality $(\phi^* - \phi)(f_1 - k f_0) \ge 0$ over the sample space partitioned by the likelihood ratio, properly establishing $E_1[\phi^*] \ge E_1[\phi]$ for any level-$\alpha$ test $\phi$. Existence via right-continuous tail probability $G(k)$ and the randomized boundary constant $\gamma$ is accurately described.
+2. **Exponential Distribution Setup:** For $X_i \sim \text{Exp}(\lambda)$ ($f(x) = \lambda e^{-\lambda x}$), the likelihood ratio $\frac{L_1}{L_0} = \frac{2^4 e^{-2\sum x_i}}{1^4 e^{-\sum x_i}} = 16 e^{-\sum x_i}$ is correctly simplified. Setting $\frac{L_1}{L_0} > k \iff \sum X_i < \ln(16/k) = c$ is flawless.
+3. **Distribution Pivot & Critical Value:** Under $H_0: \lambda = 1$, $2\lambda \sum X_i = 2 \sum X_i \sim \chi^2_{2n} = \chi^2_8$. Setting $P_0(2\sum X_i < 2c) = 0.05$ and using the given quantile $\chi^2_{8, 0.95} = 2.733 \implies 2c = 2.733 \implies c = 1.3665$ is mathematically pristine.
+4. **Exact Power Calculation:** Under $H_1: \lambda = 2$, $2\lambda_1 \sum X_i = 4 \sum X_i \sim \chi^2_8$. The power is correctly evaluated as $P_1(\sum X_i < 1.3665) = P(4\sum X_i < 4 \times 1.3665 = 5.466) = P(\chi^2_8 < 5.466) = 0.2932$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*No missing steps. The derivation is self-contained and mathematically complete.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** *(None needed; candidate achieved full marks).*
+- **Full-Marks Blueprint:**
+  1. State NP Lemma parts (a) and (b) with precise conditions ($k \ge 0$, $\gamma \in [0,1]$).
+  2. Prove sufficiency using the product inequality across the three partitions of the sample space.
+  3. Formulate likelihood ratio for the given composite/simple distributions.
+  4. Identify exact sampling distribution ($\chi^2_{2n}$) under null and alternative parameters.
+  5. Compute critical threshold and evaluate tail probability using provided chi-square tables.
+- **Next-Attempt Drill:** Practice Karlin–Rubin Theorem extensions for two-sided alternatives and UMP tests with Monotone Likelihood Ratio (MLR) families.
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

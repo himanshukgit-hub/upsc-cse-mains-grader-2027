@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text response (`pending - illegible` = No).
+2. **Question Available:** Prompt clearly states Question 5a and candidate response (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and candidate provides a conclusion (`3a: Yes, 3b: Yes` = Yes).
+4. **Topic Match:** Question asks to contrast BCG Matrix with GE-McKinsey 9-Cell Matrix. Candidate discusses BCG and GE-McKinsey matrices (`Match=Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section B (Strategic Management & Corporate Portfolio).
+- **Topic:** Corporate Portfolio Models (BCG Growth-Share Matrix vs. GE–McKinsey 9-Cell Matrix).
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Contrast.
+- **Sub-Parts:** Single integrated conceptual contrast between BCG and GE-McKinsey.
+- **Audit:** Clean comparative markdown table contrasting axes, cells, and limitations, supported by a concise critique. No formula fabrication; excellent structural precision.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` (Good Tier; clamped to `6.0/10` because it lacks a 2025–27 Indian corporate portfolio restructuring case, such as ITC's hotel demerger or Tata/Air India multi-brand rationalization).
+- **Breakdown:** 
+  - Demand Fulfillment & Conceptual Accuracy: `6.0 / 10`
+  - Analytical Rigor & Comparison: `6.0 / 10`
+  - Structure & Formatting (Table utilized): `6.5 / 10`
+- **Tags (`03`):** `[Missing P1-P2]`, `[Stale Case / Regime]` (lacks contemporary Indian corporate portfolio restructuring application).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines the core objective of portfolio allocation matrices (allocating scarce capital across SBUs) and introduces the axis of differentiation (metric granularity).
+- **Body / Comparative Matrix:** The markdown comparison table is crisp, contrasting axes (*Market Growth $\times$ Relative Market Share* vs. *Industry Attractiveness $\times$ Business Unit Strength*), cell structures (*4 quadrants* vs. *9 cells*), and primary limitations. 
+- **Critique & Conclusion:** Soundly critiques BCG's reductionist single-metric assumption (cash-flow proxy via relative market share) against GE-McKinsey's multi-factor weighted scoring. However, it misses the **P1↔P2 bridge** (connecting portfolio cash-flow allocation to **P1 WACC / capital-budgeting NPV** hurdles) and contemporary Indian corporate context.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Multi-Factor Dimensions:** Explicitly detailing how GE-McKinsey replaces BCG's binary market share with composite indices (market size, growth rate, profitability, regulatory barriers).
+2. **P1↔P2 Financial Bridge:** Linking BCG's "Cash Cow -> Question Mark" cash-flows to **P1 WACC and Capital Budgeting (NPV/IRR)** capital rationing constraints.
+3. **Indian Corporate Grounding (`10`):** Citing **ITC Ltd's portfolio restructuring** (demerging capital-heavy hotels to boost ROIC while retaining high-margin FMCG) as a practical validation of GE-McKinsey's multi-factor portfolio re-allocation.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add an explicit mention of McKinsey 7S or WACC discipline to anchor financial rigor.
+  2. Include a contemporary Indian corporate example (e.g., ITC hotel demerger or Tata portfolio synergy).
+  3. Expand slightly on the strategic prescriptions (*Invest/Grow vs. Harvest/Divest*).
+- **Matrix / Quant Blueprint:** 
+  - BCG: Growth (High/Low) $\times$ Share (High/Low) $\rightarrow$ Star, Cow, ? , Dog.
+  - GE-McKinsey: Attractiveness (High/Med/Low) $\times$ Strength (High/Med/Low) $\rightarrow$ 9-Cell multi-factor matrix.
+- **5-Min Drill:** `#1 Tag: [Stale Case / Regime]` — Always tie portfolio matrix choice to Indian conglomerates navigating capital allocation under regulatory and economic shifts.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

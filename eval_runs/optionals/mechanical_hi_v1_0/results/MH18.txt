@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** स्पष्ट, सुपाठ्य उत्तर (`No` अपठनीयता)।
+- **Question Available:** प्रश्न उपलब्ध है (`No` लापता नहीं)।
+- **Complete Submission:** `3a: Yes`, `3b: Yes` (पूर्ण उत्तर प्रस्तुत किया गया है)।
+- **Topic Match & Fabrication Guard:** `Asked=[1-DOF damped machine foundation vibration, FBD, steady-state response derivation, omega_n, zeta, X, phi, TR] | Answer=[Complete derivation, FBD description, parameters, steady-state amplitude, phase angle, transmissibility, isolation check] | Match=Yes` (सटीक विषय मिलान)।
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **प्रश्नपत्र / खंड:** प्रश्नपत्र I (खंड A: मशीन सिद्धांत एवं कंपन / TOM & Vibrations)
+- **प्रश्न प्रकार / अंक:** Q4b, **20 अंक**
+- **ऑडिट:** उम्मीदवार ने मुक्त पिंड आरेख (FBD) का विवरण, गति समीकरण, सभी प्राचल ($\omega_n, \zeta, r$), स्थायी-अवस्था आयाम ($X$), कला-पश्चता ($\phi$), बल पारगम्यता ($TR$), तथा विमाहीन पृथक्करण स्थिति ($r > \sqrt{2}$) को पूर्ण स्पष्टता, सही SI मात्रकों और बॉक्स-उत्तर के साथ हल किया है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** **19.5 / 20** (Tier 5: टॉपर स्तर)
+- **Breakdown:** 
+  - FBD व गति समीकरण स्थापना: `4.0 / 4.0`
+  - प्रणाली प्राचल ($\omega_n, \zeta, r$): `4.0 / 4.0`
+  - स्थायी-अवस्था अनुक्रिया व्युत्पत्ति व आयाम ($X$): `4.0 / 4.0`
+  - कला-पश्चता ($\phi$) एवं पारगम्यता ($TR$): `4.5 / 4.0` (अतिरिक्त पृथक्करण जांच सहित)
+  - विमाहीन/सीमांत जांच एवं बॉक्स-उत्तर: `3.0 / 3.0`
+- **Tags:** कोई त्रुटि नहीं (`None`)
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना एवं आरेख:** FBD में द्रव्यमान ($m$), स्प्रिंग बल ($kx$), अवमंदक बल ($c\dot{x}$) और उत्तेजना बल ($F_0\sin\omega t$) की दिशाओं का सटीक उल्लेख। न्यूटन के द्वितीय नियम से गति समीकरण:
+   $$m\ddot{x} + c\dot{x} + kx = F_0\sin(\omega t)$$
+2. **मूल समीकरण एवं प्राचल:** 
+   - $\omega_n = \sqrt{6250/10} = 25\text{ rad/s}$ ($f_n = 3.979\text{ Hz}$) — **सटीक**।
+   - $c_c = 2\sqrt{km} = 500\text{ N.s/m}$, $\zeta = 100/500 = 0.20$ — **सटीक**।
+   - $r = 50/25 = 2.0$ — **सटीक**।
+3. **स्थायी-अवस्था आयाम एवं कला:**
+   - $X_{st} = 50/6250 = 0.008\text{ m} = 8.0\text{ mm}$।
+   - हर $D = \sqrt{(1-2^2)^2 + (2 \times 0.2 \times 2)^2} = \sqrt{9 + 0.64} = 3.1048$।
+   - $X = 8.0 / 3.1048 = 2.5766\text{ mm}$ — **सटीक**।
+   - कला-पश्चता $\tan\phi = \frac{0.4}{-3} \implies \phi = 180^\circ - \tan^{-1}(0.1333) = 165.07^\circ$ ($r > 1$ हेतु द्वितीय चतुर्थांश) — **उत्कृष्ट**।
+4. **पारगम्यता एवं पृथक्करण:**
+   - $TR = \frac{\sqrt{1 + (0.8)^2}}{3.1048} = \frac{1.2806}{3.1048} = 0.4125$ — **सटीक**।
+   - पृथक्करण शर्त $r = 2.0 > \sqrt{2} \implies TR < 1$ की भौतिक व्याख्या — **टॉपर स्तर**।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+उम्मीदवार का उत्तर पूर्णतः त्रुटिरहित और मानक इंजीनियरिंग पद्धतियों के अनुरूप है। किसी भी मध्यवर्ती चरण या आरेख की कमी नहीं है।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:** 
+  1. पाठ्य आधारित FBD के स्थान पर रेखाचित्रीय FBD (Rough sketch) बनाने का अभ्यास करें।
+  2. कला-पश्चता में चतुर्थांश निर्धारण को एक छोटी सी आरेखीय टिप्पणी द्वारा और अधिक स्पष्ट किया जा सकता है।
+  3. संख्यात्मक मानों को 3 दशमलव स्थानों तक स्थिर रखें।
+- **खाका (Structure):** FBD $\rightarrow$ Governing DE $\rightarrow$ Parameters ($\omega_n, \zeta, r$) $\rightarrow$ Steady-state Amplitude $X$ $\rightarrow$ Phase Angle $\phi$ $\rightarrow$ Transmissibility $TR$ $\rightarrow$ Isolation Check $\rightarrow$ Box Answer.
+- **5-मिनट अभ्यास:** $r = \sqrt{2}$ पर $TR = 1$ होने की स्थिति और आनुनाद ($r = 1$) पर पारगम्यता $TR = \frac{\sqrt{1+(2\zeta)^2}}{2\zeta}$ के सूत्र का पुनरावलोकन करें।
+
+---
+
+JSON Math Check: Final_Score=19.5, Max=20 -> target_r=(19.5/20)*4 = 3.90
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.90},{"criterion":"accuracy","weight":20,"rating":3.90},{"criterion":"analysis","weight":25,"rating":3.90},{"criterion":"evidence","weight":15,"rating":3.90},{"criterion":"clarity","weight":10,"rating":3.90},{"criterion":"synthesis","weight":5,"rating":3.90}]}
+```

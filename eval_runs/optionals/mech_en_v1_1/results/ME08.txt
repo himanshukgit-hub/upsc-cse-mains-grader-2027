@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text candidate answer. (`Yes`)
+- **Question Available:** Prompt contains full question and student response. (`Yes`)
+- **Complete Submission:** `3a: Yes` (explicitly stated: "This is the complete submission."), `3b: Yes` (clean end). (`Yes`)
+- **Topic Match & Fabrication Guard:** Asked: R134a VCRS (5 TR), $p\text{–}h$ sketch, mass flow rate, compressor power, $\text{COP}_R$, and Carnot comparison | Answer: Computes TR conversion, RE, mass flow rate, compressor power, and $\text{COP}_R$. | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section B (Refrigeration & Air-Conditioning).
+- **Topic:** Vapour Compression Refrigeration System (VCRS) Cycle Performance.
+- **Marks:** 15M.
+- **Directive:** Sketch $p\text{–}h$ diagram, compute refrigerant mass flow rate, compressor power, $\text{COP}_R$, and compare against Carnot COP.
+- **Sub-Parts:** 
+  1. $p\text{–}h$ diagram sketch (Omitted).
+  2. Refrigerant mass flow rate (Computed).
+  3. Compressor power (Computed).
+  4. $\text{COP}_R$ calculation (Computed).
+  5. Carnot COP comparison (Omitted).
+- **Diagram & Unit Audit:** The candidate omits the required $p\text{–}h$ diagram and the Carnot COP comparison sub-part. Correct use of TR conversion ($3.5167\text{ kW/TR}$), enthalpies (`kJ/kg`), mass flow rate (`kg/s`), power (`kW`), and dimensionless $\text{COP}_R$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 15` *(Tier 4 Good / Capped by Omitted Sub-Parts)*
+- **Breakdown:** Setup & Diagram (`2.0/3.0`), Governing Equations & Computations (`4.5/5.0`), Property & SI Unit Precision (`2.0/2.0`), Sub-Part & Carnot Comparison (`1.5/5.0`).
+- **Tags:** `[Omitted Sub-Part]`, `[Missing p-h Diagram]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** The candidate correctly identifies the given enthalpies ($h_1 = 392$, $h_3 = h_4 = 242$, $h_2 = 427\text{ kJ/kg}$) and converts cooling capacity from TR to kW ($5 \times 3.5167 = 17.5835\text{ kW}$). However, the candidate **omits the explicitly requested $p\text{–}h$ diagram** showing states 1-2-3-4 under the dome.
+- **Governing Equations & Computations:**
+  - Refrigerating effect: $\text{RE} = h_1 - h_4 = 392 - 242 = 150\text{ kJ/kg}$ (Correct).
+  - Mass flow rate: $\dot{m} = \frac{Q_L}{\text{RE}} = \frac{17.5835}{150} = 0.1172\text{ kg/s}$ (Correct).
+  - Compressor power: $\dot{W}_c = \text{mass flow} \times (h_2 - h_1) = 0.1172 \times (427 - 392) = 4.102\text{ kW}$ (Correct).
+  - $\text{COP}_R = \frac{h_1 - h_4}{h_2 - h_1} = \frac{150}{35} = 4.286$ (Correct).
+- **Dimensionless / Limit & Sub-Part Check:** The candidate completely omits the final directive: *"compare against Carnot COP"* using the given evaporator ($T_L = -10^\circ\text{C} = 263.15\text{ K}$) and condenser ($T_H = 40^\circ\text{C} = 313.15\text{ K}$) temperatures.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve full marks (`15/15`), the candidate must include:
+1. **$p\text{–}h$ Diagram:** Sketch the saturation dome with isenthalpic throttling ($3 \rightarrow 4$, vertical line $h_3=h_4$), isentropic/actual compression ($1 \rightarrow 2$), and isobaric heat rejection ($2 \rightarrow 3$) and evaporation ($4 \rightarrow 1$).
+2. **Carnot COP Comparison:**
+   $$\text{COP}_{\text{Carnot}} = \frac{T_L}{T_H - T_L} = \frac{263.15\text{ K}}{313.15 - 263.15\text{ K}} = \frac{263.15}{50} = 5.263$$
+   Comparison: $\text{COP}_R (4.286) < \text{COP}_{\text{Carnot}} (5.263)$, satisfying the Second Law of Thermodynamics.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Never Omit Explicit Diagrams:** Always draw the $p\text{–}h$ or $T\text{–}s$ diagram with numbered states when asked.
+2. **Complete All Sub-Parts:** Read the final sentence of every question carefully to ensure Carnot comparisons or efficiency ratios are not left out.
+3. **Box Final Answers:** Clearly box $\dot{m}$, $\dot{W}_c$, $\text{COP}_R$, and Carnot COP with proper units.
+
+**Full-Marks Blueprint:**
+- Clean $p\text{–}h$ sketch (`+2M`)
+- Refrigeration capacity & mass flow calculation (`+4M`)
+- Compressor work & $\text{COP}_R$ (`+4M`)
+- Carnot COP calculation and physical comparison (`+5M`) = `15M`.
+
+**5-Min Drill for Carnot Comparison:**
+Always convert temperatures to Kelvin ($T_L = 263.15\text{ K}, T_H = 313.15\text{ K}$), calculate $\text{COP}_{\text{Carnot}} = T_L/(T_H - T_L)$, and verify that actual $\text{COP} < \text{COP}_{\text{Carnot}}$.
+
+---
+JSON Math Check: Final_Score=10.0, Max=15 -> target_r=(10.0/15)*4 = 2.67
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

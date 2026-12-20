@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No).
+2. **Question Available:** No, question is fully specified (`unresolved - missing question` = No).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** 
+   - Asked = [Diabetic Ketoacidosis (DKA) diagnostic criteria and stepwise emergency management] 
+   - Answer = [Hicks-Hansen IS-LM macroeconomic equilibrium, liquidity trap, fiscal deficits] 
+   - Match = **No**. **OFF-TOPIC DETECTED**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Optional Paper II (Section A — General Medicine / Endocrinology).
+- **Topic:** Diabetic Ketoacidosis (DKA) — Diagnostic Criteria & Emergency Management.
+- **Marks/Limit:** `15M / 250 words`.
+- **Directive:** Outline diagnostic criteria & stepwise protocol management.
+- **Sub-Parts & Audit:** The candidate answered with macroeconomic IS-LM theory and Keynesian liquidity traps. Zero medical science content (no biochemical pathophysiology, no diagnostic criteria, no fluid/electrolyte management, no insulin protocol).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero)*
+- **Breakdown:** Demand `0` | Accuracy `0` | Analysis `0` | Evidence `0` | Clarity `0` | Synthesis `0`
+- **Tags Applied:** 
+  - `[Lay-Biology / GS-II-ification]` (Replaced entirely by economics)
+  - `[Directive Misread / Missing Differential]`
+  - `[Sub-Part Ignored / Imbalanced]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro / Body / Conclusion:** The candidate's response discusses monetary economics (IS-LM curves, Hicks-Hansen macroeconomic equilibrium, liquidity trap) rather than clinical endocrinology. There is no mention of hyperglycemia, ketoacidosis, anion gap, insulin therapy, or potassium resuscitation. 
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Diagnostic Triad:** Blood glucose $>250\text{ mg/dL}$, arterial $\mathrm{pH} < 7.30$, serum bicarbonate $<18\text{ mEq/L}$, with ketonemia and high anion gap metabolic acidosis.
+2. **Fluid Resuscitation:** $0.9\%$ NaCl $1\text{ L}$ in the first hour, followed by $250–500\text{ mL/hr}$.
+3. **Potassium Management:** Checking serum $K^+$; if $<3.3\text{ mEq/L}$, **withhold insulin** and replete potassium first to prevent fatal arrhythmias.
+4. **Insulin Protocol:** Regular insulin infusion at $0.1\text{ U/kg/hr}$, adding $5\%$ Dextrose when blood glucose reaches $\le 200\text{ mg/dL}$.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Ensure you read the medical question carefully before writing; do not confuse clinical endocrinology with economics.
+  2. Structure emergency clinical answers using the clear Clinical Triad: Pathophysiology -> Diagnostic Criteria -> Stepwise Protocol Management.
+  3. Memorize exact numerical cutoffs for DKA ($pH$, $HCO_3$, anion gap, $K^+$ threshold).
+- **Topper Skeleton:** 
+  - *Patho:* Insulin deficiency + counter-regulatory hormone excess $\rightarrow$ hormone-sensitive lipase $\rightarrow$ hepatic $\beta$-oxidation $\rightarrow$ ketone bodies.
+  - *Criteria:* $\text{BG} > 250$, $\text{pH} < 7.3$, $\text{HCO}_3 < 18$, AG $> 12$.
+  - *Protocol:* Fluids $\rightarrow$ Check $K^+$ $\rightarrow$ Insulin drip $\rightarrow$ Dextrose addition.
+- **Next-Attempt Drill (5 Min):** Write out the exact 4-step emergency DKA protocol with fluid rates and potassium safety rules from memory.
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.0
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

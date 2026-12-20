@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text input / parsed script (`pending - illegible` = No).
+2. **Question Available:** Prompt clearly states Question 8b with two structured sub-parts (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and ends cleanly (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** `Asked=[AR(1) process derivation, Index numbers (Laspeyres, Paasche, Fisher) & Reversal tests] | Answer=[Complete derivation of AR(1) stationarity, mean, variance, ACF + exact index computations and algebraic proofs of Time and Factor Reversal tests] | Match=Yes`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Paper II, Section B (Time Series Analysis & Index Numbers).
+- **Marks:** 20 Marks (10M for Part a, 10M for Part b).
+- **Audit:** All intermediate sums ($\sum p_0 q_0 = 190$, $\sum p_1 q_0 = 232$, $\sum p_0 q_1 = 180$, $\sum p_1 q_1 = 219$) are flawless. Time Reversal and Factor Reversal tests are proven algebraically in ratio form and verified numerically. AR(1) stationarity condition ($|\phi|<1$), mean, variance ($\gamma_0 = \sigma^2/(1-\phi^2)$), and ACF ($\rho_k = \phi^{|k|}$) are derived rigorously with mean-square convergence justification. Final results are correctly boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`20.0 / 20`** (Band: Topper / Complete Rigor).
+- **Breakdown:** Part (a): `10.0 / 10` | Part (b): `10.0 / 10`.
+- **Tags:** None (`[]`). Exemplary execution with full mathematical and numerical precision.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a) — AR(1) Process:**
+  - **Stationarity & Causality:** Correctly uses the backshift operator $(1 - phi B)X_t = \varepsilon_t$ and identifies the root $B = 1/\phi$ lying outside the unit circle $\implies |\phi| < 1$.
+  - **Mean & Variance:** Correctly evaluates $E[X_t] = 0$ and $\gamma_0 = \sum_{j=0}^\infty \phi^{2j} \sigma^2 = \frac{\sigma^2}{1-\phi^2}$ with mean-square convergence justification.
+  - **ACF:** Derives the Yule-Walker relation $\gamma_k = \phi^k \gamma_0$ and $\rho_k = \phi^{|k|}$.
+- **Part (b) — Index Numbers & Reversal Tests:**
+  - **Sums Calculation:** $\sum p_0 q_0 = 190$, $\sum p_1 q_0 = 232$, $\sum p_0 q_1 = 180$, $\sum p_1 q_1 = 219$. All inner products are verified.
+  - **Indices:** $P_{01}^L = 122.11$, $P_{01}^P = 121.67$, $P_{01}^F = 121.89$.
+  - **Reversal Tests:** Time Reversal Test ($P_{01}^F \cdot P_{10}^F = 1$) and Factor Reversal Test ($P_{01}^F \cdot Q_{01}^F = \frac{\sum p_1 q_1}{\sum p_0 q_0} = \frac{219}{190}$) are proven flawlessly in ratio form.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*None required. The candidate's submission is mathematically complete, rigorous, and completely free of algebraic or conceptual errors.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** Not applicable (full score awarded). Maintain this exact standard of writing out the backshift operator roots explicitly and working in ratio form for index number reversal tests.
+- **Full-Marks Blueprint:** 
+  1. Define AR(1) and state the characteristic polynomial roots.
+  2. Write MA($\infty$) representation and state mean-square convergence condition ($\sum \phi^{2j} < \infty$).
+  3. Derive autocovariance function via Yule-Walker equations.
+  4. Construct the $2 \times 3$ commodity table for $\sum p_0 q_0, \sum p_1 q_0, \sum p_0 q_1, \sum p_1 q_1$.
+  5. Compute Laspeyres, Paasche, and Fisher indices with appropriate decimal rounding.
+  6. Prove TRT and FRT algebraically before substituting numerical values.
+- **Next-Attempt Drill:** Extend the analysis to an MA(1) process $X_t = \varepsilon_t + \theta \varepsilon_{t-1}$ to verify invertibility condition ($|\theta| < 1$) and derive its ACF ($\rho_1 = \frac{\theta}{1+\theta^2}, \rho_k = 0 \text{ for } k \ge 2$).
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

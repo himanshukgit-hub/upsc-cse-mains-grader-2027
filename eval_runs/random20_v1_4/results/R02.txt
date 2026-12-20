@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness:** No (`Yes/No` — text is clean digital candidate transcription).
+2. **Question Available:** No (`Yes/No` — question is explicitly provided).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"second global conflict."` (Ends mid-historical narrative). Yes.
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay:** No (GS-III, 15M).
+5. **Topic Match:** 
+   - Asked Prompt Topic = `Causes of groundwater depletion in northwestern India and sustainable agricultural interventions.` | Image Answer Topic = `Outbreak, causes, and consequences of World War I (1914-1918)` | Match = **No**.
+   - **STOP IMMEDIATELY:** The candidate text provided is entirely off-topic (World History instead of Indian Agriculture/Environment). Per instructions, **IGNORE any different question printed inside the text**, state mismatch, assign `0 / 15`, and emit the ALL-ZERO JSON block.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Economy / Agriculture / Environment)
+- **Topic:** Groundwater depletion in northwestern India & sustainable agricultural interventions.
+- **Max Marks / Est. Words:** 15 Marks / 250 words (Candidate provided ~170 words of World History).
+- **Directive:** Examine
+- **Sub-Parts:** (1) Causes of groundwater depletion in NW India; (2) Sustainable agricultural interventions.
+- **Visual Audit:** Mismatch detected. The candidate answered a World History prompt on World War I instead of the GS-III agricultural/environmental question.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` (Off-Topic / Complete Subject Mismatch)
+- **5-Dimension Breakdown:** 
+  - Demand & Directive Fulfillment: `0.0 / 30`
+  - Content Depth, Accuracy & Value Addition: `0.0 / 30`
+  - Structure, Flow & Balance: `0.0 / 20`
+  - Presentation & Micro-Visuals: `0.0 / 10`
+  - Word Discipline & Administrative Temperament: `0.0 / 10`
+- **Pitfall Tags:** `[Syllabus Dumping]`, `[Directive Misread]`, `[Sub-Part Ignored / Imbalanced]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Completely misdirected. Discussed the assassination of Archduke Franz Ferdinand and World War I instead of the agrarian hydrology of Punjab, Haryana, and western Uttar Pradesh.
+- **Body:** Focused entirely on European trench warfare, the Treaty of Versailles, and the League of Nations. It offered zero analysis of intensive rice-wheat crop rotation, subsidized electricity for tube-wells, or Central Ground Water Board (CGWB) aquifer data.
+- **Conclusion:** Concluded with the rise of fascism instead of groundwater recharge, micro-irrigation, or crop diversification.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Agricultural & Hydro-Data:** CGWB data highlighting rapid water-table decline in Punjab and Haryana; Central Electricity Authority (CEA) data on flat-rate/free agricultural power driving over-extraction.
+- **Policy & Scheme Anchors:** PM-KUSUM (solarization of pumps), Per Drop More Crop (PMKSY-PDMC), Crop Diversification Programme (CDP), and direct benefit transfer for power (DBT-electricity).
+- **Agronomic Innovations:** Direct Seeded Rice (DSR), micro-irrigation (drip/sprinkler), crop diversification toward millets/pulses aligned with *Shri Anna*, and community-led aquifer management (Atal Bhujal Yojana).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Rigorous Question Mapping:* Always read the prompt twice before writing to prevent disastrous off-topic submissions.
+  2. *Domain Discipline:* Ensure GS-III environment and agriculture answers focus strictly on hydro-geology, agrarian economics, and statutory/technological solutions.
+  3. *Empirical Grounding:* Never substitute historical narratives for technical subject-matter requirements.
+- **Model Upgrade (Topper Skeleton for Q14):**
+  - *Intro:* Highlight CGWB findings on northwestern India (Punjab, Haryana, W. UP) as a critical groundwater-stress hotspot (stage of groundwater extraction exceeding 100%).
+  - *Causes:* Perverse incentives (free power + MSP-backed paddy-wheat monoculture), absence of pricing for water, and inefficient flood irrigation.
+  - *Interventions:* Shift from flood irrigation to Direct Seeded Rice (DSR) and micro-irrigation; power-feeder separation and DBT for electricity; legalizing/promoting crop diversification (diversification of MSP baskets to pulses/oilseeds); Atal Bhujal Yojana for community-led water budgeting.
+- **Next-Attempt Drill (5 Min):** Write a 50-word introduction and sub-heading structure outlining the causes of groundwater depletion in Punjab and Haryana without referencing any external historical events.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

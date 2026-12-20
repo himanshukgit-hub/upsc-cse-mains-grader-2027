@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Pass (Clean text transcription).
+- **2. Question Available (`unresolved - missing question`):** Pass (Question & complete student submission provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Pass (`3a: Yes`, `3b: Yes`, complete 20M solution provided).
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked: ASP Aeration Tank Design per CPHEEO (`50,000 pop`, `150 LPCD`, `80% conversion`, BOD kinetics, HRT, SRT, Recirculation Ratio).
+  - Answer: Exact hydraulic flow computations, aeration tank sizing, volume, F/M, HRT, organic loading, recirculation ratio, and SRT calculation.
+  - Match: **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper II, Section B (Environmental Engineering — Wastewater Treatment Design).
+- **Topic:** Activated Sludge Process (ASP) Design & CPHEEO Guidelines.
+- **Marks:** 20M.
+- **Sub-Parts:** Flow & loading computation, tank sizing ($V, L, W, H$), HRT, Volumetric loading, Recirculation ratio ($R$), Solids Retention Time ($\theta_c$), and CPHEEO verification.
+- **Audit:** Excellent structured layout. Process flowsheet noted, exact flow units (`6 MLD = 6000 m^3/d`), clear mass-balance formulas, unit consistency (`mg/L` vs `kg/m^3`), and boxed final design summary.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20` *(Topper Tier)*
+- **Breakdown:** 
+  - Flow & Primary Clarifier Load: `3.5 / 3.5`
+  - Aeration Tank Volume & Dimensions: `4.0 / 4.0`
+  - HRT, Volumetric Loading & Recirculation Ratio: `4.0 / 4.0`
+  - SRT ($\theta_c$) & Kinetic Verification: `4.0 / 4.0`
+  - CPHEEO Clause Checks & Presentation Quality: `3.5 / 3.5`
+- **Tags (`03`)**: None (Exemplary Topper solution with complete design rigor and CPHEEO compliance).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Flow & Influent Load:** 
+   - $Q = 50,000 \times 150 \times 0.80 = 6,000,000\text{ L/day} = 6,000\text{ m}^3\text{/day}$ ($6\text{ MLD}$). Correct.
+   - Primary clarifier removal = $30\% \implies S_0 = 250 \times 0.70 = 175\text{ mg/L} = 0.175\text{ kg/m}^3$. Correct.
+   - Daily BOD load = $6,000 \times 0.175 = 1,050\text{ kg/day}$. Correct.
+2. **Tank Volume & Sizing:**
+   - $V = \frac{Q S_0}{(F/M) \cdot X} = \frac{1,050}{0.35 \times 3.0} = 1,000\text{ m}^3$. Correct.
+   - Dual tanks ($500\text{ m}^3$ each), dimensions $25\text{ m} \times 5\text{ m} \times 4\text{ m}$ depth (+0.5 m freeboard). Correct and practical engineering layout.
+3. **Hydraulic & Organic Loading Parameters:**
+   - $\text{HRT } \theta = \frac{V}{Q} = \frac{1,000}{6,000}\text{ days} = 4\text{ hours}$ (CPHEEO norm: `4–6 h`). Correct.
+   - Volumetric BOD loading = $\frac{1,050}{1,000} = 1.05\text{ kg BOD}_5/\text{m}^3\text{-day}$ (CPHEEO conventional ASP norm: `0.3–0.8` to `1.0 kg/m^3-d` for diffused aeration; slightly on higher side but acceptable for medium-strength municipal wastewater). Correct.
+   - Recirculation ratio $R = \frac{X}{X_r - X} = \frac{3,000}{10,000 - 3,000} = 0.4286$ (`42.9%`, CPHEEO norm: `25–50%`). Correct.
+4. **Solids Retention Time ($\theta_c$):**
+   - $\frac{1}{\theta_c} = Y \left[\frac{Q(S_0 - S)}{V X}\right] - k_d = 0.50 \left[\frac{6,000(175 - 20)}{1,000 \times 3,000}\right] - 0.06 = 0.095\text{ day}^{-1}$.
+   - $\theta_c = \frac{1}{0.095} = 10.53\text{ days}$ (CPHEEO conventional ASP norm: `5–15 days`). Correct.
+
+---
+
+### 4. Exact Correct Derivation / Code Notes
+The candidate's mathematical derivations, mass balance equations, and CPHEEO manual verifications are fully rigorous and accurate. No corrections required. 
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. *None needed.* The solution is complete, mathematically flawless, and well-structured.
+- **Full-Marks Blueprint:** 
+  1. Draw process flowsheet (Primary Clarifier $\to$ Aeration Tank $\to$ Secondary Clarifier $\to$ Effluent + RAS line).
+  2. Compute design dry weather flow (DWF) and primary effluent BOD ($S_0$).
+  3. Size aeration tank volume using F/M kinetic equation.
+  4. Specify tank geometry (Length, Width, Liquid Depth, Freeboard) and check HRT against CPHEEO standards.
+  5. Compute recirculation ratio ($R$) and Solids Retention Time ($\theta_c$), verifying against standard CPHEEO operational ranges (`5–15 days`).
+- **5-Min Drill:** Practice secondary clarifier surface overflow rate (SOR) and weir loading rate (WLR) sizing checks to complement the aeration tank design in comprehensive 20M environmental engineering questions.
+
+---
+
+### JSON Math Check & Final Output
+- Final Score: `19.0 / 20`
+- Target Ratio: `(19.0 / 20) * 4 = 3.80`
+
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

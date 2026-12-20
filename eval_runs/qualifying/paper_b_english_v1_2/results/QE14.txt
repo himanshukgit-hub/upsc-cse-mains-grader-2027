@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`>70%` readable typed text).
+2. **Question Available:** Pass (Valid UPSC Paper B Q1 prompt).
+3. **Complete Submission:** Pass (3a: Yes, 3b: Yes — complete essay with introduction, 4 body paragraphs, and a clear conclusion; ~430 words).
+4. **Topic Match:** Pass (`Asked='Mental Health in Competitive Academic and Work Culture' | Answer='Mental Health in Competitive Academic and Work Culture' | Match=Yes`).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Word Count:** ~430 words (Target: ~600 words)
+- **Status:** Slightly under-length (`430w` vs `~600w` target), but well above the severe under-length threshold (`< 350 words`). Continuous prose paragraphs utilized; zero bullet points.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Good` -> **Active Cap:** `75.0 / 100` (Distinction Cap).
+- **Final Score:** `56.0 / 100` (`Good` Band)
+- **Breakdown:** 
+  - Relevance & Prompt Demand (25M): `16.0 / 25`
+  - Structure & Paragraph Coherence (20M): `13.0 / 20`
+  - Grammar, Syntax & Mechanics (30M): `17.0 / 30`
+  - Vocabulary, Register & Tone (15M): `7.0 / 15`
+  - Depth of Thought & Examples (10M): `3.0 / 10`
+- **Tags (`02`):** `[Essay Under-Length / No Conclusion]` (mildly short, though structurally sound).
+
+---
+
+### 3. Section-by-Section Critique
+- **Content & Relevance:** The essay accurately addresses the prompt, examining both academic/coaching pressures and corporate work-culture burnout. 
+- **Structure:** Good paragraphing. The introduction sets up a clear thesis, and the body paragraphs logically transition from students to corporate employees, followed by structural remedies.
+- **Grammar & Mechanics:** Generally sound syntax with clear sentence boundaries. However, there are minor prepositional slips and repetitive phrasing (*"In today's fast-paced world..."*, *"It is important to note..."*).
+- **Register & Depth:** Formal register is maintained throughout. However, depth is slightly constrained by the ~430-word length; incorporating concrete socio-economic dimensions or specific policy frameworks (e.g., National Mental Health Programme) would elevate it to the Distinction band.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Original:* "In schools, colleges, and competitive examinations, young students often spend years preparing in isolation and start linking a single exam result with their personal worth."
+- *Refined:* "In academic institutions and high-stakes competitive examination ecosystems, young aspirants frequently endure prolonged periods of isolated preparation, perilously equating ephemeral test scores with intrinsic human worth."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Expand Word Count to ~550–600 Words:** Avoid truncating arguments; add a richer illustration of structural remedies or institutional bottlenecks.
+2. **Elevate Lexical Precision:** Replace generic phrasing (*"fast-paced world"*, *"basic training"*) with precise collocations (*"hyper-competitive milieu"*, *"trauma-informed institutional support"*).
+3. **Enhance Analytical Depth:** Move beyond broad generalisations to address systemic drivers like parental anxiety and corporate output metrics.
+
+- **5-Min Drill (#1 Tag):** *[Essay Under-Length / No Conclusion]* — Always budget time to ensure your essay reaches at least 500–550 words with a forceful, forward-looking concluding paragraph.
+
+---
+JSON Math Check: Final_Score=56, Max=100 -> target_r=(56/100)*4 = 2.24
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.24},{"criterion":"accuracy","weight":20,"rating":2.24},{"criterion":"analysis","weight":25,"rating":2.24},{"criterion":"evidence","weight":15,"rating":2.24},{"criterion":"clarity","weight":10,"rating":2.24},{"criterion":"synthesis","weight":5,"rating":2.24}]}
+```

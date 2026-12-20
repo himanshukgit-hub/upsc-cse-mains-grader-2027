@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 — Pixel Sharpness (`pending - illegible`):** No (`Pass`) — Candidate answer text is fully clean and readable.
+- **Gate 2 — Question Available (`unresolved - missing question`):** No (`Pass`) — Prompt text and numerical data are fully specified.
+- **Gate 3 — Complete Submission (`pending - incomplete submission`):** Yes (`Pass`) — Explicitly stated as complete submission.
+- **Gate 4 — Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = `Rankine active earth pressure and thrust for surcharge-loaded cohesionless backfill`
+  - Answer = `Computes Ka, lateral pressure from surcharge and soil, total thrust Pa, and height of application y_bar`
+  - Match = `Yes`
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Civil Engineering Paper I, Section B (Soil Mechanics & Foundation Engineering)
+- **Topic:** Rankine Earth Pressure (Retaining walls with surcharge)
+- **Marks:** 10M
+- **Directive:** Compute total active earth thrust and height of application.
+- **Sub-Parts:** Single numerical problem with two parts (Total Thrust $P_a$ and line of action $\bar{y}$).
+- **Audit:** Clean step-by-step arrangement, accurate Rankine coefficient, correct triangular/rectangular pressure distribution split, and proper moment summation about the base. Boxed final answers present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` *(Tier 5: Topper / Complete Rigor)*
+- **Breakdown:** 
+  - $K_a$ calculation & pressure breakdown: `3.0 / 3.0`
+  - Thrust $P_1$ (surcharge) & $P_2$ (soil): `3.5 / 3.5`
+  - Total thrust $P_a$ & height of application $\bar{y}$: `3.0 / 3.5`
+- **Tags:** None (Topper-level execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Active Earth Pressure Coefficient ($K_a$):** 
+   - Formula: $K_a = \frac{1 - \sin\phi}{1 + \sin\phi} = \frac{1 - 0.5}{1 + 0.5} = \frac{1}{3}$. Correct.
+2. **Lateral Pressure Distribution:**
+   - Surcharge pressure $p_1 = K_a q = \frac{1}{3} \times 12 = 4.0\text{ kPa}$ (rectangular distribution over height $H = 6\text{ m}$). Correct.
+   - Soil pressure at base $p_2 = K_a \gamma H = \frac{1}{3} \times 18 \times 6 = 36.0\text{ kPa}$ (triangular distribution). Correct.
+3. **Thrust and Lever Arms:**
+   - $P_1 = 4.0 \times 6.0 = 24.0\text{ kN/m}$ acting at $y_1 = 3.0\text{ m}$. Correct.
+   - $P_2 = 0.5 \times 36.0 \times 6.0 = 108.0\text{ kN/m}$ acting at $y_2 = 2.0\text{ m}$. Correct.
+4. **Total Thrust and Line of Action:**
+   - $P_a = 24.0 + 108.0 = 132.0\text{ kN/m}$. Correct.
+   - $\bar{y} = \frac{24(3) + 108(2)}{132} = \frac{72 + 216}{132} = \frac{288}{132} = 2.182\text{ m}$ above the base. Correct.
+
+---
+
+### 4. Exact Correct Derivation / Code Notes
+The candidate's solution is mathematically rigorous and aligns perfectly with classical soil mechanics principles (Rankine's theory). 
+
+*Topper enhancement note:* Adding a small, neat sketch of the retaining wall with the rectangular surcharge pressure block ($4\text{ kPa}$) and triangular soil pressure wedge ($36\text{ kPa}$) would elevate presentation to absolute perfection.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a neat lateral pressure distribution diagram showing both the surcharge rectangle and soil triangle.
+  2. State units clearly at every intermediate step (`kPa`, `kN/m`, `m`).
+  3. Box the final answers with clear descriptions of magnitude and point of application.
+- **Full-Marks Blueprint:**
+  - State Rankine's coefficient formula and substitute $\phi = 30^\circ$.
+  - Split lateral earth pressure into surcharge component ($K_a q$) and soil component ($K_a \gamma z$).
+  - Compute individual thrust forces ($P_1, P_2$) and their respective centroids ($H/2, H/3$).
+  - Sum moments about the base to locate the resultant line of action $\bar{y}$.
+- **5-Min Drill:** Practice retaining wall problems incorporating water table submergence and inclined backfill ($i \neq 0$) using Coulomb's wedge theory for comparative accuracy.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

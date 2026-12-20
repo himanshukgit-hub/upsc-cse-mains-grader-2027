@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Text submission`).
+- **2. Question Available:** Pass (`Digital Public Infrastructure and Financial Inclusion in India`).
+- **3. Complete Submission:** Pass (`3a: Yes` - explicitly stated as complete submission; `3b: Yes` - has a conclusion).
+- **4. Topic Match:** Asked = Digital Public Infrastructure and Financial Inclusion in India | Answer = Digital Public Infrastructure, UPI, Aadhaar, financial inclusion, digital literacy, and cyber fraud | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~155 words (Severely under-length)
+- **Format Violation:** Bullet-point dumping used under Heading `"Points of DPI:"` instead of continuous prose paragraphs.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=Yes | OmittedSubPart=No | Essay Under-Length=Yes | Tier=Poor` -> **Active Cap:** Guardrails 3 & 4 apply (Pervasive SVA/tense/article failure AND severely under-length essay `<350 words`). **Hard Cap:** `<= 35.0 / 100` (`<= 35%`).
+- **Final Score:** `28.0 / 100` *(Poor Band)*
+- **Breakdown:**
+  - Relevance & Prompt Demand (`25M`): `8.0 / 25` (Touches DPI/financial inclusion, but lacks depth).
+  - Structure & Coherence (`20M`): `4.0 / 20` (Severely under-length, utilizes forbidden bullet points instead of prose paragraphs).
+  - Grammar & Syntax (`30M`): `6.0 / 30` (Pervasive subject-verb agreement and tense errors throughout).
+  - Vocabulary & Register (`15M`): `4.0 / 15` (Informal register, colloquialisms like "lots of", "stuff", repetitive phrasing).
+  - Depth & Examples (`10M`): `3.0 / 10` (Superficial points without structural or economic analysis).
+- **Pitfall Tags:** 
+  - `[Pervasive Grammar / SVA Failure]`
+  - `[Essay Under-Length / No Conclusion]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Grammar & Syntax Breakdown:**
+   - *"Digital Public Infrastructure (DPI) are very big thing..."* -> **Error:** Subject-verb agreement. DPI is singular (or the complement "a very significant phenomenon"), but "are... thing" violates number agreement. Fix: *"Digital Public Infrastructure (DPI) is a transformative catalyst..."*
+   - *"Lots of peoples is using..."* -> **Error:** Double plural/SVA error. "Peoples" is incorrect here (people is already plural, though "people are" is correct); "is using" must be "are using".
+   - *"poor peoples was not having bank account..."* -> **Error:** Uncountable/plural noun error, wrong tense (*were not having* or *did not have*).
+   - *"UPI have made..."* -> **Error:** UPI is singular; takes *has*, not *have*.
+   - *"Many peoples in village still does not knows..."* -> **Error:** Multiple fundamental grammar failures. "Peoples" -> "people"; "does not knows" -> "do not know".
+   - *"Government have launch..."* -> **Error:** "Government has launched".
+   - *"digital literacy are needed..."* -> **Error:** "Literacy is needed".
+2. **Structure & Format Issues:**
+   - Writing an essay in bullet points (`1., 2., 3., 4.`) violates UPSC Paper B instructions. Essays must be written in cohesive, continuous prose paragraphs.
+   - Word count (~155 words) is severely short of the ~600-word requirement, failing to sustain an extended essay argument.
+
+---
+
+### 4. Corrected / Model Rewrites (Sample Paragraph)
+*Original:* 
+> Digital Public Infrastructure (DPI) are very big thing for India today. Lots of peoples is using UPI and Aadhaar for doing money transfer every day.
+
+*Corrected:* 
+> Digital Public Infrastructure (DPI) has emerged as a cornerstone of India's modern economy. Millions of citizens utilize platforms such as UPI and Aadhaar daily to conduct seamless financial transactions, bridging historical banking gaps.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Master Subject-Verb Agreement:** Ensure singular subjects take singular verbs (*DPI is, UPI has, Government has, literacy is*) and plurals take plural verbs.
+  2. **Eliminate Bullet Points:** Write exclusively in continuous, well-structured prose paragraphs with proper introductory and concluding hooks.
+  3. **Expand Length & Vocabulary:** Develop arguments to meet the ~600-word target while elevating the register from informal ("lots of stuff") to formal socio-economic prose ("transformative catalyst", "financial inclusion").
+- **5-Min Drill:** `#1 [Pervasive Grammar / SVA Failure]` — Practice correcting 10 sentences featuring collective nouns, singular/plural mismatches, and auxiliary verb errors (*has/have*, *is/are*, *do/does*).
+
+---
+JSON Math Check: Final_Score=28.0, Max=100 -> target_r=(28.0/100)*4 = 1.12
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.12},{"criterion":"accuracy","weight":20,"rating":1.12},{"criterion":"analysis","weight":25,"rating":1.12},{"criterion":"evidence","weight":15,"rating":1.12},{"criterion":"clarity","weight":10,"rating":1.12},{"criterion":"synthesis","weight":5,"rating":1.12}]}
+```

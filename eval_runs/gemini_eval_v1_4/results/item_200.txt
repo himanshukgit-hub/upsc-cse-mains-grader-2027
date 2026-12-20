@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No` (Handwriting is clear, legible script with good contrast).
+2. **Question Available (`unresolved - missing question`):** `Yes` (Question text provided: Q6b — 5 sub-parts of 30 words each).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"laid down by Companies Act, 2013 and rules and regulations by SEBI in India."`? `Yes`
+   - `3c.` `3a=Yes` AND `3b=Yes` -> `Pass` (Proceed to evaluation).
+4. **Essay (`qualitative_only`):** `No` (GS-IV 10-marker short notes).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = `Q6b: Ethical fading, Conflict of interest, Persuasion, Work culture, Corporate governance` | Image Answer Topic = `Ethical fading, Conflict of interest, Work culture, Persuasion, Corporate governance` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Subject:** GS-IV (Ethics, Integrity & Aptitude) — Section A.
+- **Question & Marks:** Q6(b) — Write short notes on 5 terms (30 words each): i) Ethical fading, ii) Conflict of interest, iii) Persuasion, iv) Work culture, v) Corporate governance. Total: 10 Marks (`2M` per sub-part).
+- **Est. Word Count & Structure:** ~145 words across 5 structured sub-headings with micro-diagrams and examples.
+- **Visual Audit & Legibility:** Clean handwritten cursive script. Neatly utilizes marginal bullet brackets for "Measures needed" and "Elements". Selective underlining (~10%) highlights key terms.
+- **Key Quoted Phrases:** *"Ethical fading: refers to decline in moral values and principles of society"* | *"Conflict of Interest: ... when ones primary interest are in conflict with secondary interests — eg: Interviewing ones own relative."*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Good / Interview-Level)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `5.0 / 6.0` (All 5 sub-parts attempted concisely within the 30-word constraint).
+  - Content Depth & Accuracy: `3.5 / 4.0` (Good core definitions, though "Ethical fading" is slightly misdefined as societal decline rather than self-deception/blindness).
+  - Structure & Presentation: `2.0 / 2.0` (Excellent micro-formatting, flowcharts, and illustrative examples).
+- **Pitfall Tags (`03`):** None (Clean multi-part micro-note execution).
+
+---
+
+### 3. Section-by-Section Critique
+- **Sub-part (i) Ethical Fading:** 
+  - *Critique:* Defines it loosely as a decline in societal values. *Correction:* In behavioral ethics, ethical fading refers to a psychological process where the ethical dimensions of a decision are obscured or "fade" from view due to framing or normalization of deviance. 
+- **Sub-part (ii) Conflict of Interest:** 
+  - *Critique:* Good definition and excellent practical example (*interviewing one's own relative*). The measures listed (*judge recusal, relinquish process*) are accurate and administrative.
+- **Sub-part (iii) Persuasion:** 
+  - *Critique:* Accurate definition. The example (*Swachh Bharat Abhiyan changing open defecation behavior*) is contextually apt and governance-oriented.
+- **Sub-part (iv) Work Culture:** 
+  - *Critique:* Crisp definition. The Tata example (*ethical leadership, grievance redressal*) grounds the concept in corporate reality.
+- **Sub-part (v) Corporate Governance:** 
+  - *Critique:* Sound definition linked correctly to the Companies Act, 2013 and SEBI regulations.
+
+---
+
+### 4. Missed High-Yield Value Additions
+1. **Behavioral Ethics (Ethical Fading):** Reference *Ann Tenbrunsel & Max Bazerman* (bounded ethicality / psychological blind spots).
+2. **Conflict of Interest:** Cite the **2nd ARC 4th Report** (*Ethics in Governance*) recommendations on managing conflicting private interests of public officials.
+3. **Persuasion:** Mention *Cialdini’s Principles of Persuasion* (reciprocity, social proof) or Gandhi's moral persuasion.
+4. **Corporate Governance:** Cite the **Nandan Nilekani or Uday Kotak Committee** recommendations on corporate boards.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Refine the definition of *Ethical Fading* from societal moral decline to the cognitive/psychological obscuring of ethical red flags in decision-making.
+  2. Maintain uniform depth across all 5 sub-parts (ensure every sub-part has either a mini-example or a regulatory/administrative keyword).
+  3. Keep spelling checks tight (*primary* instead of *primakry*, *grievance*).
+- **Model Upgrade (Topper Skeleton for 30-Word Sub-Notes):**
+  - *(i) Ethical Fading:* Psychological blind spot where ethical dimensions are overlooked due to framing (e.g., normalization of corruption). *Fix:* Moral attentiveness & audits.
+  - *(ii) Conflict of Interest:* Clash between public duty and private interest. *Fix:* Transparency, recusal, and statutory blind trusts.
+  - *(iii) Persuasion:* Non-coercive attitude shift via reason and empathy (e.g., *Nudge theory* in sanitation).
+- **Next-Attempt Drill (5 Min):** Rewrite sub-part (i) (*Ethical Fading*) in exactly 30 words incorporating the behavioral psychology angle rather than societal decline.
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+
+```json
+{"status":"rated","paper":"GS-IV Sec-A","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Text transcript provided; clean numerical notation).
+- **2. Question Available (`unresolved - missing question`):** No (Question 2a is fully specified).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (Marked as complete submission; solves limiting moment, tension reinforcement, and codal checks).
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = [RC Singly Reinforced Beam Design per IS 456:2000] | Answer = [RC Singly Reinforced Beam Design per IS 456:2000] | Match = Yes.
+  - Formula integrity: Accurate use of $x_{u,\max}/d = 0.48$ for Fe 415, $M_{u,\lim} = 0.138 f_{ck} b d^2$, Annex G quadratic formula for $A_{st}$, and Cl. 26.5.1.1 minimum/maximum steel checks.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section A (Design of Structures / RCC Design).
+- **Topic:** Limit State Design of Singly Reinforced Rectangular Concrete Beam (`IS 456:2000`).
+- **Marks:** 15 Marks.
+- **Sub-Parts:** 3 core steps (Limiting moment check, $A_{st}$ calculation via Annex G, Min/Max codal checks).
+- **Presentation & Diagrams Audit:** Clear step-by-step numbering, explicit IS 456 clause citations, consistent SI units (`N`, `mm`, `MPa`, `kN-m`), and boxed final answer. *Minor Topper omission:* Lacks a stress-block/strain diagram and serviceability deflection ($L/d$) / bar-spacing check.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.5 / 15` (Tier 4: Good / Solid Engineering)
+- **Breakdown:** 
+  - Limiting Moment & Singly Reinforced Classification: `3.5 / 4.0`
+  - $A_{st}$ Calculation & Bar Selection: `5.0 / 6.0`
+  - Codal Checks ($A_{st,\min}$, $A_{st,\max}$) & Final Packaging: `4.0 / 5.0`
+- **Tags:** `[Serviceability Omitted]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Limiting Moment Verification:** Candidate correctly identifies $x_{u,\max}/d = 0.48$ for Fe 415 steel per `IS 456:2000` Cl. 38.1 and computes $M_{u,\lim} = 0.138 \times 25 \times 300 \times 500^2 = 258.75\text{ kN-m}$. Since $M_u = 220\text{ kN-m} < 258.75\text{ kN-m}$, the singly reinforced classification is exact.
+2. **Area of Steel Calculation:** The Annex G quadratic formula is correctly structured. Substituting values yields $A_{st} = 1452.88\text{ mm}^2$. Providing 5 bars of 20 mm diameter ($A_{st,\text{prov}} = 1570.80\text{ mm}^2$) is structurally safe and practical.
+3. **Codal Checks:** Minimum tension steel $A_{st,\min} = \frac{0.85 b d}{f_y} = 307.23\text{ mm}^2$ and maximum steel $A_{st,\max} = 0.04 b D = 6600\text{ mm}^2$ are correctly evaluated per Cl. 26.5.1.1.
+4. **Topper Differentiator Gap:** The solution omits the serviceability deflection check (Cl. 23.2.1 basic $L/d \times k_t$), clear horizontal bar-spacing verification ($\ge \max(20\text{ mm}, h_{\text{agg}}+5)$), and the standard stress-block sketch.
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks
+- **Serviceability Deflection Check (`IS 456:2000` Cl. 23.2.1):**
+  - Percentage of tension reinforcement provided: $p_t = \frac{1570.80}{300 \times 500} \times 100 = 1.047\%$.
+  - Service stress in steel $\sigma_{sf} = 0.58 f_y \times \frac{A_{st,\text{req}}}{A_{st,\text{prov}}} = 0.58 \times 415 \times \frac{1452.88}{1570.80} = 222.6\text{ N/mm}^2$.
+  - Modification factor $k_t \approx 1.05$ (from Cl. 23.2.1 Fig. 4 for $p_t = 1.05\%$ and $\sigma_{sf} = 222.6$).
+  - Allowable $\frac{L}{d} = 26 \times 1.05 = 27.3$. Actual $\frac{L}{d}$ (assuming span $L = 5\text{ m} = 5000\text{ mm}$) = $5000/500 = 10 \le 27.3$ (**SAFE**).
+- **Bar Spacing Check:** Clear distance between 5 nos. 20 mm bars in a 300 mm wide beam with 25 mm clear cover and 8 mm stirrups:
+  - Available width for bars = $300 - 2(25) - 2(8) - 5(20) = 234\text{ mm}$ across 4 spaces $\rightarrow$ spacing = $234/4 = 58.5\text{ mm} > \max(20\text{ mm}, 20+5 = 25\text{ mm})$ (**SAFE**).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always include a neat schematic of the rectangular cross-section showing tension reinforcement layout, effective cover, and the rectangular-parabolic stress block.
+  2. Add the `IS 456` Cl. 23.2.1 deflection check ($L/d$ ratio with modification factor $k_t$) to secure full marks in serviceability.
+  3. Explicitly verify horizontal bar spacing and clear cover requirements.
+- **Full-Marks Blueprint:** Factored Moment & Limiting Moment $\rightarrow$ Singly Reinforced Confirmation $\rightarrow$ Annex G $A_{st}$ Solution $\rightarrow$ Bar Selection $\rightarrow$ Min/Max Steel Checks (`Cl. 26.5.1.1`) $\rightarrow$ Deflection & Spacing Checks (`Cl. 23.2`) $\rightarrow$ Boxed Final Answer.
+- **5-Min Drill (`Serviceability Check`):** Practice the rapid lookup of modification factor $k_t$ for given $p_t$ and $\sigma_{sf}$, ensuring deflection checks take $<60$ seconds in examination conditions.
+
+---
+JSON Math Check: Final_Score=12.5, Max=15 -> target_r=(12.5/15)*4 = 3.333
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.33},{"criterion":"accuracy","weight":20,"rating":3.33},{"criterion":"analysis","weight":25,"rating":3.33},{"criterion":"evidence","weight":15,"rating":3.33},{"criterion":"clarity","weight":10,"rating":3.33},{"criterion":"synthesis","weight":5,"rating":3.33}]}
+```

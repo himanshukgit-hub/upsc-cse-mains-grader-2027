@@ -1,0 +1,46 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`No`)
+- **2. Question Available (`unresolved - missing question`):** No (`No`)
+- **3. Complete Submission (`pending - incomplete submission`):** 3a: Yes | 3b: Yes (`Yes`)
+- **4. Topic Match (`off_topic` -> ALL `0`):** Asked = [Compare Herzberg's Two-Factor Theory with Maslow's Need Hierarchy in motivating knowledge workers.] | Answer = [CRISPR-Cas9 genome editing utilizes a programmable single-guide RNA molecule...] | Match = [No]
+
+**STOPPED GRADUATION:** Topic Match is **No** (the candidate answer discusses CRISPR-Cas9 molecular biology instead of Herzberg's Two-Factor Theory and Maslow's Need Hierarchy in Organizational Behaviour). 
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Commerce & Accountancy Paper II, Section A (Organisational Behaviour)
+- **Topic:** Motivation Theories (Herzberg Two-Factor vs Maslow Need Hierarchy applied to knowledge workers)
+- **Marks/Words:** 15 Marks / 250 Words (Candidate answer is completely off-topic biotechnology text)
+- **Directive:** Compare
+- **Sub-Parts:** None explicitly separated, but requires a comparative evaluation tailored to knowledge workers.
+- **Audit:** Complete off-topic submission (`[Off-Topic / Zero]` guardrail invoked).
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero)*
+- **Breakdown:** Demand: `0.0`, Accuracy: `0.0`, Analysis: `0.0`, Evidence: `0.0`, Clarity: `0.0`, Synthesis: `0.0`
+- **Pitfall Tags:** `[Generic-MBA / GS-Essay]`, `[Directive Misread]`, `[Off-Topic]`
+
+### 3. Section-by-Section Critique
+- **Introduction:** Missing entirely regarding organisational behaviour or motivation. The candidate wrote a paragraph on CRISPR-Cas9 gene editing, which belongs to General Studies Paper III (Science & Technology), not Commerce & Accountancy Paper II.
+- **Body:** Zero coverage of Maslow's five-tier hierarchy (Physiological, Safety, Social, Esteem, Self-Actualization) or Herzberg's Two-Factor Theory (Hygiene vs Motivators), let alone their specific application to modern knowledge workers (autonomy, mastery, purpose, professional growth).
+- **Conclusion:** Absent.
+
+### 4. Missed High-Yield Additions
+- **Maslow's Hierarchy:** Progression from lower-order deficit needs to upper-order growth needs (Self-Actualization), where knowledge workers operate predominantly.
+- **Herzberg's Two-Factor Theory:** Separation of Hygiene factors (salary, job security, working conditions) which prevent dissatisfaction from Motivators (achievements, work itself, responsibility, advancement) that actually drive high performance.
+- **Knowledge Worker Context:** Application to software engineers, researchers, and tech professionals for whom basic hygiene factors are taken for granted, making intrinsic motivators (autonomy via Hackman & Oldham JCM) paramount.
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Ensure strict alignment between the attempted answer and the asked Commerce optional prompt.
+  2. Structure answers around named scholars (Maslow, Herzberg, Vroom, McClelland) with clear comparative matrices.
+  3. Tailor OB concepts to contemporary work environments (knowledge workers, gig workers, remote teams).
+- **Format / Schematic:** A comparative tabular matrix contrasting Maslow's hierarchy levels directly against Herzberg's Hygiene vs. Motivator dichotomy, specifically evaluating their impact on knowledge worker retention and productivity.
+- **5-Min Drill:** Draft a 250-word comparison table and analytical synthesis of Maslow vs. Herzberg for IT/knowledge workers.
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.0
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

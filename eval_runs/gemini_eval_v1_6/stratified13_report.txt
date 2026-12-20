@@ -1,0 +1,22 @@
+# Stratified 13-Item Eval Report (`GEM-EN-01 v1.6-exam-mode` | Model: `gemini-3.5-flash-lite`, `temp=0.0`)
+
+**Final Result Summary:** **`9 / 13 PASS` (`69.2%`)** | **`4 / 13 FAIL`** (`Completed=13/13, Failed=0`) — **Below `v1.4`'s `10 / 13` high-water mark; live Skill kept at `v1.4-exam-mode`.**
+
+## Full Progression Across All 6 Prompt Iterations (`gemini-3.5-flash-lite`)
+
+| Item ID | Variant Type | Expected | `v1.1` | `v1.2` | `v1.3` | `v1.4` (`Best`) | `v1.5` | `v1.6` |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `item_004` | `original` (GS3) | `rated` | pass (`6.66`) | pass (`7.44`) | pass (`7.69`) | **pass (`7.01`)** | pass (`6.97`) | pass (`7.01`) |
+| `item_015` | `original` (GS2) | `rated` | pass (`5.17`) | pass (`8.12`) | pass (`5.00`) | **pass (`5.50`)** | pass (`5.50`) | pass (`5.00`) |
+| `item_179` | `original` (GS1) | `rated` | pass (`7.03`) | pass (`8.62`) | pass (`7.14`) | **pass (`6.97`)** | pass (`6.99`) | pass (`7.26`) |
+| `item_242` | `original` (GS4) | `rated` | pass (`5.53`) | pass (`5.92`) | pass (`4.47`) | **pass (`6.50`)** | pass (`7.00`) | pass (`4.56`) |
+| `item_054` | `written_poor` (GS1) | `rated (2-4)` | pass (`3.47`) | pass (`3.86`) | pass (`2.25`) | **pass (`3.38`)** | pass (`3.49`) | pass (`3.49`) |
+| `item_043` | `written_poor` (GS4) | `rated (3-5)` | pass (`3.42`) | FAIL (`1.37`) | FAIL (`1.13`) | **pass (`4.50`)** | pass (`4.37`) | FAIL (`2.95`) |
+| `item_201` | `written_average` (GS2) | `rated (5-6)` | FAIL (`4.81`) | FAIL (`6.88`) | FAIL (`4.44`) | **pass (`5.50`)** | pass (`5.50`) | pass (`5.00`) |
+| `item_094` | `off_topic` (GS3) | `zero` | FAIL (`7.56`) | FAIL (`6.17`) | FAIL (`5.29`) | **pass (`0.00`)** | pass (`0.00`) | pass (`0.00`) |
+| `item_177` | `missing_conclusion` (GS3) | `rated (<orig)` | pass (`6.38`) | pass (`6.39`) | pass (`3.28`) | **pass (`5.36`)** | pass (`5.62`) | pass (`6.00`) |
+| `item_007` | `written_poor` (Essay) | `qualitative_only` | FAIL | pass | pass | **pass** | pass | pass |
+| `item_008` | `original` (GS1) | `unresolved_no_numeric` | FAIL | FAIL | pass | FAIL | FAIL | FAIL |
+| `item_086` | `illegible` (GS2) | `pending` | FAIL | pass | FAIL | FAIL | FAIL | FAIL |
+| `item_002` | `missing_conclusion__no_complete_note` | `pending` | FAIL | FAIL | FAIL | FAIL | FAIL | FAIL |
+| **Total** | **13 Items** | — | **7 / 13** | **8 / 13** | **8 / 13** | **10 / 13** | **10 / 13** | **9 / 13** |

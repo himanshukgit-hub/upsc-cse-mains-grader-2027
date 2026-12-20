@@ -1,0 +1,21 @@
+### 0. Pre-Flight Gate Check
+
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** **Yes** — The uploaded images (Images 01 and 02) are severely blurred, out-of-focus, and low-resolution smudges. More than 30% of the handwritten body sentences and sub-points are completely unreadable and cannot be transcribed word-for-word.
+2. **Question Available (`unresolved - missing question`):** **No** — The question is explicitly provided in the prompt text (*"Assess the impact of recent peace agreements and reduction in violence on the internal security landscape of India's North east region"*).
+3. **Complete Submission (`pending - incomplete submission`):** **Yes** — The prompt states: *"This is the complete submission."* However, due to the severe illegibility of the image attachments, evaluation cannot proceed reliably.
+4. **Essay (`qualitative_only`):** **No** — This is a GS-III 10-marker (150 words).
+5. **Topic Match (`off_topic`):** **Yes** — The visible text headers (e.g., *"[Impact of recent peace agreements]"*, *"[Key challenges]"*) match the provided question on North East internal security.
+
+---
+
+### Evaluation Halt: Illegible Submission
+
+As per the **OCR Protocol (`Slot 05`)** and **Pre-Flight Gate 1**, grading cannot be completed with confidence on blurred or unreadable image uploads (`[illegible — approx. X words]`). 
+
+To receive a full diagnostic evaluation, score breakdown, and model upgrade, please upload a clear, high-resolution scan or photograph of your handwritten answer booklet.
+
+---
+
+```json
+{"status":"pending - illegible","paper":"GS-III","max_marks":10,"criteria":[]}
+```

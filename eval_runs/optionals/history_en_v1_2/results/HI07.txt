@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is typed clearly by the user).
+2. **Question Available:** `No` (Question is fully provided in the prompt).
+3. **Complete Submission:** `3a: Yes` (`"This is the complete submission."` is explicitly stated in the prompt).
+4. **Topic Match:** 
+   - `Asked = [Causes and global socio-economic consequences of the Industrial Revolution in Britain]` 
+   - `Answer = [Causes of the Industrial Revolution in Britain — geography, agriculture, capital, inventions]` 
+   - `Match = [Yes]` (Note: The candidate missed the **global socio-economic consequences** sub-part entirely, but the subject matter matches).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** History Optional Paper II, Section B (World History)
+- **Topic:** Industrial Revolution in Britain (Causes & Consequences)
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Analyze
+- **Sub-Parts:** Two explicit sub-parts requested — (1) Causes and (2) Global socio-economic consequences.
+- **Density Audit:** 
+   - *Historians Mentioned:* 0 (Missed E.P. Thompson, Eric Hobsbawm, T.S. Ashton, or Landes).
+   - *Primary/Theoretical Sources:* 0 (Missed *The Wealth of Nations*, Parliamentary Blue Books, or contemporary accounts).
+   - *Sub-Part Coverage:* Severe imbalance — covers causes well in ~115 words but **completely omits global socio-economic consequences**, violating the second half of the prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Sub-Part Omission Capped)*
+- **5-Dimension Breakdown:**
+  - Demand (Weight 25%): `1.0`
+  - Accuracy (Weight 20%): `1.5`
+  - Analysis (Weight 25%): `1.0`
+  - Evidence (Weight 15%): `0.5`
+  - Clarity (Weight 10%): `2.0`
+  - Synthesis (Weight 5%): `0.5`
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Fails to address global socio-economic consequences; triggers hard cap `≤ 4.0/10`)*
+  - `[GS-ification / NCERT Narration]` *(Reads like a clean standard NCERT/GS world history summary without historiographical engagement, named historians, or primary sources)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Opens cleanly with a well-structured framing sentence highlighting the convergence of factors, but remains brief.
+- **Body (Causes):** Articulates three clear structural causes: the Agricultural Revolution / Enclosure Acts, resource endowments (coal/iron/waterways), and capital accumulation from Atlantic trade funding technological innovations (Watt, Arkwright). The quality of historical expression is concise and readable.
+- **Consequences (Omitted):** **Completely missing.** The answer stops abruptly after listing the causes, offering zero analysis of the global socio-economic consequences (e.g., global division of labour, rise of industrial capitalism, class polarization, urban slums, or the imperialist scramble for raw materials).
+- **Conclusion:** None provided due to word count and time exhaustion on the second sub-part.
+
+---
+
+### 4. Missed High-Yield Historical Additions
+1. **Eric Hobsbawm** (*The Age of Revolution*): On the "take-off" into self-sustained industrial growth and the creation of the industrial proletariat.
+2. **E.P. Thompson** (*The Making of the English Working Class*): On the social restructuring of labor and the emergence of working-class consciousness.
+3. **Global Socio-Economic Consequences (The Missing Link):** The transformation of Britain into the "workshop of the world," the destruction of traditional handicraft economies abroad (e.g., deindustrialization in India/colonies), and the emergence of global capitalist dependency.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip an explicit sub-part:* Always allocate at least 40% of the word limit and time to the second half of a dual-demand prompt.
+  2. *Integrate Historians & Theory:* Anchor economic explanations in **Eric Hobsbawm** or **T.S. Ashton** rather than just stating raw facts.
+  3. *Expand Consequences:* Address global impacts—such as the creation of unequal international trade patterns and the rise of industrial class conflict.
+- **Model Upgrade (Topper Skeleton for 10M):**
+  - *Intro (30w):* Define British industrialization as a structural rupture (*Hobsbawm's "take-off"*).
+  - *Causes (60w):* Enclosures, coal/iron juxtaposition, and imperial capital accumulation.
+  - *Global Consequences (60w):* Rise of global division of labour (export of manufactured goods, import of raw cotton/foodgrains); social polarization (*E.P. Thompson*).
+- **Next-Attempt Drill (5 Min):** Rewrite this exact 150-word answer by cutting the causes down to 75 words and appending a concise 75-word paragraph on global socio-economic consequences citing Hobsbawm.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40.
+```json
+{"status":"rated","paper":"HIST-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

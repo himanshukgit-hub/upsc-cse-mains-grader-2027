@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible`: No).
+2. **Question Available:** Complete prompt and answer present (`unresolved - missing question`: No).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes`.
+4. **Topic Match & Fabrication Guard:** `Asked=[Principal Components of 2x2 covariance matrix] | Answer=[Characteristic eq, eigenvalues, eigenvectors, variance proportion] | Match=Yes`. (Not off-topic).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper I, Section B (Multivariate Analysis / Principal Component Analysis).
+- **Topic:** Principal Component Analysis (PCA) for $\boldsymbol{\Sigma} = \begin{pmatrix} 5 & 2 \\ 2 & 2 \end{pmatrix}$.
+- **Marks:** 15 Marks.
+- **Directive:** Find eigenvalues, unit eigenvectors, and proportion of total variance explained by PC1.
+- **Sub-Parts:** 
+  1. Characteristic equation & eigenvalues $\lambda_1, \lambda_2$.
+  2. Unit eigenvectors $\mathbf{e}_1, \mathbf{e}_2$.
+  3. Proportion of variance explained by PC1 ($\lambda_1 / \text{tr}(\boldsymbol{\Sigma})$).
+- **Audit:** Mathematical steps for eigenvalues and eigenvectors are correct. However, candidate omitted the explicit linear combinations ($Y_1, Y_2$), orthogonality verification ($\mathbf{e}_1'\mathbf{e}_2 = 0$), and spectral trace check ($\text{tr}(\boldsymbol{\Sigma}) = 5+2 = 7 = \lambda_1+\lambda_2$). This triggers **Guardrail `#5`** (*Missing Regularity / Assumption / Table / Diagram*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.5 / 15`
+- **Breakdown:** 
+  - Eigenvalues setup & solution: `4.0 / 4.0`
+  - Eigenvectors calculation & normalization: `4.5 / 5.0`
+  - Variance proportion calculation: `3.0 / 3.0`
+  - Missing PCA equations, orthogonality check & trace verification (Guardrail #5 clamp): `-3.0` -> capped at `<= 12.5 / 15`.
+- **Pitfall Tags:** `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Eigenvalues Setup:** 
+   $$\det(\boldsymbol{\Sigma} - \lambda \mathbf{I}) = \begin{vmatrix} 5-\lambda & 2 \\ 2 & 2-\lambda \end{vmatrix} = (5-\lambda)(2-\lambda) - 4 = \lambda^2 - 7\lambda + 6 = 0$$
+   Roots: $(\lambda-6)(\lambda-1) = 0 \implies \lambda_1 = 6, \lambda_2 = 1$. **Correct.**
+2. **Eigenvectors:**
+   - For $\lambda_1 = 6$: $\begin{pmatrix} -1 & 2 \\ 2 & -4 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies v_1 = 2v_2$. Normalizing $\mathbf{e}_1 = \frac{1}{\sqrt{2^2+1^2}}\begin{pmatrix} 2 \\ 1 \end{pmatrix} = \begin{pmatrix} 2/\sqrt{5} \\ 1/\sqrt{5} \end{pmatrix}$. **Correct.**
+   - For $\lambda_2 = 1$: $\begin{pmatrix} 4 & 2 \\ 2 & 1 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies 2v_1 + v_2 = 0 \implies v_2 = -2v_1$. Normalizing $\mathbf{e}_2 = \begin{pmatrix} -1/\sqrt{5} \\ 2/\sqrt{5} \end{pmatrix}$. **Correct.**
+3. **Variance Proportion:** Total variance = $\text{tr}(\boldsymbol{\Sigma}) = 5 + 2 = 7 = \lambda_1 + \lambda_2 = 6 + 1$. Proportion for PC1 = $\frac{6}{7} \approx 85.71\%$. **Correct.**
+4. **Omissions:** Failed to state the explicit principal components $Y_1 = \frac{2}{\sqrt{5}}X_1 + \frac{1}{\sqrt{5}}X_2$ and $Y_2 = -\frac{1}{\sqrt{5}}X_1 + \frac{2}{\sqrt{5}}X_2$, verify orthogonality ($\mathbf{e}_1'\mathbf{e}_2 = -2/5 + 2/5 = 0$), and show the spectral decomposition check.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`15/15`), the complete answer requires:
+1. **Orthogonality Check:** 
+   $$\mathbf{e}_1'\mathbf{e}_2 = \left(\frac{2}{\sqrt{5}}\right)\left(-\frac{1}{\sqrt{5}}\right) + \left(\frac{1}{\sqrt{5}}\right)\left(\frac{2}{\sqrt{5}}\right) = -\frac{2}{5} + \frac{2}{5} = 0 \implies \text{Orthogonal}$$
+2. **Explicit Principal Components:**
+   $$Y_1 = \mathbf{e}_1'\mathbf{X} = \frac{2}{\sqrt{5}}X_1 + \frac{1}{\sqrt{5}}X_2, \quad Y_2 = \mathbf{e}_2'\mathbf{X} = -\frac{1}{\sqrt{5}}X_1 + \frac{2}{\sqrt{5}}X_2$$
+3. **Trace Check:** $\text{tr}(\boldsymbol{\Sigma}) = 5+2 = 7 = \lambda_1 + \lambda_2 = 6+1$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always state the spectral trace property ($\text{tr}(\boldsymbol{\Sigma}) = \sum \lambda_i$) as a self-check.
+   - Explicitly write out the PC linear combinations ($Y_i = \mathbf{e}_i'\mathbf{X}$).
+   - Verify eigenvector orthogonality ($\mathbf{e}_i'\mathbf{e}_j = 0$ for $i \neq j$).
+2. **Full-Marks Blueprint:** Characteristic equation $\to$ Roots $\lambda_1, \lambda_2$ $\to$ Homogeneous systems $\to$ Normalized unit eigenvectors $\to$ Orthogonality verification $\to$ PC equations $Y_i$ $\to$ Proportion of variance $\lambda_1 / \sum \lambda_i$.
+3. **Next-Attempt Drill (5 Min):** Given $\boldsymbol{\Sigma} = \begin{pmatrix} 10 & 2 \\ 2 & 7 \end{pmatrix}$, compute eigenvalues, unit eigenvectors, check orthogonality, and find proportion of variance explained by PC1.
+
+---
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.0667
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

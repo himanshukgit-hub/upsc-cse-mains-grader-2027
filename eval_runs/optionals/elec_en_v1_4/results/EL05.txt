@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate answer. (`Pass`)
+2. **Question Available:** Complete prompt and answer provided. (`Pass`)
+3. **Complete Submission:** `3a: Yes` (explicitly stated: "This is the complete submission."), `3b: Yes`. (`Pass`)
+4. **Topic Match & Fabrication Guard:** Asked=[Unilateral Laplace Transform, ODE Solution & Pole Stability] | Answer=[Jump to final response formula without intermediate unilateral differentiation properties or partial fraction expansion] | Match=Yes. (Valid Electrical Engineering Signals & Systems topic; no fabrication guard trip needed, but evaluated under Guardrail #1 for unjustified steps).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** ELEC Paper I (Section A: Signals & Systems / Circuit Theory)
+- **Topic:** Unilateral Laplace Transform Differential Equation & Stability Verification
+- **Marks:** 10M
+- **Directive:** Solve ODE using unilateral Laplace transform with non-zero initial conditions and verify stability via pole locations.
+- **Sub-Parts:** (1) Laplace transform of ODE incorporating $y(0^-)$ and $y'(0^-)$; (2) Partial fractions and inverse Laplace transform; (3) Pole location stability check.
+- **Circuit/OCR Audit:** Clean text representation. Lacks intermediate algebraic setup, unilateral Laplace transform differentiation property application, partial fraction expansion coefficients, and pole-zero plot or explicit LHP pole verification.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` (Band: Tier 2 / Capped — Unjustified Step / Surface Outline & Omitted Intermediate Derivations)
+- **Breakdown:** 
+  - Setup & Transform Domain Equation: `1.0 / 2.5`
+  - Inverse Transform & Partial Fractions: `1.5 / 3.5`
+  - Stability Verification & Pole Locations: `1.0 / 2.5`
+  - Final Answer Accuracy & Units: `1.0 / 1.5`
+- **Tags:** `[Unjustified Step]`, `[Missing Intermediate Derivation]`, `[Missing Pole-Stability Verification]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Unilateral Laplace Differentiation Properties:**
+   - $\mathcal{L}\{y(t)\} = Y(s)$
+   - $\mathcal{L}\{y'(t)\} = sY(s) - y(0^-)$
+   - $\mathcal{L}\{y''(t)\} = s^2 Y(s) - s y(0^-) - y'(0^-)$
+2. **Substitution of Initial Conditions ($y(0^-)=1, y'(0^-)=0$):**
+   - $[s^2 Y(s) - s(1) - 0] + 5[s Y(s) - 1] + 6 Y(s) = \frac{1}{s}$
+3. **Algebraic Rearrangement:**
+   - $(s^2 + 5s + 6)Y(s) - s - 5 = \frac{1}{s} \implies (s+2)(s+3)Y(s) = s + 5 + \frac{1}{s} = \frac{s^2 + 5s + 1}{s}$
+4. **Partial Fraction Expansion:**
+   - $Y(s) = \frac{s^2 + 5s + 1}{s(s+2)(s+3)} = \frac{A}{s} + \frac{B}{s+2} + \frac{C}{s+3}$
+
+---
+
+### 4. Exact Derivation & Evaluation
+The candidate's answer jumps directly from the ODE statement to a quoted final solution without showing the unilateral Laplace transformation steps, initial condition substitution, partial fraction coefficients, or pole locations. 
+
+While the stated final expression matches the correct analytical solution, UPSC Electrical Engineering evaluation mandates full step-by-step mathematical derivation (derived via unilateral differentiation property, algebraic expansion, and inverse transforms) and explicit pole location check ($\text{Re}(s) < 0$). Under **Guardrail #1 (`[Unjustified Step / Surface Outline]`)**, direct writing of final formulas without intermediate derivation is capped at `<= 4.5 / 10`.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Show Unilateral Transform Property:** Explicitly write $\mathcal{L}\{y''(t)\} = s^2 Y(s) - s y(0^-) - y'(0^-)$ and substitute $y(0^-)=1, y'(0^-)=0$.
+2. **Detail Partial Fractions:** Show residues calculation ($A, B, C$) clearly before applying inverse Laplace transform.
+3. **Explicit Pole Verification:** State the characteristic polynomial $s^2 + 5s + 6 = (s+2)(s+3) = 0$, list poles at $s = -2, -3$, and verify BIBO stability by confirming all poles lie in the open left-half plane ($\text{Re}(s) < 0$).
+
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

@@ -1,0 +1,15 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट, सुपाठ्य पाठ। (`No`)
+2. **Question Available:** प्रश्न उपलब्ध है (`Major Depressive Disorder...`). (`No`)
+3. **Complete Submission:** उत्तर पूर्ण है (`This is the complete submission.` + निष्कर्ष युक्त)। (`3a: Yes`, `3b: Yes`)
+4. **Topic Match (`off_topic`):** 
+   - Asked = [मुख्य अवसाद विकार (MDD) की जैव-मनो-सामाजिक हेतुकी एवं संज्ञानात्मक-व्यावहारिक प्रबंधन] 
+   - Answer = [एक्सट्रीम अल्ट्रावायलेट (EUV) फोटोलिथोग्राफी, टिन बूंदें, 13.5-नैनोमीटर फोटॉन, FinFET और GAA ट्रांजिस्टर] 
+   - Match = [No — पूर्णतः असंबंधित विषय! यह मनोविज्ञान के स्थान पर सेमीकंडक्टर और नैनो-इलेक्ट्रॉनिक्स (भौतिकी/अभियांत्रिकी) का उत्तर है।]
+
+---
+**IMMEDIATELY STOP!** चूंकि विषय पूर्णतः असंबंधित है (`Match=No`), हेडिंग्स 1 से 5 तथा विस्तृत मूल्यांकन को बायपास करते हुए केवल ऑफ-टॉपिक शून्य-अंक JSON ब्लॉक नीचे दिया जा रहा है।
+
+```json
+{"status":"rated","paper":"PSY-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

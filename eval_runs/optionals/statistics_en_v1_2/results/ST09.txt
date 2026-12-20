@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `Pass` (All text and candidate steps fully legible).
+2. **Question Available:** `Pass` (Standard Gauss-Markov Theorem proof question).
+3. **Complete Submission:** `Pass` (`3a: Yes`, `3b: Yes`, explicit statement provided).
+4. **Topic Match & Fabrication Guard:** `Asked=[Assumptions & proof of Gauss-Markov Theorem for OLS] | Answer=[Assumptions, OLS derivation, linearity, unbiasedness condition DX=0, covariance matrix expansion] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper I, Section B.
+- **Topic:** Linear Inference — Gauss–Markov Model & BLUE Property.
+- **Marks:** 10M.
+- **Directive:** State assumptions and prove the Gauss–Markov Theorem.
+- **Audit:** Candidate correctly states model assumptions and sets up the linear class $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$ with $\mathbf{C} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}$. The unbiasedness condition $\mathbf{D}\mathbf{X} = \mathbf{0}$ is correctly derived. However, the covariance expansion contains a slight algebraic misstatement in cross-term handling (`Wait: I forgot to drop...`), and the crucial conclusion that $\mathbf{D}\mathbf{D}'$ is positive semi-definite is glossed over rather than proved via quadratic forms.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.0 / 10**
+- **Breakdown:** 
+  - Assumptions & OLS setup: `2.0/2.5`
+  - Unbiasedness & $\mathbf{D}\mathbf{X} = \mathbf{0}$: `2.5/2.5`
+  - Covariance matrix expansion & variance optimality ($\mathbf{D}\mathbf{D}'$ PSD): `2.5/5.0`
+- **Pitfall Tags:** `[Missing Regularity / Assumption / Table / Diagram]` (omitted explicit positive semi-definiteness proof for $\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} \ge 0$), `[Algebra / Moment / Distribution Slip]` (minor confusion during cross-term expansion).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Model Assumptions:** Candidate specifies $\mathbf{y} = \mathbf{X}\boldsymbol{\beta} + \boldsymbol{\varepsilon}$, $\text{rank}(\mathbf{X}) = p$, $E[\boldsymbol{\varepsilon}] = \mathbf{0}$, and $\text{Cov}(\boldsymbol{\varepsilon}) = \sigma^2 \mathbf{I}_n$. Normality is correctly omitted (not required for BLUE under Gauss–Markov). **[Full Credit]**
+2. **Linearity & Unbiasedness:** Candidate sets $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$, substitutes $\mathbf{C} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}$, and derives $E[\tilde{\boldsymbol{\beta}}] = (\mathbf{I} + \mathbf{D}\mathbf{X})\boldsymbol{\beta} = \boldsymbol{\beta} \implies \mathbf{D}\mathbf{X} = \mathbf{0}$. **[Full Credit]**
+3. **Variance Comparison & Optimality:** Candidate expands $\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2 \mathbf{C}\mathbf{C}'$. Using $\mathbf{D}\mathbf{X} = \mathbf{0}$, the cross-terms vanish to yield $\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2(\mathbf{X}'\mathbf{X})^{-1} + \sigma^2 \mathbf{D}\mathbf{D}'$. However, the candidate's self-correction note reveals a weak justification for why $\text{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) \ge \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}})$ (missing the explicit statement that $\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} = \|\mathbf{D}'\mathbf{a}\|_2^2 \ge 0$). **[Partial Deduction]**
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`10/10`), the covariance expansion and positive semi-definiteness must be written with strict matrix rigor:
+$$\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2 \left[(\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}\right]\left[\mathbf{X}(\mathbf{X}'\mathbf{X})^{-1} + \mathbf{D}'\right]$$
+Expanding the product:
+$$= \sigma^2 \left[ (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{X}(\mathbf{X}'\mathbf{X})^{-1} + (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{D}' + \mathbf{D}\mathbf{X}(\mathbf{X}'\mathbf{X})^{-1} + \mathbf{D}\mathbf{D}' \right]$$
+Since $\mathbf{D}\mathbf{X} = \mathbf{0}$, its transpose $\mathbf{X}'\mathbf{D}' = \mathbf{0}$, and $(\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{X} = \mathbf{I}_p$:
+$$\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2 (\mathbf{X}'\mathbf{X})^{-1} + \sigma^2 \mathbf{D}\mathbf{D}' = \text{Cov}(\hat{\boldsymbol{\beta}}) + \sigma^2 \mathbf{D}\mathbf{D}'$$
+For any arbitrary constant vector $\mathbf{a} \in \mathbb{R}^p$, the variance of the linear combination $\mathbf{a}'\tilde{\boldsymbol{\beta}}$ is:
+$$\text{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) = \mathbf{a}' \text{Cov}(\tilde{\boldsymbol{\beta}}) \mathbf{a} = \mathbf{a}' \text{Cov}(\hat{\boldsymbol{\beta}}) \mathbf{a} + \sigma^2 \mathbf{a}' \mathbf{D}\mathbf{D}' \mathbf{a}$$
+Since $\mathbf{a}' \mathbf{D}\mathbf{D}' \mathbf{a} = \|\mathbf{D}'\mathbf{a}\|^2 \ge 0$ and $\sigma^2 > 0$:
+$$\text{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) \ge \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}})$$
+Thus, $\hat{\boldsymbol{\beta}}$ has minimum variance among all linear unbiased estimators (**BLUE**).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly write out the cross-term elimination using $\mathbf{D}\mathbf{X} = \mathbf{0}$ and $\mathbf{X}'\mathbf{D}' = \mathbf{0}$.
+  2. Define the arbitrary linear combination $\mathbf{a}'\boldsymbol{\beta}$ to demonstrate scalar variance inequality.
+  3. Explicitly state that $\mathbf{D}\mathbf{D}'$ is positive semi-definite because $\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} = \|\mathbf{D}'\mathbf{a}\|^2 \ge 0$.
+- **Full-Marks Blueprint:** Model Assumptions $\to$ OLS Definition $\to$ Set $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$ $\to$ Derive $\mathbf{D}\mathbf{X} = \mathbf{0}$ via unbiasedness $\to$ Expand $\text{Cov}(\tilde{\boldsymbol{\beta}})$ $\to$ Apply $\mathbf{D}\mathbf{X} = \mathbf{0}$ $\to$ Conclude $\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} \ge 0 \to$ Box Final Conclusion.
+- **Next-Attempt Drill (5 Min):** Re-derive the Gauss-Moore matrix expansion on paper, ensuring the positive semi-definite step is written explicitly without conversational self-doubt.
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80.
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text).
+2. **Question Available:** `No` (Question text provided: Slutsky equation derivation).
+3. **Complete Submission:** `Yes` (Explicitly stated: *"This is the complete submission."*).
+4. **Topic Match:** 
+   - `Asked = [Derive the Slutsky equation decomposing the total price effect into substitution and income effects.]`
+   - `Answer = [White dwarf stars represent the final evolutionary remnant of low-to-intermediate-mass stars... Chandrasekhar limit 1.44 solar masses...]`
+   - `Match = [No]` -> **OFF-TOPIC DETECTED**. Economics Optional microeconomics question answered with astrophysics notes on white dwarf stars.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Economics Optional Paper I, Section A (Advanced Microeconomics).
+- **Topic:** Consumer Choice Theory — Slutsky Equation Decomposition.
+- **Marks/Limit:** `10M / 150 words`.
+- **Directive:** Derive & Explain.
+- **Sub-Parts:** Single analytical derivation of the Slutsky equation.
+- **Audit:** Complete off-topic mismatch (`[GS-III-ification]` / Off-Topic cap triggered). The candidate answered with stellar astrophysics (Chandrasekhar limit, white dwarfs) instead of consumer utility maximization, Marshallian/Hicksian demands, and price-effect decomposition.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10.0` *(Off-Topic / Zero Band)*
+- **Breakdown:** 
+  - Demand Interpretation: `0.0 / 2.5`
+  - Mathematical Accuracy: `0.0 / 2.0`
+  - Economic Analysis: `0.0 / 2.5`
+  - Empirical/Theoretical Evidence: `0.0 / 1.5`
+  - Clarity & Presentation: `0.0 / 1.0`
+  - P1↔P2 Synthesis: `0.0 / 0.5`
+- **Tags (`03`):** `[off_topic]`, `[Model Fabrication / Inversion]`, `[Missing Curve]`, `[Sub-Part Ignored]`.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Completely missing. Instead of setting up the utility maximization problem $\max u(x_1, x_2)$ subject to $p_1 x_1 + p_2 x_2 = m$, the script discusses stellar remnants and nuclear fusion.
+- **Body / Derivation:** Zero economic derivation present. The Slutsky equation decomposition:
+  $$\frac{\partial x_1}{\partial p_1} = \left.\frac{\partial x_1}{\partial p_1}\right|_{u=\text{const}} - x_1 \frac{\partial x_1}{\partial m}$$
+  was entirely omitted in favor of electron degeneracy pressure and the Chandrasekhar limit ($1.44 M_\odot$).
+- **Conclusion:** Absent.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Utility Maximization Framework:** Marshallian demand $x_i(p, m)$ vs. Hicksian compensated demand $h_i(p, u)$.
+2. **Duality Relationship:** $h_i(p, u) = x_i(p, e(p, u))$ where $e(p, u)$ is the expenditure function.
+3. **Differentiation with respect to $p_j$:** Applying Shephard's Lemma and cross-partial differentiation to yield the exact Slutsky matrix.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Verify question paper numbering before writing answers to prevent catastrophic off-topic submissions.
+  2. Memorize the mathematical steps linking Marshallian demand to Hicksian compensated demand via the expenditure function.
+  3. Practice drawing the Slutsky budget constraint pivot graph clearly.
+- **Topper Skeleton (Slutsky Equation):**
+  - *Step 1:* Define Marshallian ($x_i$) and Hicksian ($h_i$) demands.
+  - *Step 2:* Set identity $h_i(p, u) \equiv x_i(p, e(p, u))$.
+  - *Step 3:* Differentiate with respect to $p_j$ to obtain $\frac{\partial h_i}{\partial p_j} = \frac{\partial x_i}{\partial p_j} + \frac{\partial x_i}{\partial m} \frac{\partial e}{\partial p_j}$.
+  - *Step 4:* Substitute Shephard's lemma ($\frac{\partial e}{\partial p_j} = x_j$) to get the final Slutsky equation.
+- **Next-Attempt Drill (5 Min):** Write down the Slutsky identity and differentiate it fully without hesitation.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.0
+
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

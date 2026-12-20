@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Candidate answer text is completely legible).
+- **2. Question Available:** Pass (Question and candidate answer are fully provided).
+- **3. Complete Submission:** Pass (Explicitly noted as complete submission).
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked: Terzaghi's bearing capacity for a square footing ($q_u$ and $q_{ns}$).
+  - Answer: Terzaghi's bearing capacity calculation using $q_u = 1.3 c N_c + \gamma D_f N_q + 0.4 \gamma B N_\gamma$.
+  - Match: **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section B (Geotechnical Engineering).
+- **Topic:** Shallow Foundations — Terzaghi's Bearing Capacity.
+- **Marks:** 10M.
+- **Directive:** Determine ($q_u$ and $q_{ns}$).
+- **Sub-Parts:** Two parts ($q_u$ and $q_{ns}$).
+- **Audit:** The candidate correctly states Terzaghi's equation for a square footing, computes all three terms accurately, but **commits a classic Geotechnical slip by failing to subtract the overburden pressure ($\gamma D_f$) before applying the Factor of Safety** to find the net safe bearing capacity ($q_{ns}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` *(Tier 3: Average / Mid-Way Slip)*
+- **Breakdown:** 
+  - Setup & Ultimate Bearing Capacity ($q_u$): `5.5 / 6.0`
+  - Net Safe Bearing Capacity ($q_{ns}$ calculation & overburden deduction): `1.0 / 4.0`
+- **Tags:** `[Unit / Sign / Arithmetic Slip]`, `[Missing Net Overburden Deduction]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Formula & Terminology:** The candidate correctly identifies Terzaghi's bearing capacity equation for a square footing ($s_c = 1.3$, $s_\gamma = 0.4$):
+   $$q_u = c N_c s_c + \gamma D_f N_q + 0.5 \gamma B N_\gamma s_\gamma$$
+2. **Ultimate Bearing Capacity ($q_u$) Computation:**
+   - Cohesion term: $1.3 \times 15 \times 25 = 487.5\text{ kPa}$ (Correct)
+   - Surcharge term: $18 \times 1.5 \times 12 = 324.0\text{ kPa}$ (Correct)
+   - Width term: $0.4 \times 18 \times 2.0 \times 10 = 144.0\text{ kPa}$ (Correct)
+   - Total $q_u = 487.5 + 324.0 + 144.0 = 955.5\text{ kPa}$ (Correct).
+3. **Net Safe Bearing Capacity ($q_{ns}$) Computation (The Slip):**
+   - The candidate directly divides gross $q_u$ by FOS: $955.5 / 3.0 = 318.5\text{ kPa}$.
+   - *Error:* Safe bearing capacity must be calculated from **net safe bearing capacity** ($q_{ns} = \frac{q_{nu}}{\text{FOS}} + \gamma D_f$) or net ultimate bearing capacity divided by FOS ($q_{ns} = \frac{q_u - \gamma D_f}{\text{FOS}} + \gamma D_f$). Dividing gross ultimate capacity directly by FOS without removing overburden pressure is a fundamental geotechnical error.
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+1. **Ultimate Bearing Capacity ($q_u$):**
+   $$q_u = 1.3(15)(25) + (18 \times 1.5)(12) + 0.4(18)(2.0)(10) = 955.5\text{ kPa}$$
+2. **Net Ultimate Bearing Capacity ($q_{nu}$):**
+   $$q_{nu} = q_u - \sigma_0 = q_u - \gamma D_f = 955.5 - (18 \times 1.5) = 955.5 - 27.0 = 928.5\text{ kPa}$$
+3. **Net Safe Bearing Capacity ($q_{ns}$):**
+   $$q_{ns} = \frac{q_{nu}}{\text{FOS}} = \frac{928.5}{3.0} = 309.5\text{ kPa}$$
+4. **Gross Safe Bearing Capacity ($q_s$):**
+   $$q_s = q_{ns} + \gamma D_f = 309.5 + 27.0 = 336.5\text{ kPa}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always distinguish between **gross** ($q_u$) and **net** ($q_{nu} = q_u - \gamma D_f$) bearing capacities.
+  2. Apply the Factor of Safety ($\text{FOS}$) strictly to the **net ultimate bearing capacity** ($q_{nu}$), not the gross capacity ($q_u$).
+  3. Include a clear footing FBD showing surcharge depth $D_f$, base width $B$, and overburden pressure $\gamma D_f$.
+- **Full-Marks Blueprint:** State Terzaghi's general equation $\to$ Substitute shape factors for square footing ($s_c=1.3, s_\gamma=0.4$) $\to$ Compute $q_u = 955.5\text{ kPa}$ $\to$ Compute net ultimate $q_{nu} = 928.5\text{ kPa}$ $\to$ Compute net safe $q_{ns} = 309.5\text{ kPa}$ $\to$ Box final answers with SI units.
+- **5-Min Drill:** Practice 3 shallow foundation problems (strip, square, circular) ensuring you never mix up gross vs. net bearing capacity formulas under FOS.
+
+---
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.6},{"criterion":"accuracy","weight":20,"rating":2.6},{"criterion":"analysis","weight":25,"rating":2.6},{"criterion":"evidence","weight":15,"rating":2.6},{"criterion":"clarity","weight":10,"rating":2.6},{"criterion":"synthesis","weight":5,"rating":2.6}]}
+```

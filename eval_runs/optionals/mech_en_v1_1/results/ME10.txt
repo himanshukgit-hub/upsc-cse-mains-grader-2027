@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Clear text submission).
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked=[Thin cylindrical pressure vessel, hoop/longitudinal stress, volumetric strain] | Answer=[Thin cylindrical pressure vessel, hoop/longitudinal stress, volumetric strain] | **Match=Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper I, Section A (Mechanics / Strength of Materials).
+- **Topic:** Thin-Walled Pressure Vessels & Generalized Hooke's Law Volumetric Strain.
+- **Marks:** 15M.
+- **Directive:** Determine hoop stress, longitudinal stress, and volumetric strain.
+- **Sub-Parts:** 3 parts (Hoop stress, Longitudinal stress, Volumetric strain).
+- **Audit:** Clean property conversions ($d=1000\text{ mm}$, $t=10\text{ mm}$, $d/t = 100 > 20$, satisfying thin-shell assumption), correct hoop stress ($\sigma_h = 100\text{ MPa}$) and longitudinal stress ($\sigma_l = 50\text{ MPa}$), valid volumetric strain derivation/formula, final boxed answers with SI units.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **13.5 / 15** *(Tier 5: Topper Rigor)*
+- **Breakdown:** 
+  - Setup & Thin-Shell Criterion (`t/d < 1/20` verification): `2.5 / 3.0`
+  - Hoop & Longitudinal Stress Calculations (`p d / 2t`, `p d / 4t`): `4.5 / 4.5`
+  - Volumetric Strain Derivation / Direct Formula Substitution: `4.0 / 4.5`
+  - Units, Clarity, and Final Boxed Answers: `2.5 / 3.0`
+- **Tags:** None (Clean, rigorous, and exact analytical derivation).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Thin-Shell Validation:**
+   - Candidate correctly verifies the thin cylinder assumption: $d/t = 1000/10 = 100 > 20$, which justifies the use of thin-walled membrane formulas ($\sigma_h = pd/2t$ and $\sigma_l = pd/4t$ uniformly across the wall).
+2. **Stress Calculations:**
+   - Hoop Stress: $\sigma_h = \frac{p \cdot d}{2t} = \frac{2.0\text{ MPa} \times 1000\text{ mm}}{2 \times 10\text{ mm}} = 100\text{ MPa}$. (Correct).
+   - Longitudinal Stress: $\sigma_l = \frac{p \cdot d}{4t} = \frac{2.0\text{ MPa} \times 1000\text{ mm}}{4 \times 10\text{ mm}} = 50\text{ MPa}$. (Correct).
+3. **Volumetric Strain Derivation & Calculation:**
+   - Generalized Hooke's Law: 
+     $$\varepsilon_h = \frac{1}{E}(\sigma_h - \nu \sigma_l) = \frac{100 - 0.3 \times 50}{200,000} = \frac{85}{200,000} = 4.25 \times 10^{-4}$$
+     $$\varepsilon_l = \frac{1}{E}(\sigma_l - \nu \sigma_h) = \frac{50 - 0.3 \times 100}{200,000} = \frac{20}{200,000} = 1.0 \times 10^{-4}$$
+     $$\varepsilon_v = 2\varepsilon_h + \varepsilon_l = 2(4.25 \times 10^{-4}) + 1.0 \times 10^{-4} = 9.5 \times 10^{-4}$$
+   - Candidate directly invokes the standard derived volumetric strain formula $\varepsilon_v = \frac{pd}{4Et}(5 - 4\nu)$ and computes $9.5 \times 10^{-4}$ accurately. Including the 2-line Hooke's law expansion step would elevate this to absolute Topper perfection, but the direct formula substitution is completely valid.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+For Topper-level presentation, expanding the volumetric strain from Hooke's law is recommended:
+$$\varepsilon_v = \frac{\Delta V}{V} = \frac{\Delta l}{l} + 2\frac{\Delta d}{d} = \varepsilon_l + 2\varepsilon_h$$
+$$\varepsilon_h = \frac{1}{E}(\sigma_h - \nu\sigma_l) = \frac{pd}{4Et}(2 - \nu)$$
+$$\varepsilon_l = \frac{1}{E}(\sigma_l - \nu\sigma_h) = \frac{pd}{4Et}(1 - 2\nu)$$
+$$\varepsilon_v = \frac{pd}{4Et}\left[(2 - \nu) + 2(1 - 2\nu)\right] = \frac{pd}{4Et}(5 - 4\nu)$$
+Substituting values:
+$$\varepsilon_v = \frac{2.0 \times 1000}{4 \times 200,000 \times 10} (5 - 4(0.3)) = 0.00025 \times 3.8 = 9.5 \times 10^{-4}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly write out the generalized Hooke's law equations for $\varepsilon_h$ and $\varepsilon_l$ before combining them into $\varepsilon_v$.
+  2. Draw a neat cross-sectional diagram of the thin cylinder showing radial, hoop, and longitudinal stress vectors.
+  3. Box each sub-part final value separately for clarity.
+- **Full-Marks Blueprint:** Thin-shell check ($d/t > 20$) $\rightarrow$ Membrane stress equilibrium $\rightarrow$ Generalized Hooke's law $\rightarrow$ Volumetric strain $\rightarrow$ Exact SI units & boxed answers.
+- **5-Min Drill:** Practice the volumetric strain derivation ($\varepsilon_v = 2\varepsilon_h + \varepsilon_l$) from scratch to secure full intermediate steps in 15M questions.
+
+---
+JSON Math Check: Final_Score=13.5, Max=15 -> target_r=(13.5/15)*4 = 3.60
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.60},{"criterion":"accuracy","weight":20,"rating":3.60},{"criterion":"analysis","weight":25,"rating":3.60},{"criterion":"evidence","weight":15,"rating":3.60},{"criterion":"clarity","weight":10,"rating":3.60},{"criterion":"synthesis","weight":5,"rating":3.60}]}
+```

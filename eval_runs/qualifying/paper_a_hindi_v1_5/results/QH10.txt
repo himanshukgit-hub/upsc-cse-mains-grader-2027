@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` = STOP) — Text provided via plain text is fully readable.
+2. **Question Available (`unresolved - missing question`):** No (`Yes` = STOP) — Question and passage are explicitly available.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - 3a (Prompt states "This is the complete submission."): Yes
+   - 3b (Conclusion): Yes
+   - Verdict: Complete submission (`Yes`). Proceed with evaluation.
+4. **Topic Match (`off_topic`):**
+   - Asked = [5 sub-questions (12M each) based on the provided passage about urbanization, consequences, flooding causes, solutions, and municipal autonomy]
+   - Answer = [Direct, verbatim or near-verbatim lifts from the passage for all 5 sub-questions]
+   - Match = [Yes] (Content is strictly on-topic, but triggers severe verbatim lifting penalties as per instructions).
+
+---
+
+### 1. वर्गीकरण व ऑडिट (Classification & Audit)
+- **प्रश्न-पत्र:** UPSC CSE अनिवार्य अर्हक प्रश्न-पत्र 'क' (हिंदी) — प्रश्न 2 (गद्यांश बोध, कुल 60 अंक, 5 उप-प्रश्न × 12 अंक)।
+- **मूल्यांकन पद्धति:** प्रत्येक उप-प्रश्न 12 अंकों का है, जिसमें स्व-शब्द अभिव्यक्ति (4M), सटीक बोध (5M), और भाषा/संक्षिप्तता (3M) परखे जाते हैं।
+- **गंभीर दोष पहचान (Guardrail Audit):**
+  - **`[Verbatim Lifting]` (शब्दशः नकल):** अभ्यर्थी ने सभी 5 उप-प्रश्नों के उत्तर में मूल गद्यांश की पंक्तियाँ ज्यों-की-त्यों (Word-for-Word Copy-Paste) उतार दी हैं। एक भी उत्तर में अपने शब्दों में भावांतरण (`Paraphrasing`) का प्रयास नहीं किया गया है।
+  - **नियम:** गद्यांश बोध में शब्दशः नकल करने पर **कठोर कैप (`<= 40%`)** लागू होती है। प्रति उप-प्रश्न (12M) अधिकतम अंक `4.8 / 12` (`<= 40%`) से अधिक नहीं दिए जा सकते। कुल `60` अंकों में से अधिकतम अंक **`24.0 / 60`** हो सकते हैं।
+
+---
+
+### 2. स्कोरकार्ड व टैग (Scorecard & Tags)
+
+* **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=Y | LiteralTrans=N | Tier=Poor/Avg` -> **Active Cap:** `[Verbatim Lifting]` active, max `4.8 / 12` per sub-question, total max `24.0 / 60`.
+
+#### उप-प्रश्नवार विस्तृत अंकन (Max 12M per sub-question):
+1. **प्रश्न (1) - अनियोजित शहरी विस्तार के दुष्परिणाम:**
+   - *अभ्यर्थी उत्तर:* "अनियोजित शहरी विस्तार ने भारतीय महानगरों को वायु प्रदूषण, जल-भराव और आवासीय असमानता के संकट में धकेल दिया है।" (पूर्णतः गद्यांश की नकल)
+   - *अंक:* **4.0 / 12** (`[Verbatim Lifting]` कैप लागू)
+2. **प्रश्न (2) - महानगरों में बाढ़ का मुख्य कारण:**
+   - *अभ्यर्थी उत्तर:* "कंक्रीट के जंगलों ने प्राकृतिक जल-निकासी मार्गों को अवरुद्ध कर दिया है, जिससे सामान्य वर्षा भी बाढ़ का रूप ले लेती है।" (पूर्णतः नकल)
+   - *अंक:* **4.0 / 12** (`[Verbatim Lifting]` कैप लागू)
+3. **प्रश्न (3) - लेखक द्वारा सुझाए गए समाधान:**
+   - *अभ्यर्थी उत्तर:* "समाधान के लिए सार्वजनिक परिवहन का विस्तार, हरित पट्टियों का संरक्षण और नगर निगमों को स्वायत्तता देना आवश्यक है।" (मूल गद्यांश से सीधा उद्धरण)
+   - *अंक:* **4.0 / 12** (`[Verbatim Lifting]` कैप लागू)
+4. **प्रश्न (4) - नगरीकरण की सकारात्मक भूमिका:**
+   - *अभ्यर्थी उत्तर:* "नगरीकरण आधुनिक आर्थिक विकास का इंजन माना जाता है।" (सीधी नकल)
+   - *अंक:* **4.0 / 12** (`[Verbatim Lifting]` कैप लागू)
+5. **प्रश्न (5) - नगर निगमों के संदर्भ में अपेक्षा:**
+   - *अभ्यर्थी उत्तर:* "नगर निगमों को वित्तीय एवं प्रशासनिक स्वायत्तता देना आवश्यक है।" (सीधी नकल)
+   - *अंक:* **4.0 / 12** (`[Verbatim Lifting]` कैप लागू)
+
+* **कुल प्राप्तांक:** `20.0 / 60` (कैप सीमा `24.0/60` के भीतर)।
+* **मुख्य टैग:** `[Verbatim Lifting]` (शब्दशः नकल)।
+
+---
+
+### 3. समीक्षा व सुधार (Review & Improvement)
+- **मुद्दा:** गद्यांश बोध (Reading Comprehension) का मुख्य उद्देश्य अभ्यर्थी की पठन-समझ और **अपने शब्दों में** भाव व्यक्त करने की क्षमता को परखना है। मूल पंक्तियों को बिना एक भी शब्द बदले ज्यों-का-त्यों लिख देना गंभीर प्रारूप दोष है।
+- **सुधार (आदर्श स्व-शब्द प्रस्तुति उदाहरण):**
+  - *(1) के लिए सुधार:* अनियोजित ढंग से फैलते महानगरों के कारण आज वायु की गुणवत्ता गिर रही है, जलभराव की गंभीर समस्या उत्पन्न हो रही है और लोगों के आवास में भारी असमानता देखने को मिल रही है।
+  - *(2) के लिए सुधार:* शहरों में अंधाधुंध निर्माण कार्य (कंक्रीट के जंगल) होने के कारण पानी के प्राकृतिक बहाव के रास्ते बंद हो गए हैं, जिसके परिणामस्वरूप हल्की बारिश भी विकराल बाढ़ बन जाती है।
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास (Model Upgrade & Drill)
+- **आदर्श दृष्टिकोण:** गद्यांश को ध्यान से पढ़ने के बाद प्रश्न की माँग के अनुसार वाक्य संरचना को बदलकर (पर्यायवाची शब्दों और स्वतंत्र भाव का प्रयोग करते हुए) उत्तर लिखना चाहिए।
+- **अभ्यास मंत्र:** *"गद्यांश बोध में आँख मूंदकर नकल न करें; भाव को समझकर अपनी शब्दावली में 2-3 सरल वाक्यों में ढालें।"*
+
+---
+
+JSON Math Check: Final_Score=20.0, Max=60 -> target_r=(20.0/60)*4 = 1.333... (set rating to 1.33)
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":60,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

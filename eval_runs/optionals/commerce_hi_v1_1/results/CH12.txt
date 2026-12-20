@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) -> स्पष्ट प्रॉम्प्ट पाठ।
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) -> प्रश्न उपलब्ध है।
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (प्रॉम्प्ट में `"This is the complete submission."` मौजूद है) | `3b: Yes` -> पूर्ण उत्तर।
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked = [हेनरी मिंट्ज़बर्ग के संगठनात्मक संरचनात्मक विन्यास और संगठनों के पांच समन्वय तंत्र] | Answer = [मिंट्ज़बर्ग के 5 भाग, 5 विन्यास और पर्यावरणीय डिजाइन का उल्लेख] -> Match = Yes.
+
+---
+
+### 1. वर्गीकरण एवं OCR समीक्षा
+- **प्रश्नपत्र/खंड:** वाणिज्य एवं लेखाविधि प्रश्नपत्र II, खंड A (संगठन सिद्धांत एवं संगठनात्मक व्यवहार)।
+- **विषय:** हेनरी मिंट्ज़बर्ग के संगठनात्मक संरचनात्मक विन्यास और समन्वय तंत्र।
+- **अंक/शब्द सीमा:** 15 अंक / 250 शब्द।
+- **निर्देश एवं उप-भाग:** मिंट्ज़बर्ग के 5 संरचनात्मक भाग, 5 विन्यास तथा समन्वय तंत्रों की व्याख्या।
+- **संरचनात्मक समीक्षा:** अभ्यर्थी ने मिंट्ज़बर्ग के 5 भागों और 5 विन्यासों का सही उल्लेख किया है, परंतु **5 समन्वय तंत्रों** (Mutual Adjustment, Direct Supervision, Standardization of Work Processes, Outputs, Skills) का विवरण छूट गया है तथा कोई आरेख या भारतीय कॉर्पोरेट (Tata/Infosys) अनुप्रयोग नहीं है।
+
+---
+
+### 2. अंक-पत्र एवं त्रुटि टैग
+- **Pillar Check:** 
+  - `OmittedSubPart=[Y]` (5 समन्वय तंत्रों का स्पष्ट उल्लेख/व्याख्या छूट गई है)।
+  - `DirectiveMisread=[N]`.
+  - `P1_Standards/Theorists(2+)=[N]` (केवल 1 सिद्धांतकार मिंट्ज़बर्ग लिखा है; प्रश्न में भी एक ही पूछा गया है, अतः GS-ification नहीं है, किंतु P1=N क्योंकि वैकल्पिक सिद्धांतकार जैसे Weber या Burns & Stalker तुलना में नहीं हैं)।
+  - `P2_Workings/Table=[N]` (कोई आरेख या सारणी/ब्लॉक नहीं है).
+  - `P3_P1P2_Corporate=[N]` (केवल सामान्य परिभाषा है, कोई विशिष्ट भारतीय कॉर्पोरेट/PSU अनुप्रयोग नहीं).
+  - `P4_2024_27=[N]` ('2024'/'2025' अंक अक्षरशः मौजूद नहीं हैं).
+  - `MissingCount = 4` (`OmittedSubPart=Y`, `P1_Standards=N`, `P2_Workings=N`, `P3_Corporate=N` -> Active Cap = संकीर्णतम कैप)।
+  - **Active Cap Triggers:** `OmittedSubPart=Y` कठोर रूप से `<=6.0/15` (अर्थात `6.0 / 15` या `40%`) पर कैप करता है।
+
+- **अंतिम अंक (Final Score):** `6.0 / 15` (औसत / कैप्ड बैंड)।
+- **आयामवार अंक:** मांग (Demand): `1.5/3.75` | सटीकता (Accuracy): `1.5/3.0` | विश्लेषण (Analysis): `1.0/3.75` | साक्ष्य/उदाहरण (Evidence): `0.5/2.25` | स्पष्टता (Clarity): `1.0/1.5` | संश्लेषण (Synthesis): `0.5/0.75` (कच्चा योग `6.0`)।
+- **त्रुटि टैग (`03` / `04`):** `[Sub-Part Ignored]`, `[Missing Format / Working Notes]`, `[Missing Statutory/Corporate Link]`.
+
+---
+
+### 3. खंडवार समालोचना
+- **भूमिका:** अभ्यर्थी ने सीधे मिंट्ज़बर्ग के 5 संरचनात्मक भागों से शुरुआत की है, जो प्रासंगिक है, किंतु इसमें पर्यावरण और समन्वय की भूमिका का परिचय जोड़ा जा सकता था।
+- **मुख्य भाग:** 5 भागों (Strategic Apex, Middle Line, Operating Core, Technostructure, Support Staff) और 5 विन्यासों (Simple, Machine Bureaucracy, Professional Bureaucracy, Divisionalized, Adhocracy) का सटीक वर्णन किया गया है। **कमजोरी:** प्रश्न के दूसरे भाग—**"पांच समन्वय तंत्रों" (Mutual Adjustment, Direct Supervision, Standardization of Work Processes, Standardization of Outputs, Standardization of Skills/Norms)**—को पूरी तरह छोड़ दिया गया है।
+- **निष्कर्ष:** पर्यावरणीय संरेखण पर संक्षिप्त पंक्ति अच्छी है, परंतु इसमें भारतीय समूहों (उदा. रिलायंस/टाटा) या टेक स्टार्टअप्स का व्यावहारिक संदर्भ नहीं है।
+
+---
+
+### 4. छूटे उच्च-प्राप्तांक संदर्भ
+- **5 समन्वय तंत्र:** (1) परस्पर समायोजन (Mutual Adjustment), (2) प्रत्यक्ष पर्यवेक्षण (Direct Supervision), (3) कार्य प्रक्रियाओं का मानकीकरण (Standardization of Work Processes), (4) परिणामों का मानकीकरण (Standardization of Outputs), (5) कौशलों का मानकीकरण (Standardization of Skills)।
+- **तुलनात्मक सिद्धांतकार:** मैक्स वेबर (Weber) की नौकरशाही और बर्न्स व स्टॉकर (Burns & Stalker) के यांत्रिक-जैविक ढांचे के साथ मिंट्ज़बर्ग के विन्यासों की तुलना।
+- **भारतीय कॉर्पोरेट अनुप्रयोग:** पारंपरिक पारिवारिक व्यवसायों (Machine/Divisionalized Bureaucracy) से आधुनिक AI स्टार्टअप्स (Adhocracy) की ओर संक्रमण।
+
+---
+
+### 5. शीर्ष 3 सुधार, प्रारूप/मॉडल अपग्रेड एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी उप-भाग (जैसे यहाँ '5 समन्वय तंत्र') न छोड़ें, अन्यथा अंक सीधे कैप्ड हो जाते हैं।
+  2. उत्तर में एक स्पष्ट बॉक्स-एवं-तीर आरेख (`Mintzberg 5-भाग`) अवश्य बनाएं।
+  3. वैचारिक ढांचे को भारतीय कॉर्पोरेट उदाहरणों (जैसे Tata या Infosys) से जोड़ें।
+- **प्रारूप / आरेख ब्लूप्रिंट:**
+  ```text
+  [Strategic Apex] ---- (Direct Supervision) ---- [Middle Line]
+        |                                              |
+  [Technostructure]                              [Operating Core] <--> [Support Staff]
+  (Standardization)                              (Mutual Adjustment)
+  ```
+- **5-मिनट अभ्यास:** मिंट्ज़बर्ग के 5 विन्यासों और उनके प्रमुख समन्वय तंत्रों (उदा. एडहॉक्रेसी में 'Mutual Adjustment') पर 150 शब्दों का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+
+```json
+{"status":"rated","paper":"COM-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

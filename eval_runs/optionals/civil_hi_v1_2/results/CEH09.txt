@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — Candidate text is clean, structured, and fully readable.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — Question text is fully provided.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes/No`, `3b: Yes/No`) — Explicitly stated: *"This is the complete submission."*
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - `Asked=[Terzaghi bearing capacity of square footing, q_u, q_ns] | Answer=[Terzaghi bearing capacity calculation for square footing with c, gamma, N factors, q_u, q_ns] | Match=Yes`. 
+   - No fabricated formulas or wrong geotechnical constants.
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** सिविल अभियांत्रिकी पेपर I, खंड B (मृदा यांत्रिकी एवं नींव अभियांत्रिकी)।
+- **प्रश्न:** 5a (`10 अंक`) — Terzaghi धारण क्षमता ($q_u$ तथा $q_{ns}$)।
+- **OCR एवं आरेख स्थिति:** गणना स्पष्ट रूप से चरणों में लिखी गई है। यद्यपि नींव FBD (भार, गहराई $D_f$, चौड़ाई $B$, और सहसंजन/अधिभार पद) का रेखाचित्र अनुपस्थित है, संख्यात्मक चरण स्पष्ट हैं।
+- **अंतिम उत्तर बॉक्सिंग:** उत्तर अंतिम पंक्ति में दिया गया है, परन्तु शुद्ध बनाम सकल धारण क्षमता की गणना में सैद्धांतिक चूक ($\gamma D_f$ घटाना भूलना) मौजूद है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Cap Check (अनिवार्य):** `Sketch=No | WrongFinal=Yes (Gross vs. Net bearing capacity confusion) | MissingCode=No -> Cap=[<= 6.5 / 10]` (Tier 3 औसत / मात्रक-संकल्पनात्मक त्रुटि)।
+- **Final Score:** **`5.5 / 10`** *(Tier 3 औसत — मात्रक/संकल्पनात्मक चूक: सकल धारण क्षमता से सुरक्षित मान निकालने से पहले शुद्ध परम धारण क्षमता $q_{nu}$ प्राप्त करने हेतु अधिभार संभार $\gamma D_f$ घटाना अनिवार्य है)*.
+- **Tags (`03`):** `[Unit / Sign / Arithmetic Slip]`, `[Missing FBD / SFD / BMD]` (नींव का दबाव वितरण FBD गायब)।
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **धारणाओं एवं समीकरण स्थापना:**
+   - वर्गाकार नींव के लिए Terzaghi धारण क्षमता समीकरण $q_u = 1.3 c N_c + \gamma D_f N_q + 0.4 \gamma B N_\gamma$ पूर्णतः सही लिखा गया है।
+2. **पद-दर-पद गणना:**
+   - पद 1 ($1.3 \times 15 \times 25 = 487.5\text{ kPa}$) — **सटीक**।
+   - पद 2 ($18 \times 1.5 \times 12 = 324.0\text{ kPa}$) — **सटीक**।
+   - पद 3 ($0.4 \times 18 \times 2.0 \times 10 = 144.0\text{ kPa}$) — **सटीक**।
+   - कुल परम धारण क्षमता $q_u = 955.5\text{ kPa}$ — **सटीक**।
+3. **गंभीर संकल्पनात्मक त्रुटि (शुद्ध बनाम सकल धारण क्षमता):**
+   - अभ्यर्थी ने सीधे $q_u$ को FOS से विभाजित करके $q_{ns} = 955.5 / 3 = 318.5\text{ kPa}$ निकाल दिया है। 
+   - **सही geotechnical सिद्धांत (`IS 6403` / Terzaghi):** सुरक्षित धारण क्षमता हमेशा *शुद्ध* संधारणीयता ($q_{ns} = \frac{q_u - \gamma D_f}{\text{FOS}} + \gamma D_f$ या शुद्ध सुरक्षित धारण क्षमता $q_{ns} = \frac{q_{nu}}{\text{FOS}}$) पर आधारित होती है। 
+   - यहाँ अधिभार दाब $\gamma D_f = 18 \times 1.5 = 27\text{ kPa}$ है। अत: शुद्ध परम धारण क्षमता $q_{nu} = 955.5 - 27 = 928.5\text{ kPa}$ होनी चाहिए थी, जिससे शुद्ध सुरक्षित धारण क्षमता $q_{ns} = \frac{928.5}{3} = 309.5\text{ kPa}$ (या सकल सुरक्षित धारण क्षमता $q_{s} = \frac{955.5}{3} + 27 = 345.5\text{ kPa}$) प्राप्त होती।
+
+---
+
+### 4. सटीक व्युत्पत्ति / कोड जांच
+- **सही हल:**
+  1. $q_u = 1.3(15)(25) + (18)(1.5)(12) + 0.4(18)(2.0)(10) = 487.5 + 324.0 + 144.0 = 955.5\text{ kPa}$।
+  2. शुद्ध परम धारण क्षमता ($q_{nu}$):
+     $$q_{nu} = q_u - \gamma D_f = 955.5 - (18 \times 1.5) = 955.5 - 27.0 = 928.5\text{ kPa}$$
+  3. शुद्ध सुरक्षित धारण क्षमता ($q_{ns}$, $\text{FOS} = 3.0$ हेतु):
+     $$q_{ns} = \frac{q_{nu}}{\text{FOS}} = \frac{928.5}{3.0} = 309.5\text{ kPa}$$
+  4. **अंतिम सही उत्तर:** $q_u = 955.5\text{ kPa}$, $q_{nu} = 928.5\text{ kPa}$, $q_{ns} = 309.5\text{ kPa}$ (या सकल सुरक्षित $q_s = 345.5\text{ kPa}$)।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. सकल ($q_u$) से सुरक्षित मान निकालते समय हमेशा अधिभार ($\gamma D_f$) को घटाकर **शुद्ध धारण क्षमता ($q_{nu}$)** निकालें, क्योंकि नींव का स्व-भार पहले से ही मिट्टी द्वारा वहन किया जा रहा होता है।
+  2. नींव और मृदा के दबाव वितरण को दर्शाने वाला **FBD आरेख** अवश्य बनाएं।
+  3. अंतिम उत्तर में मात्रक (`kPa`) स्पष्ट रूप से बॉक्स में लिखें।
+- **पूर्णांक खाका:**
+  - समीकरण एवं मानस्थापन: `4.5 / 6.0`
+  - धारणा, FBD व शुद्ध/सकल संकल्पना: `1.0 / 4.0` (संकल्पनात्मक चूक के कारण अंक कटे)।
+  - **कुल:** **`5.5 / 10`** (Tier 3 औसत)।
+- **5-मिनट अभ्यास (शुद्ध बनाम सकल धारण क्षमता):**
+  - याद रखें: $q_{nu} = q_u - \gamma D_f$, $q_{ns} = \frac{q_{nu}}{\text{FOS}}$, और सकल सुरक्षित भार $Q_{safe} = \frac{Q_{net}}{\text{FOS}} + W_{\text{footing}}$.
+
+---
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+```json
+{"status":"rated","paper":"CIVIL-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

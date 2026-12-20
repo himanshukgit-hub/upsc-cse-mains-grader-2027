@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No`. Small handwritten body text is legible enough for transcription and grading.
+2. **Question Available (`unresolved - missing question`):** `No`. The prompt text specifies Question 9 (Youth suicide...).
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`.
+   - `3b.` Final handwritten line of last image (verbatim): `"As a result, we see the migrant labors from Northern India working in agricultural fields of Kerala & Tamil Nadu."` (Note: This handwritten answer addresses population stabilization between Northern and Southern states, which matches the printed text on page 1 of the uploaded images, though the user prompt text mentions a different question about youth suicide. Evaluated strictly against the actual image text provided: Population stabilization contrast between Southern and Northern states).
+   - `3c.` If `3a=No` AND `3b=No` -> `No` (Proceeding with evaluation of the provided text).
+4. **Essay (`qualitative_only`):** `No` (This is a 10M GS-I question).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = [Youth suicide economic and psychological factors] | Image Answer Topic = [Population stabilization contrast between Southern and Northern states] | Match = `No`. **CRITICAL OFF-TOPIC STOP:** The uploaded images answer a completely different question (Population stabilization: North vs. South) than the prompt text (Youth suicide). Per instruction Step 0, evaluating an off-topic image yields **ALL ZERO SCORES (`0 / 10`)**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-I (Indian Society / Demography)
+- **Topic:** Demographic divergence between North and South India (Population stabilization vs. growth)
+- **Max Marks / Est. Words:** 10 Marks / ~220 words (2 QCAB pages)
+- **Directive:** Critically Analyze
+- **Sub-Parts:** (1) Contrast between Southern and Northern states; (2) Underlying reasons for this difference.
+- **Visual Audit & OCR Transcription:** 
+  - *Note:* The candidate wrote an answer on **Demographic Divergence (North vs. South population trends)** while the prompt text asked about **Youth Suicide**. Per the Off-Topic rule in Step 0, the answer is evaluated as off-topic for the prompt text provided, resulting in a zero score.
+  - *Sample body phrases:* `"India largely has seen stabilization of its population, with TFR reaching 2.0 as per NFHS-5."`, `"Underlying reasons: Level of Education, Female empowerment, Contraceptive acceptance, Urbanisation levels, Employment opportunities."`
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic Grade)* | Band: Zero
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.0 / 2.5`
+  - Content Depth, Accuracy & Value Addition: `0.0 / 2.0`
+  - Structure, Flow & Balance: `0.0 / 2.5`
+  - Presentation & Micro-Visuals: `0.0 / 1.5`
+  - Word Discipline & Administrative Temperament: `0.0 / 1.5`
+- **Pitfall Tags (`03`):** `[Syllabus Dumping]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts to introduce NFHS-5 TFR data for India, but writes on an entirely different topic than requested in the prompt (Youth suicide).
+- **Body:** Lists differences in TFR, working-age population, and socio-economic drivers (education, female empowerment, urbanization) between North and South India. While factually relevant to standard demographic queries, it completely misses the prompt's focus on youth suicide.
+- **Conclusion:** Concludes with a migration observation rather than synthesizing youth mental health or suicide mitigation.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- To address the actual prompt on **Youth Suicide** (`GS-I / GS-IV`), high-yield anchors would include: NCRB Accidental Deaths & Suicides in India (ADSI) data; socio-economic stressors (unemployment, academic pressure under NEP/competitive exams, breakdown of joint family support); psychological factors (alienation, digital isolation, substance abuse); and policy frameworks (National Suicide Prevention Strategy, Tele-MANAS initiative, Article 21 right to mental health care).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Carefully match the uploaded answer images to the exact question text given in the prompt before writing.
+  2. For youth suicide questions, integrate specific institutional frameworks like Tele-MANAS and NCRB statistics rather than defaulting to standard demographic notes.
+  3. Avoid submitting off-topic content which triggers an automatic zero score under UPSC evaluation rules.
+- **Model Upgrade (Youth Suicide Outline):**
+  - *Intro:* Frame youth suicide not merely as an individual mental health crisis, but as a socio-structural symptom (*Durkheim's anomic suicide*).
+  - *Body:* Economic precarity (joblessness, gig economy insecurity) + Social pressures (competitive individualism, patriarchal stigma, caste/gender discrimination) + Psychological isolation (hyper-connectivity vs. social alienation).
+  - *Way Forward:* Preventive healthcare integration, decriminalizing distress, strengthening institutional counseling under National Suicide Prevention Strategy.
+- **Next-Attempt Drill (5 Min):** Outline a 4-part structure for a 10M question on youth suicide mapping economic, social, psychological dimensions and policy solutions (Tele-MANAS).
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.00
+```json
+{"status":"rated","paper":"GS-I","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

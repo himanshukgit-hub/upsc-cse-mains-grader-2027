@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness / OCR:** Clear text input (`Match=Yes`).
+2. **Question Availability:** Question provided (`Match=Yes`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked=[Electrical Engineering: Series RC transient with initial condition] | Answer=[Series RC differential equation, time constant, solution] | **Match=Yes**. No equation fabrication; rigorous step derivation followed.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper I, Section A (`Circuit Theory / Transients`)
+- **Topic:** First-order linear differential equation, series RLC/RC initial condition transient
+- **Marks:** 10 Marks (`10M`)
+- **Directive:** Derive $v_C(t)$ and $i(t)$ for $t \ge 0$, evaluate $v_C(2\text{ s})$.
+- **Schematic & OCR Audit:** KVL differential equation setup correct ($R=4\,\Omega, C=0.5\text{ F}, \tau = 2\text{ s}$); initial condition $v_C(0^+) = v_C(0^-) = 2\text{ V}$ correctly invoked; minor sub-part omissions noted ($i(t)$ expression and circuit diagram left qualitative).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 10` *(Band: Good / Solid Rigor; Tier 4)*
+- **Breakdown:** Setup & Differential Equation (`2.5/3.0`), General Solution & IC (`2.5/3.0`), $v_C(2)$ Numerical Evaluation (`1.5/2.0`), Omitted $i(t)$ expression and Circuit Diagram (`1.0/2.0`).
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Diagram]`
+- **Guardrail Check:** Candidate derived $v_C(t)$ and evaluated $v_C(2\text{ s})$ correctly but omitted the explicit $i(t) = C \frac{dv_C}{dt}$ expression and the circuit diagram. Per Guardrail #4 / Tier 4 rules, math is correct but missing sketch and explicit current expression clamps the score strictly to `<= 8.5/10`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Time Constant ($\tau$):** $\tau = R \cdot C = 4 \times 0.5 = 2\text{ s}$. **[Verified]**
+2. **Initial Condition:** $v_C(0^+) = v_C(0^-) = 2\text{ V}$ (continuity of capacitor voltage). **[Verified]**
+3. **Steady-State Response ($t \to \infty$):** $v_C(\infty) = 12\text{ V}$ (DC source voltage). **[Verified]**
+4. **Differential Equation Solution:**
+   $$2 \frac{dv_C}{dt} + v_C = 12 \implies v_C(t) = 12 + (2 - 12)e^{-t/2} = 12 - 10e^{-0.5t}\,\text{V}.$$ **[Verified]**
+5. **Numerical Evaluation at $t = 2\text{ s}$:**
+   $$v_C(2) = 12 - 10 e^{-1} = 12 - 3.67879 = 8.3212\,\text{V}.$$ **[Verified]**
+
+---
+
+### 4. Exact Derivation & Completeness Check
+- **Missing Current $i(t)$:** The candidate omitted the explicit evaluation of $i(t)$. 
+  $$i(t) = C \frac{dv_C}{dt} = 0.5 \frac{d}{dt}\left(12 - 10e^{-0.5t}\right) = 0.5 \left(5e^{-0.5t}\right) = 2.5 e^{-0.5t}\,\text{A}.$$
+- **Circuit Schematic:** A proper presentation requires sketching the $12\text{ V}$ DC source connected through a switch at $t=0$ to $R=4\,\Omega$ and $C=0.5\text{ F}$ with initial voltage $v_C(0)=2\text{ V}$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Always Include Sub-Parts:** If both $v_C(t)$ and $i(t)$ are requested, explicitly differentiate $v_C(t)$ to write $i(t) = 2.5 e^{-0.5t}\text{ A}$ with units.
+2. **Draw the Circuit Schematic:** Always sketch the switched $RC$ circuit showing initial voltage $v_C(0^-)$ to secure full presentation credits.
+3. **State Initial Conditions Explicitly:** Invoke continuity condition $v_C(0^+) = v_C(0^-) = 2\text{ V}$ formally before plugging into the general transient formula.
+
+- **Full-Marks Blueprint:** KVL setup $\rightarrow$ $\tau = RC$ calculation $\rightarrow$ IC substitution $v_C(0^+)=2\text{ V}$ $\rightarrow$ $v_C(\infty)=12\text{ V}$ $\rightarrow$ $v_C(t) = 12 - 10e^{-t/2}\text{ V}$ $\rightarrow$ $i(t) = 2.5e^{-t/2}\text{ A}$ $\rightarrow$ $v_C(2) = 8.32\text{ V}$ $\rightarrow$ Boxed results with units + Circuit diagram.
+- **5-Min Drill:** Practice finding transient responses for $RL$ and $RC$ circuits with non-zero initial conditions using both the direct differential equation method ($\text{CF} + \text{PI}$) and the standard formula method.
+
+---
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.00},{"criterion":"accuracy","weight":20,"rating":3.00},{"criterion":"analysis","weight":25,"rating":3.00},{"criterion":"evidence","weight":15,"rating":3.00},{"criterion":"clarity","weight":10,"rating":3.00},{"criterion":"synthesis","weight":5,"rating":3.00}]}
+```

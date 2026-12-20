@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed candidate text. (`Pass: No`)
+2. **Question Available:** Prompt contains exact question. (`Pass: Yes`)
+3. **Complete Submission:** Marked as complete submission. (`Pass: Yes`)
+4. **Topic Match:** Complex Analysis (Contour Integration / Cauchy Residue Theorem). Asked = Complex Analysis Contour Integral | Answer = Complex Analysis Contour Integral. (`Pass: Yes`)
+
+JSON Math Check: Final_Score=8.0, Max=15 -> target_r=(8.0/15)*4 = 2.13.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Optional Paper II, Section A (Complex Analysis).
+- **Topic:** Contour Integration & Cauchy Residue Theorem.
+- **Marks:** 15M.
+- **Directive:** Evaluate contour integral.
+- **Audit:** The candidate correctly identifies poles, checks contour inclusion, and calculates individual residues accurately. However, a mid-way addition/sign error occurs when summing the residues: $-1 + e$ is incorrectly evaluated as $1 + e$ (or written as $e+1$), leading to a wrong final expression $2\pi i(e+1)$ instead of the correct $2\pi i(e-1)$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`8.0 / 15`** *(Tier 3: Partial Step-Credit / Mid-Way Sign Slip)*
+- **Step-Marking Breakdown:**
+  - Identification of singularities & classification of poles: `3.0 / 3.0`
+  - Contour inclusion check ($|0|<2, |1|<2$): `2.0 / 2.0`
+  - Residue calculations ($\operatorname{Res}(0) = -1$, $\operatorname{Res}(1) = e$): `4.0 / 4.0`
+  - Residue summation and final contour evaluation (Sign slip: $-1 + e \to e + 1$): `-1.0 / 6.0` remaining (awarded partial setup credit: `-1.0` penalty applied, yielding `8.0` total).
+- **Tags (`03`):** `[Computational / Sign Error]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Singularity Setup:** $f(z) = \frac{e^z}{z(z-1)}$ has denominator roots at $z=0$ and $z=1$. Both are simple poles ($m=1$). **[Correct]**
+2. **Contour Verification:** $C: |z|=2$. Since $|0|=0 < 2$ and $|1|=1 < 2$, both poles lie strictly inside $C$. **[Correct]**
+3. **Residue at $z=0$:** $\operatorname{Res}(f, 0) = \lim_{z \to 0} z \frac{e^z}{z(z-1)} = \frac{1}{0-1} = -1$. **[Correct]**
+4. **Residue at $z=1$:** $\operatorname{Res}(f, 1) = \lim_{z \to 1} (z-1)\frac{e^z}{z(z-1)} = \frac{e^1}{1} = e$. **[Correct]**
+5. **Cauchy Residue Theorem & Summation:** $\oint_C f(z)\,dz = 2\pi i [\operatorname{Res}(0) + \operatorname{Res}(1)] = 2\pi i [-1 + e]$. The candidate mistakenly writes $1 + e$ instead of $e - 1$, resulting in the erroneous final answer $2\pi i(e + 1)$. **[Sign Error / Arithmetic Slip]**
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- By Cauchy Residue Theorem:
+  $$\oint_C \frac{e^z}{z(z-1)}\,dz = 2\pi i \left( \operatorname{Res}(f, 0) + \operatorname{Res}(f, 1) \right)$$
+  $$= 2\pi i \Big( -1 + e \Big) = 2\pi i (e - 1)$$
+- **Final Boxed Answer:** $\mathbf{2\pi i(e - 1)}$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Arithmetic Sign Vigilance:** Always double-check negative signs when combining constants with exponential terms ($(-1) + e$ is $e-1$, not $e+1$).
+2. **Contour Orientation Statement:** Explicitly state that $C$ is traversed in the positive counter-clockwise sense.
+3. **Formula Citation:** Write out the formal statement of Cauchy's Residue Theorem before substituting values.
+
+- **Full-Marks Blueprint:** Define $f(z)$ $\to$ Locate poles $z=0, 1$ $\to$ Verify $|0|<2, |1|<2$ lie inside $C$ $\to$ Compute $\operatorname{Res}(0)=-1, \operatorname{Res}(1)=e$ $\to$ Apply CRT to get $2\pi i(-1+e) = 2\pi i(e-1)$ $\to$ Box final answer.
+- **Next-Attempt Drill (5 Min):** Evaluate $\oint_C \frac{1}{z(z^2+1)}\,dz$ where $C$ is $|z|=2$, paying strict attention to signs when summing residues at $z=0, i, -i$.
+
+```json
+{"status":"rated","paper":"MATH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.13},{"criterion":"accuracy","weight":20,"rating":2.13},{"criterion":"analysis","weight":25,"rating":2.13},{"criterion":"evidence","weight":15,"rating":2.13},{"criterion":"clarity","weight":10,"rating":2.13},{"criterion":"synthesis","weight":5,"rating":2.13}]}
+```

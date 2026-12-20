@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (text submission).
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked=[Vibrations: spring-mass-damper system, natural frequency, damping ratio, damped frequency] | Answer=[omega_n = 25 rad/s, zeta = 0.20, omega_d = 24.49 rad/s] | Match=Yes.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Paper I, Section A (Theory of Machines & Vibrations)
+- **Topic:** 1-DOF Damped Free Vibrations
+- **Marks:** 10M
+- **Directive:** Draw FBD, write EOM, find $\omega_n$, $\zeta$, and $\omega_d$.
+- **Diagram/OCR Audit:** The candidate completely omitted the Free-Body Diagram (FBD) and the derivation/writing of the Equation of Motion (EOM). Final numerical values are correct (`$\omega_n = 25\text{ rad/s}$`, `$\zeta = 0.20$`, `$\omega_d = 24.49\text{ rad/s}$`), but arrived at via a "Magic Jump" bypassing all intermediate governing equations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10` *(Tier 2: Capped / Major Gap)*
+- **Breakdown:** Setup & Diagram (`0.5/2.0`) + Governing Equations (`0.5/2.0`) + Numerical Accuracy & Units (`2.5/3.0`) + Limits & Sub-Parts (`0.5/3.0`)
+- **Tags:** `[Magic Jump]`, `[Missing FBD / EOM]`, `[Omitted Intermediate Steps]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** FBD of mass $m$ showing spring force ($kx$), damper force ($c\dot{x}$), inertia force ($m\ddot{x}$), and external disturbance is completely absent. **(-1.5 Marks)**
+- **Governing Equations & Derivation:** Candidate jumps straight to final values without stating Newton's Second Law or writing the differential equation of motion: $m\ddot{x} + c\dot{x} + kx = 0$. **(-1.5 Marks)**
+- **Numerical Accuracy & SI Units:** 
+  - $\omega_n = \sqrt{k/m} = \sqrt{6250 / 10} = \sqrt{625} = 25\text{ rad/s}$ (Correct).
+  - Critical damping coefficient $c_c = 2\sqrt{km} = 2\sqrt{6250 \times 10} = 2 \times 250 = 500\text{ N}\cdot\text{s/m}$.
+  - Damping ratio $\zeta = c / c_c = 100 / 500 = 0.20$ (Correct).
+  - Damped natural frequency $\omega_d = \omega_n\sqrt{1-\zeta^2} = 25\sqrt{1 - 0.2^2} = 25\sqrt{0.96} = 24.49\text{ rad/s}$ (Correct).
+- **Dimensionless / Limit & Sub-Part Check:** While numerical answers are accurate, failure to draw the FBD, write the EOM, or show intermediate formulas triggers Guardrail #1 (Magic Jump cap at $\le 4.5/10$). **(-3.0 Marks)**
+
+---
+
+### 4. Exact Correct Derivation & Missing Steps
+To earn Topper marks (`9.0–10.0/10`), the answer must follow this complete structure:
+1. **Free-Body Diagram:** Sketch mass $m$ displaced by $x$ from static equilibrium, showing upward restoring forces $kx$ and $c\dot{x}$, and downward inertial force $m\ddot{x}$.
+2. **Equation of Motion:**
+   $$\sum F_x = 0 \implies m\ddot{x} + c\dot{x} + kx = 0$$
+3. **Natural Frequency ($\omega_n$):**
+   $$\omega_n = \sqrt{\frac{k}{m}} = \sqrt{\frac{6250\text{ N/m}}{10\text{ kg}}} = 25\text{ rad/s}$$
+4. **Damping Ratio ($\zeta$):**
+   $$c_c = 2\sqrt{km} = 2\sqrt{6250 \times 10} = 500\text{ N}\cdot\text{s/m}$$
+   $$\zeta = \frac{c}{c_c} = \frac{100}{500} = 0.20$$
+5. **Damped Frequency ($\omega_d$):**
+   $$\omega_d = \omega_n\sqrt{1-\zeta^2} = 25\sqrt{1 - (0.2)^2} = 24.49\text{ rad/s}$$
+   $$\mathbf{Final\ Answer:\ \omega_n = 25\text{ rad/s},\ \zeta = 0.20,\ \omega_d = 24.49\text{ rad/s}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - *Never* omit the Free-Body Diagram (FBD) in mechanics/vibrations questions—it carries dedicated setup weight.
+   - Always write out the governing differential equation of motion ($m\ddot{x} + c\dot{x} + kx = 0$) before substituting values.
+   - Show intermediate formula definitions (e.g., $c_c = 2\sqrt{km}$) instead of jumping directly to numerical ratios.
+2. **Full-Marks Blueprint:** FBD sketch + EOM derivation + explicit formula substitutions with SI units (`rad/s`) + boxed final answers.
+3. **5-Min Drill:** Practice writing out the 1-DOF undamped and damped vibration governing equations and standard parameter definitions from memory in under 60 seconds before solving numericals.
+
+---
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

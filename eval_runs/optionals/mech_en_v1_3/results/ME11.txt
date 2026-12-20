@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text submission (`Match=Yes`).
+- **Question Available:** Available and addressed (`Match=Yes`).
+- **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+- **Topic Match & Fabrication Guard:** Asked: Counterflow heat exchanger heat duty, water mass flow rate, and area (Heat Transfer / Paper II Section A). Candidate answered the exact same topic. `Match=Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Paper II, Section A (Heat Transfer).
+- **Topic:** Counterflow Heat Exchanger Analysis (Energy Balance, LMTD, Surface Area).
+- **Marks:** 10M.
+- **Sub-Parts / Demands:** (1) Heat duty $Q$, (2) Water mass flow rate $\dot{m}_c$, (3) Heat transfer area $A$.
+- **Diagram / Unit / OCR Audit:** Candidate provides correct energy balance and terminal temperature differences for counterflow. However, a major unit mismatch occurs in calculating Area $A$ ($500\text{ W/m}^2\cdot\text{K}$ vs $252\text{ kW}$ converted without multiplying by $1000$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **5.0 / 10** (Band: Tier 3 Avg / Capped by Late Unit Slip).
+- **Breakdown:** Setup & Equations (`2.0/3.0`), $Q$ & $\dot{m}_c$ Calculations (`2.0/2.5`), LMTD Calculation (`1.0/2.0`), Area & Unit Consistency (`0.0/2.5`).
+- **Tags:** `[Late Unit Slip]`, `[Missing Counterflow Schematic]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Heat Duty ($Q$):**
+   - $Q = \dot{m}_h c_{ph} (T_{h1} - T_{h2}) = 2.0 \times 2.1 \times (150 - 90) = 252\text{ kW}$. **Correct.**
+2. **Water Mass Flow Rate ($\dot{m}_c$):**
+   - $Q = \dot{m}_c c_{pc} (T_{c2} - T_{c1}) \implies 252 = \dot{m}_c \times 4.18 \times (75 - 25) \implies \dot{m}_c = \frac{252}{209} = 1.2057 \approx 1.206\text{ kg/s}$. **Correct.**
+3. **LMTD for Counterflow:**
+   - $\Delta T_1 = T_{h1} - T_{c2} = 150 - 75 = 75^\circ\text{C}$ (or $\text{K}$).
+   - $\Delta T_2 = T_{h2} - T_{c1} = 90 - 25 = 65^\circ\text{C}$ (or $\text{K}$).
+   - $\Delta T_{\text{lm}} = \frac{\Delta T_1 - \Delta T_2}{\ln(\Delta T_1 / \Delta T_2)} = \frac{75 - 65}{\ln(75/65)} = \frac{10}{0.143101} = 69.878^\circ\text{C}$. **Correct.**
+4. **Heat Transfer Area ($A$):**
+   - $Q = U A \Delta T_{\text{lm}}$.
+   - Candidate substitutes $Q = 252\text{ kW}$ and $U = 500\text{ W/m}^2\cdot\text{K}$ directly without converting $Q$ to Watts ($252,000\text{ W}$) or $U$ to $\text{kW/m}^2\cdot\text{K}$ ($0.5\text{ kW/m}^2\cdot\text{K}$).
+   - Result: $A = \frac{252}{500 \times 69.88} = 0.00721\text{ m}^2$ (A factor of $1000$ error!).
+   - Correct Area: $A = \frac{252,000\text{ W}}{500 \times 69.88} = 7.21\text{ m}^2$.
+
+---
+
+### 4. Corrected Derivation & Final Answer
+- **Corrected Area Calculation:**
+  $$A = \frac{Q}{U \cdot \Delta T_{\text{lm}}} = \frac{252 \times 10^3\text{ W}}{500\text{ W/m}^2\cdot\text{K} \times 69.88\text{ K}} = 7.21\text{ m}^2$$
+- **Corrected Final Answer:** 
+  $Q = 252\text{ kW}$, $\dot{m}_c = 1.206\text{ kg/s}$, $\Delta T_{\text{lm}} = 69.88^\circ\text{C}$, $A = 7.21\text{ m}^2$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always align units before final substitution ($Q$ in Watts when $U$ is in $\text{W/m}^2\cdot\text{K}$).
+   - Include a quick counterflow temperature profile sketch ($T$ vs $x$) to visually verify terminal differences $\Delta T_1$ and $\Delta T_2$.
+   - Perform a limiting/order-of-magnitude sanity check ($7.21\text{ m}^2$ is physically reasonable for $252\text{ kW}$ duty, whereas $0.007\text{ m}^2$ is postage-stamp sized).
+2. **Exam Blueprint:** State governing energy balance $\rightarrow$ Compute unknown mass flow rate $\rightarrow$ Define counterflow terminal temperatures explicitly $\rightarrow$ Apply LMTD formula $\rightarrow$ Substitute into $Q = UA\Delta T_{\text{lm}}$ with strict unit consistency (`W` vs `kW`).
+3. **5-Min Drill:** Re-solve the same problem with $U = 400\text{ W/m}^2\cdot\text{K}$ and parallel-flow arrangement to contrast LMTD formulas and area requirements.
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

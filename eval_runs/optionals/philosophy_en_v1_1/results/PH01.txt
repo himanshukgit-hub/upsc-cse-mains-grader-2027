@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Text is fully legible).
+- **Gate 2 (Question Available):** `No` (Question text is explicitly provided in the prompt).
+- **Gate 3 (Complete Submission):** `3a: Yes` (Prompt states *"This is the complete submission."*), `3b: Yes` (The candidate's text concludes).
+- **Gate 4 (Topic Match):** `Asked = Descartes's method of universal doubt and Cogito, ergo sum (Philosophy Paper I - Western) | Answer = El Nino-Southern Oscillation (ENSO), Walker Circulation, monsoon rainfall, agricultural drought (Geography / GS-I) | Match = No`.
+
+**CRITICAL RULE ENFORCEMENT:** The candidate's answer is entirely about **El Nino-Southern Oscillation (ENSO) and physical geography**, which has zero relation to René Descartes's epistemology, methodic doubt, or *Cogito, ergo sum*. This triggers the **Off-Topic / Zero** guardrail (`off_topic`). All qualitative sections are bypassed, and an all-zero score is assigned.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Philosophy Paper I, Section A (Western Philosophy: Modern Rationalism - Descartes).
+- **Topic:** Descartes's Methodic Doubt and *Cogito, ergo sum*.
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Examine.
+- **Sub-Parts:** 1) Method of universal doubt; 2) Certainty of *Cogito, ergo sum*.
+- **Match Status:** **Off-Topic (`Match = No`)**. The submitted text addresses physical geography (ENSO) instead of epistemology and rationalism.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **5-Dimension Breakdown:**
+  - Demand Fulfillment: `0.0 / 2.5`
+  - Conceptual Accuracy: `0.0 / 2.0`
+  - Philosophical Analysis: `0.0 / 2.5`
+  - Evidence & Terminology: `0.0 / 1.5`
+  - Clarity & Structure: `0.0 / 1.0`
+  - Comparative/Cross-Bridge: `0.0 / 0.5`
+- **Pitfall Tags:** 
+  - `[Off-Topic / Zero]` (Candidate wrote a geography answer on ENSO instead of Cartesian rationalism).
+  - `[Word-Limit / Time-Pressure Breach]` (Fails to address any philosophical requirements).
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** Completely absent of Cartesian epistemology. The candidate discusses Pacific Ocean sea surface temperatures instead of the *Meditations on First Philosophy*.
+- **Body:** Zero mention of methodical doubt (*de omnibus dubitandum est*), sensory deception, the evil demon hypothesis (*malin génie*), or the indubitable intuitive certainty of the *Cogito*.
+- **Conclusion:** None present regarding mind-body dualism or the foundationalist rebuilding of knowledge.
+
+---
+
+### 4. Missed High-Yield Philosophy Additions
+- **René Descartes:** *Meditations on First Philosophy* (1641).
+- **Key Terms:** *Dubitatio methodica*, *Cogito, ergo sum* ("I think, therefore I am"), *Res cogitans* (thinking substance), clear and distinct ideas (*clara et distincta perceptio*).
+- **Counter-Argument / Objections:** Gassendi's critique of the enthymeme (*ambulo, ergo sum*), and Lichtenberg's linguistic objection (*"It thinks, therefore something thinks"*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+1. **Verify Question Paper Alignment:** Ensure that the correct answer booklet is uploaded for the specific Philosophy Optional question before writing.
+2. **Master Cartesian Epistemology:** Ground the answer in the systematic destruction of beliefs via sensory doubt, dream argument, and the evil demon hypothesis.
+3. **Establish Foundationalism:** Explain how the *Cogito* serves as the Archimedean point (*punctum Archimedis*) of certainty.
+
+```json
+{"status":"rated","paper":"PHIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

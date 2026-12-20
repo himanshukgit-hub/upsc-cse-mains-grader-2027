@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No — typed submission).
+2. **Question Available (`unresolved - missing question`):** No (Question and text are fully present).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly confirms `"This is the complete submission."`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Why early river-valley civilizations developed centralized administrative systems] | Answer=[Addresses the exact prompt using passage facts] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0`
+- **Candidate Word Count:** `58 words` (Target: ~60 words)
+- **Sub-Parts Attempted:** 1 of 1 (Question 2a)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[Yes] | PervasiveGrammar=[No] | OmittedSubPart=[No] | Tier=[Average]`
+- **Active Cap:** Verbatim Lifting Guardrail (Guardrail 2) -> **HARD CAP `<= 6.0 / 15` (`<= 40%`)**. The candidate copied nearly 100% of the answer directly from the passage text with only minor conjunction adjustments, failing the mandatory "own words" paraphrasing requirement.
+- **Final Score:** `5.0 / 15` (Band: Poor / Verbatim Lift Cap)
+- **Breakdown:** 
+  - Comprehension & Accuracy (6.0M): `3.0 / 6.0` (Correct facts extracted)
+  - Paraphrasing / Own Words (4.5M): `0.5 / 4.5` (Severe verbatim lifting — nearly identical to source text)
+  - Grammar & Clarity (3.0M): `1.0 / 3.0` (Run-on compound sentence structure)
+  - Conciseness & Focus (1.5M): `0.5 / 1.5` (Over-reliant on source phrasing)
+- **Pitfall Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Verbatim Lifting Violation:** The candidate copied the exact phrases *"unpredictability of annual monsoon floods compelled agrarian settlements"*, *"no single household could mobilize the requisite labour or adjudicate water disputes"*, and *"centralized authorities emerged to enforce collective rules and redistribute surpluses"* directly from the excerpt. UPSC explicitly penalizes copy-pasting because it tests mechanical transcription rather than genuine comprehension and paraphrasing ability.
+2. **Syntax and Sentence Flow:** The response forms a single, exhaustive run-on sentence connected by *"because... and because..."*, which lacks the crisp, professional exposition expected in Civil Services English evaluations.
+
+---
+
+### 4. Corrected / Model Rewrite (Own Words)
+> *"Seasonal flooding created an urgent need for large-scale water management infrastructure—such as canals, embankments, and granaries—that individual families could not handle independently. Consequently, central institutions evolved to organize communal labor, resolve water-sharing conflicts, and manage food reserves during shortages."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never lift phrases verbatim:** Always rewrite the author's argument using fresh synonyms and altered sentence structures.
+2. **Break down run-on sentences:** Convert long, clause-heavy sentences into two concise, punchy statements.
+3. **Isolate core mechanics:** Focus on the cause (flood risk vs. household limits) and the institutional effect (coordination and distribution).
+
+- **5-Min Drill:** `#1 Tag: [Comprehension Verbatim Lifting]` — Practice reading a 50-word paragraph, closing the text, and writing the answer from memory in your own words.
+
+---
+
+### JSON Math Check & Output
+JSON Math Check: Final_Score=5.0, Max=15 -> target_r=(5.0/15)*4 = 1.333 (rounded to 2 decimal places: `1.33`)
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

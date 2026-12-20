@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Typed text, fully legible).
+- **2. Question Available (`unresolved - missing question`):** No (Question 5c provided explicitly).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (Marked as complete submission with structured explanation).
+- **4. Topic Match (`off_topic`):** `Asked = [oxygen-haemoglobin dissociation curve and physiological factors shifting it] | Answer = [sigmoidal curve, T to R state, Bohr effect, 2,3-BPG, temperature, fetal HbF shift] | Match = [Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Zoology Optional Paper II, Section B (Physiology / Biochemistry).
+- **Topic:** Mammalian Respiration — Oxygen-Haemoglobin Dissociation Curve & Allosteric Shifts.
+- **Marks/Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Explain (Define sigmoidal cooperativity, trace allosteric states, and enumerate physiological factors shifting the curve with exact biochemical/physiological mechanisms).
+- **Sub-Parts:** (1) Explanation of the Hb-$O_2$ dissociation curve shape; (2) Physiological factors shifting the curve (Right shift / Left shift).
+- **Diagram & Binomial Audit:** Clean structural prose referencing tetrameric quaternary structure ($T \to R$ transition), Bohr effect, 2,3-BPG, and *Homo sapiens* HbF ($\alpha_2\gamma_2$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper-Grade)*
+- **Breakdown:** Demand Fulfillment: `2.0/3.0` | Accuracy & Rigor: `2.0/2.5` | Comparative/Mechanistic Depth: `1.5/2.5` | Presentation & Terminology: `1.5/2.0`
+- **Tags:** `[None]` (Exemplary concise response hitting all core physiological, allosteric, and developmental marks within the word limit).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening definition anchoring the response in allosteric cooperativity and quaternary structural transitions ($T \to R$ tense-to-relaxed state shift).
+- **Body:** 
+  - Accurately details the **Bohr effect** ($pCO_2 \uparrow$, $pH \downarrow$ stabilize the deoxy $T$-state, rightward $P_{50}$ shift for enhanced metabolic unloading).
+  - Correctly cites erythrocyte **2,3-BPG** allosteric regulation and temperature.
+  - Brilliantly bridges to developmental physiology by incorporating **fetal haemoglobin (*HbF*, $\alpha_2\gamma_2$)**, contrasting its lower 2,3-BPG affinity with maternal *HbA* ($\alpha_2\beta_2$) to ensure placental oxygen extraction.
+- **Conclusion:** Implicitly integrated into the comparative left-shift adaptation.
+
+---
+
+### 4. Missed High-Yield Zoology Additions
+1. **Chloride Shift (Hamburger Phenomenon):** Mention of Band-3 anion exchanger ($AE1$) facilitating $CO_2$ transport during tissue offloading.
+2. **Hill Coefficient ($n_H \approx 2.8$):** Mathematical descriptor of cooperative binding.
+3. **Clinical / Contemporary Update:** Mention of high-altitude acclimatization dynamics (erythropoietin upregulation increasing erythrocyte 2,3-BPG over 48–72 hours).
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a brief mention of the Hill coefficient ($n \approx 2.8$) to quantify cooperativity.
+  2. Include the $P_{50}$ value ($26–27\text{ mmHg}$) as a quantitative reference point.
+  3. Briefly note the Haldane effect to complete the respiratory gas exchange picture.
+- **Diagram & Pathway Blueprint:** 
+  - *Sketch:* Sigmoidal Hb-$O_2$ saturation curve (% Saturation vs. $pO_2\text{ in mmHg}$). 
+  - *Labels:* Normal curve ($P_{50} = 26.6\text{ mmHg}$), Right shift ($\uparrow T, \uparrow H^+, \uparrow pCO_2, \uparrow 2,3\text{-BPG}$, e.g., exercising muscle), Left shift ($\downarrow T, \downarrow H^+, \downarrow pCO_2, \downarrow 2,3\text{-BPG}$, or *HbF* in placenta).
+- **5-Min Drill:** Practice drawing the sigmoidal vs. hyperbolic (myoglobin) curves side-by-side with exact $P_{50}$ shifts in 90 seconds.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"ZOO-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

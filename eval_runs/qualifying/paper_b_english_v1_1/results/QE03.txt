@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`Text submission provided`).
+2. **Question Available:** Pass (`Digital Public Infrastructure and Financial Inclusion in India`).
+3. **Complete Submission:** Pass (`3a: Yes` - candidate submission provided; `3b: Yes` - conclusion present).
+4. **Topic Match:** Asked=`Digital Public Infrastructure and Financial Inclusion in India` | Answer=`Digital Public Infrastructure and Financial Inclusion in India` | Match=`Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (Paper B)
+- **Max Marks:** 100 Marks
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~175 words (Severely Under-Length; bullet-point dumping used instead of continuous prose paragraphs)
+- **Sub-Parts Attempted:** Single essay prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - Précis Overflow / Copy-Paste: `N/A`
+  - Comprehension Verbatim Lifting: `N/A`
+  - Pervasive Grammar / SVA Failure: `Yes` (Pervasive subject-verb agreement and article errors)
+  - Omitted Sub-Part / Short Essay: `Yes` (`< 350 words`, bullet points used)
+  - Tier: `Poor`
+  - **Active Cap:** Guardrail 3 & 4 Triggered (`<= 35/100` for Pervasive Grammar, and `<= 40/100` for Under-Length/Bulleted format). **Active Cap = `35.0 / 100`**.
+- **Final Score:** `28.0 / 100` (`Poor` — Disqualified level if across the full paper)
+- **Breakdown:** 
+  - Demand & Relevance: `8.0 / 25`
+  - Structure & Coherence: `5.0 / 20`
+  - Grammar, Syntax & Mechanics: `7.0 / 30`
+  - Vocabulary, Register & Tone: `4.0 / 15`
+  - Depth & Examples: `4.0 / 10`
+  - *Raw Sum:* `28.0 / 100` (fits within active cap of `35.0`)
+- **Tags (`02`):** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length / No Conclusion]`, `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Length & Register Failure:** At ~175 words, the submission falls far short of the ~600-word requirement. UPSC Paper B expects a sustained, multi-paragraph argumentative essay, not a brief summary with numbered bullet points.
+2. **Pervasive Subject-Verb Agreement (SVA) Errors:** Throughout the text, singular and plural subjects/verbs are mismatched. Examples: *"Digital Public Infrastructure (DPI) are"* (should be *is*); *"Lots of peoples is"* (should be *people are*); *"poor peoples was not having"* (should be *were not*); *"UPI have made"* (should be *has made*); *"digital literacy are"* (should be *is*).
+3. **Lexical and Article Slips:** Use of uncountables with plural markers (`peoples`, `equipments`) and missing or incorrect articles (*"the India"*, *"for vegetable seller"*).
+4. **Informal Register:** Relying on casual phrasing like *"very big thing"*, *"lots of"*, and *"tech stuff"* undermines the formal expository tone required in UPSC civil services evaluation.
+
+---
+
+### 4. Corrected / Model Rewrites
+
+**Candidate Opening:**
+> *"Digital Public Infrastructure (DPI) are very big thing for India today. Lots of peoples is using UPI..."*
+
+**Corrected Revision:**
+> *"Digital Public Infrastructure (Dpi) is a transformative force in contemporary India. Millions of citizens utilize platforms such as UPI and Aadhaar for daily financial transactions..."*
+
+**Model Essay Structure (~600 words outline in continuous prose):**
+- **Introduction:** Define DPI (India Stack: Aadhaar, UPI, DigiLocker) and its role in bridging historical financial exclusion.
+- **Body Paragraph 1 (Economic Empowerment & Formalization):** Discuss how UPI reduced transaction friction for micro-merchants and street vendors.
+- **Body Paragraph 2 (Direct Benefit Transfers):** Examine Aadhaar's impact on eliminating leakages in welfare delivery and empowering rural farmers.
+- **Body Paragraph 3 (Challenges — Digital Divide & Cyber Fraud):** Address the remaining rural-urban divide, smartphone penetration barriers, and rising digital scams.
+- **Conclusion:** Summarize the need for targeted digital literacy initiatives and robust cybersecurity frameworks to sustain inclusive growth.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Enforce SVA Discipline:** Always match singular subjects with singular verbs (*DPI is*, *system has*) and plural nouns with plural verbs (*people are*, *schemes have*).
+  2. **Eliminate Bullet Points in Q1 Essays:** Write in cohesive, well-transitioned prose paragraphs; never use numbered lists or bullet points.
+  3. **Expand to Word Count (~600 Words):** Practice pacing your writing to ensure the essay is fully developed with introduction, balanced body paragraphs, and a forward-looking conclusion.
+- **5-Min Drill:** `#1 Tag: [Pervasive Grammar / SVA Failure]` — Take 5 sentences with subject-verb mismatches and rewrite them correcting the head noun and verb agreement.
+
+---
+
+JSON Math Check: Final_Score=28, Max=100 -> target_r=(28/100)*4 = 1.12
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.12},{"criterion":"accuracy","weight":20,"rating":1.12},{"criterion":"analysis","weight":25,"rating":1.12},{"criterion":"evidence","weight":15,"rating":1.12},{"criterion":"clarity","weight":10,"rating":1.12},{"criterion":"synthesis","weight":5,"rating":1.12}]}
+```

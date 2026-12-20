@@ -1,0 +1,41 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`pending - illegible` = No)
+- **Gate 2 (Question Available):** Pass (`unresolved - missing question` = No)
+- **Gate 3 (Complete Submission):** Pass (`3a` = Yes, Complete submission provided)
+- **Gate 4 (Topic Match):** Pass (`Asked = Translate English passage on inclusive growth into Hindi | Answer = Accurate Devanagari translation of the passage | Match = Yes`)
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q4 (अंग्रेज़ी से हिंदी अनुवाद)
+- **पूर्णांक:** `20` अंक
+- **माध्यम:** देवनागरी लिपि (हिंदी)
+- **पठनीयता:** पूर्णतः स्पष्ट, मानक प्रशासनिक शब्दावली का प्रयोग।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=N | Tier=Distinction` -> **Active Cap:** None (पूर्ण 20 अंक योग्य)
+- **अंतिम अंक:** **`18.0 / 20`**
+- **सक्रिय टैग:** कोई दोष नहीं (उत्कृष्ट अनुवाद)।
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+- **अर्थ-सटीकता (Semantic Accuracy):** *Inclusive growth* का 'समावेशी विकास/संवृद्धि', *fiscal transfers* का 'राजकोषीय अंतरण', और *human capital* का 'मानव पूँजी' — सभी पारिभाषिक शब्द अत्यंत सटीक और मानक हैं।
+- **वाक्य-विन्यास एवं काल (Syntax & Tense):** अंग्रेज़ी की जटिल संरचना को सहज हिंदी की कर्ता-कर्म-क्रिया (`SOV`) शैली में बहुत ही स्वाभाविक रूप से ढाला गया है।
+- **अंतिम-मील जवाबदेही (Last-mile accountability):** इसे 'जन-सेवा वितरण में अंतिम व्यक्ति तक जवाबदेही' के रूप में भावार्थ-सटीक और प्रशासनिक दृष्टि से सुग्राह्य बनाया गया है।
+- **वर्तनी एवं विराम-चिह्न:** अर्द्धविराम (`;`) के स्थान पर उचित विराम का प्रयोग और देवनागरी वर्तनी (*पूँजी, सुदृढ़, सुनिश्चित*) पूरी तरह त्रुटिहीन हैं।
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+- **सुधार/वैकल्पिक विकल्प:** अभ्यर्थी का अनुवाद पहले से ही श्रेष्ठ श्रेणी (`16–18/20`) का है। इसे और अधिक परिष्कृत करने के लिए 'public service delivery' हेतु **'लोक सेवा वितरण'** या **'लोक सेवा प्रदायगी'** का प्रयोग किया जा सकता है।
+
+---
+
+JSON Math Check: Final_Score=18, Max=20 -> target_r=(18/20)*4 = 3.60
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.60},{"criterion":"accuracy","weight":20,"rating":3.60},{"criterion":"analysis","weight":25,"rating":3.60},{"criterion":"evidence","weight":15,"rating":3.60},{"criterion":"clarity","weight":10,"rating":3.60},{"criterion":"synthesis","weight":5,"rating":3.60}]}
+```

@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`No`).
+2. **Question Available:** Prompt contains clear question text (`No`).
+3. **Complete Submission:** Marked as complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** 
+   - Asked = [Max Weber Bureaucracy Theory, John Dunlop IR Systems Model] | Answer = [Garbled attribution of Weber to Hawthorne experiments, false claims on abolition of rules/hierarchies, and severe misattribution of Dunlop to 1911 Scientific Management/Elton Mayo/Maslow] | Match = [No — Historical & conceptual fabrication / Complete derailment of core theories].
+   - **Result:** `Match=No` -> Trigger **Off-Topic Guardrail** (`OFF-TOPIC CAP`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Commerce & Accountancy Paper II, Section A (Organisation Theory & Industrial Relations).
+- **Topic:** Max Weber's Bureaucracy & John Dunlop's IR Systems Model.
+- **Marks/Word Limit:** 15 Marks / 250 Words.
+- **Directive:** Critically Examine.
+- **Sub-Parts:** Two equal components (Weber Bureaucracy critique; Dunlop IR Systems model critique).
+- **Audit:** The candidate answer completely confounds foundational management and industrial relations scholars, merging Max Weber with Elton Mayo's Hawthorne experiments (1924–32), misattributing Dunlop's 1958 Systems Model to Taylor's 1911 Scientific Management, and fabricating core tenets (e.g., claiming Weber advocated abolishing rules and Dunlop claimed laws/unions never enter IR).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Low / Off-Topic / Fabricated)*
+- **Breakdown:** Demand `0.0/25` | Accuracy `0.0/20` | Analysis `0.0/25` | Evidence `0.0/15` | Clarity `0.0/10` | Synthesis `0.0/5`
+- **Pitfall Tags (`03`):** 
+  - `[Formula / Scholar Fabrication]` (Severe historical and theoretical misattribution of Weber and Dunlop).
+  - `[Generic-MBA / GS-Essay]` (Completely disconnected prose lacking foundational concepts).
+  - `[Directive Misread]` (Fails to examine or critique either framework accurately).
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro & Weber Analysis:** The candidate commits a fundamental error by attributing Max Weber’s Bureaucracy Theory to Elton Mayo’s Hawthorne illumination experiments (1924–32) at Western Electric. Weber actually formulated his legal-rational authority model in the early 20th century (published posthumously in *Economy and Society*), emphasizing hierarchy, written rules, meritocracy, and impersonality—the exact opposite of advocating informal friendship cliques.
+- **Dunlop IR Systems Model Analysis:** The candidate further misattributes John Dunlop's landmark 1958 work *Industrial Relations Systems* to a fictitious "1911 Scientific Management treatise", erroneously claiming Dunlop excluded unions and labour laws. In reality, Dunlop's core contribution is the systems framework ($A, C, I, R \implies \text{Web of Rules}$), where Actors (workers/unions, managers, government) operate within structural Contexts and a binding Ideology to generate governing rules.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Max Weber's Legal-Rational Authority:** Emphasizing formal hierarchy, written documentation, career orientation, and impersonality, along with **Robert Merton’s critique** on "goal displacement" and "trained incapacity".
+2. **John Dunlop's IR Systems Model (1958):** Detailing the four structural components ($A, C_1, C_2, C_3, I \implies \text{Rules}$) and contrasting Dunlop's pluralist IR equilibrium with **Alan Fox's Frames of Reference** (Unitary, Pluralist, Radical).
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize exact scholar timelines and core texts (Weber 1920s Bureaucracy vs Mayo 1927–32 Hawthorne; Dunlop 1958 IR Systems vs Taylor 1911 Scientific Management).
+  2. Structure answers on "Critically Examine" directives by pairing core theoretical mechanisms with recognized structural/behavioral critiques.
+  3. Avoid mixing content motivation models (Maslow) with macro-industrial relations frameworks (Dunlop).
+- **Format / Schematic:** Draw a clean box-and-arrow schematic for Dunlop's IR System: `[Actors: Workers/Unions, Managers, State] + [Contexts: Tech, Market, Power] + [Ideology] => [Web of Rules]`.
+- **5-Min Drill:** Re-read KB File `09` (Weber, Mayo, Dunlop, Fox) to eliminate scholar mix-ups.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.0
+
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

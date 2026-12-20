@@ -1,0 +1,47 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`False` - Candidate answer is clean text).
+2. **Question Available:** No (`False` - Question is fully legible in prompt).
+3. **Complete Submission:** Yes (`True` - Explicitly stated: "This is the complete submission.")
+4. **Topic Match:** Yes (`Match = Yes` - The answer directly addresses training and pruning in commercial orchards).
+
+**Mandatory Pillar Check:**
+`OmittedSubPart=N | P1_AgriScience/Varieties(2+)=N (Only general horticultural practice mentioned, no specific fruit crop/cultivar anchor like Amrapali density or training system varieties=N -> [GS-ification] HARD CAP <=4.5/10) | P2_Diagram/Table=N ([आरेख/सारणी/चक्र: ...] missing) | P3_P1P2_Field=N | P4_2024_27=N -> MissingCount=4 -> Active Cap = SMALLEST triggered cap (P1_AgriScience/Varieties=N triggers <=4.5/10)!`
+
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=1.80
+
+```json
+{"status":"rated","paper":"AGRI-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```
+
+---
+
+### 1. वर्गीकरण एवं पठनीयता जाँच
+- **पेपर/खंड:** कृषि विज्ञान पेपर II, खंड B (उद्यानिकी एवं भूदृश्य निर्माण)
+- **विषय:** व्यावसायिक फल बागानों में प्रशिक्षण (Training) एवं कटाई-छँटाई (Pruning)
+- **अंक/शब्द सीमा:** 10 अंक / 150 शब्द (अभ्यर्थी शब्द: ~110 शब्द)
+- **निर्देशक:** चर्चा करें (Discuss)
+- **आरेख एवं किस्में:** अनुपस्थित (`[आरेख/सारणी/चक्र: ...]` नहीं है; विशिष्ट फल फसलें जैसे सेब में मध्य-प्रधान प्रणाली या अमरूद में प्रूनिंग प्रबंधन नदारद)।
+
+### 2. अंक तालिका एवं त्रुटि टैग
+- **Final Score:** `4.5 / 10` *(औसत / GS-III कैप)*
+- **विवरण:** 4.5 / 10 (`[GS-ification]` सक्रिय कैप के अधीन)।
+- **टैग (`03`):** `[GS-III-ification]`, `[No Cultivar / Pathogen / Agent Anchor]`, `[Missing P1-P2 Soil-Genotype Bridge]`, `[Word-Limit / Time-Pressure Breach]`।
+
+### 3. खंड-वार समीक्षा
+- **परिचय:** प्रशिक्षण और कटाई-छँटाई की बुनियादी परिभाषा सही दी गई है।
+- **मुख्य भाग:** संशोधित लीडर प्रणाली (Modified Leader System) और वितान (Canopy) के भीतर सूर्य के प्रकाश व वायु संचार का उल्लेख संतोषजनक है।
+- **सीमा:** उत्तर सामान्य उद्यानिकी निबंध जैसा है। इसमें विशिष्ट प्रणालियों (जैसे खुला केंद्र, केंद्रीय लीडर, स्तंभकार रूप), फलों (आम, सेब, अंगूर) के उदाहरण, या C/N अनुपात (कार्बन-नाइट्रोजन संतुलन) जैसे कार्यिकी तंत्र का अभाव है।
+
+### 4. छूटे हुए उच्च-उपयोगी बिंदु
+- **प्रशिक्षण प्रणालियाँ:** खुला केंद्र (Open Centre - बेर/आड़ू), केंद्रीय लीडर (Central Leader), तथा संशोधित लीडर (Modified Leader - सेब/आम)।
+- **कार्यिकी तंत्र:** कटाई-छँटाई द्वारा कक्षीय कलिकाओं (axillary buds) का उद्दीपन और C:N अनुपात में संतुलन जो पुष्पन को प्रेरित करता है।
+- **आधुनिक अभ्यास:** उच्च-घनत्व रोपण (HDPS) और मड़ैया/ट्रेलाइज (Trellis) प्रणालियाँ (अंगूर)।
+
+### 5. शीर्ष 3 सुधार, टॉपर खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. विशिष्ट प्रशिक्षण प्रणालियों (खुला केंद्र बनाम संशोधित लीडर) के नाम जोड़ें।
+  2. C:N अनुपात (कार्बोहाइड्रेट-नाइट्रोजन संतुलन) और पुष्पन ప్రేरण का कार्यिकीय संबंध स्पष्ट करें।
+  3. सेब (*Malus domestica*) या अंगूर (*Vitis vinifera*) का विशिष्ट उदाहरण दें।
+- **प्रजनन / तंत्र खाका:** 
+  `[आरेख/सारणी/चक्र: प्रशिक्षण प्रणालियाँ - खुला केंद्र (प्रकाश प्रवेश अधिकतम) बनाम संशोधित लीडर (मजबूत कोण वाली शाखाएँ)]`
+- **5-मिनट अभ्यास:** अमरूद और सेब में कटाई-छँटाई के समय (सुषुप्त अवस्था बनाम फल तुड़ाई उपरांत) और C:N अनुपात पर इसके प्रभाव पर 50 शब्दों का अभ्यास करें।

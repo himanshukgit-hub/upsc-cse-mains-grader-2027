@@ -1,0 +1,42 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No` - Text is clearly readable).
+2. **Question Available (`unresolved - missing question`):** No (`No` - Question 4 translation is provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` - Marked as complete submission).
+4. **Topic Match (`off_topic`):** 
+   - Asked = Translate passage on Panchayati Raj, rural sanitation, decentralized water management, and gram sabha auditing into Hindi.
+   - Answer = A paragraph describing the Taj Mahal, Shah Jahan, Mumtaz Mahal, white marble, and Indo-Islamic architecture.
+   - Match = **No**. The candidate has provided a completely unrelated response (Taj Mahal description) instead of the requested translation.
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q4 (अंग्रेज़ी से हिंदी अनुवाद — 20 अंक)
+- **विषय:** पंचायती राज संस्थाएँ, ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन।
+- **अभ्यर्थी का उत्तर:** ताजमहल के इतिहास और वास्तुकला पर एक परिच्छेद (जो कि पूर्णतः अप्रासंगिकता / `off_topic` है)।
+- **शब्द-गणना व पठनीयता:** पठनीय है, किंतु प्रश्न से पूर्णतः असंबद्ध (Off-Topic)।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Guardrail Check:** `PrecisLength/Verbatim=No | CompVerbatim=No | LiteralTrans=No | OffTopic=Yes | Tier=Poor`
+- **Active Cap:** `Off-Topic Breach` -> पूर्णतः असंबद्ध होने के कारण अंक **`0 / 20`**।
+- **अंतिम अंक:** **`0.0 / 20`**
+- **टैग:** `[Off-Topic / Irrelevant Response]`, `[Literal / Distorted Translation]`
+
+---
+
+### 3. समीक्षा व सुधार
+- अभ्यर्थी ने प्रश्न की माँग (पंचायती राज और जल प्रबंधन पर अंग्रेज़ी गद्यांश का अनुवाद) के विपरीत ताजमहल पर एक निबंध लिख दिया है। UPSC मुख्य परीक्षा में यदि प्रश्न के स्थान पर कोई अन्य या असंबद्ध विषय लिख दिया जाए, तो परीक्षक उस खंड पर शून्य (`0`) अंक प्रदान करता है।
+- **मूल अंग्रेज़ी गद्यांश:** *"Effective Panchayati Raj institutions are the cornerstone of rural sanitation and decentralized water management. When gram sabhas actively audit local expenditure, public service delivery becomes transparent and responsive."*
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास
+**आदर्श हिंदी अनुवाद:**
+"प्रभावी पंचायती राज संस्थाएँ ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन की आधारशिला हैं। जब ग्राम सभाएँ स्थानीय व्यय का सक्रिय रूप से लेखा-परीक्षण (ऑडिट) करती हैं, तो सार्वजनिक सेवा वितरण पारदर्शी और उत्तरदायी बन जाता है।"
+
+JSON Math Check: Final_Score=0, Max=20 -> target_r=(0/20)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

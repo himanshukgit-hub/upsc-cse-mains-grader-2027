@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible`: No)
+2. **Question Available:** Pass (`unresolved - missing question`: No)
+3. **Complete Submission:** Pass (`pending - incomplete submission`: Yes — `"This is the complete submission."` is explicitly stated and conclusion is present).
+4. **Topic Match:** Pass (`Asked=['Mental Health in Competitive Academic and Work Culture'] | Answer=['Mental Health in Competitive Academic and Work Culture'] | Match=Yes`)
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (Paper B)
+- **Max Marks:** 100 Marks
+- **Word Count:** ~435 words (5 cohesive paragraphs + intro & conclusion)
+- **Sub-Parts Attempted:** Single Essay prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Good`
+- **Active Cap:** Good band eligibility (`49–62 / 100`). Minor deduction for length (`~435 words` vs ~600-word target), but structural and grammatical execution is clean.
+- **Final Score:** **56.0 / 100**
+- **Breakdown:** 
+  - Relevance & Prompt Demand: `18/25`
+  - Structure & Coherence: `14/20`
+  - Grammar, Syntax & Mechanics: `16/30`
+  - Vocabulary & Register: `6/15`
+  - Depth & Examples: `2/10`
+- **Tags:** `[Essay Under-Length / No Conclusion]` (Length is somewhat below the ~600-word UPSC target, though the conclusion is present).
+
+---
+
+### 3. Section-by-Section Critique
+1. **Introduction:** Opens cleanly with a clear thesis statement connecting competitive pressures to mental well-being. Good transition into systemic vs. individual responsibility.
+2. **Body Paragraphs (Academic & Corporate):** Well-structured paragraphs. Distinguishes nicely between academic pressure (coaching isolation, exam worth) and corporate burnout (blurred work-life boundaries via smartphones).
+3. **Grammar & Syntax:** Highly commendable. Subject-verb agreement is sound, tenses are consistent, and sentence structures are varied without awkward syntax or run-ons.
+4. **Vocabulary & Register:** Formal and objective tone is maintained throughout. Avoids slang and conversational contractions. However, vocabulary relies on standard terms rather than precise, elevated collocations (*e.g., "skill polarization", "psychological morbidity", "systemic alienation"*).
+5. **Length & Depth:** At ~435 words, it is noticeably shorter than the ideal ~600-word UPSC Paper B standard. This restricts the candidate from exploring deeper sociological or structural dimensions (such as policy interventions, digital detox, or economic safety nets).
+
+---
+
+### 4. Corrected / Model Rewrites (Sample Paragraph Enhancement)
+- *Original:* "Many employees feel pressured to reply to messages even late at night or on weekends."
+- *Enhanced (More Formal Register):* "Employees frequently experience relentless pressure to respond to professional communications outside standard working hours, effectively eradicating the boundary between occupational duties and personal rest."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Expand Word Count:** Aim for 540–660 words by adding a dedicated paragraph discussing policy frameworks or systemic mental health data.
+  2. **Elevate Vocabulary:** Incorporate more precise academic and professional collocations (*e.g., "institutionalized burnout", "preemptive psychological support"*).
+  3. **Deepen Argumentation:** Integrate nuanced perspectives on how digital connectivity specifically alters adolescent psychology versus corporate exhaustion.
+- **5-Min Drill:** `#1 Tag: [Essay Under-Length]` — Practice structuring timed essays to consistently hit 550+ words within the allocated window.
+
+---
+
+### JSON Math Check & Output
+- Final Score: `56.0`, Max Marks: `100`
+- Target Rating Formula: `(56.0 / 100) * 4 = 2.24` (rounded to standard evaluation grid increments: `2.0` to `2.5`). Using `2.2` across weights.
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.2},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

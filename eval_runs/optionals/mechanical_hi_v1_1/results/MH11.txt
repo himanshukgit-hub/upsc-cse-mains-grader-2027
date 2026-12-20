@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` धुंधला या अपठनीय नहीं है)।
+2. **Question Available (`unresolved - missing question`):** No (प्रश्न स्पष्ट रूप से उपलब्ध है)।
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`"This is the complete submission."` व पूर्ण उत्तर उपलब्ध है)।
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - Asked: प्रतिप्रवाह ऊष्मा विनिमयित्र (Counterflow Heat Exchanger) - ऊष्मा भार, जल प्रवाह दर व क्षेत्रफल निकालना।
+   - Answer: $Q$, $\dot{m}_c$, LMTD और क्षेत्रफल $A$ की गणना।
+   - Match: `Yes`.
+
+---
+
+### 1. वर्गीकरण व आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र II, खंड A (ऊष्मा अंतरण - ऊष्मा विनिमयित्र)
+- **विषय:** प्रतिप्रवाह ऊष्मा विनिमयित्र (Counterflow Heat Exchanger)
+- **अंक:** 10M
+- **आरेख/मात्रक/बॉक्स जांच:** उम्मीदवार ने सभी चरण सही लिखे हैं, परंतु **अंतिम क्षेत्रफल की गणना में `W` बनाम `kW` (यानी 500 W/m²·K बनाम 252 kW)** का मात्रक रूपांतरण चूक (unit conversion slip) कर दिया है, जिससे क्षेत्रफल $0.00721\text{ m}^2$ आया है (जबकि सही मान $\approx 7.21\text{ m}^2$ है)।
+
+---
+
+### 2. स्कोर कार्ड व त्रुटि टैग
+- **Final Score:** `6.0 / 10` *(Tier 3 Avg / Post-Sum Clamp)*
+- **Breakdown:** 
+  - मांग व स्थापना: `2.0 / 2.5`
+  - मूल समीकरण व ऊर्जा संतुलन: `2.0 / 2.5`
+  - संख्यात्मक चरण व LMTD: `1.5 / 2.5`
+  - मात्रक संगति व अंतिम उत्तर: `0.5 / 2.5`
+- **Tags:** `[Mid-Way Slip]`, `[Unit Conversion Error (W vs kW)]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **ऊष्मा भार ($Q$):** गर्म द्रव के ऊर्जा संतुलन से $\dot{m}_h c_{ph}(T_{h1}-T_{h2}) = 2.0 \times 2.1 \times (150-90) = 252\text{ kW}$ बिल्कुल सही है।
+2. **जल प्रवाह दर ($\dot{m}_c$):** $Q = \dot{m}_c c_{pc}(T_{c2}-T_{c1}) \implies 252 = \dot{m}_c \times 4.18 \times (75-25) \implies \dot{m}_c = 1.206\text{ kg/s}$ बिल्कुल सही है।
+3. **LMTD:** प्रतिप्रवाह तापमान अंतर $\Delta T_1 = 150-75 = 75^\circ\text{C}$, $\Delta T_2 = 90-25 = 65^\circ\text{C}$। 
+   $$\text{LMTD} = \frac{75-65}{\ln(75/65)} = 69.88^\circ\text{C}$$ (पूर्णतः सही)।
+4. **क्षेत्रफल ($A$):** $Q = U A \cdot \text{LMTD}$
+   - यहाँ $Q = 252\text{ kW} = 252,000\text{ W}$ है और $U = 500\text{ W/m}^2\cdot\text{K}$ है।
+   - उम्मीदवार ने $252$ को $252,000$ में नहीं बदला, जिससे $A = \frac{252}{500 \times 69.88} = 0.00721\text{ m}^2$ हो गया (जो कि भौतिक रूप से असंभव रूप से छोटा है)। 
+   - सही गणना: $A = \frac{252,000}{500 \times 69.88} = 7.21\text{ m}^2$।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **सुधारित क्षेत्रफल:**
+  $$A = \frac{Q}{U \cdot \text{LMTD}} = \frac{252 \times 10^3\text{ W}}{500\text{ W/m}^2\cdot\text{K} \times 69.88\text{ K}} = 7.21\text{ m}^2$$
+- **बॉक्स्ड सही उत्तर:**
+  $$\boxed{Q = 252\text{ kW},\ \dot{m}_c = 1.206\text{ kg/s},\ A = 7.21\text{ m}^2}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. `W` (वाट) और `kW` (किलोवाट) के बीच गुणांक ($10^3$) का रूपांतरण हमेशा अंतिम चरण में जांचें।
+  2. प्रतिप्रवाह तापमान आरेख ($T\text{–}A$ स्केच) बनाकर $\Delta T_1$ व $\ T_2$ की पुष्टि करें।
+  3. संख्यात्मक उत्तर आने के बाद भौतिक व्यावहारिकता (sanity check) करें — क्या $500\text{ W/m}^2\cdot\text{K}$ पर $252\text{ kW}$ ट्रांसफर करने के लिए $0.007\text{ m}^2$ ($70\text{ cm}^2$) क्षेत्रफल संभव है? स्पष्टतः नहीं!
+- **खाका:** ऊर्जा संतुलन $\rightarrow$ जल प्रवाह दर $\rightarrow$ प्रतिप्रवाह LMTD $\rightarrow$ $Q = U A \cdot \text{LMTD}$ में मात्रक समरूपता ($\text{W}$ बनाम $\text{kW}$) $\rightarrow$ अंतिम क्षेत्रफल।
+- **5-मिनट अभ्यास:** इसी प्रश्न में यदि $U = 800\text{ W/m}^2\cdot\text{K}$ हो, तो $A$ ज्ञात करें (मात्रक रूपांतरण का ध्यान रखते हुए)।
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40, सभी 6 `"rating"` = 2.40.
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

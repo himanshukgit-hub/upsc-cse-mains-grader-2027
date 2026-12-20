@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`text submission`).
+- **Gate 2 (Question Available):** Pass (`valid UPSC Paper B Q4(c) idiom prompt`).
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes` - complete submission; `3b: Yes` - clear conclusion/end).
+- **Gate 4 (Topic Match):** `Asked=[UPSC Q4(c) Idioms Usage] | Answer=[Candidate Idiom Sentences] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(c) Usage & Vocabulary — Idioms & Phrases in Sentences (`10 Marks`, 5 sub-parts × 2 Marks each).
+- **Target:** Write an original, grammatically correct sentence for each idiom that unambiguously demonstrates its established figurative meaning.
+- **Sub-Parts Attempted:** 5 / 5.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[No] | PervasiveGrammar=[No] | OmittedSubPart=[No] | FlawsCount=[2]`
+  - *Item 1:* Correct usage (`2.0/2`).
+  - *Item 2:* Correct usage (`2.0/2`).
+  - *Item 3:* Vague completion (`"all bad things"` is too imprecise for what should be nipped in the bud, such as emerging corruption, dissent, or errors) -> `1.0/2`.
+  - *Item 4:* Literal/Contradictory misuse (`"disciplined soldiers marched in a straight line at sixes and sevens"` directly contradicts the idiom's meaning of complete disorder) -> `0.0/2`.
+  - *Item 5:* Literal confusion (`"read between the lines because the printed font was too small"` confuses the figurative idiom of grasping implied/hidden meaning with literal physical reading difficulty) -> `0.0/2`.
+- **Final Score:** `5.0 / 10` (`Average` band for Q4 sub-part).
+- **Breakdown:** 
+  1. `2.0 / 2`
+  2. `2.0 / 2`
+  3. `1.0 / 2`
+  4. `0.0 / 2`
+  5. `0.0 / 2`
+- **Pitfall Tags:** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **A bolt from the blue:** **(`2.0/2`)** Excellent sentence. The context of a sudden resignation coming as a shock to the project team perfectly brings out the meaning of an unexpected calamity or surprise.
+2. **To burn the midnight oil:** **(`2.0/2`)** Correct usage. Working late into the night to meet a thesis deadline clearly establishes the idiom's meaning.
+3. **To nip in the bud:** **(`1.0/2`)** Grammatically sound, but weak in context. Saying *"nip in the bud all bad things"* is too vague; idioms require specific contextual application (e.g., *"nip the rumors in the bud"* or *"nip budding bureaucratic delays in the bud"*). Awarded `1.0/2`.
+4. **At sixes and sevens:** **(`0.0/2`)** Incorrect/contradictory usage. The idiom means *in a state of total confusion or disorder*. Saying disciplined soldiers marched in a straight line while at sixes and sevens creates a logical contradiction and shows misunderstanding of the idiom. Awarded `0.0/2`.
+5. **To read between the lines:** **(`0.0/2`)** Literal confusion. The candidate used it to mean physically reading small font, whereas the idiom means *to understand the hidden, implicit meaning behind spoken or written words*. Awarded `0.0/2`.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Item 3 (Model):** *"The administration decided to nip the brewing labor unrest in the bud before it escalated into a strike."*
+- **Item 4 (Model):** *"Following the sudden resignation of the director, the entire department was at sixes and sevens, unsure of who was in charge."*
+- **Item 5 (Model):** *"Although the diplomat's statement sounded cooperative on the surface, one had to read between the lines to sense the underlying warning."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never confuse literal and figurative meanings:** Idioms like *read between the lines* or *break the ice* must be used figuratively, never for physical actions like font size or temperature.
+2. **Ensure internal logic:** Do not combine contradictory descriptions (e.g., *"disciplined straight line"* + *"at sixes and sevens"*).
+3. **Provide specific contexts:** Avoid vague objects like *"all bad things"* when using transitive idioms; ground them in concrete scenarios.
+- **5-Min Drill:** `[Idiom / Preposition Misuse]` — Review 20 high-frequency UPSC idioms and write original context sentences for each without relying on literal definitions.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

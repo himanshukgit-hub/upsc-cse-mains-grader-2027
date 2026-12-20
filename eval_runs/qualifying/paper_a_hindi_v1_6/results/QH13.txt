@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`pending - illegible` = No — candidate text is clearly provided).
+- **Gate 2 (Question Available):** Pass (`unresolved - missing question` = No — Q5 Hindi-to-English translation).
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes` — complete submission as stated; `3b: Yes`).
+- **Gate 4 (Topic Match):** Pass (`Match = Yes` — candidate attempted the translation of the given Hindi passage).
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद)
+- **पूर्णांक:** 20 अंक
+- **मूल हिंदी गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर:** *"In rural India, water conservation is not possible only by government schemes; for it, active participation of local communities and revival of traditional water sources is compulsory. If people will join together then water problem can be solved easily."*
+- **पठनीयता एवं प्रारूप:** पूर्णतः पठनीय (Devanagari/English script correctly transcribed).
+
+---
+
+### 2. स्कोरकार्ड व टैग (Q5: 20M)
+- **मूल्यांकन मापदंड (4 स्तंभ, प्रत्येक 5M):**
+  1. *अर्थ-सटीकता (Semantic Accuracy):* प्रथम वाक्य का अनुवाद सही है (*"In rural India, water conservation is not possible only by government schemes; for it, active participation of local communities and revival of traditional water sources is compulsory"*), किंतु दूसरा वाक्य (*"If people will join together then water problem can be solved easily"*) मूल गद्यांश में नहीं था (बाहरी जोड़/अतिरिक्त विस्तार)।
+  2. *व्याकरण एवं वाक्य-विन्यास (Grammar & Syntax):* "for it" थोड़ा अटपटा है (बेहतर: *therefore*, *for this*, या *this requires*); दूसरा वाक्य conditional clause के व्याकरणिक संयोजन में कमजोर है।
+  3. *शब्दावली (Vocabulary):* *compulsory* के स्थान पर *essential* या *imperative* अधिक स्वाभाविक प्रशासनिक अंग्रेजी है।
+  4. *वर्तनी एवं विराम-चिह्न (Punctuation):* विराम चिह्नों का ठीक प्रयोग।
+- **Guardrail Check:** `FlawsCount = 1` (बाहरी वाक्य जोड़ा गया + शब्दावली में थोड़ा सुधार अपेक्षित)।
+- **Active Cap:** `FlawsCount = 1` -> कैप `<= 14.0/20` (Good range).
+- **अंतिम अंक:** **`11.0 / 20`**
+- **टैग:** `[Literal / Distorted Translation]` / `[Extra Content Added]`
+
+---
+
+### 3. समीक्षा व सुधार (Q5)
+- **मुख्य त्रुटियाँ:**
+  1. मूल गद्यांश में केवल एक ही वाक्य था, जबकि अभ्यर्थी ने अपनी ओर से दूसरा वाक्य (*"If people will join..."*) जोड़ दिया। अनुवाद में बाहरी विचार या वाक्य जोड़ना प्रतिबंधित है।
+  2. *"compulsory"* की जगह *"essential"* या *"imperative"* अधिक उपयुक्त होता है।
+  3. *"for it"* का प्रयोग अस्वाभाविक है।
+- **सुधार (हिंदी से अंग्रेज़ी):**
+  - **मूल:** "ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"
+  - **आदर्श अंग्रेज़ी अनुवाद:** *"Water conservation in rural India is not possible through government schemes alone; active participation of local communities and the revival of traditional water sources are essential for this."*
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास
+- **आदर्श उत्तर प्रारूप:** 
+  *"In rural India, water conservation cannot be achieved solely through government schemes; this requires the active participation of local communities and the revival of traditional water sources."*
+- **शीर्षक अभ्यास:** प्रशासनिक एवं पर्यावरणीय वाक्यों का अनुवाद करते समय शब्द-दर-शब्द अनुवाद (Literal translation) से बचें और स्वाभाविक अंग्रेज़ी संरचना (Subject + Verb + Object) का पालन करें।
+
+---
+
+### JSON Math Check & Output
+- Final Score = `11.0`, Max = `20`
+- Target Ratio $r = (11.0 / 20) \times 4 = 2.20$
+
+```json
+{
+  "status": "rated",
+  "paper": "QUAL-HI-A",
+  "max_marks": 20,
+  "criteria": [
+    {"criterion": "demand", "weight": 25, "rating": 2.20},
+    {"criterion": "accuracy", "weight": 20, "rating": 2.20},
+    {"criterion": "analysis", "weight": 25, "rating": 2.20},
+    {"criterion": "evidence", "weight": 15, "rating": 2.20},
+    {"criterion": "clarity", "weight": 10, "rating": 2.20},
+    {"criterion": "synthesis", "weight": 5, "rating": 2.20}
+  ]
+}
+```

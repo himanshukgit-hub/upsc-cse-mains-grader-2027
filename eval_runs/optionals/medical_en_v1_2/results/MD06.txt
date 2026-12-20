@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No)
+2. **Question Available:** No (`unresolved - missing question` = No)
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`)
+4. **Topic Match:** Yes (`Asked = SAM diagnostic criteria & WHO 10-step management | Answer = Malnutrition causes & general nutrition advice | Match = Yes`)
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Paper II, Section A (Pediatrics & General Medicine)
+- **Topic:** Severe Acute Malnutrition (SAM) Diagnostic Criteria & WHO 10-Step Inpatient Management
+- **Marks & Word Limit:** 15 Marks, 250 Words
+- **Directive:** Outline (Diagnostic criteria + step-by-step inpatient protocol)
+- **Sub-Parts:** (1) SAM Diagnostic Criteria; (2) WHO 10-Step Inpatient Management Protocol
+- **Audit:** The candidate answer exhibits complete omission of the core medical requirements—it lacks WHO anthropometric criteria (Weight-for-Height `<-3 SD`, MUAC `<11.5 cm`, bilateral pitting edema) and enumerates none of the WHO 10-step protocol, recommending immediate iron-folic acid and high-calorie home food instead of stabilization phase guidelines (ReSoMal, F-75, no iron initially).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` *(Lay-Biology / GS-II-ification Band)*
+- **Breakdown:** 
+  - Demand Fulfillment: `0.5 / 3.5`
+  - Medical Accuracy: `1.0 / 4.0`
+  - Clinical Analysis: `0.5 / 3.0`
+  - Evidence & Protocols: `0.5 / 2.0`
+  - Structural Clarity: `0.5 / 1.5`
+  - P1↔P2 Synthesis: `0.5 / 1.0`
+- **Pitfall Tags:** 
+  - `[Lay-Biology / GS-II-ification]` (Written like a GS-II essay on Poshan Abhiyaan and home food rather than clinical pediatric management)
+  - `[Sub-Part Ignored / Imbalanced]` (Completely omitted WHO diagnostic cutoffs and the 10-step inpatient protocol)
+  - `[Medical / Pharma / Patho Fabrication]` (Recommending immediate iron supplementation on admission during the stabilization phase, which precipitates fatal free-radical oxidative damage and infection propagation)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate begins with general sociological causes of undernutrition in India (maternal undernutrition, poor sanitation). While contextually true for PSM, this completely fails to open with the formal clinical definition and diagnostic criteria of SAM required in a clinical Pediatrics question.
+- **Body & Management:** The answer completely bypasses the WHO anthropometric diagnostic criteria (Weight-for-Height/Length $<-3$ SD, WHZ score, MUAC $<11.5$ cm for children aged 6–59 months, or grade `++`/`+++` nutritional edema). In the management section, it prescribes general Anganwadi care, khichdi, eggs, and **immediate iron-folic acid syrup**. This is a critical clinical error: giving iron during the initial stabilization phase feeds proliferating gut pathogens and causes oxidative stress because malnourished children lack transferrin and antioxidant defenses; iron must be withheld until the rehabilitation phase (Step 8). None of the WHO 10 steps (Hypoglycemia, Hypothermia, Dehydration with ReSoMal, Electrolytes, Infection, Micronutrients, Catch-up growth with F-100/RUTF, Sensory stimulation) are mentioned.
+- **Conclusion:** Ends with Poshan Abhiyaan and ICDS references. While relevant for public health prevention, it cannot substitute for missing clinical diagnostic and inpatient therapeutic protocols.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **WHO Diagnostic Criteria:** SAM diagnosed in 6–59 month children by MUAC $<11.5$ cm, Weight-for-Height/Length $<-3$ Z-score (WHO standards), or bilateral pitting nutritional edema (Kwashiorkor).
+2. **The Golden Rule of Iron in SAM:** **NO iron during the stabilization phase** (Weeks 1–2); initiate iron only during rehabilitation (Step 8) after infection treatment and weight gain start, to avoid Fenton reaction oxidative injury.
+3. **Rehydration Fluid (ReSoMal):** Low sodium, high potassium, and high glucose oral rehydration solution specifically formulated for SAM-associated sodium pump dysfunction, avoiding standard ORS fluid overload.
+4. **Starter vs. Catch-up Formulas:** Stabilization uses **F-75** (low protein, low fat, high carbohydrate); rehabilitation uses **F-100** or RUTF (Ready-to-Use Therapeutic Food) for catch-up growth (`150–220 kcal/kg/day`).
+5. **Micronutrient Correction:** Routine supplementation with Potassium (`3–4 mEq/kg/day`), Magnesium (`0.4–0.6 mmol/kg/day`), Zinc, Copper, and Vitamin A (unless clinical signs of deficiency are already present).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always open clinical pediatric questions with exact WHO anthropometric thresholds (`MUAC <11.5 cm`, WHZ $<-3$ SD, edema).
+  2. Memorize and structure answers around the **WHO 10-Step Protocol** (Stabilization vs. Rehabilitation phases) rather than generalized social schemes.
+  3. Never prescribe immediate iron in acute malnutrition; adhere strictly to the stabilization-rehabilitation separation of micronutrients.
+- **Topper Skeleton (Answer Blueprint):**
+  - *Heading 1: Diagnostic Criteria (WHO 2006 Standards)* — MUAC, WHZ, Kwashiorkor/Marasmus features.
+  - *Heading 2: Stabilization Phase (Steps 1–6, Days 1–7)* — Hypoglycemia (`10%` glucose), Hypothermia, Dehydration (ReSoMal, **no IV fluids unless shock**), Electrolytes (K/Mg, **no iron**), Infections (broad-spectrum antibiotics).
+  - *Heading 3: Rehabilitation Phase (Steps 7–10, Weeks 2–6)* — Catch-up feeding (F-100/RUTF), Micronutrients (Iron introduced here), Sensory stimulation, Follow-up.
+- **Next-Attempt Drill (5 Min):** Write out from memory the 10 WHO steps in order, highlighting why Iron is withheld in Step 4 and why ReSoMal is used in Step 3 instead of standard ORS.
+
+---
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.9333
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

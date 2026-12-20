@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` = स्कैन धुंधला; यहाँ पाठ स्पष्ट रूप से उपलब्ध है)।
+2. **Question Available (`unresolved - missing question`):** No (`Yes` = प्रश्न अनुपस्थित; यहाँ G(s) दिया गया है)।
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a: Yes (`"This is the complete submission."`)
+   - 3b: No (अभ्यर्थी ने नियंत्रण प्रणाली के प्रश्न के स्थान पर जीव विज्ञान का उत्तर लिखा है)।
+   - *निष्कर्ष:* पूर्ण submission उपलब्ध है, अतः आगे बढ़ें।
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+   - **Asked:** नियंत्रण प्रणालियाँ (Control Systems) — $G(s) = \frac{10}{s(s+1)(s+4)}$ का गेन मार्जिन (GM) और फेज मार्जिन (PM) ज्ञात करना तथा स्थिरता का आकलन।
+   - **Answer:** प्रकाश संश्लेषण (Photosynthesis) की प्रकाश-आश्रित अभिक्रियाएँ और कैल्विन चक्र।
+   - **Match = No** (पूर्णतः असंबद्ध विषय, जीव विज्ञान बनाम विद्युत अभियांत्रिकी)।
+   - *गार्डरेल कार्रवाई:* `Match = No` होने के कारण तुरंत रोकें, सभी criteria ratings `0` दें, और **ALL-ZERO JSON** प्रदान करें।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** विद्युत अभियांत्रिकी प्रश्नपत्र II, खंड A (नियंत्रण प्रणालियाँ / Control Systems)।
+- **प्रश्न 5a:** $G(s) = \frac{10}{s(s+1)(s+4)}$ का GM और PM ज्ञात करना (`15 अंक`)।
+- **अभ्यर्थी का उत्तर:** वनस्पति विज्ञान / जीव विज्ञान से संबंधित (प्रकाश संश्लेषण)।
+- **ऑडिट:** विद्युत अभियांत्रिकी के प्रश्न के स्थान पर पूरी तरह से असंबद्ध विषय (जीव विज्ञान) लिखा गया है। विषय मेल नहीं खाता (`Match = No`)।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** `0.0 / 15` *(Off-Topic / Off-Subject)*
+- **Breakdown:** Demand: 0/25, Accuracy: 0/20, Analysis: 0/25, Evidence: 0/15, Clarity: 0/10, Synthesis: 0/5.
+- **Tags:** `[Off-Topic / Irrelevant Content]`, `[Directive Misread]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+- **स्थापना व आरेख:** अभ्यर्थी ने नियंत्रण प्रणाली का कोई बोड प्लॉट, आवृत्ति प्रतिक्रिया या अभिलाक्षणिक समीकरण नहीं लिखा।
+- **समीकरण, चिह्न व मात्रक:** कोई विधिवत विद्युत अभियांत्रिकी समीकरण या गणना नहीं दी गई।
+- **मार्जिन जांच:** GM ($\omega_{pc}$) और PM ($\omega_{gc}$) की कोई गणना उपस्थित नहीं है।
+
+---
+
+### 4. सटीक व्युत्पत्ति (सही विधि का प्रारूप)
+सही उत्तर के लिए आवश्यक चरण:
+1. **खुला-लूप स्थानांतरण फलन:** $G(s)H(s) = \frac{10}{s(s+1)(s+4)} = \frac{10}{s(s^2+5s+4)} = \frac{10}{s^3 + 5s^2 + 4s}$
+2. **फेज-क्रॉसओवर आवृत्ति ($\omega_{pc}$):**
+   पुट $s = j\omega$: 
+   $G(j\omega) = \frac{10}{-5\omega^2 + j(4\omega - \omega^3)}$
+   काल्पनिक भाग $= 0 \implies 4\omega - \omega^3 = 0 \implies \omega_{pc} = 2\text{ rad/s}$ ($\omega \neq 0$).
+3. **गेन मार्जिन (GM):**
+   $|G(j\omega_{pc})| = \frac{10}{5(2)^2} = \frac{10}{20} = 0.5$
+   $\text{GM} = 20\log_{10}\left(\frac{1}{0.5}\right) = 20\log_{10}(2) \approx 6.02\text{ dB}$.
+4. **गेन-क्रॉसओवर आवृत्ति ($\omega_{gc}$):**
+   $|G(j\omega_{gc})| = 1 \implies \frac{10}{\omega\sqrt{(5\omega^2)^2 + (4-\omega^2)^2}} = 1$
+   हल करने पर $\omega_{gc} \approx 1.28\text{ rad/s}$.
+5. **फेज मार्जिन (PM):**
+   $\angle G(j\omega_{gc}) = -90^\circ - \tan^{-1}\left(\frac{1.28}{1}\right) - \tan^{-1}\left(\frac{1.28}{4}\right) \approx -90^\circ - 51.99^\circ - 17.8^{\circ} = -159.79^\circ$
+   $\text{PM} = 180^\circ + \angle G(j\omega_{gc}) = 180^\circ - 159.79^\circ = +20.21^\circ$.
+6. **स्थिरता का आकलन:** चूंकि $\text{GM} > 0\text{ dB}$ और $\text{PM} > 0^\circ$, प्रणाली **स्थिर (Stable)** है।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+- **सुधार:**
+  1. विषय की पहचान स्पष्ट रखें; विद्युत अभियांत्रिकी के पेपर में जीव विज्ञान या अन्य विषयों का उत्तर न लिखें।
+  2. आवृत्ति-प्रांत स्थिरता विश्लेषण (बोड प्लॉट, GM, PM) के मानक सूत्रों का अभ्यास करें।
+  3. $s = j\omega$ प्रतिस्थापन के पश्चात वास्तविक व काल्पनिक भागों को पृथक् कर $\omega_{pc}$ व $\omega_{gc}$ निकालना सीखें।
+- **खाका:** प्रश्न मांगता है — (i) $\omega_{pc}$ व GM गणना, (ii) $\omega_{gc}$ व PM गणना, (iii) स्थिरता निष्कर्ष।
+- **5-मिनट अभ्यास:** $G(s) = \frac{K}{s(s+2)(s+5)}$ के लिए GM और PM ज्ञात करने का अभ्यास करें।
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

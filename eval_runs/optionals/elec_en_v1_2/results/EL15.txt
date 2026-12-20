@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate submission (`[Inferred]` clear text scan). No unreadable segments. (`Pass`)
+2. **Question Available:** Prompt clearly states Question 6b (Synchronous Generator phasor analysis). (`Pass`)
+3. **Complete Submission:** Prompt explicitly states: *"This is the complete submission."* (`3a: Yes`, `3b: Yes`). (`Pass`)
+4. **Topic Match & Fabrication Guard:** 
+   - Asked: Synchronous Generator induced EMF, power angle, and voltage regulation at lagging power factor (`P1-Machines`).
+   - Answer: Candidate uses correct synchronous reactance phasor equation ($E_f = V_{ph} + j I_a X_s$), computes base quantities correctly, and executes phasor projection.
+   - Match = **Yes**. (`Pass`)
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** Electrical Engineering Paper I, Section B (`P1-B: Energy Conversion / Electrical Machines`)
+- **Topic:** Cylindrical-Rotor Synchronous Generator Phasor Diagram & Voltage Regulation
+- **Marks:** `15M`
+- **Directive:** Compute phase/line induced EMF, power angle $\delta$, and percentage voltage regulation at rated MVA and $0.8$ lagging pf.
+- **Schematic/Phasor/Unit Audit:** Candidate correctly defines star-connected phase voltage, armature current, phasor components, and units ($\text{V}, \text{kV}, \text{A}, ^\circ, \%$). All final values boxed and unit-verified.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.5 / 15.0` (`Band 5: Topper / Full Rigor`)
+- **Breakdown:** 
+  - Setup & Base Quantities ($V_{ph}, I_a$): `3.0 / 3.0`
+  - Phasor Derivation & $E_{f}$ (Phase & Line): `6.0 / 6.0`
+  - Power Angle $\delta$ & Voltage Regulation: `4.0 / 4.0`
+  - Phasor Diagram Sketch & Verification Check: `1.5 / 2.0`
+- **Tags:** None (Exemplary rigorous execution).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Phase Voltage & Armature Current:**
+   - Rated voltage $V_L = 11\text{ kV} \implies V_{ph} = \frac{11000}{\sqrt{3}} = 6350.85\text{ V}$.
+   - Rated current $I_a = \frac{S}{\sqrt{3} V_L} = \frac{10 \times 10^6}{\sqrt{3} \times 11000} = 524.86\text{ A}$.
+   - Power factor $\cos\phi = 0.8 \text{ lagging} \implies \phi = 38.87^\circ$, $\sin\phi = 0.6$.
+2. **Induced EMF per Phase:**
+   - Equation: $\mathbf{E}_f = \mathbf{V}_{ph} + j I_a X_s = V_{ph}\angle 0^\circ + (I_a\angle -\phi)(X_s\angle 90^\circ)$.
+   - Real part: $V_{ph} + I_a X_s \sin\phi = 6350.85 + (524.86 \times 10 \times 0.6) = 6350.85 + 3149.18 = 9500.04\text{ V}$.
+   - Imaginary part: $I_a X_s \cos\phi = 524.86 \times 10 \times 0.8 = 4198.91\text{ V}$.
+   - Magnitude: $|E_{f,ph}| = \sqrt{9500.04^2 + 4198.91^2} = 10386.60\text{ V} \approx 10.39\text{ kV}$.
+   - Line EMF: $E_{f,L} = \sqrt{3} \times 10386.60 = 17990.12\text{ V} \approx 17.99\text{ kV}$.
+3. **Power Angle & Voltage Regulation:**
+   - Power angle $\delta = \tan^{-1}\left(\frac{4198.91}{9500.04}\right) = 23.84^\circ$.
+   - Percentage Voltage Regulation = $\frac{|E_{f,ph}| - V_{ph}}{V_{ph}} \times 100 = \frac{10386.60 - 6350.85}{6350.85} \times 100 = 63.55\%$.
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's derivation is exceptionally accurate, perfectly executing the synchronous reactance phasor method for a cylindrical-rotor machine with negligible armature resistance ($R_a = 0$).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:** 
+   - Add a neat phasor diagram showing $\mathbf{V}_{ph}$ as reference, $jI_a X_s$ perpendicular to $I_a$, and the resulting $\mathbf{E}_f$ at angle $\delta$.
+   - State the synchronous machine over-excited condition explicitly ($E_f > V_t$ lagging pf).
+   - Mention why $R_a$ is neglected (armature resistance is very small compared to synchronous reactance $X_s$ in large alternators).
+2. **Full-Marks Blueprint for Synchronous Machines:** 
+   - Always state rated MVA, kV, and $X_s$ base equations.
+   - Separate real and reactive voltage drops clearly.
+   - Box final phase/line EMF, power angle, and regulation with proper units.
+3. **5-Min Drill:** Practice leading power factor ($\cos\phi = 0.8$ leading) where $E_f < V_t$ due to capacitive armature reaction assisting excitation.
+
+---
+
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.866...
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.87},{"criterion":"accuracy","weight":20,"rating":3.87},{"criterion":"analysis","weight":25,"rating":3.87},{"criterion":"evidence","weight":15,"rating":3.87},{"criterion":"clarity","weight":10,"rating":3.87},{"criterion":"synthesis","weight":5,"rating":3.87}]}
+```

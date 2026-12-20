@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`No` scan/image blur; clear text input).
+2. **Question Available:** No (`No` missing question; prompt contains the full prompt and candidate answer).
+3. **Complete Submission:** Yes (`3a=Yes`, prompt states: *"This is the complete submission."*).
+4. **Topic Match:** Yes (`Asked = STEMI Differential, Workup & Management | Answer = ACS/STEMI Differential, Workup & Stepwise Management | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Optional Paper II, Section A (General Medicine).
+- **Topic:** Acute ST-Elevation Myocardial Infarction (STEMI) — Differential Diagnosis, Diagnostic Workup, and Stepwise Protocol Management.
+- **Marks / Word Limit:** 20 Marks / 300 Words.
+- **Directive:** Outline differential diagnosis, diagnostic workup, and stepwise protocol management.
+- **Audit of Candidate Script:**
+  - *Differentials:* ACS, Aortic Dissection, PE, Tension Pneumothorax, Esophageal Rupture (comprehensive).
+  - *Workup:* 12-lead ECG in `<10 min`, high-sensitivity troponins, echo, CXR.
+  - *Management:* Immediate DAPT/statins, primary PCI vs. Tenecteplase thrombolysis, secondary prevention.
+  - *Omissions:* Lacks anatomical/pathological P1 bridge (plaque rupture, fibrous cap, foam cells) and specific contraindications/dosing caveats for fibrinolysis or hypotension (e.g., RV infarct right-sided leads).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.0 / 20.0` *(Topper-Grade Script)*
+- **Breakdown:**
+  - *Differential Diagnosis & Clinical Triad:* `4.5 / 6.0`
+  - *Diagnostic Workup & Speed Metrics:* `4.0 / 5.0`
+  - *Stepwise Management & Reperfusion Protocols:* `4.5 / 6.0`
+  - *Structural Flow & P1↔P2 Link:* `1.0 / 3.0`
+- **Pitfall Tags:** `[Missing P1-P2 Bridge]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Differentials:** Excellent inclusion of life-threatening mimics (Aortic Dissection, Pulmonary Embolism, Tension Pneumothorax). This separates top-tier clinical scripts from average single-diagnosis answers.
+- **Diagnostic Workup:** Precise adherence to the `<10 minute` ECG door-to-ECG target, recognition of contiguous leads, and avoidance of reperfusion delays awaiting troponins.
+- **Stepwise Management:** Accurate dual antiplatelet therapy (DAPT) loading, statin therapy, and primary PCI time windows (`<90–120 min`) vs. Tenecteplase fibrinolysis.
+- **Conclusion / Omissions:** While clinically sharp, the answer lacks the Paper I pathophysiological anchor (*atherosclerotic plaque rupture -> tissue factor exposure -> platelet aggregation -> coronary thrombus formation*) and explicit mention of inferior MI right-sided lead monitoring (`V3R–V5R`).
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Pathophysiological P1 Bridge:** Explicit mention of vulnerable plaque disruption, lipid core exposure, and activation of the intrinsic/extrinsic coagulation cascade.
+2. **Right-Ventricular Infarction Caution:** Noting inferior STEMI (`II, III, aVF`) warrants `V3R–V5R` leads; volume loading is vital, while nitrates are strictly contraindicated due to preload dependence.
+3. **Fibrinolysis Absolute Contraindications:** Explicit listing (prior intracranial hemorrhage, active bleeding, recent ischemic stroke within 3 months).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a brief Paper I pathogenesis preamble (atherosclerotic plaque rupture and thrombus formation).
+  2. Differentiate STEMI vs. NSTEMI ECG criteria explicitly ($>1\text{ mm}$ ST elevation in $\ge 2$ contiguous leads vs. ST depression/T-wave inversion).
+  3. Include contraindications for fibrinolysis and inferior MI right-sided lead precautions.
+- **Topper Skeleton:**
+  - *Patho:* Lipid core + macrophages -> Metalloproteinases -> Fibrous cap rupture -> Occlusive thrombus.
+  - *D/D:* Dissection, PE, Pericarditis, Esophageal spasm.
+  - *Workup:* ECG (`<10 min`), hs-Troponin, Bedside Echo.
+  - *Management:* MONA-A (Morphine, Oxygen, Nitrates, Aspirin, Atorvastatin) + DAPT + Primary PCI (`<90–120 min`) / Tenecteplase.
+- **Next-Attempt Drill (5 Min):** Write out a 3-step rapid sorting algorithm for acute chest pain integrating door-to-balloon time benchmarks and fibrinolytic check-lists.
+
+---
+JSON Math Check: Final_Score=14, Max=20 -> target_r=(14/20)*4 = 2.80
+```json
+{"status":"rated","paper":"MED-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

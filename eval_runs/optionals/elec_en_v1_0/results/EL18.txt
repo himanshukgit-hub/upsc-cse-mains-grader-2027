@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Clear text/LaTeX submission (`Yes` -> proceed).
+- **2. Question Available:** Question and candidate answer fully present (`Yes` -> proceed).
+- **3. Complete Submission:** `3a: Yes`, `3b: Yes` -> proceed.
+- **4. Topic Match & Fabrication Guard:** Asked = DC-DC Buck Converter Derivations & Calculations | Answer = DC-DC Buck Converter Derivations & Calculations | Match = **Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper I (Section B — Power Electronics & Electric Drives)
+- **Topic:** DC-DC Buck Converter (Continuous Conduction Mode, Volt-Second Balance, Inductor Current Ripple, Capacitor Voltage Ripple)
+- **Marks:** 15 Marks
+- **Directives:** Derive duty ratio $D$, inductor current ripple $\Delta I_L$, verify CCM, and compute output voltage ripple $\Delta V_o$.
+- **Audit:** Circuit topology schematic present; volt-second balance rigorously derived; boundary conditions checked ($I_{min} > 0$ and $L > L_{crit}$); capacitor charge ripple correctly evaluated; units and boxed answers included throughout.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **15.0 / 15** *(Topper Band)*
+- **Breakdown:** 
+  - Circuit Setup & Volt-Second Balance Derivation (`3.0 / 3.0`)
+  - Duty Ratio & Inductor Current Ripple Calculation (`4.0 / 4.0`)
+  - CCM Verification (Critical Inductance / $I_{min} > 0$) (`4.0 / 4.0`)
+  - Output Voltage Ripple Derivation & Calculation (`4.0 / 4.0`)
+- **Tags:** None (Flawless STEM execution).
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Correctly models the Buck converter with active switch $Q$ (MOSFET), freewheeling diode $D$, filter inductor $L$, and parallel capacitor-resistor load ($C \parallel R$).
+- **Equations, Signs & Units:** 
+  - $D = \frac{V_o}{V_s} = \frac{18}{48} = 0.375$. Correct.
+  - $\Delta I_L = \frac{(V_s - V_o)D}{L f_s} = \frac{(48-18)(0.375)}{(200\times 10^{-6})(25\times 10^3)} = \frac{11.25}{5.0} = 2.25\text{ A}$. Correct.
+  - CCM Check: $I_{min} = I_o - \frac{\Delta I_L}{2} = 3.0 - 1.125 = 1.875\text{ A} > 0$, and $L_{crit} = \frac{(1-D)R}{2f_s} = \frac{(0.625)(6)}{50000} = 75\,\mu\text{H} < 200\,\mu\text{H}$. Rigorously verified.
+  - $\Delta V_o = \frac{\Delta I_L}{8 f_s C} = \frac{2.25}{8(25000)(100\times 10^{-6})} = \frac{2.25}{20} = 0.1125\text{ V} = 112.5\text{ mV}$. Correct.
+
+---
+
+### 4. Exact Correct Derivation (Reference Standard)
+1. **Volt-Second Balance:** For an ideal inductor in steady-state, the net flux linkage change over one switching period $T_s$ is zero:
+   $$\int_0^{T_s} v_L(t)\,dt = 0 \implies (V_s - V_o) D T_s - V_o(1-D) T_s = 0 \implies V_o = D V_s \implies D = \frac{18}{48} = 0.375$$
+2. **Inductor Current Ripple:** During switch ON ($0 \le t \le D T_s$), $v_L = L \frac{di}{dt} = V_s - V_o$, yielding:
+   $$\Delta I_L = \frac{V_s - V_o}{L} D T_s = \frac{(48 - 18)(0.375)}{(200\times 10^{-6})(25\times 10^3)} = 2.25\text{ A}$$
+3. **CCM Verification:** Minimum inductor current $I_{min} = I_o - \frac{\Delta I_L}{2} = 3.0 - 1.125 = 1.875\text{ A} > 0$. Alternatively, critical inductance $L_{crit} = \frac{(1-D)R}{2f_s} = 75\,\mu\text{H} < L_{\text{actual}} (200\,\mu\text{H})$. Thus, CCM is confirmed.
+4. **Capacitor Voltage Ripple:** Assuming all AC ripple current flows through capacitor $C$ and none through load resistor $R$, the peak-to-peak output voltage ripple is given by the geometric charge integral of the triangular inductor current ripple:
+   $$\Delta V_o = \frac{\Delta Q}{C} = \frac{1}{C} \left(\frac{1}{2} \times \frac{T_s}{2} \times \frac{\Delta I_L}{2}\right) = \frac{\Delta I_L}{8 f_s C} = \frac{2.25}{8(25\times 10^3)(100\times 10^{-6})} = 112.5\text{ mV}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. (N/A) Solution is already top-tier with full derivations and checks.
+  2. Maintain explicit intermediate step annotations for capacitor charge integration ($\Delta Q$) to secure full marks in descriptive sub-parts.
+  3. Include equivalent circuit waveforms ($v_L$, $i_L$, $i_C$) for complete visual rigor.
+- **Full-Marks Blueprint:** Sketch circuit $\to$ State steady-state volt-second balance $\to$ Derive $D$ $\to$ Evaluate $\Delta I_L$ via inductor slope $\to$ Prove CCM via $I_{min}>0$ or $L > L_{crit}$ $\to$ Derive $\Delta V_o$ via capacitor charge geometry $\to$ Box exact final results with units.
+- **5-Min Drill:** Practice writing down the Buck, Boost, and Buck-Boost boundary conditions ($L_{crit}$ and $C_{crit}$) and ripple formulas from first principles without memorization.
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

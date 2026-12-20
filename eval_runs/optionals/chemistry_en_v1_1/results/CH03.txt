@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Readable text submission (`No` illegible issue).
+- **Gate 2 (Question Available):** Question text and candidate script are fully present (`No`).
+- **Gate 3 (Complete Submission):** `"This is the complete submission."` flag verified (`3a: Yes`).
+- **Gate 4 (Topic Match & Fabrication):** 
+  - Asked: Nernst equation, cell potential $E_{\text{cell}}$, and $\Delta G^\circ$ for the Daniell cell $\text{Zn(s)}|\text{Zn}^{2+}(0.01\text{ M})\parallel\text{Cu}^{2+}(0.1\text{ M})|\text{Cu(s)}$.
+  - Answer: Attempts the exact Daniell cell, Nernst equation, and Gibbs energy calculation, but exhibits critical sign and factor errors ($\Delta G^\circ$ sign, Nernst sign and omitting $n=2$).
+  - **Match:** `Yes` (Addresses the asked electrochemistry topic — **NEVER `0.0`!**). Scored under **Guardrail #3 / Guardrail #5 (Sign/Unit/Arithmetic Slip)**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Chemistry Paper I, Section A (Electrochemistry).
+- **Topic:** Galvanic Cells, Nernst Equation, and Thermodynamic Quantities ($\Delta G^\circ$).
+- **Marks:** `10M`
+- **Directive:** Write Nernst Equation -> Compute $E_{\text{cell}}$ -> Find $\Delta G^\circ$.
+- **OCR Audit:** Text is fully legible. Explicit formula errors and sign inversions identified in the candidate script.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` *(Tier 1 / Guardrail #3 & #5)*
+- **Breakdown:** 
+  - Identification of cell reaction & setup: `1.0M`
+  - Attempting Nernst equation (despite sign & $n=2$ errors): `1.0M`
+  - Correct $E_{\text{cell}}$ & $\Delta G^\circ$ calculation: `0.0M`
+- **Pitfall Tags:** `[Reaction / Formula Fabrication]`, `[Sign / Unit / Arithmetic Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Cell Reaction & $n$ Count:** 
+   - Half-reactions: $\text{Zn} \to \text{Zn}^{2+} + 2e^-$ and $\text{Cu}^{2+} + 2e^- \to \text{Cu}$. 
+   - Overall: $\text{Zn(s)} + \text{Cu}^{2+}(\text{aq}) \rightleftharpoons \text{Zn}^{2+}(\text{aq}) + \text{Cu(s)}$. 
+   - Electrons transferred $n = 2$. Candidate correctly identifies the overall reaction but fails to use $n=2$ in the Nernst divisor.
+2. **Nernst Equation Setup & Sign:**
+   - Correct formula: $E_{\text{cell}} = E^\circ_{\text{cell}} - \frac{RT}{nF}\ln Q = E^\circ_{\text{cell}} - \frac{0.05916}{n}\log_{10}\left(\frac{[\text{Zn}^{2+}]}{[\text{Cu}^{2+}]}\right)$.
+   - Candidate Error: Uses a **plus sign** ($+$) and omits $n=2$, writing $E = 1.10 + 0.0591\log(0.01/0.1)$ instead of $1.10 - \frac{0.0591}{2}\log(0.01/0.1)$.
+3. **Gibbs Energy Calculation & Thermodynamics:**
+   - Correct relation: $\Delta G^\circ = -nFE^\circ_{\text{cell}} = -2 \times 96485\text{ C mol}^{-1} \times 1.10\text{ V} = -212.27\text{ kJ mol}^{-1}$.
+   - Candidate Error: Writes $\Delta G^\circ = +nFE^\circ_{\text{cell}} = +212.3\text{ kJ mol}^{-1}$ and absurdly claims spontaneous reactions occur when $\Delta G^\circ > 0$ (contradicting the second law and spontaneity criterion $\Delta G < 0$).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Correct Nernst Substitution:**
+  $$E_{\text{cell}} = 1.10\text{ V} - \frac{0.05916\text{ V}}{2}\log_{10}\left(\frac{0.01}{0.1}\right) = 1.10 - 0.02958\log_{10}(0.1) = 1.10 - 0.02958(-1) = 1.10 + 0.0296 = \mathbf{1.130\text{ V}}$$
+- **Correct Standard Gibbs Energy:**
+  $$\Delta G^\circ = -nFE^\circ_{\text{cell}} = -2 \times 96485\text{ C mol}^{-1} \times 1.10\text{ V} = -212,267\text{ J mol}^{-1} = \mathbf{-212.3\text{ kJ mol}^{-1}}$$
+- **Boxed Final Answers:**
+  $$E_{\text{cell}} = 1.130\text{ V}, \quad \Delta G^\circ = -212.3\text{ kJ mol}^{-1}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always verify the Nernst equation sign: reduction potential decreases with increasing product concentration ($-\frac{RT}{nF}\ln Q$).
+   - Never omit the stoichiometric electron count $n$ in the Nernst denominator ($n=2$ for $\text{Zn}/\text{Cu}$).
+   - Memorize standard thermodynamic signs: $\Delta G^\circ = -nFE^\circ$ means a positive $E^\circ_{\text{cell}}$ ($+1.10\text{ V}$) MUST yield a negative $\Delta G^\circ$ ($-\text{kJ mol}^{-1}$) for a spontaneous galvanic cell.
+2. **Full-Marks Blueprint:** Define half-cells $\to$ write balanced redox equation $\to$ state general Nernst equation with $n$ and minus sign $\to$ substitute activities/concentrations correctly $\to$ compute $E_{\text{cell}}$ with units ($\text{V}$) $\to$ apply $\Delta G^\circ = -nFE^\circ$ with correct sign ($\text{kJ mol}^{-1}$).
+3. **5-Min Drill:** Compute $E_{\text{cell}}$ and $\Delta G^\circ$ for $\text{Fe(s)}|\text{Fe}^{2+}(0.001\text{ M})\parallel \text{H}^^+(0.01\text{ M})|\text{H}_2(\text{g}, 1\text{ bar})|\text{Pt(s)}$ at $298\text{ K}$ ($E^\circ_{\text{cell}} = +0.44\text{ V}$).
+
+---
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

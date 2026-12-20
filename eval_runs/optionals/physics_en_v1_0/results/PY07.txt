@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass. Text transcription provided is legible and complete.
+- **2. Question Available:** Pass. Question text and candidate submission are fully available.
+- **3. Complete Submission:** Pass. Explicitly marked as complete.
+- **4. Topic Match & Fabrication Guard:** `Asked = [Diffraction grating principal maxima and missing orders condition for a+b=3a] | Answer = [Grating equation derivation via N-slit phasor/amplitude formulation] | Match = Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper I, Section A (Waves & Optics / Diffraction).
+- **Topic:** Plane Diffraction Grating, Principal Maxima, and Missing Orders.
+- **Marks:** `10M` (Directive: *Derive... and hence determine...*).
+- **Sub-Parts:** 
+  1. Derive grating principal maxima condition.
+  2. Determine missing orders for $a + b = 3a$.
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - *Diagram:* Missing N-slit diffraction schematic / intensity envelope plot.
+  - *Units/Boxed Results:* Final grating equation stated correctly, **but the second sub-part (*"hence determine which orders are missing when a + b = 3a"*) is completely omitted**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Omitted Sub-Part Capped Max `<=5.0/10`)*
+- **Step-Marking Breakdown:**
+  - Setup & N-slit Amplitude/Intensity Expression: `2.0 / 3.0`
+  - Principal Maxima Derivation & Grating Equation: `3.0 / 3.0`
+  - Missing Orders Calculation ($a + b = 3a$): `0.0 / 4.0` *(Omitted)*
+- **Pitfall Tags:** `[Omitted Sub-Part]`, `[Missing Diagram / FBD / Circuit]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Intensity Formulation:** The candidate correctly writes the resultant amplitude for $N$ parallel slits as the product of single-slit diffraction term and N-slit interference term: $A(\theta) = A_0 \left(\frac{\sin\alpha}{\alpha}\right)\left(\frac{\sin N\beta}{\sin\beta}\right)$.
+- **Principal Maxima Condition:** Setting $\sin\beta = 0 \implies \beta = n\pi$ yields the grating equation $(a + b)\sin\theta = n\lambda$. The use of L'Hopital's rule to evaluate the $N^2$ peak intensity scaling is mathematically sound.
+- **Missing Orders Sub-Part (Omitted):** The prompt explicitly demands two things: deriving the grating equation **AND** determining which orders are missing when $a + b = 3a$. The candidate stops immediately after deriving the grating equation, omitting the condition for absent spectra where single-slit diffraction minima coincide with interference principal maxima ($\alpha = m\pi$ and $\beta = n\pi$).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To complete the derivation and answer the second sub-part:
+1. **Missing Orders Condition:** Principal maxima occur when:
+   $$(a + b)\sin\theta = n\lambda \quad (n = 0, \pm 1, \pm 2, \dots)$$
+   Single-slit diffraction minima occur when:
+   $$a\sin\theta = m\lambda \quad (m = \pm 1, \pm 2, \dots; \, m \neq 0, \pm N, \dots)$$
+2. **Combining Conditions:** Divide the two equations to eliminate $\sin\theta$ and $\lambda$:
+   $$\frac{a + b}{a} = \frac{n}{m}$$
+3. **Applying $a + b = 3a$:**
+   $$\frac{3a}{a} = \frac{n}{m} \implies n = 3m$$
+   Thus, whenever the order $n$ is an integer multiple of $3$ ($n = \pm 3, \pm 6, \pm 9, \dots$), the principal maximum coincides with a single-slit diffraction minimum and disappears.
+   - **Missing Orders:** **$n = \pm 3, \pm 6, \pm 9, \dots$** (the 3rd, 6th, 9th, etc., orders are missing).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always read the entire prompt to ensure all sub-parts (*"and hence determine..."*) are answered.
+  2. Include a ray diagram showing light incidence, grating spacing $d = a + b$, and diffraction angle $\theta$.
+  3. Explicitly equate interference maxima condition with diffraction minima condition to solve for missing orders.
+- **Full-Marks Blueprint:** 
+  - Draw N-slit geometry + intensity distribution plot (showing interference peaks enveloped by single-slit diffraction).
+  - Derive $I(\theta)$ and grating equation $(a+b)\sin\theta = n\lambda$.
+  - State single-slit minimum condition $a\sin\theta = m\lambda$.
+  - Derive missing order ratio $\frac{a+b}{a} = \frac{n}{m}$, substitute $a+b=3a$, and box final missing orders list ($n = \pm 3, \pm 6, \dots$).
+- **Next-Attempt Drill (5 Min):** Given a grating with opaque spacing twice the slit width ($b = 2a$), derive which orders are missing. *(Answer: $a+b = 3a \implies n = 3m$, so $n = \pm 3, \pm 6, \dots$ are missing).*
+
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

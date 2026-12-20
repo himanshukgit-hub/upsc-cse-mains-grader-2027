@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- Pixel Sharpness / Legibility: `Yes` (Clear structured text with explicit diagram and equation callouts)
+- Question Available: `Yes`
+- Complete Submission: `Yes` (`"This is the complete submission."` explicitly stated; conclusion and all sub-components present)
+- Topic Match: `Yes` (Directly addresses Himalayan landslide hazard zonation via structural discontinuities, Mohr-Coulomb stress mechanics, Markland test, and RS/GIS techniques with GSI-NLFC updates).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** GEOL Paper I, Section B (Engineering Geology & Remote Sensing / Geomorphology)
+- **Topic:** Himalayan Landslide Hazard Zonation, Structural Discontinuities, Rock Mechanics, RS/GIS Integration
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Evaluate (analyze mechanics, structural/RS-GIS controls, and contemporary institutional frameworks)
+- **Sub-Parts:** Structural/geomechanical controls; RS/GIS integration; contemporary P1↔P2 and GSI/NLFC applications.
+- **Audit:** Excellent technical integration. Explicitly incorporates structural mechanics ($\sigma_n' = \sigma_n - P_f$), stereonet/Markland criteria, RMR/Q-system, sensor-specific RS/GIS inputs (Cartosat, Resourcesat, NISAR), and contemporary GSI NLFC frameworks.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 10` (Topper-Grade)
+- **Breakdown:** 
+  - Demand Fulfillment: `7.5/10`
+  - Technical Accuracy: `7.5/10`
+  - Structural/Process Analysis: `7.5/10`
+  - Geological Evidence / Terminology: `7.5/10`
+  - Clarity & Presentation: `7.5/10`
+- **Tags:** None (All guardrails successfully avoided; complete inclusion of structural mechanics, RS/GIS sensors, P1↔P2 linkage, and 2025–27 GSI NLFC updates).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent framing linking active neotectonic convergence (~45-50 mm/yr) and structural discontinuities to slope failure mechanics, accompanied by a precise stereonet/cross-section Markland test reference.
+- **Structural Body:** Rigorously unpacks kinematic release conditions ($\alpha_p < \alpha_s$), effective normal stress reduction ($\sigma_n' = \sigma_n - P_f$), and empirical rock-mass ratings (**Bieniawski's RMR** and **Barton's Q**).
+- **RS/GIS Integration:** Explicitly names sensor platforms (**Cartosat-DEM** for slope morphometry, **Resourcesat LISS-IV** for lineament mapping, and **NISAR InSAR** for pre-failure millimeter deformation monitoring) rather than vague satellite references.
+- **P1↔P2 Synthesis & GSI Application:** Seamlessly bridges Paper I structural/geomorphological processes with Paper II weathering profiles (**Joshimath** MCT shear zone debris and **Wayanad** lateritic foliation) and contemporary **GSI NLFC** rainfall-threshold early warning systems.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Kinematic Test Specification:** Explicitly stating the Markland test condition ($D_{dip} < S_{dip}$ for planar sliding; intersection plunge < slope dip for wedge sliding).
+2. **Shear Strength Parameters:** Mentioning the Coulomb failure envelope ($\tau = c + \sigma_n' \tan\phi$) along discontinuity planes.
+3. **Hydrological Trigger:** Highlighting transient perched water tables during extreme Indian Summer Monsoon (ISM) cloudburst events.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain the current high density of specific structural and sensor terminology.
+  2. Ensure the schematic stereonet Markland quadrant is explicitly visualised in marginal diagrams.
+  3. Keep the P1↔P2 and institutional (NLFC) link prominent in all engineering geology questions.
+- **Topper Skeleton (150-Word Structure):**
+  - *Heading 1 (Kinematics & Stress):* Daylighting foliation, Markland wedge test, $\sigma_n' = \sigma_n - P_f$.
+  - *Heading 2 (RS/GIS Engine):* Cartosat DEM, Resourcesat, NISAR InSAR deformation tracking.
+  - *Heading 3 (Case Loci & GSI):* Joshimath/Wayanad weathering + GSI NLFC rainfall thresholds.
+- **5-Min Drill:** Practice drawing a clean stereonet great circle showing daylighting slope and discontinuity poles for planar sliding within 45 seconds.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+
+```json
+{"status":"rated","paper":"GEOL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

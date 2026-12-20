@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** `No` (Plain text candidate submission).
+- **Question Available:** `Yes` (Question 7a text provided).
+- **Complete Submission:** `Yes` (`3a: Yes`, explicitly stated *"This is the complete submission."*).
+- **Topic Match:** `Yes` (Candidate discusses Heckscher-Ohlin theory, factor endowments, and corollaries; matches prompt).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Economics Optional Paper I, Section B (International Economics).
+- **Topic:** Heckscher-Ohlin (H-O) Theory of International Trade, Assumptions, and Corollaries.
+- **Marks / Target Limit:** `15 Marks / 250 Words`.
+- **Directive:** *Critically examine* (Unpack model mechanisms, assumptions **AND** theoretical/empirical failures like the Leontief Paradox and unrealistic assumptions).
+- **Sub-Parts:** Single integrated analytical prompt requiring core H-O theorem + corollaries (Samuelson, Stolper-Samuelson, Rybczynski) + critical evaluation.
+- **Audit:** Clean text submission. Correctly identifies core H-O assumptions (2x2x2, identical homothetic production/tastes, CRS) and associated theorems (Factor-Price Equalization, Stolper-Samuelson, Rybczynski). However, **it completely omits the critical examination component** (Leontief Paradox, factor-intensity reversals, Stolper-Samuelson distributional conflicts, and New Trade Theory qualifications), making the answer strictly a one-sided textbook summary.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15.0` *(Average / Capped Baseline)*
+- **5-Dimension Breakdown:**
+  - Demand Fulfillment: `2.0 / 4.0`
+  - Conceptual Accuracy: `3.5 / 4.0`
+  - Critical Analysis: `1.0 / 4.0`
+  - Evidence & Examples: `0.5 / 4.0`
+  - Presentation & Clarity: `3.0 / 4.0`
+- **Pitfall Tags:** `[Directive Misread]`, `[Monolithic / Uncritical]`, `[Missing Diagram / Equation]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately states that the H-O theorem replaces Ricardian technological differences with factor-endowment differences as the basis for comparative advantage. Good concise hook.
+- **Body:** Correctly outlines the 2x2x2 assumptions, identical homothetic production functions, and factor abundance definitions (physical vs. price criterion). Seamlessly integrates the core H-O theorem with its major corollaries (Samuelson Factor-Price Equalization, Stolper-Samuelson income distribution theorem, and Rybczynski output growth theorem). 
+- **Critical Evaluation (Severe Omission):** The prompt explicitly demands *critical examination*. The candidate's response is entirely uncritical and hagiographic toward the H-O model. It completely misses the empirical collapse of the model (Wassily Leontief's 1953 Paradox where capital-abundant US exported labour-intensive goods), unrealistic assumptions (identical production functions across countries, zero transportation costs, perfect intra-national factor mobility with zero international mobility), factor-intensity reversals, and Krugman's New Trade Theory (economies of scale and product differentiation).
+- **Conclusion:** Ends abruptly with a sweeping endorsement ("making H-O the cornerstone of modern trade theory") without summarizing the critical caveats or synthesizing how modern economists view the model alongside neo-H-O and New Trade Theory.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **The Leontief Paradox (1953):** Empirical refutation showing US import-substitutes were more capital-intensive than US exports, resolved later by expanding factor definitions (human capital, natural resources).
+2. **Factor-Intensity Reversals (FIR):** Reversal of capital/labour intensity at different factor price ratios, destroying the strict mapping between factor abundance and trade patterns.
+3. **Stolper-Samuelson Distributional Conflict:** Rigorously showing how trade benefits the abundant factor while immiserizing the scarce factor (e.g., unskilled labour in capital-abundant developed nations).
+4. **New Trade Theory (Krugman) & Intra-Industry Trade:** Moving beyond comparative advantage to scale economies and imperfect competition.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Fulfill the "Critically Examine" Directive:* Dedicate at least 40% of the word count to the model's theoretical limitations and empirical failures (Leontief Paradox, FIR).
+  2. *Include Graphical Representation:* Describe or sketch the H-O Box Diagram / Offer Curves / Edgeworth Box showing autarky vs. free trade equilibrium relative commodity prices ($P_X/P_Y$).
+  3. *Bridge to Modern Trade:* Mention how Krugman's New Trade Theory and Melitz firm-heterogeneity models qualify H-O's inter-industry trade focus.
+
+- **Topper Skeleton (15M / 250w):**
+  - **Heading 1: H-O Core Theorem & Assumptions (50w):** 2x2x2 framework, physical abundance ($K/L_A > K/L_B$), identical CRS technologies.
+  - **Heading 2: Derivative Theorems (60w):** Factor-Price Equalization (Samuelson), Stolper-Samuelson (real returns), Rybczynski theorem.
+  - **Heading 3: Critical Examination & Empirical Failures (100w):** Leontief Paradox (1953), Factor-Intensity Reversals, transport costs, SKOS (Skill-Capital-Land) extensions.
+  - **Heading 4: Conclusion (40w):** H-O as baseline comparative advantage model, augmented by New Trade Theory (Krugman).
+
+- **Next-Attempt Drill (5 Min):** Write a 60-word critique paragraph specifically unpacking the Leontief Paradox and Stolper-Samuelson income distribution effects to eliminate the `[Directive Misread]` penalty.
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r = (7.5 / 15) * 4 = 2.00.
+
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

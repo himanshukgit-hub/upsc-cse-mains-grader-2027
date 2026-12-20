@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`)
+2. **Question Available (`unresolved - missing question`):** No (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes (`Yes`), 3b: Yes (`Yes`) -> Complete
+4. **Topic Match (`off_topic`):** `Asked=[EOQ calculation, TC, ABC-VED and Bullwhip effect on EOQ] | Answer=[Exact EOQ calculation, Table, ABC-VED, Bullwhip effect, Maruti/ITC case] | Match=Yes`
+
+---
+
+### 1. वर्गीकरण एवं OCR समीक्षा
+- **प्रश्नपत्र/खंड:** प्रबंधन वैकल्पिक प्रश्नपत्र II, खंड A (संचालन एवं SCM)
+- **विषय:** आर्थिक आदेश मात्रा (EOQ), कुल प्रासंगिक लागत, ABC-VED वर्गीकरण तथा Lee का बुलव्हिप प्रभाव
+- **अंक / शब्द सीमा:** 20 अंक / 300 शब्द
+- **निर्देश:** गणना करें (Compute) और परीक्षण करें (Test / Examine)
+- **उप-भाग:** (1) EOQ, वार्षिक आदेश और कुल लागत की गणना; (2) ABC-VED वर्गीकरण और बुलव्हिप प्रभाव द्वारा शास्त्रीय EOQ का संशोधन।
+- **मैट्रिक्स / गणितीय सारणी व विचारक समीक्षा:** अभ्यर्थी ने सटीक EOQ फॉर्मूला, वकिंग सारणी और Lee, Padmanabhan & Whang (1997) के बुलव्हिप मॉडल के साथ Maruti Suzuki और ITC e-Choupal का भारतीय कॉर्पोरेट संदर्भ बेहतरीन ढंग से प्रस्तुत किया है।
+
+---
+
+### 2. अंक-पत्र एवं त्रुटि टैग
+- **Pillar Check:** 
+  - `OmittedSubPart=N`
+  - `P1_Frameworks/Theorists(2+)=Y` (Lee et al. बुलव्हिप मॉडल, ABC-VED, Taiichi Ohno JIT संदर्भ)
+  - `P2_Matrix/Quant=Y` (Markdown सारणी `| मापदंड | सूत्र | मान |` स्पष्ट रूप से मौजूद है)
+  - `P3_P1P2_Corporate=Y` (Maruti Suzuki मानेसर JIT और ITC e-Choupal / VMI-CPFR का विशिष्ट भारतीय संदर्भ)
+  - `P4_2024_27=Y` (`1997` अध्ययन के साथ आधुनिक आपूर्ति श्रृंखला प्रणालियों का समकालीन अनुप्रयोग)
+  - `MissingCount=0` -> Active Cap = कोई प्रतिबंध नहीं (Topper बैंड)।
+
+- **अंतिम अंक (Final Score):** `13.5 / 20` (टॉपर-स्तर / Topper-level)
+- **आयामवार अंक (Dimension-wise Raw Sum):** 
+  - मांग पूर्णता (Demand): `3.5 / 5`
+  - सटीकता व गणना (Accuracy): `3.0 / 4`
+  - विश्लेषण व मॉडल (Analysis): `3.5 / 5`
+  - साक्ष्य व केस (Evidence): `2.0 / 3`
+  - स्पष्टता व संरचना (Clarity): `1.5 / 3`
+  - **कच्चा योग (Raw Sum):** `13.5 / 20`
+- **टैग (`03`):** कोई नकारात्मक टैग नहीं; सटीक और संरचित उत्तर।
+
+---
+
+### 3. खंडवार समालोचना
+- **भूमिका:** इन्वेंटरी प्रबंधन में शास्त्रीय EOQ मॉडल के महत्व और इसके deterministic (निश्चित) मान्यताओं को रेखांकित करते हुए उत्तर की शुरुआत की गई है।
+- **मुख्य भाग:** 
+  - **संख्यात्मक गणना:** $D = 12,000$, $S = 400$, $H = 24$ के साथ $Q^* = \sqrt{\frac{2(12000)(400)}{24}} = 632.46$ इकाइयाँ, वार्षिक आदेश संख्या $18.97$ और कुल प्रासंगिक लागत $TC = \text{Rs } 15,178.93$ बिल्कुल सटीक रूप से सारणीबद्ध की गई है।
+  - **ABC-VED संशोधन:** ABC विश्लेषण वार्षिक खपत मूल्य (Pareto Principle) को देखता है जबकि VED स्टॉक की आलोचनात्मकता (Criticality) तय करता है। दोनों मिलकर शास्त्रीय EOQ की एकल-उत्पाद और स्थिर-मांग मान्यता को संशोधित करते हैं।
+  - **बुलव्हिप प्रभाव (Bullwhip Effect):** Lee, Padmanabhan & Whang (1997) के 4 चालकों (Demand signal processing, Order batching, Fluctuation, Gaming) के कारण अपस्ट्रीम में मांग विकृत होती है, जिससे EOQ अप्रभावी हो जाता है।
+  - **भारतीय कॉर्पोरेट सेतु:** Maruti Suzuki मानेसर वेंडर-पार्क और ITC e-Choupal द्वारा CPFR (Collaborative Planning, Forecasting, and Replenishment) व VMI (Vendor Managed Inventory) का उपयोग इस विचरण को थामता है।
+- **निष्कर्ष:** शास्त्रीय EOQ एक सैद्धांतिक आधार प्रदान करता है, जिसे आधुनिक SCM में ABC-VED, JIT और डिजिटल SCM (जैसे ONDC/EDI) के साथ एकीकृत करके ही वास्तविक दक्षता प्राप्त की जा सकती है।
+
+---
+
+### 4. छूटे संदर्भ (Value Additions)
+- **EOQ संवेदनशीलता:** यह उल्लेख किया जा सकता था कि कुल लागत वक्र (Total Cost Curve) EOQ बिंदु के आसपास सपाट (Flat) होता है, जिससे प्रबंधकों को लॉजिस्टिक बाधाओं के तहत आदेश मात्रा में लचीलापन मिलता है।
+- **सुरक्षा स्टॉक (Safety Stock) सूत्र:** $ROP = d \times L + z\sigma_d\sqrt{L}$ का संक्षिप्त समावेश उत्तर को और अधिक समृद्ध बनाता।
+
+---
+
+### 5. शीर्ष 3 सुधार, रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:** 
+  1. आदेश लागत ($\frac{D}{Q}S$) और धारण लागत ($\frac{Q}{2}H$) की समानता ($Rs\ 7,589.47$ प्रत्येक) को स्पष्ट रूप से सत्यापित करना।
+  2. बुलव्हिप प्रभाव के 4 मूल कारणों को बुलेट बिंदुओं में संक्षेप में लिखना।
+  3. P1 के कार्यशील पूंजी (Working Capital) / लागत-मात्रा-लाभ (CVP) विश्लेषण के साथ इसका सीधा संलयन करना।
+- **मैट्रिक्स / गणित रूपरेखा:** 
+  `[मैट्रिक्स/सूत्र/आरेख: EOQ Total Cost Minimum Curve where Ordering Cost = Carrying Cost, modified by VED safety buffers]`
+- **5-मिनट अभ्यास:** बुलव्हिप प्रभाव के 4 चालकों और उन्हें कम करने के लिए VMI/CPFR रणनीतियों पर 150 शब्दों का पुनरावृत्ति अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=13.5, Max=20 -> target_r=(13.5/20)*4 = 2.70
+```json
+{"status":"rated","paper":"MGMT-HI","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.70},{"criterion":"accuracy","weight":20,"rating":2.70},{"criterion":"analysis","weight":25,"rating":2.70},{"criterion":"evidence","weight":15,"rating":2.70},{"criterion":"clarity","weight":10,"rating":2.70},{"criterion":"synthesis","weight":5,"rating":2.70}]}
+```

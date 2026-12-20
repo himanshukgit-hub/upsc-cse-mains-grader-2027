@@ -1,0 +1,114 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, typed text).
+2. **Question Available (`unresolved - missing question`):** No (`"not available"`? No).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`"This is the complete submission."` and calculation finishes).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked = [Simplex Method LPP Maximize Z] | Answer = [Simplex Method LPP solution] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Mathematics Paper II (Section A — Linear Programming / Simplex Method)
+- **Topic:** Linear Programming Problem (LPP) — Simplex Tableau Iterations
+- **Marks:** 15 Marks
+- **Directive:** Solve by Simplex Method
+- **Sub-Parts:** Single LPP maximization problem.
+- **Audit:** Clean transcription; standard algebraic steps shown, but contains a mid-way computational slip in the tableau update and premature optimality conclusion.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 15`** (Tier 3: Partial Step-Credit / Major Calculation Slip)
+- **Step-Marking Breakdown:**
+  - Initial Formulation & Standard Form Conversion (`slack variables`, objective function): `3.0 / 3.0`
+  - Initial Simplex Tableau & Pivot Selection (`x_1` enters, `s_2` leaves): `3.0 / 3.0`
+  - Iteration 1 Tableau Row Operations & Basis Update: `2.0 / 5.0`
+  - Optimality Test & Final Solution (`Z = 6` at `(2,0)`): `1.5 / 4.0`
+- **Diagnostic Tags:** `[Computational / Sign Error]`, `[Unjustified Step / Magic Jump]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Formulation & Initial Tableau (`3.0/3.0`):** 
+   The candidate correctly introduces slack variables $s_1, s_2 \ge 0$, sets up the canonical form:
+   $$\max Z = 3x_1 + 2x_2 + 0s_1 + 0s_2$$
+   subject to:
+   $$x_1 + x_2 + s_1 = 4$$
+   $$x_1 - x_2 + s_2 = 2$$
+   The initial basic feasible solution with basis $(s_1, s_2)$ and $X_B = (4, 2)^T$ is correct. Net evaluations $C_j - Z_j = (3, 2, 0, 0)$ are correct. Choosing $x_1$ as the entering variable (most positive $C_j - Z_j = 3$) and $s_2$ as the departing variable via minimum ratio test ($\min(4/1, 2/1) = 2$) is completely accurate.
+
+2. **Iteration 1 Row Operations & Basis Update (`2.0/5.0`):**
+   - Pivot row (Row 2): Divided by pivot element $1 \implies [1, -1, 0, 1 \mid 2]$. Correct.
+   - Row 1 update: Candidate applies $\text{New Row } 1 = \text{Old Row } 1 - \text{Row } 2$:
+     $$\text{Old Row } 1 = [1, 1, 1, 0 \mid 4]$$
+     $$\text{Row } 2 = [1, -1, 0, 1 \mid 2]$$
+     $$\text{New Row } 1 = [0, 2, 1, -1 \mid 2]$$
+     This row operation is algebraically correct.
+   - **The Computational / Sign Slip:** The new basis is $(s_1, x_1) = (2, 2)$ with $X_B = \begin{pmatrix} 2 \\ 2 \end{pmatrix}$ and corresponding cost vector $C_B = (0, 3)^T$. 
+     Let us recompute $Z_j = C_B B^{-1} A_j$ or $\sum c_{Bi} a_{ij}$:
+     - For variable $x_1$ (basic): $0(0) + 3(1) = 3 \implies C_1 - Z_1 = 3 - 3 = 0$.
+     - For variable $x_2$: $0(2) + 3(-1) = -3 \implies C_2 - Z_2 = 2 - (-3) = 2 + 3 = \mathbf{+5}$ (Candidate erroneously wrote $-3$ and $C_2 - Z_2 = -1$).
+     - For variable $s_1$ (basic): $0(1) + 3(0) = 0 \implies C_3 - Z_3 = 0 - 0 = 0$.
+     - For variable $s_2$: $0(-1) + 3(1) = 3 \implies C_4 - Z_4 = 0 - 3 = -3$.
+     
+   Since $C_2 - Z_2 = +5 > 0$, **optimality has NOT been reached**. Variable $x_2$ must enter the basis for a second iteration!
+
+3. **Final Solution Evaluation (`1.5/4.0`):**
+   Because of the arithmetic sign slip in computing $Z_2$, the candidate prematurely halted the algorithm at Iteration 1. Although the evaluation at the boundary point $(2,0)$ coincidentally yields $Z = 6$, the Simplex procedure was aborted before proving optimality, missing Iteration 2 where $x_2$ enters and $s_1$ leaves, yielding the true optimal solution at $x_1 = 3, x_2 = 1, \max Z = 11$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+
+#### Continuing Iteration 1 Correctly:
+Tableau at Iteration 1:
+- Basis: $(s_1, x_1)$, $X_B = \begin{pmatrix} 2 \\ 2 \end{pmatrix}$, $C_B = (0, 3)$
+- Rows:
+  - Row 1 ($s_1$): $[0, 2, 1, -1 \mid 2]$
+  - Row 2 ($x_1$): $[1, -1, 0, 1 \mid 2]$
+- Net evaluations $C_j - Z_j$:
+  - $x_1: 3 - 3 = 0$
+  - $x_2: 2 - (0(2) + 3(-1)) = 2 - (-3) = \mathbf{+5}$ (Entering variable!)
+  - $s_1: 0 - 0 = 0$
+  - $s_2: 0 - (0(-1) + 3(1)) = -3$
+
+#### Minimum Ratio Test for Iteration 2:
+- Entering column: $x_2$ (column index 2)
+- Ratio test on positive elements in entering column ($x_{i2} > 0$):
+  - Row 1 ($s_1$): $2 / 2 = 1$ $\leftarrow \min$ ratio!
+  - Row 2 ($x_1$): $-1 \le 0$ (ignored)
+- **Departing variable:** $s_1$ leaves, $x_2$ enters. Pivot element = $2$ at $(\text{Row } 1, \text{Col } x_2)$.
+
+#### Iteration 2 (Optimality Table):
+- New Row 1 = $\text{Row } 1 / 2 = [0, 1, 1/2, -1/2 \mid 1]$.
+- New Row 2 = $\text{Row } 2 + 1 \times (\text{New Row } 1)$:
+  $$[1, -1, 0, 1 \mid 2] + [0, 1, 1/2, -1/2 \mid 1] = [1, 0, 1/2, 1/2 \mid 3]$$
+- **New Basis:** $(x_2, x_1) = (1, 3)$, $X_B = \begin{pmatrix} 1 \\ 3 \end{pmatrix}$, $C_B = (2, 3)$.
+- **Net Evaluations $C_j - Z_j$:**
+  - $x_1: 3 - (2(0) + 3(1)) = 0$
+  - $x_2: 2 - (2(1) + 3(0)) = 0$
+  - $s_1: 0 - (2(1/2) + 3(1/2)) = -5/2 \le 0$
+  - $s_2: 0 - (2(-1/2) + 3(1/2)) = -1/2 \le 0$
+
+Since all $C_j - Z_j \le 0$, **optimality is reached**.
+- **Optimal Solution:** $x_1 = 3, x_2 = 1$.
+- **Maximum $Z$:** $3(3) + 2(1) = 11$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Rigorous $Z_j$ Calculation:** Always compute $Z_j = \sum c_{Bi} a_{ij}$ explicitly for every non-basic variable to prevent arithmetic sign slips ($C_2 - Z_2 = 2 - (-3) = +5$, not $-1$).
+  2. **Optimality Criterion Check:** Never stop an iteration until **all** $C_j - Z_j \le 0$ (for maximization). A positive $C_j - Z_j$ strictly mandates another iteration.
+  3. **Tableau Verification:** Cross-check basic variable column identity matrices ($I$) after every pivot to ensure row operations are free of arithmetic errors.
+- **Full-Marks Blueprint:**
+  1. Standardize constraints with slack variables $s_1, s_2 \ge 0$.
+  2. Construct Initial Tableau; identify entering ($C_j - Z_j > 0$) and departing ($\min X_B / x_{ij}$) variables.
+  3. Execute row transformations cleanly; verify $Z_j$ evaluations at each tableau.
+  4. Continue iterations until $C_j - Z_j \le 0$ for all columns. State final optimal vector $(x_1, x_2)$ and $\max Z$.
+- **Next-Attempt Drill (5 Min):** Re-solve the identical LPP on paper, ensuring Iteration 2 is fully tabulated and verifying that $\max Z = 11$ at $(3,1)$ is obtained without arithmetic errors.
+
+JSON Math Check: Final_Score=9.5, Max=15 -> target_r=(9.5/15)*4 = 2.5333
+
+```json
+{"status":"rated","paper":"MATH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.5333},{"criterion":"accuracy","weight":20,"rating":2.5333},{"criterion":"analysis","weight":25,"rating":2.5333},{"criterion":"evidence","weight":15,"rating":2.5333},{"criterion":"clarity","weight":10,"rating":2.5333},{"criterion":"synthesis","weight":5,"rating":2.5333}]}
+```

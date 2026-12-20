@@ -1,0 +1,49 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`pending - illegible` = No)
+- **Gate 2 (Question Available):** Pass (`unresolved - missing question` = No)
+- **Gate 3 (Complete Submission):** Pass (`pending - incomplete submission` = No; 3a=Yes, 3b=Yes)
+- **Gate 4 (Topic Match):** `Asked=[English to Hindi Translation of passage on Inclusive Growth] | Answer=[समावेशी वृद्धि नहीं प्राप्त की जा सकती...] | Match=Yes`
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q4 अंग्रेज़ी से हिंदी अनुवाद (`20 अंक`)
+- **मूल अंग्रेज़ी गद्यांश:** *"Inclusive growth cannot be achieved merely through fiscal transfers; it requires strengthening local institutions, building human capital, and ensuring last-mile accountability in public service delivery."*
+- **अभ्यर्थी का उत्तर:** *"समावेशी वृद्धि नहीं प्राप्त की जा सकती केवल वित्तीय ट्रांसफरों द्वारा; यह ज़रूरत रखती है मजबूत करने स्थानीय संस्थाओं, बनाने मानव पूंजी, और पक्का करने अंतिम-मील जवाबदेही लोक सेवा डिलीवरी में।"*
+- **पठनीयता एवं प्रारूप:** पूर्णतः पठनीय देवनागरी लिपि, किंतु वाक्य-विन्यास (Syntax) और पदक्रम (Word Order) अंग्रेज़ी संरचना (`SVO` / literal structure) पर आधारित हैं।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Observed Flaws (`FlawsCount = 3`):**
+  1. **शाब्दिक एवं मशीनी पदक्रम दोष:** *"यह ज़रूरत रखती है मजबूत करने..."* (It requires strengthening...) — हिंदी की स्वाभाविक संरचना के विपरीत।
+  2. **अमानक/हिंग्लिश शब्दावली:** *"वित्तीय ट्रांसफरों"* (Financial transfers), *"अंतिम-मील"* (Last-mile), और *"डिलीवरी"* (Delivery) का देवनागरी में कृत्रिम प्रयोग जबकि मानक हिंदी शब्द (राजकोषीय अंतरण, अंतिम छोर तक, वितरण/प्रदाय) उपलब्ध हैं।
+  3. **व्याकरणिक एवं कारक दोष:** क्रिया और परसर्गों का असंतुलित प्रयोग।
+- **Active Cap:** `Literal / Distorted Translation` टैग लागू -> अधिकतम कैप **`<= 8/20`**।
+- **अंतिम अंक:** **`7.0 / 20`** | **टैग:** `[Literal / Distorted Translation]`, `[Hinglish / Informal Register]`
+
+---
+
+### 3. समीक्षा व सुधार (गलत -> शुद्ध)
+1. *गलत:* समावेशी वृद्धि नहीं प्राप्त की जा सकती केवल वित्तीय ट्रांसफरों द्वारा...  
+   *शुद्ध:* केवल राजकोषीय अंतरणों के माध्यम से समावेशी संवृद्धि प्राप्त नहीं की जा सकती...
+2. *गलत:* यह ज़रूरत रखती है मजबूत करने स्थानीय संस्थाओं...  
+   *शुद्ध:* इसके लिए स्थानीय संस्थाओं को सुदृढ़ करने...
+3. *गलत:* बनाने मानव पूंजी...  
+   *शुद्ध:* मानव पूंजी के निर्माण...
+4. *गलत:* और पक्का करने अंतिम-मील जवाबदेही लोक सेवा डिलीवरी में।  
+   *शुद्ध:* तथा लोक सेवा वितरण में अंतिम छोर तक जवाबदेही सुनिश्चित करने की आवश्यकता है।
+
+---
+
+### 4. आदर्श उन्नयन व अभ्यास
+- **आदर्श हिंदी अनुवाद:**  
+  *"समावेशी संवृद्धि केवल राजकोषीय अंतरणों के माध्यम से प्राप्त नहीं की जा सकती; इसके लिए स्थानीय संस्थाओं को सुदृढ़ करने, मानव पूंजी के निर्माण तथा लोक सेवा वितरण में अंतिम छोर तक जवाबदेही सुनिश्चित करने की आवश्यकता है।"*
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=20 -> target_r=(7.0/20)*4 = 1.40
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.40},{"criterion":"accuracy","weight":20,"rating":1.40},{"criterion":"analysis","weight":25,"rating":1.40},{"criterion":"evidence","weight":15,"rating":1.40},{"criterion":"clarity","weight":10,"rating":1.40},{"criterion":"synthesis","weight":5,"rating":1.40}]}
+```

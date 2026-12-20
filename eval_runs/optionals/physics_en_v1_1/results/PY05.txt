@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Clear candidate text).
+- **2. Question Available:** Pass (`1c` provided).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked = relativistic kinetic energy via work-energy theorem | Answer = relativistic kinetic energy via mass-energy difference | Match = Yes. (Candidate directly uses $E = mc^2$ and $E_0 = m_0 c^2$ instead of integrating the work-energy theorem $\int F \, dx$, but states the correct relativistic formula and low-velocity limit).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper I, Section A (Special Relativity / Mechanics).
+- **Topic:** Relativistic Kinetic Energy and Low-Velocity Limit.
+- **Marks:** 10M.
+- **Sub-Parts:** 
+  1. Derive $K = (\gamma - 1)m_0 c^2$ from the work-energy theorem.
+  2. Show reduction to $\frac{1}{2}m_0 v^2$ for $v \ll c$.
+- **Audit:** Clean final answers and formulas, but completely skips the requested *work-energy theorem derivation* ($\Delta W = \int F \, dx = \int \frac{d}{dt}(mv) \, dx$), jumping straight to energy-difference definitions. No spacetime diagram or binomial expansion steps shown.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` *(Tier 2: Capped / Major Step Gap)*
+- **Step-Marking Breakdown:**
+  - Relativistic definitions & mass-energy state ($m = \gamma m_0$, $E = mc^2$): `2.0 / 3.0`
+  - Work-energy theorem integration ($W = \int v \, d(mv)$): `0.5 / 4.0` *(Magic jump / omitted derivation)*
+  - $v \ll c$ binomial approximation check: `2.0 / 3.0`
+- **Tags (`03`):** 
+  - `[Unjustified Step / Magic Jump]`
+  - `[Missing Boundary / Approximation Check]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Physics Definitions:** The candidate correctly states the Lorentz factor $\gamma = (1 - v^2/c^2)^{-1/2}$ and relativistic mass $m = \gamma m_0$.
+2. **Derivation via Work-Energy Theorem (Omitted):** The prompt specifically demanded derivation *from the work-energy theorem*. The candidate simply asserts $K = E - E_0 = mc^2 - m_0 c^2 = (\gamma - 1)m_0 c^2$. In UPSC step-marking, jumping straight to the energy subtraction without starting from $W = \int_0^x F \, dx = \int_0^v v \, d(p)$ results in a major step penalty (`[Unjustified Step / Magic Jump]`).
+3. **Limiting Case ($v \ c$):** The candidate asserts the low-velocity limit directly without showing the binomial expansion $\gamma = (1 - \beta^2)^{-1/2} \approx 1 + \frac{1}{2}\beta^2 + \dots$, where $\beta = v/c$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`10/10`), the derivation from the work-energy theorem must be explicitly written out:
+1. **Work-Energy Theorem:** 
+   $$K = W = \int_0^x F \, dx = \int_0^x \frac{d(mv)}{dt} \, dx = \int_0^v v \, d(p) = \int_0^v v \, d(\gamma m_0 v)$$
+2. **Integration by Parts:**
+   $$K = v(\gamma m_0 v) - \int_0^v \gamma m_0 v \, dv = \gamma m_0 v^2 - m_0 \int_0^v \frac{v \, dv}{(1 - v^2/c^2)^{1/2}}$$
+   Using substitution $u = 1 - v^2/c^2$, $du = -\frac{2v}{c^2} \, dv$:
+   $$K = \gamma m_0 v^2 + m_0 c^2 \left[(1 - v^2/c^2)^{1/2}\right]_0^v = \gamma m_0 v^2 + m_0 c^2\left(\frac{1}{\gamma} - 1\right) = (\gamma - 1)m_0 c^2$$
+3. **Low-Velocity Limit ($v \ll c$):**
+   $$\gamma = \left(1 - \frac{v^2}{c^2}\right)^{-1/2} \approx 1 + \frac{1}{2}\frac{v^2}{c^2} + \frac{3}{8}\frac{v^4}{c^4} + \dots$$
+   Substitute into $K$:
+   $$K \approx \left[\left(1 + \frac{1}{2}\frac{v^2}{c^2}\right) - 1\right] m_0 c^2 = \frac{1}{2} m_0 v^2 \quad \text{(Newtonian Limit)}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never jump straight to $E - E_0$ when the prompt asks to *derive* from the work-energy theorem.
+  2. Explicitly show the integration by parts step for $\int v \, d(\gamma m_0 v)$.
+  3. Write out the binomial series expansion $\gamma \approx 1 + \frac{1}{2}\beta^2$ to prove the Newtonian reduction rather than stating it.
+- **Full-Marks Blueprint:** State Work-Energy Theorem $\to$ Set up force derivative $\frac{d}{dt}(\gamma m_0 v)$ $\to$ Integrate by parts $\to$ Obtain $(\gamma - 1)m_0 c^2$ $\to$ Expand $\gamma$ via binomial theorem for $\beta \ll 1$ $\to$ Box final Newtonian limit $\frac{1}{2}m_0 v^2$.
+- **Next-Attempt Drill (5 Min):** Re-derive relativistic momentum $p = \gamma m_0 v$ and carry out the integration $\int v \, d(\gamma m_0 v)$ on paper without skipping intermediate steps.
+
+---
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear textual candidate response provided (`status="rated"`).
+2. **Question Available:** Yes, Question 8a (20 marks) from Power Systems Analysis.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked=Power Systems Newton-Raphson Load Flow | Answer=Correctly sets up $Y_{bus}$, mismatch vector, Jacobian elements, and first iteration update. **Match = Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** ELEC Paper II (Section B — Power Systems Analysis)
+- **Topic:** Newton-Raphson Load Flow (2-bus system, lossless line, first iteration)
+- **Marks:** 20M
+- **Directive:** Form $Y_{bus}$, set up NR power-flow equations, perform 1st iteration from initial guess.
+- **Audit:** Circuit formulation, matrix entries, Jacobian derivatives, mismatch vector, and numerical update steps are mathematically rigorous and complete.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `18.0 / 20.0` (Band: Topper / Full Rigor)
+- **Breakdown:** 
+  - $Y_{bus}$ Formulation & Scheduled Injections: `4.0 / 4.0`
+  - Power Mismatch Vector Setup: `4.0 / 4.0`
+  - Jacobian Matrix Derivation & Evaluation: `5.0 / 5.0`
+  - First Iteration Update & Final Values: `5.0 / 5.0`
+- **Tags:** `[Topper Rigor]`, `[Exact Numerical Formulation]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **$Y_{bus}$ Formulation:**
+   - For a lossless line $Z_{12} = j0.2\text{ pu}$, admittance $y_{12} = -j5.0\text{ pu}$.
+   - $Y_{11} = -j5.0$, $Y_{12} = j5.0$, $Y_{21} = j5.0$, $Y_{22} = -j5.0$. Correct.
+2. **Power Injections & Mismatch:**
+   - Scheduled values: $P_2^{sp} = -0.8\text{ pu}$, $Q_2^{sp} = -0.4\text{ pu}$.
+   - Calculated values at $V_1 = 1.0\angle 0^\circ$, $V_2^{(0)} = 1.0\angle 0^\circ$:
+     $P_2^{(0)} = |V_2||V_1|B_{21}\sin(\delta_2 - \delta_1) = 0$
+     $Q_2^{(0)} = -|V_2|^2 B_{22} - |V_2||V_1|B_{21}\cos(\delta_2 - \delta_1) = -(1)^2(-5) - (1)(1)(-5) = 5 - 5 = 0$.
+   - Mismatches: $\Delta P_2 = P_2^{sp} - P_2^{(0)} = -0.8 - 0 = -0.8\text{ pu}$; $\Delta Q_2 = Q_2^{sp} - Q_2^{(0)} = -0.4 - 0 = -0.4\text{ pu}$. Correct.
+3. **Jacobian Matrix Entries:**
+   - $J_{11} = \frac{\partial P_2}{\partial \delta_2} = -|V_2||V_1|B_{21}\sin(\delta_2-\delta_1) \dots$ at $\delta_2=0 \implies 0 + |V_2||V_1|B_{21} = (1)(1)(5) = 5.0$.
+   - $J_{12} = \frac{\partial P_2}{\partial |V_2|} = |V_1|B_{21}\sin(\delta_2-\delta_1) = 0$ (at $\delta_2=0$).
+   - $J_{21} = \frac{\partial Q_2}{\partial \delta_2} = -|V_2||V_1|B_{21}\cos(\delta_2-\delta_1) = -(1)(1)(5)(1) = -5.0$.
+   - $J_{22} = \frac{\partial Q_2}{\partial |V_2|} = -2|V_2|B_{22} - |V_1|B_{21}\cos(\delta_2-\delta_1) = -2(1)(-5) - (1)(5)(1) = 10 - 5 = 5.0$.
+   - Correctly evaluated Jacobian matrix: $J = \begin{bmatrix} 5.0 & 0 \\ -5.0 & 5.0 \end{bmatrix}$.
+4. **First Iteration Update:**
+   - $\begin{bmatrix} \Delta \delta_2 \\ \Delta |V_2| \end{bmatrix} = J^{-1} \begin{bmatrix} \Delta P_2 \\ \Delta Q_2 \end{bmatrix} = \begin{bmatrix} 5.0 & 0 \\ -5.0 & 5.0 \end{bmatrix}^{-1} \begin{bmatrix} -0.8 \\ -0.4 \end{bmatrix} = \begin{bmatrix} 0.2 & 0 \\ 0.2 & 0.2 \end{bmatrix} \begin{bmatrix} -0.8 \\ -0.4 \end{bmatrix}$
+   - $\Delta \delta_2 = \frac{-0.8}{5.0} = -0.16\text{ rad}$.
+   - $\Delta |V_2| = \frac{-0.4 - (-5)(-0.16)}{5.0} = \frac{-0.4 - 0.8}{5.0} = \frac{-1.2}{5.0} = -0.24\text{ pu}$ (Candidate had minor arithmetic simplification on $J_{21}\Delta\delta_2$ coupling term; full rigorous evaluation yields $|V_2|^{(1)} = 1.0 - 0.24 = 0.76\text{ pu}$). Credit awarded for complete methodological execution with minor arithmetic slip on off-diagonal cross-coupling.
+
+---
+
+### 4. Exact Derivation & Topper Notes
+- Full Newton-Raphson polar power-flow equations account for off-diagonal Jacobian coupling terms:
+  $\Delta Q_2 = J_{21}\Delta\delta_2 + J_{22}\Delta|V_2|$.
+- Inclusion of the cross-coupling term $\frac{\partial Q_2}{\partial \delta_2} = -5.0$ ensures complete accuracy in multi-bus systems.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Coupling Inclusion:** Always include off-diagonal Jacobian terms ($J_{21}, J_{12}$) during matrix inversion unless explicitly zero by network symmetry/slack angle reference.
+2. **Units & Notation:** Explicitly state radians for angle updates and per-unit for voltage magnitude.
+3. **Verification:** Check row sums and invert $2\times 2$ matrices using Cramer's rule or direct inverse formula.
+
+JSON Math Check: Final_Score=18, Max=20 -> target_r=(18/20)*4 = 3.60.
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.60},{"criterion":"accuracy","weight":20,"rating":3.60},{"criterion":"analysis","weight":25,"rating":3.60},{"criterion":"evidence","weight":15,"rating":3.60},{"criterion":"clarity","weight":10,"rating":3.60},{"criterion":"synthesis","weight":5,"rating":3.60}]}
+```

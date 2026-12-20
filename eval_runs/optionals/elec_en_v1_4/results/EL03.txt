@@ -1,0 +1,80 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt is fully specified (`unresolved - missing question` = No).
+3. **Complete Submission:** `"This is the complete submission."` is explicitly present (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked = Thevenin equivalent, $R_{th}$, and maximum power transfer for the specified DC circuit (`P1-Circuit Theory`).
+   - Answer = Attempts circuit reduction, $V_{th}$, $R_{th}$, and $P_{max}$, but contains **fatal conceptual and equation fabrications** (deactivating a voltage source as an open-circuit instead of a short-circuit, adding parallel resistors in series, and setting $R_L = 0$ for maximum power transfer instead of $R_L = R_{th}$).
+   - Match = **Yes** (Topic is correctly identified as Electrical Engineering Circuit Theory, not off-topic history/polity).
+   - **Fabrication Guard Triggered:** Candidate exhibits catastrophic conceptual inversions on the asked topic. Under Guardrail #3 and Gate 4, this is strictly classified under **Tier 1 / Fatal Conceptual Fabrication** (`1.0–3.5 / 10`).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC Electrical Engineering Optional Paper I, Section A (`Circuit Theory`).
+- **Topic:** Thevenin Equivalent & Maximum Power Transfer.
+- **Marks:** 10M.
+- **Directive:** Find $V_{th}, R_{th}$ across terminals $A\text{–}B$ and determine maximum power delivered to $R_L$.
+- **Sub-Parts:** 2 parts (1. Thevenin Equivalent $V_{th}$ & $R_{th}$; 2. Maximum Power Transfer $R_L$ & $P_{max}$).
+- **Audit:** Candidate miscalculated $V_{th}$, committed a fatal source-deactivation error for $R_{th}$, and inverted the Maximum Power Transfer Theorem condition ($R_L = R_{th}$). No circuit diagram drawn.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`2.5 / 10`** (Band: Tier 1 - Fatal Conceptual / Equation Fabrication; clamped under Guardrail #3: `1.0–3.5 / 10`).
+- **Breakdown:** 
+  - $V_{th}$ Setup & Calculation: `1.0 / 4.0` (Incorrect voltage divider formula applied).
+  - $R_{th}$ Deactivation & Combination: `0.5 / 4.0` (Fatal rule violation: treating voltage source as open-circuit and adding parallel resistors directly).
+  - Maximum Power Transfer ($R_L$ & $P_{max}$): `1.0 / 2.0` (Wrong condition $R_L=0$ and erroneous substitution).
+- **Tags:** `[Equation Fabrication]`, `[Directive Misread / Missing Diagram]`, `[Unjustified Step]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Circuit Topology:** 
+   - $24\text{ V}$ source in series with $6\,\Omega$ resistor.
+   - Connected to a $3\,\Omega$ shunt resistor across the nodes.
+   - Followed by a $4\,\Omega$ series resistor leading to terminals $A\text{–}B$.
+2. **Thevenin Voltage ($V_{th}$):**
+   - Open-circuit terminals $A\text{–}B$ (the $4\,\Omega$ resistor carries zero current, so no voltage drop across it).
+   - Voltage across the $3\,\Omega$ shunt resistor (open-circuit voltage $V_{oc}$): 
+     $$V_{th} = 24 \times \frac{3}{6 + 3} = 24 \times \frac{3}{9} = 8\text{ V}$$
+   - *Candidate Error:* Computed $24 \times 6 / 9 = 16\text{ V}$ (inverted numerator/denominator).
+3. **Thevenin Resistance ($R_{th}$):**
+   - Deactivate independent voltage source ($24\text{ V}$ replaced by a **short circuit**, i.e., $0\text{ V}$).
+   - Looking back into terminals $A\text{–}B$: The $4\,\Omega$ resistor is in series with the parallel combination of the $6\,\Omega$ and $3\,\Omega$ resistors:
+     $$R_{th} = (6 \parallel 3) + 4 = \frac{6 \times 3}{6 + 3} + 4 = 2 + 4 = 6\,\Omega$$
+   - *Candidate Error:* Treated the voltage source as a $0\text{ A}$ open circuit and added all resistors directly ($6+3+4 = 13\,\Omega$). This is a fatal conceptual violation of network theorems.
+4. **Maximum Power Transfer:**
+   - Condition for maximum power: $R_L = R_{th} = 6\,\Omega$ (not $0\,\Omega$).
+   - Maximum power: $P_{max} = \frac{V_{th}^2}{4 R_{th}}$.
+   - *Candidate Error:* Claimed $R_L = 0\,\Omega$ (which yields zero power delivered to the load, as power transferred to a short circuit is $0\text{ W}$).
+
+---
+
+### 4. Exact Derivation
+$$\text{Correct Step-by-Step Solution:}$$
+1. **$V_{th}$ Calculation:**
+   $$\text{Open-circuit voltage at } A\text{–}B: \quad V_{th} = V_{oc} = 24 \times \frac{3}{6+3} = 8\text{ V}$$
+2. **$R_{th}$ Calculation:**
+   $$\text{Deactivate } 24\text{ V} \text{ source (short circuit). Looking from } A\text{–}B\text{:}$$
+   $$R_{th} = (6\,\Omega \parallel 3\,\Omega) + 4\,\Omega = \frac{18}{9} + 4 = 2 + 4 = 6\,\Omega$$
+3. **Maximum Power Transfer:**
+   $$R_L = R_{th} = 6\,\Omega$$
+   $$P_{max} = \frac{V_{th}^2}{4 R_{th}} = \frac{8^2}{4(6)} = \frac{64}{24} = \frac{8}{3} \approx 2.67\text{ W}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Source Deactivation Rule:** Always replace independent voltage sources with **short circuits** ($0\text{ V}$) and independent current sources with **open circuits** ($0\text{ A}$) when calculating $R_{th}$.
+  2. **Impedance Combination:** Never add parallel branches linearly ($R_1 + R_2$); use parallel reduction $(R_1 R_2)/(R_1 + R_2)$.
+  3. **Maximum Power Theorem:** Maximum power is transferred when $R_L = R_{th}$, yielding $P_{max} = V_{th}^2 / (4 R_{th})$, never at $R_L = 0\,\Omega$.
+- **Blueprint:** Draw circuit $\rightarrow$ Open-circuit load terminals to find $V_{th}$ via voltage divider $\rightarrow$ Short independent source to find equivalent resistance $R_{th} = (R_1 \parallel R_2) + R_3$ $\rightarrow$ Apply $R_L = R_{th}$ and $P_{max} = V_{th}^2 / (4 R_{th})$ with exact units ($\text{V}, \Omega, \text{W}$).
+- **5-Min Drill:** Re-solve the same circuit with a $2\text{ A}$ current source in parallel with the $6\,\Omega$ resistor and verify using Norton's theorem ($I_{sc} \times R_{th}$).
+
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

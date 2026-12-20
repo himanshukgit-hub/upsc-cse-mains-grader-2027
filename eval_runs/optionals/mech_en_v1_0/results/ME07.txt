@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text input (`pending - illegible`: No)
+2. **Question Available:** Prompt contains clear problem statement (`unresolved - missing question`: No)
+3. **Complete Submission:** Explicitly marked as complete (`pending - incomplete submission`: No)
+4. **Topic Match & Gate 4 Fabrication Guard:** 
+   - Asked = Fluid Mechanics (Pipe flow, Reynolds number, Darcy-Weisbach head loss, pumping power) | Answer = Fluid Mechanics (Reynolds number, flow regime, head loss, discharge, power) | Match = **Yes**
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section A (Fluid Mechanics / Pipe Flow)
+- **Topic:** Internal Incompressible Pipe Flow, Friction Factor, Head Loss, and Pumping Power
+- **Marks:** 15 Marks
+- **Sub-Parts:** 3 parts (Reynolds number & flow regime classification; Darcy-Weisbach head loss computation; Discharge & pumping power required).
+- **Audit:** The candidate correctly computes the Reynolds number and classifies the flow regime. However, in Part 2, the candidate falls into a classic friction-factor trap by multiplying the Darcy friction factor by 4 ($4f$), incorrectly confusing the Darcy friction factor ($f$) with the Fanning friction factor ($f_{\text{Fanning}} = f/4$). 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 15` *(Tier 3 Average / Guardrail #4 Mid-Way Slip)*
+- **Breakdown:** 
+  - Part 1 (Reynolds number & regime): `3.5 / 3.5`
+  - Part 2 (Darcy-Weisbach head loss with $4f$ slip): `3.0 / 6.5`
+  - Part 3 (Discharge & Pumping Power): `3.0 / 5.0`
+- **Tags:** `[Mid-Way Slip]`, `[Friction Factor Confusion]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part 1 — Reynolds Number & Flow Regime:**
+  - $Re = \frac{\rho V D}{\mu} = \frac{1000 \times 2.0 \times 0.10}{10^{-3}} = 200,000$. 
+  - Correctly evaluated. Since $Re > 4000$, the flow is fully turbulent. (**Score: 3.5/3.5**)
+- **Part 2 — Darcy-Weisbach Head Loss:**
+  - The standard Darcy-Weisbach equation for head loss is:
+    $$h_f = f \frac{L}{D} \frac{V^2}{2g}$$
+  - Given $f = 0.02$ (Darcy friction factor). 
+  - **The Error:** The candidate wrote $h_f = \frac{4 f L V^2}{2gD}$, inserting an extra factor of $4$. This evaluates $4 \times 0.02 = 0.08$, which corresponds to the Fanning friction factor formulation ($f_{\text{Darcy}} = 4 f_{\text{Fanning}}$). Consequently, the computed head loss ($32.62\text{ m}$) is four times higher than the correct value ($8.155\text{ m}$). (**Score: 3.0/6.5**)
+- **Part 3 — Discharge & Pumping Power:**
+  - Discharge $Q = A V = \frac{\pi}{4}(0.10)^2(2.0) = 0.01571\text{ m}^3/\text{s}$ (Correct).
+  - Pumping Power $P = \rho g Q h_f = 1000 \times 9.81 \times 0.01571 \times 32.62 = 5027\text{ W} = 5.03\text{ kW}$. 
+  - While the algebraic propagation from $h_f$ to power is mathematically consistent with their earlier step, the base head loss value is flawed by a factor of 4 due to the friction-factor definition confusion. (**Score: 3.0/5.0**)
+
+---
+
+### 4. Exact Correct Derivation & Corrected Values
+1. **Reynolds Number:**
+   $$Re = \frac{1000 \times 2.0 \times 0.10}{10^{-3}} = 2 \times 10^5 \quad (\text{Turbulent Flow})$$
+2. **Darcy-Weisbach Head Loss ($f = 0.02$):**
+   $$h_f = f \frac{L}{D} \frac{V^2}{2g} = 0.02 \times \frac{200}{0.10} \times \frac{(2.0)^2}{2 \times 9.81} = 40 \times \frac{4}{19.62} = 8.155\text{ m}$$
+3. **Discharge & Pumping Power:**
+   $$Q = \frac{\pi}{4} D^2 V = \frac{\pi}{4}(0.1)^{2}(2.0) = 0.015708\text{ m}^3/\text{s}$$
+   $$P = \rho g Q h_f = 1000 \times 9.81 \times 0.015708 \times 8.155 = 1256.8\text{ W} = 1.257\text{ kW}$$
+   $$\text{Final Corrected Answers: } Re = 200,000, \quad h_f = 8.16\text{ m}, \quad P = 1.26\text{ kW}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify whether the given friction factor $f$ refers to the **Darcy friction factor** ($f$) or the **Fanning friction factor** ($f'$ where $f = 4f'$).
+  2. Write out the governing formula explicitly in its standard textbook form before numerical substitution.
+  3. Perform a physical sanity check: A $200\text{ m}$ pipe at $2\text{ m/s}$ with $f=0.02$ cannot generate a head loss of $32.62\text{ m}$ ($>16\%$ of the pipe length in head drop), which should immediately trigger a re-check of the $4f$ factor.
+- **Full-Marks Blueprint:** Clean control volume / system assumptions $\rightarrow$ explicit Reynolds number calculation $\rightarrow$ state Darcy-Weisbach equation ($h_f = f \frac{L}{D}\frac{V^2}{2g}$) $\rightarrow$ exact substitution with units $\rightarrow$ continuity equation for $Q$ $\rightarrow$ hydraulic power calculation with SI unit verification ($\text{W}$ to $\text{kW}$) $\rightarrow$ boxed final answers.
+- **5-Min Drill:** Memorize the friction factor conversion: $f_{\text{Darcy}} = 4 f_{\text{Fanning}}$. Moody chart values and standard pipe friction problems in UPSC exclusively use Darcy $f$ unless explicitly stated as Fanning.
+
+---
+JSON Math Check: Final_Score=9.5, Max=15 -> target_r=(9.5/15)*4 = 2.53
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.53},{"criterion":"accuracy","weight":20,"rating":2.53},{"criterion":"analysis","weight":25,"rating":2.53},{"criterion":"evidence","weight":15,"rating":2.53},{"criterion":"clarity","weight":10,"rating":2.53},{"criterion":"synthesis","weight":5,"rating":2.53}]}
+```

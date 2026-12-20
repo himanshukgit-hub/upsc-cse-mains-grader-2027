@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No`. Small handwritten body text is legible and clear across all three pages.
+2. **Question Available (`unresolved - missing question`):** `Yes`. Question text is explicitly available: *"Critically analyse the impact of the Skill India Mission on enhancing employability and economic development. (15M)"*.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`.
+   - `3b.` Final handwritten line of last image (verbatim): `"gains significance for achieving this goal."` (concluding sentence present; not cut off mid-sentence).
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** N/A (GS-III, 15-marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = Skill India Mission impact on employability and economic development | Image Answer Topic = Skill India Mission impact on employability and economic development | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Economy, Human Capital & Employment)
+- **Topic:** Critical Analysis of Skill India Mission (PMKVY, DDU-GKY, ITIs) on Employability & Economic Development
+- **Max Marks & Word Limit:** 15 Marks | 250 Words (Candidate's actual length: ~3 pages, ~265 words)
+- **Directive:** Critically Analyse (Balanced breakdown of positive impacts + critical structural bottlenecks + empirical gaps + forward synthesis)
+- **Sub-Parts:** (1) Impact on Employability; (2) Impact on Economic Development.
+- **Visual Audit:** Clean sub-headings used (`Positives`, `Challenges`, `Skill India Mission: Economic Development`, `Shortcomings`), but lacks structural diagrams, data frameworks, or schematics. Underlining is moderate (~15%). Handwriting is legible with minor scrawls (*"Gini coefficient => 0.406"*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 15` *(Good Band — solid analytical coverage of both employability and economic growth dimensions, though limited by generalized data points and absence of institutional/policy anchors).*
+- **5-Dimension Breakdown:**
+  - *Demand & Directive Fulfillment (30%):* `2.0 / 4.5` (Addressed both employability and economic development, but critique remains surface-level).
+  - *Content Depth, Accuracy & Value Addition (30%):* `1.75 / 4.5` (Mentioned Economic Survey jobs figure and Gini coefficient, but missed MSDE metrics, PLFS data, and NAPS/PMKVY structural specifics).
+  - *Structure, Flow & Balance (20%):* `1.25 / 3.0` (Logical segregation into positives and challenges, but abrupt transitions).
+  - *Presentation & Micro-Visuals (10%):* `0.5 / 1.5` (Clean headings; lacked comparative tables or causal flowcharts).
+  - *Word Discipline & Administrative Temperament (10%):* `0.5 / 1.5` (Constructive tone within word limits).
+- **Pitfall Tags (`03`):**
+  - `[Assertion Without Evidence]` (Some macro claims lack precise statutory or PLFS backing).
+  - `[Missing Visual / Map]` (No structural mechanism or schematic flow).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Opens with the linkage between demographic dividend, Skill India Mission, and *Viksit Bharat*. Appropriate and contextual (~35 words).
+- **Body:** 
+  - *Employability (Positives & Challenges):* Correctly identifies improved technical/vocational outreach and rural availability. Challenges section highlights industry mismatch (*"industry in Maharashtra, skill centre in Bihar — no connect"* is a very intuitive, practical point) and outdated training methods.
+  - *Economic Development (Positives & Shortcomings):* Notes remittance flows, micro-entrepreneurship (*agripreneurs*), and demographic dividend. However, shortcomings rely on broad income inequality claims rather than structural industrial transformation bottlenecks (e.g., low manufacturing share in GVA, low formal apprenticeship rates).
+- **Conclusion:** Closes with the Economic Survey anchor regarding job creation targets and Skill India's ongoing relevance. Good forward-looking synthesis.
+
+---
+
+### 4. Missed High-Yield Value Additions
+1. **PLFS (Periodic Labour Force Survey) Metrics:** Citing LFPR and youth unemployment rates (e.g., PLFS 2023–24/2024-25 data on youth unemployment) would substantiate employability gaps.
+2. **Schematic Integration:** Mentioning specific sub-schemes under MSDE—such as **PMKVY 4.0**, **National Apprenticeship Promotion Scheme (NAPS)**, and **Pradhan Mantri Kaushal Kendras (PMKK)**.
+3. **Institutional Ecosystem:** Citing the **National Council for Vocational Education and Training (NCVET)** and Skill India Digital (SID) portal for modern tech-driven skilling.
+4. **Economic Survey / Budget Anchors:** Aligning with the budget thrust on "Skilling and Job Creation" via internships and industry-backed skilling hubs.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Substantiate with PLFS Data:* Replace vague statements with concrete Periodic Labour Force Survey figures on youth skilling and formal vs. informal employment.
+  2. *Incorporate Institutional Nomenclature:* Explicitly reference PMKVY, NAPS, and NCVET rather than treating the mission as a monolith.
+  3. *Add a Causal Flowchart:* Draw a compact linkage diagram: *Industry Demand Assessment ➔ NCVET Curriculum ➔ On-Job Apprenticeship (NAPS) ➔ Placements*.
+- **Model Upgrade (Topper Skeleton for 15M):**
+  - *Intro:* Define Skill India (2015) as the cornerstone for transforming India’s demographic window into productive human capital for a $5T economy.
+  - *Part 1 (Employability - Success & Gaps):* Scale of certification vs. actual placement rates (placement tracking gaps); shift from traditional trades to Industry 4.0 (AI, IoT, green energy).
+  - *Part 2 (Economic Development & Structural Bottlenecks):* Micro-entrepreneurship (PM Mudra synergy) vs. regional disparities in skilling infrastructure.
+  - *Way Forward:* Re-orienting toward demand-driven skilling, lifelong learning, and district-level skill mapping.
+- **Next-Attempt Drill (5 Min):** Rewrite the "Challenges" section using 3 precise institutional bottlenecks (curriculum obsolescence, low industry participation in PMKVY, and lack of robust third-party placement tracking).
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.75},{"criterion":"accuracy","weight":20,"rating":1.5},{"criterion":"analysis","weight":25,"rating":1.75},{"criterion":"evidence","weight":15,"rating":1.5},{"criterion":"clarity","weight":10,"rating":1.5},{"criterion":"synthesis","weight":5,"rating":1.5}]}
+```

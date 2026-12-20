@@ -1,0 +1,44 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness / Illegible):** No (`पठनीय है`)
+- **Gate 2 (Question Available):** No (`प्रश्न उपलब्ध है`)
+- **Gate 3 (Complete Submission):** Yes (`Candidate Answer provided`, `3a: Yes, 3b: Yes`)
+- **Gate 4 (Topic Match):** Yes (`Asked: Hindi to English translation of rural water conservation passage | Answer: English translation of the given passage + additional sentence | Match: Yes`)
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद — 20 अंक)
+- **मूल हिंदी गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर:** *"In rural India, water conservation is not possible only by government schemes; for it, active participation of local communities and revival of traditional water sources is compulsory. If people will join together then water problem can be solved easily."*
+- **शब्द-संख्या व संरचना ऑडिट:** वाक्य का अनुवाद मूल अर्थ को व्यक्त करता है, किंतु दूसरे वाक्य ("If people will join together...") में अनपेक्षित अतिरिक्त विस्तार (padding) जोड़ा गया है। पहले वाक्य में प्रशासनिक/मानक शब्दावली की कमी है (*"for it"* और *"compulsory"* थोड़े कृत्रिम व असहज प्रतीत होते हैं)।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Observed Flaws (`FlawsCount = 2`):**
+  1. असहज शब्दावली व शाब्दिक संरचना का प्रभाव (*"for it"*, *"compulsory"* के स्थान पर *"this requires"* और *"essential/imperative"* अधिक स्वाभाविक होते)।
+  2. बाहरी व अनावश्यक वाक्य जोड़ना (*"If people will join together then water problem can be solved easily"* — यह मूल गद्यांश में नहीं था)।
+- **Active Cap:** `N >= 2` -> `Avg` HARD CAP `<= 11.0 / 20`.
+- **अंतिम अंक:** **`10.5 / 20`**
+- **टैग:** `[Literal / Distorted Translation]`, `[Extra Padding / Passage Drift]`
+
+---
+
+### 3. समीक्षा व सुधार (गलत → शुद्ध / बेहतर अनुवाद)
+1. *अशुद्ध/असहज:* `...only by government schemes; for it, active...`
+   - *शुद्ध/बेहतर:* `...solely through government schemes; this requires...`
+2. *अशुद्ध/असहज:* `...is compulsory.`
+   - *शुद्ध/बेहतर:* `...is essential / imperative.`
+3. अतिरिक्त जोड़े गए वाक्य (`If people will join together...`) को हटाना आवश्यक है क्योंकि अनुवाद में मूल पाठ से बाहर कुछ नहीं जोड़ना चाहिए।
+
+---
+
+### 4. आदर्श उन्नयन (Ideal Translation)
+> *"Water conservation in rural India is not possible solely through government schemes; this requires the active participation of local communities and the revival of traditional water sources."*
+
+---
+JSON Math Check: Final_Score=10.5, Max=20 -> target_r=(10.5/20)*4 = 2.10
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.1},{"criterion":"accuracy","weight":20,"rating":2.1},{"criterion":"analysis","weight":25,"rating":2.1},{"criterion":"evidence","weight":15,"rating":2.1},{"criterion":"clarity","weight":10,"rating":2.1},{"criterion":"synthesis","weight":5,"rating":2.1}]}
+```

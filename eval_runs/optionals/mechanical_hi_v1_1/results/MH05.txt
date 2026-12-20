@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` अपठनीय नहीं, डिजिटल पाठ स्पष्ट है)।
+2. **Question Available (`unresolved - missing question`):** No (प्रश्न उपलब्ध है)।
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes ("This is the complete submission." उपस्थित है), 3b: Yes (स्वच्छ समापन)।
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - `Asked=[स्प्रिंग-द्रव्यमान-अवमंदक प्रणाली, FBD, गति समीकरण, omega_n, zeta, omega_d] | Answer=[omega_n = 25 rad/s, zeta = 0.20, omega_d = 24.49 rad/s सीधे लिखे गए] | Match=[Yes]`
+   - Fabrication Guard: उत्तर में प्रयुक्त मान (`25 rad/s`, `0.20`, `24.49 rad/s`) गणितीय रूप से पूर्णतः सही हैं ($\omega_n = \sqrt{6250/10} = 25$, $\zeta = 100/(2\sqrt{10\times 6250}) = 0.20$, $\omega_d = 25\sqrt{1-(0.20)^2} = 24.49$)।
+
+---
+
+### 1. वर्गीकरण व आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I (खंड A — मशीन सिद्धांत एवं कंपन / TOM & Vibrations)
+- **विषय:** 1-DOF मुक्त अवमंदित कंपन (Free Damped Vibrations)
+- **अंक:** 10 अंक
+- **उप-भाग:** FBD, गति समीकरण, $\omega_n$, $\zeta$, $\omega_d$ ज्ञात करना।
+- **ऑडिट:** उम्मीदवार ने सभी संख्यात्मक मान सही निकाले हैं, परंतु **FBD (मुक्त पिंड आरेख)** और **गति समीकरण** का व्युत्पन्न भाग पूरी तरह छोड़ दिया है और सीधे अंतिम उत्तर लिख दिए हैं।
+
+---
+
+### 2. स्कोर कार्ड व त्रुटि टैग
+- **Final Score:** `4.5 / 10` *(Tier 2: Magic Jump / Omitted Sub-Part Clamp)*
+- **Breakdown:** FBD व गति समीकरण अनुपस्थित (-3.5), प्रत्यक्ष सूत्र/अंतिम मान सही (+4.5)
+- **Tags:** `[Magic Jump]`, `[Missing FBD/Equation of Motion]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना/आरेख (FBD & Differential Equation):** FBD (द्रव्यमान $m$ पर लगने वाले बल: स्प्रिंग बल $kx$, अवमंदन बल $c\dot{x}$, और जड़त्व बल $m\ddot{x}$) तथा गति समीकरण $m\ddot{x} + c\dot{x} + kx = 0$ पूरी तरह गायब हैं। ($\rightarrow 0 / 3$)
+2. **स्वाभाविक आवृत्ति ($\omega_n$):** $\omega_n = \sqrt{k/m} = \sqrt{6250/10} = 25\text{ rad/s}$ (सटीक)। ($\rightarrow 2 / 2$)
+3. **अवमंदन अनुपात ($\zeta$):** $\zeta = \frac{c}{2\sqrt{km}} = \frac{100}{2\sqrt{10 \times 6250}} = \frac{100}{500} = 0.20$ (सटीक)। ($\rightarrow 2 / 2$)
+4. **अवमंदित आवृत्ति ($\omega_d$):** $\omega_d = \omega_n\sqrt{1-\zeta^2} = 25\sqrt{1 - (0.2)^2} = 24.49\text{ rad/s}$ (सटीक)। ($\rightarrow 0.5 / 1$)
+5. **मात्रक एवं प्रस्तुति:** SI मात्रक (`rad/s`) ठीक हैं, परंतु मैजिक जंप गार्डरेल (`<=4.5/10`) लागू होता है।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **FBD:** एक द्रव्यमान $m$ बनाएं जिस पर नीचे की ओर विस्थापन $x$ के विरुद्ध ऊपर की ओर स्प्रिंग बल $kx$ और अवमंदन बल $c\dot{x}$ कार्य करते दिखाएं।
+- **गति समीकरण:** न्यूटन के द्वितीय नियम से:
+  $$m\ddot{x} + c\dot{x} + kx = 0$$
+- **मूल्यांकन:** मान रखने पर:
+  $$\omega_n = \sqrt{\frac{6250}{10}} = 25\text{ rad/s}$$
+  $$\zeta = \frac{100}{2\sqrt{10 \times 6250}} = 0.20$$
+  $$\omega_d = 25\sqrt{1 - 0.2^2} = 24.49\text{ rad/s}$$
+- **बॉक्स्ड उत्तर:**
+  $$\boxed{\omega_n = 25\text{ rad/s},\quad \zeta = 0.20,\quad \omega_d = 24.49\text{ rad/s}}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. 10M या 15M के संख्यात्मक प्रश्नों में कभी भी FBD और मूल शासी समीकरण (Governing Equation) न छोड़ें।
+  2. सीधे अंतिम उत्तर लिखने से 'Magic Jump' गार्डरेल के कारण अंक अधिकतम `4.5/10` तक सीमित हो जाते हैं, भले ही उत्तर सही हों।
+  3. आरेखों को लेबल (जैसे $x$, $\dot{x}$, $kx$, $c\dot{x}$) सहित स्पष्ट बनाएं।
+- **खाका:** FBD स्केच $\rightarrow$ न्यूटन का नियम / गति समीकरण $\rightarrow$ $\omega_n$ सूत्र $\rightarrow$ $\zeta$ सूत्र $\rightarrow$ $\omega_d$ सूत्र $\rightarrow$ बॉक्स उत्तर।
+- **5-मिनट अभ्यास:** अवमंदित प्रणोदित कंपन ($m\ddot{x}+c\dot{x}+kx = F_0\sin\omega t$) के लिए गति समीकरण और पारगम्यता ($TR$) का व्युत्पत्ति अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

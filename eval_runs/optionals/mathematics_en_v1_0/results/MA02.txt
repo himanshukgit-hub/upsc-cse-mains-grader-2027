@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No scan provided; text is clean. (`No`)
+2. **Question Available:** Question 6b text is explicitly provided in the prompt. (`No`)
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`Yes`)
+4. **Topic Match:** 
+   - Asked = `[Complex Analysis, Cauchy's Residue Theorem, Contour Integration of rational functions]`
+   - Answer = `[Citric acid cycle / Krebs cycle, mitochondrial matrix, NADH, FADH2, electron transport chain]`
+   - Match = `[No]` -> **Off-Topic / Irrelevant Response Triggered!**
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper II, Section A (Complex Analysis)
+- **Topic:** Cauchy's Residue Theorem & Contour Integration
+- **Marks:** 15M
+- **Directive:** State theorem and evaluate contour integral
+- **Audit:** The candidate's submitted answer discusses cellular respiration, Krebs cycle, and mitochondrial electron transport (Biology / Biochemistry), which is completely irrelevant to Mathematics Optional Paper II.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 15`** *(Off-Topic / Zero)*
+- **Step-Marking Breakdown:**
+  - Statement of Cauchy's Residue Theorem: `0.0 / 3.0`
+  - Identification of Poles & Contour Check: `0.0 / 4.0`
+  - Residue Calculation: `0.0 / 5.0`
+  - Contour Evaluation & Final Answer: `0.0 / 3.0`
+- **Tags:** `[Fatal Conceptual / Circular Proof]`, `[Off-Topic / Irrelevant Subject]`
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** The candidate wrote an essay on biochemistry instead of complex integration. No mathematical definitions, contours, or theorems were stated.
+- **Derivation & Sign Verification:** Entirely missing.
+- **Boundary/Final Check:** Zero mathematical steps executed.
+
+### 4. Exact Correct Derivation / Missing Steps
+**Standard Solution Blueprint:**
+1. **Statement of Cauchy's Residue Theorem:** 
+   Let $C$ be a simple closed, positively oriented Jordan contour in the complex plane. If $f(z)$ is analytic inside and on $C$ except at a finite number of isolated poles $z_1, z_2, \dots, z_n$ inside $C$, then:
+   $$\oint_C f(z)\,dz = 2\pi i \sum_{k=1}^n \operatorname{Res}(f, z_k)$$
+2. **Pole Identification & Contour Check ($|z| = 3$):**
+   Given $f(z) = \frac{z^2}{(z-1)^2(z+2)}$.
+   - $z = 1$ is a pole of **order 2** (double pole). Since $|1| = 1 < 3$, it lies **inside** the contour $C$.
+   - $z = -2$ is a **simple pole** (order 1). Since $|-2| = 2 < 3$, it lies **inside** the contour $C$.
+   - Both poles lie strictly inside $|z| = 3$.
+3. **Residue Calculations:**
+   - At simple pole $z = -2$:
+     $$\operatorname{Res}(f, -2) = \lim_{z \to -2} (z+2) \frac{z^2}{(z-1)^2(z+2)} = \frac{(-2)^2}{(-2-1)^2} = \frac{4}{9}$$
+   - At double pole $z = 1$ ($m = 2$):
+     $$\operatorname{Res}(f, 1) = \frac{1}{(2-1)!} \lim_{z \to 1} \frac{d}{dz} \left[ (z-1)^2 \frac{z^2}{(z-1)^2(z+2)} \right] = \lim_{z \to 1} \frac{d}{dz} \left( \frac{z^2}{z+2} \right)$$
+     $$\frac{d}{dz} \left( \frac{z^2}{z+2} \right) = \frac{2z(z+2) - z^2(1)}{(z+2)^2} = \frac{2z^2 + 4z - z^2}{(z+2)^2} = \frac{z^2 + 4z}{(z+2)^2}$$
+     $$\operatorname{Res}(f, 1) = \frac{1^2 + 4(1)}{(1+2)^2} = \frac{5}{9}$$
+4. **Contour Integral Evaluation:**
+   $$\oint_C \frac{z^2}{(z-1)^2(z+2)}\,dz = 2\pi i \left[ \operatorname{Res}(f, -2) + \operatorname{Res}(f, 1) \right] = 2\pi i \left( \frac{4}{9} + \frac{5}{9} \right) = 2\pi i (1) = \mathbf{2\pi i}$$
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure correct question paper mapping before attempting answers in the exam hall.
+  2. Always classify singularities (simple vs higher-order poles) and verify if they lie inside or outside the contour $C$ before computing residues.
+  3. Apply the correct residue formula for poles of order $m$: $\operatorname{Res}(a) = \frac{1}{(m-1)!}\lim_{z\to a}\frac{d^{m-1}}{dz^{m-1}}[(z-a)^m f(z)]$.
+- **Full-Marks Blueprint:** Statement -> Pole location check wrt $|z|=3$ -> $\operatorname{Res}(1)$ via derivative formula -> $\operatorname{Res}(-2)$ via limit -> Sum of residues $\times 2\pi i$ -> Boxed final answer ($2\pi i$).
+- **Next-Attempt Drill (5 Min):** Evaluate $\oint_C \frac{dz}{(z^2+1)(z-3)}$ for $|z|=2$ using Cauchy's Residue Theorem.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+```json
+{"status":"rated","paper":"MATH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

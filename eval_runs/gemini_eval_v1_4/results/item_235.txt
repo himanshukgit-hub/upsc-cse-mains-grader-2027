@@ -1,0 +1,11 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness:** `Yes` (The image is cropped with a massive white overlay hiding the majority of the answer, leaving only ~4 visible lines of body text).
+2. **Question Available:** `Yes` (Provided in the prompt: Global Pandemic Agreement, One Health approach, features, India's environmental and health governance).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"2) [illegible]"` (Abruptly cut off mid-sentence by the heavy white crop block).
+   - `3c.` Since `3b=No` (incomplete/severely cropped submission): **STOP IMMEDIATELY**, skip Headings 1–5 & marks, emit the pending hold JSON below.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-III","max_marks":15,"criteria":[]}
+```

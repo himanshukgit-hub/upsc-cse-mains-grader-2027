@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (Text is clear, clean typed input).
+2. **Question Available:** Pass (Question text explicitly provided).
+3. **Complete Submission:** Pass (Candidate answer is complete with intro, core mechanisms, and conclusion).
+4. **Topic Match:** Pass (Asked = Signal Detection Theory vs classical psychophysical thresholds | Answer = SDT, Green & Swets, $d'$, $\beta$, 2x2 matrix | Match = Yes).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Psychology Paper I, Section A (Sensation, Attention & Perception / Psychophysics).
+- **Topic:** Signal Detection Theory (SDT) vs Classical Psychophysics.
+- **Marks & Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Explain (Define construct operationally, present theoretical mechanism, cite verified experiments/authors, note improvements over classical thresholds).
+- **Sub-Parts:** (1) Explanation of Signal Detection Theory mechanics ($d'$ and $\beta$); (2) How it improves upon classical psychophysical absolute/difference thresholds (Fechner/Weber).
+- **Audit:** Crisp, highly accurate, and technically dense answer. Explicitly cites Green & Swets (1966), separates sensitivity ($d'$) from response criterion ($\beta$), details the $2\times2$ matrix outcomes (Hit, Miss, False Alarm, Correct Rejection), and contrasts SDT with Fechnerian classical psychophysics.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand & Structure: `2.6 / 4.0`
+  - Conceptual Accuracy & Terminology: `2.6 / 4.0`
+  - Evidence, Studies & Mechanisms: `1.3 / 2.0`
+- **Pitfall Tags:** None. (Exemplary technical execution without pop-psychology drift, fabrication, or missed sub-parts).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent operational hook. Directly attributes the framework to **Green & Swets (1966)** and immediately contrasts it with classical Fechnerian assumptions without wasting words.
+- **Body & Mechanism:** 
+  - Accurately parses sensory capability ($d'$) from decision bias ($\beta$).
+  - Correctly identifies the **$2\times2$ decision matrix** (*Hit, Miss, False Alarm, Correct Rejection*).
+  - Implicitly highlights the core limitation of classical psychophysics (that absolute/difference thresholds assumed a static sensory cutoff, confounding biological sensitivity with motivational reporting biases).
+- **Conclusion/Synthesis:** Concise closure reaffirming how SDT successfully decoupled psychophysical perception from situational payoff matrices and observer caution.
+
+---
+
+### 4. Missed High-Yield Psychology Additions
+To elevate this already strong script from a solid `6.5` to an absolute peak `7.0–7.5`, the candidate could have added:
+1. **Explicit Classical Contrast:** Mentioned Fechner's absolute threshold ($RL$) and difference threshold ($DL$, Weber's Law $\Delta I/I = k$) to mathematically underscore *why* classical methods failed when background noise fluctuated.
+2. **Receiver Operating Characteristic (ROC) Curve:** A brief note on how plotting Hit Rate against False Alarm Rate across varying criteria yields an empirical measure of $d'$ independent of $\beta$.
+3. **Paper II / Applied Bridge:** A quick nod to applied psychophysics—such as **radiology screening, radar operator vigilance, or eyewitness identification errors**—bridging Paper I perception directly to Paper II cognitive/applied ergonomics.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a miniature $2\times2$ decision matrix (Signal Present/Absent vs Response Yes/No) with cell outcomes (*Hit, Miss, FA, CR*) for instant visual clarity.
+  2. Explicitly name Fechner's absolute threshold limitation (*confounding sensory capacity with response bias*).
+  3. Add a one-line real-world application (e.g., radar detection or medical diagnostics).
+- **Topper Skeleton (150w):**
+  - *Definition:* Green & Swets (1966) SDT framework.
+  - *Mechanism:* $d'$ (sensitivity) vs $\beta$ (criterion/payoff).
+  - *The Matrix:* $2\times2$ grid (*Hit, Miss, FA, CR*).
+  - *Improvement over Classical:* Fechner assumed fixed threshold; SDT proves observer bias alters reporting regardless of true signal presence.
+  - *Application:* Radiologic pathology / eyewitness line-ups.
+- **Next-Attempt Drill (5 Min):** Practice sketching the ROC curve and writing out the exact mathematical formulation of $d'$ ($z(\text{Hit Rate}) - z(\text{False Alarm Rate})$) under time pressure.
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+
+```json
+{"status":"rated","paper":"PSY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.6},{"criterion":"accuracy","weight":20,"rating":2.6},{"criterion":"analysis","weight":25,"rating":2.6},{"criterion":"evidence","weight":15,"rating":2.6},{"criterion":"clarity","weight":10,"rating":2.6},{"criterion":"synthesis","weight":5,"rating":2.6}]}
+```

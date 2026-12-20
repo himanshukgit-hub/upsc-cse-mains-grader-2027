@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (`Pass`)
+2. **Question Available:** Yes (`Pass`)
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes` — explicit confirmation provided)
+4. **Topic Match:** Asked = Ramsay's classification of folds based on dip isogons and mechanical significance | Answer = Ramsay fold classes (1A, 1B, 2, 3) and mechanisms | **Match = Yes** (Note: Contains significant fabricated/inverted tectonic and geometric definitions which trigger severe accuracy penalties under Guardrail #3).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** GEOL Paper I, Section A (Structural Geology)
+- **Topic:** Ramsay’s Dip Isogon Classification of Folds & Mechanical Significance
+- **Marks/Word Limit:** 10 Marks / 150 Words
+- **Directive:** Explain / Classify
+- **Sub-Parts:** (1) Ramsay's dip isogon fold classes; (2) Mechanical significance.
+- **OCR / Content Audit:** The candidate attempts to outline Ramsay classes (1A, 1B, 2, 3), but the response is severely afflicted by inverted and fabricated geometric and mechanical principles (e.g., attributing Class 1A to *brittle normal faulting* instead of convergent isogons with thinned limbs/thickened hinges; stating Class 1B has *zero orthogonal thickness constancy* when 1B defines parallel/concentric folds with *constant orthogonal thickness*; stating Class 2 maintains orthogonal thickness $t$ instead of axial-plane thickness $T$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` (Guardrail #3 Applied: On-topic geological discussion containing severe structural/mechanical fabrications)
+- **Breakdown:** 
+  - Demand (25%): `0.5 / 2.5`
+  - Accuracy (20%): `0.2 / 2.0` (Severe inversion of isogon convergence/divergence and mechanical regimes)
+  - Analysis (25%): `0.5 / 2.5`
+  - Evidence (15%): `0.3 / 1.5`
+  - Clarity (10%): `0.3 / 1.0`
+  - Synthesis (5%): `0.2 / 0.5`
+- **Pitfall Tags:** 
+  - `[Geological Fabrication]` (Triggered: inverted class definitions and erroneous faulting/buckling mechanics)
+  - `[Missing Diagram]` (Omitting the mandatory dip-isogon $t'_\alpha$ vs $\alpha$ plot or fold profile)
+  - `[Descriptive / Zero Mechanism]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts to define Ramsay (1967) dip isogons (lines joining points of equal dip on adjacent limbs), but immediately introduces severe fabrication by connecting Class 1A to brittle normal faulting.
+- **Body & Mechanics:** 
+  - *Class 1A:* Falsely described as resulting from brittle normal faulting with hinge thickness three times the limb. In reality, Class 1A folds exhibit *strongly convergent* isogons (diverging outward toward the core in anticlines) characteristic of strongly flattened parallel folds or contrasting competence in hinges.
+  - *Class 1B:* Falsely stated to have zero orthogonal thickness constancy. In structural geology, Class 1B represents true *parallel (concentric) folds* where orthogonal thickness $t$ remains strictly constant ($t_\alpha = t_0 \cos\alpha$).
+  - *Class 2:* Falsely claimed to maintain constant orthogonal thickness $t$ and be produced by flexural slip. Class 2 represents *similar folds* where thickness measured parallel to the axial plane ($T$) remains constant ($T_\alpha = T_0 \cos\alpha$), formed by active passive-flow / homogeneous flattening in ductile shear zones.
+  - *Class 3:* Falsely stated to converge toward the outer arc. Class 3 features *strongly divergent* isogons (converging toward the inner arc/core), typical of ductile flow in highly incompetent layers.
+- **Conclusion:** Absent or truncated without addressing mechanical significance (buckling vs passive flattening in ductile shear zones/orogens).
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Correct Isogon Geometry ($t'_\alpha$ vs $\alpha$):** Defining orthogonal thickness ratio $t'_\alpha = t_\alpha / t_0$ plotted against dip $\alpha$ ($0^\circ$ to $90^\circ$).
+2. **Mechanical Significance:** Class 1B ($t'_\alpha = 1$) indicates pure buckling (elastic/viscous competence contrast); Class 1C and 2 indicate superposition of homogeneous flattening or ductile passive amplification.
+3. **P1 $\leftrightarrow$ P2 Structural Locus:** Applying Ramsay classes to ductile shear zones in the Aravalli-Delhi or Singhbhum fold belts where metamorphic segregation and ore remobilization occur.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize Ramsay's 5 classes (1A, 1B, 1C, 2, 3) by their convergent/divergent isogon trends and $t'_\alpha$ values ($1A: t'>1; 1B: t'=1; 1C: t'>1$ decreasing; $2: t' = 1/\cos\alpha; 3: t'<1$).
+  2. Never confuse orthogonal thickness ($t$) with axial-plane thickness ($T$).
+  3. Always sketch the dip-isogon profile showing inflection points and limb/hinge thickness relationships.
+- **Topper Skeleton:**
+  - *Definition:* Dip isogons connect points of identical tangent dip ($\alpha$) on outer and inner bounding surfaces of a folded layer.
+  - *Classification Table:* Class 1A (strongly convergent, thinned limbs), Class 1B (parallel, $t$ constant), Class 1C (weakly convergent), Class 2 (similar, $T$ constant, parallel isogons), Class 3 (divergent).
+  - *Mechanical Significance:* Distinguishing active buckling (Class 1B) from passive amplification and flattening (Classes 1C, 2, 3) in orogenic belts.
+- **Next-Attempt Drill (5 Min):** Redraw the Ramsay dip-isogon profile for a concentric fold (1B) vs a similar fold (Class 2) and write out the exact thickness equations.
+
+---
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80
+
+```json
+{"status":"rated","paper":"GEOL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

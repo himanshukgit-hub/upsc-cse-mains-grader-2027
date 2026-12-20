@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text, formulas, and working notes (`Yes`).
+2. **Question Available:** Prompt contains full question text (`Yes`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and candidate answer is fully finished (`Yes`).
+4. **Topic Match:** Asked = Capital Budgeting (NPV, IRR, Fisher's Crossover, MIRR, Scale/Timing Conflict, Indian PPP) | Answer = Exact computations, Fisher's Crossover, MIRR, Fisher's Separation Theorem, and Indian infrastructure PPP relevance (`Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper I, Section B (Financial Management — Capital Budgeting)
+- **Topic:** Mutually Exclusive Projects, NPV, IRR, Fisher's Crossover Rate, MIRR, Scale Conflict, Indian PPP
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Compute, Resolve Conflict, and Note Relevance
+- **Audit:** Exceptional computational precision, clean working notes, flawless use of Fisher's Separation Theorem and MIRR, backed by Indian infrastructure PPP context.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **11.0 / 15** *(Topper-Grade)*
+- **Breakdown:** 
+  - Format & Statement: 3.0 / 3.0
+  - Intermediate Working Notes & Computations: 6.0 / 6.0
+  - Theoretical Resolution & Crossover: 2.0 / 3.0
+  - Indian PPP / Contemporary Context: 0.0 / 3.0 *(Candidate briefly touched NHAI/HAM, but omitted explicit quantitative capital rationing / Profitability Index application or RADR mechanics in Indian PPPs)*
+- **Tags Applied:** None (Exemplar script meeting Topper-Grade benchmarks).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Computations:** The candidate immediately establishes PVFs at $10\%$ WACC and presents clean working notes for both Project A and Project B. NPV ($+14.05\text{ L}$ vs $+18.18\text{ L}$), IRR ($21.24\%$ vs $15.36\%$), and MIRR computations are mathematically sound and free of arithmetic slips.
+- **Fisher's Crossover & Conflict Resolution:** The incremental cash flow derivation $(B - A) = (-100, -40, +170)$ and the exact crossover rate computation ($11.91\%$) are executed flawlessly. The candidate correctly invokes **Fisher's Separation Theorem** to explain why NPV takes precedence over IRR when scale disparity exists.
+- **Indian Infrastructure PPP Context:** Connects back-ended cash flows to National Highways Authority of India (NHAI) Hybrid Annuity Model (HAM) projects, demonstrating strong conceptual integration of academic finance with Indian economic reality.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Profitability Index (PI):** Under capital rationing, explicitly stating $PI_A = 114.05/100 = 1.14$ vs $PI_B = 218.18/200 = 1.09$ would have strengthened the scale-disparity analysis.
+2. **RADR & Certainty Equivalent:** Mentioning Risk-Adjusted Discount Rates (RADR) for traffic-risk uncertainty in BOT/HAM highway projects.
+3. **Modified Internal Rate of Return (MIRR) Formula:** Stating the explicit formula $MIRR = \left( \frac{FV_{inflows}}{PV_{outflows}} \right)^{1/n} - 1$ instead of just values.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always state the Profitability Index (PI) alongside NPV when evaluating mutually exclusive projects of unequal size under capital rationing.
+  2. Format the crossover rate calculation explicitly by setting $NPV_A(r) = NPV_B(r)$ before deriving $r^*$.
+  3. Expand the Indian infrastructure PPP paragraph to include toll-revenue risk and government support mechanisms (VGF — Viability Gap Funding).
+- **Format / Model Upgrade:** Present the summary comparison in a structured 4-column matrix: `Metric | Project A | Project B | Preferred Choice (Fisher's Criterion)`.
+- **5-Min Drill:** Re-verify incremental cash flow sign convention for Fisher's crossover: $(B - A) \implies (-200 - (-100), 40 - 80, 220 - 50) = (-100, -40, +170)$. Set $NPV_{B-A} = 0 \implies -100 - \frac{40}{1+r} + \frac{170}{(1+r)^2} = 0$, solving via quadratic formula for $r^* = 11.91\%$.
+
+---
+
+JSON Math Check: Final_Score=11.0, Max=15 -> target_r = (11.0 / 15) * 4 = 2.9333 (rounded to 2 decimal places: 2.93).
+
+```json
+{"status":"rated","paper":"COMM-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.93},{"criterion":"accuracy","weight":20,"rating":2.93},{"criterion":"analysis","weight":25,"rating":2.93},{"criterion":"evidence","weight":15,"rating":2.93},{"criterion":"clarity","weight":10,"rating":2.93},{"criterion":"synthesis","weight":5,"rating":2.93}]}
+```

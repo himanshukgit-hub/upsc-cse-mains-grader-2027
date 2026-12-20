@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text / typed submission (`Yes/No`): `No` (readable text).
+2. **Question Available:** Prompt contains `"not available"` or `"not known"` (`Yes/No`): `No`.
+3. **Complete Submission:** Prompt has `"This is the complete submission."` (`3a`) and ends cleanly (`3b`)? `3a = Yes`, `3b = Yes`.
+4. **Topic Match & Fabrication Guard (`off_topic`):**
+   - Asked: `Derive the energy eigenvalues of a 1D quantum harmonic oscillator using operator algebra (Paper II, Quantum Mechanics).`
+   - Answer: `Discussion of the Calvin-Benson cycle in photosynthesis, RuBisCO, RuBP, and 3-phosphoglycerate (Biology / Botany).`
+   - **Match = No.** (Completely unrelated subject / biological pathway).
+   - **Action:** Since `Match = No`, trigger Off-Topic Guardrail: stop grading, skip steps 1–5, award `0 / 15`, and emit the mandatory all-zero JSON block.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Paper II, Section A (Quantum Mechanics)
+- **Topic:** 1D Quantum Harmonic Oscillator via Operator Algebra
+- **Max Marks:** `15M`
+- **Candidate Input Audit:** Completely off-topic (Plant Physiology / Botany answer provided instead of Quantum Mechanics). FBDs, operators, wavefunctions, and commutators are entirely missing.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15.0` (Off-Topic / Zero Band)
+- **Step-Marking Breakdown:**
+  - Setup & Operator Definition (`0.0 / 3.0`)
+  - Ladder Operator Commutator & Hamiltonian Factorization (`0.0 / 6.0`)
+  - Ground State Energy & Eigenvalue Spectrum (`0.0 / 6.0`)
+- **Tags:** `[Fatal Conceptual / Fabricated Law]` (Off-topic subject matter mismatch).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Subject Mismatch:** The candidate has written an essay on the Calvin-Benson cycle in photosynthesis, which belongs to Botany / Biology Optional, whereas the question explicitly asks for the derivation of quantum harmonic oscillator energy eigenvalues using ladder/annihilation-creation operator algebra in Quantum Mechanics.
+- **Physics Rigor:** Zero physics content is present. No Hamiltonian $H = \frac{p^2}{2m} + \frac{1}{2}m\omega^2 x^2$, no dimensionless operators $a$ and $a^\dagger$, and no commutation relation $[a, a^\dagger] = 1$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To answer this 15M question correctly using operator algebra:
+1. **Hamiltonian Setup:** Write the 1D quantum harmonic oscillator Hamiltonian:
+   $$H = \frac{p^2}{2m} + \frac{1}{2}m\omega^2 x^2$$
+2. **Ladder Operators Definition:** Define annihilation and creation operators:
+   $$a = \sqrt{\frac{m\omega}{2\hbar}} \left( x + \frac{i}{m\omega} p \right), \quad a^\dagger = \sqrt{\frac{m\omega}{2\hbar}} \left( x - \frac{i}{m\omega} p \right)$$
+3. **Commutator Relation:** Using $[x, p] = i\hbar$, evaluate:
+   $$[a, a^\dagger] = 1$$
+4. **Rewrite Hamiltonian:** Express $H$ in terms of the number operator $N = a^\dagger a$:
+   $$H = \hbar\omega \left( a^\dagger a + \frac{1}{2} \right) = \hbar\omega \left( N + \frac{1}{2} \right)$$
+5. **Eigenvalue Spectrum:** Applying $H$ to number eigenstates $|n\rangle$ where $N|n\rangle = n|n\rangle$ ($n = 0, 1, 2, \dots$):
+   $$E_n = \left( n + \frac{1}{2} \right) \hbar\omega$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully verify the question paper section and prompt before writing answers to prevent cross-subject mix-ups.
+  2. Master operator definitions $a, a^\dagger$ and the canonical commutation relation $[x, p] = i\hbar$.
+  3. Clearly show the factorization of the Hamiltonian into $H = \hbar\omega(a^\dagger a + 1/2)$.
+- **Full-Marks Blueprint:** Define $H$ $\to$ Define $a, a^\dagger$ $\to$ Derive $[a, a^\dagger] = 1$ $\to$ Express $H = \hbar\omega(N + 1/2)$ $\to$ State ground state condition $a|0\rangle = 0$ $\to$ Obtain $E_n = (n + 1/2)\hbar\omega$ and box final result.
+- **Next-Attempt Drill (5 Min):** Write down the definitions of $a$ and $a^\dagger$, compute $[a, a^\dagger]$ explicitly in 3 lines, and substitute into $H$.
+
+---
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

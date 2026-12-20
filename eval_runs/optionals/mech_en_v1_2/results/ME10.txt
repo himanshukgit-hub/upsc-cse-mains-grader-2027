@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** Clear text submission. (`Pass`)
+- **Question Available (`unresolved - missing question`):** Question and candidate answer are fully provided. (`Pass`)
+- **Complete Submission (`pending - incomplete submission`):** `"This is the complete submission."` is explicitly stated. (`Pass`)
+- **Topic Match & Fabrication Guard (`off_topic`):** 
+  - Asked = Thin cylindrical pressure vessel (Hoop stress, longitudinal stress, volumetric strain)
+  - Answer = Thin cylindrical pressure vessel (Hoop stress, longitudinal stress, volumetric strain)
+  - Match = Yes. (`Pass`)
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (SOM / Mechanics of Deformable Bodies)
+- **Topic:** Thin-Walled Pressure Vessels & Generalized Hooke's Law / Volumetric Strain
+- **Marks:** 15M
+- **Directive:** Determine hoop stress, longitudinal stress, and volumetric strain.
+- **Audit:** All parameters correctly identified ($d = 1000\text{ mm}$, $t = 10\text{ mm}$, $p = 2.0\text{ MPa}$, $E = 200\text{ GPa}$, $\nu = 0.30$). Thin shell condition $d/t = 100 > 20$ explicitly verified. Formulas and numerical calculations for stresses and volumetric strain are correct. Boxed final answers present with proper SI units.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `13.5 / 15` *(Topper Tier 5)*
+- **Breakdown:** Setup & Verification: `2.5/2.5` | Stress Calculations: `5.0/5.0` | Volumetric Strain Derivation/Substitution: `4.5/5.0` | Units & Boxing: `1.5/2.5` (minor deduction for directly stating volumetric strain formula without intermediate generalized Hooke's law expansion steps)
+- **Tags:** `[Topper Tier]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Geometry & Thin Shell Check:** $d/t = 1000/10 = 100 > 20$, satisfying the thin-walled cylinder assumption. Setup is rigorous.
+2. **Hoop Stress ($\sigma_h$) & Longitudinal Stress ($\sigma_l$):**
+   - $\sigma_h = \frac{pd}{2t} = \frac{2.0 \times 1000}{2 \times 10} = 100\text{ MPa}$ (Correct).
+   - $\sigma_l = \frac{pd}{4t} = \frac{2.0 \times 1000}{4 \times 10} = 50\text{ MPa}$ (Correct).
+3. **Volumetric Strain ($\varepsilon_v$):**
+   - Candidate uses $\varepsilon_v = \frac{pd}{4Et}(5 - 4\nu)$.
+   - Substituting values: $\frac{2.0 \times 1000}{4 \times 200,000 \times 10}(5 - 4(0.30)) = 0.00025 \times 3.8 = 9.5 \times 10^{-4}$ (Correct).
+   - *Critique:* To achieve absolute Topper status (`14.5+`), showing the intermediate steps starting from generalized Hooke's law ($\varepsilon_h = \frac{\sigma_h - \nu\sigma_l}{E}$, $\varepsilon_l = \frac{\sigma_l - \nu\sigma_h}{E}$, and $\varepsilon_v = 2\varepsilon_h + \varepsilon_l$) adds structural clarity.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Generalized Hooke's Law Expansion for Volumetric Strain:**
+  $$\varepsilon_h = \frac{1}{E}(\sigma_h - \nu \sigma_l) = \frac{pd}{4Et}(2 - \nu)$$
+  $$\varepsilon_l = \frac{1}{E}(\sigma_l - \nu \sigma_h) = \frac{pd}{4Et}(1 - 2\nu)$$
+  $$\varepsilon_v = 2\varepsilon_h + \varepsilon_l = \frac{pd}{4Et}[2(2 - \nu) + (1 - 2\nu)] = \frac{pd}{4Et}(5 - 4\nu)$$
+- **Numerical Evaluation:**
+  $$\varepsilon_v = \frac{2.0 \times 1000}{4 \times 200000 \times 10}(5 - 4(0.3)) = 9.5 \times 10^{-4}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Explicit Derivation:** Always derive $\varepsilon_v$ from principal strains ($\varepsilon_h, \varepsilon_l$) rather than quoting the direct formula to earn complete step credit.
+2. **Free-Body Diagram (FBD):** Draw a longitudinal and transverse cutaway of the thin cylinder showing internal fluid pressure $p$ and resisting membrane forces $\sigma_h, \sigma_l$.
+3. **Dimensionless Check:** Verify that strain is dimensionless and stress units are consistent (`MPa` = $\text{N/mm}^2$).
+
+JSON Math Check: Final_Score=13.5, Max=15 -> target_r=(13.5/15)*4 = 3.60
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.60},{"criterion":"accuracy","weight":20,"rating":3.60},{"criterion":"analysis","weight":25,"rating":3.60},{"criterion":"evidence","weight":15,"rating":3.60},{"criterion":"clarity","weight":10,"rating":3.60},{"criterion":"synthesis","weight":5,"rating":3.60}]}
+```

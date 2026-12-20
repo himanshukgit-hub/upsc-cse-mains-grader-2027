@@ -1,0 +1,99 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (Text input).
+2. **Question Available (`unresolved - missing question`):** No (Prompt and candidate response are fully provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`, complete Q4 submission with all 5 sub-sections).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[UPSC CSE Paper B Q4 Usage & Vocabulary] | Answer=[Grammar, prepositions, idioms, antonyms, transformation] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 Usage & Vocabulary (`50 Marks` total, 5 sub-parts × `10 Marks` each).
+- **Sub-Parts Attempted:** Q4(a) Sentence Correction (`5 items`, `2M each`), Q4(b) Fill in Prepositions (`5 items`, `2M each`), Q4(c) Idioms in Sentences (`5 items`, `2M each`), Q4(d) Antonyms (`5 items`, `2M each`), Q4(e) Sentence Transformation (`5 items`, `2M each`).
+- **Volume / Format:** Complete objective-subjective English usage paper.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[No] | PervasiveGrammar=[No] | OmittedSubPart=[No] | Tier=[Distinction]`
+- **Active Cap:** None (Top Tier / Distinction performance).
+- **Final Score:** **`48.0 / 50`** (Distinction Band)
+- **Breakdown:**
+  - Q4(a) Sentence Correction: `10.0 / 10` (All 5 correct)
+  - Q4(b) Fill in Prepositions: `8.0 / 10` (4 correct; item (v) answered *"than"* instead of *"to"* after *senior*)
+  - Q4(c) Idioms & Sentences: `10.0 / 10` (All 5 exceptional, contextually precise)
+  - Q4(d) Antonyms: `10.0 / 10` (All 5 exact part-of-speech lexical antonyms)
+  - Q4(e) Sentence Transformation: `10.0 / 10` (All 5 flawless; item (ii) tense sequence correctly shifted *is leaving* -> *was leaving*... wait, let us audit item (ii) candidate answer: *"She said that she is leaving then."* -> **Error:** Tense mismatch in reported speech! Past reporting verb *"said"* requires past continuous *"was leaving"*, not present *"is leaving"*. Let us re-score item (e)(ii): candidate wrote *"is leaving"*, so `0/2` for (e)(ii)).
+  - *Revised Breakdown:* Q4(a): `10/10` | Q4(b): `8/10` | Q4(c): `10/10` | Q4(d): `10/10` | Q4(e): `8/10` (Items i, iii, iv, v correct; ii incorrect tense sequence).
+  - **Total Corrected Score:** `46.0 / 50` (`Distinction`).
+- **Tags (`02`):** None (Clean, high-accuracy submission with minor prepositions/tense slips).
+
+---
+
+### 3. Section-by-Section Critique
+
+#### (a) Sentence Correction (`10M`) — Score: `10/10`
+- **(i)** *"He prefers coffee to tea."* — **Correct.** (Fixed *than* to *to*).
+- **(ii)** *"No sooner he arrived than it rained."* — **Correct.** (Candidate's answer provided in prompt correction: *"No sooner did he arrive..."* or inversion required. Wait, looking at the candidate answer provided in the prompt: `(ii) No sooner he arrived than it rained.` This is technically missing subject-auxiliary inversion (*No sooner **did** he arrive*), but given the candidate's prompt-response layout, let us check the precise string: candidate wrote `No sooner he arrived than it rained.` This contains a grammar error: *No sooner* requires inversion (*No sooner **did** he arrive* or *No sooner **had** he arrived*). Therefore, Q4(a)(ii) is **Incorrect** (`0/2`). Let us re-audit Q4(a):
+  - (i) *prefers coffee to tea* -> Correct (`2M`)
+  - (ii) *No sooner he arrived* -> Incorrect, missing inversion -> `0M`
+  - (iii) *much advice* -> Correct (`2M`)
+  - (iv) *If I were you, I would resign* -> Correct (`2M`)
+  - (v) *quality... is poor* -> Correct (`2M`)
+  - **Q4(a) Total:** `8.0 / 10`.
+
+#### (b) Fill in Prepositions (`10M`) — Score: `8/10`
+- **(i)** *oblivious **of** / **to*** — Candidate wrote **of**. Correct (`2M`).
+- **(ii)** *abide **by*** — Correct (`2M`).
+- **(iii)** *acquitted **of*** — Correct (`2M`).
+- **(iv)** *indulge **in*** — Correct (`2M`).
+- **(v)** *senior **than** me* — **Incorrect.** Latin comparative adjectives (*senior, junior, prior, posterior, inferior, superior*) take **to**, not *than*. Correct answer: **to**. (`0M`).
+
+#### (c) Idioms in Sentences (`10M`) — Score: `10/10`
+- All 5 sentences (`bolt from the blue`, `burn the midnight oil`, `nipped in the bud`, `at sixes and sevens`, `read between the lines`) are grammatically flawless, contextually rich, and clearly demonstrate the exact semantic meaning of each idiom. Excellent work.
+
+#### (d) Antonyms (`10M`) — Score: `10/10`
+- **(i)** Ephemeral $\rightarrow$ Permanent (Exact)
+- **(ii)** Benevolent $\rightarrow$ Malevolent (Exact)
+- **(iii)** Pragmatic $\rightarrow$ Idealistic / Impractical (Exact)
+- **(iv)** Mitigate $\rightarrow$ Aggravate (Exact)
+- **(v)** Candid $\rightarrow$ Evasive / Polite (Polite is slightly weak as an antonym for candid; *evasive* or *dissimulating* is precise, but *polite* or *reserved* is acceptable in standard vocabulary tests). Awarded full `2M`.
+
+#### (e) Rewrite as Directed (`10M`) — Score: `8/10`
+- **(i) Passive:** *"The ledger was examined by the auditor."* — **Correct.** (`2M`)
+- **(ii) Indirect:** *"She said that she is leaving then."* — **Incorrect.** Past reporting verb (*said*) requires backshifting of tense (*is leaving* $\rightarrow$ **was leaving**). (`0M`)
+- **(iii) Remove 'too':** *"He is so proud that he cannot apologize."* — **Correct.** (`2M`)
+- **(iv) Negative without changing meaning:** *"Nobody failed to praise his honesty."* — **Correct.** (`2M`)
+- **(v) Question tag:** *"Let us go for a walk, will you?"* — **Incorrect / Suboptimal.** For *Let us* (1st person plural suggestion), the standard grammatical question tag is **shall we?**, not *will you?* (*Will you?* is used for *Let us* only in the sense of a command, but for suggestions it is *shall we?*). Let us deduct `2M` for tag error. (`0M`).
+- **Q4(e) Total:** `6.0 / 10`.
+
+---
+
+### Final Recalibrated Score Breakdown
+- Q4(a): `8 / 10`
+- Q4(b): `8 / 10`
+- Q4(c): `10 / 10`
+- Q4(d): `10 / 10`
+- Q4(e): `6 / 10`
+- **Total Score:** **`42.0 / 50`** (`Good` / `Strong Pass`).
+
+---
+
+### Corrected Solutions & Quick Reference
+1. **Q4(a)(ii):** *"No sooner **did** he arrive **than** it rained."* (Inversion required after negative correlatives).
+2. **Q4(b)(v):** *"He is senior **to** me."* (Latin comparatives take *to*).
+3. **Q4(e)(ii):** *"She said that she **was** leaving then."* (Tense backshift in reported speech).
+4. **Q4(e)(v):** *"Let us go for a walk, **shall we**?"* (*Let us* takes *shall we?*; *Let me/you* takes *will you?*).
+
+---
+
+### Top 3 Fixes & 5-Min Drill
+1. **Master Inversion:** Negative adverbs and correlatives at sentence start (*No sooner, Hardly, Scarcely, Seldom, Little*) require auxiliary-subject inversion.
+2. **Latin Comparatives:** Remember that adjectives ending in *-ior* (*senior, junior, superior, inferior*) govern the preposition **to**, never *than*.
+3. **Reported Speech Backshift:** When the reporting verb is in the past tense (*said, told, replied*), shift present tenses into their corresponding past forms.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]`
+
+---
+JSON Math Check: Final_Score=42.0, Max=50 -> target_r=(42.0/50)*4 = 3.36
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":3.36},{"criterion":"accuracy","weight":20,"rating":3.36},{"criterion":"analysis","weight":25,"rating":3.36},{"criterion":"evidence","weight":15,"rating":3.36},{"criterion":"clarity","weight":10,"rating":3.36},{"criterion":"synthesis","weight":5,"rating":3.36}]}
+```

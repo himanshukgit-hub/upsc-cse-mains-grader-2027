@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully readable typed input).
+2. **Question Available:** `No` (Question text is explicitly provided in the prompt).
+3. **Complete Submission:** `No` (The prompt states: *"This is the complete submission."*, but the candidate answer is truncated after the first paragraph describing NPM, completely omitting the contrast with New Public Service [NPS]).
+4. **Topic Match:** `Yes` (Directly addresses NPM vs. NPS).
+
+*Gate 3 Trigger:* The candidate answer stops abruptly after explaining NPM and completely omits the second half of the comparative prompt (New Public Service). Therefore, this is an incomplete submission under Sub-Part Ignored / Incomplete Answer guardrails.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper I, Section A (Administrative Theory / Evolution of Public Administration)
+- **Topic:** Paradigm Shift — New Public Management (NPM) vs. New Public Service (NPS)
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Contrast
+- **Sub-Parts:** (1) Explain New Public Management (NPM); (2) Contrast with New Public Service (NPS).
+- **Audit:** The candidate provides a solid, thinker-anchored introduction to NPM (Christopher Hood, Osborne & Gaebler, Public Choice, "steering not rowing", marketization), but **completely cuts off before addressing New Public Service (NPS)**. Word count is ~85 words (under-length), and the second mandatory half of the prompt is omitted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Incomplete Capped)*
+- **5-Dimension Breakdown:**
+  - Demand (25%): `0.8 / 2.5` *(Omits the NPS contrast entirely)*
+  - Accuracy (20%): `0.9 / 2.0` *(Accurate on NPM thinkers and tenets)*
+  - Analysis (25%): `0.5 / 2.5` *(No comparative dialectic or critique)*
+  - Evidence (15%): `0.6 / 1.5` *(Cites Hood and Osborne & Gaebler correctly)*
+  - Clarity (10%): `0.4 / 1.0` *(Abrupt truncation)*
+  - Synthesis (5%): `0.3 / 0.5` *(Missing P1 theoretical transition)*
+- **Tags:** `[Sub-Part Ignored / Imbalanced]`, `[Word-Limit / Time-Pressure Breach]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Body (NPM):** The opening correctly identifies Christopher Hood (1991) and Osborne & Gaebler (1992), anchoring NPM in market-based administrative reform, entrepreneurial government, and Public Choice theory. Terminology like "steering rather than rowing" and treating citizens as "customers" is precise.
+- **The Omitted Contrast (NPS):** The candidate stops mid-way. A complete 10-marker on this topic required contrasting NPM's *marketized, economic rationality* with Janet and Robert Denhardt's **New Public Service (NPS, 2003)**, which draws on democratic citizenship theory, discourse ethics, and organizational humanism (*"serve, not steer"*; citizens as owners/participants, not mere customers).
+- **Conclusion:** Entirely missing due to time/length truncation.
+
+---
+
+### 4. Missed High-Yield PubAd Additions
+1. **Janet & Robert Denhardt (*The New Public Service*, 2003):** The foundational counter-paradigm to NPM emphasizing democratic theory, community, and public interest over market efficiency.
+2. **Citizens vs. Customers Dilemma:** NPM's customer model reduces public administration to transactional exchange; NPS restores the citizen's role in governance co-creation.
+3. **Epistemic Roots:** Contrasting NPM's Public Choice / Managerialism with NPS's roots in critical theory, participatory democracy, and postmodern public administration.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave a sub-part or comparative prompt half-answered; divide your 150 words equally between both paradigms.*
+  2. *Introduce the Dennhardts' NPS counter-thesis immediately after defining NPM.*
+  3. *Conclude with a synthesis showing how modern governance (e.g., e-governance and social audits) blends NPM efficiency with NPS democratic engagement.*
+- **Topper Skeleton (150 Words):**
+  - **Para 1 (NPM - 60w):** Hood (1991), Osborne & Gaebler (1992); Public Choice, private-sector efficiency, customers, steering not rowing.
+  - **Para 2 (NPS Contrast - 60w):** Janet & Robert Denhardt (2003); critique of treating citizens as consumers; focus on *serving*, shared leadership, public interest, and democratic citizenship.
+  - **Para 3 (Synthesis - 30w):** Balancing entrepreneurial agility (NPM) with equity and accountability (NPS).
+- **Next-Attempt Drill (5 Min):** Rewrite this 10-marker in exactly 150 words, ensuring 70 words are dedicated to defining NPM and 70 words to contrasting it with NPS, ending with a 10-word synthetic conclusion.
+
+---
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"PUBAD-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

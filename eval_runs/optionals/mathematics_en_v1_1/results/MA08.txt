@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Typed text provided).
+- **Gate 2 (Question Available):** `No` (Question text fully available).
+- **Gate 3 (Complete Submission):** `Yes` (`This is the complete submission.` statement verified).
+- **Gate 4 (Topic Match):** `Yes` (`Asked = Vector Analysis / Green's Theorem | Answer = Vector Analysis / Green's Theorem | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section B (Vector Analysis / Integral Theorems).
+- **Topic:** Vector Calculus — Verification of Green's Theorem in the plane.
+- **Marks:** `15M`.
+- **Directive:** *Verify Green's Theorem* (requires explicit computation of BOTH Line Integral LHS and Double Integral RHS).
+- **Audit:** The candidate correctly identified $M$ and $N$, stated Green's theorem, computed partial derivatives ($\frac{\partial N}{\partial x} = -6y$, $\frac{\partial M}{\partial y} = -16y$), evaluated $\frac{\partial N}{\partial x} - \frac{\partial M}{\partial y} = 10y$, determined region bounds ($0 \le x \le 1, x^2 \le y \le \sqrt{x}$), and evaluated the double integral RHS to $\frac{3}{2}$. **However, the candidate completely omitted the line integral (LHS) $\oint_C (M\,dx + N\,dy)$ evaluation along the boundary $C = C_1 \cup C_2$.**
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 15` *(Tier 2: Capped / Omitted Sub-Part)*
+- **Step-Marking Breakdown:**
+  - Theorem statement & partial derivatives setup: `3.0 / 3.0`
+  - Double integral setup (bounds & integrand $10y$): `3.0 / 3.0`
+  - Double integral evaluation (RHS $= 3/2$): `1.0 / 1.0`
+  - Line integral evaluation (LHS $\oint_C$) & comparison verification: `0.0 / 8.0` *(Omitted)*
+- **Tags (`03`):** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Hypothesis & Setup Check:** Candidate correctly states Green's Theorem for a positively oriented, piecewise smooth, simple closed curve $C$ bounding region $R$. The partial derivatives are continuous on $R$, satisfying theorem hypotheses.
+2. **Double Integral (RHS) Evaluation:** 
+   $$\frac{\partial N}{\partial x} - \frac{\partial M}{\partial y} = \frac{\partial}{\partial x}(4y - 6xy) - \frac{\partial}{\partial y}(3x^2 - 8y^2) = -6y - (-16y) = 10y$$
+   Bounds: $x^2 \le y \le \sqrt{x}$ for $0 \le x \le 1$.
+   $$\int_0^1 \int_{x^2}^{\sqrt{x}} 10y\,dy\,dx = \int_0^1 \left[ 5y^2 \right]_{x^2}^{\sqrt{x}} dx = 5 \int_0^1 (x - x^4)dx = 5 \left[ \frac{x^2}{2} - \frac{x^5}{5} \right]_0^1 = 5 \left(\frac{3}{10}\right) = \frac{3}{2}$$
+   *RHS evaluation is completely correct.*
+3. **Line Integral (LHS) Omission:** The prompt explicitly instructs to **Verify** Green's Theorem. Verification requires evaluating **both sides independently** and showing LHS $=$ RHS. Stopping after evaluating the double integral means only half the problem is solved, triggering the mandatory `[Omitted Sub-Part]` cap (`≤ 7.5/15`).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To fully *verify* Green's theorem, we must evaluate the line integral $\oint_C (3x^2 - 8y^2)\,dx + (4y - 6xy)\,dy$ along $C = C_1 \cup C_2$:
+- **Path $C_1$:** Along parabola $y = x^2$ from $(0,0)$ to $(1,1)$. Parametrize by $x = t, y = t^2$ ($0 \le t \le 1$), $dx = dt, dy = 2t\,dt$:
+  $$\int_{C_1} = \int_0^1 \left[ (3t^2 - 8t^4)(1) + (4t^2 - 6t^3)(2t) \right] dt = \int_0^1 (3t^2 - 8t^4 + 8t^3 - 12t^4)dt$$
+  $$= \int_0^1 (3t^2 + 8t^3 - 20t^4)dt = \left[ t^3 + 2t^4 - 4t^5 \right]_0^1 = 1 + 2 - 4 = -1$$
+- **Path $C_2$:** Along curve $y = \sqrt{x}$ from $(1,1)$ back to $(0,0)$. Parametrize by $x = t, y = \sqrt{t}$ ($1 \ge t \ge 0$), $dx = dt, dy = \frac{1}{2\sqrt{t}}dt$:
+  $$\int_{C_2} = \int_1^0 \left[ (3t - 8t)(1) + (4\sqrt{t} - 6t\sqrt{t})\left(\frac{1}{2\sqrt{t}}\right) \right] dt$$
+  $$= \int_1^0 \left[ -5t + 2 - 3t \right] dt = \int_1^0 (2 - 8t)dt = \left[ 2t - 4t^2 \right]_1^0 = 0 - (2 - 4) = +2$$
+  *(Wait, re-orienting $C_2$ from $(1,1)$ to $(0,0)$ counter-clockwise: lower curve is $y=x^2$ traversed $0 \to 1$, upper curve is $y=\sqrt{x}$ traversed $1 \to 0$. Let's compute precisely: along $y=\sqrt{x}$ from $(1,1)$ to $(0,0)$, $x$ goes from $1$ to $0$.)*
+  $$\int_{C_2} = \int_1^0 \left[ (3x^2 - 8x)(1) + (4\sqrt{x} - 6x\sqrt{x})\left(\frac{1}{2\sqrt{x}}\right) \right] dx$$
+  $$= \int_1^0 (3x^2 - 8x + 2 - 3x) dx = \int_1^0 (3x^2 - 11x + 2) dx = \left[ x^3 - \frac{11}{2}x^2 + 2x \right]_1^0$$
+  $$= 0 - \left( 1 - \frac{11}{2} + 2 \right) = - \left( -\frac{5}{2} \right) = +\frac{5}{2}$$
+- **Total LHS:**
+  $$\oint_C = \int_{C_1} + \int_{C_2} = -1 + \frac{5}{2} = \frac{3}{2}$$
+- **Conclusion:** LHS $=$ RHS $= \frac{3}{2}$. Green's theorem is verified.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never stop at evaluating just one side when a prompt asks to *"Verify"* a integral theorem (Green, Gauss, or Stokes).
+  2. Clearly split the boundary $C$ into its constituent smooth paths ($C_1$ and $C_2$) and state their parametrization domains explicitly.
+  3. Ensure line integral orientation matches the positive (counter-clockwise) orientation of the region $R$.
+- **Full-Marks Blueprint:**
+  1. State Green's Theorem hypothesis and formula.
+  2. Compute double integral RHS and box result ($3/2$).
+  3. Parametrize $C_1$ ($y=x^2$) and $C_2$ ($y=\sqrt{x}$) with correct orientation bounds.
+  4. Evaluate line integral LHS, sum parts, and match with RHS ($3/2 = 3/2$).
+- **Next-Attempt Drill (5 Min):** Re-solve this exact problem on paper, deliberately forcing yourself to evaluate the line integral along $C_1$ and $C_2$ to master parametrization of radical and parabolic boundaries.
+
+---
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.8667
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass.
+2. **Question Available:** Pass.
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked = *Capital Asset Pricing Model (CAPM) and its role in estimating a firm's cost of equity (Paper I, Financial Management)*.
+   - Answer = *Plate tectonics, lithosphere, asthenosphere, convergent oceanic-continental margins, subduction, Andes*.
+   - Match = **No**. (Completely unrelated geographical/geological topic).
+   - Action: Trigger `off_topic` protocol. Score = `0.0 / 10`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management).
+- **Topic:** Capital Asset Pricing Model (CAPM) & Cost of Equity.
+- **Marks / Word Limit:** `10M` / `150 words`.
+- **Directive:** Explain.
+- **Sub-Parts:** 1. Explain CAPM; 2. Role in estimating cost of equity ($k_e$).
+- **Match Status:** `Match = No` (Severe Off-Topic / Irrelevant Subject Matter).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10`
+- **Breakdown:** Demand: `0/2.5` | Accuracy: `0/2` | Analysis: `0/2.5` | Evidence: `0/1.5` | Clarity: `0/1` | Synthesis: `0/0.5`
+- **Tags:** `[Off-Topic / Zero]`, `[Generic MBA / GS-Essay Trap]`, `[Sub-Part Ignored]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro / Body / Conclusion:** The candidate has mistakenly submitted a General Studies (Geography) answer on **Plate Tectonics** instead of Financial Management principles. There is zero mention of financial markets, risk-free rates, beta ($\beta$), market risk premium, or the cost of equity ($k_e$). 
+
+---
+
+### 4. Missed High-Yield Additions
+- CAPM formula: $k_e = R_f + \beta(R_m - R_f)$.
+- Components: Risk-free rate ($R_f$), systematic risk coefficient ($\beta$), market risk premium ($R_m - R_f$).
+- Link to **WACC** and **Corporate Finance** valuation (*Modigliani-Miller / Fisher Separation*).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+1. **Top 3 Fixes:** 
+   - Verify question paper code and section mapping before writing.
+   - Memorize core financial equations ($k_e = R_f + \beta(R_m - R_f)$).
+   - Integrate institutional context (SEBI/RBI, capital market lines).
+2. **Matrix / Quant Blueprint:** CAPM Security Market Line (SML) graph plotting Beta on the X-axis against Expected Return on the Y-axis.
+3. **5-Min Drill:** Define CAPM assumptions, write the exact mathematical expression, explain beta as systematic risk, and show its application in calculating WACC for capital budgeting.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.00
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

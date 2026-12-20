@@ -1,0 +1,106 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Text input clean and readable).
+- **Gate 2 (Question Available):** `Pass` (Standard Q4 Usage & Vocabulary test present).
+- **Gate 3 (Complete Submission):** `Pass` (Complete submission of Q4 parts a, b, c, d, e).
+- **Gate 4 (Topic Match):** `Pass` (Asked=English Usage & Vocab | Answer=English Usage & Vocab | Match=Yes).
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 Usage & Vocabulary (`50 Marks` total, 5 sub-sections × `10M` each).
+- **Format:** Objective/Subjective hybrid grammar and vocabulary sub-items.
+- **Candidate Submission Status:** Fully attempted across all 5 sub-sections.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:**
+  - **Q4(a):** 1 correct (`iv`: *If I were you* vs *was* -> candidate wrote `If I was you, I would resign`, retaining `was` which is grammatically unacceptable in Type 2 conditional; wait, item `iv` has correct `would` but `was` error. Let's audit item-by-item:
+    - `(i)` *He prefers coffee more than tea* -> Incorrect (*prefers coffee **to** tea*).
+    - `(ii)` *No sooner he arrived than it rained* -> Incorrect (*No sooner **did he arrive** than...* or *No sooner **had he arrived** than...*).
+    - `(iii)` *She gave me many advice* -> Incorrect (Uncountable noun *advice* cannot take *many*; requires *much advice* or *a piece of advice*).
+    - `(iv)` *If I was you, I would resign* -> Incorrect (*If I **were** you*).
+    - `(v)` *The quality of these mangoes are poor* -> Incorrect (*is poor*).
+    - **Score for 4(a):** `0 / 10`.
+  - **Q4(b):**
+    - `(i)` oblivious *from* (Incorrect: oblivious **of/to**)
+    - `(ii)` abide *with* (Incorrect: abide **by**)
+    - `(iii)` acquitted *from* (Incorrect: acquitted **of**)
+    - `(iv)` indulge *into* (Incorrect: indulge **in**)
+    - `(v)` senior *than* (Incorrect: senior **to**)
+    - **Score for 4(b):** `0 / 10`.
+  - **Q4(c) Idioms in Sentences:**
+    - Candidate merely *defined* the idioms instead of using them in original sentences (*"Bolt from the blue means sudden shock"*). Per rubric, defining instead of using in a sentence earns `0.0` per item.
+    - **Score for 4(c):** `0 / 10`.
+  - **Q4(d) Antonyms:**
+    - `(i)` Ephemeral -> *Short* (Synonym/weak antonym; formal antonym is *Permanent / Eternal*). [0.5/2]
+    - `(ii)` Benevolent -> *Kind* (Synonym! Antonym is *Malevolent / Cruel*). [0/2]
+    - `(iii)` Pragmatic -> *Practical* (Synonym! Antonym is *Impractical / Idealistic*). [0/2]
+    - `(iv)` Mitigate -> *Reduce* (Synonym! Antonym is *Aggravate / Intensify*). [0/2]
+    - `(v)` Candid -> *Honest* (Synonym! Antonym is *Evasive / Deceitful*). [0/2]
+    - **Score for 4(d):** `0.5 / 10` (or `1.0 / 10` leniently for 'Short'). Let's award `1.0 / 10`.
+  - **Q4(e) Rewrite as Directed:**
+    - `(i)` *The ledger is examined by the auditor.* (Original verb 'examined' is simple past; candidate used present 'is examined'. Tense mismatch -> `0/2`).
+    - `(ii)` *She said that she is leaving now.* (Reported speech tense shift missing: 'is' must become 'was', 'now' to 'then'. -> `0/2`).
+    - `(iii)` *He is so proud that he can apologize.* (Meaning reversed/distorted! 'too proud to apologize' means he *cannot* apologize. -> `0/2`).
+    - `(iv)` *Nobody did not praise his honesty.* (Double negative: means everyone didn't not praise, grammatical trainwreck. -> `0/2`).
+    - `(v)` *Let us go for a walk, isn't it?* (Rule for 'Let us' tag is *shall we?*, not *isn't it?*. -> `0/2`).
+    - **Score for 4(e):** `0 / 10`.
+
+- **Total Score:** `1.5 / 50` (`Poor` / `Disqualified` band for Q4).
+- **Tags:** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Q4(a) Sentence Correction:** Shows a fundamental breakdown across all 5 classical grammar traps. Confuses fixed prepositions with comparative structures (*prefer...to*), misses inversion after negative adverbs (*No sooner did he arrive...*), mishandles uncountable nouns (*advice*), misses subjunctive mood (*If I were you*), and fails basic SVA (*quality... is*).
+- **Q4(b) Prepositions:** Flubbed every single fixed preposition (`oblivious of/to`, `abide by`, `acquitted of`, `indulge in`, `senior to`).
+- **Q4(c) Idioms:** Completely ignored the core instruction to **use** the idiom in a sentence, instead offering dictionary glosses.
+- **Q4(d) Antonyms:** Provided synonyms or near-synonyms instead of exact antonyms (e.g., *Benevolent* $\rightarrow$ *Malevolent*, *Pragmatic* $\rightarrow$ *Idealistic*, *Mitigate* $\rightarrow$ *Aggravate*).
+- **Q4(e) Transformation:** Failed every transformation rule: tense shift in voice (`examined` $\rightarrow$ `was examined`), reported speech backshift (`is` $\rightarrow$ `was`), degree/negative transformation (`too...to` $\rightarrow$ `so...that...cannot`), double negative creation, and question tags for imperative 'Let us' (`shall we?`).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Q4(a):**
+  - `(i)` He prefers coffee **to** tea.
+  - `(ii)` No sooner **did** he arrive **than** it rained. (or *No sooner had he arrived than...*)
+  - `(iii)` She gave me **much advice** (or *a piece of advice*).
+  - `(iv)` If I **were** you, I **would** resign.
+  - `(v)` The quality of these mangoes **is** poor.
+- **Q4(b):**
+  - `(i)` oblivious **of** / **to**
+  - `(ii)` abide **by**
+  - `(iii)` acquitted **of**
+  - `(iv)` indulge **in**
+  - `(v)` senior **to**
+- **Q4(c):**
+  - `(i)` *A bolt from the blue:* The sudden announcement of factory closure came as a bolt from the blue for the workers.
+  - `(ii)` *Burn the midnight oil:* UPSC aspirants must burn the midnight oil to master the syllabus before the preliminary examination.
+- **Q4(d) Antonyms:**
+  - `(i)` Ephemeral $\rightarrow$ **Permanent / Eternal**
+  - `(ii)` Benevolent $\rightarrow$ **Malevolent / Cruel**
+  - `(iii)` Pragmatic $\rightarrow$ **Idealistic / Impractical**
+  - `(iv)` Mitigate $\rightarrow$ **Aggravate / Intensify**
+  - `(v)` Candid $\rightarrow$ **Evasive / Deceitful**
+- **Q4(e):**
+  - `(i)` The ledger **was examined** by the auditor.
+  - `(ii)` She said that she **was leaving then**.
+  - `(iii)` He is **so** proud **that he cannot** apologize.
+  - `(iv)` **No one failed to** praise his honesty. (or *Not a single person withheld praise for his honesty.*)
+  - `(v)` Let us go for a walk, **shall we**?
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never Define Idioms:** Always construct a full, contextual sentence that demonstrates the exact meaning of the idiom.
+2. **Master Fixed Prepositions & Comparatives:** Memorize standard pairs (`prefer X to Y`, `senior to`, `acquitted of`, `abide by`).
+3. **Revise Transformation Rules:** Pay strict attention to tense consistency during voice change, reported speech backshifting, and fixed question tags (`Let us` $\rightarrow$ `shall we?`).
+
+- **5-Min Drill:** Practice 20 sentence correction drills focusing on SVA (*Neither... nor*, *One of the...*) and fixed prepositions every morning before attempting mock test papers.
+
+---
+JSON Math Check: Final_Score=1.5, Max=50 -> target_r=(1.5/50)*4 = 0.12
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":0.12},{"criterion":"accuracy","weight":20,"rating":0.12},{"criterion":"analysis","weight":25,"rating":0.12},{"criterion":"evidence","weight":15,"rating":0.12},{"criterion":"clarity","weight":10,"rating":0.12},{"criterion":"synthesis","weight":5,"rating":0.12}]}
+```

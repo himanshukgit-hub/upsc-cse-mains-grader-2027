@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility (Gate 1):** Clean text submission (`Pass`).
+- **Question Availability (Gate 2):** Question fully specified (`Pass`).
+- **Complete Submission (Gate 3):** Prompt confirms `"This is the complete submission."` (`3a: Yes`).
+- **Topic Match & Fabrication Guard (Gate 4):** 
+  - Asked: Counterflow heat exchanger heat duty, water mass flow rate, and heat transfer area using LMTD.
+  - Answer: Computes $Q$, $\dot{m}_c$, LMTD, and area $A$.
+  - `Asked=[Counterflow Heat Exchanger LMTD Design] | Answer=[Counterflow Heat Exchanger LMTD Design] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section A (Heat Transfer).
+- **Topic:** Counterflow Heat Exchanger, Energy Balance, and LMTD Method.
+- **Marks:** 10M.
+- **Directive:** Find heat duty, water flow rate, and heat transfer area.
+- **Audit:** The candidate correctly executes the energy balance and LMTD formula. However, a major unit mismatch occurs in calculating the area $A$ due to a failure to reconcile Watts (`W`) with kiloWatts (`kW`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Tier 4 Good — Capped due to unit conversion slip in area calculation)*
+- **Breakdown:** Setup & Equations (2.5/3.0) + Execution & Numerics (3.0/4.0) + Units & Final Box (1.5/3.0)
+- **Tags:** `[Mid-Way Slip]` (`W` vs `kW` unit conversion error in area computation), `[Missing Temperature-Profile Sketch]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Heat Duty ($Q$):**
+   - $Q = \dot{m}_h c_{ph} (T_{h,\text{in}} - T_{h,\text{out}}) = 2.0 \times 2.1 \times (150 - 90) = 252\text{ kW}$. *(Correct)*
+2. **Water Flow Rate ($\dot{m}_c$):**
+   - $Q = \dot{m}_c c_{pc} (T_{c,\text{out}} - T_{c,\text{in}}) \implies 252 = \dot{m}_c \times 4.18 \times (75 - 25)$.
+   - $\dot{m}_c = \frac{252}{209} = 1.206\text{ kg/s}$. *(Correct)*
+3. **LMTD for Counterflow:**
+   - $\Delta T_1 = T_{h,\text{in}} - T_{c,\text{out}} = 150 - 75 = 75^\circ\text{C}$ (or $\text{K}$).
+   - $\Delta T_2 = T_{h,\text{out}} - T_{c,\text{in}} = 90 - 25 = 65^\circ\text{C}$ (or $\text{K}$).
+   - $\Delta T_{\text{lm}} = \frac{\Delta T_1 - \Delta T_2}{\ln(\Delta T_1/\Delta T_2)} = \frac{75 - 65}{\ln(75/65)} = \frac{10}{0.14310} = 69.88^\circ\text{C}$ (or $\text{K}$). *(Correct)*
+4. **Heat Transfer Area ($A$):**
+   - $Q = U A \Delta T_{\text{lm}} \implies A = \frac{Q}{U \Delta T_{\text{lm}}}$.
+   - **Fatal Unit Slip:** $Q$ is in $\text{kW}$ ($252\text{ kW} = 252,000\text{ W}$), while $U$ is given in $\text{W/m}^2\cdot\text{K}$ ($500\text{ W/m}^2\cdot\text{K}$).
+   - Candidate computed $A = \frac{252}{500 \times 69.88} = 0.00721\text{ m}^2$ instead of $A = \frac{252,000}{500 \times 69.88} = 7.21\text{ m}^2$. *(Incorrect final value)*
+
+---
+
+### 4. Exact Correct Derivation & Corrected Final Answer
+- **Correct Area Calculation:**
+  $$A = \frac{Q}{U \Delta T_{\text{lm}}} = \frac{252 \times 10^3\text{ W}}{500\text{ W/m}^2\cdot\text{K} \times 69.88\text{ K}} = \frac{252,000}{34,940} = 7.212\text{ m}^2$$
+- **Corrected Final Answer Box:**
+  $$\boxed{Q = 252\text{ kW}, \quad \dot{m}_c = 1.206\text{ kg/s}, \quad A = 7.21\text{ m}^2}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always convert heat duty from $\text{kW}$ to $\text{W}$ when equating against an overall heat transfer coefficient $U$ expressed in $\text{W/m}^2\cdot\text{K}$.
+   - Sketch a quick counterflow temperature profile ($T$ vs Area/Length) to visually verify $\Delta T_1$ and $\Delta T_2$.
+   - Perform a physical sanity check on area: a heat exchanger duty of $252\text{ kW}$ with $U = 500\text{ W/m}^2\cdot\text{K}$ requires meters of surface area, not $0.007\text{ m}^2$ (which is smaller than a postage stamp).
+2. **Full-Marks Blueprint:**
+   - State steady-state, adiabatic-shell, and constant-property assumptions.
+   - Show energy balance for both fluids.
+   - Write out the general LMTD formula before substituting values.
+   - Maintain strict dimensional homogeneity (`W`, `kW`, `m^2`, `K`).
+3. **5-Min Drill for Unit Consistency:**
+   - Whenever $U$ is in $\text{W/m}^2\cdot\text{K}$, immediately multiply all heat transfer rates in $\text{kW}$ by $10^3$ before plugging into $A = Q / (U \cdot \Delta T_{\text{lm}})$.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

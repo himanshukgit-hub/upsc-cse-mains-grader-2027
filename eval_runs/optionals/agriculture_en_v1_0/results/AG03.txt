@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`Pass`)
+2. **Question Available:** No (`Pass`)
+3. **Complete Submission:** Yes (`Pass`)
+4. **Topic Match:** Asked = [Saline vs Sodic soils and chemical reclamation of sodic soils] | Answer = [Saline and sodic soil definitions and chemical reclamation] | Match = [Yes]
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Agriculture Paper I, Section A (Soil Science & Nutrient Management)
+- **Topic:** Saline vs Sodic Soils & Chemical Reclamation of Sodic Soils
+- **Marks/Limit:** 10 Marks / 150 Words
+- **Directive:** Differentiate / Explain
+- **Sub-Parts:** 2 Explicit Sub-Parts (1. Differentiate saline and sodic soils; 2. Explain chemical reclamation of sodic soils)
+- **Schematic & Cultivar/ICAR Audit:** Missing all chemical equations, missing CSSRI diagnostic thresholds, missing gypsum reaction mechanism, missing green manuring (*dhaincha*), and missing salt-tolerant cultivars (*CSR 30*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10.0` *(Low / Scientific Fabrication Tier)*
+- **Breakdown:** Demand: `0.3`, Accuracy: `0.2`, Analysis: `0.4`, Evidence: `0.2`, Clarity: `0.2`, Synthesis: `0.2` (Sum = `1.5`)
+- **Tags (`03`):** 
+  - `[Scientific / Cultivar Fabrication]` *(Completely inverted USDA/CSSRI thresholds for saline vs sodic soils; falsely claimed sodic soils have low pH/ECe and saline soils have high ESP/pH > 9.5).*
+  - `[Missing Mechanism / Breeding Scheme]` *(Omitted Schoonover gypsum requirement equation and $\text{Na}^+$ exchange chemistry).*
+  - `[Sub-Part Ignored / Imbalanced]` *(Failed chemical reclamation mechanism completely, substituting it with fabricated lime/gypsum instructions).*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Differentiation:** The candidate inverted the fundamental diagnostic thresholds established by the USDA and CSSRI (Central Soil Salinity Research Institute). Saline soils are correctly defined by $\text{ECe} > 4\text{ dS/m}$, $\text{ESP} < 15$, and $\text{pH} < 8.5$, whereas sodic (alkali) soils are defined by $\text{ECe} < 4\text{ dS/m}$, $\text{ESP} > 15$, and $\text{pH} > 8.5\text{--}10.5$. The candidate reversed every single parameter, stating saline soils have $\text{ESP} > 15$ and $\text{pH} > 9.5$ with $\text{ECe} < 4$, and that sodic soils have $\text{ECe} > 4$ and acidic $\text{pH} < 6.5$. This is a severe scientific inversion.
+- **Chemical Reclamation:** The explanation of sodic soil reclamation is factually incorrect and fabricated. Sodic soils require **Gypsum ($\text{CaSO}_4\cdot 2\text{H}_2\text{O}$)** to supply $\text{Ca}^{2+}$ ions that exchange with adsorbed $\text{Na}^+$ on the exchange complex ($\text{Na}_2\text{-Clay} + \text{CaSO}_4 \to \text{Ca-Clay} + \text{Na}_2\text{SO}_4$), followed by leaching. The candidate recommended lime ($\text{CaCO}_3$) for sodic soils (which is ineffective due to its insolubility at high pH > 8.5) and claimed pure saline soils require massive gypsum without water leaching, which contradicts basic soil chemistry.
+- **Conclusion:** Absent due to erroneous technical assertions.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **CSSRI Diagnostic Thresholds:** Precise $\text{ECe}$, $\text{ESP}$, $\text{pH}$, and $\text{SAR}$ ($\text{Sodium Adsorption Ratio} > 13$) criteria.
+2. **Clay Dispersion Physics:** Explanation of how exchangeable $\text{Na}^+$ causes double-layer expansion and clay deflocculation, destroying soil structure.
+3. **Reclamation Equation:** $\text{Na}_2\text{-Clay} + \text{CaSO}_4\cdot 2\text{H}_2\text{O} \to \text{Ca-Clay} + \text{Na}_2\text{SO}_4 + 2\text{H}_2\text{O}$.
+4. **Biological Amendments:** Integration of green manuring (*Sesbania aculeata* / *dhaincha*) producing $\text{CO}_2$ and organic acids to lower pH and solubilize native $\text{CaCO}_3$.
+5. **P1↔P2 Cultivar Bridge:** Mentioning CSSRI salt-tolerant varieties like *CSR 30* (rice) and *KRL 210* (wheat).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize exact USDA/CSSRI soil diagnostic thresholds (`Saline: ECe>4, ESP<15, pH<8.5` vs `Sodic: ECe<4, ESP>15, pH>8.5-10.5`).
+  2. Write out balanced chemical exchange equations for gypsum reclamation rather than generic prose.
+  3. Never confuse acid soil amendments (lime) with sodic soil amendments (gypsum).
+- **Topper Skeleton:**
+  - *Heading 1:* Diagnostic Parameters (Saline vs Sodic comparative table).
+  - *Heading 2:* Clay Deflocculation Mechanics in Sodic Soils ($\text{Na}^+$ hydration radius).
+  - *Heading 3:* Chemical Reclamation Pathway (Gypsum requirement calculation, $\text{Ca}^{2+}$-$\text{Na}^+$ exchange, leaching, *dhaincha* green manuring).
+  - *Heading 4:* P1↔P2 Crop Integration (*CSR 30* rice).
+- **5-Min Drill:** Write out the three-part CSSRI classification criteria (ECe, ESP, pH) 5 times from memory without inversion.
+
+---
+
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+
+```json
+{"status":"rated","paper":"AGRI-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.60},{"criterion":"accuracy","weight":20,"rating":0.60},{"criterion":"analysis","weight":25,"rating":0.60},{"criterion":"evidence","weight":15,"rating":0.60},{"criterion":"clarity","weight":10,"rating":0.60},{"criterion":"synthesis","weight":5,"rating":0.60}]}
+```

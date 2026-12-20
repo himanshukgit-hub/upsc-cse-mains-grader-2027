@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes, the prompt provides Question 8 (10 marks, 150 words): *"Highlight the key provisions of the Disaster Management (Amendment) Act, 2025. How would the amendment help strengthen the disaster management framework in the country?"*
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"developmental journey"`? Yes.
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** No (GS-III, 10M).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = Disaster Management (Amendment) Act, 2025 | Image Answer Topic = Triple Planetary Crisis (UNEP concept, climate change, biodiversity loss, pollution) | Match = **No**.
+   - **CRITICAL MISMATCH DETECTED:** The candidate's submitted answer in the attached images addresses an entirely different topic (**The Triple Planetary Crisis**, Question 7 from a mock test) while the user prompt specifically asked for **Disaster Management (Amendment) Act, 2025** (Question 8). 
+   - **Enforcing Off-Topic Protocol:** As per instruction, we ignore the images, apply an all-zero rating, and output the required zero JSON block.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Environment & Disaster Management)
+- **Topic Mismatch:** Asked Prompt Topic (*Disaster Management Amendment Act, 2025*) vs. Submitted Image Topic (*Triple Planetary Crisis*).
+- **Max Marks / Word Count:** 10 Marks / 150 words (Asked) | ~180 words written on an unrelated topic.
+- **Directive:** Highlight / How would (Examine / Discuss).
+- **Sub-Parts:** (1) Key provisions of DM Amendment Act, 2025; (2) Strengthening the DM framework.
+- **Visual Audit:** Clean cursive handwriting with boxed headings and numbered points, but addressing the wrong question entirely.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Severe Mismatch)* | Band: Zero
+- **5-Dimension Breakdown:** 
+  - Demand & Directive Fulfillment: `0/2.5`
+  - Content Depth & Accuracy: `0/2.5`
+  - Structure, Flow & Balance: `0/2.0`
+  - Presentation & Micro-Visuals: `0/1.5`
+  - Word Discipline & Administrative Temperament: `0/1.5`
+- **Pitfall Tags (`03`):** `[Syllabus Dumping]`, `[Directive Misread]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate defined the "Triple Planetary Crisis" (climate change, biodiversity loss, pollution) instead of addressing the statutory provisions of the Disaster Management (Amendment) Act, 2025.
+- **Body:** Details UNEP assessments, IPBES reports, and carbon cycles—none of which pertain to the statutory amendments empowering State/National Disaster Management Authorities, expanding mitigation funds, or institutionalizing urban disaster registries under the DM Act.
+- **Conclusion:** Concludes with India's Panchamrit targets (COP26), entirely missing the forward-looking administrative integration of disaster resilience.
+
+---
+
+### 4. Missed High-Yield Value Additions (for DM Amendment Act, 2025)
+- **Statutory Anchors:** Disaster Management Act 2005; 2025 Amendment establishing State Disaster Response Databases, augmenting urban flood mitigation authorities, and formalizing local-level risk assessments.
+- **Institutional Framework:** NDMA, SDMA, DDMA, NDRF, and NDRO.
+- **Global Standards:** Sendai Framework (2015–2030) Priority 1 (Understanding Disaster Risk) and Priority 3 (Investing in DRR for resilience).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Always verify question paper numbering against the answer booklet to prevent answering Q7 in place of Q8.
+  2. Ground GS-III answers in specific statutory provisions, acts, and institutional bodies rather than general environmental definitions.
+  3. Ensure strict alignment between the prompt's explicit demand and the drafted sub-headings.
+- **Model Upgrade (Quick Skeleton for DM Amendment Act, 2025):**
+  - *Intro:* Contextualize the shift from reactive relief to proactive risk mitigation under the DM Act.
+  - *Key Provisions:* Creation of statutory State/District Disaster Databases, formalizing urban flood management structures, and decentralized mitigation funding.
+  - *Strengthening Framework:* Enhances inter-agency coordination, leverages GIS/technological early warnings, and aligns with Sendai targets.
+- **Next-Attempt Drill (5 Min):** Write a 50-word micro-structure on how statutory amendments to disaster management legislation bridge the gap between early warning dissemination and last-mile community evacuation.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.00
+```json
+{"status":"rated","paper":"GS-III","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

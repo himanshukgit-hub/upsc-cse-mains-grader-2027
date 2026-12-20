@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`No` — text provided directly).
+2. **Question Available:** No (`No` — question is clearly provided).
+3. **Complete Submission:** Yes (`3a: Yes`, user prompt specifies `"This is the complete submission."`).
+4. **Topic Match:** Asked = [Rate-limiting regulation of glycolysis & cholesterol synthesis, MOA of statins] | Answer = [Glycolysis rate-limiting & cholesterol regulation & statins] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Optional Paper I, Section A (Biochemistry).
+- **Topic:** Glycolysis rate-limiting enzyme & regulation, Cholesterol biosynthesis regulation, and Statins Mechanism of Action (MOA).
+- **Marks/Word Limit:** `10 Marks` / `150 words`.
+- **Directive:** Explain regulation and mechanism.
+- **Sub-Parts:** (1) Glycolysis rate-limiting regulation; (2) Cholesterol synthesis regulation; (3) Mechanism of action of Statins.
+- **Audit:** Contains fundamental preclinical biochemical fabrications across every single sub-part (wrong subcellular compartment, wrong rate-limiting enzyme, wrong allosteric effectors, wrong cholesterol enzyme, and completely false statin MOA).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.0 / 10` *(Off-Topic / Zero-to-Low Fabrication Band)*
+- **Breakdown:** `1.0 / 10`
+- **Pitfall Tags:** 
+  - `[Medical / Pharma / Patho Fabrication]` — Flipped subcellular location (glycolysis in mitochondria instead of cytosol), false rate-limiting enzyme (Hexokinase instead of PFK-1), inverted allosteric activators/inhibitors (ATP/citrate activating instead of inhibiting glycolysis; AMP/F-2,6-BP inhibiting instead of activating), wrong cholesterol enzyme (Acetyl-CoA carboxylase instead of HMG-CoA reductase), wrong cholesterol regulation (glucagon stimulating instead of inhibiting), and entirely fictitious Statin MOA (activating ACC and blocking bile acid reabsorption instead of competitive inhibition of HMG-CoA reductase).
+  - `[Sub-Part Ignored / Imbalanced]` — Major biochemical inaccuracies throughout all requested sub-parts.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Glycolysis Regulation:** The candidate states glycolysis occurs in the mitochondrial matrix (it occurs exclusively in the **cytosol**). Hexokinase is named as the rate-limiting step (it is **Phosphofructokinase-1 (PFK-1)**, with Hexokinase controlling a non-rate-limiting entry step). Furthermore, allosteric control is completely inverted: ATP and citrate **inhibit** PFK-1 (signaling high energy), whereas AMP and Fructose-2,6-bisphosphate **activate** it.
+- **Cholesterol Biosynthesis:** The candidate names Acetyl-CoA carboxylase (which catalyzes the rate-limiting step of fatty acid synthesis, not cholesterol) and claims glucagon stimulates it while insulin inhibits it (the exact reverse is true for ACC and cholesterol synthesis, where insulin activates HMG-CoA reductase and glucagon inactivates it via phosphorylation).
+- **Statins Mechanism of Action:** The candidate describes statins as activating Acetyl-CoA carboxylase and blocking intestinal bile acid reabsorption (which is the mechanism of **Ezetimibe** / Bile Acid Sequestrants like Colesevelam). Statins are competitive inhibitors of **HMG-CoA reductase**, the actual rate-limiting enzyme of cholesterol synthesis in the liver.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Glycolysis Rate-Limiting Enzyme:** PFK-1 in the cytosol; allosterically activated by AMP, ADP, and Fructose-2,6-bisphosphate ($F-2,6-BP$), and inhibited by ATP and Citrate.
+2. **Cholesterol Synthesis Rate-Limiting Enzyme:** HMG-CoA Reductase in the smooth endoplasmic reticulum / cytosol; regulated by SREBP transcription and phosphorylation (active when dephosphorylated by insulin, inactive when phosphorylated by AMP-activated protein kinase / glucagon).
+3. **Statins MOA:** Competitive, reversible inhibition of HMG-CoA reductase -> $\downarrow$ mevalonate -> upregulation of hepatic LDL receptors -> $\downarrow$ circulating LDL cholesterol.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize subcellular compartments: Glycolysis is cytosolic; Krebs cycle and beta-oxidation are mitochondrial.
+  2. Separate fatty acid synthesis (ACC, malonyl-CoA) from cholesterol synthesis (HMG-CoA reductase).
+  3. Master drug targets precisely: Statins inhibit HMG-CoA reductase; Ezetimibe blocks NPC1L1 cholesterol absorption; Resins bind bile acids in the gut lumen.
+- **Topper Skeleton:**
+  - *Glycolysis:* Cytosol -> PFK-1 rate-limiting step -> Activators ($AMP, F-2,6-BP$) vs. Inhibitors ($ATP, Citrate$).
+  - *Cholesterol:* SER/Cytosol -> HMG-CoA Reductase -> Insulin (+) vs. Glucagon/Cholesterol (-).
+  - *Statins:* Competitive inhibition of HMG-CoA reductase -> $\uparrow$ LDL receptor expression -> $\downarrow$ serum LDL.
+- **Next-Attempt Drill (5 Min):** Write out the exact rate-limiting enzymes, subcellular locations, and hormonal control for Glycolysis, Gluconeogenesis, Glycogenesis, Glycogenolysis, HMP Shunt, and Cholesterol Synthesis in a 2x3 matrix.
+
+---
+
+JSON Math Check: Final_Score=1.0, Max=10 -> target_r=(1.0/10)*4 = 0.40
+
+```json
+{"status":"rated","paper":"MED-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.4},{"criterion":"accuracy","weight":20,"rating":0.4},{"criterion":"analysis","weight":25,"rating":0.4},{"criterion":"evidence","weight":15,"rating":0.4},{"criterion":"clarity","weight":10,"rating":0.4},{"criterion":"synthesis","weight":5,"rating":0.4}]}
+```

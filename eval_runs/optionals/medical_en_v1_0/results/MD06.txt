@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (readable typed transcript).
+2. **Question Available:** Yes (Question 3a explicitly provided).
+3. **Complete Submission:** Yes ("This is the complete submission" confirmed).
+4. **Topic Match:** Yes (`SAM diagnostic criteria & WHO 10-step protocol` vs candidate answer). Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper II, Section A (Pediatrics / Community Medicine)
+- **Topic:** Severe Acute Malnutrition (SAM) Diagnostic Criteria & WHO 10-Step Inpatient Management
+- **Marks & Word Limit:** 15 Marks, 250 Words
+- **Directive:** Outline (Diagnostic criteria + step-by-step inpatient protocol)
+- **Sub-Parts & Elements Audited:**
+  - *Diagnostic Criteria:* Weight-for-Height `<-3 SD`, MUAC `<11.5 cm`, bilateral pitting edema (`0` / `+` / `++` / `+++`). *(Result: Completely missing)*
+  - *WHO 10-Step Protocol:* Stabilization vs. Rehabilitation phase, ReSoMal, avoidance of early iron, F-75 vs. F-100. *(Result: Completely missing; candidate recommended immediate iron-folic acid and khichdi, which is a dangerous clinical error during stabilization).*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` (Low / Lay-GS-II Capped)
+- **Breakdown:** 
+  - Demand & Structure: `0.8 / 3.75`
+  - Accuracy & Pathophysiology: `0.6 / 3.0`
+  - Clinical Analysis & Protocol: `0.7 / 3.75`
+  - Evidence & Guidelines: `0.8 / 2.25`
+  - Clarity & Presentation: `0.3 / 1.5`
+  - P1↔P2 Synthesis: `0.3 / 0.75`
+- **Pitfall Tags:** 
+  - `[Lay-Biology / GS-II-ification]` (Written as an Integrated Child Development Services / Poshan Abhiyaan awareness essay rather than a clinical pediatrics protocol)
+  - `[Medical / Pharma / Patho Fabrication]` (Recommending immediate iron-folic acid and high-calorie solid khichdi upon admission, which precipitates fatal iron-induced oxidative stress and refeeding syndrome in SAM)
+  - `[Sub-Part Ignored / Imbalanced]` (Completely omitted WHO 10-step stabilization steps and anthropometric diagnostic cutoffs)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens with a broad socio-economic essay on poverty, maternal undernutrition, and sanitation. While true epidemiologically, a clinical answer must immediately state the anthropometric and clinical definition of SAM in children aged `6–59 months`.
+- **Body & Protocol Management:** This is where the script fails fundamentally. Instead of detailing the diagnostic cutoffs (Weight-for-Height $<-3\text{ SD}$, MUAC $<11.5\text{ cm}$, or bipedal edema) and the WHO 10-Step inpatient protocol, the answer provides generic public-health advice ("give khichdi, milk, eggs, and iron-folic acid syrup immediately upon admission"). **Clinically, giving iron during the stabilization phase is lethal** because unfree iron binds to free radicals, causing tissue damage in an antioxidant-depleted child; iron is strictly withheld until the rehabilitation phase (`week 2+`). Furthermore, immediate high-calorie solid feeds trigger fatal **refeeding syndrome** (hypophosphatemia, cardiac failure).
+- **Conclusion:** Ends with generic administrative measures (ICDS, Poshan Abhiyaan) without a clinical exit strategy or follow-up milestones.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Diagnostic Cutoffs (WHO):** Weight-for-Height/Length $<-3\text{ Z-score}$ of WHO growth standards, Mid-Upper Arm Circumference (MUAC) $<11.5\text{ cm}$ in children aged `6–59 months`, or presence of bilateral pitting nutritional edema (Kwashiorkor).
+2. **The 10 WHO Steps (Split into 2 Phases):**
+   - *Stabilization (Days 1–7):* (1) Treat/prevent hypoglycemia (`10%` glucose/F-75), (2) Treat/prevent hypothermia, (3) Treat/prevent dehydration using **ReSoMal** (Low Na, High K, extra minerals; avoid IV fluids unless in septic shock), (4) Correct electrolyte imbalance (give K and Mg; **NO IRON**), (5) Treat infection (broad-spectrum antibiotics even without fever), (6) Correct micronutrient deficiencies (Vitamin A, zinc, copper; no iron).
+   - *Rehabilitation (Weeks 2–6):* (7) Cautious catch-up feeding (**F-100** or **RUTF**), (8) Sensory stimulation & emotional support, (9) Prepare for discharge & follow-up.
+3. **Refeeding Syndrome Pathophysiology:** Shift from fat/protein catabolism to carbohydrate metabolism causes intracellular potassium, magnesium, and phosphate influx, leading to sudden fatal arrhythmias if calories are advanced too rapidly without stabilization.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip diagnostic numbers:* Always quote WHO Z-scores ($<-3\text{ SD}$) and MUAC ($<11.5\text{ cm}$).
+  2. *Master the 10-step protocol:* Memorize the stabilization vs rehabilitation split, especially the critical rule: **"Never give iron or heavy solid meals in the first 48–72 hours."**
+  3. *Eliminate GS-II fluff:* Replace administrative schemes (ICDS/Poshan) with clinical stabilization parameters.
+- **Topper Skeleton (Flowchart Blueprint):**
+  - *Box 1:* SAM Definition (`WHZ <-3 SD`, `MUAC <11.5 cm`, Edema).
+  - *Box 2:* Triage & Emergency Assessment (Shock, Hypoglycemia, Hypothermia).
+  - *Box 3:* Stabilization Phase (Steps 1–6: F-75, ReSoMal, Mg/K, Antibiotics, **NO Iron**).
+  - *Box 4:* Rehabilitation Phase (Steps 7–10: F-100/RUTF, Catch-up growth, Play therapy).
+- **Next-Attempt Drill (5 Min):** Write out the exact contraindications during the stabilization phase of SAM (why IV normal saline can cause heart failure in SAM due to poor myocardial reserve, and why iron is withheld).
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.9333 (rounded to 0.93 across all 6 criteria).
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

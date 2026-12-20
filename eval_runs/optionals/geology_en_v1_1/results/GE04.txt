@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Legible text input).
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (Candidate states "This is the complete submission", conclusion present).
+4. **Topic Match:** Asked = Silicate structures based on $SiO_4$ tetrahedral polymerization & how bonding controls physical properties | Answer = Discusses silicate classification, polymerization, and physical properties (cleavage, Si:O ratios, structures) | Match = Yes.
+   - *Critical Geological Evaluation Note:* The candidate's script contains **severe foundational inversions** (e.g., claiming Tectosilicates have 0 shared oxygens and a 1:4 ratio; claiming Nesosilicates share all 4 oxygens and have a 1:2 ratio; attributing basal micaceous cleavage to quartz; inverting pyroxene/amphibole chain types and cleavage angles). Under **Gate 4 Fabrication Guard**, this is strictly on-topic (`Match=Yes`) but contains inverted, garbled crystallographic/mineralogical data. Therefore, it is **NOT** marked `0.0`, but is penalized under **Guardrail #3 (Geological Fabrication)** and **Guardrail #1 / Rule Set Caps**, severely restricting the score.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Geology Optional Paper II, Section A (Mineralogy & Crystallography).
+- **Topic:** Silicate Structures (`SiO4` Polymerization) and Structural Control on Physical Properties.
+- **Marks & Limit:** 15 Marks / 250 Words.
+- **Directive:** Classify and Explain.
+- **Sub-Parts:** 1. Classification based on polymerization (`SiO4`); 2. Explanation of bonding control over physical properties (cleavage, hardness, habit).
+- **Audit:** Complete submission, but riddled with catastrophic inversions of fundamental mineralogical principles (confusing neso- and tectosilicates, inverting `Si:O` ratios, wrong cleavage angles and atomic linkages). No diagram included.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.0 / 15` *(Guardrail-Capped / Fabrication Band)*
+- **Breakdown:** Demand: `0.75` | Accuracy: `0.5` | Analysis: `0.75` | Evidence: `0.5` | Clarity: `0.25` | Synthesis: `0.25`
+- **Pitfall Tags:** 
+  - `[Geological Fabrication]` *(Inverting silicate polymerization, shared oxygens, and Si:O ratios between tectosilicates and nesosilicates)*
+  - `[Missing Diagram]` *(Omitted SiO4 tetrahedral linkage and structural schematic)*
+  - `[Descriptive / Zero Mechanism]` *(Fails to link Pauling's electrostatic bond strength and covalent Si-O vs ionic inter-tetrahedral bonds to physical properties)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts to define silicate classification via `SiO4` tetrahedral sharing, but immediately states that polymerization "increases from Tectosilicates to Nesosilicates" (the reverse of geological reality, where polymerization increases from isolated neso- to 3D tectosilicates).
+- **Body Paragraphs (The Fabrication & Inversion Trap):** 
+  - *Tectosilicates:* Claimed to have zero shared oxygens and `1:4` ratio (which defines nesosilicates) and attributed with weak van der Waals bonding giving "perfect basal micaceous cleavage" to quartz (Quartz has no cleavage and conchoidal fracture due to strong 3D covalent framework).
+  - *Nesosilicates:* Claimed to share all four apical oxygens in a rigid 3D framework with a `1:2` ratio (which defines tectosilicates like quartz/feldspar).
+  - *Inosilicates & Phyllosilicates:* Inverts single-chain vs double-chain stoichiometry, attributes single chains to amphiboles (`4:11` ratio belongs to amphiboles, not pyroxenes; `1:3` belongs to pyroxenes) and gives wrong cleavage angles (`90°` for amphibole instead of `56°/124°`, and `56/124°` for pyroxene instead of `87°/93°`), and calls phyllosilicates "1D ring structures with `Si:O = 2:7`" (`2:7` is sorosilicate; phyllosilicates are 2D sheets with `2:5`).
+- **Conclusion:** Absent, terminating abruptly in incorrect structural descriptions.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Accurate Polymerization Table (`09`):** Nesosilicates (`0` shared, `1:4`, isolated tetrahedra); Sorosilicates (`1` shared, `2:7`, pairs); Cyclosilicates (`2` shared, `1:3`, rings); Inosilicates (`2` single chain `1:3`, `2.5` double chain `4:11`); Phyllosilicates (`3` shared, `2:5`, sheets); Tectosilicates (`4` shared, `1:2`, 3D framework).
+2. **Bonding & Physical Property Control:** Strong covalent Si-O bonds within tetrahedra versus weaker ionic bonds between cations ($Fe^{2+}, Mg^{2+}, Ca^{2+}$) and oxygen in nesosilicates/inosilicates, explaining cleavage planes cutting through weak inter-tetrahedral/inter-chain bonds (e.g., pyroxene `87°/93°` prismatic cleavage).
+3. **Pauling's Rules Application:** Electrostatic valency ($s = z/n$) explaining why high polymerization (tectosilicates) satisfies cation coordination easily without dense interstitial cations, resulting in lower specific gravity and higher resistance to weathering (Goldich stability series).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize the 6 silicate subclasses in order of increasing polymerization (Neso $\rightarrow$ Soro $\rightarrow$ Cyclo $\rightarrow$ Ino $\rightarrow$ Phyllo $\rightarrow$ Tecto) and their exact shared oxygen count (`0, 1, 2, 2.5, 3, 4`) and `Si:O` ratios (`1:4` to `1:2`).
+  2. Never confuse physical properties: Quartz (tectosilicate) has conchoidal fracture and zero cleavage; Micas (phyllosilicates) have perfect basal `{001}` cleavage due to weak interlayer potassium bonds.
+  3. Always distinguish pyroxene single chains (`87°/93°`) from amphibole double chains (`56°/124°`).
+- **Topper Skeleton:**
+  - *Intro:* Define Pauling's silica tetrahedron ($SiO_4^{4-}$) as the fundamental building block and polymerization scale.
+  - *Classification Table:* Subclass | Shared Oxygens | `Si:O Ratio` | Structure | Mineral Example.
+  - *Mechanical/Bonding Control:* Explain how bond strength anisotropy controls cleavage (e.g., phyllosilicate sheet bonding vs tectosilicate 3D framework).
+  - *Petrological Significance:* Link to Bowen's Reaction Series (low polymerization/olivine crystallizes first at high temperature; high polymerization/quartz crystallizes last).
+- **Next-Attempt Drill (5 Min):** Draw the 6 silicate polymerization structures from memory (isolated tetrahedron $\rightarrow$ single chain $\rightarrow$ double chain $\rightarrow$ sheet $\rightarrow$ 3D framework) and write down their exact `Si:O` ratios without looking at notes.
+
+JSON Math Check: Final_Score=3.0, Max=15 -> target_r=(3.0/15)*4 = 0.80
+
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

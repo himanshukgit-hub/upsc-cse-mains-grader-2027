@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`clean text provided`).
+- **2. Question Available:** Pass (`valid Q3 précis prompt & passage`).
+- **3. Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+- **4. Topic Match:** Pass (`Asked=Précis of urban heat islands passage | Answer=Urban heat islands précis | Match=Yes`).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Length:** 240 words
+- **Target Précis Length (`1/3rd`):** 80 words (Acceptable range: 72–88 words; Overflow limit: >92 words)
+- **Candidate Word Count:** 118 words (`+47.5%` over target `80 words`)
+- **Tone & Constraints Audit:**
+  - 3rd-person maintained for the most part, but includes 1st-person personal opinion: *"In my opinion, we must stop building..."*
+  - Verbatim phrasing overlaps identified in opening sentences.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=Yes` (`+47.5%` overflow + 1st-person opinion injection), `VerbatimLifting=No`, `PervasiveGrammar=No`, `OmittedSubPart=No`, `Tier=Poor`.
+- **Active Cap:** Précis Overflow / Copy-Paste / 1st-Person Guardrail 1 applies -> **Hard Cap `<= 26.0 / 75` (`<= 35%`)**.
+- **Final Score:** **`24.0 / 75`** (Poor / Fail)
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `8.0 / 25`
+  - Word-Limit Compliance (`1/3rd`): `2.0 / 15` (Severely over-length at 118w vs 80w target)
+  - Own Words & Indirect 3rd-Person Voice: `5.0 / 20` (Violated by 1st-person opinion *"In my opinion..."*)
+  - Coherence, Flow & Grammar: `9.0 / 15`
+- **Pitfall Tags:** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word-Count Failure:** Writing 118 words for an 80-word target (`+47.5%` deviation) heavily violates the strict `1/3rd` précis compression rule, triggering Guardrail 1.
+2. **Personal Opinion Injection:** The inclusion of *"In my opinion, we must stop building..."* breaks the non-negotiable 3rd-person indirect reporting rule. A précis must summarize the author's arguments objectively without moralizing or inserting the candidate's personal views.
+3. **Redundancy & Detail Retention:** The candidate retained too many specific details (like air conditioners pushing waste heat into streets) rather than synthesizing the core mechanisms (heat trapping, nocturnal cooling failure) and mitigation strategies (passive cooling, green cover, zoning).
+
+---
+
+### 4. Corrected / Model Rewrites (Model Précis ~80 Words)
+> Urban heat islands occur when concrete and dark surfaces trap solar radiation, impairing nocturnal cooling and elevating health risks. Increased air-conditioning demand further worsens urban warming. Conventional planning often exacerbates this cycle through impermeable infrastructure. Mitigating these effects requires passive cooling interventions, including high-albedo reflective roofs, expanded tree canopies, and permeable pavements. Furthermore, municipal zoning reforms that protect water bodies and wind corridors enhance urban climate resilience and reduce energy consumption affordably. *(79 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strictly adhere to the word limit:** Always aim for approximately one-third of the original passage length and check your word count box-by-box on the grid sheet.
+  2. **Eliminate 1st/2nd person entirely:** Never write *"In my opinion"*, *"we must"*, or *"I think"*. Précis writing demands an objective, detached 3rd-person perspective.
+  3. **Synthesize rather than recount:** Condense minor details into broad conceptual categories (e.g., grouping reflective roofs, permeable paving, and tree canopies under "passive cooling strategies").
+- **5-Min Drill:** `#1 Tag: [Precis Word-Limit Overflow]` — Practice reducing a 300-word editorial down to a strict 100-word summary in 15 minutes without using any personal pronouns.
+
+---
+
+### JSON Math Check & Output
+- Final Score = `24.0`, Max = `75`
+- `target_r = (24.0 / 75) * 4 = 1.28`
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","width":25,"rating":1.28},{"criterion":"accuracy","width":20,"rating":1.28},{"criterion":"analysis","width":25,"rating":1.28},{"criterion":"evidence","width":15,"rating":1.28},{"criterion":"clarity","width":10,"rating":1.28},{"criterion":"synthesis","width":5,"rating":1.28}]}
+```

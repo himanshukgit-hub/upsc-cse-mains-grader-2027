@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Text submission`).
+- **2. Question Available:** Pass (`Essay topic provided`).
+- **3. Complete Submission:** `3a: Yes` (marked as complete submission), `3b: Yes` (concludes properly). Pass.
+- **4. Topic Match:** Asked = `Mental Health in Competitive Academic and Work Culture` | Answer = Focuses entirely on academic and corporate stress, systemic pressures, counselling, and work-life balance | Match = **Yes**.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Word Count:** ~395 words (Slightly under the optimal ~600-word target, but well-structured across 6 coherent paragraphs).
+- **Sub-Parts Attempted:** Single essay prompt fully addressed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N` | `Q3_Overflow>25%=N` (N/A for Essay).
+- **Observed Flaws:** 
+  1. Under-length relative to the ideal ~600-word target (~395 words, though well-contained).
+  2. Mildly general examples without deeper sociological/economic elaboration.
+- **FlawsCount:** `1` (`Good` band max cap is `<= 60/100`).
+- **Final Score:** **56.0 / 100** (`Good`)
+- **Breakdown:**
+  - Demand & Relevance (25M): `16.0 / 25`
+  - Structure & Coherence (20M): `13.0 / 20`
+  - Grammar & Syntax (30M): `16.5 / 30`
+  - Vocabulary & Register (15M): `7.5 / 15`
+  - Depth & Examples (10M): `3.0 / 10`
+- **Tags:** `[Essay Under-Length / No Conclusion]` (Length is slightly below target, though structurally complete).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Clean hook and thesis. Clearly outlines the dichotomy between healthy motivation and excessive comparison.
+- **Paragraph Structure & Coherence:** Paragraphs flow logically from educational institutions to corporate workplaces, followed by structural solutions and societal shifts.
+- **Grammar & Mechanics:** Excellent subject-verb agreement and punctuation. Minimal errors (*"High expectations from family and constant peer comparison increase anxiety..."* is grammatically sound).
+- **Vocabulary & Register:** Formal, objective register. Avoids slang and conversational clutter. However, vocabulary is somewhat standard and lacks elevated collocations (*e.g., "hyper-competition", "performative productivity", "structural alienation"*).
+- **Depth of Thought:** While the arguments are sensible, the essay would benefit from deeper exploration of structural catalysts (such as algorithmic sorting, parental anxiety economies, or structural job precarity) to reach the 600-word mark.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Original Closing Sentence:* *"By creating healthier environments in classrooms and offices, India can help its youth achieve success without harming their peace of mind."*
+- *Enhanced Model Revision:* *"By fostering psychologically safe environments in classrooms and boardrooms alike, society can reconcile individual ambition with holistic well-being, ensuring sustainable national progress."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Expand Word Count (~550–600 Words):** Add an extra analytical paragraph exploring the economic and psychological drivers of hyper-competition.
+2. **Elevate Lexicon:** Incorporate precise sociological terms (*e.g., institutional resilience, affective labor, systemic stressor*) to strengthen register.
+3. **Deepen Examples:** Ground arguments with specific institutional reforms or sector-wide policy shifts.
+- **5-Min Drill:** `#1 Tag: Essay Under-Length / Expand Paragraph Depth`
+
+---
+
+JSON Math Check: Final_Score=56.0, Max=100 -> target_r=(56.0/100)*4 = 2.24
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.24},{"criterion":"accuracy","weight":20,"rating":2.24},{"criterion":"analysis","weight":25,"rating":2.24},{"criterion":"evidence","weight":15,"rating":2.24},{"criterion":"clarity","weight":10,"rating":2.24},{"criterion":"synthesis","weight":5,"rating":2.24}]}
+```

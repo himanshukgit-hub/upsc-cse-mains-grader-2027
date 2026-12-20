@@ -1,0 +1,50 @@
+### 0. Pre-Flight Gate Check
+- Pixel Sharpness (`pending - illegible`): No (पाठ पठनीय है)।
+- Question Available (`unresolved - missing question`): No (प्रश्न उपलब्ध है)।
+- Complete Submission (`pending - incomplete submission`): 3a: Yes ("This is the complete submission." सत्य है), 3b: Yes (पूर्ण उत्तर प्रस्तुत है)।
+- Topic Match (`off_topic` -> ALL `0`):
+  - Asked = [जुगाली करने वाले पशुओं में खाद्य ऊर्जा का विभाजन, TDN व SE की तुलना]
+  - Answer = [गैर-सापेक्षिक क्वांटम यांत्रिकी, श्रोडिंगर समीकरण, हार्मोनिक ऑसीलेटर, हाइजेनबर्ग अनिश्चितता सिद्धांत]
+  - Match = [No]
+
+**Mandatory Pillar Check:**
+`OmittedSubPart=Y | P1_VetScience/Breeds(2+)=N | P2_Diagram/Table=N | P1P2_Bridge=N | P2024_27=N -> MissingCount=4 -> Active Cap = Off-Topic Off-Target Zero Cap`
+
+---
+
+### 1. वर्गीकरण एवं पठनीयता जाँच
+- **पेपर/खंड:** प्रश्नपत्र I, खंड A (पशु पोषण एवं ऊर्जा चयापचय)
+- **विषय:** खाद्य ऊर्जा का विभाजन (`GE -> DE -> ME -> NE`) तथा TDN बनाम Starch Equivalent (SE)
+- **अंक/शब्द:** `10 अंक / 150 शब्द` (निर्देशित निर्देशक: व्याख्या व तुलना करें)
+- **पठनीयता एवं विसंगति:** उम्मीदवार ने पशु पोषण के इस प्रश्न के उत्तर में भौतिकी (Quantum Mechanics, Schrödinger Equation, Heisenberg Uncertainty Principle) का उत्तर लिख दिया है, जो पूर्णतः असंबद्ध (Off-Topic) है।
+
+### 2. अंक तालिका एवं त्रुटि टैغ
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero Band)*
+- **विवरण:** मांग (0) + सटीकता (0) + विश्लेषण (0) + साक्ष्य (0) + स्पष्टता (0) + संश्लेषण (0) = **0.0**
+- **Tags:** `[Off-Topic / Complete Mismatch]`, `[Lay-Dairy / GS-III Trap]`, `[Scientific / Clinical Fabrication]`
+
+### 3. खंड-वार समीक्षा
+- **परिचय:** पूर्णतः अनुपस्थित (भौतिकी समीकरण लिखे गए हैं)।
+- **मुख्य भाग:** ऊर्जा विभाजन (`GE, DE, ME, NE`) और TDN/SE की तुलना के स्थान पर क्वांटम यांत्रिकी के लेडर ऑपरेटर और विविक्त आइगेनवैल्यू का उल्लेख है, जिसका पशु पोषण से कोई संबंध नहीं है।
+- **निष्कर्ष:** अनुपस्थित।
+
+### 4. छूटे उच्च-उपयोगी बिंदु
+- `GE - मल ऊर्जा = DE -> - (मूत्र + मीथेन) = ME -> - ऊष्मा वृद्धि (HI) = NE` प्रवाह-चार्ट।
+- `TDN = DCP + DCF + DNFE + 2.25*DEE` सूत्र।
+- केलन (Kellner) का Starch Equivalent (SE) और उसकी रेशा कटौती (`0.58`) प्रणाली।
+
+### 5. शीर्ष 3 सुधार एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रश्न के वैकल्पिक विषय (AHVS) कोड की सूक्ष्मता से जाँच करें और भौतिकी/रसायन विज्ञान के उत्तर AHVS में न लिखें।
+  2. ऊर्जा विभाजन प्रवाह-चार्ट (`GE -> DE -> ME -> NE`) को हमेशा स्मरण रखें।
+  3. TDN और SE के मापन अंतर को स्पष्ट रूप से समझें।
+- **आरेख खाका:** `[GE (कुल ऊर्जा)] -> (मल हानि) -> [DE] -> (मूत्र + गैस हानि) -> [ME] -> (ऊष्मा वृद्धि) -> [NE (निर्वह + उत्पादन)]`
+- **5-मिनट अभ्यास:** ऊर्जा विभाजन के प्रत्येक चरण और TDN व SE के सूत्रों का एक बार अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+
+```json
+{"status":"rated","paper":"AHVS-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

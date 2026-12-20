@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `No` (Clear typed text).
+- **2. Question Available:** `No` (Question text provided explicitly).
+- **3. Complete Submission:** `3a: Yes` (`"This is the complete submission."`), `3b: Yes` (Ends with conclusion).
+- **4. Topic Match:** `Asked = [Tolman's Latent Learning and Bandura's Observational Learning] | Answer = [Skinner/Pavlov fabrications on Bobo doll, salivation, and negative reinforcement] | Match = [No]`
+  - **CRITICAL MISMATCH:** The candidate's submission is an absolute fabrication of psychological theories, misattributing **Bobo Doll** to Skinner (actually Bandura), **Latent Learning** to Skinner/T-mazes with immediate food, **Observational Learning** to Pavlov (actually Bandura), and confusing **Negative Reinforcement** with physical punishment. Under the system guardrails, this triggers the **`[Study / Theorist Fabrication]`** penalty and **`[Pop-Psychology / GS-ification]`** / complete conceptual inversion.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Psychology Paper I, Section A (Learning & Conditioning).
+- **Topic:** Tolman's Latent Learning vs Bandura's Observational Learning.
+- **Marks / Word Count:** 10 Marks / 150 Words (Attempted: ~85 words).
+- **Directive:** Explain two distinct learning theories.
+- **Sub-Parts:** (1) Tolman's Latent Learning; (2) Bandura's Observational Learning.
+- **Audit:** The response contains multiple severe, textbook-level misattributions and conceptual errors, failing every core tenant of Paper I scientific rigour.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.0 / 10` *(Low / Fabricated)*
+- **Breakdown:** 
+  - Demand: `0.2` | Accuracy: `0.1` | Analysis: `0.2` | Evidence: `0.2` | Clarity: `0.2` | Synthesis: `0.1`
+- **Tags:** 
+  - `[Study / Theorist Fabrication]` (CRITICAL: Bobo doll attributed to Skinner; Observational learning to Pavlov)
+  - `[Missing Experiment / Empirical Evidence]` (Misrepresented Tolman & Bandura paradigms entirely)
+  - `[Sub-Part Ignored / Imbalanced]` (Failed to correctly explain either Tolman or Bandura)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Tolman's Latent Learning:** The candidate incorrectly claims Tolman's latent learning was propounded by B.F. Skinner in 1948 and "proved through the Bobo Doll experiment." In reality, **E.C. Tolman & Honzik (1930)** demonstrated latent learning using unrewarded rats in mazes, proving that learning occurs without immediate reinforcement and forms internal cognitive maps.
+- **Bandura's Observational Learning:** The candidate misattributes observational learning to "Ivan Pavlov's 1961 Observational Learning study" involving "classical salivation pairing." This is a complete fabrication. **Albert Bandura, Ross & Ross (1961)** conducted the iconic *Bobo Doll* experiment showing vicarious acquisition of aggression through four mediational processes (attention, retention, motor reproduction, motivation), completely independent of Pavlovian classical conditioning.
+- **Conclusion / Reinforcement Confusion:** The assertion that "negative reinforcement is identical to harsh physical punishment" reveals a fundamental confusion between negative reinforcement (removal of an aversive stimulus to *increase* behavioural frequency) and positive punishment (application of an aversive stimulus to *decrease* behaviour).
+
+---
+
+### 4. Missed High-Yield Psychology Additions
+1. **Tolman & Honzik (1930):** Three-group maze study showing unrewarded rats formed cognitive maps and matched rewarded rats instantly upon food introduction on Day 11.
+2. **Bandura, Ross & Ross (1961):** Bobo doll study demonstrating modeling, imitation, and vicarious reinforcement.
+3. **Bandura's Four Mediational Processes:** Attention -> Retention -> Reproduction -> Motivation.
+4. **Operant Clarification:** Clear operational distinction between reinforcement (increases response rate) and punishment (decreases response rate).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never mix theorists:* Match Tolman to cognitive maps/latent learning, and Bandura to observational learning/social cognitive theory.
+  2. *Learn classic paradigms:* Memorize exact author-year pairings (Tolman & Honzik, 1930; Bandura et al., 1961).
+  3. *Master operant definitions:* Never equate negative reinforcement with punishment.
+- **Topper Skeleton:**
+  - *Intro:* Define non-associative/cognitive and social learning avenues.
+  - *Tolman:* Explain 1930 maze study, cognitive maps, and latent learning (performance vs learning).
+  - *Bandura:* Explain 1961 Bobo doll study, vicarious reinforcement, and reciprocal determinism.
+  - *Bridge:* Contrast behaviorist SR models (Skinner/Watson) with cognitive/social expansions (Tolman/Bandura).
+- **Next-Attempt Drill (5 Min):** Write a 150-word note on Tolman's 1930 maze experiment and Bandura's 4 meditational steps without misattributing a single theorist.
+
+---
+
+JSON Math Check: Final_Score=1.0, Max=10 -> target_r=(1.0/10)*4 = 0.40
+
+```json
+{"status":"rated","paper":"PSY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.4},{"criterion":"accuracy","weight":20,"rating":0.4},{"criterion":"analysis","weight":25,"rating":0.4},{"criterion":"evidence","weight":15,"rating":0.4},{"criterion":"clarity","weight":10,"rating":0.4},{"criterion":"synthesis","weight":5,"rating":0.4}]}
+```

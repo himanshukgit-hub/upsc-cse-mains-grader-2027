@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Text submission provided cleanly).
+- **Gate 2 (Question Available):** `Pass` (Valid prompt and candidate essay provided).
+- **Gate 3 (Complete Submission):** `3a: Yes` (Prompt states *"This is the complete submission"*), `3b: Yes` (Includes a proper concluding paragraph). -> `Pass`.
+- **Gate 4 (Topic Match):** `Asked=[Media Literacy in the Age of Disinformation] | Answer=[Media Literacy, disinformation, social media algorithms, fact-checking, tech platforms, and government regulation] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~375 words (Slightly under-length for the ideal ~600-word target, but sustained across 6 cohesive paragraphs with a clear introduction and conclusion).
+- **Sub-Parts Attempted:** Single essay prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = N`
+  - `VerbatimLifting = N`
+  - `PervasiveGrammar = N` (Minor localized SVA/article slips, but syntax is clean and meaning is fully clear; does not cross the >30% pervasive breakdown threshold).
+  - `OmittedSubPart = N`
+  - `FlawsCount = 1` (Slightly under-length at ~375 words vs ~600w target; minor isolated grammar/article slips like *"social media has"*, *"internet makes"*, *"In the India"*, *"major challenge"*).
+  - **Active Cap:** `FlawsCount = 1` enforces the `Good` band cap (`<= 60 / 100`).
+- **Final Score:** `52.0 / 100` (`Good` band)
+- **Breakdown:** 
+  - Demand & Relevance: `14.0 / 25`
+  - Structure & Coherence: `11.0 / 20`
+  - Grammar, Syntax & Mechanics: `14.0 / 30`
+  - Vocabulary & Register: `8.0 / 15`
+  - Depth & Examples: `5.0 / 10`
+- **Pitfall Tags:** `[Essay Under-Length / No Conclusion]` (Qualified: essay is somewhat under the 600-word mark, though it does feature a proper conclusion).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Clearly introduces the hook (digital transformation of news) and thesis (media literacy as a vital democratic skill). However, minor subject-verb agreement errors appear immediately (*"social media has"* instead of *have*, *"internet makes"* missing the article *the*).
+- **Body Paragraphs (Para 2 & 3):** Good structural breakdown addressing fact-checking and algorithmic echo chambers. However, *"uses emotional words"* should be plural (*use*), and *"social media platforms shows"* requires a plural verb (*show*).
+- **Body Paragraphs (Para 4 & 5):** Effectively broadens the argument to platform responsibility and rural vulnerabilities. Minor prepositional and article slips include *"In the India"* (drop *the*) and *"One of the major challenge"* (should be plural *challenges*).
+- **Conclusion:** Reconfirms the thesis statement neatly, though the vocabulary remains slightly repetitive (*"very useful"*, *"digital world"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Original:** *"In the twenty-first century, smartphones and social media has changed how people get news..."*
+  - **Corrected:** *"In the twenty-first century, smartphones and social media **have** changed how people get news..."*
+- **Original:** *"Second, social media platforms shows content that matches..."*
+  - **Corrected:** *"Second, social media platforms **show** content that matches..."*
+- **Original:** *"In the India, many people in villages use internet for the first time..."*
+  - **Corrected:** **"In India**, many people in villages use **the** internet for the first time..."*
+- **Original:** *"One of the major challenge is that fake news..."*
+  - **Corrected:** *"One of the major **challenges** is that fake news..."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Subject-Verb Agreement (SVA):** Ensure plural compound subjects (*smartphones and social media*) take plural verbs (*have*), and plural nouns (*platforms*) match verbs without *-s* (*show*).
+2. **Word Count & Elaboration:** Expand analysis toward ~500–550 words to meet the UPSC expectation for a ~600-word short essay without padding.
+3. **Article Precision:** Eliminate redundant articles (*"In the India"*) and ensure singular countable nouns have appropriate determiners.
+
+- **5-Min Drill (#1 Tag):** `[Pervasive Grammar / SVA Failure]` (Practice identifying head nouns in complex subjects and matching singular/plural verb forms instantly).
+
+---
+
+JSON Math Check: Final_Score=52.0, Max=100 -> target_r=(52.0/100)*4 = 2.08 (rounded to 2.0 for standard 4-point rating scale).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

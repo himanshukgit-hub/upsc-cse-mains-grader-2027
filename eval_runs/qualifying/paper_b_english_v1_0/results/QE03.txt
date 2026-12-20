@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Pass`)
+2. **Question Available (`unresolved - missing question`):** No (`Pass`)
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes (Candidate explicitly provides the complete essay) | 3b: Yes (Concludes with a summary thought). (`Pass`)
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Digital Public Infrastructure and Financial Inclusion in India] | Answer=[Digital Public Infrastructure (DPI) and financial inclusion in India via UPI and Aadhaar] | Match=[Yes]. (`Pass`)
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** 137 words (Severely Under-Length / Bullet-Point Dumping)
+- **Sub-Parts Attempted:** Continuous prose mixed with bulleted points (prohibited in UPSC essay format).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = No`
+  - `PervasiveGrammarErrors = Yes` (Severe, pervasive Subject-Verb Agreement, tense, and article errors throughout)
+  - `OmittedSubPart / Under-Length = Yes` (Essay is `< 350 words`, violating length guidelines and lacking paragraph coherence)
+  - **Active Guardrails Triggered:** Guardrail 3 (Pervasive Grammar / SVA Failure: `<= 35%`) & Guardrail 4 (Under-Length Essay: `<= 40%`). 
+  - **Active Cap:** **`<= 35.0 / 100`** (`35%`).
+- **Final Score:** **`28.0 / 100`** *(Poor / Fail)* | **Breakdown:** `Demand 8.0/25 + Structure 4.0/20 + Grammar 7.0/30 + Vocab 4.0/15 + Depth 5.0/10 = 28.0/100` (Capped at 35.0 due to structural and grammatical guardrails).
+- **Pitfall Tags:** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length / No Conclusion]`, `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Relevance & Demand:** The candidate correctly identifies the core theme (UPI, Aadhaar, financial inclusion, digital literacy, and cyber fraud), but the treatment is superficial and resembles a rough outline rather than an essay.
+2. **Structure & Paragraph Coherence:** The essay format is severely compromised. UPSC short essays (`100M`) must be written in **cohesive continuous prose paragraphs**, not numbered lists (`1. 2. 3. 4.`). Furthermore, at 137 words, it falls far short of the ~600-word requirement, lacking proper introduction, developed body paragraphs, and a substantive conclusion.
+3. **Grammar & Syntax (Major Deficit):** Pervasive Subject-Verb Agreement (SVA) and pluralization errors ruin the text:
+   - *"Digital Public Infrastructure (DPI) **are** very big thing..."* -> DPI is singular/uncountable collection of systems; should be *"Digital Public Infrastructure (DPI) **is a major milestone**..."*
+   - *"Lots of **peoples is** using..."* -> *"peoples"* is incorrect here (*people* is already plural), and *is* should be *are*.
+   - *"poor **peoples was not having**..."* -> *"were not having"* or *"did not have"*.
+   - *"UPI **have** made..."* -> UPI is singular; takes **has**.
+   - *"Cyber frauds **is**..."* -> plural subject takes **are**.
+4. **Vocabulary & Register:** Informal and conversational phrasing (*"very big thing"*, *"lots of"*, *"tech stuff"*) undermines the formal administrative register expected in UPSC examinations.
+
+---
+
+### 4. Model Rewrite / Correction Guide
+*Excerpt of a properly structured, grammatically sound opening:*
+> "Digital Public Infrastructure (DPI) has emerged as a transformative catalyst for financial inclusion in India. By bridging historical banking exclusions through the trinity of Jan Dhan, Aadhaar, and Mobile (JAM), marginalized communities have gained seamless access to formal credit and welfare transfers. However, as digital adoption scales across rural hinterlands, addressing persistent challenges such as digital literacy gaps and escalating cyber fraud remains imperative to sustain inclusive growth."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Eliminate Bullet Points:** Write exclusively in well-linked prose paragraphs with clear topic sentences and transitions.
+  2. **Master Subject-Verb Agreement (SVA):** Ensure singular subjects take singular verbs (*DPI is*, *UPI has*, *fraud is*) and avoid double-pluralizing *people*.
+  3. **Expand and Deepen Content:** Sustain the argument to ~550–600 words with analytical depth rather than stopping at a brief 140-word outline.
+- **5-Min Drill:** `#1 Tag: [Pervasive Grammar / SVA Failure]` — Take 5 minutes to drill SVA rules for collective nouns, uncountable nouns (`information`, `infrastructure`), and irregular plurals.
+
+---
+
+JSON Math Check: Final_Score=28.0, Max=100 -> target_r=(28.0/100)*4 = 1.12
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.12},{"criterion":"accuracy","weight":20,"rating":1.12},{"criterion":"analysis","weight":25,"rating":1.12},{"criterion":"evidence","weight":15,"rating":1.12},{"criterion":"clarity","weight":10,"rating":1.12},{"criterion":"synthesis","weight":5,"rating":1.12}]}
+```

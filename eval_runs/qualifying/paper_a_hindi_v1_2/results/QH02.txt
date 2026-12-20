@@ -1,0 +1,48 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** पास (Clear)
+2. **Question Available:** पास (प्रश्न उपलब्ध है)
+3. **Complete Submission:** हाँ, यह पूर्ण सबमिशन है (`3a: Yes`, `3b: Yes`)
+4. **Topic Match:** **`Match=No`** (प्रश्न पंचायती राज, ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन के अनुवाद पर आधारित है, जबकि अभ्यर्थी ने ताजमहल के इतिहास पर एक पूर्णतः असंबद्ध निबंध/उत्तर लिख दिया है।)
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q4 (अंग्रेज़ी से हिंदी अनुवाद — पूर्णांक: **20 अंक**)
+- **मांगी गई सामग्री:** `"Effective Panchayati Raj institutions are the cornerstone of rural sanitation and decentralized water management. When gram sabhas actively audit local expenditure, public service delivery becomes transparent and responsive."` का मानक हिंदी अनुवाद।
+- **अभ्यर्थी का उत्तर:** ताजमहल के निर्माण और इतिहास पर एक असंबंधित अनुच्छेद।
+- **पठनीयता:** स्पष्ट देवनागरी लिपि।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=N | Tier=Off-Topic` -> **Active Cap:** `0 / 20` (Off-Topic / Irrelevant Answer)
+- **अंतिम अंक:** **`0.0 / 20`**
+- **दोष टैग (Pitfall Tags):** `[Off-Topic / Irrelevant Response]`
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+- **गंभीर विचलन:** अभ्यर्थी ने प्रश्न में दिए गए अंग्रेज़ी गद्यांश का अनुवाद करने के बजाय, सामान्य ज्ञान के एक अन्य विषय (ताजमहल का इतिहास) का उत्तर लिख दिया है। 
+- **परिणाम:** विषय-निरपेक्ष (*Off-Topic*) होने के कारण इस प्रश्न पर कोई अंक प्रदान नहीं किया जा सकता।
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+**आदर्श अनुवाद (Standard Translation):**
+> "प्रभावी पंचायती राज संस्थाएँ ग्रामीण स्वच्छता और विकेंद्रीकृत जल प्रबंधन की आधारशिला हैं। जब ग्राम सभाएँ स्थानीय व्यय का सक्रिय रूप से लेखा-परीक्षण (ऑडिट) करती हैं, तो सार्वजनिक सेवा वितरण पारदर्शी और उत्तरदायी बन जाता है।"
+
+**प्रमुख पारिभाषिक शब्द:**
+- *Cornerstone* -> आधारशिला
+- *Decentralized water management* -> विकेंद्रीकृत जल प्रबंधन
+- *Audit* -> लेखा-परीक्षण / जाँच
+- *Expenditure* -> व्यय / खर्च
+- *Public service delivery* -> सार्वजनिक सेवा वितरण
+- *Responsive* -> उत्तरदायी / संवेदनशील
+
+---
+
+JSON Math Check: Final_Score=0, Max=20 -> target_r=(0/20)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

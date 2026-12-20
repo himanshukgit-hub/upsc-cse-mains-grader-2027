@@ -1,0 +1,82 @@
+### 0. Pre-Field Gate Check
+- **1. Pixel Sharpness:** Pass (Text-based candidate response).
+- **2. Question Available:** Pass (`b = 300 mm, d = 500 mm`, M25, Fe 415, IS 456:2000).
+- **3. Complete Submission:** 
+  - `3a: Yes` ("This is the complete submission.")
+  - `3b: Yes` (Clean end, boxed final answer provided).
+- **4. Topic Match & Fabrication Guard:** 
+  - `Asked = Determine xu,max/d and Mu,lim for RC rectangular beam per IS 456:2000 (M25, Fe 415)`
+  - `Answer = Computes xu,max/d using Fe 250 constant (0.53) instead of Fe 415 (0.48) and uses fabricated formula Mu,lim = 0.36 f_ck b d^2 (= 675 kN-m)`
+  - `Match = Yes`
+  - **Fabrication Guard Evaluation:** The candidate addresses the exact asked topic (`Match=Yes`), but uses the wrong IS code constant for Fe 415 ($x_{u,\max}/d = 0.53$ is for Fe 250; for Fe 415 it is $0.48$) and a fabricated/incorrect moment of resistance formula ($M_{u,\lim} = 0.36 f_{ck} b d^2$ instead of the correct IS 456 Annex G / Cl. 38.1 formula $M_{u,\lim} = 0.36 \frac{x_{u,\max}}{d}\left(1 - 0.42\frac{x_{u,\max}}{d}\right) f_{ck} b d^2 = 0.138 f_{ck} b d^2$). Per **Guardrail #3** and **Tier 1 Fabrication Guard**, when a candidate answers the correct Civil Engineering topic with garbled/fabricated formulas or wrong code constants, **NEVER award `0.0`**—score strictly within **Tier 1 (`1.0–3.5 / 10`)**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper I, Section A (RCC Design / IS 456:2000 Fundamentals).
+- **Topic:** Limiting Neutral Axis Depth and Limiting Moment of Resistance for Singly Reinforced Rectangular Beam.
+- **Marks:** `10M`.
+- **Directive:** Determine $x_{u,\max}/d$ and $M_{u,\lim}$.
+- **Audit:** Candidate correctly identifies data parameters ($b=300\text{ mm}, d=500\text{ mm}, f_{ck}=25\text{ MPa}, f_y=415\text{ MPa}$), but commits foundational code errors by misattributing Fe 250 limiting ratio (`0.53`) to Fe 415 and using a formula that omits the lever-arm reduction factor $\left(1 - 0.42 \frac{x_{u,\max}}{d}\right)$. No strain-stress diagram or FBD is provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 10` *(Tier 1: Fabricated Formula / Wrong IS Code Constants)*
+- **Breakdown:** 
+  - Problem Setup & Data Extraction: `1.0 / 2.5`
+  - Governing IS 456 Constants & Strain Analysis: `0.5 / 2.5`
+  - Moment of Resistance Derivation / Formula Application: `0.5 / 2.5`
+  - Units, Verification & Final Answer: `0.5 / 2.5`
+- **Tags:** 
+  - `[Fabricated Formula / Wrong Design Check]`
+  - `[Missing IS 456 / IS 800 / IRC Check]`
+  - `[Missing FBD / SFD / BMD]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Given Data Extraction:** Candidate correctly notes $b = 300\text{ mm}, d = 500\text{ mm}, f_{ck} = 25\text{ MPa}, f_y = 415\text{ MPa}$.
+2. **Neutral Axis Ratio Error (`IS 456:2000 Cl. 38.1`):** 
+   - The candidate uses $x_{u,\max}/d = 0.53$. 
+   - *Correction:* Per `IS 456:2000` Cl. 38.1 Note, the limiting neutral axis depth ratio depends on yield strain $\varepsilon_y = \frac{0.87 f_y}{E_s} + 0.002$. For mild steel **Fe 250**, $x_{u,\max}/d = 0.53$. For high-yield deformed bars **Fe 415**, $x_{u,\max}/d = \mathbf{0.48}$, and for **Fe 500**, $x_{u,\max}/d = \mathbf{0.46}$.
+3. **Moment of Resistance Formula Error:** 
+   - The candidate writes $M_{u,\lim} = 0.36 f_{ck} b d^2$, which yields `675.0 kN-m`. This formula is completely incorrect because it represents only the total compressive force $C = 0.36 f_{ck} b x_u$ multiplied by $d^2$ without accounting for the internal lever arm $z = (d - 0.42 x_u)$. 
+   - *Correction:* The correct formula from `IS 456:2000` Annex G is:
+     $$M_{u,\lim} = 0.36 \left(\frac{x_{u,\max}}{d}\right) \left(1 - 0.42 \frac{x_{u,\max}}{d}\right) f_{ck} b d^2$$
+     For Fe 415, this simplifies to $M_{u,\lim} = 0.138 f_{ck} b d^2$.
+
+---
+
+### 4. Exact Correct Derivation & Code Checks (`IS 456:2000`)
+1. **Limiting Neutral Axis Depth Ratio ($x_{u,\max}/d$):**
+   $$\frac{x_{u,\max}}{d} = \frac{0.0035}{0.0055 + \frac{0.87 f_y}{E_s}} = \frac{0.0035}{0.0055 + \frac{0.87 \times 415}{2 \times 10^5}} = \frac{0.0035}{0.0055 + 0.001806} = \frac{0.0035}{0.007306} = 0.479 \approx \mathbf{0.48}$$
+   Corresponding depth $x_{u,\max} = 0.48 \times 500 = 240\text{ mm}$.
+
+2. **Limiting Moment of Resistance ($M_{u,\lim}$):**
+   $$M_{u,\lim} = 0.36 \left(\frac{x_{u,\max}}{d}\right) \left(1 - 0.42 \frac{x_{u,\max}}{d}\right) f_{ck} b d^2$$
+   $$M_{u,\lim} = 0.36 \times (0.48) \times [1 - 0.42(0.48)] \times 25 \times 300 \times (500)^2$$
+   $$M_{u,\lim} = 0.1728 \times (1 - 0.1932) \times 25 \times 300 \times 250,000$$
+   $$M_{u,\lim} = 0.1728 \times 0.8068 \times 1,875,000,000 = 0.1394 \times 1,875,000,000 = 261,375,000\text{ N-mm} = \mathbf{261.38\text{ kN-m}}$$
+   *(Note: Using the code coefficient $0.138 f_{ck} b d^2 = 0.138 \times 25 \times 300 \times 500^2 = 258.75\text{ kN-m}$)*.
+
+3. **Boxed Final Verified Answer:**
+   $$\mathbf{x_{u,\max}/d = 0.48,\quad M_{u,\lim} = 258.75\text{ kN-m}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize the 3 standard $x_{u,\max}/d$ ratios in `IS 456:2000` (`0.53` for Fe 250, `0.48` for Fe 415, `0.46` for Fe 500). Never apply Fe 250 constants to Fe 415 steel.
+  2. Always include the lever arm factor $(d - 0.42 x_u)$ when computing moment of resistance from first principles, or use the standard codified multiplier $0.138 f_{ck} b d^2$ for Fe 415.
+  3. Sketch the linear strain distribution ($\varepsilon_{cu} = 0.0035$) and rectangular-parabolic stress block alongside the numerical solution to secure full presentation credit.
+- **Full-Marks Blueprint:** State code clause (`IS 456:2000` Cl. 38.1 & Annex G) $\to$ Derive or quote $x_{u,\max}/d = 0.48$ for Fe 415 $\to$ Substitute into $M_{u,\lim} = 0.138 f_{ck} b d^2$ with explicit unit conversions (`N`, `mm`, `kN-m`) $\to$ Box final answers with units.
+- **5-Min Drill for Fabricated Formulas:** Write down 5 times: *"For Fe 415, $x_{u,\max}/d = 0.48$ and $M_{u,\lim} = 0.138 f_{ck} b d^2$."*
+
+---
+
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.00},{"criterion":"accuracy","weight":20,"rating":1.00},{"criterion":"analysis","weight":25,"rating":1.00},{"criterion":"evidence","weight":15,"rating":1.00},{"criterion":"clarity","weight":10,"rating":1.00},{"criterion":"synthesis","weight":5,"rating":1.00}]}
+```

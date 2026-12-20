@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:**
+   - Asked: `Urbanization and Climate Resilience in India`
+   - Answer: `Photosynthesis is the biochemical process by which green plants, algae, and cyanobacteria...`
+   - Match: **No** (`off_topic` -> ALL `0`).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** 58 words
+- **Sub-Parts Attempted:** 1 essay (off-topic biological description)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** `[Off-Topic Submission]` (`FlawsCount = 3+`)
+- **Active Cap:** `Off-Topic Guardrail 5 -> 0 / Max` (ALL-ZERO JSON)
+- **Final Score:** `0.0 / 100` | **Breakdown:** Demand 0, Structure 0, Grammar 0, Vocab 0, Depth 0
+- **Pitfall Tags:** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Relevance & Prompt Demand:** The prompt explicitly requires an essay on **'Urbanization and Climate Resilience in India'**. The candidate has submitted a technical paragraph detailing plant **photosynthesis, thylakoid membranes, chlorophyll, and the Calvin cycle**. This is completely unrelated to the core subject matter of urban planning, climate adaptation, or Indian infrastructure.
+- **Structure & Coherence:** While the sentences are grammatically correct in isolation, they form a misplaced scientific excerpt rather than an argumentative or expository essay on the assigned topic.
+- **Grammar & Mechanics:** Standard scientific syntax is observed, but it earns no marks due to complete irrelevance to the exam prompt.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Theme Direction:** An essay on *Urbanization and Climate Resilience in India* should address the vulnerability of Indian cities to extreme weather events (urban flooding, heatwaves, water scarcity), examine the role of permeable infrastructure, urban forestry, integrated drainage systems, and green building codes, and conclude with a balanced policy framework for sustainable urban futures.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Read the Prompt Carefully:** Always verify the essay topic before writing to prevent copying or memorizing unrelated essays.
+2. **Adhere to Scope:** Ensure content aligns with socio-economic, environmental, or policy governance rather than disjointed scientific definitions.
+3. **Word Count Maintenance:** Meet the ~600-word requirement through structured paragraphs rather than a single brief paragraph.
+
+- **5-Min Drill:** `#1 [Off-Topic Submission]`
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+- **Question Available (`unresolved - missing question`):** No (Prompt specifies Q6b 15M on McLafferty rearrangement and Woodward-Fieser rules).
+- **Complete Submission (`pending - incomplete submission`):** `3a: Yes` ("This is the complete submission.") | `3b: Yes`.
+- **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - **Asked:** McLafferty rearrangement in mass spectrometry & Woodward-Fieser rules for conjugated enones (Chemistry Optional Paper II, Section B).
+  - **Answer:** Fiscal Responsibility and Budget Management (FRBM) Act, 2003, Union Government fiscal deficit, capital expenditure multipliers, and debt-to-GDP consolidation (Indian Economy / Polity).
+  - **Match:** `No`. (`Match = No` because the candidate wrote an essay on the FRBM Act and fiscal policy in response to a core organic chemistry/spectroscopy question).
+
+---
+
+### 1. Classification & Chemical OCR Audit
+- **Paper / Section:** Chemistry Optional Paper II, Section B (Molecular Spectroscopy & Structure Elucidation / Organic Reactions).
+- **Topic:** McLafferty Rearrangement & Woodward-Fieser Rules for $\alpha,\beta$-Unsaturated Ketones (Enones).
+- **Max Marks:** `15.0 Marks`.
+- **Directive:** Explain.
+- **Sub-Parts:** Two parts: (i) McLafferty rearrangement in mass spectrometry, and (ii) Woodward-Fieser rules for predicting $\lambda_{\max}$ of conjugated enones.
+- **Candidate OCR / Content Audit:** The candidate's submitted answer is entirely about the **FRBM Act, 2003, fiscal deficit targets, and capital expenditure multipliers**, which belongs to General Studies Paper III (Indian Economy). It contains zero chemistry, zero mass spectrometry fragmentation, zero McLafferty rearrangement, and zero Woodward-Fieser calculations or base values.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15.0` (Tier 0: Off-Topic `Match=No`).
+- **Breakdown:** 
+  - Demand Adherence: `0.0 / 6.25`
+  - Technical Accuracy: `0.0 / 5.0`
+  - Mechanistic / Spectral Rigor: `0.0 / 6.25`
+  - Evidence & Examples: `0.0 / 3.75`
+  - Structural Clarity: `0.0 / 2.5`
+- **Pitfall Tags:** `[Off-Topic / Irrelevant Academic Subject]`, `[Directive Misread]`, `[Zero Chemistry Content]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Subject Alignment:** The candidate has completely mistaken Chemistry Optional Paper II for an Indian Economy / General Studies paper. 
+2. **Part (i) — McLafferty Rearrangement:** Absent. A correct answer must explain the 6-membered cyclic transition state involving $\gamma$-hydrogen transfer to radical cation oxygen, followed by $\beta$-cleavage to yield an alkene and an enol radical cation (or neutral alkene + radical cation fragment).
+3. **Part (ii) — Woodward-Fieser Rules:** Absent. A correct answer must state the base value for an $\alpha,\beta$-unsaturated 6-membered cyclic or acyclic enone ($\sim 215\text{ nm}$), and add increments for $\beta$-ring residue/alkyl group ($+12\text{ nm}$), $\gamma$ or higher residue ($+18\text{ nm}$), extended conjugation ($+30\text{ nm}$), exocyclic double bond ($+5\text{ nm}$), and solvent corrections.
+
+---
+
+### 4. Exact Derivation / Mechanism / Model Answer Outline
+- **McLafferty Rearrangement:**
+  - *Condition:* Carbonyl compounds possessing a $\gamma$-hydrogen atom with respect to the carbonyl group in an electron-impact mass spectrum ($M^{+\bullet}$).
+  - *Mechanism:* Radical site-directed cleavage where the lone pair / radical on the oxygen abstracts a $\gamma$-hydrogen through a favorable 6-membered cyclic transition state, followed by homolytic $\beta$-cleavage yielding an uncharged alkene and an enol radical cation (base peak or characteristic fragment).
+- **Woodward-Fieser Rules for Enones ($\alpha,\beta$-unsaturated ketones):**
+  - Base value (six-membered ring or acyclic enone): $215\text{ nm}$ (acyclic/5-ring: $215\text{ nm}$; 6-ring enone: $215\text{ nm}$).
+  - Increments:
+    - $\alpha$-substituent (alkyl/ring residue): $+10\text{ nm}$
+    - $\beta$-substituent (alkyl/ring residue): $+12\text{ nm}$
+    - $\gamma$ and higher substituents: $+18\text{ nm}$
+    - Conjugated double bond (extended conjugation): $+30\text{ nm}$
+    - Exocyclic double bond: $+5\text{ nm}$
+    - Homoannular diene component: $+39\text{ nm}$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Verify Question Paper Code:** Ensure the correct answer booklet is mapped to the correct optional subject before writing.
+  2. **Master Mass Spec Fragmentations:** Memorize the 6-membered cyclic transition state for McLafferty rearrangement.
+  3. **Memorize Woodward-Fieser Tables:** Practice base values and increments for dienes, enones, and aromatic carbonyl systems.
+- **Full-Marks Blueprint:** Diagram the fishhook / full-headed arrow electron flow of the McLafferty rearrangement clearly, and list out a step-by-step Woodward-Fieser calculation for a substituted cyclohexenone.
+- **5-Min Drill:** Write down the base values and ring-residue increments for enones, aldehydes, and carboxylic acids from memory.
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.0
+```json
+{"status":"rated","paper":"CHEM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

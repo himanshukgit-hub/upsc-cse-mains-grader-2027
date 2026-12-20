@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`) — Text is fully legible.
+2. **Question Available (`unresolved - missing question`):** No (`No`) — Question is clearly stated in the prompt.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`) — Prompt explicitly states: *"This is the complete submission."*
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `[Diagnostic algorithm & NTEP management protocol for MDR-TB]` 
+   - Answer = `[General essay on TB poverty, public health challenges, cough etiquette, nutrition, and awareness without mentioning diagnostic tools or NTEP MDR-TB protocols]` 
+   - Match = `[No]` -> **OFF-TOPIC GATE TRIGGERED.**
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Optional Paper II (Section B — Community Medicine & Clinical Pulmonology)
+- **Topic:** Diagnostic Algorithm and NTEP Management Protocol for Multi-Drug Resistant Tuberculosis (MDR-TB)
+- **Marks / Target Length:** `10 Marks` / `150 words`
+- **Directive:** Discuss
+- **Sub-Parts:** (1) Diagnostic Algorithm for MDR-TB; (2) NTEP Management Protocol (`BPaLM` regimen).
+- **Audit:** The candidate answer is an elementary essay on general public-health awareness, poverty, and cough etiquette. It completely omits molecular diagnostic algorithms (CBNAAT/Truenat, LPA) and the current NTEP MDR-TB management protocol (`BPaLM` 6-month all-oral regimen), making it a classic lay-biology/GS-II essay.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 10` *(Lay-Biology / GS-II-ification / Off-Topic Core)*
+- **Breakdown:** 
+  - Demand: `2.0 / 25`
+  - Accuracy: `0.5 / 20`
+  - Analysis: `0.5 / 25`
+  - Evidence: `0.5 / 15`
+  - Clarity: `1.0 / 10`
+  - Synthesis: `0.0 / 5`
+- **Pitfall Tags:** 
+  - `[Lay-Biology / GS-II-ification]` *(Severe violation: answers read like a Class-12 civics or GS-II health awareness essay without molecular diagnostics, drug resistance mechanisms, or clinical protocols)*
+  - `[Sub-Part Ignored / Imbalanced]` *(Both diagnostic algorithm and NTEP MDR-TB protocol omitted)*
+  - `[Stale Guidelines / Law]` *(Complete absence of modern NTEP protocols)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens with a broad socio-economic statement on poverty and overcrowding (*"Tuberculosis remains a major public health challenge..."*) instead of defining MDR-TB (resistance to at least Isoniazid and Rifampicin) and its microbiological basis.
+- **Body / Core Analysis:** The response deteriorates into general public health advice (*"cover their mouths while coughing, live in well-ventilated rooms, eat protein-rich food..."*). It completely misses the required **Diagnostic Algorithm** (upfront molecular rapid testing via CBNAAT/Truenat detecting `rpoB` mutations + LPA for fluoroquinolones) and the **NTEP Management Protocol** (the modern 6-month all-oral `BPaLM` regimen: Bedaquiline + Pretomanid + Linezolid + Moxifloxacin).
+- **Conclusion:** Ends with generic community awareness tropes (ASHA workers, nutritional baskets) rather than clinical monitoring (QTc interval ECG checks, hepatotoxicity screening, and Ni-kshay Poshan Yojana support).
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Upfront Molecular Diagnostics:** CBNAAT (GeneXpert) or Truenat for rapid detection of *M. tuberculosis* and rifampicin resistance (`rpoB` gene mutation), followed by Line Probe Association (LPA) for second-line fluoroquinolones and injectable aminoglycosides.
+2. **NTEP 2024–2027 `BPaLM` Regimen:** The 6-month (`26 weeks`) all-oral regimen replacing older toxic/lengthy regimens — **Bedaquiline** (ATP synthase inhibitor) + **Pretomanid** (mycolic acid synthesis inhibitor/NO donor) + **Linezolid** (50S ribosomal inhibitor) + **Moxifloxacin** (DNA gyrase inhibitor).
+3. **Safety & Monitoring:** Baseline and monthly ECG monitoring for **QTcF prolongation** (due to Bedaquiline and Moxifloxacin), complete blood count for **Linezolid-induced myelosuppression**, and LFTs.
+4. **Operational Support:** Ni-kshay Poshan Yojana direct benefit transfer enhanced to `Rs 1,000/month` for nutritional support throughout treatment.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Eliminate GS-II Generalities:* Never write lifestyle advice (*wash hands, wear masks, eat good food*) in Medical Science Optional; replace with exact diagnostic assays, resistance genes, and drug MOAs.
+  2. *Incorporate Diagnostic Algorithms:* Always outline a clear pathway: Smear/Symptom -> CBNAAT/Truenat -> LPA -> Culture & DST.
+  3. *Update Clinical Guidelines:* Memorize and cite current NTEP protocols (`BPaLM` regimen, Ni-kshay Poshan Yojana).
+- **Topper Skeleton (150w / 10M):**
+  - **Definition (20w):** MDR-TB = resistance to at least Isoniazid ($H$) and Rifampicin ($R$).
+  - **Diagnostic Algorithm (50w):** Upfront CBNAAT/Truenat (`rpoB` mutation detection) -> Line Probe Assay (LPA) for $H$ (`katG`/`inhA`) and fluoroquinolones.
+  - **NTEP Management Protocol (60w):** 6-month all-oral `BPaLM` regimen (Bedaquiline, Pretomanid, Linezolid, Moxifloxacin); baseline ECG, CBC, LFT monitoring.
+  - **Social Support (20w):** Ni-kshay Poshan Yojana (`Rs 1,000/month`).
+- **Next-Attempt Drill (5 Min):** Write out the exact step-by-step NTEP diagnostic flowchart for a patient with chronic cough presenting to a public health facility, specifying the exact time-to-result for CBNAAT (`2 hours`) and LPA (`24–48 hours`).
+
+---
+
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

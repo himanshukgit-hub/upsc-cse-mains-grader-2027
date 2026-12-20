@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `No` (Text is fully readable/digital).
+- **2. Question Available:** `No` (Question is clearly provided in prompt).
+- **3. Complete Submission:** `3a: Yes` (Prompt states: *"This is the complete submission."*), `3b: Yes` (Answer has complete conclusion).
+- **4. Topic Match:**
+  - `Asked = [Sensitivity, Specificity, PPV definitions and effect of disease prevalence in screening tests] | Answer = [2x2 contingency table, Sensitivity, Specificity, PPV formulas, SnNout/SpPin mnemonics, and prevalence impact on PPV/NPV] | Match = [Yes]`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Paper II, Section B (Community Medicine / Biostatistics)
+- **Topic:** Screening Test Validity Metrics & Prevalence Effect
+- **Marks/Word Limit:** 10 Marks / 150 Words
+- **Directive:** Define metrics and explain mathematical/clinical relationship with disease prevalence.
+- **Sub-Parts Covered:** (1) Sensitivity formula & clinical utility; (2) Specificity formula & clinical utility; (3) PPV formula; (4) Impact of disease prevalence on PPV.
+- **Diagram/Flowchart Audit:** Mentions **2x2 contingency table** (`a, b, c, d`), which serves as the structural framework.
+- **High-Yield Markers:** Explicitly uses `SnNout`, `SpPin`, exact algebraic formulas, and correct prevalence proportionality statement.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand Fulfillment: `2.0 / 2.5`
+  - Accuracy & Formulas: `2.0 / 2.0`
+  - Clinical/Epidemiological Insight: `1.5 / 2.5`
+  - Conciseness & Structure: `1.0 / 1.5`
+  - Synthesis & Value-Add: `0.5 / 1.5`
+- **Pitfall Tags:** `None` (Crisp, mathematically accurate, and clinically grounded within word limit).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent direct opening utilizing the **2x2 contingency table** structure ($a, b, c, d$) instantly sets a medical-examiner tone, avoiding generic GS essay prose.
+- **Body / Core Metrics:** 
+  - Sensitivity and Specificity are defined with exact algebraic fractions and reinforced with high-yield clinical mnemonics (**SnNout** and **SpPin**), demonstrating strong epidemiological clarity.
+  - PPV is correctly formulated and tied to clinical interpretation.
+- **Prevalence Impact:** Accurately states that PPV is *not* an intrinsic property and varies directly with baseline prevalence (explaining why screening rare diseases in general populations yields high false positives).
+- **Conclusion:** Implicitly closed with the predictive value caveat, fitting the 150-word constraint perfectly.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Negative Predictive Value (NPV):** Briefly noting that NPV varies inversely with prevalence ($d / (c+d)$) would have rounded out the predictive metrics.
+2. **Bayes' Theorem Link:** Mentioning that PPV is mathematically derived using Bayes' theorem based on pre-test probability (prevalence) and likelihood ratios.
+3. **Screening vs. Diagnostic Context:** Highlighting that screening tests use lower cutoffs to maximize sensitivity, whereas confirmatory diagnostic tests maximize specificity.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add NPV formula for completeness when discussing predictive values.
+  2. Mention negative predictive value's behavior with prevalence (falls as prevalence rises).
+  3. Explicitly state Bayes' theorem as the underlying principle for prevalence-dependent PPV changes.
+- **Topper Skeleton (150w):**
+  - *Box:* 2x2 Table ($a,b,c,d$).
+  - *Sn:* $a/(a+c)$ -> **SnNout** (Screening).
+  - *Sp:* $d/(b+d)$ -> **SpPin** (Confirmation).
+  - *PPV:* $a/(a+b)$ -> Rises with Prevalence.
+  - *Clinical Rule:* Low prevalence $\rightarrow$ High False Positives ($\uparrow$ PPV requires high pre-test probability).
+- **Next-Attempt Drill (5 Min):** Practice deriving PPV and NPV using a hypothetical `10%` prevalence population screened with `90%` sensitive and `90%` specific tests to master numbers under time pressure.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

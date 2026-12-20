@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Body-Text Pixel Sharpness (`pending - illegible`):** `No` (Handwriting is legible; words like *"Mike Rowe is of view that..."* and *"Code of Ethics"* are clear).
+- **2. Question Available (`unresolved - missing question`):** `Yes` (Question provided explicitly in prompt and image: *"A Code of Ethics governs decision-making, and a Code of Conduct governs actions. Discuss."*).
+- **3. Complete Submission (`pending - incomplete submission`):** 
+  - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+  - `3b.` Final handwritten line of last image (verbatim): `"1) Code of Ethics -"` (Incomplete single-page submission that cuts off mid-sentence). `No`
+  - `3c.` If `3a=No` AND `3b=No` -> **STOP IMMEDIATELY**.
+- **Action Taken:** The submission is incomplete (cuts off after the first heading, leaving ~85% of the 150-word answer unwritten). Triggering **Hold / Incomplete Submission protocol**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section A Theory
+- **Topic:** Foundational Values & Probity in Governance (Code of Ethics vs. Code of Conduct)
+- **Max Marks / Estimated Words:** 10 Marks / 150 words (Actual written: ~45 words; incomplete submission)
+- **Directive:** Discuss
+- **Sub-Parts:** (1) How Code of Ethics governs decision-making; (2) How Code of Conduct governs actions; (3) Balanced discussion of their interplay and limitations.
+- **Visual Audit & Legibility:** Neat cursive handwriting, clear margins, selective underlining. However, the answer breaks off abruptly after introductory remarks and the first heading (`"1) Code of Ethics -"`) due to severe time management or incomplete attempt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Below Average / Incomplete)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.5 / 3.0` *(Only introduced the prompt; missed both core sub-parts)*
+  - Content Depth & Accuracy: `0.5 / 3.0` *(Started with an irrelevant quote; failed to define either code)*
+  - Structure, Flow & Balance: `0.2 / 2.0` *(Abrupt cutoff; zero body or conclusion)*
+  - Presentation & Micro-Visuals: `0.3 / 1.0` *(Neat handwriting, but no structure)*
+  - Word Discipline & Administrative Tone: `0.0 / 1.0` *(Severe under-length: ~45 words instead of 150)*
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]`
+  - `[Word-Limit / Time-Pressure Breach]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Opens with a quote attributed to Mike Rowe about ethics being a choice. While an interesting hook, it consumes valuable space and leads into a generic preamble instead of immediately defining the conceptual distinction between the two codes.
+- **Body:** Entirely missing. The response halts at `"1) Code of Ethics -"`. It fails to explain aspiration-based ethical principles (Code of Ethics) versus rule-bound behavioral constraints (Code of Conduct), nor does it link them to administrative realities or 2nd ARC recommendations.
+- **Conclusion:** Completely absent.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Statutory / Administrative Anchors:** Central Civil Services (Conduct) Rules, 1964; All India Services (Conduct) Rules, 1968.
+- **Committee Recommendations:** **2nd ARC 4th Report (Ethics in Governance)** — highlighting the need for both broad ethical frameworks and strict punitive conduct rules.
+- **Conceptual Distinction:** Code of Ethics = *Internalized moral compass / values (integrity, empathy)*; Code of Conduct = *Externalized do's and don'ts (gifts, political neutrality, asset declaration)*.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Complete the Answer:* Never submit a single-page fragment; manage time to ensure every sub-part is addressed within 150 words.
+  2. *Direct Definitions:* Jump straight into defining the core terms rather than relying on lengthy introductory quotes.
+  3. *Comparative Structure:* Use a quick 3-point contrast table or bulleted distinction between Ethics (decision-making/values) and Conduct (actions/rules).
+- **Model Upgrade (Topper Skeleton for 10M / 150w):**
+  - *Intro (~25w):* Define Code of Ethics (aspirational moral principles guiding discretion) and Code of Conduct (enforceable rules regulating outward behavior).
+  - *Body (~90w):* 
+    - *Ethics in Decision-Making:* Guides officers in gray areas where laws are silent (e.g., invoking Constitutional Morality or empathy over rigid red-tapism).
+    - *Conduct in Actions:* Regulates concrete acts (e.g., preventing conflict of interest, restricting commercial employment post-retirement, AIS Conduct Rules).
+  - *Conclusion (~35w):* 2nd ARC synthesis: *"Rules of Conduct provide the floor, while Codes of Ethics provide the ceiling for administrative probity."*
+- **Next-Attempt Drill (5 Min):** Write a timed 150-word answer comparing Ethics and Conduct from scratch, ensuring both sub-parts and a 2nd ARC reference are included within 7 minutes.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-IV Sec-A","max_marks":10,"criteria":[]}
+```

@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass. Clean, legible text-based candidate submission.
+- **2. Question Available:** Pass. Question 5b (10 marks) clearly provided.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`). Explicitly marked as the complete submission with a clean end.
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked = *Rankine active earth thrust and height of application for dry cohesionless backfill with surcharge.*
+  - Answer = *Computes $K_a$, surcharge pressure, soil pressure, total thrust $P_a$, and centroidal moment height $y_{\bar{b}}$.*
+  - **Match = Yes.** (No fabrication detected; standard soil mechanics principles correctly applied).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section B (Geotechnical Engineering).
+- **Topic:** Soil Mechanics — Lateral Earth Pressure (Rankine Theory with Surcharge).
+- **Marks:** 10M.
+- **Sub-Parts:** Total active thrust $P_a$ ($\text{kN/m}$) and height of application $y_{\bar{b}}$ ($\text{m}$).
+- **Audit:** Candidate shows clear derivation, correct lateral pressure formulas, proper superposition of surcharge rectangular pressure and soil triangular pressure, and exact moment summation about the base. Units ($\text{kN/m}$, $\text{kPa}$, $\text{m}$) are consistent.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.5 / 10** *(Tier 5: Topper / Complete Rigor)*
+- **Breakdown:** 
+  - $K_a$ derivation & value (`2.0/2.0`)
+  - Surcharge and soil pressure distribution (`2.5/2.5`)
+  - Total thrust $P_a$ computation (`2.5/2.5`)
+  - Height of application $y_{\bar{b}}$ via moment equilibrium (`2.5/2.5`)
+- **Tags:** None (Exemplary script).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Active Earth Pressure Coefficient ($K_a$):** 
+   $$\phi = 30^\circ \implies K_a = \frac{1 - \sin 30^\circ}{1 + \sin 30^\circ} = \frac{1 - 0.5}{1 + 0.5} = \frac{1}{3} = 0.3333$$
+   *(Verified correct).*
+2. **Pressure Distribution:**
+   - Surcharge rectangular block: $p_1 = K_a q = \frac{1}{3} \times 12 = 4.0\text{ kPa}$.
+   - Soil triangular wedge: at base $p_2 = K_a \gamma H = \frac{1}{3} \times 18 \times 6.0 = 36.0\text{ kPa}$.
+   *(Verified correct).*
+3. **Thrust and Line of Action:**
+   - $P_1 = 4.0 \times 6.0 = 24.0\text{ kN/m}$, acting at $y_1 = 3.0\text{ m}$.
+   - $P_2 = 0.5 \times 36.0 \times 6.0 = 108.0\text{ kN/m}$, acting at $y_2 = 2.0\text{ m}$.
+   - Total thrust $P_a = 24.0 + 108.0 = 132.0\text{ kN/m}$.
+   - Moment about base: $M_{\text{base}} = (24 \times 3.0) + (108 \times 2.0) = 72 + 216 = 288\text{ kN}\cdot\text{m/m}$.
+   - Height of application: $y_{\bar{b}} = \frac{288}{132} = 2.1818\text{ m} \approx 2.182\text{ m}$.
+   *(Verified correct).*
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+The candidate's solution is fully rigorous and matches standard geotechnical engineering practice and IS code guidelines. Including a small illustrative sketch of the lateral earth pressure distribution diagram ($\sigma_a$ vs. depth $z$) would elevate this to a pristine 10/10 script.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch the lateral pressure distribution diagram showing both the rectangular surcharge block and the triangular soil pressure wedge.
+  2. Clearly state the sign convention (active pressure acting outward on the wall).
+  3. Box final answers with explicit SI units ($\text{kN/m}$ and $\text{m}$).
+- **Full-Marks Blueprint:** Define $K_a$ from $\phi \to$ compute $p_1$ and $p_2 \to$ integrate forces into $P_1$ and $P_2 \to$ take moment sum $\sum M_{\text{base}} \to$ determine resultant height $y_{\bar{b}}$.
+- **5-Min Drill:** Practice retaining wall problems featuring submerged backfill or layered soils with water tables to master pressure discontinuity jumps at layer interfaces.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

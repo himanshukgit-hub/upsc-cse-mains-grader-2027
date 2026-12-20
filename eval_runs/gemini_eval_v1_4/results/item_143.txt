@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Body writing is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes (`Yes/No`).
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? No (`Yes/No`)
+   - `3b.` Final handwritten line of last image (verbatim): `"...Pahliamentary Standing Committee (Public Accounts) checks the expenditure"`? No — note that this is a single-page snippet and cuts off mid-answer (incomplete submission).
+   - `3c.` Since `3a=No` AND `3b=No` -> **STOP IMMEDIATELY**, emit the hold JSON status below.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-II (Polity, Constitution & Governance)
+- **Topic:** Parliamentary Functioning and Effectiveness in India
+- **Max Marks & Word Limit:** 15 Marks | 250 Words
+- **Directive:** Critically Analyse (~45% causal breakdown/significance + ~45% gaps/trade-offs/critique + ~10% constructive verdict).
+- **Sub-Parts:** 
+  1. Importance of parliamentary functioning in India.
+  2. Reasons for reduced effectiveness in recent years (*Critically analyse*).
+- **Visual Audit & Legibility:** Neat cursive handwriting with clear underlining and hierarchical indentation. However, **this is an incomplete submission** (cuts off after point 3 of the importance section, lacking the entire critical analysis / decline part and conclusion).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Provisional Score:** `3.5 / 15` (Hold / Incomplete Submission)
+- **5-Dimension Breakdown:**
+  - *Demand & Directive Fulfillment:* `1.0 / 3.75` (Addressed part 1 partially, completely omitted part 2: "effectiveness has noticeably reduced... Critically analyse").
+  - *Content Depth, Accuracy & Value Addition:* `1.0 / 3.75` (Good foundational points, but minor conceptual slip: *BR Kapoor judgment* cited for separation of powers is incorrect—BR Kapoor relates to Art. 164(4) disqualification of non-elected ministers; separation of powers is anchored in *Kesavananda Bharati* / *Indira Nehru Gandhi*).
+  - *Structure, Flow & Balance:* `0.75 / 2.5` (Clear introduction and numbered layout, but abrupt cutoff).
+  - *Presentation & Micro-Visuals:* `0.5 / 1.25` (Clean sub-headings and bullet trees, though incomplete).
+  - *Word Discipline & Administrative Temperament:* `0.25 / 1.25` (Incomplete length due to stopping at page 1).
+- **Pitfall Tags:** `[Sub-Part Ignored / Imbalanced]`, `[Factual / Constitutional Inaccuracy]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Opens with a strong premise (*"Parliamentary functioning is a sine-qua-non..."*). 
+- **Body:** Correctly identifies parliamentary functions (executive check, representation, financial scrutiny). However, cites the *BR Kapoor* judgment incorrectly for separation of powers. **Critically, the entire second half of the question (why parliamentary effectiveness has declined in recent years—e.g., bypass of standing committees, frequent use of ordinances, disruptions, lack of debate on crucial bills) is completely missing.**
+- **Conclusion:** Absent due to incomplete submission.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Articles & Rules:** Rules 267/388, Art. 105 (Parliamentary Privileges), Art. 112–117 (Financial Procedure).
+- **Committees & Reports:** 2nd ARC 14th Report, Lok Sabha / Rajya Sabha Secretariat data on falling bill referral rates to Department-related Standing Committees (DRSCs).
+- **Supreme Court Rulings:** *Keisham Meghachandra Singh (2020)* on anti-defection and speaker bias.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Complete all sub-parts mandated by the directive (*Critically Analyse* requires both positive importance and institutional decay factors).
+  2. Ensure precise constitutional/legal citations (*Kesavananda Bharati* for separation of powers; *BR Kapoor* deals with minister disqualification).
+  3. Manage time to ensure the answer is fully written across 3 pages (~250 words) rather than cutting off mid-way.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Parliament as the crucible of deliberative democracy (`Art. 79`).
+  - *Part 1 (Importance):* Accountability, legislative legitimacy, financial control.
+  - *Part 2 (Decline / Critical Analysis):* Fall in sitting days, rise of ordinance-raj, bypassing DRSCs (only ~11-14% bills referred in recent Lok Sabhas), weaponization of anti-defection law (`10th Schedule`).
+  - *Way Forward:* National Commission to Review the Working of the Constitution (NCRWC) recommendations, mandatory pre-legislative scrutiny.
+- **Next-Attempt Drill (5 Min):** Write a 60-word analytical paragraph explaining *why the decline of Department-related Standing Committees (DRSCs)* undermines parliamentary oversight.
+
+---
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+```json
+{"status":"pending - incomplete submission","paper":"GS-II","max_marks":15,"criteria":[]}
+```

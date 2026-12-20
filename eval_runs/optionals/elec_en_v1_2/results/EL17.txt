@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean markdown candidate text (`Status: legible`).
+2. **Question Available:** Prompt contains explicit question text and candidate response (`Status: available`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked = Thevenin equivalent, maximum power transfer, $P_{max}$, and efficiency for specified resistor network (`ELEC Paper I - Circuit Theory`).
+   - Answer = Complete and rigorous topological, algebraic, and analytical solution covering $V_{th}$, $R_{th}$, $R_L$, $P_{max}$, and efficiency.
+   - **Match = Yes.**
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper & Section:** Electrical Engineering Paper I, Section A (`Circuit Theory`).
+- **Topic:** Thevenin Equivalent & Maximum Power Transfer Theorem.
+- **Marks:** `10M` (Sub-part).
+- **Directive:** Find $V_{th}$, $R_{th}$, $R_L$ for max power, $P_{max}$, and efficiency.
+- **Auditing Schematics, Units & Boxes:** Candidate includes descriptive schematic layouts, exact circuit laws (voltage divider, parallel combination, derivative for max power), correct units ($\text{V}, \Omega, \text{W}, \%$), and a boxed final answer summary.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Tier 5: Topper Rigor)*
+- **Breakdown:** 
+  - Setup & Topology ($V_{th}$ & $R_{th}$): `3.0 / 3.0`
+  - Maximum Power Derivation & $P_{max}$: `4.0 / 4.0`
+  - Efficiency & Unit Verification: `3.0 / 3.0`
+- **Tags:** `[None]` (Flawless derivation, clean deactivated source handling, calculus proof for max power, efficiency noted).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Open-Circuit Voltage ($V_{th}$):** 
+   - Terminals $A\text{–}B$ open $\implies$ zero current in $4\,\Omega$ resistor $\implies$ voltage drop across $4\,\Omega$ is $0\text{ V}$.
+   - Node $X$ voltage determined by the $24\text{ V}$ source across the $6\,\Omega$ and $3\,\Omega$ series divider: 
+     $$V_{th} = 24 \times \frac{3}{6+3} = 24 \times \frac{1}{3} = 8.0\text{ V}.$$
+   - **Verified.**
+2. **Thevenin Resistance ($R_{th}$):**
+   - Independent voltage source deactivated (short-circuited).
+   - Looking into terminals $A\text{–}B$: the $4\,\Omega$ resistor is in series with the parallel combination of $6\,\Omega$ and $3\,\Omega$:
+     $$R_{th} = (6 \parallel 3) + 4 = \frac{6 \times 3}{6+3} + 4 = 2.0 + 4.0 = 6.0\,\Omega.$$
+   - **Verified.**
+3. **Maximum Power Transfer & $P_{max}$:**
+   - Power delivered to load $R_L$: $P_L = \left(\frac{V_{th}}{R_{th} + R_L}\right)^2 R_L$.
+   - Setting $\frac{dP_L}{dR_L} = 0$ yields $R_L = R_{th} = 6.0\,\Omega$.
+   - Maximum power $P_{max} = \frac{V_{th}^2}{4 R_{th}} = \frac{8^2}{4 \times 6} = \frac{64}{24} = \frac{8}{3} \approx 2.67\text{ W}$.
+   - **Verified.**
+4. **Efficiency ($\eta$):**
+   - Transfer efficiency at maximum power transfer condition ($R_L = R_{th}$):
+     $$\eta = \frac{P_L}{P_{total}} = \frac{I^2 R_L}{I^2 (R_{th} + R_L)} = \frac{R_L}{R_{th} + R_L} = \frac{6}{6+6} = 50\%.$$
+   - **Verified.**
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's solution is textbook-perfect. No additional steps are required.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. *None required.* The candidate followed full engineering rigor with intermediate steps, proofs, and unit checks.
+  2. Maintain this exact format for all network theory numericals in Paper I.
+  3. Always state the second derivative condition ($\frac{d^2P_L}{dR_L^2} < 0$) for maximum power as written by the candidate.
+- **Full-Marks Blueprint:** Sketch circuit $\to$ Deactivate independent sources correctly $\to$ Apply voltage division / nodal analysis $\to$ Derive $R_{th}$ step-by-step $\to$ Differentiate $P_L$ w.r.t $R_L$ for $R_L=R_{th}$ proof $\to$ Compute exact $P_{max}$ and efficiency $\to$ Box final answer with units.
+- **5-Min Drill:** Practice AC Thevenin equivalents with reactive components ($Z_{th} = R_{th} + jX_{th}$) where $Z_L = Z_{th}^*$ for maximum AC power transfer.
+
+---
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.00
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

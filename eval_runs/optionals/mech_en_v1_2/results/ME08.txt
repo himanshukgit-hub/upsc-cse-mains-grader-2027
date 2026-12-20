@@ -1,0 +1,78 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text submission (Candidate Answer provided). (`pass`)
+- **Question Available:** Yes, Question 7b (15M) on R134a VCRS. (`pass`)
+- **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`). (`pass`)
+- **Topic Match & Fabrication Guard:** Asked=[R134a VCRS 5 TR capacity, $p\text{–}h$ diagram, $\dot{m}$, compressor power, $COP_R$, Carnot COP comparison] | Answer=[R134a VCRS calculations for RE, $\dot{m}$, compressor power, and $COP_R$] | Match=Yes. (`pass`)
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section B (RAC & Refrigeration Systems).
+- **Topic:** Vapour Compression Refrigeration System (VCRS) Cycle Performance Analysis.
+- **Marks:** 15M.
+- **Sub-Parts:** 
+  1. Sketch $p\text{–}h$ diagram.
+  2. Compute refrigerant mass flow rate ($\dot{m}$).
+  3. Compute compressor power ($W_c$).
+  4. Compute Coefficient of Performance ($COP_R$).
+  5. Compare against Carnot COP.
+- **Diagram & Unit Audit:** Candidate computed cooling capacity conversion ($1\text{ TR} = 3.5167\text{ kW}$) correctly, but **omitted the explicitly requested $p\text{–}h$ diagram** and **omitted the Carnot COP comparison sub-part**. Units (`kJ/kg`, `kW`, `kg/s`) are correctly used in calculations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` *(Tier 4 Good / Capped by Omitted Sub-Parts)*
+- **Breakdown:** 
+  - Setup & Diagram: `1.5 / 3.0` (Omitted $p\text{–}h$ sketch)
+  - Thermodynamic Analysis ($\dot{m}, W_c, COP_R$): `6.0 / 6.0` (Flawless numerical setup and arithmetic)
+  - Carnot COP Comparison & Limits: `0.0 / 3.0` (Completely omitted)
+  - SI Units, Boxing & Final Presentation: `3.0 / 3.0` (Clean units and boxed answers)
+- **Tags:** `[Omitted Sub-Part]`, `[Missing p-h Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Cooling Capacity ($Q_L$):**
+   - $5\text{ TR} = 5 \times 3.5167\text{ kW} = 17.5835\text{ kW}$. (Correct)
+2. **Refrigerating Effect ($RE$):**
+   - $RE = h_1 - h_4 = 392 - 242 = 150\text{ kJ/kg}$. (Correct)
+3. **Mass Flow Rate ($\dot{m}$):**
+   - $\dot{m} = \frac{Q_L}{RE} = \frac{17.5835\text{ kW}}{150\text{ kJ/kg}} = 0.1172\text{ kg/s}$. (Correct)
+4. **Compressor Work ($W_c$):**
+   - $W_c = \dot{m}(h_2 - h_1) = 0.1172\text{ kg/s} \times (427 - 392)\text{ kJ/kg} = 0.1172 \times 35 = 4.103\text{ kW}$. (Correct)
+5. **Coefficient of Performance ($COP_R$):**
+   - $COP_R = \frac{h_1 - h_4}{h_2 - h_1} = \frac{150}{35} = 4.2857 \approx 4.29$. (Correct)
+6. **Omitted Sub-Part (Carnot COP Comparison & $p\text{–}h$ Diagram):**
+   - The candidate completely missed sketching the $p\text{–}h$ diagram with states 1-2-3-4 under the dome and failed to calculate Carnot $COP = \frac{T_L}{T_H - T_L}$ using $T_L = -10^\circ\text{C} = 263.15\text{ K}$ and $T_H = 40^\circ\text{C} = 313.15\text{ K}$ ($COP_{\text{Carnot}} = \frac{263.15}{313.15 - 263.15} = \frac{263.15}{50} = 5.263$). Because of Guardrail #2 (Omitted Sub-Part), the final score cannot exceed `7.5/15` for the mathematical portion before credit for the correct numericals, hard-capping the total score at `10.5/15`.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **$p\text{–}h$ Diagram Structure:** A complete answer must sketch the vapour dome on pressure-enthalpy coordinates, showing:
+  - State 1 (Saturated vapour at $T_e = -10^\circ\text{C}$, $h_1 = 392\text{ kJ/kg}$)
+  - State 2 (Superheated vapour at $P_c$, $h_2 = 427\text{ kJ/kg}$)
+  - State 3 (Saturated liquid at $T_c = 40^\circ\text{C}$, $h_3 = h_4 = 242\text{ kJ/kg}$)
+  - State 4 (Throttling mixture inside dome, $h_3 = h_4$)
+- **Carnot COP Comparison:**
+  - $T_L = -10^\circ\text{C} + 273.15 = 263.15\text{ K}$
+  - $T_H = 40^\circ\text{C} + 273.15 = 313.15\text{ K}$
+  - $COP_{\text{Carnot}} = \frac{T_L}{T_H - T_L} = \frac{263.15}{313.15 - 263.15} = 5.263$
+  - Comparison: $COP_R (4.29) < COP_{\text{Carnot}} (5.263)$, which satisfies the second law of thermodynamics due to throttling irreversibility ($h_3 = h_4$) and superheating losses.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Never Skip Requested Diagrams:** Always include a neat $p\text{–}h$ or $T\text{–}s$ cycle plot with numbered states matching the calculation table.
+2. **Address All Prompt Directives:** Check off every sub-question (here, the Carnot comparison was overlooked).
+3. **Absolute Temperatures in Carnot Formulas:** Always convert Celsius to Kelvin ($+273.15$) when evaluating Carnot efficiency or COP.
+
+- **Full-Marks Blueprint:** Labeled $p\text{–}h$ diagram + state-point property table ($h_1, h_2, h_3, h_4$) + exact $\dot{m}, W_c, COP_R$ derivations + Carnot COP comparison with thermodynamic justification.
+- **5-Min Drill for #1 Tag:** Practice drawing standard VCRS $p\text{–}h$ domes with constant-entropy compression ($1 \rightarrow 2$) and isenthalpic expansion ($3 \rightarrow 4$) in under 60 seconds.
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

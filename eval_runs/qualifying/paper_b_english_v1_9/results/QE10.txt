@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`>95%` legible text).
+2. **Question Available:** Pass (Valid UPSC Essay prompt).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`, `~515 words` with conclusion).
+4. **Topic Match:** `Asked=[Media Literacy in the Age of Disinformation] | Answer=[Media Literacy, Disinformation, Social Media, AI videos] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** `~600 words`
+- **Candidate Word Count:** `518 words` (Slightly under-length, but contains a proper introduction, body paragraphs, and conclusion; does not trigger severe under-length penalties).
+- **Flaws Audit (`FlawsCount`):**
+  - *(a) Omitted nuance / depth:* Minor (treats disinformation broadly without deep institutional analysis).
+  - *(b) Length/drift:* `518 words` (`~13%` below `600w` target, no severe penalty, but counts as minor length flaw).
+  - *(c) Grammar / SVA slips:* Multiple recurring errors detected (e.g., *"social media has"*, *"internet makes"*, *"apps uses"*, *"platforms shows"*, *"in the India"*, *"major challenge"*). This triggers **`FlawsCount = 2`**, capping the essay strictly in the **Average band (`<=46 / 100`)**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length]` (`FlawsCount = 2`).
+- **Active Cap:** `N >= 2` -> **Average Cap (`<= 46.0 / 100`)**.
+- **Final Score:** **`44.0 / 100`**
+- **Score Breakdown:**
+  - Demand & Relevance (25M): `12.0 / 25`
+  - Structure & Coherence (20M): `10.0 / 20`
+  - Grammar, Syntax & Mechanics (30M): `11.0 / 30` (Multiple SVA and article errors)
+  - Vocabulary & Register (15M): `6.0 / 15` (Simple, repetitive phrasing)
+  - Depth & Examples (10M): `5.0 / 10`
+- **Pitfall Tags:** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length / No Conclusion]` (minor).
+
+---
+
+### 3. Section-by-Section Critique
+1. **Introduction:** Sets up the topic well, but contains an immediate Subject-Verb Agreement error (*"social media has"* instead of *"social media have"*).
+2. **Body Paragraph 1:** Good practical focus on fact-checking and viral posts, but marred by *"apps uses"* (should be *"apps use"*).
+3. **Body Paragraph 2:** Explains echo chambers and confirmation bias clearly. However, *"platforms shows"* should be *"platforms show"*.
+4. **Multi-Stakeholder Perspective:** Excellent inclusion of Big Tech responsibility and government balancing acts.
+5. **Indian Context & Challenges:** *"In the India"* is incorrect (drop *"the"*); *"One of the major challenge"* must be *"One of the major **challenges**"*.
+6. **Conclusion:** Summarizes the thesis cleanly, though vocabulary remains elementary throughout the essay.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Original:* "In the twenty-first century, smartphones and social media has changed..."
+- *Correction:* "In the twenty-first century, smartphones and social media **have** changed..."
+- *Original:* "Many viral posts on messaging apps uses emotional words..."
+- *Correction:* "Many viral posts on messaging apps **use** emotional words..."
+- *Original:* "In the India, many people... One of the major challenge..."
+- *Correction:* "In India, many people... One of the major **challenges**..."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Fix Subject-Verb Agreement (SVA):** Plural subjects (`smartphones and social media`, `apps`, `platforms`) take plural verbs without an `-s`.
+2. **Eliminate Article Redundancy:** Never write *"in the India"* or *"the society"*.
+3. **Elevate Vocabulary:** Replace repetitive words like *"helps"*, *"good"*, and *"bad"* with precise academic collocations (*"catalyzes"*, *"mitigates"*, *"imperative"*).
+4. **5-Min Drill (#1 Tag):** `#SubjectVerbAgreement` — Always scan your final essay for singular/plural mismatches before submitting.
+
+---
+
+```json
+JSON Math Check: Final_Score=44.0, Max=100 -> target_r=(44.0/100)*4 = 1.76
+```
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.76},{"criterion":"accuracy","weight":20,"rating":1.76},{"criterion":"analysis","weight":25,"rating":1.76},{"criterion":"evidence","weight":15,"rating":1.76},{"criterion":"clarity","weight":10,"rating":1.76},{"criterion":"synthesis","weight":5,"rating":1.76}]}
+```

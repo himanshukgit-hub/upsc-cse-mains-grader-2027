@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility:** Pass (Text transcription is complete and clear).
+- **Question Available:** Pass (Question 7a is fully specified).
+- **Complete Submission:** Pass (`3a: Yes`, complete candidate answer provided).
+- **Topic Match & Fabrication Guard:** `Asked=[Orthogonal cutting, Merchant circle, shear angle, friction angle, shear force, shear stress] | Answer=[Merchant circle setup, chip thickness ratio, friction coefficient, shear force, shear stress, invariance check, Merchant check] | Match=Yes`. Topic is fully aligned with Paper I Manufacturing Science.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Optional Paper I, Section B (Manufacturing Science).
+- **Topic:** Metal Cutting — Merchant's Orthogonal Cutting Analysis.
+- **Marks:** `15M`.
+- **Diagram / OCR Audit:** Candidate provides a detailed text description of Merchant's force circle, explicitly stating diameters, resultant components $(F_c, F_t)$, $(F, N)$, and $(F_s, F_n)$, satisfying the diagram requirement via rigorous geometric and algebraic descriptions. All SI units (`mm`, `N`, `MPa`, `deg`) and final boxed results are present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.5 / 15` (Tier 5 Topper Band)
+- **Breakdown:** 
+  - Setup & Merchant's Circle Description: `3.0 / 3.0`
+  - Chip Thickness Ratio & Shear Angle ($\phi$): `3.0 / 3.0`
+  - Friction Angle ($\beta$): `3.0 / 3.0`
+  - Shear Force ($F_s$) & Invariance Check: `3.0 / 3.0`
+  - Shear Stress ($\tau_s$) & Merchant Deviation Check: `2.5 / 3.0`
+- **Tags:** None (Exemplary Topper-tier solution).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Merchant's Circle & Assumptions:** Explicitly stated valid orthogonal assumptions and force resolution geometry.
+2. **Chip Thickness Ratio & Shear Angle:** 
+   - $r = 0.25 / 0.50 = 0.50$.
+   - $\tan\phi = \frac{0.5\cos 10^\circ}{1 - 0.5\sin 10^\circ} = 0.53922 \implies \phi = 28.33^\circ$. (Verified correct).
+3. **Friction Coefficient & Angle:**
+   - $\tan\beta = \frac{480 + 1200\tan 10^\circ}{1200 - 480\tan 10^\circ} = \frac{691.59}{1115.36} = 0.62006 \implies \beta = 31.80^\circ$. (Verified correct).
+4. **Shear Force & Invariance:**
+   - $F_s = 1200\cos(28.33^\circ) - 480\sin(28.33^\circ) = 828.41\text{ N}$.
+   - Resultant $R = \sqrt{1200^2 + 480^2} = 1292.44\text{ N}$, matching $\sqrt{F_s^2 + F_n^2}$ perfectly. (Verified exact).
+5. **Shear Stress & Merchant Check:**
+   - $A_s = \frac{2.0 \times 0.25}{\sin 28.33^\circ} = 1.0535\text{ mm}^2$.
+   - $\tau_s = \frac{828.41}{1.0535} = 786.36\text{ MPa}$.
+   - Merchant minimum-energy angle check ($2\phi + \beta - \alpha = 78.47^\circ \neq 90^\circ$) correctly contextualized as real-world material behavior vs. ideal frictionless shear plane.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+The candidate's derivation is complete, mathematically rigorous, and physically grounded. No additional derivation steps are missing.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Maintain this level of explicit cross-verification ($R = \sqrt{F_s^2+F_n^2}$) in exam conditions.
+  2. Continue providing physical sanity checks (e.g., $r < 1$, Merchant angle deviation).
+  3. Ensure final answers remain cleanly boxed with standard SI units.
+- **Blueprint for Metal Cutting Numericals:**
+  1. State cutting parameters & verify units.
+  2. Compute chip thickness ratio $r$ and shear angle $\phi$.
+  3. Compute friction angle $\beta$ via orthogonal force equilibrium.
+  4. Resolve forces to find shear force $F_s$ and normal force $F_n$.
+  5. Calculate shear area $A_s = bt/\sin\phi$ and shear stress $\tau_s$.
+- **5-Min Drill:** Practice Lee-Shaffer relation ($\phi + \beta - \alpha = 45^\circ$) alongside Merchant's relation ($2\phi + \beta - \alpha = 90^\circ$) for comparative machining problems.
+
+---
+
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.87
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.87},{"criterion":"accuracy","weight":20,"rating":3.87},{"criterion":"analysis","weight":25,"rating":3.87},{"criterion":"evidence","weight":15,"rating":3.87},{"criterion":"clarity","weight":10,"rating":3.87},{"criterion":"synthesis","weight":5,"rating":3.87}]}
+```

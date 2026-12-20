@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** Clear text submission (`No`).
+- **Question Available (`unresolved - missing question`):** Question is fully specified (`No`).
+- **Complete Submission (`pending - incomplete submission`):** Explicitly marked as complete submission (`Yes`).
+- **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - `Asked = [IS 456:2000 limiting neutral axis ratio xu,max/d and limiting moment Mu,lim for M25/Fe 415 rectangular beam] | Answer = [Candidate uses Fe 415 xu,max/d = 0.53 and Mu,lim = 0.36 f_ck b d^2 = 675 kN-m] | Match = [Yes]`
+  - **Gate 4 Fabrication Guard Assessment:** The candidate addresses the correct Civil Engineering topic (IS 456 RCC limit state design) but uses outdated/fabricated constants (`0.53` for Fe 415 instead of `0.48`, and the incorrect formula $M_{u,\lim} = 0.36 f_{ck} b d^2$ instead of $0.138 f_{ck} b d^2$ or the exact derivation $0.36 \frac{x_u}{d}(1 - 0.42\frac{x_u}{d}) f_{ck} b d^2$). Per **Guardrail #3**, this triggers the **Fabricated Formula / Wrong Design Check** penalty band (`1.0–3.5 / 10`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section A (RCC Design / Limit State Method).
+- **Topic:** Limiting Neutral Axis Depth Ratio & Limiting Moment of Resistance (`IS 456:2000`).
+- **Marks:** `10M`.
+- **Directive:** Determine ($x_{u,\max}/d$ and $M_{u,\lim}$).
+- **Audit:** Clear presentation, but contains fundamental errors in code constants and formula selection for Fe 415 steel under `IS 456:2000`.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 10` *(Tier 1: Fabricated Formula / Wrong Design Check)*
+- **Breakdown:** Demand & Formula Setup: `0.5/2.5` | Accuracy & Constants: `0.5/2.5` | Code Reference: `0.5/2.5` | Final Computation & Units: `1.0/2.5`
+- **Tags:** `[Fabricated Formula / Wrong Design Check]`, `[Wrong Code Constant]`, `[Magic Jump]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Neutral Axis Ratio ($x_{u,\max}/d$):**
+   - Candidate states $x_{u,\max}/d = 0.53$ for Fe 415.
+   - *Correction:* Under `IS 456:2000` (Cl. 38.1 Note / Annex G), for Fe 415 steel ($f_y = 415\text{ MPa}$), the yield strain is $\varepsilon_{st} = \frac{0.87 f_y}{E_s} + 0.002 = \frac{0.87(415)}{2\times 10^5} + 0.002 = 0.003807$. With maximum compressive strain $\varepsilon_{cu} = 0.0035$, similar triangles yield:
+     $$\frac{x_{u,\max}}{d} = \frac{0.0035}{0.0035 + 0.003807} = 0.479 \approx 0.48$$
+     *(Note: $0.53$ is the obsolete IS 456:1978 value for mild steel / Fe 250, not Fe 415).*
+2. **Limiting Moment of Resistance ($M_{u,\lim}$):**
+   - Candidate uses formula $M_{u,\lim} = 0.36 f_{ck} b d^2$, yielding $675\text{ kN-m}$.
+   - *Correction:* $0.36 f_{ck} b d^2$ represents the total compressive force coefficient $C = 0.36 f_{ck} b x_u$, *not* the moment of resistance! The correct moment of resistance formula about the tensile steel is:
+     $$M_{u,\lim} = C \times z = \left(0.36 f_{ck} b x_{u,\max}\right)\left(d - 0.42 x_{u,\max}\right) = 0.36 \left(\frac{x_{u,\max}}{d}\right) \left(1 - 0.42 \frac{x_{u,\max}}{d}\right) f_{ck} b d^2$$
+     For Fe 415 ($x_{u,\max}/d = 0.48$):
+     $$M_{u,\lim} = 0.36(0.48)\left(1 - 0.42(0.48)\right)(25)(300)(500^2) = 0.13785 \times 25 \times 300 \times 500^2 = 258,750,000\text{ N-mm} = \mathbf{258.75\text{ kN-m}}$$
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks
+1. **Governing Code Clauses (`IS 456:2000`):**
+   - Maximum strain in concrete at outer compression fiber: $\varepsilon_{cu} = 0.0035$ (Cl. 38.1).
+   - Design yield stress of steel: $f_{yd} = 0.87 f_y = 0.87 \times 415 = 361.05\text{ MPa}$.
+   - Strain in tension reinforcement at failure: $\varepsilon_{st} = \frac{0.87 f_y}{E_s} + 0.002 = 0.003807$.
+2. **Computation of $x_{u,\max}/d$:**
+   $$\frac{x_{u,\max}}{d} = \frac{0.0035}{0.0035 + 0.87 f_y / E_s + 0.002} = \frac{0.0035}{0.0055 + 0.001807} = 0.479 \approx \mathbf{0.48}$$
+3. **Computation of $M_{u,\lim}$:**
+   $$M_{u,\lim} = 0.36 \left(\frac{x_{u,\max}}{d}\right) \left(1 - 0.42 \frac{x_{u,\max}}{d}\right) f_{ck} b d^2$$
+   $$M_{u,\lim} = 0.36(0.479)\left(1 - 0.42(0.479)\right)(25)(300)(500^2) = \mathbf{258.68\text{ kN-m}} \quad (\text{or } 0.138 f_{ck} b d^2 = \mathbf{258.75\text{ kN-m}})$$
+   $$\mathbf{Final\ Answer:\ } \frac{x_{u,\max}}{d} = 0.48,\quad M_{u,\lim} = 258.75\text{ kN-m}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize the correct $x_{u,\max}/d$ ratios per `IS 456` Cl. 38.1: `0.53` (Fe 250), `0.48` (Fe 415), `0.46` (Fe 500).
+  2. Never confuse the total compression force coefficient ($0.36 f_{ck} b x_u$) with the moment of resistance ($M_u = C \cdot z$).
+  3. Always sketch the linear strain and rectangular-parabolic stress block to derive or cross-check moment equations.
+- **Full-Marks Blueprint:** State Cl. 38.1 assumptions $\rightarrow$ Write strain compatibility equation $\rightarrow$ Substitute $f_y = 415\text{ MPa}$ to get $0.48 \rightarrow$ Apply $M_{u,\lim} = 0.138 f_{ck} b d^2$ or lever-arm formula $\rightarrow$ Box final values with SI units.
+- **5-Min Drill:** Re-derive $x_{u,\max}/d$ for Fe 500 ($\varepsilon_{st} = \frac{0.87(500)}{2\times 10^5} + 0.002 = 0.004175 \rightarrow x_{u,\max}/d = 0.456 \approx 0.46$) and calculate $M_{u,\lim}$ for $b=250\text{ mm}, d=450\text{ mm}, f_{ck}=20\text{ MPa}$.
+
+---
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

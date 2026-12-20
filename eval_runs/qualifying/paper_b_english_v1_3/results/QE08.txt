@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text prompt`).
+2. **Question Available:** Pass (`Question 2(a) Reading Comprehension`).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** `Asked=[Why did early river-valley civilizations develop centralized administrative systems?] | Answer=[Early river-valley civilizations developed centralized administrative systems because of monsoon floods and labor needs...] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0 Marks`
+- **Candidate Word Count:** `57 words` (Target: ~60–90 words)
+- **Sub-Parts Attempted:** 1 of 1 (Question 2(a))
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = N`
+  - `Verbatim Lifting = Yes` (*The candidate has copied the entire sentence structure and nearly all phrasing directly from the source passage with only superficial connector changes*).
+  - `PervasiveGrammar = N`
+  - `OmittedSubPart = N`
+  - `Tier = Poor / Clamp Active`
+- **Active Cap:** `Guardrail 2 Cap -> <= 6.0 / 15` (`<= 40%`).
+- **Final Score:** `5.5 / 15.0`
+- **Breakdown:** 
+  - Comprehension & Accuracy (out of 6.0): `3.5 / 6.0` (Correct facts extracted)
+  - Paraphrasing / Own Words (out of 4.5): `0.5 / 4.5` (Heavy verbatim lifting)
+  - Grammar & Clarity (out of 3.0): `1.0 / 3.0` (Grammatically sound, but excessively run-on sentence structure)
+  - Conciseness & Focus (out of 1.5): `0.5 / 1.5`
+- **Pitfall Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Verbatim Lifting Violation:** The candidate's response is essentially a direct copy-paste of the original source text ("*compelled agrarian settlements along major river valleys to coordinate irrigation canals... no single household could mobilize the requisite labour...*"). UPSC reading comprehension instructions strictly mandate answering in the candidate's *own words*. Copying text verbatim demonstrates copying ability, not reading comprehension or synthesis.
+2. **Sentence Structure & Length:** The candidate wrote one massive, sprawling run-on sentence (57 words linked by *"because"* and *"and because"*), which impairs readability and formal academic register.
+3. **Factual Accuracy:** The core historical/analytical reasons (monsoon unpredictability, lack of household labor capacity, need for water dispute arbitration) are present, which prevents the score from falling into the absolute bottom bracket (`1.5–4.0`). However, the complete lack of paraphrasing triggers Guardrail 2.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Rewrite (Distinction / Own Words):**  
+  *"Erratic seasonal monsoons necessitated large-scale hydraulic infrastructure, such as embankments and granaries, that individual families were unequipped to build. Consequently, centralized institutions arose to organize communal labor, resolve water-sharing conflicts, and distribute food reserves during shortages."* (`41 words`)
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy sentences verbatim:** Always restate the author's ideas using synonyms and altered sentence architecture.
+  2. **Break down long sentences:** Split compound-complex run-on answers into two distinct, punchy sentences.
+  3. **Distill core concepts:** Extract the underlying principle rather than echoing the source vocabulary.
+- **5-Min Drill:** #1 Tag: `[Comprehension Verbatim Lifting]`. Practice reading a 50-word paragraph, closing the text, and writing down the answer entirely from memory without looking back at the source wording.
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=15 -> target_r=(5.5/15)*4 = 1.466 -> rounded to 1.47 across all criteria.
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.47},{"criterion":"accuracy","weight":20,"rating":1.47},{"criterion":"analysis","weight":25,"rating":1.47},{"criterion":"evidence","weight":15,"rating":1.47},{"criterion":"clarity","weight":10,"rating":1.47},{"criterion":"synthesis","weight":5,"rating":1.47}]}
+```

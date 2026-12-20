@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Pixel Sharpness (`pending - illegible`):** `No` (Body sentences are legible and readable).
+2. **Question Available (`unresolved - missing question`):** `No` (Question is provided in prompt).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"Address Chakravyuh challenge (Economic survey) => Easy to get in, difficult"`? `Yes`
+   - `3c.` If `3a=No` AND `3b=No` -> N/Passed.
+4. **Essay (`qualitative_only`):** `No` (GS-III 15-marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = [Insolvency and Bankruptcy Code (IBC), 2016 objectives and success evaluation] | Image Answer Topic = [IBC, 2016 objectives and Chakravyuh challenge] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Indian Economy & Inclusive Growth)
+- **Topic:** Insolvency and Bankruptcy Code (IBC), 2016 — Objectives & Evaluation of Success
+- **Max Marks / Est. Words:** 15 Marks / 250 Words (Candidate has written ~1 page / ~110 words, ending abruptly at point 5).
+- **Directive:** What are... To what extent has it been successful... (Identify objectives + Critical Evaluation / Assess extent of success).
+- **Sub-Parts:** (1) Key objectives of IBC, 2016; (2) Extent of success achieved.
+- **Visual Audit & Handwriting:** Legible cursive handwriting with margin discipline. Underlining is well-used (~12%). However, **the answer is severely incomplete**, cutting off mid-sentence at the bottom of Page 1 without addressing the second major sub-part (*To what extent has it been successful*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **3.0 / 15** *(Below Average / Incomplete Submission)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `1.0 / 4.5` *(Second sub-part on success/failures completely omitted)*
+  - Content Depth & Accuracy: `1.0 / 4.5` *(Basic objectives listed, but lacks data, recovery rates, haircut percentages, and NCLT backlogs)*
+  - Structure & Flow: `0.5 / 3.0` *(Single page attempt, cuts off abruptly without evaluation or conclusion)*
+  - Presentation & Visuals: `0.5 / 1.5` *(Clean headings but missing comparison/data tables)*
+  - Word Discipline: `0.0 / 1.5` *(Severe under-length: ~110 words against the 250-word limit)*
+- **Pitfall Tags (`03`):**
+  1. `[Sub-Part Ignored / Imbalanced]` *(Completely missed the "To what extent has it been successful" evaluation)*
+  2. `[Word-Limit / Time-Pressure Breach]` *(Incomplete submission / under-length)*
+  3. `[Assertion Without Evidence]` *(Lacks empirical recovery data and NCLT timelines)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening statement contextualizes IBC, 2016 as a consolidation over legacy mechanisms like SARFAESI and the Sick Industrial Companies Act (SICA). However, it is too brief and lacks statutory anchoring (e.g., Insolvency and Bankruptcy Code, 2016 replacing multiple Acts).
+- **Body:** Lists 5 clear objectives (strict 330-day timelines, Committee of Creditors power, asset recycling, ease of doing business, and referencing the Economic Survey's "Chakravyuh challenge"). **Major Flaw:** The entire second half of the question—*To what extent has it been successful* (evaluating high haircuts, delayed NCLT resolutions, resolution vs. liquidation ratio)—is completely absent due to the answer cutting off.
+- **Conclusion:** Entirely missing. No forward-looking perspective on cross-border insolvency, pre-packs (PIRP), or NCLT capacity strengthening.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Data & Metrics:** Citing IBBI quarterly data (average resolution time >650 days against 330-day statutory limit; average haircuts exceeding 60-70% for legacy cases).
+- **Statutory / Committee Anchors:** T.K. Viswanathan Committee Report, Insolvency Law Committee (ILC) recommendations.
+- **Recent Mechanisms:** Pre-packaged Insolvency Resolution Process (PIRP) for MSMEs to reduce NCLT burden.
+- **Supreme Court Precedents:** *Swiss Ribbons v. Union of India (2019)* upholding the constitutional validity of IBC.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave a major sub-part unanswered:* The second part (*To what extent...*) carries ~50% of the marks. Stopping at objectives guarantees a failing score.
+  2. *Expand word count to utilize the 250-word limit:* A 15-marker requires 2.5 to 3 pages in a UPSC booklet.
+  3. *Inbalance qualitative points with empirical data:* Add recovery percentages, NCLT pendency numbers, and haircut figures.
+- **Model Upgrade (Topper Skeleton for 15M):**
+  - *Intro (30w):* Define IBC 2016 as a paradigm shift from *debtor-in-possession* to *creditor-in-control* regime.
+  - *Part 1: Key Objectives (70w):* Time-bound resolution, maximization of asset value, entrepreneurship promotion, and balancing stakeholder interests.
+  - *Part 2: Extent of Success (100w):* 
+    - *Successes:* Behavioral shift among promoters (debt servicing prior to default), recovery of large NPAs, formalization of credit markets.
+    - *Shortfalls / Bottlenecks:* NCLT infrastructure deficit, severe haircuts (frequently >60%), resolution delays exceeding statutory 330 days.
+  - *Way Forward (50w):* Cross-border insolvency framework, strengthening NCLT benches, institutionalizing mediation and pre-packs.
+- **Next-Attempt Drill (5 Min):** Practice outlining a 15-marker structure on IBC challenges within 90 seconds before writing, ensuring equal space is allocated to both objectives and critical evaluation.
+
+---
+
+JSON Math Check: Final_Score=3.0, Max=15 -> target_r=(3.0/15)*4 = 0.80
+
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

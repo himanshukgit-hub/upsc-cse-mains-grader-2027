@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No — candidate answer provided).
+4. **Topic Match (`off_topic`):** 
+   - Asked: `Compare Porter's Five Forces framework with Barney's VRIO Resource-Based View in sustaining competitive advantage.`
+   - Answer: `CRISPR-Cas9 genome editing uses a programmable single-guide RNA molecule to direct the Cas9 endonuclease...`
+   - **Match = No (`off_topic`).** The candidate answer discusses molecular biology and CRISPR-Cas9 genome editing mechanisms, which is completely unrelated to Strategic Management (Porter's Five Forces and Barney's VRIO).
+   - Per Guardrail #4 and off-topic rules, this receives `0 / 15` across all criteria.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section B (Strategic Management & International Business)
+- **Topic:** Porter's Five Forces vs. Barney's VRIO Resource-Based View (RBV)
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Compare
+- **Sub-Parts:** 1 (Comparison of Industry Structure/Outside-In vs. Internal Resource/Inside-Out perspectives on sustaining competitive advantage)
+- **Matrix / Quant Table Audit:** Missing (Expected comparative matrix or VRIO/Five Forces schema).
+- **Scholar / Regulatory Audit:** Missing entirely due to off-topic submission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` (Off-Topic / Zero Band)
+- **Breakdown:** Demand: `0/15`, Accuracy: `0/15`, Analysis: `0/15`, Evidence: `0/15`, Clarity: `0/15`
+- **Tags:** `[Off-Topic]`, `[Sub-Part Ignored]`, `[Generic MBA / GS-Essay Trap]` (or in this case, completely unrelated biological science essay).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate has written a paragraph on CRISPR-Cas9 biotechnology and molecular DNA cleavage (NHEJ and HDR) instead of addressing Michael Porter's Industrial Organisation (I/O) economics and Jay Barney's Resource-Based View.
+- **Body:** Entirely missing strategic management concepts, models, or comparative frameworks. No mention of industry structure, buyer/supplier power, entry barriers, or VRIO attributes (*Valuable, Rare, Inimitable, Organised*).
+- **Conclusion:** Absent.
+
+---
+
+### 4. Missed High-Yield Additions
+To answer this 15M question correctly, the candidate needed:
+1. **Porter's Five Forces (Outside-In / I/O View):** Focuses on industry attractiveness, competitive intensity, and positioning to capture value ($Rivalry, New Entrants, Substitutes, Buyer Power, Supplier Power$).
+2. **Barney's VRIO (Inside-Out / RBV View):** Focuses on firm-specific internal resources and capabilities that are *Valuable, Rare, Inimitable,* and *Organised* to capture sustained competitive advantage.
+3. **Comparative Matrix:** Unit of analysis (Industry vs. Firm), assumption (heterogeneity vs. homogeneity), and strategic implication.
+4. **Indian Corporate Link:** Applying both lenses to conglomerates like Tata or Reliance (e.g., JLR acquisition combining Porter's positioning with Barney's VRIO intangible assets).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the question carefully before writing; ensure the academic discipline matches management strategy rather than biotechnology.
+  2. Structure answers around formal strategic frameworks (Porter's Five Forces vs. Barney's VRIO).
+  3. Draw a comparative 2x2 matrix contrasting Outside-In vs. Inside-Out perspectives.
+- **Matrix / Blueprint:** 
+  - *Dimensions:* Unit of Analysis, Core Determinant of Profitability, Assumption of Firm Differences, Strategic Focus.
+- **5-Min Drill:** Memorize Porter's structural barriers and Barney's 4 VRIO tests to prevent domain mismatch.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.00
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

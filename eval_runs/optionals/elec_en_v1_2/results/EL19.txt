@@ -1,0 +1,78 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean markdown candidate response. (`No illegibility`)
+- **Question Available:** Yes, standard control systems question. (`Question found`)
+- **Complete Submission:** Yes, explicitly stated as complete. (`3a: Yes, 3b: Yes`)
+- **Topic Match & Fabrication Guard:** Asked=[Control Systems: Routh-Hurwitz stability, K range, Bode asymptotic plot, GM, PM] | Answer=[Routh-Hurwitz stability, K range, Bode plot, GM, PM] | Match=[Yes]. No equation fabrication detected; mathematical rigour is exceptionally high.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Optional Paper II, Section A (Control Systems).
+- **Topic:** Routh-Hurwitz Stability Criterion & Frequency-Domain Response (Bode plots, Gain Margin, Phase Margin).
+- **Marks:** 20M.
+- **Directive:** Use Routh-Hurwitz to find stable range of $K > 0$, sketch asymptotic Bode plot for $K=10$, calculate $\omega_{pc}$, GM, $\omega_{gc}$, and PM.
+- **Presentation & Units Audit:** Complete step-by-step mathematical formulation, correct transfer function manipulation, explicit angle and magnitude equations, correct frequency units ($\text{rad/s}$), logarithmic units ($\text{dB}$), and degrees ($\deg$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `20.0 / 20.0` (Topper / Full Rigor Tier)
+- **Breakdown:** 
+  - Setup & Characteristic Equation Setup: `4.0 / 4.0`
+  - Routh Array & Stable Range of $K$: `4.0 / 4.0`
+  - Asymptotic Bode Magnitude & Phase Equations: `4.0 / 4.0`
+  - Phase-Crossover Frequency & Gain Margin Calculation: `4.0 / 4.0`
+  - Gain-Crossover Frequency, Phase Margin & Stability Verdict: `4.0 / 4.0`
+- **Pitfall Tags:** None. Exemplary execution matching top-tier UPSC optional standards.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Characteristic Equation:**
+   $$1 + G(s)H(s) = 1 + \frac{K}{s(s+1)(s+4)} = 0 \implies s^3 + 5s^2 + 4s + K = 0$$
+   *Verified.*
+2. **Routh-Hurwitz Stability Analysis:**
+   - $s^3: 1 \quad 4$
+   - $s^2: 5 \quad K$
+   - $s^1: \frac{20-K}{5} \quad 0$
+   - $s^0: K$
+   For stability, all first-column elements must be strictly positive:
+   $K > 0$ and $\frac{20-K}{5} > 0 \implies 0 < K < 20$.
+   *Verified ($K_{max} = 20$).*
+3. **Bode Plot Analysis ($K = 10$):**
+   - Transfer Function: $G(s) = \frac{10}{s(s+1)(s+4)} = \frac{2.5}{s(1+s)(1+0.25s)}$
+   - **Phase-Crossover Frequency ($\omega_{pc}$):**
+     $$\angle G(j\omega) = -90^\circ - \tan^{-1}(\omega) - \tan^{-1}(0.25\omega) = -180^\circ$$
+     $$\tan^{-1}(\omega) + \tan^{-1}(0.25\omega) = 90^\circ \implies \omega \cdot (0.25\omega) = 1 \implies \omega_{pc} = \sqrt{4} = 2.0\text{ rad/s}$$
+     *Verified via trigonometric identity $\tan^{-1}(A) + \tan^{-1}(B) = 90^\circ \implies AB = 1$.*
+   - **Gain Margin (GM):**
+     $$|G(j2)| = \frac{10}{2 \cdot \sqrt{2^2+1} \cdot \sqrt{2^2+16}} = \frac{10}{2 \cdot \sqrt{5} \cdot \sqrt{20}} = \frac{10}{20} = 0.5$$
+     $$\text{GM} = \frac{1}{|G(j2)|} = 2.0 \implies 20\log_{10}(2) = +6.02\text{ dB}$$
+     *Verified cross-check:* $\text{GM} = \frac{K_{max}}{K} = \frac{20}{10} = 2 \implies +6.02\text{ dB}$.
+   - **Gain-Crossover Frequency ($\omega_{gc}$) & Phase Margin (PM):**
+     $$|G(j\omega_{gc})| = \frac{10}{\omega_{gc}\sqrt{\omega_{gc}^2+1}\sqrt{\omega_{gc}^2+16}} = 1$$
+     Candidate solves numerically to $\omega_{gc} = 1.384\text{ rad/s}$.
+     $$\phi(\omega_{gc}) = -90^\circ - \tan^{-1}(1.384) - \tan^{-1}(0.346) = -90^\circ - 54.15^\circ - 19.08^\circ = -163.23^\circ$$
+     $$\text{PM} = 180^\circ + \phi(\omega_{gc}) = 180^\circ - 163.23^\circ = +16.77^\circ$$
+     *Verified.*
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's derivation is exceptionally thorough, algebraically sound, and cross-verified via multiple independent checks (e.g., GM matching the ratio $K_{max}/K$). No additional corrections are required.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *None required.* The candidate included corner frequencies, asymptotic slopes, exact phase/gain margins, and stability verification.
+  2. Ensure that in future answers involving asymptotic Bode plots, a neat rough sketch of the magnitude and phase curves with labeled slopes ($\text{-20 dB/dec}$, $\text{-40 dB/dec}$, $\text{-60 dB/dec}$) is explicitly drawn.
+  3. State the minimum-phase assumption clearly when using GM and PM to judge closed-loop stability.
+- **Full-Marks Blueprint:** Formulate characteristic equation $\rightarrow$ construct Routh array $\rightarrow$ determine range of $K$ $\rightarrow$ convert transfer function to time-constant form $\rightarrow$ derive general phase and magnitude expressions $\rightarrow$ solve for $\omega_{pc}$ using trigonometric identities $\rightarrow$ compute GM $\rightarrow$ solve for $\omega_{gc}$ via magnitude equation $\rightarrow$ compute PM $\rightarrow$ state conclusive stability verdict.
+- **5-Min Drill:** Practice rapid trigonometric angle-sum conversions for phase crossover ($\tan^{-1}\omega_1 + \tan^{-1}\omega_2 = 90^\circ \implies \omega_1\omega_2 = 1$) to save valuable time in the examination hall.
+
+---
+JSON Math Check: Final_Score=20, Max=20 -> target_r=(20/20)*4 = 4.0
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

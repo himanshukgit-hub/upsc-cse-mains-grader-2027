@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass.
+- **2. Question Available:** Yes.
+- **3. Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked: Mechanical Engineering Paper II (Reheat Rankine Cycle, T-s diagram, thermal efficiency, and specific steam consumption derivation).
+  - Answer: Polity / Constitutional Law (Article 356, S.R. Bommai v. Union of India, President's Rule).
+  - **Match:** `No` (`off_topic`).
+  - *Gate 4 Triggered:* Unrelated academic subject. Final Score: `0 / 15`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper II, Section B (Steam Engineering & Power Plants).
+- **Topic:** Reheat Rankine Cycle ($T\text{–}s$ Diagram, Thermal Efficiency, Specific Steam Consumption).
+- **Marks:** `15M`.
+- **Candidate Input Audit:** Completely off-topic response discussing Indian Constitutional Law (President's Rule and *S.R. Bommai v. Union of India*) instead of the requested mechanical engineering power plant derivation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 15`** *(Off-Topic Tier)*
+- **Breakdown:** Setup & Diagram: `0.0` | Derivations & Governing Equations: `0.0` | Property & SI Unit Precision: `0.0` | Dimensionless & Physical Checks: `0.0`
+- **Tags:** `[Off-Topic / Unrelated Subject]`, `[Zero Credit]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** Zero engineering content provided. No $T\text{–}s$ diagram of a reheat Rankine cycle.
+- **Derivation & Equations:** The candidate has written legal commentary regarding Article 356 and judicial review, which holds zero relevance to thermodynamics or power engineering.
+- **Sub-Part Check:** Both the $T\text{–}s$ sketch and the derivations for thermal efficiency ($\eta_{\text{th}}$) and specific steam consumption ($\text{SSC}$) are completely omitted.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To earn full marks (`15.0 / 15`) for this question, the required components are:
+
+1. **$T\text{–}s$ Diagram of Reheat Rankine Cycle:**
+   - Plot the saturation dome ($T$ vs $s$).
+   - State points: 
+     - $1 \rightarrow 2$: Isentropic compression in pump ($P_1 \rightarrow P_2$).
+     - $2 \rightarrow 3$: Heat addition in boiler up to high pressure ($P_2$, $T_3$).
+     - $3 \rightarrow 4$: Isentropic expansion in high-pressure (HP) turbine ($P_2 \rightarrow P_{reheat}$).
+     - $4 \rightarrow 5$: Reheating at constant pressure ($P_{reheat}$, $T_5$).
+     - $5 \rightarrow 6$: Isentropic expansion in low-pressure (LP) turbine ($P_{reheat} \rightarrow P_1$).
+     - $6 \rightarrow 1$: Condensation at constant pressure ($P_1$).
+
+2. **Thermal Efficiency ($\eta_{\text{th}}$):**
+   - Heat added: $Q_{\text{in}} = (h_3 - h_2) + (h_5 - h_4)$
+   - Heat rejected: $Q_{\text{out}} = h_6 - h_1$
+   - Turbine work: $W_t = (h_3 - h_4) + (h_5 - h_6)$
+   - Pump work: $W_p = h_2 - h_1 \approx v_f(P_2 - P_1)$
+   - Net work: $W_{\text{net}} = W_t - W_p = Q_{\text{in}} - Q_{\text{out}}$
+   - Thermal Efficiency:
+     $$\eta_{\text{th}} = \frac{W_{\text{net}}}{Q_{\text{in}}} = \frac{[(h_3 - h_4) + (h_5 - h_6)] - (h_2 - h_1)}{(h_3 - h_2) + (h_5 - h_4)}$$
+
+3. **Specific Steam Consumption ($\text{SSC}$):**
+   - Defined as mass flow rate of steam per unit net power output ($\text{kg/kWh}$):
+     $$\text{SSC} = \frac{\dot{m}_s}{W_{\text{net}}} = \frac{3600}{W_{\text{net}} \text{ (in kJ/kg)}} \quad [\text{kg/kWh}]$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Ensure absolute question comprehension before attempting answers to avoid mixing up optional subjects (Mechanical Engineering vs. Polity).
+   - Practice drawing clean, labeled $T\text{–}s$ and $p\text{–}v$ diagrams for complex cycles (reheat, regenerative, cogeneration).
+   - Memorize standard energy balances and definitions for work ratios and specific steam consumption.
+2. **Full-Marks Blueprint:** Clean saturation dome + numbered states $1\text{--}6$ + steady-flow energy equation (SFEE) mass/energy balance + explicit boxed formulas for $\eta_{\text{th}}$ and $\text{SSC}$.
+3. **5-Min Drill:** Derive the reheat Rankine cycle thermal efficiency expression from first principles using enthalpy values at states $1$ through $6$ within 5 minutes.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.00
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

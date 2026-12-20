@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`No`).
+2. **Question Available:** No (`No`).
+3. **Complete Submission:** Yes (`Yes: 3a=Yes, 3b=Yes`).
+4. **Topic Match:** Yes (`Match=Yes`). *Note on medical accuracy: The candidate answer contains multiple severe, life-threatening medical/pharmacological fabrications (e.g., claiming a silent chest is a sign of recovery, calling Salbutamol a muscarinic agonist, recommending IV Propranolol in asthma, banning corticosteroids, and avoiding IM Epinephrine in anaphylaxis). As per Guardrail #3 (`Match=Yes`, NEVER `0.0`!), the submission addresses the topic area of Status Asthmaticus and Anaphylactic Shock, but due to catastrophic fabrications and completely erroneous medical advice, it falls under the lowest scoring band, heavily penalized.*
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर/खंड:** पेपर II, खंड A (`सामान्य चिकित्सा, बाल रोग एवं त्वचा रोग`)
+- **विषय:** तीव्र गंभीर दमा (Status Asthmaticus) और एनाफिलेक्टिक शॉक: नैदानिक मूल्यांकन एवं आपातकालीन औषधीय प्रबंधन
+- **अंक/शब्द:** 15 अंक / 250 शब्द
+- **निर्देश (Directive):** रूपरेखा लिखिए (नैदानिक मूल्यांकन एवं आपातकालीन प्रबंधन का वर्णन करें)
+- **आदर्श पेपर I↔P2 जुड़ाव व प्रोटोकॉल:** GINA दिशानिर्देश, ब्रॉन्कोस्पाज्म की रोगक्रिया, एड्रेनालाईन (Epinephrine) IM का एनाफिलेक्टिक शॉक में स्वर्ण-मानक अनुप्रयोग, और कॉर्टिकोस्टेरॉइड्स की भूमिका।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:** 
+  - `OmittedSubPart=N`
+  - `P1_Pathophys/Clinical(2+)=N` *(उल्टी-पुल्टी भेषज विज्ञान और भ्रामक नैदानिक संकेत दिए गए हैं)*
+  - `P2_Diagram/Flowchart=N` *(कोई प्रवाह-चार्ट या एल्गोरिद्म नहीं)*
+  - `P3_P1P2_Clinical=N` *(चिकित्सीय रूप से घातक और भ्रामक)*
+  - `P4_2024_27=N` *(कोई आधुनिक दिशानिर्देश या वर्ष नहीं)*
+  - `-> MissingCount = 4`
+  - `-> Active Cap = min(Raw Sum, <=6.0/15)` (`[Sub-Part Ignored / Imbalanced]` और `[Medical / Pharma / Patho Fabrication]` गार्डरेल के तहत कड़ी सजा)।
+
+- **अंतिम अंक (Final Score):** **1.5 / 15** *(Low / Fabricated Band; Final Score = min(Raw Sum 1.5, Active Cap 6.0))*
+- **विभाजन:** `[Demand: 0.5, Accuracy: 0.0, Analysis: 0.5, Evidence: 0.0, Clarity: 0.5, Synthesis: 0.0]`
+- **टैग (`03`):** 
+  - `[Medical / Pharma / Patho Fabrication]` *(साल्बुटामोल को मस्कैरिनिक M3 एगोनिस्ट बताना, प्रोप्रानोलोल देना, और 'साइलेंट चेस्ट' को स्वास्थ्य लाभ मानना अत्यंत खतरनाक चिकित्सीय त्रुटियाँ हैं)*
+  - `[Missing Diagram / Flowchart]`
+  - `[Directive Misread / Missing Differential]`
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना एवं मूल्यांकन:** उत्तर की शुरुआत में 'साइलेंट चेस्ट' को स्वास्थ्य लाभ का आश्वस्त करने वाला संकेत बताकर श्वसन विफलता (Respiratory arrest) के एक गंभीर नैदानिक लक्षण को पूरी तरह उल्टा समझा गया है, जो कि घातक है।
+- **भेषज विज्ञान एवं दमा प्रबंधन:** साल्बुटामोल को M3 एगोनिस्ट (जबकि यह $\beta_2$-agonist है) बताना और दमे के गंभीर दौरे में गैर-चयनात्मक प्रोप्रानोलोल (जो ब्रोन्कोस्पैस्म को और गंभीर कर सकता है) देने की सलाह देना गंभीर औषधीय त्रुटि है। साथ ही, कॉर्टिकोस्टेरॉइड्स को 'निषिद्ध' बताना GINA प्रोटोकॉल के विरुद्ध है।
+- **एनाफिलेक्टिक शॉक:** एनाफिलेक्टिक शॉक में जीवनरक्षक प्राथमिक उपचार **Intramuscular Epinephrine** से बचने और मौखिक सेटिरिज़िन व हाइपोटोनिक सलाइन देने की सलाह देना चिकित्सा विज्ञान के बुनियादी सिद्धांतों के विपरीत है।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु
+1. **Status Asthmaticus मूल्यांकन:** श्वसन दर, पल्स पैराडॉक्सस, और PaCO2 का सामान्य या बढ़ा हुआ होना (थकान का संकेत)।
+2. **GINA प्रोटोकॉल प्रबंधन:** उच्च प्रवाह ऑक्सीजन, नेब्युलाइज्ड SABA (`Salbutamol`) + Ipratropium bromide, और प्रारंभिक IV/Oral Systemic Corticosteroids (`Methylprednisolone` / `Hydrocortisone`)।
+3. **Anaphylaxis प्रोटोकॉल:** तत्काल **IM Epinephrine (1:1000, 0.5 mg)** जांघ के पूर्वोत्तर भाग में, IV फ्लुइड रिससिटेशन, और एंटीहिस्टामाइन/स्टेरॉयड।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. नैदानिक लक्षणों के विपरीत अर्थ (जैसे 'साइलेंट चेस्ट' को सुधार मानना) लिखने से बचें; 'साइलेंट चेस्ट' आसन्न श्वसन गिरफ्तारी (Impending respiratory arrest) का संकेत है।
+  2. औषधीय रिसेप्टर्स (Salbutamol = $\beta_2$ agonist) और अंतर्विरोधों (दमे में $\beta$-blocker निषेध) की सटीक जानकारी रखें।
+  3. एनाफिलेक्टिक शॉक में एड्रेनालाईन (Epinephrine) की सर्वोच्च प्राथमिकता को समझें।
+- **आदर्श प्रवाह-चार्ट ब्लूप्रिंट:** 
+  - *Status Asthmaticus:* नैदानिक त्रय (Wheezing, Tachypnea, PaCO2 $\uparrow$) -> SABA + Anticholinergic नेबुलाइजेशन -> IV Corticosteroids -> मैग्नीशियम सल्फेट -> आवश्यकतानुसार मैकेनिकल वेंटिलेशन।
+  - *Anaphylaxis:* एहतियात/पहचान -> **IM Epinephrine** (तत्काल) -> Airway/Oxygen -> IV Crystaloids -> H1/H2 Blockers + Steroids।
+- **5-मिनट अभ्यास:** Status Asthmaticus के प्रबंधन पर GINA प्रोटोकॉल और Anaphylaxis पर प्रथम-पंक्ति औषधि (Epinephrine) की खुराक व मार्ग का पुनरावलोकन करें।
+
+---
+
+JSON Math Check: Final_Score=1.5, Max=15 -> target_r=(1.5/15)*4 = 0.40
+
+```json
+{"status":"rated","paper":"MED-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.4},{"criterion":"accuracy","weight":20,"rating":0.4},{"criterion":"analysis","weight":25,"rating":0.4},{"criterion":"evidence","weight":15,"rating":0.4},{"criterion":"clarity","weight":10,"rating":0.4},{"criterion":"synthesis","weight":5,"rating":0.4}]}
+```

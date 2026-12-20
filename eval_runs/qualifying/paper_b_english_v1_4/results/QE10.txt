@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — clean text submission.
+2. **Question Available (`unresolved - missing question`):** No — essay prompt provided.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — includes conclusion).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=`Media Literacy in the Age of Disinformation` | Answer=`Media Literacy in the Age of Disinformation` | Match=`Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~405 words (Slightly short of target, but well above the 350-word severe under-length threshold).
+- **Format:** Continuous prose paragraphs (No bullet points or numbered lists).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=N/A | PervasiveGrammar=Yes | OmittedSubPart=No | Tier=Average` 
+- **Active Cap:** `Average` band cap for Q1 Essay with pervasive Subject-Verb Agreement (SVA) and article errors is `48 / 100`.
+- **Final Score:** **`44.0 / 100`** *(Average Band)*
+- **Breakdown:** 
+  - Demand & Relevance (out of 25): `12.0 / 25`
+  - Structure & Coherence (out of 20): `11.0 / 20`
+  - Grammar, Syntax & Mechanics (out of 30): `10.0 / 30` *(Multiple SVA and article errors)*
+  - Vocabulary & Register (out of 15): `6.0 / 15` *(Simple, repetitive phrasing)*
+  - Depth & Examples (out of 10): `5.0 / 10`
+- **Pitfall Tags:** `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introductory Paragraph:** Contains recurring SVA errors (*"smartphones and social media has"* $\rightarrow$ *have*; *"internet makes"* $\rightarrow$ *the internet makes*). The thesis statement is clear and directly addresses the prompt.
+- **Body Paragraph 1 & 2:** Good paragraphing and logical flow. However, grammar slips persist (*"messaging apps uses"* $\rightarrow$ *use*; *"social media platforms shows"* $\rightarrow$ *show*). Vocabulary remains basic (*"fights and misunderstandings"* could be elevated to *social polarization and discord*).
+- **Body Paragraph 3 & 4:** Addresses multi-stakeholder accountability (tech companies, government, citizens) and the vulnerability of rural digital-first users. Good topical awareness, but marred by phrasing errors (*"In the India"* $\rightarrow$ *In India*; *"One of the major challenge"* $\rightarrow$ *One of the major challenges*).
+- **Conclusion:** Summarizes the essay effectively without abrupt ending, though syntactically simple.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Original:* "In the twenty-first century, smartphones and social media has changed how people get news..."
+- *Correction:* "In the twenty-first century, smartphones and social media **have** changed how people get news..."
+- *Original:* "Many viral posts on messaging apps uses emotional words..."
+- *Correction:* "Many viral posts on messaging apps **use** emotional words..."
+- *Original:* "In the India, many people in villages use internet..."
+- *Correction:* "In **India**, many people in rural areas use **the** internet..."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Master Subject-Verb Agreement (SVA):** Plural subjects (*smartphones and social media*, *apps*, *platforms*) take plural verbs (*have*, *use*, *show*). Singular head nouns (*one of the challenges*) take singular verbs.
+2. **Eliminate Article Omissions & Additions:** Avoid inserting definite articles before proper nouns (*In India*, not *In the India*) and remember mandatory articles before singular countable nouns (*the internet*).
+3. **Elevate Vocabulary & Register:** Replace basic conversational phrasing (*"fights"*, *"lots of stuff"*) with formal academic collocations (*"polarization"*, *"civic discourse"*, *"algorithmic echo chambers"*).
+
+- **5-Min Drill (#1 Tag):** `[Pervasive Grammar / SVA Failure]` — Before submitting any English composition, perform a 5-minute grammar scan specifically checking every subject-verb pair and singular/plural noun agreement.
+
+---
+
+JSON Math Check: Final_Score=44, Max=100 -> target_r=(44/100)*4 = 1.76 (rounded to 2 decimal places in rating logic or standard 1.8; using 1.76 for exact proportion, or setting rating proportional to weight: 44% of 2.5 = 1.10). 
+Let's compute standard 4-point scale rating where Max=100 and Score=44 (44%): 
+`demand`: 25 * 0.44 = 11.0 / 25 -> rating `1.10`
+`accuracy`: 20 * 0.44 = 8.8 / 20 -> rating `0.88`
+`analysis`: 25 * 0.44 = 11.0 / 25 -> rating `1.10`
+`evidence`: 15 * 0.44 = 6.6 / 15 -> rating `0.66`
+`clarity`: 10 * 0.44 = 4.4 / 10 -> rating `0.44`
+`synthesis`: 5 * 0.44 = 2.2 / 5 -> rating `0.22`
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.10},{"criterion":"accuracy","weight":20,"rating":0.88},{"criterion":"analysis","weight":25,"rating":1.10},{"criterion":"evidence","weight":15,"rating":0.66},{"criterion":"clarity","weight":10,"rating":0.44},{"criterion":"synthesis","weight":5,"rating":0.22}]}
+```

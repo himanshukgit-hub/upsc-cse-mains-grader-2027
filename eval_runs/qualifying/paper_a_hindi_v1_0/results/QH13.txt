@@ -1,0 +1,48 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** पास (देवनागरी/रोमन पाठ स्पष्ट रूप से पठनीय)।
+2. **Question Available:** उपलब्ध (Q5 हिंदी से अंग्रेज़ी अनुवाद, 20 अंक)।
+3. **Complete Submission:** हाँ (`3a: Yes`, `3b: Yes` — यह पूर्ण सबमिशन है)।
+4. **Topic Match:** हाँ (Asked: हिंदी गद्यांश का अंग्रेज़ी अनुवाद | Answer: दिया गया गद्यांश का अंग्रेज़ी अनुवाद। `Match=Yes`).
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद)
+- **पूर्णांक:** 20 अंक
+- **माध्यम:** अंग्रेज़ी (देवनागरी हिंदी गद्यांश का अंग्रेज़ी में रूपांतरण)
+- **मूल गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर:** *"In rural India, water conservation is not possible only by government schemes; for it, active participation of local communities and revival of traditional water sources is compulsory. If people will join together then water problem can be solved easily."*
+- **पठनीयता:** पूर्णतः स्पष्ट।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **अंतिम अंक:** **`11.0 / 20`** (औसत श्रेणी)
+- **सक्रिय कैप:** लागू नहीं (कोई गंभीर अर्थ-विकृति या मशीनी त्रुटि नहीं है, किंतु शैली थोड़ी अकादमिक/स्वाभाविक नहीं है)।
+- **टैग:** `[Literal / Informal Phrasing]` (कुछ वाक्यों में शाब्दिक संरचना जैसे *"for it"* और *"If people will join..."* का प्रयोग जो मूल गद्यांश में नहीं था)।
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+- **अर्थ-सटीकता (Semantic Accuracy):** पहले वाक्य का अनुवाद (*"In rural India, water conservation is not possible only through government schemes; for this, active participation of local communities and the revival of traditional water sources are essential"*) संतोषजनक है।
+- **अतिरिक्त जोड़:** अभ्यर्थी ने अपनी ओर से दूसरा वाक्य (*"If people will join together then water problem can be solved easily"*) जोड़ दिया है, जिसकी मूल गद्यांश में कोई माँग या उपस्थिति नहीं थी। अनुवाद में अपनी तरफ से नया वाक्य या विचार जोड़ना अंक कटाता है।
+- **व्याकरण एवं शब्दावली सुधार (`[गलत -> शुद्ध]`):**
+  1. *not possible only by* -> *not possible solely through*
+  2. *for it* -> *for this* / *to achieve this*
+  3. *is compulsory* -> *are essential* (समुदायों की भागीदारी और पुनरुद्धार — plural subject के साथ 'are' का प्रयोग उचित है)।
+  4. अनावश्यक जोड़ा गया वाक्य हटाया जाना चाहिए।
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+- **आदर्श अंग्रेज़ी अनुवाद:**
+  *"Water conservation in rural India is not possible through government schemes alone; it requires the active participation of local communities and the revival of traditional water sources."*
+- **5-मिनट अभ्यास:** अनुवाद करते समय कभी भी अपनी ओर से नए वाक्य न जोड़ें। हमेशा मूल गद्यांश के सीमित दायरे में रहकर सटीक और स्वाभाविक शब्दावली (`essential`, `revival`, `active participation`) का उपयोग करें।
+
+---
+
+JSON Math Check: Final_Score=11.0, Max=20 -> target_r=(11.0/20)*4 = 2.20
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

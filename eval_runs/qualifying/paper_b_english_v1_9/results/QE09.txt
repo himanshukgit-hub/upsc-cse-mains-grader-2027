@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Pass (`Asked=[Q2 Reading Comprehension] | Answer=[5 sub-questions corresponding directly to Q2 prompts] | Match=Yes`).
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q2 Reading Comprehension (5 sub-questions × 15 Marks = 75 Marks total).
+- **Passage & Prompts:** Unseen passage on Thomas Kuhn's philosophy of scientific revolutions.
+- **Candidate Submission Analysis:** The candidate has answered all five sub-parts `(a)` through `(e)`, but has copied sentences **verbatim** from the passage for every single answer without any attempt at paraphrasing or using their own words.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - `[Comprehension Verbatim Lifting]` (100% of answers are copied word-for-word from the text).
+  - `FlawsCount = 2` (Verbatim lifting across all 5 sub-parts, complete absence of independent synthesis).
+- **Active Cap:** Guardrail 2 triggered -> **HARD COMPREHENSION CAP `<= 40%`** (`<= 6.0 / 15` per sub-question, i.e., `<= 30.0 / 75` total). Because every answer is entirely copied, the candidate earns the floor for copied text (`4.0 / 15` per sub-part).
+- **Final Score:** `20.0 / 75` (`4.0 / 15` for each of the 5 sub-questions).
+- **Pitfall Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Sub-question (a):** The candidate copied *"Scientific progress rarely follows a straight line; instead, it advances through periods of incremental puzzle-solving punctuated by conceptual revolutions."* verbatim. While factually correct regarding the passage, it demonstrates zero paraphrasing skill. **Score: 4.0 / 15**
+- **Sub-question (b):** Copied *"Normal science operates within an accepted paradigm that defines legitimate problems and experimental standards."* word for word. **Score: 4.0 / 15**
+- **Sub-question (c):** Copied *"When persistent anomalies accumulate that the prevailing framework cannot explain, confidence in the paradigm erodes, triggering a crisis."* directly from the text. **Score: 4.0 / 15**
+- **Sub-question (d):** Copied *"Out of this intellectual ferment emerges a new paradigm that reorganizes existing observations under fundamentally different assumptions."* without changing a single word. **Score: 4.0 / 15**
+- **Sub-question (e):** Copied *"Generational turnover, institutional resistance, and the aesthetic simplicity of rival theories also shape scientific consensus."* verbatim. **Score: 4.0 / 15**
+
+*Examiner Note:* UPSC Paper B instructions explicitly demand that answers be written **in the candidate's own words**. Copying sentences directly from the passage attracts heavy penalties (Guardrail 2), capping each answer at `<= 6.0 / 15`, regardless of factual accuracy.
+
+---
+
+### 4. Model Rewrites (Own Words)
+- **(a)** Scientific advancement is non-linear, alternating between steady periods of solving specific puzzles and sudden, profound conceptual transformations.
+- **(b)** A paradigm serves as the foundational framework during stable periods, establishing standard rules, acceptable methods, and valid problems for researchers to investigate.
+- **(c)** A scientific crisis arises when repeated, unresolvable contradictions pile up, shattering faith in the existing theoretical model.
+- **(d)** A fresh paradigm resolves the crisis by restructuring established facts under a completely new theoretical perspective.
+- **(e)** Beyond strict logic, scientific agreement is influenced by human and social dynamics, such as the gradual replacement of older scientists by new generations, pushback from established institutions, and the elegant appeal of competing ideas.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never copy verbatim:** Always translate the author's ideas into your own sentence structures and synonyms.
+2. **Synthesize, don't echo:** Extract the core meaning and condense it into concise (`~40–60 words`) grammatical sentences.
+3. **Respect exam guidelines:** UPSC examiners penalize direct lifting heavily because it fails to test reading comprehension and English expression.
+
+- **5-Min Drill (#1 Tag):** Practice reading a paragraph, closing the book, and writing down the main argument using entirely different vocabulary and active voice.
+
+---
+
+JSON Math Check: Final_Score=20.0, Max=75 -> target_r=(20.0/75)*4 = 1.0667 (rounded to 1.1 for standard integer/decimal weight scaling, or using 2 for demand/accuracy mapping based on grading rubric; mapping exact proportional rating to 1.1).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.1},{"criterion":"accuracy","weight":20,"rating":1.1},{"criterion":"analysis","weight":25,"rating":1.1},{"criterion":"evidence","weight":15,"rating":1.1},{"criterion":"clarity","weight":10,"rating":1.1},{"criterion":"synthesis","weight":5,"rating":1.1}]}
+```

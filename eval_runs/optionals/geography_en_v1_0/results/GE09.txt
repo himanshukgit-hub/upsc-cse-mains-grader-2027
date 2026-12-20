@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Yes` (Clear digital text input).
+- **Gate 2 (Question Available):** `Yes` (Explicitly provided).
+- **Gate 3 (Complete Submission):** `Yes` (Candidate answer provided and marked complete).
+- **Gate 4 (Topic Match):** Asked = `Compare Airy's and Pratt's concepts of Isostasy` | Answer = `Airy vs Pratt isostasy comparison` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Geography Paper I, Section A (Geomorphology — Unit 1).
+- **Topic:** Isostasy (Airy vs. Pratt models).
+- **Marks/Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Compare.
+- **Sub-Parts:** Implicit dual comparison of Airy (uniform density, variable root depth) and Pratt (variable density, uniform compensation depth).
+- **Visual/Diagram Density Audit:** 0 diagrams. Lacks a cross-sectional comparative sketch of Airy's root depth vs. Pratt's level of compensation.
+- **Underlining & Precision:** Good use of key scientific terms (`uniform density`, `varying thickness`, `varying crustal density`, `level of compensation`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Average Baseline)*
+- **5-Dimension Breakdown:**
+  - Demand Fulfillment: `1.2 / 2.5`
+  - Conceptual Accuracy: `1.0 / 2.0`
+  - Critical Analysis: `1.2 / 2.5`
+  - Evidence & Examples: `0.6 / 1.5`
+  - Clarity & Structure: `0.6 / 1.0`
+  - P1↔P2 Interlinking: `0.4 / 0.5`
+- **Tags (`03`):** `[Missing Map / Spatial Diagram]`, `[Monolithic / Uncritical]`, `[Missing Case Study / Spatial Example]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Concise and accurate definition of isostasy (Dutton's term implied). Sets the physical context of buoyant equilibrium between crust and mantle.
+- **Body — Airy's & Pratt's Models:** 
+  - *Airy:* Correctly identifies uniform density (~2.67 g/cm³) and variable root depth (*floating iceberg analogy*).
+  - *Pratt:* Correctly identifies variable density inversely proportional to elevation above a uniform *level of compensation*.
+  - *Critique:* The comparison is structured well as bullet points, but it stops at a basic descriptive level without contrasting their underlying mathematical/physical assumptions or limitations.
+- **Conclusion:** Briefly mentions mountain roots and glacial rebound, but lacks a synthetic closing statement connecting both models to modern geodetic and plate tectonic realities.
+
+---
+
+### 4. Missed High-Yield Geographical Additions
+1. **Diagram Cue:** A 2-panel cross-section comparing Airy's varying root depth ($H \propto \rho_c / (\rho_m - \rho_c) \cdot h$) vs. Pratt's uniform compensation depth ($D$).
+2. **Mathematical/Physical Precision:** Mentioning Airy's crustal density ($\sim 2.67 \text{ g/cm}^3$) vs. mantle density ($\sim 3.3 \text{ g/cm}^3$), and Pratt's premise that topographic elevation is balanced by lateral density variations in the crust.
+3. **Modern Synthesis & Critique:** J.F. Hayford and William Bowie's geodetic adjustments; Vening Meinesz's *Regional Isostasy* (elastic flexure of the lithosphere) which superseded both local compensation models.
+4. **Indian Geological Application (P1↔P2 Link):** Citing how isostatic anomalies over the **Himalayas / Indo-Gangetic Trough** (e.g., Burrard-Hayford gravity anomalies) reflect regional flexure rather than pure Airy or Pratt local compensation.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Add a Cross-Sectional Diagram:* Always draw a quick side-by-side comparative sketch for isostasy questions.
+  2. *Incorporate Modern Limitations:* Mention Vening Meinesz flexural isostasy to elevate the answer beyond static 19th-century models.
+  3. *Ground with an Empirical Example:* Cite the Himalayan mountain belt or Fennoscandian post-glacial rebound.
+- **Topper Skeleton (150 Words):**
+  - *Intro (30w):* Definition of Isostasy (Dutton, 1889) as lithospheric buoyancy.
+  - *Comparison Table / Bullets (70w):* Airy (Variable Depth, Uniform Density, $\rho = 2.67$) vs. Pratt (Uniform Depth, Variable Density, $\rho_1 h_1 = \rho_2 h_2$).
+  - *Modern Evolution & India Link (50w):* Vening Meinesz (Flexural Isostasy) explaining gravity anomalies across the Himalayan foredeep.
+- **Next-Attempt Drill (5 Min):** Practice drawing the Airy vs. Pratt compensation diagram in under 45 seconds with clear labels for density ($\rho$) and depth ($D$).
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"GEOG-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean markdown submission (`pending - illegible` = No).
+2. **Question Available:** Prompt is fully specified with clear parameters (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and has a clean, structured end (`pending - incomplete submission` = No).
+4. **Topic Match & Fabrication Guard:**
+   - Asked: Counterflow heat exchanger heat duty, water mass flow rate, LMTD, and area.
+   - Answer: Counterflow temperature profile sketch, $Q = \dot{m}_h c_{ph}\Delta T_h$, water mass flow rate $\dot{m}_c$, LMTD, and required area $A$.
+   - **Match = Yes.** Topic is perfectly matched.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper II, Section A (Heat Transfer / Heat Exchangers)
+- **Topic:** Counterflow Heat Exchanger Thermal Design ($Q, \dot{m}_c, \text{LMTD}, A$)
+- **Marks:** 10M
+- **Directive:** Sketch temperature profile, determine heat duty, water mass flow rate, LMTD, and heat transfer area.
+- **Audit:** Excellent conceptual depth. Explicit assumptions stated, counterflow temperature profile described clearly, terminal temperatures correctly matched ($dT_1 = 75\text{ K}, dT_2 = 65\text{ K}$), accurate unit conversions ($252\text{ kW} = 252,000\text{ W}$), rigorous LMTD computation with physical sanity check ($\Delta T_{\text{lm}} < \Delta T_{\text{am}}$), and final answers boxed with SI units.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 10`** (Band: Tier 5 / Topper)
+- **Breakdown:** 
+  - Setup, Diagram Description & Assumptions: `2.0/2.0`
+  - Energy Balance & Water Flow Rate: `2.5/2.5`
+  - LMTD Calculation & Sanity Check: `2.5/2.5`
+  - Heat Transfer Area & Boxed Units: `2.5/2.5`
+- **Tags:** None (Flawless Topper Execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** The candidate clearly states steady-state, adiabatic shell, and constant fluid properties. The counterflow terminal difference identification ($dT_1 = T_{h1} - T_{c2} = 150 - 75 = 75\text{ K}$, $dT_2 = T_{h2} - T_{c1} = 90 - 25 = 65\text{ K}$) is immaculate.
+- **Derivation, Signs & Units:** 
+  - Heat duty: $Q = 2.0 \times 2.1 \times (150 - 90) = 252.0\text{ kW}$. Correct.
+  - Water flow rate: $\dot{m}_c = \frac{252.0}{4.18 \times (75 - 25)} = \frac{252.0}{209.0} = 1.2057\text{ kg/s}$ ($\approx 1.206\text{ kg/s}$). Correct.
+  - LMTD: $\Delta T_{\text{lm}} = \frac{75 - 65}{\ln(75/65)} = \frac{10}{0.1431015} = 69.88\text{ K}$. Correct.
+  - Area: $A = \frac{252,000\text{ W}}{500\text{ W/m}^2\cdot\text{K} \times 69.8805\text{ K}} = 7.212\text{ m}^2$. Correct.
+- **Dimensionless / Limit & Sub-Part Check:** Includes the crucial thermodynamic sanity check verifying that LMTD ($69.88\text{ K}$) is less than the arithmetic mean ($70.0\text{ K}$) for counterflow configuration. All sub-parts answered with precise SI units.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*The candidate's solution is fully complete and mathematically rigorous. For absolute perfection in a UPSC answer sheet, the textual counterflow description could be accompanied by a small ASCII/hand-drawn diagram:*
+```text
+Temperature Profile (Counterflow):
+Hot Fluid:  150°C --------------> 90°C  (dT1 = 75 K at left end)
+Cold Fluid:  75°C <-------------- 25°C  (dT2 = 65 K at right end)
+```
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. None required for the numerical/analytical workflow; maintain this exact level of clarity in exam conditions.
+  2. Always explicitly state the energy balance equation $Q = (\dot{m}c_p)_{\text{hot}}\Delta T_h = (\dot{m}c_p)_{\text{cold}}\Delta T_c$ before substitution (done).
+  3. Include a quick schematic sketch directly on the answer booklet margin (referenced by the candidate).
+- **Full-Marks Blueprint:** 
+  - State assumptions & draw $T\text{–}x$ profile $\rightarrow$ Apply SFEE energy balance for $Q$ and $\dot{m}_c \rightarrow$ Compute counterflow terminal differences $\rightarrow$ Apply LMTD formula $\rightarrow$ Check $\Delta T_{\text{lm}} < \Delta T_{\text{am}} \rightarrow$ Solve for $A$ with consistent W/W·K units $\rightarrow$ Box final answers.
+- **5-Min Drill:** (Not applicable as this is a Topper-tier solution, but for heat exchanger effectiveness-NTU variants, always verify capacity rate ratio $C_r = C_{\min}/C_{\max}$).
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

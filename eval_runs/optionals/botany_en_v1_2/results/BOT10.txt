@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): No — text-based submission (`Yes`).
+- Gate 2 (Question Available): No — explicit prompt provided (`No`).
+- Gate 3 (Complete Submission): Yes — candidate answer provided and marked complete (`3a: Yes`).
+- Gate 4 (Topic Match): Asked = [Physiological roles and agricultural applications of Auxins] | Answer = [IAA synthesis, polar transport, cell elongation, apical dominance, rooting, herbicides] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Botany Optional Paper II, Section B (Plant Physiology & Biochemistry / Phytohormones).
+- **Topic:** Auxins — Biosynthetic/transport basis, physiological roles, and agricultural applications.
+- **Marks/Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Discuss (explain physiological mechanisms and practical applications with balance).
+- **Sub-Parts:** Physiological roles (cellular/whole-plant level) + Agricultural applications (horticultural/weed-control uses).
+- **Diagram/Formula Status:** Missing required signalling pathway (`TIR1/AFB–AUX/IAA` nuclear transcriptional cascade) and chemical precursor/structure link (`Trp -> IAA`).
+- **Binomial/Formatting Status:** Clean scientific terminology (*Indole-3-acetic acid*, *IAA*, *IBA*, *NAA*, *2,4-D*), but lacks underline/italic emphasis on specific plant models or weeds.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Interview-Grade Baseline)*
+- **Breakdown:** 
+  - Demand Fulfillment: `2.0 / 3.5` (Covers roles and agronomy, but lacks molecular mechanism depth)
+  - Scientific/Physiological Accuracy: `1.5 / 2.0` (Accurate basic facts: IAA, polar transport, 2,4-D herbicide)
+  - Structure & Presentation: `1.0 / 2.0` (Good prose flow, but lacks structural diagram/signalling flowchart)
+  - Advanced/Topper Elements: `1.5 / 2.5` (Omits TIR1 receptor cascade, synthetic auxin molecular insights, or P1/P2 agricultural integration)
+- **Tags Applied:** 
+  - `[Missing Diagram / Floral Formula]` (No polar transport or nuclear signalling flowchart)
+  - `[Descriptive / Zero Mechanism]` (States apical dominance and cell elongation without mentioning the acid-growth hypothesis or auxin-cytokinin antagonism)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines IAA as the primary endogenous auxin synthesized in shoot apices with unidirectional polar transport (chemiosmotic polar transport via PIN proteins).
+- **Body Paragraph (Physiological Roles):** Identifies classic physiological responses—cell elongation (acid-growth theory implicitly), apical dominance, adventitious rooting, parthenocarpy, and abscission regulation. However, it glosses over the underlying biophysical and molecular drivers (e.g., proton extrusion by plasma membrane $H^+$-ATPases, expansin activation).
+- **Body Paragraph (Agricultural Applications):** Correctly highlights commercial exploitation in horticulture (IBA/NAA for rooting cuttings) and agronomy (2,4-D as a selective systemic herbicide for dicot weed control in monocot cereal fields).
+- **Conclusion:** Ends abruptly without noting contemporary biotechnological advancements (e.g., auxin-inducible degron systems or synthetic auxin analogs for climate resilience).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Acid-Growth Hypothesis (Cell Elongation Mechanism):** Auxin-induced proton pumping via plasma membrane $H^+$-ATPases lowering apoplastic pH (`pH ~4.5–5.0`), activating expansins and loosening cellulose microfibrils.
+2. **Molecular Signalling Cascade:** **TIR1/AFB** F-box auxin co-receptor complex, ubiquitin-proteasome degradation of **AUX/IAA** transcriptional repressors, freeing **ARF** (Auxin Response Factors) to initiate early auxin-response genes.
+3. **Apical Dominance & Hormonal Antagonism:** Auxin (shoot tip) suppressing lateral bud outgrowth via strigolactone interaction and local cytokinin depletion.
+4. **Agronomic/P1-P2 Synthesis:** Application of synthetic auxins in tissue culture (MS medium auxin-to-cytokinin ratio for callus vs shoot/root organogenesis).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly mention the **Acid-Growth Hypothesis** for cell elongation.
+  2. Include the core nuclear signalling pathway (**TIR1/AFB–AUX/IAA–ARF**) to move from a school-level biology answer to a UPSC optional standard.
+  3. Format agricultural uses with specific crop examples (*e.g., 2,4-D for controlling *Chenopodium* in wheat fields*).
+- **Model Upgrade / Micro-Flowchart Blueprint:**
+  $$\text{IAA} \rightarrow \text{TIR1/AFB Receptor Binding} \rightarrow \text{Degradation of AUX/IAA Repressors via Ubiquitin Proteasome} \rightarrow \text{ARF Activation} \rightarrow \text{Cell Elongation / Rooting}$$
+- **Next-Attempt Drill (5 Min):** Write a 40-word precise add-on detailing the TIR1/AFB receptor mechanism and acid-growth hypothesis.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

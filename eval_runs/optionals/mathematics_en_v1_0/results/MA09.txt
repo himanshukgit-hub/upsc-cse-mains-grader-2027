@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — transcribed text is clear and fully legible (`No`).
+2. **Question Available (`unresolved - missing question`):** No — the prompt includes the exact question and candidate answer (`No`).
+3. **Complete Submission (`pending - incomplete submission`):** Yes — prompt states *"This is the complete submission."* (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic`):** 
+   - Asked = `Eigenvalues and eigenvectors of the real symmetric matrix A = [[1, 2], [2, 1]]`
+   - Answer = `Characteristic equation, eigenvalues lambda=3, -1, eigenvectors for both`
+   - Match = `Yes`.
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section A (Linear Algebra)
+- **Topic:** Matrix Eigenvalues, Eigenvectors, and Real Symmetric Matrices
+- **Marks:** `10M`
+- **Directive:** Find eigenvalues and corresponding eigenvectors
+- **Presentation & Audit:** Clean algebraic steps for characteristic equation and roots. *Major conceptual error in the second eigenvector calculation* (failure of linear independence / incorrect null space extraction for $\lambda = -1$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Partial Step-Credit with Fatal Linear Independence Error)*
+- **Step-Marking Breakdown:**
+  - Characteristic polynomial & trace/det check: `2.0 / 2.0`
+  - Correct eigenvalues ($\lambda_1 = 3, \lambda_2 = -1$): `2.0 / 2.0`
+  - Correct eigenvector for $\lambda_1 = 3$ ($[1, 1]^T$): `2.0 / 2.0`
+  - Eigenvector for $\lambda_2 = -1$ (derived as $[1, 1]^T$ instead of $[1, -1]^T$ due to sign/null-space error): `0.0 / 4.0`
+- **Tags (`03`):** `[Computational / Sign Error]`, `[Fatal Conceptual / Circular Proof]` (eigenvectors of distinct eigenvalues of a real symmetric matrix must be orthogonal, yet candidate produced identical vectors $[1,1]^T$ and $[1,1]^T$).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Characteristic Equation & Eigenvalues:**
+   - $\det(A - \lambda I) = \begin{vmatrix} 1 - \lambda & 2 \\ 2 & 1 - \lambda \end{vmatrix} = (1-\lambda)^2 - 4 = \lambda^2 - 2\lambda - 3 = 0$.
+   - Roots: $(\lambda - 3)(\lambda + 1) = 0 \implies \lambda_1 = 3, \lambda_2 = -1$. 
+   - *Cross-Check:* Trace = $1 + 1 = 2 = 3 + (-1)$; $\det = 1 - 4 = -3 = (3)(-1)$. **Correct.**
+2. **Eigenvector for $\lambda_1 = 3$:**
+   - $(A - 3I)v^{(1)} = \begin{pmatrix} -2 & 2 \\ 2 & -2 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies -2v_1 + 2v_2 = 0 \implies v_1 = v_2$.
+   - Choosing $v_1 = 1 \implies v^{(1)} = \begin{pmatrix} 1 \\ 1 \end{pmatrix}$. **Correct.**
+3. **Eigenvector for $\lambda_2 = -1$ (The Error):**
+   - $(A + I)v^{(2)} = \begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \mathbf{0} \implies 2v_1 + 2v_2 = 0 \implies v_1 + v_2 = 0 \implies v_1 = -v_2$.
+   - Candidate incorrectly wrote $2v_1 - 2v_2 = 0 \implies v_1 = v_2$, yielding $[1, 1]^T$. 
+   - *Theorem Check:* Real symmetric matrices guarantee that eigenvectors corresponding to distinct eigenvalues *must* be orthogonal ($v^{(1)} \cdot v^{(2)} = 0$). Two identical vectors $[1,1]^T$ and $[1,1]^T$ are linearly dependent and violate the spectral theorem for symmetric matrices.
+
+---
+
+### 4. Correct Derivation & Missing Steps
+- For $\lambda_2 = -1$:
+  $$\begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix} \implies 2v_1 + 2v_2 = 0 \implies v_1 = -v_2$$
+  Choosing $v_2 = 1 \implies v^{(2)} = \begin{pmatrix} -1 \\ 1 \end{pmatrix}$ (or $\begin{pmatrix} 1 \\ -1 \end{pmatrix}$).
+- **Orthogonality Check:** $v^{(1)} \cdot v^{(2)} = (1)(1) + (1)(-1) = 0$. **Verified.**
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully solve homogeneous matrix equations $(A - \lambda I)v = 0$ row by row without rushing sign changes ($2v_1 + 2v_2 = 0 \implies v_1 = -v_2$).
+  2. Always apply the **Spectral Orthogonality Check** for real symmetric matrices: if $A = A^T$, eigenvectors of distinct eigenvalues must satisfy $v_i^T v_j = 0$.
+  3. Never assign identical eigenvectors to distinct eigenvalues of a non-defective matrix.
+- **Full-Marks Blueprint:**
+  1. Write characteristic polynomial clearly and state Trace/Determinant verification.
+  2. Solve for $\lambda = 3$ and state normalized/simplest basis vector $[1, 1]^T$.
+  3. Solve for $\lambda = -1$ using row reduction $\begin{pmatrix} 2 & 2 \\ 2 & 2 \end{pmatrix} \sim \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$, yielding $v_1 + v_2 = 0$, giving $[1, -1]^T$.
+  4. Box final eigenvalues and corresponding orthogonal eigenvectors.
+- **Next-Attempt Drill (5 Min):** Compute eigenvalues and eigenvectors for $B = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ or $\begin{pmatrix} 4 & 2 \\ 2 & 4 \end{pmatrix}$ and explicitly verify $v_1^T v_2 = 0$.
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

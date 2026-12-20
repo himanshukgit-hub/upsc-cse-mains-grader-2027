@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (Prompt is fully available).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, complete submission provided; `3b: Yes`, conclusion/answer is complete).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Why early river-valley civilizations developed centralized administrative systems] | Answer=[Candidate explains the need for coordinated irrigation and centralized administration due to flood unpredictability and labor constraints] | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0`
+- **Candidate Word Count:** `58 words` (Target: ~60–90 words)
+- **Sub-Parts Attempted:** Single question (`2(a)`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Good`
+- **Final Score:** `9.5 / 15` (Solid, accurate comprehension and paraphrasing)
+- **Breakdown:** 
+  - Comprehension & Accuracy: `4.5 / 6.0`
+  - Paraphrasing (Own Words): `3.0 / 4.5`
+  - Grammar & Clarity: `1.5 / 3.0`
+  - Conciseness & Focus: `0.5 / 1.5`
+- **Tags (`02`):** None (Clean response with good paraphrasing and zero verbatim lifting).
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate accurately captures the two core drivers mentioned in the passage: (1) the practical necessity of managing unpredictable floods through collective infrastructure (canals, embankments, grain storage), and (2) the inability of single households to mobilize labor or resolve water-sharing disputes independently.
+- **Paraphrasing (Own Words):** Excellent job avoiding major verbatim strings. Instead of copying *"compelled agrarian settlements... to coordinate irrigation canals"*, the candidate uses fresh phrasing (*"had to deal with unpredictable monsoon floods every year, so they needed to manage..."*). This successfully sidesteps Guardrail 2 (Verbatim Lifting).
+- **Grammar & Clarity:** The sentence structure is generally sound and readable, though slightly colloquial in connectors (*"had to deal with"*, *"so they needed to"*). Elevating the register slightly would push this into the Distinction tier.
+- **Conciseness & Focus:** At 58 words, the answer is within the expected concise length and directly addresses the prompt without extraneous padding.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate's Version:** *"Early river-valley settlements had to deal with unpredictable monsoon floods every year, so they needed to manage irrigation canals, grain storage, and flood embankments together. Since individual households could not gather enough workers or settle disputes over water on their own, central authorities developed to enforce common rules."*
+- **Model Distinction Rewrite (Tier 5):** *"Erratic river flooding necessitated shared infrastructure—such as canals, embankments, and granaries—whose scale exceeded household capacity. Centralized governance therefore evolved as an institutional mechanism to coordinate communal labour, arbitrate water-allocation disputes, and buffer communities against seasonal scarcity."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Elevate Register:** Replace everyday conversational phrasing (*"had to deal with"*, *"gather enough workers"*) with formal academic vocabulary (*"necessitated"*, *"mobilize requisite labor"*).
+2. **Tighten Transitions:** Use tighter logical connectors rather than casual coordinating conjunctions (`so`, `and`).
+3. **Preserve Conciseness:** Keep the word count strictly within the 50–75 word sweet spot to maintain direct focus.
+- **5-Min Drill:** Practice paraphrasing complex source sentences by completely altering sentence syntax and substituting at least 4 key nouns/verbs with precise synonyms before writing down the final answer.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=15 -> target_r=(9.5/15)*4 = 2.5333
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.5333},{"criterion":"accuracy","weight":20,"rating":2.5333},{"criterion":"analysis","weight":25,"rating":2.5333},{"criterion":"evidence","weight":15,"rating":2.5333},{"criterion":"clarity","weight":10,"rating":2.5333},{"criterion":"synthesis","weight":5,"rating":2.5333}]}
+```

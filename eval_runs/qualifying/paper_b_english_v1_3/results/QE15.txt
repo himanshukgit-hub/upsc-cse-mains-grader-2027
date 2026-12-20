@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Text input is fully clear).
+- **2. Question Available (`unresolved - missing question`):** No (Prompt and candidate answer are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes` — explicit prompt flag confirms complete submission).
+- **4. Topic Match (`off_topic` -> ALL `0`):** Asked = [Why early river-valley civilizations developed centralized administrative systems] | Answer = [Explains flood management, collective labour, dispute resolution, and surplus distribution] | Match = [Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single 15M Question)
+- **Max Marks:** `15.0 Marks`
+- **Candidate Word Count:** `57 words` (Optimal range for a 15M comprehension answer is 50–80 words).
+- **Sub-Parts Attempted:** 1 / 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = [No]`
+  - `VerbatimLifting = [No]` (Cleanly paraphrased into candidate's own words with zero copied clauses)
+  - `PervasiveGrammar = [No]` (Grammatically sound and syntactically varied)
+  - `OmittedSubPart = [No]`
+  - `Tier = [Distinction]`
+- **Active Cap:** None (Full eligibility up to `12.0 / 15` per Q2 rubric).
+- **Final Score:** **`11.5 / 15`** (`Distinction` band)
+- **Breakdown:** 
+  - Comprehension & Accuracy: `5.5 / 6.0`
+  - Paraphrasing (Own Words): `4.0 / 4.5`
+  - Grammar & Clarity: `2.0 / 3.0` (Clean sentence structure, minor punctuation grace)
+  - Conciseness & Focus: `1.0 / 1.5`
+- **Pitfall Tags:** None.
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate correctly captures all core points from the passage: unpredictable floods requiring large-scale water management infrastructure, inability of single households to manage labor/disputes, and the resulting emergence of central authority for labor organization, dispute settlement, and surplus redistribution.
+- **Paraphrasing:** Excellent transformation of source vocabulary into original syntax without losing nuance (e.g., *"unpredictability of annual monsoon floods"* -> *"Unpredictable seasonal floods"*; *"adjudicate water disputes"* -> *"settle water-sharing disputes"*). Zero verbatim lifting.
+- **Grammar & Clarity:** The response is written in cohesive, grammatically sound, complete sentences. Tense consistency and subject-verb agreement are flawless.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate Answer (Already Excellent):** *"Unpredictable seasonal floods forced early farming communities to coordinate large-scale irrigation, flood embankments, and grain reserves that single families could not manage by themselves. As a result, centralized authorities gradually formed to organize collective labour, settle water-sharing disputes, and distribute surplus grain during times of scarcity."*
+- **Alternative Distinction Model (Tier 5):** *"Erratic river flooding necessitated shared infrastructure—such as canals, embankments, and granaries—whose scale exceeded household capacity. Centralized governance therefore evolved as an institutional mechanism to coordinate communal labour, arbitrate water-allocation disputes, and buffer communities against seasonal scarcity."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this exact balance of concise length (~50–60 words) and direct focus.
+  2. Continue avoiding verbatim patchworks by relying on active synonyms.
+  3. Ensure all clauses link logically using cohesive transitions (*"As a result"*).
+- **5-Min Drill:** Practicing rapid paraphrasing of dense 50-word historical/sociological paragraphs into 35-word concise summaries while preserving causal relationships.
+
+---
+
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.0667 (rounded to 3.07 or matching criterion weight distribution)
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (Text is fully legible).
+2. **Question Available:** Pass (Prompt and candidate answer are fully provided).
+3. **Complete Submission:** Pass (`3a: Yes` — prompt states *"This is the complete submission."*; `3b: Yes` — essay includes an explicit conclusion).
+4. **Topic Match:** Asked = Media Literacy in the Age of Disinformation | Answer = Media Literacy in the Age of Disinformation | **Match = Yes**.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (Paper B)
+- **Max Marks:** `100 Marks`
+- **Word Count:** `~480 words` (Target: `~600 words`). Slightly under-length, but within acceptable prose limits (does not trigger severe under-length penalties, though depth suffers slightly).
+- **Format:** Continuous prose paragraphs across 6 paragraphs.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=Yes | OmittedSubPart=No | Tier=Average`
+- **Active Cap:** `Pervasive Grammar / SVA Failure` -> Capped within Average / Borderline band (`<= 48 / 100`).
+- **Final Score:** `44.0 / 100` (`Average` band)
+- **Breakdown:** 
+  - Demand & Prompt Adherence: `13.0 / 25`
+  - Structure & Coherence: `11.0 / 20`
+  - Grammar, Syntax & Mechanics: `10.0 / 30` (Multiple recurring SVA and preposition slips)
+  - Vocabulary & Register: `6.0 / 15`
+  - Depth & Examples: `4.0 / 10`
+- **Tags:** `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Introduction:** Sets up the theme well, but contains an immediate SVA error (*"social media has"* instead of *"social media have"* or *"social media platforms have"*). The phrase *"internet makes"* lacks an article (*"the internet"*).
+2. **Body Paragraph 1 (Fact-Checking):** Good structure focusing on verification, but contains another SVA error (*"messaging apps uses"* instead of *"use"*).
+3. **Body Paragraph 2 (Echo Chambers):** Clearly explains algorithmic filtering. However, *"social media platforms shows"* is grammatically incorrect (*"show"*).
+4. **Body Paragraph 3 (Tech & State Role):** Addresses multi-stakeholder responsibility well. Grammatical slip: *"government should make sure"* requires an article (*"the government"*).
+5. **Body Paragraph 4 (Indian Context):** Introduces a grounded regional angle (rural digital expansion and scams). Major preposition/article errors: *"In the India"* (remove "the") and *"One of the major challenge"* (must be plural: *"challenges"*).
+6. **Conclusion:** Summarizes the essay adequately, though vocabulary remains somewhat repetitive (*"very useful"*, *"digital world"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Original:* "In the twenty-first century, smartphones and social media has changed..."
+- *Correction:* "In the twenty-first century, smartphones and social media **have** changed..."
+- *Original:* "Many viral posts on messaging apps uses emotional words..."
+- *Correction:* "Many viral posts on messaging apps **use** emotional words..."
+- *Original:* "In the India, many people in villages use internet..."
+- *Correction:* "**In India**, many people in villages use **the** internet..."
+- *Original:* "One of the major challenge is..."
+- *Correction:* "One of the major **challenges** is..."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strict Subject-Verb Agreement:** Always check if your subject is singular or plural (e.g., *apps use*, *platforms show*).
+  2. **Article Consistency:** Avoid ungrammatical insertions like *"In the India"* or missing articles like *"internet"*.
+  3. **Plural Nouns after "One of the":** Always follow *"one of the"* with a plural noun (*challenges*, *factors*).
+- **5-Min Drill:** `#1 Tag: [Pervasive Grammar / SVA Failure]` — Before submitting any essay, spend 5 minutes specifically reading through your verbs to ensure they match their plural/singular subjects.
+
+---
+
+```json
+JSON Math Check: Final_Score=44, Max=100 -> target_r=(44/100)*4 = 1.76
+```
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.76},{"criterion":"accuracy","weight":20,"rating":1.76},{"criterion":"analysis","weight":25,"rating":1.76},{"criterion":"evidence","weight":15,"rating":1.76},{"criterion":"clarity","weight":10,"rating":1.76},{"criterion":"synthesis","weight":5,"rating":1.76}]}
+```

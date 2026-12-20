@@ -1,0 +1,87 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** Pass. Text is completely clear and readable.
+2. **Question Available (`unresolved - missing question`):** Pass. Question text and candidate answer are fully provided.
+3. **Complete Submission (`pending - incomplete submission`):** Pass. Prompt explicitly states `"This is the complete submission."` and has a clean, definite conclusion (`Final Answer: T_d = 265.12 kN`).
+4. **Topic / Fabrication Guard:** `Asked=[Design tensile strength of tension member ISA 100x75x8 mm per IS 800:2007] | Answer=[Candidate performs yielding T_dg and rupture T_dn per IS 800:2007 Cl. 6.2 & 6.3.3] | Match=Yes`. 
+   - **Evaluation:** Candidate uses correct `IS 800:2007` formulas and partial safety factors ($\gamma_{m0} = 1.10, \gamma_{m1} = 1.25$). However, they omit **Block Shear Strength ($T_{db}$)** per Cl. 6.4 (a mandatory third check for bolted tension members) and use a fixed $\beta = 0.70$ without computing the exact empirical shear lag factor. Thus, this falls under **Tier 3 (Average / Missing IS Code Check / Omitted Sub-Part)**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Civil Engineering Paper I, Section A (Structural Steel Design / `IS 800:2007`).
+- **Topic:** Design Tensile Strength of Single Angle Tension Member.
+- **Marks:** `15M`
+- **Directive:** Determine design tensile strength ($T_d = \min(T_{dg}, T_{dn}, T_{db})$).
+- **Sub-Parts / Checks Audited:** Gross yielding ($T_{dg}$), net section rupture ($T_{dn}$), block shear ($T_{db}$ — **Omitted**), shear lag factor ($\beta$ — approximated rather than computed per Cl. 6.3.3).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`8.5 / 15`** *(Tier 3 Average / Code-Incomplete)*
+- **Breakdown:**
+  - Gross Yielding ($T_{dg}$) Calculation: `3.0 / 3.0`
+  - Net Section Rupture ($T_{dn}$) & Shear Lag Formulation: `3.5 / 5.0`
+  - Block Shear Strength ($T_{db}$) Check (IS 800 Cl. 6.4): `0.0 / 5.0` (Omitted entirely)
+  - Units, Presentation & Final Boxed Answer: `2.0 / 2.0`
+- **Tags:** `[Missing IS 800 Check]`, `[Omitted Sub-Part]`, `[Serviceability Omitted]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Gross Yielding ($T_{dg}$):** 
+   - Formula: $T_{dg} = \frac{A_g f_y}{\gamma_{m0}}$
+   - Calculation: $\frac{1336 \times 250}{1.10} = 303,636\text{ N} = 303.64\text{ kN}$. **Correct.**
+2. **Net Section Rupture ($T_{dn}$):**
+   - Hole diameter $d_0 = 20 + 2 = 22\text{ mm}$ (correct for 20 mm bolt).
+   - Net area of connected leg $A_{nc} = (100 - 22 - 8/2) \times 8 = 592\text{ mm}^2$. **Correct.**
+   - Outstanding leg area $A_{go} = (75 - 8/2) \times 8 = 568\text{ mm}^2$. **Correct.**
+   - *Critique on $\beta$:* Candidate assumes $\beta = 0.70$. Per `IS 800:2007` Cl. 6.3.3, $\beta$ must be calculated using:
+     $$\beta = 1.4 - 0.076 \left(\frac{w}{t}\right) \left(\frac{f_y}{f_u}\right) \left(\frac{b_s}{L_c}\right)$$
+     With 4 bolts at pitch $p = 60\text{ mm}$, gauge $w = 60\text{ mm}$, connection length $L_c = 3 \times 60 = 180\text{ mm}$. Omitting the explicit calculation of $\beta$ costs minor precision.
+3. **Block Shear Strength ($T_{db}$):**
+   - **Critical Omission:** The candidate completely fails to check Block Shear (Cl. 6.4), which frequently governs bolted angle tension members due to the short end distance ($40\text{ mm}$) and line of 4 bolts. In UPSC civil optional evaluations, omitting $T_{db}$ caps the score strictly at Tier 3 (`<= 9.5 / 15`).
+
+---
+
+### 4. Exact Correct Derivation & Code Checks (`IS 800:2007`)
+1. **Gross Yielding ($T_{dg}$):**
+   $$T_{dg} = \frac{A_g f_y}{\gamma_{m0}} = \frac{1336 \times 250}{1.10} = 303.64\text{ kN}$$
+2. **Net Section Rupture ($T_{dn}$):**
+   - $A_{nc} = 592\text{ mm}^2$, $A_{go} = 568\text{ mm}^2$.
+   - Explicit shear lag factor $\beta$:
+     $$\text{Connection length } L_c = (n-1)p = 3 \times 60 = 180\text{ mm}$$
+     $$\beta = 1.4 - 0.076 \left(\frac{60}{8}\right) \left(\frac{250}{410}\right) \left(\frac{60}{180}\right) = 1.4 - 0.57 = 0.83 \quad (\ge 0.7)$$
+   - Rupture strength:
+     $$T_{dn} = \frac{0.9 A_{nc} f_u}{\gamma_{m1}} + \frac{\beta A_{go} f_y}{\gamma_{m0}} = \frac{0.9 \times 592 \times 410}{1.25} + \frac{0.83 \times 568 \times 250}{1.10} = 174.76 + 107.15 = 281.91\text{ kN}$$
+3. **Block Shear Strength ($T_{db}$ — Cl. 6.4):**
+   - End distance $e = 40\text{ mm}$, pitch $p = 60\text{ mm}$, length along shear $L_v = 40 + 3(60) = 220\text{ mm}$.
+   - Shear area $A_{vg} = 220 \times 8 = 1760\text{ mm}^2$, net shear area $A_{vn} = [220 - 3.5(22)] \times 8 = 1452\text{ mm}^2$.
+   - Tension area $A_{tg} = (60 + \text{edge}) \times 8$ (approx gauge/edge connection) $\approx (60+30)\times 8 = 720\text{ mm}^2$, net tension area $A_{tn} = [90 - 0.5(22)] \times 8 = 632\text{ mm}^2$.
+   - $T_{db1} = \frac{A_{vg} f_y}{\sqrt{3}\gamma_{m0}} + \frac{0.9 A_{tn} f_u}{\gamma_{m1}} = \frac{1760 \times 250}{\sqrt{3} \times 1.10} + \frac{0.9 \times 632 \times 410}{1.25} = 230.94 + 186.63 = 417.57\text{ kN}$
+   - $T_{db2} = \frac{0.9 A_{vn} f_u}{\sqrt{3}\gamma_{m1}} + \frac{A_{tg} f_y}{\gamma_{m0}} = \frac{0.9 \times 1452 \times 410}{\sqrt{3} \times 1.25} + \frac{720 \times 250}{1.10} = 248.51 + 163.64 = 412.15\text{ kN}$
+   - $T_{db} = 412.15\text{ kN}$.
+4. **Governing Strength:**
+   $$T_d = \min(T_{dg}, T_{dn}, T_{db}) = \min(303.64,\, 281.91,\, 412.15) = \mathbf{281.91\text{ kN}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - **Always compute Block Shear ($T_{db}$):** Never skip Cl. 6.4 in bolted tension members; it is an independent failure mode that frequently governs.
+   - **Calculate $\beta$ explicitly:** Do not assume a flat $0.70$ unless specified; show the connection length $L_c$ and width $w$ substitution into Cl. 6.3.3.
+   - **Cross-check net area calculations:** Ensure all bolt hole deductions along staggered or direct lines are clearly stated with $d_0 = d + 2\text{ mm}$.
+2. **Full-Marks Blueprint:**
+   - State partial safety factors ($\gamma_{m0}, \gamma_{m1}$) and bolt hole size $d_0$.
+   - Step 1: Gross Yielding $T_{dg} = A_g f_y / \gamma_{m0}$.
+   - Step 2: Net Rupture $T_{dn}$ with explicit $\beta$ calculation per IS 800 Cl. 6.3.3.
+   - Step 3: Block Shear $T_{db}$ with shear and tension path components per Cl. 6.4.
+   - Step 4: Box final minimum value $T_d$.
+3. **5-Min Drill:** Re-solve an angle tension member problem with welded connection (no block shear, pure shear lag $\beta$ calculation) and bolted connection with 3 bolts in a line.
+
+---
+
+JSON Math Check: Final_Score=8.5, Max=15 -> target_r=(8.5/15)*4 = 2.27
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.27},{"criterion":"accuracy","weight":20,"rating":2.27},{"criterion":"analysis","weight":25,"rating":2.27},{"criterion":"evidence","weight":15,"rating":2.27},{"criterion":"clarity","weight":10,"rating":2.27},{"criterion":"synthesis","weight":5,"rating":2.27}]}
+```

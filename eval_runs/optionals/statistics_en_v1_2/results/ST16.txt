@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text input (`status="rated"`).
+2. **Question Available:** Valid CRD ANOVA & LSD numerical (`status="rated"`).
+3. **Complete Submission:** `3a: Yes` (`"This is the complete submission."`), `3b: Yes`.
+4. **Topic Match & Fabrication Guard:** Asked=[CRD ANOVA, LSD test, 3 fertilizers, 4 replicates] | Answer=[CRD ANOVA, LSD test, exact means, SSTr, MSE, F-ratio, pairwise LSD comparisons] | Match=Yes. (Topic verified; no bogus theorems).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Optional Paper II, Section A (Design of Experiments).
+- **Topic:** Completely Randomized Design (CRD), ANOVA, and Fisher's Least Significant Difference (LSD) test.
+- **Marks:** 20M.
+- **Sub-Parts:** (1) ANOVA table setup & $F$-test at $\alpha = 0.05$; (2) Fisher's LSD pairwise comparison.
+- **Audit:** Group means and sum of squares computed correctly ($\bar{y}_A = 11.5$, $\bar{y}_B = 15.0$, $\bar{y}_C = 19.0$, $\text{SSTr} = 112.6667$, $\text{SSE} = 9.0$, $\text{MSTr} = 56.3333$, $\text{MSE} = 1.0$, $F = 56.33$, $\text{LSD} = 1.60$). However, the candidate **omitted the structured ANOVA table** and the **underlying model assumptions** (normality, independence, homoscedasticity of errors).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **16.0 / 20** (Band: Good / Solid Rigor, clamped under Guardrail #5).
+- **Breakdown:** 
+  - Setup, Totals & Group Means: `4.0 / 4`
+  - Sum of Squares & Mean Squares ($\text{SSTr}$, $\text{SSE}$, $\text{MSTr}$, $\text{MSE}$): `4.5 / 5`
+  - $F$-test & Decision: `3.0 / 3`
+  - Fisher's LSD & Pairwise Comparisons: `3.5 / 4`
+  - ANOVA Table, Degrees of Freedom Layout & Assumptions: `1.0 / 4` (Capped due to omission).
+- **Tags (`02`):** `[Missing Regularity / Assumption / Table / Diagram]` (Guardrail #5 applied: max score for exact numerical work omitting structured ANOVA table & assumptions is `16.5/20`).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Calculations Check:**
+  - Data: $A=\{10, 12, 11, 13\} \implies T_A = 46, \bar{y}_A = 11.5$.
+  - $B=\{14, 16, 15, 15\} \implies T_B = 60, \bar{y}_B = 15.0$.
+  - $C=\{18, 20, 19, 19\} \pressrarrow{} T_C = 76, \bar{y}_C = 19.0$.
+  - Grand Total $G = 182$, Grand Mean $\bar{y} = 182/12 = 15.1667$.
+  - $\text{SSTr} = \sum n_i(\bar{y}_i - \bar{y})^2 = 4[(11.5 - 15.1667)^2 + (15.0 - 15.1667)^2 + (19.0 - 15.1667)^2] = 4[13.445 + 0.0278 + 14.445] = 112.6667$.
+  - $\text{SSE} = \sum(y_{ij} - \bar{y}_i)^2 = (1.5^2 + (-0.5)^2 + (-0.5)^2 + 1.5^2) + ((-1)^2 + 1^2 + 0^2 + 0^2) + ((-1)^2 + 1^2 + 0^2 + 0^2) = 5.0 + 2.0 + 2.0 = 9.0$.
+  - $\text{MSTr} = 112.6667 / 2 = 56.3333$, $\text{MSE} = 9.0 / 9 = 1.0$.
+  - $F_{\text{cal}} = 56.3333 / 1.0 = 56.3333 > 4.26 \implies \text{Reject } H_0$.
+  - $\text{LSD} = 2.262 \times \sqrt{2(1.0)/4} = 2.262 \times \sqrt{0.5} = 2.262 \times 0.7071 = 1.60$.
+  - Pairwise differences: $|\bar{y}_B - \bar{y}_A| = 3.5 > 1.60$; $|\bar{y}_C - \bar{y}_B| = 4.0 > 1.60$; $|\bar{y}_C - \bar{y}_A| = 7.5 > 1.60$. All significant.
+- **Defect:** Complete absence of the standard **ANOVA Source Table** (Sources: Treatments, Error, Total; Columns: $df, SS, MS, F$) and explicit statement of linear model $y_{ij} = \mu + \tau_i + \varepsilon_{ij}, \varepsilon_{ij} \sim \text{N}(0, \sigma^2)$ triggers Guardrail #5.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To achieve full marks (`20/20`), the script must explicitly present the standard ANOVA table:
+
+| Source of Variation | Degrees of Freedom ($df$) | Sum of Squares ($SS$) | Mean Square ($MS$) | $F$-Ratio | Tabulated $F$ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Treatments** | $v - 1 = 2$ | $112.6667$ | $56.3333$ | $56.33$ | $F_{0.05; 2, 9} = 4.26$ |
+| **Error** | $N - v = 9$ | $9.0000$ | $1.0000$ | | |
+| **Total** | $N - 1 = 11$ | $121.6667$ | | | |
+
+*Assumptions:* Additive linear model $y_{ij} = \mu + \tau_i + \varepsilon_{ij}$ where errors $\varepsilon_{ij}$ are independently and identically distributed as $N(0, \sigma^2)$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw the structured **ANOVA Table** with explicit columns for $df$, $SS$, $MS$, and $F$.
+  2. State the underlying linear model and assumptions ($\varepsilon_{ij} \sim \text{i.i.d. } N(0, \sigma^2)$) upfront.
+  3. Clearly write the decision rule ($F_{\text{cal}} > F_{\text{tab}}$) and conclusion for both the overall ANOVA and the pairwise LSD tests.
+- **Full-Marks Blueprint:** Model Statement $\to$ Calculation of Totals & Means $\to$ $SS$ & $MS$ formulas $\to$ Structured ANOVA Table $\to$ Hypothesis Test Conclusion $\to$ LSD Formula & Pairwise Comparison Matrix $\to$ Final Boxed Inference.
+- **Next-Attempt Drill (5 Min):** Given $v=4, r=5$, write down the exact degrees of freedom breakdown for Treatments, Error, and Total in a CRD, and formulate the Fisher's LSD threshold formula.
+
+---
+JSON Math Check: Final_Score=16.0, Max=20 -> target_r=(16.0/20)*4 = 3.20
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":3.2},{"criterion":"analysis","weight":25,"rating":3.2},{"criterion":"evidence","weight":15,"rating":3.2},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":3.2}]}
+```

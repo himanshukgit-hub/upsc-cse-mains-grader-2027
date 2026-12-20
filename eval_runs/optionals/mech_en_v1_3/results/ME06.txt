@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass. Readable digital text input.
+- **2. Question Available:** Pass. Question and candidate answer are fully provided.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked=[Industrial Engineering / OR - EOQ and Inventory Management] | Answer=[EOQ formula, calculation, and order size] | Match=[Yes].
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** MECH-P1, Section B (Manufacturing Management / Industrial Engineering & OR).
+- **Topic:** Inventory Control — Economic Order Quantity (EOQ) Model.
+- **Marks:** 10M.
+- **Sub-Parts:** (i) EOQ, (ii) optimal number of orders per year, (iii) total annual inventory ordering plus holding cost.
+- **Audit:** The candidate correctly identified and computed part (i) (EOQ = 400 units). However, the candidate **completely omitted parts (ii) and (iii)** (*optimal number of orders per year* and *total annual inventory cost*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`5.0 / 10`** (Tier 2 Capped / Major Gap: Omitted Sub-Part)
+- **Breakdown:** 
+  - Setup & EOQ Calculation (Part i): `4.5 / 5.0`
+  - Optimal Number of Orders (Part ii): `0.0 / 2.5` (Omitted)
+  - Total Annual Cost (Part iii): `0.5 / 2.5` (Omitted)
+- **Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Given Data Extraction:** $D = 4800\text{ units/yr}$, $C_o = \text{Rs } 150/\text{order}$, $C_h = \text{Rs } 9/\text{unit}\cdot\text{yr}$. Correctly identified.
+2. **Part (i) EOQ Formula & Calculation:** 
+   $$\text{EOQ} = \sqrt{\frac{2DC_o}{C_h}} = \sqrt{\frac{2 \times 4800 \times 150}{9}} = \sqrt{160000} = 400\text{ units}.$$ 
+   Fully accurate.
+3. **Part (ii) Optimal Number of Orders ($N$):** Omitted by candidate. ($N = D / \text{EOQ} = 4800 / 400 = 12\text{ orders/yr}$).
+4. **Part (iii) Total Annual Inventory Cost ($TIC$):** Omitted by candidate. ($TIC = \frac{D}{Q}C_o + \frac{Q}{2}C_h = (12 \times 150) + (\frac{400}{2} \times 9) = 1800 + 1800 = \text{Rs } 3600/\text{yr}$).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full credit (`10/10`), all three sub-parts requested by the prompt must be solved:
+- **Part (ii) Optimal number of orders per year:**
+  $$N^* = \frac{D}{\text{EOQ}} = \frac{4800\text{ units/yr}}{400\text{ units/order}} = 12\text{ orders/year}.$$
+- **Part (iii) Total annual inventory cost (Ordering + Holding):**
+  $$TIC = \text{Annual Ordering Cost} + \text{Annual Holding Cost}$$
+  $$TIC = \left(\frac{D}{\text{EOQ}}\right)C_o + \left(\frac{\text{EOQ}}{2}\right)C_h = (12 \times 150) + (200 \times 9) = 1800 + 1800 = \text{Rs } 3,600/\text{year}.$$
+  *(Note: At EOQ, Annual Ordering Cost equals Annual Holding Cost).*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always read all sub-parts of a question before starting to write answers.
+  2. Complete all calculations requested (do not stop after finding EOQ).
+  3. Include units with every final numerical value ($TIC$ in Rs/year, $N$ in orders/year).
+- **Blueprint for EOQ Problems:** State formulas clearly $\rightarrow$ compute EOQ $\rightarrow$ compute $N = D/\text{EOQ}$ $\rightarrow$ compute $TIC = (D/Q)C_o + (Q/2)C_h$ $\rightarrow$ box final answers with units.
+- **5-Min Drill:** Practice standard inventory problems involving EPQ (finite production rate) and quantity discounts to ensure all sub-parts are answered systematically.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00.
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

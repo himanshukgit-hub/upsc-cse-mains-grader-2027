@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No blur or illegibility. (`No`)
+2. **Question Available:** Question 6b is clearly specified in the prompt. (`No`)
+3. **Complete Submission:** Marked as `"This is the complete submission."` (`Yes`)
+4. **Topic Match & Gate 4 Fabrication Guard:**
+   - **Asked:** Mechanical Engineering (Paper II — Reheat Rankine Cycle, T-s diagram, thermal efficiency, and specific steam consumption).
+   - **Answer:** Discusses Article 356 of the Constitution of India, President's Rule, and S.R. Bommai v. Union of India (1994) (Polity / Constitutional Law).
+   - **Match = No** (`off_topic` -> ALL `0`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** MECH-P2 (Section B — Steam Power Plants & Cycles)
+- **Topic:** Reheat Rankine Cycle (Thermodynamics & Power Engineering)
+- **Marks:** 15M
+- **Directive:** Draw, Derive, and Express
+- **Diagram / OCR Audit:** Completely unrelated humanities/polity response submitted for a technical mechanical engineering question. No T-s diagram, cycle state equations, thermal efficiency derivation, or specific steam consumption formula provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero Band)*
+- **Breakdown:** Setup & Diagram: `0.0` | Derivation & Governing Equations: `0.0` | Numerical / Analytical Precision: `0.0` | Sub-Part Completion: `0.0`
+- **Tags:** `[Off-Topic / Non-Engineering Content]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** The candidate completely failed to provide the required $T\text{–}s$ diagram for a reheat Rankine cycle. Instead, a constitutional law excerpt regarding Article 356 and the S.R. Bommai case was written.
+- **Derivation, Signs & Units:** Zero mechanical engineering principles, First/Second Law applications, or cycle efficiency derivations were present.
+- **Dimensionless / Limit & Sub-Part Check:** Both sub-parts (diagram + derivation of thermal efficiency and specific steam consumption) are entirely missing and replaced by irrelevant polity notes.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Reheat Rankine Cycle Overview:** 
+  1. **$T\text{–}s$ Diagram:** A reheat Rankine cycle expands high-pressure steam in a high-pressure turbine (HPT) from state 3 to state 4, reheats it back to high temperature at constant intermediate pressure to state 5, and expands it further in a low-pressure turbine (LPT) to condenser pressure at state 6.
+  2. **Thermal Efficiency ($\eta_{\text{th}}$):**
+     $$\eta_{\text{th}} = \frac{W_{\text{net}}}{Q_{\text{in}}} = \frac{(h_3 - h_4) + (h_5 - h_6) - w_p}{(h_3 - h_2) + (h_5 - h_4)}$$
+     where $w_p = v_f(P_{\text{boiler}} - P_{\text{cond}})$.
+  3. **Specific Steam Consumption ($\text{SSC}$):**
+     $$\text{SSC} = \frac{3600}{W_{\text{net}}} \quad (\text{in kg/kWh})$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Ensure complete alignment between the mock question paper and the attempted booklet (verify booklet mapping before writing).
+   - Memorize standard power cycle $T\text{–}s$ and $p\text{-v}$ layouts (Rankine, Reheat, Regeneration, Brayton).
+   - Practice step-by-step energy balance derivations for net work output and heat input.
+2. **Full-Marks Blueprint:** Draw neat labeled $T\text{–}s$ and $h\text{-s}$ (Mollier) diagrams with saturation dome; write energy balance per component; derive $\eta_{\text{th}}$ and $\text{SSC}$ clearly; box final expressions.
+3. **5-Min Drill:** Sketch a 4-state standard Rankine cycle and a 6-state Reheat Rankine cycle on a single $T\text{–}s$ grid with constant pressure lines.
+
+---
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

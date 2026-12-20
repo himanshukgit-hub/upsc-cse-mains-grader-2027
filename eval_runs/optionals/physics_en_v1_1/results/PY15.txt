@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed submission (`pending - illegible` = No).
+2. **Question Available:** Prompt contains full question text (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = *Electrostatic potential and electric field of an electric dipole, axial and equatorial fields* | Answer = *Derivation of dipole potential, spherical gradient for $\mathbf{E}$, axial and equatorial evaluation* | Match = **Yes**.
+- **Pre-Flight Status:** Passed. Proceeding to evaluation.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper I, Section B (Electricity & Magnetism / Electrostatics).
+- **Topic:** Electric Dipole Potential, Electric Field, and Limiting Fields.
+- **Marks:** `15M`.
+- **Sub-Parts:** 
+  1. Derive potential $V(r, \theta)$ at $r \gg d$.
+  2. Derive electric field $\mathbf{E}(r, \theta)$ via gradient in spherical coordinates.
+  3. Evaluate axial and equatorial fields.
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - **Diagram:** Missing dipole coordinate geometry schematic showing $r_\pm$, $r$, and angle $\theta$.
+  - **Units:** SI units correctly maintained throughout.
+  - **Boxed Result:** Final expressions for $V$ and $\mathbf{E}$ clearly provided at the end.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.0 / 15` *(Band: Tier 4 — Good / Solid Rigor)*
+- **Step-Marking Breakdown:**
+  - Setup & Dipole Potential Derivation (skipping explicit binomial expansion): `4.0 / 5`
+  - Spherical Gradient Calculation $\mathbf{E} = -\nabla V$: `4.0 / 4`
+  - Axial & Equatorial Evaluation & Vector Limits: `4.0 / 6`
+- **Diagnostic Tags:** `[Missing Boundary / Approximation Check]`, `[Missing Diagram / FBD / Circuit]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Potential Derivation:** 
+   - The candidate correctly sets up the inverse distance difference $\frac{1}{r_+} - \frac{1}{r_-}$ and extracts $\frac{r_- - r_+}{r_+ r_-}$. 
+   - *Critique:* Jumps straight to $r_- - r_+ \approx d\cos\theta$ and $r_+ r_- \approx r^2$ without writing out the binomial expansion $r_\pm = r \mp \frac{d}{2}\cos\theta$ or stating the $r \gg d$ approximation clearly. This triggers Guardrail `#5` (missing approximation check).
+2. **Electric Field via Gradient:** 
+   - The candidate correctly evaluates $\mathbf{E} = -\nabla V$ in spherical coordinates:
+     $$E_r = -\frac{\partial V}{\partial r} = \frac{2p\cos\theta}{4\pi\varepsilon_0 r^3}$$
+     $$E_\theta = -\frac{1}{r}\frac{\partial V}{\partial\theta} = \frac{p\sin\theta}{4\pi\varepsilon_0 r^3}$$
+   - This part is mathematically sound and fully correct.
+3. **Axial & Equatorial Evaluation:**
+   - **Axial ($\theta = 0$):** $E_{\text{axial}} = \frac{2p}{4\pi\varepsilon_0 r^3}\hat{r}$ (Correct).
+   - **Equatorial ($\theta = \pi/2$):** $E_{\text{eq}} = \frac{p}{4\pi\varepsilon_0 r^3}\hat{\theta}$ (Correct magnitude, points in $-\hat{\theta}$ direction or opposite to $\mathbf{p}$).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`15.0 / 15`), the derivation must include the explicit binomial expansion:
+$$r_\pm = \left( r^2 \mp rd\cos\theta + \frac{d^2}{4} \right)^{1/2} = r \left( 1 \mp \frac{d}{n}\cos\theta + \dots \right)$$
+Using $r_\pm^{-1} \approx \frac{1}{r}\left(1 \pm \frac{d\cos\theta}{2r}\pht\right)$:
+$$r_- - r_+ \approx d\cos\theta, \quad r_+ r_- \approx r^2$$
+$$V(r,\theta) = \frac{q}{4\pi\varepsilon_0}\frac{d\cos\theta}{r^2} = \frac{p\cos\theta}{4\pi\varepsilon_0 r^2}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a neat coordinate diagram showing charges $\pm q$, separation $d$, origin, and field point $P(r,\theta)$.
+  2. Write out at least one line of binomial expansion $\left(1 \mp \frac{d\cos\theta}{2r}\right)^{-1}$ to justify the $r \gg d$ approximation.
+  3. Explicitly state unit vector directions when evaluating axial ($\theta=0$) and equatorial ($\theta=\pi/2$) limits.
+- **Full-Marks Blueprint:** Labeled Diagram $\to$ Exact Potential Setup $\to$ Binomial Expansion for $r \gg d \to$ Spherical Gradient $\mathbf{E} = -\nabla V \to$ Limit substitution ($\theta=0, \pi/2$) $\to$ Boxed Final Answers.
+- **Next-Attempt Drill (5 Min):** Re-derive $\mathbf{E} = -\nabla V$ in Cartesian coordinates ($E_x, E_y, E_z$) for a dipole aligned along the $z$-axis and transform to spherical polar coordinates to verify consistency.
+
+---
+JSON Math Check: Final_Score=12.0, Max=15 -> target_r=(12.0/15)*4 = 3.20
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":3.2},{"criterion":"analysis","weight":25,"rating":3.2},{"criterion":"evidence","weight":15,"rating":3.2},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":3.2}]}
+```

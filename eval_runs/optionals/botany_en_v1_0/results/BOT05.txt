@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Passed (`pending - illegible` = No). Typed user submission.
+2. **Question Available:** Passed (`unresolved - missing question` = No). Question text provided.
+3. **Complete Submission:** Passed (`3a: Yes`, explicitly stated: "This is the complete submission.").
+4. **Topic Match:** Passed (`off_topic` = No). Candidate directly addresses phytoremediation, heavy metals, and mechanisms (root absorption, harvesting). 
+   - Asked = [Phytoremediation mechanisms and applications in mitigating heavy metal soil pollution] | Answer = [Phytoremediation green technology, root absorption of Pb/As/Hg, harvesting/disposal] | Match = [Yes]
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Botany Optional Paper II, Section B (Ecology & Phytoremediation).
+- **Topic:** Phytoremediation (Mechanisms & Applications in Heavy Metal Soil Pollution).
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Explain (mechanisms & applications).
+- **Sub-Parts:** 2 explicit parts — (1) Mechanisms of heavy metal uptake/mitigation; (2) Applications in soil pollution.
+- **Botanical / Technical Status:** Complete Lay-Biology / GS-III essay prose. Omits specific physiological/botanical mechanisms (*phytoextraction, phytostabilization, rhizofiltration, phytovolatilization*), exact hyperaccumulator binomials (*Pteris vittata*, *Brassica juncea*), chelators (*phytochelatins, metallothioneins*), and rhizosphere processes.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Lay-Biology Trap)*
+- **Breakdown:** 
+  - Demand/Structure: `1.0 / 3.0`
+  - Botanical/Biochemical Accuracy: `0.8 / 3.0`
+  - Analysis & Depth: `1.0 / 3.0`
+  - Presentation/Terminology: `0.7 / 1.0`
+- **Pitfall Tags:** 
+  - `[Lay-Biology / GS-III Trap]` (Written entirely like a GS-III environment essay without naming plant species, hyperaccumulation physiological mechanisms, chelators, or biochemical pathways).
+  - `[Sub-Part Ignored / Imbalanced]` (Merges mechanisms into vague "roots absorb harmful metals" without differentiating phytoextraction, phytostabilization, or rhizofiltration).
+  - `[Stale Biotech / Ecological Data]` (Omits Indian case studies like heavy-metal contaminated soils in industrial clusters or specific hyperaccumulators).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate defines phytoremediation as an eco-friendly green technology. While correct in principle, it reads like a GS-III essay introduction rather than a rigorous botanical Optional answer. It lacks mention of specific plant-soil-microbe interfaces or physiological transport proteins (e.g., *ZIP* family transporters).
+- **Body (Mechanisms):** The candidate states that roots absorb heavy metals like lead, arsenic, and mercury along with water, storing them in stems and leaves. This glosses over the fundamental botanical mechanisms: **Phytoextraction** (translocation to harvestable shoots), **Phytostabilization** (root immobilization via exudates), **Rhizofiltration** (aqueous root uptake), and **Phytovolatilization** (conversion to volatile forms, e.g., Se or Hg). Furthermore, it omits the biochemical detox machinery—such as binding by **phytochelatins** (PCs) and **metallothioneins** (MTs) sequestered in vacuoles.
+- **Applications:** The candidate mentions industrial belts and cleaning degraded sites. However, it fails to cite real-world botanical examples or Indian context (e.g., *Pteris vittata* for arsenic remediation in the Gangetic plains, *Brassica juncea* for lead/cadmium, or *Vetiveria zizanioides* for heavy-metal phytostabilization).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Hyperaccumulator Binomials:** *Pteris vittata* (Arsenic hyperaccumulator, storing >1000 mg/kg As in fronds); *Brassica juncea* (Lead/Cadmium phytoextraction).
+2. **Specific Physiological Mechanisms:** Differentiate **Phytoextraction** (translocation factor TF > 1), **Phytostabilization** (root sequestration, reduced leaching), and **Rhizofiltration** (rhizosphere microbial precipitation).
+3. **Molecular Chelators:** Mention heavy metal detoxification via **phytochelatins** (polymers of glutathione synthesized by phytochelatin synthase) and **metallothioneins** sequestering ions into vacuoles.
+4. **Indian / Applied Context:** Mention ICAR/NBPGR phytoremediation trials, fly-ash dump stabilization, and industrial effluent cleanup in Patancheru or Vapi using hardy grasses (*Chrysopogon zizanioides*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Replace generic prose with exact botanical classifications of phytoremediation (*phytoextraction, phytostabilization, rhizofiltration, phytovolatilization*).
+  2. Underline specific hyperaccumulator binomials (*Pteris vittata*, *Brassica juncea*).
+  3. Include cellular detoxification biochemistry (*phytochelatins*, vacuolar sequestration, transport proteins).
+- **Model Upgrade / Diagram Blueprint:**
+  - *Flowchart / Schematic Box:* Soil Metal Ions ($Pb^{2+}$, $As$, $Cd$) $\rightarrow$ Root Uptake via Transporters ($ZIP$, *P-type ATPases*) $\rightarrow$ Detoxification via Phytochelatins ($\gamma$-EC)$_n$G $\rightarrow$ Vacuolar Sequestration OR Xylem Translocation to Shoots (Harvestable Biomass).
+- **Next-Attempt Drill (5 Min):**
+  - Write a 4-bullet point answer structure categorizing phytoremediation mechanisms, naming 2 hyperaccumulators with binomials, and explaining the role of phytochelatins in 50 words.
+
+---
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

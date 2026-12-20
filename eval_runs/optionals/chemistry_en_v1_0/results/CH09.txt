@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, clear digital candidate text).
+- **2. Question Available (`unresolved - missing question`):** No (Question and candidate answer are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` — explicitly stated as complete submission).
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - `Asked = [Calculate pH of CH3COOH/CH3COONa buffer using Henderson-Hasselbalch equation and explain effect of 2-fold dilution]`
+  - `Answer = [Henderson-Hasselbalch setup, pKa calculation, pH computation, and dilution effect explanation]`
+  - `Match = [Yes]` (Directly addresses the chemistry question; no fabrication or off-topic humanities text).
+
+---
+
+### 1. Classification & Chemical OCR Audit
+- **Paper / Section:** Chemistry Paper I (Section A — Electrochemistry / Chemical Equilibria / Buffer Solutions).
+- **Topic:** Acidic Buffer pH Calculation & Dilution Effect.
+- **Marks:** `10M`
+- **Directive:** Calculate & Explain.
+- **Sub-Parts:** (i) pH calculation of $0.20\text{ M CH}_3\text{COOH}$ & $0.10\text{ M CH}_3\text{COONa}$ buffer ($K_a = 1.8\times 10^{-5}$); (ii) Effect of 2-fold dilution on pH.
+- **Visuals / Units / Audit:** Clean setup, but contains a classic buffer ratio sign inversion slip in the Henderson-Hasselbalch equation ($\log([\text{Salt}]/[\text{Acid}])$ instead of $\log([\text{A}^-]/[\text{HA}])$ where $[\text{A}^-] = [\text{Salt}]$ and $[\text{HA}] = [\text{Acid}]$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Tier 3 / Guardrail #5)*
+- **Breakdown:** 
+  - $pK_a$ calculation (`2.0 / 2.0`)
+  - Henderson-Hasselbalch setup & substitution (`1.5 / 3.0` due to ratio/sign slip)
+  - Arithmetic & final buffer pH (`0.5 / 2.0`)
+  - 2-fold dilution explanation (`1.5 / 3.0` qualitative correct statement missing activity/ionic strength boundary note)
+- **Tags (`03`/`04`):** `[Sign / Unit / Arithmetic Slip]`, `[Missing BC / Assumption Check]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **$pK_a$ Calculation:** Correctly evaluated $pK_a = -\log_{10}(1.8\times 10^{-5}) = 4.74$. (`2.0/2.0`)
+2. **Henderson-Hasselbalch Formula & Substitution:** The correct equation is $\text{pH} = pK_a + \log_{10}\left(\frac{[\text{CH}_3\text{COO}^-]}{[\text{CH}_3\text{COOH}]}\right)$. Here, $[\text{Salt}] = [\text{CH}_3\text{COONa}] = 0.10\text{ M}$ and $[\text{Acid}] = [\text{CH}_3\text{COOH}] = 0.20\text{ M}$. 
+   - The candidate incorrectly inverted the ratio as $(0.20 / 0.10)$ instead of $(0.10 / 0.20)$, leading to $+\log(2) = +0.30$ instead of $-\log(2) = -0.30$.
+3. **Buffer pH Arithmetic:** With the inverted ratio, the candidate obtained $4.74 + 0.30 = 5.04$. The true buffer pH is $4.74 + \log_{10}(0.10 / 0.20) = 4.74 - 0.30 = 4.44$.
+4. **Dilution Effect:** The candidate correctly noted that on 2-fold dilution, both salt and acid concentrations halve simultaneously, so their ratio remains unchanged ($0.05\text{ M} / 0.10\text{ M} = 0.5$). Thus, ideal pH remains constant. A Topper answer would add a boundary note: *at high dilutions or very low buffer concentrations, water autoprotolysis and ionic strength changes (activity coefficients deviating from unity via Debye-Hückel) cause slight pH drift.*
+
+---
+
+### 4. Exact Derivation / Corrected Solution
+- **Given:** 
+  - $[\text{CH}_3\text{COOH}] = 0.20\text{ M}$ (Acid)
+  - $[\text{CH}_3\text{COONa}] = 0.10\text{ M}$ (Salt / Conjugate base)
+  - $K_a = 1.8\times 10^{-5}$
+- **Step 1:** $pK_a = -\log_{10}(1.8\times 10^{-5}) = 4.74$
+- **Step 2:** Henderson-Hasselbalch Equation:
+  $$\text{pH} = pK_a + \log_{10}\left(\frac{[\text{Salt}]}{[\text{Acid}]}\right)$$
+  $$\text{pH} = 4.74 + \log_{10}\left(\frac{0.10\text{ M}}{0.20\text{ M}}\right) = 4.74 + \log_{10}(0.50) = 4.74 - 0.3010 = \mathbf{4.44}$$
+- **Step 3 (Dilution):** Upon 2-fold dilution with pure water, $[\text{CH}_3\text{COOH}] = 0.10\text{ M}$ and $[\text{CH}_3\text{COO}^-] = 0.05\text{ M}$. 
+  $$\text{pH} = 4.74 + \log_{10}\left(\frac{0.05}{0.10}\right) = 4.74 - 0.3010 = \mathbf{4.44}$$
+  The ratio $[\text{A}^-]/[\text{HA}]$ remains $1:2$, so ideal pH is invariant. (Note: Real solutions near extreme dilution show minor deviations due to dissociation of weak acid and solvent self-ionization).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify the buffer ratio: Salt (conjugate base) is in the **numerator**, and Acid is in the **denominator** ($\text{pH} = pK_a + \log([\text{A}^-]/[\text{HA}])_$).
+  2. Double-check log arithmetic ($\log(0.5) = -0.30$, not $+0.30$). Since $[\text{Acid}] > [\text{Salt}]$, the buffer pH **must** be less than $pK_a$ ($4.44 < 4.74$).
+  3. Include activity coefficient / ionic strength boundary conditions when discussing buffer dilution.
+- **Full-Marks Blueprint (`10/10`):** State Henderson-Hasselbalch rigorously from chemical equilibrium ($K_a = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]}$), substitute correct numerator/denominator, compute exact pH ($4.44$), prove dilution invariance mathematically, and state boundary limits.
+- **5-Min Drill for Buffer Sign Slips:** Practice 5 rapid buffer problems where acid concentration exceeds salt concentration to ingrain negative log terms.
+
+---
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.2},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

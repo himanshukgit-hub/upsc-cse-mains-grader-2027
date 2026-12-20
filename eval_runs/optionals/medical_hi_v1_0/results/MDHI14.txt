@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No)
+2. **Question Available:** No (`unresolved - missing question` = No)
+3. **Complete Submission:** Yes (`pending - incomplete submission` = No; prompt states "This is the complete submission" and concludes properly)
+4. **Topic Match:** Yes (`Asked = Screening tests (Sensitivity, Specificity, PPV, Prevalence effect) | Answer = Exact definitions, 2x2 matrix, SnNout/SpPin, and Prevalence impact on PPV | Match = Yes`)
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर/खंड:** पेपर II, खंड B (सामुदायिक चिकित्सा / PSM एवं जैव-सांख्यिकी)
+- **विषय:** महामारी विज्ञान और जैव-सांख्यिकी (Epidemiology and Biostatistics)
+- **अंक/शब्द सीमा:** 10 अंक / 150 शब्द (10M / 150w)
+- **निर्देश (Directive):** परिभाषित कीजिए और व्याख्या कीजिए (Define and Explain)
+- **उप-भाग:** (1) Sensitivity, (2) Specificity, (3) PPV परिभाषाएँ, (4) व्यापकता (Prevalence) का प्रभाव।
+- **तकनीकी/संरचनात्मक ऑडिट:** 2x2 सारणी, सूत्र, SnNout/SpPin नैदानिक नियम और व्यापकता-PPV संबंध पूर्णतः सटीक और अद्यतन रूप में प्रस्तुत किए गए हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:** 
+  - `OmittedSubPart = N` (सभी उप-भाग — Sensitivity, Specificity, PPV, Prevalence प्रभाव — शामिल हैं)
+  - `P1_Pathophys/Clinical(2+) = Y` (जैव-सांख्यिकीय सूत्र, SnNout/SpPin और नैदानिक सहसंबंध सटीक रूप से उपस्थित हैं)
+  - `P2_Diagram/Flowchart = Y` (पाठ्य-ब्लॉक में `[सारणी: 2x2 स्क्रीनिंग सारणी ...]` स्पष्ट रूप से प्रस्तुत है)
+  - `P3_P1P2_Clinical = Y` (स्क्रीनिंग सिद्धांतों का नैदानिक अर्थ — SnNout/SpPin और व्यापकता प्रभाव — स्पष्ट रूप से जुड़ा हुआ है)
+  - `P4_2024_27 = N` (वर्ष '2024' या बाद का अंक सीधे उद्धृत नहीं है, जो इस लघु सांख्यिकीय प्रश्न के लिए अपेक्षित भी नहीं था)
+  - `MissingCount = 1` (`P4=N` के कारण)
+  - `Active Cap = min(Raw Sum, Cap for MissingCount=1)` $\rightarrow$ `नियम: Good श्रेणी (MissingCount=1) हेतु अधिकतम सीमा 6.0/10 है।`
+
+- **अंतिम अंक (Final Score):** **6.0 / 10** (Good)
+- **विभाजन:** 
+  - मांग/परिभाषा (Demand/Definition): `2.0 / 2.5`
+  - सटीकता एवं सूत्र (Accuracy & Formulas): `1.5 / 2.0`
+  - विश्लेषण एवं व्यापकता प्रभाव (Analysis & Prevalence Impact): `1.5 / 2.5`
+  - प्रस्तुति एवं सारणी (Presentation & 2x2 Matrix): `1.0 / 3.0`
+- **टैग (`03`):** कोई भी त्रुटि टैग सक्रिय नहीं है (`None`).
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** 2x2 आकस्मिकता सारणी के संदर्भ में स्क्रीनिंग परीक्षण की वैधता का उत्कृष्ट और सटीक परिचय दिया गया है।
+- **मुख्य भाग:** Sensitivity ($a/a+c$), Specificity ($d/b+d$) और PPV ($a/a+b$) के सूत्र गणितीय रूप से पूर्ण और सही हैं। साथ ही, **SnNout** (उच्च संवेदनशीलता रोग को नकारती है) और **SpPin** (उच्च विशिष्टता रोग की पुष्टि करती है) का उल्लेख उत्तर की नैदानिक गुणवत्ता को बढ़ाता है।
+- **व्यापकता का प्रभाव:** व्यापकता (Prevalence) और PPV के बीच सीधा समानुपातिक संबंध तथा कम व्यापकता वाली आबादी में फॉल्स-पॉजिटिव बढ़ने की परिघटना को संक्षेप में और सटीक रूप से स्पष्ट किया गया है।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु
+1. **NPV (Negative Predictive Value):** रोग की कम व्यापकता में NPV का बढ़ना और इसका सूत्र ($d / c+d$) शामिल किया जा सकता था।
+2. **Bayes' Theorem का संदर्भ:** व्यापकता और पूर्वानुमानित मान (Predictive Values) के गणितीय संबंध के पीछे बेयस प्रमेय का सूक्ष्म उल्लेख उत्तर को टॉपर स्तर (`6.5–7.5/10`) पर ले जा सकता था।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. NPV ($d/(c+d)$) को भी संक्षिप्त रूप में जोड़ें।
+  2. संवेदनशीलता और विशिष्टता के बीच संतुलन (ROC curve / Youden's Index) का एक पंक्ति में संकेत दें।
+  3. व्यापकता के प्रभाव को एक छोटे संख्यात्मक उदाहरण (जैसे 1% बनाम 10% व्यापकता) से स्पष्ट करें।
+- **टॉपर रूपरेखा (Topper Outline):** 2x2 सारणी $\rightarrow$ तीनों मानों के सटीक सूत्र $\rightarrow$ SnNout & SpPin नैदानिक अनुप्रयोग $\rightarrow$ Bayes प्रमेय आधारित व्यापकता-PPV/NPV व्युत्क्रमानुपाती/समानुपाती संबंध $\rightarrow$ स्क्रीनिंग दिशा-निर्देश।
+- **5-मिनट अभ्यास:** Bayes' प्रमेय के संदर्भ में यह आरेख बनाएं कि कैसे कम व्यापकता (Prevalence) होने पर False Positives की संख्या True Positives से अधिक हो सकती है, जिससे PPV गिर जाती है।
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+
+```json
+{"status":"rated","paper":"MED-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

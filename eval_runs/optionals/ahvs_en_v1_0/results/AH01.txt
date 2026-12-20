@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible`: No) — text is fully legible.
+2. **Question Available:** Pass (`unresolved - missing question`: No) — question text and candidate answer are fully provided.
+3. **Complete Submission:** Pass (`pending - incomplete submission`: No) — prompt explicitly states *"This is the complete submission."*
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [Partitioning of food energy in ruminants; TDN vs Starch Equivalent (SE)]
+   - Answer = [Quantum mechanics, Schrödinger equation, ladder operators, harmonic oscillator, zero-point energy]
+   - Match = **No**
+
+Because the candidate answer discusses quantum mechanics instead of Animal Husbandry & Veterinary Science (AHVS), this submission is classified as **`off_topic`**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** AHVS Paper I, Section A (Animal Nutrition)
+- **Topic:** Energy partitioning in ruminants (`GE -> DE -> ME -> NE`) and comparison between Total Digestible Nutrients (TDN) and Starch Equivalent (SE)
+- **Marks/Word Limit:** 10 Marks / 150 Words
+- **Directive:** Explain & Compare
+- **Sub-Parts:** 2 (Energy partitioning pathway + TDN vs SE comparison)
+- **Candidate Input Audit:** Completely irrelevant academic subject (Quantum Mechanics / Physics). Zero AHVS content, zero nutrition formulas, zero diagrams.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero)*
+- **Breakdown:** Demand: `0.0`, Accuracy: `0.0`, Analysis: `0.0`, Evidence: `0.0`, Clarity: `0.0`, Synthesis: `0.0`
+- **Pitfall Tags:** `[Off-Topic]` (`Match=No`), `[Lay-Dairy / GS-III Trap]`, `[Missing Labelled Diagram / Cycle]`, `[Sub-Part Ignored]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** The candidate completely misread or misplaced the subject matter, writing an exposition on the time-independent Schrödinger equation and quantum harmonic oscillators instead of ruminant nutrition.
+- **Body:** Zero reference to gross energy (`GE`), digestible energy (`DE`), metabolizable energy (`ME`), net energy (`NE`), TDN (`DCP + DCF + DNFE + 2.25*DEE`), or Kellner’s Starch Equivalent (`SE`).
+- **Conclusion:** Completely absent of AHVS principles, ration energy accounting, or ruminant metabolic pathways.
+
+---
+
+### 4. Missed High-Yield AHVS Additions
+1. **Energy Partitioning Pathway:** $\text{GE} \xrightarrow{-\text{Fecal } E} \text{DE} \xrightarrow{-\text{Urinary } E - \text{CH}_4} \text{ME} \xrightarrow{-\text{Heat Increment}} \text{NE}$ (`NE_m + NE_p`).
+2. **TDN Formula:** $\text{TDN (\%)} = \%\text{DCP} + \%\text{DCF} + \%\text{DNFE} + (2.25 \times \%\text{DEE})$; expresses energy concentration based on digestible proximate principles.
+3. **Starch Equivalent (SE):** Kellner’s system measuring net energy expressed as kg of pure starch required to produce the same fat gain as 100 kg of test feed, incorporating a fibre deduction (`0.58` factor for roughages).
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure absolute alignment with the AHVS syllabus before attempting optional questions.
+  2. Master the fundamental energy partitioning flowchart (`GE -> DE -> ME -> NE`) and heat loss routes.
+  3. Memorize exact mathematical definitions of TDN and Kellner's Starch Equivalent.
+- **Diagram Blueprint:** Draw the standard ICAR energy partitioning cascade from Gross Energy (GE) down to Net Energy (NE), indicating fecal, urinary, methane, and heat increment losses at each stage.
+- **5-Min Drill:** Practice writing out the TDN formula and explaining why Starch Equivalent accounts for heat increment via Kellner’s crude fibre correction.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+```json
+{"status":"rated","paper":"AHVS-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

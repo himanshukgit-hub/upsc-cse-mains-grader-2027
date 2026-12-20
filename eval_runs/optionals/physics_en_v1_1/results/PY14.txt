@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text input (`Yes`).
+2. **Question Available:** Available (`Yes`).
+3. **Complete Submission:** Complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = [1D infinite potential well wavefunction and ground-state energy calculation] | Answer = [Solves TISE, applies boundary conditions, obtains $E_n$ and computes $E_1$ in eV] | Match = [Yes].
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Paper II, Section A (Quantum Mechanics)
+- **Topic:** 1D Infinite Potential Well & Eigenvalue Calculation
+- **Marks:** 10M
+- **Directive:** Solve TISE, find eigenfunctions/eigenvalues, and compute numerical ground-state energy in eV.
+- **Diagram, Unit & Boxed-Result Audit:** Clean derivation steps, explicit boundary conditions, correct numerical substitution with unit conversions ($\text{J}$ to $\text{eV}$), and boxed final answer.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.5 / 10** (Topper / Complete Rigor)
+- **Step-Marking Breakdown:**
+  - Setup & TISE Formulation: `2.0 / 2.0`
+  - Boundary Conditions & General Solution Application: `3.0 / 3.0`
+  - Normalization & Energy Eigenvalue Expression: `2.0 / 2.0`
+  - Numerical Computation & Unit Conversion ($E_1$ in $\text{eV}$): `2.5 / 3.0` (Minor rounding precision check in arithmetic, fully correct method)
+- **Tags:** None (Exemplar Topper-tier execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & BCs:** The candidate correctly writes the 1D time-independent Schrödinger equation for $V=0$, defines $k^2 = 2m_eE/\hbar^2$, and applies boundary conditions $\psi(0) = 0 \implies B = 0$ and $\psi(a) = 0 \implies ka = n\pi$ ($n = 1, 2, 3, \dots$).
+- **Derivation & Normalization:** Correctly identifies $A = \sqrt{2/a}$ via standard normalization integral $\int_0^a |\psi(x)|^2 dx = 1$.
+- **Numerical Computation:** 
+  - $h = 6.626 \times 10^{-34}\text{ J}\cdot\text{s}$
+  - $m_e = 9.109 \times 10^{-31}\text{ kg}$
+  - $a = 0.20\text{ nm} = 2.0 \times 10^{-10}\text{ m}$
+  - $E_1 = \frac{(6.626 \times 10^{-34})^2}{8 \times 9.109 \times 10^{-31} \times (2.0 \times 10^{-10})^2} = \frac{4.390 \times 10^{-67}}{2.915 \times 10^{-49}} = 1.506 \times 10^{-18}\text{ J}$
+  - Converting to eV: $\frac{1.506 \times 10^{-18}}{1.602 \times 10^{-19}} = 9.40\text{ eV}$. (Exact calculation yields $9.40\text{ eV}$).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+The candidate's response is mathematically rigorous and complete. For maximum presentation polish in the examination hall, sketching the potential well with the first three sinusoidal wavefunctions $\psi_1, \psi_2, \psi_3$ adds visual clarity.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly sketch the potential well $V(x)$ and wavefunctions $\psi_1(x), \psi_2(x)$ to secure full presentation credit.
+  2. State the exclusion of $n=0$ explicitly ($\psi \equiv 0$, trivial solution).
+  3. Include intermediate units at each evaluation step.
+- **Full-Marks Blueprint:**
+  1. Write TISE for $V=0$.
+  2. Solve general ODE with $k^2 > 0$.
+  3. Enforce $\psi(0)=0$ and $\psi(a)=0$.
+  4. Normalize $\psi(x)$ to find $A = \sqrt{2/a}$.
+  5. Substitute constants with proper SI units and convert Joules to electron-volts ($\text{eV}$).
+- **Next-Attempt Drill (5 Min):** Re-derive the expectation value $\langle x \rangle$ and $\langle p_x^2 \rangle$ for the ground state $n=1$ in the same infinite well to practice operator expectation values.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

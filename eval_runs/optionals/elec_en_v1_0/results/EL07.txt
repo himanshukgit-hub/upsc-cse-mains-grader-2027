@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — text submission is clear.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — prompt contains the full question text and student answer.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a: Explicitly states `"This is the complete submission."` (`Yes`)
+   - 3b: Ends cleanly (`Yes`)
+   - -> **Pass** (`3a=Yes` or `3b=Yes`).
+4. **Topic Match & Fabrication Guard (`off_topic`):**
+   - Asked = `Single-phase fully controlled bridge rectifier (Power Electronics P1-B)` | Answer = `1-phase fully controlled bridge rectifier derivation & V_0 calculation` | Match = `Yes`.
+   - Gate 4 Verification: Valid Electrical Engineering physics and correct derivation.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper I, Section B (Power Electronics & Electric Drives)
+- **Topic:** Single-Phase Fully Controlled Bridge Rectifier ($RL$ Load, Continuous Conduction Mode)
+- **Marks:** 10M
+- **Directive:** Derive average output voltage $V_0$, calculate $I_0$ and input power factor.
+- **Sub-Parts:** 3 parts requested — (1) Derive $V_0$, (2) Calculate $I_0$, (3) Calculate input power factor.
+- **Schematic/Phasor/Plot:** Candidate omitted the required circuit schematic and input/output waveforms ($v_0, i_s$).
+- **Unit & Boxed-Result Audit:** $V_0 = 179.33\text{ V}$ correctly computed, but $I_0$ and input power factor calculations were **omitted** (Guardrail #2: Omitted Sub-Part).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Band: Tier 2 / Capped)*
+- **Breakdown:** 
+  - Derivation of $V_0$: `3.5 / 5.0`
+  - Calculation of $I_0$: `0.0 / 2.5`
+  - Calculation of Input Power Factor: `1.5 / 2.5`
+- **Tags (`02`):** `[Omitted Sub-Part]`, `[Directive Misread / Missing Diagram]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Candidate correctly identified the thyristor pairs ($T_1\text{–}T_2$ and $T_3\text{–}T_4$) and conduction intervals ($\alpha$ to $\pi+\alpha$), but failed to sketch the bridge circuit and $v_o, i_s$ waveforms.
+- **Equations, Signs & Units:** The integration for average output voltage $V_0 = \frac{2V_m}{\pi}\cos\alpha$ is flawless. Substituting $V_m = 230\sqrt{2} = 325.27\text{ V}$ and $\alpha = 30^\circ$ yielded the correct $V_0 = 179.33\text{ V}$.
+- **Margins & Final Check:** **Omitted Sub-Parts:** The candidate completely stopped after finding $V_0$, failing to calculate $I_0 = V_0 / R = 179.33 / 10 = 17.93\text{ A}$ and the input displacement/power factor $\text{pf} = \frac{2\sqrt{2}}{\pi}\cos\alpha = 0.780$ lagging. Per Guardrail #2, missing a core sub-part caps the score at `<= 5.0 / 10`.
+
+---
+
+### 4. Exact Correct Derivation
+1. **Average Output Voltage $V_0$:**
+   $$V_0 = \frac{1}{\pi}\int_{\alpha}^{\pi+\alpha} V_m\sin(\omega t)\,d(\omega t) = \frac{2V_m}{\pi}\cos\alpha = \frac{2\sqrt{2}(230)}{\pi}\cos 30^\circ = 179.33\text{ V}$$
+2. **Load Current $I_0$:**
+   Given $R = 10\,\Omega$ and continuous ripple-free load current:
+   $$I_0 = \frac{V_0}{R} = \frac{179.33\text{ V}}{10\,\Omega} = 17.93\text{ A}$$
+3. **Input Power Factor:**
+   For a fully controlled bridge rectifier with continuous current $I_0$, the fundamental RMS input current is $I_{s1} = \frac{2\sqrt{2}}{\pi}I_0$, and RMS input current $I_s = I_0$.
+   $$\text{pf} = \frac{P}{S} = \frac{V_0 I_0}{V_s I_s} = \frac{2\sqrt{2}}{\pi}\cos\alpha = \frac{2\sqrt{2}}{\pi}\cos 30^\circ \approx 0.780\text{ (lagging)}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Complete all sub-parts:* Never stop midway through a numerical after finishing the initial derivation. Always read the complete question ($V_0$, $I_0$, and $\text{pf}$).
+  2. *Include schematics:* Always sketch the 1-phase bridge rectifier circuit and input/output voltage/current waveforms.
+  3. *State units explicitly:* Ensure every numerical result is boxed with correct units ($\text{V}$, $\text{A}$).
+- **Full-Marks Blueprint:** Circuit Diagram + Waveforms $\to$ Correct Integration Limits $\to$ $V_0 = 179.33\text{ V}$ $\to$ $I_0 = 17.93\text{ A}$ $\to$ $\text{pf} = 0.780$ lagging.
+- **5-Min Drill for #1 Tag (`[Omitted Sub-Part]`):** Practice multi-part PE numericals by underlining every directive in the question paper (`Derive V_0` [ ] $\to$ `Calculate I_0` [ ] $\to$ `Find Power Factor` [ ]) before writing the answer.
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

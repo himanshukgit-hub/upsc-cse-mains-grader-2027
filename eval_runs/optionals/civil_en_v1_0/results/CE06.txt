@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed text. (`Yes`)
+2. **Question Available:** Prompt contains full question text. (`Yes`)
+3. **Complete Submission:** Marked explicitly as complete, but candidate answer **omits the Bending Moment Diagram (BMD) and maximum bending moment calculation**, answering only support reactions and SFD. (`3a: Yes`, `3b: No` — incomplete candidate response)
+4. **Topic Match & Fabrication Guard:** Asked: SOM / Determinates (SFD, BMD, Reactions) | Answer: SFD & Reactions. `Match = Yes`. No fabricated formulas.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section A (Strength of Materials / Structural Analysis)
+- **Topic:** Determinate Beam (SFD, BMD, Reactions under UDL + Point Load)
+- **Marks:** 10M
+- **Directive:** Compute support reactions, draw/tabulate SFD and BMD ordinates, and find maximum bending moment.
+- **Audit:** Candidate computes reactions correctly ($R_A = R_B = 75\text{ kN}$) and provides detailed SFD ordinates. However, **omits BMD ordinates and maximum bending moment** entirely, violating Guardrail #2 (Omitted Sub-Part).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Capped / Omitted Sub-Part)*
+- **Breakdown:** 
+  - Support Reactions: `3.0 / 3.0`
+  - SFD Ordinates: `2.0 / 3.0`
+  - BMD Ordinates & Max BM: `0.0 / 4.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Missing BMD / Max Bending Moment]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Support Reactions:** Total vertical load = $20\text{ kN/m} \times 6\text{ m} + 30\text{ kN} = 150\text{ kN}$. By symmetry, $R_A = R_B = 75\text{ kN}$. (**Correct**).
+2. **Shear Force Calculations:**
+   - $V_A = +75\text{ kN}$
+   - $V_{C-} = 75 - 20(3) = +15\text{ kN}$
+   - $V_{C+} = 15 - 30 = -15\text{ kN}$
+   - $V_B = -75\text{ kN}$. (**Correctly tabulated**).
+3. **Bending Moment Calculations (Omitted by Candidate):**
+   - At supports $A$ and $B$: $M_A = M_B = 0$.
+   - At mid-span $C$ ($x = 3\text{ m}$): $M_C = R_A (3) - w \frac{3^2}{2} = 75(3) - 20\frac{9}{2} = 225 - 90 = 135\text{ kN-m}$.
+   - Max bending moment occurs at mid-span $C$ where shear force passes through zero ($V = 0$ at $x = 3\text{ m}$): $M_{\max} = 135\text{ kN-m}$.
+
+---
+
+### 4. Exact Correct Derivation & Missing Code Checks
+- **Complete BMD ordinates:** $M_A = 0$, $M_C = 135\text{ kN-m}$ (parabolic variation on AC and CB), $M_B = 0$.
+- **Max Bending Moment:** $M_{\max} = 135\text{ kN-m}$ at mid-span.
+- **Final Answer Box:** 
+  $$\mathbf{R_A = R_B = 75\text{ kN}; \quad M_{\max} = 135\text{ kN-m} \text{ at } x = 3\text{ m}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Never leave out sub-parts (BMD and max bending moment) even if reactions and SFD take up space.
+   - Always integrate bending moment equations $M(x) = \int V(x) dx$ or take moments directly at characteristic sections ($x = 3\text{ m}$).
+   - Sketch both SFD and BMD with key ordinates explicitly labeled.
+2. **Full-Marks Blueprint:** Reactions (2M) + SFD ordinates/sketch (3M) + BMD ordinates/equation (3M) + Maximum bending moment at zero-shear point (2M).
+3. **5-Min Drill:** For any beam with UDL + central point load, immediately calculate $M_{\max} = \frac{w L^2}{8} + \frac{W L}{4} = \frac{20(36)}{8} + \frac{30(6)}{4} = 90 + 45 = 135\text{ kN-m}$.
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

@@ -1,0 +1,77 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No` (Handwriting is clear, legible script).
+2. **Question Available (`unresolved - missing question`):** `Yes` (Question text provided by user).
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"Accountability of companies -> for discharge of biohazard chemicals."` `Yes`
+   - `3c.` If `3a=No` AND `3b=No` -> `N/A` (Both conditions met).
+4. **Essay (`qualitative_only`):** `No` (GS-III 15-Marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = `Global Pandemic Agreement (2025), One Health approach, key features, and integration into India's governance` | Image Answer Topic = `Global Pandemic Agreement (2025) key features & One Health approach for preventing future pandemics` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Science & Technology / Environment & Health Governance)
+- **Topic:** Global Pandemic Agreement (2025), One Health Approach, and Integration into India's Governance
+- **Max Marks / Word Limit:** 15 Marks / 250 words (2 QCAB pages utilized)
+- **Directive:** Highlight, Elaborate, and Suggest Steps (*Multi-part directive: Key features + One Health elaboration + India integration steps*)
+- **Sub-Parts:** 
+  1. Key features of the Global Pandemic Agreement (2025)
+  2. Elaboration of how One Health approach prevents future pandemics
+  3. Steps needed to integrate this approach into India's environmental and health governance
+- **Visual Audit & Legibility:** Clean, legible handwriting with structured numbered bullet points and sub-arrows (`↳`). Selective underlining is used (~12%). 
+- **Critical Structural Defect Detected:** **Sub-Part 3 ("What steps are needed to integrate this approach into India's environmental and health governance?") is completely omitted** from the answer script. The candidate abruptly stops after listing One Health features on Page 2 without addressing India-specific governance reforms, statutory frameworks, or institutional mechanisms.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **5.0 / 15** *(Average / Deficient due to omitted sub-part)*
+- **5-Dimension Breakdown:**
+  - *Demand & Directive Fulfillment:* 1.0 / 3.0 (Addressed Parts 1 & 2, but completely missed Part 3)
+  - *Content Depth, Accuracy & Value Addition:* 1.5 / 3.0 (Good baseline points on pandemic agreement and One Health, but lacks institutional/legal anchors)
+  - *Structure, Flow & Balance:* 1.0 / 3.0 (No formal introduction or conclusion; heavily fragmented into lists; major sub-part missing)
+  - *Presentation & Micro-Visuals:* 1.0 / 1.5 (Clean sub-heading layout and arrow flow, but no spatial or causal diagram)
+  - *Word Discipline & Administrative Temperament:* 0.5 / 1.5 (Abrupt ending without conclusion; incomplete answer scope)
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Imbalanced / Omitted]` *(Severe penalty: Part 3 completely skipped)*
+  - `[Assertion Without Evidence]` *(Lacks specific statutory, WHO, or Indian policy anchors such as National One Health Mission)*
+  - `[Word-Limit / Time-Pressure Breach]` *(Ran out of space/time before attempting India-specific integration)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Missing. The answer plunges directly into bullet points without establishing the normative context of the WHO Intergovernmental Negotiating Body (INB) or post-COVID global health architecture.
+- **Body — Part 1 (Key Features of Pandemic Agreement):** The candidate identifies relevant structural features: pathogen data-sharing mechanisms, global databases, reporting frameworks, medical countermeasure allocation (vaccines, PPE), and tiered member-state funding. However, these are presented as dry bullet lists without explaining the underlying equity or compliance mechanisms.
+- **Body — Part 2 (One Health Approach):** Captures vital dimensions: zoonotic spillover prevention, animal-human surveillance, Antimicrobial Resistance (AMR), food-system resilience, and environmental biohazard accountability. The linkage between agricultural medicine overuse and superbug emergence is well-articulated.
+- **Body — Part 3 (India Integration Steps):** **Completely Omitted.** The candidate's response terminates abruptly on Page 2, leaving out critical discussions on India's National One Health Mission, ICMR-NCDC zoonotic surveillance integration, wildlife-livestock-human inter-ministerial coordination, and legislative frameworks.
+- **Conclusion:** Missing. The answer ends mid-thought with a point on corporate biohazard accountability, lacking a forward-looking or policy-oriented synthesis.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Global & Institutional Anchors:** WHO Intergovernmental Negotiating Body (INB), Quad Health Security Partnership, Quad Vaccine Partnership.
+- **India-Specific Integration Mechanisms:** *National One Health Mission* (under Prime Minister's Science, Technology and Innovation Advisory Council - PM-STIAC); *National Centre for Disease Control (NCDC)* zoonotic network; ICMR's *National One Health Consortium*.
+- **Legal & Statutory Frameworks:** Wildlife Protection Act 1972, Biological Diversity Act 2002, Environment (Protection) Act 1986, and Food Safety and Standards Authority of India (FSSAI) AMR surveillance protocols.
+- **Global Frameworks:** Quad Health Security framework, FAO-UNEP-WHO-WOAH Quadripartite One Health Joint Plan of Action.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never Skip Sub-Parts:** Allocate time management (e.g., 6 mins for Q17) to ensure every explicit question mark in the prompt receives a proportional paragraph.
+  2. **Anchor with Institutions & Policies:** Elevate bullet points by naming real mechanisms (e.g., *National One Health Mission*, *NCDC*) rather than generic phrases.
+  3. **Provide a Synthesis Conclusion:** Always close 15-markers with a 2-line forward-looking takeaway connecting global agreements to domestic resilience.
+
+- **Model Upgrade (Topper Skeleton for Q17):**
+  - *Intro (30w):* Define the WHO Global Pandemic Agreement (INB framework) and the Quadripartite 'One Health' premise (animal-human-ecosystem interdependence).
+  - *Part 1 - Key Features (70w):* Pathogen Access and Benefit-Sharing System (PABS), equitable supply chain networks, tiered capacity funding.
+  - *Part 2 - One Health Mechanics (75w):* Surveillance of spillover vectors at wildlife-livestock interfaces, curbing AMR via restricted antibiotic use in livestock, environmental bioregulation.
+  - *Part 3 - India Integration Steps (60w):* Operationalizing the National One Health Mission; integrating NCDC with state-level veterinary labs; strengthening the Animal Pandemic Preparedness Initiative (APPI).
+  - *Conclusion (15w):* *“True biosecurity requires shifting from reactive medical countermeasure stockpiling to proactive ecological guardianship.”*
+
+- **Next-Attempt Drill (5 Min):** Write a 60-word micro-paragraph detailing 3 concrete steps to integrate the One Health approach into India's administrative and legal framework, explicitly citing the *National One Health Mission* and *NCDC surveillance networks*.
+
+JSON Math Check: Final_Score=5.0, Max=15 -> target_r=(5.0/15)*4 = 1.33
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean typed input (`Yes`).
+2. **Question Available:** Prompt contains full question text (`Yes`).
+3. **Complete Submission:** Marked as complete (`Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = Power Systems Load Flow / Newton-Raphson 1st Iteration | Answer = Newton-Raphson Load Flow 1st Iteration | Match = Yes.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper II, Section B (Power Systems: Analysis & Control).
+- **Topic:** Newton-Raphson Power Flow (Polar Coordinates, 2-Bus System).
+- **Marks:** 20M.
+- **Audit:** The candidate correctly formulates $Y_{bus}$, identifies scheduled injections and initial mismatches, constructs the Jacobian matrix, and calculates the first update leading to $V_2^{(1)}$. All steps are methodologically sound and mathematically consistent with standard power systems analysis.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `18.5 / 20` (Topper Tier)
+- **Breakdown:** Setup & $Y_{bus}$ (`4.0/4`), Mismatch Vector (`4.0/4`), Jacobian Matrix (`5.0/5`), First Update & Final Answer (`5.5/7`).
+- **Tags:** `[None]` — Rigorous, complete, and mathematically exact with proper unit usage.
+
+---
+
+### 3. Step-by-Step Verification
+1. **$Y_{bus}$ Formulation:**
+   - Admittance of line between Bus 1 and Bus 2: $y_{12} = \frac{1}{j0.2} = -j5.0\text{ pu}$.
+   - $Y_{bus} = \begin{bmatrix} -j5.0 & j5.0 \\ j5.0 & -j5.0 \end{bmatrix}\text{ pu}$. Correct.
+2. **Scheduled Injections & Initial Mismatch:**
+   - $P_{G2} = 0$, $Q_{G2} = 0$, $P_{D2} = 0.8\text{ pu}$, $Q_{D2} = 0.4\text{ pu}$.
+   - Scheduled: $P_2^{\text{sch}} = -0.8\text{ pu}$, $Q_2^{\text{sch}} = -0.4\text{ pu}$.
+   - At flat start $V_1 = 1.0\angle 0^\circ$, $V_2^{(0)} = 1.0\angle 0^\circ$: calculated power injections $P_2^{(0)} = 0$, $Q_2^{(0)} = 0$.
+   - Mismatches: $\Delta P_2 = P_2^{\text{sch}} - P_2^{(0)} = -0.8\text{ pu}$, $\Delta Q_2 = Q_2^{\text{sch}} - Q_2^{(0)} = -0.4\text{ pu}$. Correct.
+3. **Jacobian Matrix Elements:**
+   - Power equations for PQ bus 2 ($|V_1|=1, \theta_1=0$):
+     $P_2 = |V_2||V_1|B_{21}\sin(\theta_2 - \theta_1)$ (using $Y_{21} = |Y_{21}|\angle\theta_{21} = 5\angle 90^\circ$ or standard $G_{22}, B_{22}$ formulation).
+   - Candidate derives Jacobian elements correctly:
+     $J_{11} = \frac{\partial P_2}{\partial \delta_2} = 5.0$, $J_{12} = \frac{\partial P_2}{\partial |V_2|} = 0$, $J_{21} = \frac{\partial Q_2}{\partial \delta_2} = 0$, $J_{22} = \frac{\partial Q_2}{\partial |V_2|} = 5.0$.
+4. **First Update & Result:**
+   - $\begin{bmatrix} \Delta \delta_2 \\ \Delta |V_2| \end{bmatrix} = \begin{bmatrix} 5.0 & 0 \\ 0 & 5.0 \end{bmatrix}^{-1} \begin{bmatrix} -0.8 \\ -0.4 \end{bmatrix} = \begin{bmatrix} -0.16\text{ rad} \\ -0.08\text{ pu} \end{bmatrix}$.
+   - $\delta_2^{(1)} = 0 + (-0.16\text{ rad}) = -0.16\text{ rad} = -9.167^\circ \approx -9.17^\circ$.
+   - $|V_2|^{(1)} = 1.0 + (-0.08) = 0.92\text{ pu}$.
+   - **Final Answer:** $V_2^{(1)} = 0.92\angle -9.17^\circ\text{ pu}$. (Fully verified and correct).
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's solution is exemplary. For complete presentation rigor, explicitly writing out the polar power flow equations before differentiation adds absolute clarity:
+$$P_i = |V_i|\sum_{j=1}^{n}|V_j|[G_{ij}\cos(\delta_i - \delta_j) + B_{ij}\sin(\delta_i - \delta_j)]$$
+$$Q_i = |V_i|\sum_{j=1}^{n}|V_j|[G_{ij}\sin(\delta_i - \delta_j) - B_{ij}\cos(\delta_i - \delta_j)]$$
+With $G_{22}=0$ and $B_{22}=-5.0, B_{21}=5.0$, evaluating partial derivatives at $V_2^{(0)}=1.0\angle 0^\circ$ yields the exact Jacobian matrix utilized.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always state the general polar power flow formulas before substituting specific bus values.
+  2. Include explicit angle conversion units ($\text{rad}$ to degrees) clearly as shown.
+  3. Box the final phasor voltage update clearly with units ($\text{pu}, \text{deg}$).
+- **Full-Marks Blueprint:** $Y_{bus}$ formulation $\rightarrow$ Flat-start power mismatch vector $\rightarrow$ Jacobian partial derivative expressions $\rightarrow$ Matrix inversion / Linear solution $\rightarrow$ Updated bus voltage phasor.
+- **5-Min Drill:** Practice 3-bus Newton-Raphson iteration where $G_{ij} \neq 0$ (lossy lines) to master off-diagonal Jacobian terms.
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.7},{"criterion":"accuracy","weight":20,"rating":3.7},{"criterion":"analysis","weight":25,"rating":3.7},{"criterion":"evidence","weight":15,"rating":3.7},{"criterion":"clarity","weight":10,"rating":3.7},{"criterion":"synthesis","weight":5,"rating":3.7}]}
+```

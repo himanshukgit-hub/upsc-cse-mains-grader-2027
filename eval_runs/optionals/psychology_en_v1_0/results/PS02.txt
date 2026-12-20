@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`) — text is clean and legible.
+2. **Question Available (`unresolved - missing question`):** No (`No`) — prompt contains the explicit question text and candidate answer.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`) — candidate states this is the complete submission.
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - `Asked = [Biopsychosocial etiology and Cognitive-Behavioural management of Major Depressive Disorder (Paper II, Section A)]` 
+   - `Answer = [Extreme ultraviolet (EUV) photolithography, 13.5-nm photons, tin droplets, Bragg-coated molybdenum-silicon mirrors, FinFET transistor scaling]` 
+   - `Match = [No]` -> **OFF-TOPIC OFF-TOPIC CAP TRIGGERED!**
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper II, Section A (Psychological Well-Being & Mental Disorders / Therapeutic Approaches)
+- **Topic:** Etiology and Management of Major Depressive Disorder (MDD)
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Evaluate
+- **Sub-Parts:** (1) Biopsychosocial Etiology; (2) Cognitive-Behavioural Management.
+- **Audit:** The candidate's response discusses semiconductor manufacturing (EUV photolithography, FinFET transistors) instead of clinical psychology. This represents a complete off-topic mismatch with the UPSC syllabus and question prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15.0` *(Off-Topic / Zero Band)*
+- **Breakdown:** Demand: `0.0`, Accuracy: `0.0`, Analysis: `0.0`, Evidence: `0.0`, Clarity: `0.0`, Synthesis: `0.0`
+- **Pitfall Tags:** 
+  - `[Pop-Psychology / GS-ification]` (Triggered due to total irrelevance)
+  - `[Sub-Part Ignored / Imbalanced]` (Both sub-parts completely omitted)
+  - `[Topic Mismatch]` (Semiconductor physics submitted for Clinical Psychology)
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** Completely absent of any clinical definition, DSM-5-TR criteria, or biopsychosocial framework for MDD.
+- **Body:** Contains advanced technical descriptions of semiconductor lithography, mirrors, and transistor scaling, which bear zero relevance to Beck's cognitive triad, serotonergic/HPA-axis etiology, or CBT protocols.
+- **Conclusion:** Fails to provide any therapeutic synthesis, P1↔P2 bridge, or Indian mental health context (e.g., NMHS, Tele-MANAS).
+
+---
+
+### 4. Missed High-Yield Psychology Additions
+To have scored in the Topper-Grade (`9.5–10.5 / 15`), the answer should have included:
+1. **Biopsychosocial Etiology:** DSM-5-TR criteria ($\ge 5$ of 9 symptoms for $\ge 2$ weeks), neurobiological factors (monoamine depletion, HPA-axis hyperactivity), cognitive factors (**Seligman** learned helplessness), and sociocultural stressors.
+2. **CBT Management:** **Aaron T. Beck's Cognitive Therapy** (automatic thoughts, cognitive triad of self/world/future, collaborative empiricism, and behavioral experiments) vs **Ellis's REBT**.
+3. **Empirical Evidence & Policy:** **Beck et al. (1979)** outcome efficacy studies; integration with Indian mental health frameworks (**MHCA 2017**, **Tele-MANAS**).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Ensure rigorous mapping of the question prompt before writing to avoid catastrophic off-topic submissions.
+  2. Structure clinical answers around explicit biopsychosocial subheadings.
+  3. Integrate formal diagnostic criteria (DSM-5-TR) and named therapeutic protocols (Beck CBT).
+- **Topper Skeleton:** 
+  - *Intro:* Operational definition + DSM-5-TR MDD threshold.
+  - *Body Paragraph 1 (Bio):* Neurotransmitters + HPA-axis.
+  - *Body Paragraph 2 (Psy/Social):* Beck's cognitive triad & learned helplessness.
+  - *Body Paragraph 3 (CBT Management):* Socratic questioning + behavioural activation.
+  - *Conclusion:* P1↔P2 bridge (cognitive schemas) + Tele-MANAS intervention.
+- **Next-Attempt Drill (5 Min):** Write a 150-word micro-structure defining MDD etiology using the Biopsychosocial model and outlining Beck's cognitive restructuring.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.0
+
+```json
+{"status":"rated","paper":"PSY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

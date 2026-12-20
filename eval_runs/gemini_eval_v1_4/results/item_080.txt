@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No` (Handwriting is legible cursive script).
+2. **Question Available (`unresolved - missing question`):** `Yes` (Exact question wording, marks, and word limit are not known from the prompt).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"Thus, both Jainism and Buddhism have influenced Indian architecture."`? `Yes`
+   - `3c.` If `3a=No` AND `3b=No` -> `N/A` (both conditions met).
+4. **Essay (`qualitative_only`):** `No` (GS-I answer).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = [Not provided / Inferred from answer: Buddhist and Jain philosophy and architecture] | Image Answer Topic = [Core tenets of Buddhism and Jainism, and their influence on Indian architecture] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-I (Indian Heritage & Culture)
+- **Topic:** Buddhist and Jain Philosophy and Architectural Influence
+- **Max Marks / Est. Words:** Assumed `10M` / `~150w` standard GS format (Inferred from 2 pages of standard QCAB ruling).
+- **Directive:** Discuss / Elaborate (Inferred from structural response).
+- **Sub-Parts:** (1) Core tenets of Buddhism and Jainism; (2) Influence on Indian architecture.
+- **Visual Audit:** Legible cursive handwriting with neat underlining (~15%). Uses micro-headings (`Core tenets of Buddhism`, `Core tenets of Jainism`, `Influence of Buddhism on Indian architecture`) and sub-bulleting. Missing a comparative architectural schematic or map.
+- **Quoted Body Phrases:** *"Buddhism and Jainism are heterodox philosophies which emerged as alternatives to Brahmanical supremacy..."*, *"Statue of Gomateshwara (KN)"*.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Good / Average-to-Good GS-I Answer)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `2.0 / 2.5`
+  - Content Depth & Accuracy: `1.5 / 2.5`
+  - Structure, Flow & Balance: `1.5 / 2.0`
+  - Presentation & Visuals: `0.5 / 1.0`
+  - Word Discipline & Tone: `1.0 / 2.0`
+- **Pitfall Tags (`03`):** `[Missing Visual / Map]`, `[Assertion Without Evidence]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Crisp and historically contextual opening identifying heterodox traditions emerging during the Mahajanapadas as alternatives to ritualistic orthodoxy.
+- **Body:** Accurately outlines core Buddhist tenets (*Eightfold Path, Four Noble Truths*) and Jain principles (*Pancha Mahavrata, Triratna*). The architectural section correctly highlights rock-cut caves (*Karla, Junnar, Ajanta*) and Jain structural monuments (*Dilwara / Mt. Abu, Gomateshwara*). However, the explanation remains telegraphic and lacks historiographical depth (e.g., omitting *stupa, chaitya, torana* evolution or structural rock-cut transition).
+- **Conclusion:** A straightforward summarizing statement, though slightly abrupt. A forward-looking synthesis on how both traditions shaped syncretic Indian art and ethical philosophy would elevate the impact.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Architectural Terminology:** Specific inclusion of *vedika, medhi, harmika, chhatra* in Buddhist stupas, and *manastambha* in Jain architecture.
+- **Historical Patrons:** Mentioning Ashoka, Kanishka, Kharavela (Hathigumpha inscription), and the Rashtrakutas (Ellora Cave 16 Kailasa / Jain Cave 32).
+- **Philosophical Nuance:** Citing *Anekantavada* and *Syadvada* under Jain tenets for greater epistemological depth.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Expand architectural sub-headings beyond mere lists to explain *how* rock-cut and structural forms evolved.
+  2. Include a compact structural flow diagram (e.g., Stupa architecture components).
+  3. Avoid telegraphic sentence fragments in philosophical definitions.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* 6th century BCE ascetic movement (Śramaṇa tradition) challenging ritualism.
+  - *Body Table/Bullet:* Comparative matrix of tenets + distinct architectural milestones (*Barabar caves → Sanchi → Ellora*).
+  - *Conclusion:* Lasting imprint on Indian aesthetics, non-violence (*Ahimsa*), and rock-cut engineering.
+- **Next-Attempt Drill (5 Min):** Redraft the architectural section of this answer in exactly 60 words, incorporating *stupa*, *chaitya*, and *manastambha* with strict chronological markers.
+
+---
+JSON Math Check: Final_Score=5, Max=10 -> target_r=2.00
+```json
+{"status":"rated","paper":"GS-I","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

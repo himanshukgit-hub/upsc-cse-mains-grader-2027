@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`clean text candidate submission`).
+- **2. Question Available:** Pass (`valid synchronous machine numerical`).
+- **3. Complete Submission:** Pass (`3a: Yes, explicit declaration; 3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked=[Cylindrical-rotor synchronous generator induced EMF, power angle $\delta$, voltage regulation] | Answer=[Synchronous impedance method $E_f = V_{ph} + j I_a X_s$, voltage calculation, regulation] | **Match=Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper I, Section B (Energy Conversion / Electrical Machines).
+- **Topic:** Cylindrical-rotor synchronous generator (EMF method, voltage regulation, phasor relationship).
+- **Marks:** 15 Marks.
+- **Sub-Parts & Directives:** Find induced EMF (phase & line), power angle $\delta$, and percentage voltage regulation at rated MVA and 0.8 lagging power factor.
+- **Audit:** Candidate correctly computes phase voltage $V_{ph}$, armature current $I_a$, complex synchronous impedance drop $I_a X_s$, and line EMF, but **omits power angle $\delta$** and the required phasor diagram.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.0 / 15` (Tier 4 Good; capped due to omitted power angle $\delta$ and missing phasor diagram per Guardrails #2 & #4).
+- **Breakdown:** 
+  - Setup, Base & $I_a$ computation: `3.0 / 3.0`
+  - Phasor EMF equation & complex projection ($E_{f,ph}, E_{f,L}$): `5.0 / 5.0`
+  - Voltage Regulation computation: `3.0 / 3.0`
+  - Power angle $\delta$ computation & Phasor diagram: `1.0 / 4.0` (Omitted $\delta$ and diagram)
+- **Tags:** `[Omitted Sub-Part]`, `[Directive Misread / Missing Diagram]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Base Quantities:** $V_{ph} = 11000/\sqrt{3} = 6350.85\text{ V}$. Rated current $I_a = \frac{10\times 10^6}{\sqrt{3}\times 11000} = 524.86\text{ A}$. Correct.
+2. **Impedance Drop Projection:** With $\cos\phi = 0.8 \implies \phi = 36.87^\circ$ lagging ($\sin\phi = 0.6$).
+   $$\bar{E}_f = V_{ph}\angle 0^\circ + j I_a\angle -36.87^\circ \times j 10$$
+   $$\bar{E}_f = (6350.85 + 524.86 \times 10 \times 0.6) + j(524.86 \times 10 \times 0.8) = 9500.04 + j4198.91\text{ V}$$
+   Magnitude $|E_{f,ph}| = \sqrt{9500.04^2 + 4198.91^2} = 10386.60\text{ V} \approx 10.39\text{ kV}$. Correct.
+3. **Line EMF & Voltage Regulation:** $E_{f,L} = \sqrt{3} \times 10386.60 = 17990.12\text{ V} \approx 17.99\text{ kV}$. $\text{Reg} = \frac{10386.60 - 6350.85}{6350.85} \times 100 = 63.55\%$. Correct.
+4. **Omitted Power Angle $\delta$:** $\delta = \tan^{-1}\left(\frac{I_a X_s \cos\phi}{V_{ph} + I_a X_s \sin\phi}\right) = \tan^{-1}\left(\frac{4198.91}{9500.04}\right) = 23.87^\circ$. (Omitted by candidate).
+
+---
+
+### 4. Exact Derivation & Corrections
+- **Missing Power Angle $\delta$:**
+  $$\delta = \arg(\bar{E}_f) - \arg(\bar{V}_{ph}) = \tan^{-1}\left(\frac{4198.91}{9500.04}\right) = 23.87^\circ$$
+- **Phasor Diagram:** A complete UPSC solution requires sketching $\bar{V}_{ph}$ on the reference axis, lagging current $\bar{I}_a$ by $\phi$, adding $\bar{I}_a R_a$ (zero here) in phase and $\bar{I}_a X_s$ perpendicular ($90^\circ$ leading) to obtain resultant $\bar{E}_f$, with angle $\delta$ clearly marked between $\bar{V}_{ph}$ and $\bar{E}_f$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Always compute power angle $\delta$:** Whenever induced EMF vector $\bar{E}_f$ is determined in complex form ($a + jb$), explicitly compute $\delta = \tan^{-1}(b/a)$.
+2. **Never omit the phasor diagram:** In synchronous machine problems, a clean phasor diagram is worth 2–3 marks and confirms the trigonometric projection.
+3. **Verify units:** Ensure kV vs Volts and Amperes are clearly distinguished in intermediate steps.
+
+**Full-Marks Blueprint:**
+- State given rating, synchronous reactance, and load power factor.
+- Compute phase voltage $V_{ph}$ and armature current $I_a$.
+- Write phasor equation $\bar{E}_f = \bar{V}_{ph} + \bar{I}_a (R_a + j X_s)$.
+- Resolve into real and imaginary parts to find $|E_{f,ph}|$, line EMF $E_{f,L}$, power angle $\delta = \arg(\bar{E}_f)$, and percentage voltage regulation.
+- Draw corresponding lagging-pf phasor diagram.
+
+**5-Min Drill:** For a cylindrical synchronous generator with $V_t = 1.0\text{ pu}$, $X_s = 1.0\text{ pu}$, operating at rated current and $0.8\text{ pf}$ lagging, compute $\bar{E}_f$ and $\delta$.
+
+---
+
+JSON Math Check: Final_Score=12.0, Max=15 -> target_r=(12.0/15)*4 = 3.20
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.20},{"criterion":"accuracy","weight":20,"rating":3.20},{"criterion":"analysis","weight":25,"rating":3.20},{"criterion":"evidence","weight":15,"rating":3.20},{"criterion":"clarity","weight":10,"rating":3.20},{"criterion":"synthesis","weight":5,"rating":3.20}]}
+```

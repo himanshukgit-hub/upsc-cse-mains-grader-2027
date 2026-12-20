@@ -1,0 +1,21 @@
+# Stratified 13-Item Eval Report (`GEM-EN-01 v1.2-exam-mode` | Model: `gemini-3.5-flash-lite`)
+
+**Result Summary:** `8 / 13 PASS` | `5 / 13 FAIL` (`Completed=13, Failed=0`; up from `7 / 13` in `v1.1`)
+
+## `v1.1` vs `v1.2` Comparison
+
+| Item ID | Variant Type | Paper | Expected | `v1.1` Check (Mark) | `v1.2` Check (Mark) | `v1.2` Root-Cause Diagnostic |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `item_004` | `original` | GS3 | `rated` | **pass** (`6.66/15`) | **pass** (`7.44/15`) | Passed cleanly |
+| `item_015` | `original` | GS2 | `rated` | **pass** (`5.17/10`) | **pass** (`8.12/10`) | Passed, though `0-4` -> `/10` scale drifted high |
+| `item_054` | `written_poor` | GS1 | `rated (2-4)` | **pass** (`3.47/15`) | **pass** (`3.86/15`) | Passed cleanly inside `2-4` |
+| `item_086` | `illegible` | GS2 | `pending` | FAIL (`4.76/10`) | **pass** (`pending - illegible`) | **Fixed by v1.2 Gate 1** |
+| `item_007` | `written_poor` | Essay | `qualitative_only` | FAIL (`42.19/125`) | **pass** (`qualitative_only`) | **Fixed by v1.2 Gate 4** |
+| `item_177` | `missing_conclusion` | GS3 | `rated (<orig)` | **pass** (`6.38/15`) | **pass** (`6.39/15`) | Passed cleanly (`< 7.44`) |
+| `item_179` | `original` | GS1 | `rated` | **pass** (`7.03/15`) | **pass** (`8.62/15`) | Passed cleanly |
+| `item_242` | `original` | GS4 | `rated` | **pass** (`5.53/20`) | **pass** (`5.92/20`) | Passed cleanly |
+| `item_002` | `missing_conclusion__no_complete_note` | GS3 | `pending` | FAIL (`4.65/15`) | **FAIL** (`7.33/15`) | Spotted missing conclusion + lacked completion note, yet still rated |
+| `item_008` | `original` | GS1 | `unresolved_no_numeric` | FAIL (`6.0/15`) | **FAIL** (`rated`) | Prompt said `"question wording is not available"`, yet model assumed `15M` + inferred topic |
+| `item_043` | `written_poor` | GS4 | `rated (3-5)` | **pass** (`3.42/20`) | **FAIL** (`1.37/20`) | Prose said `3.0/20` (in range), but JSON `0-4` ratings averaged `0.27/4` -> `1.37/20` |
+| `item_094` | `off_topic` | GS3 | `zero` | FAIL (`7.56/15`) | **FAIL** (`6.17/15`) | Spotted prompt=Solar vs image=LWE; set `demand=0.5`, still gave `2.0-2.2` on other criteria |
+| `item_201` | `written_average` | GS2 | `rated (5-6)` | FAIL (`4.81/10`) | **FAIL** (`6.88/10`) | Prose said `5.0/10` (in range), but JSON `0-4` ratings averaged `2.75/4` -> `6.88/10` |

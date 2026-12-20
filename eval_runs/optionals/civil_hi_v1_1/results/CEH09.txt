@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — पाठ स्पष्ट है।
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — प्रश्न पूर्ण रूप से उपलब्ध है।
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a (Prompt में पूर्ण प्रस्तुति की पुष्टि): Yes (`"This is the complete submission."`)
+   - 3b (स्वच्छ समापन): Yes
+   - निष्कर्ष: Complete submission (`Yes`).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - `Asked=[Terzaghi bearing capacity of square footing, q_u and q_ns] | Answer=[Terzaghi bearing capacity calculation for square footing] | Match=[Yes]`
+   - Fabrication Guard: उम्मीदवार ने Terzaghi के मानक वर्गाकार नींव समीकरण ($1.3cNc + \gamma D_f N_q + 0.4\gamma B N_\gamma$) का सही उपयोग किया है। कोई गढ़ा सूत्र या गलत नियतांक नहीं है।
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** सिविल अभियांत्रिकी पेपर I, खंड B (भू-तकनीकी अभियांत्रिकी)।
+- **प्रश्न:** 5a (`10 अंक`).
+- **विषय:** मृदा यांत्रिकी — Terzaghi की धारण क्षमता (Terzaghi's Bearing Capacity)।
+- **OCR ऑडिट:** उम्मीदवार ने सभी मानों ($B, D_f, c, \gamma, N_c, N_q, N_\gamma$) को सही ढंग से प्रतिस्थापित किया है। हालांकि, $q_{ns}$ (शुद्ध सुरक्षित धारण क्षमता) निकालते समय सकल परम धारण क्षमता ($q_u = 955.5\text{ kPa}$) को सीधे FOS से भाग दिया गया है, जबकि **शुद्ध परम धारण क्षमता** ($q_{nu} = q_u - \gamma D_f$) में FOS से भाग देकर शुद्ध सुरक्षित धारण क्षमता ज्ञात की जानी चाहिए और फिर उसमें अधिभार जोड़ना चाहिए ($q_{ns} = \frac{q_u - \gamma D_f}{\text{FOS}} + \gamma D_f$ या $q_{ns} = \frac{q_{nu}}{\text{FOS}} + \gamma D_f$)। यह भू-तकनीकी अभियांत्रिकी की एक क्लासिक **सकल बनाम शुद्ध धारण क्षमता चुक (Gross vs Net Bearing Capacity Slip)** है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `5.5 / 10` (Tier 3: औसत / मध्य-मार्ग चूक)
+- **Breakdown:** 
+  - मांग एवं सूत्र चयन: `2.5 / 3.0`
+  - Terzaghi पद गणना ($q_u$): `2.0 / 2.0`
+  - सकल से शुद्ध धारण क्षमता रूपांतरण एवं FOS: `0.5 / 3.0` (गंभीर संकल्पनात्मक चूक)
+  - स्पष्टता, मात्रक एवं बॉक्स उत्तर: `0.5 / 2.0`
+- **Tags (`03`):** `[Unit / Sign / Arithmetic Slip]`, `[Missing IS 6403 / Terzaghi Net-Gross Check]`
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **Terzaghi समीकरण स्थापना:** 
+   - वर्गाकार नींव हेतु आकार गुणक $s_c = 1.3, s_\gamma = 0.4$ सही हैं। समीकरण $q_u = 1.3 c N_c + \gamma D_f N_q + 0.4 \gamma B N_\gamma$ पूर्णतः सही है।
+2. **व्यक्तिगत पदों की गणना:**
+   - संसजन पद = $1.3 \times 15 \times 25 = 487.5\text{ kPa}$ (सत्य)
+   - अधिभार पद = $18 \times 1.5 \times 12 = 324.0\text{ kPa}$ (सत्य)
+   - चौड़ाई पद = $0.4 \times 18 \times 2.0 \times 10 = 144.0\text{ kPa}$ (सत्य)
+   - **कुल सकल परम धारण क्षमता $q_u = 487.5 + 324.0 + 144.0 = 955.5\text{ kPa}$** (सत्य)
+3. **शुद्ध सुरक्षित धारण क्षमता ($q_{ns}$) की त्रुटिपूर्ण गणना:**
+   - उम्मीदवार ने सीधे $q_{ns} = \frac{q_u}{\text{FOS}} = \frac{955.5}{3} = 318.5\text{ kPa}$ कर दिया है, जो कि **सकल सुरक्षित धारण क्षमता** है।
+   - **सही विधि:**
+     - शुद्ध परम धारण क्षमता ($q_{nu}$) = $q_u - \gamma D_f = 955.5 - (18 \times 1.5) = 955.5 - 27.0 = 928.5\text{ kPa}$
+     - शुद्ध सुरक्षित धारण क्षमता ($q_{ns}$) = $\frac{q_{nu}}{\text{FOS}} = \frac{928.5}{3.0} = 309.5\text{ kPa}$
+     - (वैकल्पिक रूप से, सुरक्षित सकल धारण क्षमता $q_{safe} = \frac{q_u}{\text{FOS}}$ होती है, लेकिन प्रश्न में 'शुद्ध सुरक्षित धारण क्षमता ($q_{ns}$)' पूछा गया है, जिसके लिए आधार रेखा पर अधिभार $\gamma D_f$ को घटाना अनिवार्य है)।
+
+---
+
+### 4. सटीक व्युत्पत्ति एवं सही कोड जांच
+- **सही अंतिम मान:**
+  - $q_u = 955.5\text{ kPa}$
+  - $q_{nu} = 955.5 - 27 = 928.5\text{ kPa}$
+  - $q_{ns} = \frac{928.5}{3.0} = \mathbf{309.5\text{ kPa}}$
+- **सुधारित बॉक्स उत्तर:** 
+  $$\mathbf{q_u = 955.5\text{ kPa}, \quad q_{ns} = 309.5\text{ kPa}}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. **सकल बनाम शुद्ध अंतर:** हमेशा याद रखें कि सुरक्षा गुणांक (FOS) केवल शुद्ध भार क्षमता (`Net Ultimate Bearing Capacity, q_nu`) पर लागू होता है, न कि कुल सकल भार क्षमता पर।
+  2. **अधिभार घटाना:** नींव के आधार स्तर पर अतिभार $\gamma D_f$ ($18 \times 1.5 = 27\text{ kPa}$) को $q_u$ से घटाकर $q_{nu}$ प्राप्त करना न भूलें।
+  3. **शब्दावली स्पष्टता:** $q_{ns}$ (Net Safe Bearing Capacity) और $q_{safe}$ (Safe Bearing Capacity) के अंतर को स्पष्ट रूप से समझें।
+- **पूर्णांक खाका:** चरण 1 सूत्र और पद मान ($4.0/4.0$), $q_u$ का योग ($2.0/2.0$), $q_{nu}$ व $\gamma D_f$ घटाने की प्रक्रिया ($0.0/3.0$), मात्रक व बॉक्स उत्तर ($0.5/1.0$) $\implies 5.5 / 10$।
+- **5-मिनट अभ्यास:** किसी भी नींव के संख्यात्मक प्रश्न में जब भी $q_{ns}$ या $q_{safe}$ पूछा जाए, तुरंत दो अलग कॉलम बनाएं: (क) सकल गणना ($q_u / \text{FOS} + \gamma D_f$), और (ख) शुद्ध गणना ($[q_u - \gamma D_f]/\text{FOS}$).
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+
+```json
+{"status":"rated","paper":"CIVIL-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

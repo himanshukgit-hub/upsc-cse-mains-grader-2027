@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, clean digital text provided).
+- **Question Available (`unresolved - missing question`):** No (Question prompt and candidate answer are fully provided).
+- **Complete Submission (`pending - incomplete submission`):** 
+  - `3a`: Yes (Prompt states: "This is the complete submission.")
+  - `3b`: No (However, the candidate answered **Part (a)** fully but completely omitted **Part (b)** regarding cis- and trans-1,3-dimethylcyclohexane chair/Newman conformations). 
+  - *Evaluation Rule Applied:* **Guardrail #2 (`[Omitted Sub-Part]`)** is triggered. Part (a) is fully graded, while Part (b) receives `0.0`. Hard-cap for omitting an entire sub-part in a multi-part question: **`<= 7.5 / 15`**.
+- **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked = Stereochemistry, CIP rules, (R)/(S) configuration, meso compounds, internal symmetry, and 1,3-dimethylcyclohexane chair/Newman conformations.
+  - Answer = Detailed and accurate CIP priority ranking, (R)/(S) assignment, internal plane of symmetry ($\sigma$), center of inversion ($i$), and meso optical inactivity explanation for tartaric acid. Part (b) is omitted.
+  - Match = Yes (`Match=Yes`, not off-topic).
+
+---
+
+### 1. Classification & Chemical OCR Audit
+- **Paper / Section:** Chemistry Optional Paper II, Section A (Stereochemistry & Conformational Analysis).
+- **Topic:** Absolute configuration (CIP rules), Stereogenic centers, Optical inactivity / *Meso* compounds, and Cyclohexane conformational analysis.
+- **Total Marks:** `15M` (Part (a): `~7.5M`, Part (b): `~7.5M`).
+- **Directive:** Assign, Explain, Draw, Compare.
+- **Sub-Parts:** 
+  - Part (a): $(R)/(S)$ configuration and meso optical inactivity of tartaric acid (Attempted & Correct).
+  - Part (b): Chair and Newman conformations of *cis*- and *trans*-1,3-dimethylcyclohexane comparing steric strain (Completely Omitted).
+- **Visuals / Arrows / Units Audit:** Clear stereochemical reasoning in Part (a); complete omission of Part (b) chairs, Newman projections, and 1,3-diaxial steric energy calculations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 15` *(Tier 2: Guardrail-Capped / Omitted Sub-Part)*
+- **Breakdown:** 
+  - Part (a) CIP & Meso Explanation: `6.0 / 7.5` (Topper-level rigor for part solved)
+  - Part (b) Chair & Newman Conformations: `0.0 / 7.5` (Omitted)
+- **Pitfall Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (a) Setup & CIP Audit:** 
+  - Candidate correctly lists Cahn-Ingold-Prelog (CIP) priority rules for C2: $-\text{OH}$ (1) > $-\text{COOH}$ (2) > $-\text{CH(OH)COOH}$ (3) > $-\text{H}$ (4).
+  - Correctly deduces $(R)$ configuration at C2 and $(S)$ configuration at C3 for $(2R,3S)$-tartaric acid.
+  - Accurately identifies the internal mirror plane of symmetry ($\sigma$) bisecting the $\text{C2}-\text{C3}$ bond in the eclipsed conformation and the center of inversion ($i$) in the antiperiplanar conformation.
+  - Correctly concludes that internal compensation (optical cancellation) renders $(2R,3S)$-tartaric acid an achiral, optically inactive *meso* compound.
+- **Part (b) Omission:** 
+  - The candidate completely failed to attempt Part (b), which requires drawing chair conformations (diaxial vs diequatorial for *trans*, axial-equatorial for *cis*), Newman projections, and evaluating 1,3-diaxial steric interactions ($\text{Me}-\text{H}$ interactions at $3.8\text{ kJ mol}^{-1}$).
+
+---
+
+### 4. Exact Derivation / Mechanism / Missing Steps (Part (b))
+To secure full marks on Part (b), the candidate should have included:
+1. ***cis*-1,3-dimethylcyclohexane:** Exists in a conformational equilibrium between two chair forms: one with both methyl groups equatorial ($1\text{e}, 3\text{e}$) and one with both axial ($1\text{a}, 3\text{a}$). The $(1\text{a}, 3\text{a})$ conformation suffers from severe 1,3-diaxial interactions between the axial methyl groups and the axial hydrogens at C3/C5 (total steric penalty $\approx 2 \times 3.8 + 15\text{ kJ mol}^{-1}$ for $\text{Me}-\text{Me}$ 1,3-syn-diaxial interaction in boat/constrained geometry, or roughly $15.4\text{ kJ mol}^{-1}$ excess energy), making the $(e,e)$ conformer heavily favored ($>99\%$).
+2. ***trans*-1,3-dimethylcyclohexane:** Exists as a chair-chair interconverting pair, each having one axial and one equatorial methyl group ($1\text{a}, 3\text{e} \rightleftharpoons 1\text{e}, 3\text{a}$). Both conformers are energetically equivalent, each possessing one $\text{Me}-\text{H}$ 1,3-diaxial interaction ($3.8\text{ kJ mol}^{-1}$).
+3. **Newman Projections:** Viewing down the $\text{C1}-\text{C2}$ and $\text{C3}-\text{C4}$ axes to illustrate gauche vs anti spatial orientations of the methyl groups.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave sub-parts blank:* In a 15M question split into (a) and (b), spending all time/space on (a) caps the maximum possible score at $50\%$ ($7.5/15$). Always budget time evenly (7.5 minutes per sub-part).
+  2. *Draw structures explicitly:* Stereochemistry and conformational questions require clear Fischer projections for tartaric acid and 3D chair/Newman projections for cyclohexanes.
+  3. *Quantify steric strain:* In conformational analysis, quote specific strain values ($\text{Me}-\text{H}$ 1,3-diaxial $= 3.8\text{ kJ mol}^{-1}$) to achieve Topper-tier rigor.
+- **Full-Marks Blueprint:** Part (a) CIP priorities + $(R)/(S)$ + internal $\sigma/i$ + *meso* definition (`7.5M`) + Part (b) Chair flips + energy profiles + 1,3-diaxial steric calculations (`7.5M`).
+- **5-Min Drill for Omitted Sub-Parts:** Practice time management drills where multi-part questions are strictly partitioned using a stopwatch. If Part (a) takes longer than 7 minutes, write bullet points for Part (a) and move immediately to Part (b).
+
+---
+
+### JSON Contract
+```json
+{"status":"rated","paper":"CHEM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```
+*(Note: Final Score = $6.0 / 15 \implies$ target ratio $= (6.0/15) \times 4 = 1.60$ across all evaluation criteria).*

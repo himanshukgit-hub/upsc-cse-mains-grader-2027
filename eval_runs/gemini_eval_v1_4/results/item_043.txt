@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No` — Hand-written script in image 02 is clear and legible.
+2. **Question Available (`unresolved - missing question`):** `Yes` — Question is fully visible in image 01.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"any controversy."` (End of the response on image 02; image 03 is blank). `No` (Mid-case cutoff/incomplete response relative to the 3 distinct sub-questions asked on the question paper).
+   - `3c.` If `3a=No` AND `3b=No` -> **STOPPED / FLAGGED:** The candidate only answered a fragmented portion of the case study on Page 1 and completely skipped **Part (c)** (*Government measures and school safety steps*) as well as structured depth for Parts (a) and (b). However, since this is a complete uploaded set, grading proceeds with severe sub-part and ethical penalties.
+4. **Essay (`qualitative_only`):** `No` (GS-IV Case Study).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Case Study matches the image response topic -> `Match = Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section B: Administrative Case Study
+- **Topic:** Child Safety in Educational Institutions, Institutional Cover-up vs. Statutory Duty, Whistleblowing and Professional Ethics.
+- **Max Marks / Word Limit:** 20 Marks / 250–300 words.
+- **Directive:** Analyze stakeholders, dilemmas, options, and justify a course of action (sub-questions a, b, and c).
+- **Visual & Structural Audit:** The candidate answered only on Page 1 (image 02), leaving Page 2 (image 03) entirely blank. **Sub-part (c)** (*Government measures to prevent sexual offences against children and additional safety steps*) is completely omitted. The response suffers from severe ethical failure by choosing an illegal cover-up option (Option 3).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 20` *(Below Average / Severe Ethical Collapse)*
+- **5-Dimension Breakdown:**
+  - *Stakeholder Mapping & Context (15%):* `1.0 / 3.0` (Basic stakeholders listed, but misses key statutory actors like POCSO authorities, CWC, and police).
+  - *Dilemma Framing & Tensions (20%):* `1.0 / 4.0` (Superficial bullet points; fails to articulate constitutional/legal imperatives).
+  - *Option Evaluation & Pros/Cons (20%):* `0.5 / 4.0` (Extremely weak options; Option 3 is illegal and unethical).
+  - *Decision, Phased Course of Action & Realism (20%):* `0.5 / 4.0` (Chooses to cover up a heinous sexual assault on a 4-year-old minor and suppress victims, violating POCSO Act).
+  - *Safeguards, Justification & Constitutional Morality (20%):* `0.5 / 4.0` (Zero reference to POCSO, JJ Act, Art. 21, or child rights).
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` (Completely missed Sub-part (c))
+  - `[Preachy / Unrealistic Ethics]` / `[Illegal Case-Study Shortcut]` (Choosing to quietly transfer an accused molester and silence the parents is criminally culpable under the POCSO Act, 2012).
+  - `[Word-Limit / Time-Pressure Breach]` (Incomplete submission; left a full page blank).
+
+---
+
+### 3. Section-by-Section Critique
+- **Ethical Analysis & Dilemmas:** The candidate lists rudimentary bullet points (*"Reputation of the school vs complaint"*, *"Loyalty to the management"*). In administrative ethics, loyalty to an institution or superior **never** supersedes statutory obligations or fundamental human rights (`Art. 21`). Framing "loyalty to corrupt management covering up child sexual abuse" as a valid ethical dilemma displays flawed moral reasoning.
+- **Option Evaluation & Choice:** The candidate selects **Option 3** (*"Handle it internally — transfer the attendant... and request the parents not to go to the media"*). **This is an ethical and legal disaster.** Under Section 19 of the **POCSO Act, 2012**, failing to report child sexual abuse to the Special Juvenile Police Unit (SJPU) or local police is a punishable criminal offense. Silencing parents and shielding a perpetrator to protect school reputation constitutes criminal abetment and obstruction of justice.
+- **Omission of Sub-Part (c):** Part (c) requires detailing government measures (POCSO, National Policy for Children, POCSO e-Box) and school safety protocols (Background checks, CCTV in common areas, POSH/Child Protection Committees). This entire section is missing.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Statutory Anchors:** **POCSO Act, 2012** (Mandatory reporting under Sec. 19; punishment for failure to report under Sec. 21); **Juvenile Justice (Care and Protection of Children) Act, 2015**.
+- **Institutional Safeguards:** Mandatory police reporting, constitution of an Internal Complaints / Child Protection Committee as per NCPCR guidelines, psychological counseling for the victim.
+- **Ethical Frameworks:** Kantian Categorical Imperative (treating the 4-year-old child as an *end in herself*, never as a *means* to protect school reputation); Gandhian Talisman (*Recall the face of the weakest child*); Constitutional Morality (`Art. 21`).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never compromise on statutory law:* In child safety cases, protecting school reputation or management interests at the cost of reporting a crime is legally criminal and ethically indefensible.
+  2. *Complete all sub-parts:* Never leave sub-part (c) or entire pages blank. Allocate time across all prompts.
+  3. *Incorporate legal frameworks:* Always cite POCSO, NCPCR guidelines, and constitutional rights in child-related case studies.
+- **Model Upgrade (Core Framework):**
+  - *Immediate Action:* Suspend the accused attendant immediately; report the incident to the police and Child Welfare Committee (CWC) as mandated by POCSO Sec. 19; provide immediate medical and psychological support to the child and family.
+  - *Institutional Reform:* Reject management's cover-up offer firmly; institute mandatory police background verification for all support staff; install monitored CCTV in non-private areas; set up a transparent Child Protection Committee.
+- **Next-Attempt Drill (5 Min):** Rewrite the course of action for this case study ensuring immediate police reporting under POCSO Section 19, refusal of management hush-money, and outlining 3 structural school safety protocols.
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=20 -> target_r=(4.5/20)*4 = 0.90
+```json
+{"status":"rated","paper":"GS-IV Sec-B Case Study","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":0.9},{"criterion":"tension","weight":20,"rating":0.9},{"criterion":"option","weight":20,"rating":0.9},{"criterion":"decision","weight":20,"rating":0.9},{"criterion":"safeguard","weight":20,"rating":0.9}]}
+```

@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No` — body handwriting in Image 02 is clear and fully legible).
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No` — question text is fully visible on Image 01).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"..."` — Formal Conclusion/Way Forward or finished closing sentence (NOT a body bullet/heading/mid-sentence cutoff)? Yes.
+   - `3c.` If `3a=No` AND `3b=No` -> Stop. (Here `3a` and `3b` are satisfied).
+4. **Essay (`qualitative_only`):** No (This is a GS-IV Case Study).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = [Scientific/Corporate Integrity vs. Commercial Urgency - Vaccine Trials] | Image Answer Topic = [Scientific/Corporate Integrity vs. Commercial Urgency - Vaccine Trials] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section B: Case Study
+- **Topic:** Scientific/Corporate Integrity vs. Commercial Urgency & Informed Consent in Clinical Trials
+- **Max Marks / Est. Words:** 20 Marks | ~280 words across 3 sub-parts (a, b, c)
+- **Directive:** Discuss, Evaluate, Suggest
+- **Sub-Parts:** 
+  - (a) Ethical issues involved in the case.
+  - (b) Evaluate options available to you.
+  - (c) Measures to carry out human clinical trials ethically.
+- **Visual Audit:** Clean marginal layout, clear sub-headings mirroring sub-parts (a, b, c), selective underlining (~12%), no diagrams needed for ethics case studies. Body handwriting is neat and easy to transcribe.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **12.5 / 20** (Topper-Grade / Rank-Driving Band for Ethics Case Studies)
+- **5-Dimension Breakdown:**
+  - *Stakeholder & Context Mapping:* 3.5 / 4.0
+  - *Dilemma & Tension Framing:* 4.5 / 5.0
+  - *Objective Option Evaluation:* 4.0 / 5.0
+  - *Phased Course of Action:* 4.5 / 5.0
+  - *Ethical & Statutory Justification:* 4.0 / 5.0
+- **Pitfall Tags (`03`):** `None` (Solid, mature administrative response balancing whistleblower ethics with institutional safety).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Stakeholder Mapping:** Directly identifies key stakeholders (vulnerable tribal trial subjects, public health safety, whistleblower, charity/NGO head, ABC Corp, media/celebrity endorsers) and frames the core ethical dilemmas cleanly without wordy repetition.
+- **Sub-Part (a) — Ethical Issues:** Excellent breakdown of foundational conflicts: *Informed Consent vs. Exploitation of Vulnerable Tribes* (Nuremberg / ICMR code violation); *Scientific Integrity & Public Safety vs. Commercial Greed/Cover-up*; *Complicity of Media/Celebrities (Collusion vs. Public Trust)*; *Whistleblower Dilemma (Duty of Loyalty vs. Conscience/Public Interest)*.
+- **Sub-Part (b) — Option Evaluation:** Evaluates 3 realistic options:
+  - *Option 1: Remain silent for career growth & national campaign continuity.* (Pros: Job security, financial appraisal; Cons: Complicity in human rights violations, loss of moral integrity, betrayal of vulnerable lives). **[Rejected]**
+  - *Option 2: Immediate public leak/media exposé.* (Pros: Whistleblower protection, instant public awareness; Cons: Chaotic panic, destabilizing genuine national vaccine drive, breach of confidentiality protocols). **[Rejected]**
+  - *Option 3: Internal institutional escalation + formal regulatory reporting (CDSCO/ICMR) + whistleblowing protection.* (Pros: Lawful, upholds safety without destroying legitimate public health infrastructure; Cons: Personal professional friction, risk of termination). **[Chosen]**
+- **Sub-Part (c) — Ethical Clinical Trial Measures:** Suggests robust preventive safeguards: mandatory independent Ethics Committees (IEC), audio-visual recording of informed consent in local/tribal dialects, strict compensation protocols for adverse events (AEs), and punitive transparency for media/paid endorsements.
+- **Conclusion / Justification:** Anchored strongly in Kantian deontology (treating tribal subjects as *ends*, never *means*), Gandhi's Talisman, and the Sunlight Test.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Statutory / Regulatory Bodies:** Explicit mention of **CDSCO** (Central Drugs Standard Control Organization), **ICMR Ethical Guidelines for Biomedical Research**, and **New Drugs and Clinical Trials Rules, 2019**.
+- **Ethical Frameworks:** Kant's *Categorical Imperative*, Rawlsian *Veil of Ignorance* (evaluating trials from the perspective of the vulnerable tribal patient), and Nolan Principle of *Objectivity & Integrity*.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure explicit mention of statutory bodies like CDSCO and ICMR rules in the response.
+  2. Differentiate clearly between short-term damage control and long-term regulatory fixes.
+  3. Keep prose tight to stay within the 250–300 word limit.
+- **Model Upgrade (Topper Skeleton for Case Studies):**
+  - *Header:* Stakeholders & Core Dilemmas (2 lines)
+  - *Part a:* 4 distinct ethical bullets with thinker/code touchpoints.
+  - *Part b:* 3 options weighed with explicit pros/cons and a definitive choice.
+  - *Part c:* 3-tiered action plan (Immediate containment, Regulatory inquiry, Systemic safeguard).
+- **Next-Attempt Drill (5 Min):** Practice mapping stakeholders and framing 3 distinct, non-strawman options for a public health/medical ethics case study within 4 minutes.
+
+---
+
+JSON Math Check: Final_Score=12.5, Max=20 -> target_r=(12.5/20)*4 = 2.50
+```json
+{"status":"rated","paper":"GS-IV","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":2.5},{"criterion":"tension","weight":20,"rating":2.5},{"criterion":"option","weight":20,"rating":2.5},{"criterion":"decision","weight":20,"rating":2.5},{"criterion":"safeguard","weight":20,"rating":2.5}]}
+```

@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness / Illegible): No (`>30%` unreadable? No, clean text provided).
+- Gate 2 (Question Available): No (`"not available"`? No, passage and prompt present).
+- Gate 3 (Complete Submission): Yes (`3a: Yes` — `"This is the complete submission."`, `3b: Yes`).
+- Gate 4 (Topic Match): `Asked=[Précis of passage on public libraries in the digital era] | Answer=[Précis of passage on public libraries in the digital era] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing
+- **Max Marks:** `75 Marks`
+- **Original Passage Length:** `240 words`
+- **Target Précis Length (`1/3rd`):** `~80 words` (Acceptable range: `72 – 88 words`)
+- **Candidate Word Count:** `75 words` (`-6.2%` deviation from target — well within acceptable `±10%` tolerance)
+- **Sub-Parts Attempted:** 1 / 1 (Single précis passage)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = Yes` (The candidate copy-pasted four consecutive sentences almost verbatim directly from the original passage: *"Public libraries in the digital era are evolving... Modern municipal libraries bridge this divide... Beyond formal education, libraries serve... However, chronic underfunding..."*).
+  - `VerbatimLifting = Yes` (`>80%` of the candidate's text is lifted directly from the source passage without synthesizing in their own words).
+  - `PervasiveGrammar = No`
+  - `OmittedSubPart = No`
+  - `FlawsCount = 2+` (Severe copy-paste violation + failure to paraphrase in own words).
+  - **Active Cap:** Précis Copy-Paste / Verbatim Lifting Rule -> **HARD CAP `<= 24.0 / 75`**.
+- **Final Score:** `24.0 / 75` (`Poor` / `Fail`)
+- **Breakdown:** 
+  - Core Idea Retention: `8.0 / 25.0`
+  - Word-Limit Compliance: `12.0 / 15.0`
+  - Own Words & Indirect Voice: `2.0 / 20.0` (Violated the non-negotiable own-words mandate via heavy lifting)
+  - Coherence & Flow: `2.0 / 15.0`
+- **Pitfall Tags:** `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Verbatim Copying Violation:** UPSC Q3 Précis instructions explicitly mandate that candidates must condense the passage *in their own words*. The candidate literally extracted four continuous sentences from the middle and beginning of the source text and pasted them together. This is penalized heavily by examiners, as it demonstrates zero summarizing or paraphrasing ability.
+2. **Word Count & Coverage:** While the candidate achieved `75 words` (which nicely hits the `~80 words` target), mechanical lifting invalidates the word-count success. Furthermore, by copying whole blocks verbatim, the candidate failed to summarize the concluding call-to-action regarding public investment and partnerships.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Précis (`78 words`, 3rd person, 100% own words):**
+  > Modern public libraries are transitioning into vital community hubs that bridge the digital divide by providing internet access, technological training, and scholarly databases alongside traditional books. Acting as non-commercial egalitarian spaces, they foster civic interaction across diverse demographics. Nevertheless, budgetary constraints, aging collections, and inflexible hours endanger their civic utility. Preserving libraries as accessible public goods necessitates robust government investment, professional staffing, and strategic school partnerships to overcome contemporary challenges.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy-paste:** Always read the passage, close the source text, and draft the précis from memory using synonyms and restructured clauses.
+  2. **Synthesize the conclusion:** Ensure the final argument (investment and institutional partnerships) is captured rather than stopping abruptly at the challenges.
+  3. **Maintain 3rd-person indirect voice:** Keep sentences compact and objective.
+- **5-Min Drill:** `#1 Tag: [Precis Copy-Paste / 1st-Person]` — Practice taking a 300-word paragraph and rewriting its core message in 3 sentences of entirely original vocabulary.
+
+---
+
+JSON Math Check: Final_Score=24, Max=75 -> target_r=(24/75)*4 = 1.28 (rounded to 1.3)
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.3},{"criterion":"accuracy","weight":20,"rating":1.3},{"criterion":"analysis","weight":25,"rating":1.3},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":1.3},{"criterion":"synthesis","weight":5,"rating":1.3}]}
+```

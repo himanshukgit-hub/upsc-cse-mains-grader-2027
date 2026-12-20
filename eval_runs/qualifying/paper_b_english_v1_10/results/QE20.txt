@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text provided -> `Pass`
+2. **Question Available:** Prompt and candidate answers are fully available -> `Pass`
+3. **Complete Submission:** Marked as complete (`3a: Yes`, `3b: Yes`) -> `Pass`
+4. **Topic Match:** Asked=Reading Comprehension on scientific paradigms (Thomas Kuhn's framework) | Answer=Accurate textual responses corresponding directly to sub-questions (a) through (e) | Match=`Yes`
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total, 5 sub-questions × `15 Marks` each).
+- **Word Count & Volume:** Complete submission attempting all 5 sub-parts. Each answer is concise (~35–50 words) and directly targets the respective prompt.
+- **Verbatim Lifting Check:** The candidate demonstrates **exemplary paraphrasing**. Key terms (e.g., *paradigm*, *crisis*) are retained for precision, but syntax, phrasal verbs, and structural clauses are entirely rephrased (*"routine problem-solving interrupted by major conceptual breakthroughs"* instead of *"incremental puzzle-solving punctuated by conceptual revolutions"*). Zero verbatim lifting detected (`Verbatim Lifting = No`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** 
+  - `Q3_CopyPaste = N/A` (Not Q3)
+  - `Q3_Overflow > 25% = N/A` (Not Q3)
+  - `Comprehension Verbatim Lifting = No` (Candidate successfully used own words).
+- **Observed Flaws:** 
+  - *FlawsCount = 0*: All five sub-questions are answered with absolute fidelity to the passage, pristine grammar, elegant academic register, and rigorous adherence to the word count and own-words mandate.
+- **Final Score:** **`60.0 / 75`** (Distinction band across all five 15M questions, averaging `12.0 / 15` per sub-question).
+- **Breakdown by Sub-Part:**
+  - (a) `12.0 / 15`
+  - (b) `12.0 / 15`
+  - (c) `12.0 / 15`
+  - (d) `12.0 / 15`
+  - (e) `12.0 / 15`
+- **Tags:** None (Clean, flawless execution).
+
+---
+
+### 3. Section-by-Section Critique
+- **Sub-Part (a) [Trajectory of science]:** Excellent restatement. *"Alternating phases: long stretches of routine problem-solving interrupted by major conceptual breakthroughs"* captures Kuhn's thesis precisely while avoiding plagiarism.
+- **Sub-Part (b) [Role of normal paradigm]:** Perfectly identifies the boundary-setting function of paradigms (valid problems, experimental standards) using fresh vocabulary (*"ordinary scientific activity"*, *"established paradigm supplies the shared framework"*).
+- **Sub-Part (c) [Scientific crisis]:** Captures the accumulation of anomalies and erosion of confidence cleanly and concisely.
+- **Sub-Part (d) [New paradigm function]:** Accurately explains the reorganization of observations under foundational premises.
+- **Sub-Part (e) [Factors beyond logic]:** Exceptionally well-phrased translation of generational turnover (*"younger cohorts replacing older scholars"*), institutional resistance (*"institutional inertia"*), and aesthetic simplicity (*"relative elegance of competing explanations"*).
+
+---
+
+### 4. Corrected / Model Rewrites
+- The candidate's answers represent benchmark model responses for UPSC Paper B Reading Comprehension. No revisions are required.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Strengths Maintained:**
+  1. Strict adherence to the own-words mandate (zero patch-writing or sentence lifting).
+  2. Precise conceptual mapping without introducing outside historical or philosophical examples.
+  3. Formal, concise academic register (~40 words per 15M question).
+- **5-Min Drill:** *[Paraphrase Economy #1]* — Always ensure abstract nouns in philosophical/scientific texts are translated into clear, active verb-subject structures without padding the answer beyond 50 words.
+
+---
+
+JSON Math Check: Final_Score=60, Max=75 -> target_r=(60/75)*4 = 3.2
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":3.2},{"criterion":"analysis","weight":25,"rating":3.2},{"criterion":"evidence","weight":15,"rating":3.2},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":3.2}]}
+```

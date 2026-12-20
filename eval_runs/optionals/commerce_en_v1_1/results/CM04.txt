@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Parsed cleanly from text prompt`).
+2. **Question Available (`unresolved - missing question`):** No (`Question text explicitly provided`).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a: Yes (`"This is the complete submission."`).
+   - 3b: Yes (`"Answer finishes completely."`).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = Max Weber's Bureaucracy Theory & John Dunlop's Industrial Relations Systems Model | Answer = Discusses Max Weber, Dunlop, Hawthorne experiments, Mayo, and Maslow in a garbled historical blend | Match = **Yes** (Answers the asked subject with heavy factual fabrications and misattributions).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Commerce & Accountancy Paper II, Section A (Organisation Theory & Industrial Relations)
+- **Topic:** Max Weber’s Bureaucracy Theory vs. John Dunlop’s IR Systems Model
+- **Marks & Limit:** 15 Marks / 250 Words
+- **Directive:** Critically Examine (Requires core framework/statutory rule presentation + theoretical limitations, empirical failures, or critical evaluation).
+- **Sub-Parts:** Two explicit parts: (1) Max Weber's Bureaucracy Theory; (2) John Dunlop's Industrial Relations Systems Model.
+- **Audit:** The candidate's response contains severe historical and conceptual misattributions (e.g., attributing Hawthorne experiments to Weber, dating Dunlop to 1911, and confusing Dunlop with Taylor/Mayo). 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.0 / 15` *(Low / Capped / Error Tier)*
+- **Breakdown:** 
+  - Demand & Structure: `0.8 / 3.0`
+  - Conceptual Accuracy & Theory: `0.4 / 3.0` *(Heavy fabrications)*
+  - Critical Analysis & Critique: `0.8 / 3.0`
+  - Evidence & Theoretical Anchoring: `0.5 / 3.0`
+  - Clarity & Presentation: `0.5 / 3.0`
+- **Pitfall Tags (`03`):**
+  - `[Formula / Scholar Fabrication]` — *Critically triggered by entirely misattributing Hawthorne experiments (Elton Mayo, 1924–32) to Max Weber, and misdating Dunlop's IR Systems Model (1958) to Taylor's Scientific Management era (1911).*
+  - `[Generic-MBA / GS-Essay]` — *Garbled administrative and behavioural theories conflating Classical, Human Relations, and Systems schools.*
+  - `[Sub-Part Imbalanced]` — *Equally superficial and factually inverted treatment of both theorists.*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Theoretical Hook:** The candidate attempts an introductory hook but immediately commits a severe historical error by claiming Max Weber conducted the Hawthorne illumination experiments in 1924 (which were actually conducted by Elton Mayo and Fritz Roethlisberger at Western Electric). 
+- **Max Weber's Bureaucracy Theory:** The candidate inverts the entire premise of Weberian bureaucracy, asserting that it "advocates abolishing all written rules, formal hierarchies, and merit exams." In reality, Weber's ideal-type bureaucracy is anchored precisely in legal-rational authority, strict hierarchy, written rules, and meritocratic recruitment. The critique of Weber should have focused on Robert Merton's "goal displacement," trained incapacity, or Crozier's bureaucratic rigidity, rather than endorsing informal friendship cliques.
+- **John Dunlop's IR Systems Model:** Dunlop's 1958 landmark model ($Actors, Contexts, Ideology \implies Web\ of\ Rules$) is misdated to 1911 and misattributed as a "Scientific Management treatise" that excludes unions and laws, conflating Dunlop with F.W. Taylor, Mayo, and Maslow. Dunlop's systems model actually places industrial relations squarely within a tripartite framework of workers/unions, managers, and government agencies shaping substantive and procedural rules.
+- **Conclusion:** The conclusion reinforces the erroneous premise of "zero conflict," completely ignoring Dunlop's pluralist reality and Weber's iron cage of rationality.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Max Weber’s Ideal-Type Bureaucracy (`09`):** Division of labor, authority hierarchy, formal selection, rules and regulations, impersonality, and career orientation.
+2. **Weberian Pathologies (Critics):** Robert Merton ("trained incapacity" / "displacement of goals"), Philip Selznick (cooptation), and Alvin Gouldner (inner tensions between expertise and discipline).
+3. **John Dunlop’s IR Systems Model (1958):** The systemic triad—Actors (workers/unions, employers, government), Environmental Contexts (markets, technology, power distribution), and Ideology (binding beliefs)—yielding a "Web of Rules."
+4. **IR Framework Contrast:** Pairing Dunlop's pluralist systems approach with Alan Fox's Frames of Reference (Unitary, Pluralist, Radical) and Walton & McKersie's bargaining models.
+
+---
+
+### 5. Top 3 Fixes, Format/Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Acknowledge correct historical timelines & attributions:* Never mix Classical theorists (Weber, Fayol, Taylor) with Human Relations (Mayo) or Systems thinkers (Dunlop).
+  2. *Present Weber accurately:* Detail the six core pillars of legal-rational authority while balancing them with Merton's structural critiques.
+  3. *Detail Dunlop's Framework:* Draw the structural input-output system ($Actors + Contexts + Ideology \to Web\ of\ Rules$) rather than confusing it with motivation theories.
+- **Format / Schematic Upgrade:** Include a structured 3-part box schematic for Dunlop (`[Actors] + [Contexts: Tech/Market/Power] + [Ideology] --> [Web of Rules]`).
+- **5-Min Drill:** Memorize the exact timeline and core propositions of OT and IR theorists (Weber 1922 Economy & Society / Bureaucracy; Mayo 1933 Hawthorne; Dunlop 1958 Industrial Relations Systems).
+
+---
+JSON Math Check: Final_Score=3.0, Max=15 -> target_r=(3.0/15)*4 = 0.80
+
+```json
+{"status":"rated","paper":"COMM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

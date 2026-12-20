@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Candidate answer is clean text transcript).
+- **2. Question Available:** Pass (Valid UPSC Mechanical Engineering Paper II question on ideal Brayton cycle).
+- **3. Complete Submission:** Pass (`3a: Yes`, explicitly stated as complete submission).
+- **4. Topic Match & Fabrication Guard:** Asked=[Ideal Brayton gas turbine cycle analysis: $T\text{–}s, p\text{–}v$ sketches, $T_2, T_4$, net specific work, work ratio, thermal efficiency] | Answer=[Ideal Brayton gas turbine cycle analysis: $T_2, T_4$, net work, work ratio, thermal efficiency] | `Match=Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Paper II, Section A (Thermodynamics, Fluid Mechanics & Gas Power Cycles).
+- **Topic:** Ideal Air-Standard Brayton Cycle Analysis.
+- **Marks:** `15M`
+- **Directive:** Sketch ($T\text{–}s$ and $p\text{–}v$ diagrams) and Calculate ($T_2, T_4$, net specific work, work ratio, thermal efficiency).
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - **Diagrams:** **Missing** $T\text{–}s$ and $p\text{–}v$ diagrams (triggers Guardrail #4 / Tier 4 cap).
+  - **Units & Arithmetic:** Accurate property substitutions ($c_p = 1.005\text{ kJ/kg}\cdot\text{K}, \gamma = 1.4$). Temperatures ($T_2 = 543.43\text{ K}$, $T_4 = 662.45\text{ K}$), specific works ($w_{\text{net}} = 295.58\text{ kJ/kg}$), work ratio ($0.547$), and thermal efficiency ($\eta = 44.80\%$) are correctly computed.
+  - **Boxed Results:** Final answers summarized clearly at the end.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.0 / 15.0` (Tier 4 Good — Capped due to missing $T\text{–}s$ and $p\text{–}v$ diagrams per Guardrail #4).
+- **Breakdown:** 
+  - Setup & Diagram: `2.0 / 3.0` (Missing required $T\text{–}s$ and $p\text{–}v$ sketches)
+  - Governing Equations & Derivation: `5.5 / 7.5` (Flawless isentropic relations and energy balances)
+  - Numerical Substitution & SI Units: `3.0 / 3.0` (Exact property values, temperatures, and work units)
+  - Dimensionless Check & Sub-Parts: `1.5 / 1.5` (All requested parameters $T_2, T_4, w_{\text{net}}$, Work Ratio, $\eta$ computed)
+- **Pitfall Tags:** `[Missing T-s / p-v Diagrams]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Isentropic Compression ($1 \rightarrow 2$):**
+   - $\frac{T_2}{T_1} = r_p^{(\gamma-1)/\gamma} \implies T_2 = 300 \times 8^{0.285714} = 543.43\text{ K}$. **Correct.**
+   - Compressor work: $w_c = c_p(T_2 - T_1) = 1.005 \times (543.43 - 300) = 244.65\text{ kJ/kg}$. **Correct.**
+2. **Isentropic Expansion ($3 \rightarrow 4$):**
+   - $\frac{T_3}{T_4} = r_p^{(\gamma-1)/\gamma} \implies T_4 = \frac{1200}{1.81145} = 662.45\text{ K}$. **Correct.**
+   - Turbine work: $w_t = c_p(T_3 - T_4) = 1.005 \times (1200 - 662.45) = 540.23\text{ kJ/kg}$. **Correct.**
+3. **Net Work, Work Ratio & Efficiency:**
+   - $w_{\text{net}} = w_t - w_c = 540.23 - 244.65 = 295.58\text{ kJ/kg}$. **Correct.**
+   - Work Ratio ($r_w$) = $\frac{w_{\text{net}}}{w_t} = \frac{295.58}{540.23} = 0.5471$. **Correct.**
+   - Thermal Efficiency: $\eta_{\text{th}} = 1 - \frac{1}{r_p^{(\gamma-1)/,\gamma}} = 1 - \frac{1}{8^{0.285714}} = 44.80\%$. **Correct.**
+4. **Diagram Deficit:** The candidate completely omitted the explicitly requested $T\text{–}s$ and $p\text{–}v$ diagrams, preventing the score from entering the Topper bracket (`13.5–15.0/15`).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve full Topper marks (`14.5+/15`), the candidate must include the following sketches:
+
+- **$p\text{–}v$ Diagram:** Shows two constant-pressure lines ($P_H$ and $P_L$) connected by two isentropic curves ($1 \rightarrow 2$ compression and $3 \rightarrow 4$ expansion). Area enclosed represents net work output $W_{\text{net}}$.
+- **$T\text{–}s$ Diagram:** Shows the Brayton cycle enclosed between two constant-pressure lines on coordinates of temperature ($T$) and entropy ($S$). Illustrates heat addition ($2 \rightarrow 3$ at $P_H$) and heat rejection ($4 \rightarrow 1$ at $P_L$).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw and label $T\text{–}s$ and $p\text{–}v$ diagrams with numbered states ($1, 2, 3, 4$) when explicitly asked in the prompt.
+  2. State governing assumptions clearly (steady flow, ideal gas with constant specific heats, negligible kinetic and potential energy changes).
+  3. Include a thermodynamic sanity check (e.g., comparing $\eta_{\text{th}} = 44.80\%$ with Carnot efficiency $\eta_{\text{Carnot}} = 1 - \frac{300}{1200} = 75\%$).
+- **Full-Marks Blueprint (`15M`):** Diagram (2M) + State properties & Isentropic relations (4M) + Work and Efficiency calculations (6M) + Work Ratio & Unit consistency (3M).
+- **5-Min Drill for Missing Diagrams:** Practice sketching a standard Brayton cycle on $T\text{–}s$ (showing saturation dome reference if open cycle, or ideal lines) and $p\text{–}v$ in under 45 seconds to secure full diagram credit.
+
+---
+JSON Math Check: Final_Score=12.0, Max=15 -> target_r=(12.0/15)*4 = 3.20
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.20},{"criterion":"accuracy","weight":20,"rating":3.20},{"criterion":"analysis","weight":25,"rating":3.20},{"criterion":"evidence","weight":15,"rating":3.20},{"criterion":"clarity","weight":10,"rating":3.20},{"criterion":"synthesis","weight":5,"rating":3.20}]}
+```

@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — images are clear and readable.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — prompt states the question text.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a: Exact `"This is the complete submission."` string present in prompt? **Yes**.
+   - 3b: Final image has conclusion/way forward? **Yes** (*"Thus, to address both the social and security aspect..."*).
+4. **Essay (`qualitative_only`):** No (GS-III 15-marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [Solar power capacity, benefits of solar energy, policy boost in recent past] | Image = [Left Wing Extremism, SAMADHAN doctrine, Bastar, PESA Act 1996] | Match = **No**.
+   - **CRITICAL EXAM-MODE OVERRIDE:** The attached handwritten images answer a completely different question on **Left Wing Extremism (LWE)**, while the prompt specifies a question on **Solar Energy**. Per instruction `Slot 05` and `Step 0`, when an off-topic mismatch occurs, we **stop grading the content, assign ALL-ZERO ratings, and output zero scores**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Internal Security / Energy cross-link mismatch)
+- **Topic:** Left Wing Extremism (SAMADHAN, 2026 eradication goal, LWE challenges) vs. Prompt Question (Solar Energy Production & Policies)
+- **Max Marks / Est. Words:** 15 Marks / ~250 words (3 pages)
+- **Directive:** Evaluate / Analyze
+- **Visual Audit:** Clean cursive handwriting, structured sub-headings, and acronym breakdowns (SAMADHAN). However, due to the **complete topic mismatch** between the prompt question (Solar Energy) and the submitted images (LWE), the evaluation cannot award marks for the prompt's demand.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` (Off-Topic Submission Mismatch)
+- **5-Dimension Breakdown:**
+  - Demand & Directive: `0 / 3.75`
+  - Content Depth & Accuracy: `0 / 3.75`
+  - Structure & Flow: `0 / 2.50`
+  - Presentation & Visuals: `0 / 1.25`
+  - Word Discipline & Tone: `0 / 1.25`
+- **Pitfall Tags (`03`):** `[Syllabus Dumping]`, `[Directive Misread]` *(Image answers LWE instead of Solar Energy)*.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Body:** The candidate has written a structured, articulate answer on **Left Wing Extremism (LWE)**, correctly detailing the SAMADHAN doctrine, MHA data trends, COBRA/Greyhounds, and LWE challenges up to 2026.
+- **The Fatal Flaw:** The prompt explicitly asks for an analysis of **Solar Energy production benefits and policies** (referencing solar capacity growth from 6.7 GW to 40 GW). Because the handwritten attachment addresses internal security instead of energy economics, it scores **0/15** for failing to address the asked question.
+
+---
+
+### 4. Missed High-Yield Value Additions (For the Intended Solar Energy Question)
+To answer the prompt's actual question on Solar Energy:
+- **Data/Targets:** India's solar capacity expansion (*achieving ~100+ GW operational solar capacity toward the 500 GW non-fossil target under Panchamrit by 2030*).
+- **Schemes & Policies:** PM-KUSUM (decentralized solar pumps), Production Linked Incentive (PLI) Scheme for High-Efficiency Solar PV Modules, National Green Hydrogen Mission, and International Solar Alliance (ISA).
+- **Strategic Benefits:** Energy security, reducing fossil fuel import bills, rural decentralization, and decarbonization of agricultural feeders.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Match Question Paper Index:** Always verify that the booklet question number matches the written answer before starting.
+  2. **Strict Topic Alignment:** Do not write pre-prepared answers on unrelated high-yield themes (like LWE) when asked about economic/infrastructure topics (like Solar Energy).
+  3. **Data Precision:** Ensure statistics match current economic surveys when addressing energy economics.
+- **Next-Attempt Drill (5 Min):** Outline a 250-word skeleton for the Solar Energy question: (1) Intro on India's solar leap; (2) Economic, ecological, and strategic benefits; (3) Policy evaluation (PM-KUSUM, PLI, domestic content requirements); (4) Bottlenecks (land acquisition, grid curtailment, China module dependency); (5) Conclusion on decentralized energy democracy.
+
+---
+
+`JSON Math Check: Final_Score=0, Max=15 -> target_r=0`
+
+```json
+{"status":"rated","paper":"GS-III","max_mas":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

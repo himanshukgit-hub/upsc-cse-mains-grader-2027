@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (Candidate Answer provided). `Pass`.
+2. **Question Available:** Prompt clearly states Question 1d (10 marks) on Op-Amp inverting summing amplifier. `Pass`.
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* `3a: Yes`, `3b: Yes`. `Pass`.
+4. **Topic Match & Fabrication Guard:** 
+   - Asked=[Analog Electronics / Op-Amp Inverting Summing Amplifier] 
+   - Answer=[Ideal Op-Amp KCL summing node analysis, virtual ground assumption, correct formula derivation, but arithmetic/sign slip on substituting $V_2 = -3.0\text{ V}$] 
+   - Match=[Yes]. Not an off-topic humanities/biology subject. `Pass`.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper I, Section A (Analog Electronics)
+- **Topic:** Op-Amp Inverting Summing Amplifier
+- **Marks:** 10M
+- **Directive:** Derive $V_{out}$ using virtual ground and calculate its numerical value.
+- **Sub-Parts:** Derivation of summing equation + numerical computation.
+- **Audit:** Circuit concept and KCL setup are pristine. However, note the candidate's input substitution: $V_2 = -3.0\text{ V}$ was substituted as $+3.0\text{ V}$ inside the parentheses (inverting sign slip on $V_2$), leading to an incorrect numerical outcome.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` *(Tier 3 Average / Arithmetic & Sign Slip; Capped by Guardrail #5 to `<= 6.5/10`)*
+- **Breakdown:** 
+  - Derivation & KCL setup: `3.5 / 4.0`
+  - Circuit assumptions (virtual ground, $I_{in} \approx 0$): `2.0 / 2.0`
+  - Arithmetic / Numerical evaluation: `1.0 / 4.0` (Sign slip on $V_2$)
+- **Tags:** `[Sign / Unit / pu Slip]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Ideal Op-Amp with negative feedback, non-inverting terminal grounded ($v_+ = 0\text{ V}$), and two input branches ($R_1, R_2$) connected to the inverting node via feedback resistor $R_f$.
+- **Equations, Signs & Units:** KCL at inverting node: $\sum I = 0 \implies \frac{V_1}{R_1} + \frac{V_2}{R_2} + \frac{V_{out}}{R_f} = 0$ is correct.
+- **Numerical Correction:** 
+  Given: $R_f = 50\text{ k}\Omega$, $R_1 = 10\text{ k}\Omega$, $V_1 = +2.0\text{ V}$, $R_2 = 20\text{ k}\Omega$, $V_2 = -3.0\text{ V}$.
+  $$\frac{V_1}{R_1} = \frac{+2.0\text{ V}}{10\text{ k}\Omega} = +0.20\text{ mA}$$
+  $$\frac{V_2}{R_2} = \frac{-3.0\text{ V}}{20\text{ k}\Omega} = -0.15\text{ mA}$$
+  $$V_{out} = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right) = -50\text{ k}\Omega \times (0.20\text{ mA} - 0.15\text{ mA}) = -50 \times (+0.05) = -2.5\text{ V}.$$
+  Candidate's calculated answer of $-17.5\text{ V}$ resulted from treating $V_2$ as $+3.0\text{ V}$.
+
+---
+
+### 4. Exact Derivation & Corrected Result
+1. **Virtual Ground Concept:** For an ideal Op-Amp with negative feedback, $A \to \infty$, input impedance $R_{in} = \infty$ (zero input bias current), and output impedance $R_o = 0$. Since $v_+ = 0\text{ V}$ (grounded), the virtual short forces $v_- = 0\text{ V}$.
+2. **Node Equation:** Applying KCL at the inverting node:
+   $$\frac{0 - V_1}{R_1} + \frac{0 - V_2}{R_2} + \frac{0 - V_{out}}{R_f} = 0 \implies V_{out} = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$$
+3. **Correct Numerical Substitute:**
+   $$V_{out} = -50\text{ k}\Omega \left(\frac{+2.0\text{ V}}{10\text{ k}\Omega} + \frac{-3.0\text{ V}}{20\text{ k}\Omega}\right) = -50 \times (0.20 - 0.15) = -2.5\text{ V}$$
+   **Correct Final Answer:** $\mathbf{V_{out} = -2.5\text{ V}}$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully retain input signs when substituting numerical values into algebraic summation formulas.
+  2. Always sketch the schematic of the inverting summing amplifier showing node voltages and currents.
+  3. Perform a quick sanity check on current magnitudes before multiplying by $R_f$.
+- **Blueprint:** State ideal Op-Amp assumptions $\to$ Apply KCL at summing node $\to$ Substitute values with correct signs $\to$ Box exact result with units.
+- **5-Min Drill:** Re-solve for $V_1 = -1.0\text{ V}$ ($R_1 = 10\text{ k}\Omega$) and $V_2 = +4.0\text{ V}$ ($R_2 = 40\text{ k}\Omega$) with $R_f = 100\text{ k}\Omega$. 
+  ($V_{out} = -100 \times (-1/10 + 4/40) = -100 \times (-0.1 + 0.1) = 0\text{ V}$).
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.60},{"criterion":"accuracy","weight":20,"rating":2.60},{"criterion":"analysis","weight":25,"rating":2.60},{"criterion":"evidence","weight":15,"rating":2.60},{"criterion":"clarity","weight":10,"rating":2.60},{"criterion":"synthesis","weight":5,"rating":2.60}]}
+```

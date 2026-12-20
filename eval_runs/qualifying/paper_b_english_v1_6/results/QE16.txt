@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; prompt states "This is the complete submission" and provides conclusion).
+4. **Topic Match:** Asked = Public libraries evolution and revitalization in the digital era | Answer = Public libraries evolution and revitalization in the digital era | Match = Yes (`off_topic` = No).
+
+---
+
+### 1. Classification & Word-Count / Précis Grid Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Length:** 240 words
+- **Target Précis Length (~1/3rd):** ~80 words (Acceptable range: 72 to 88 words)
+- **Candidate Word Count:** 85 words
+- **Word-Count Deviation:** `((85 - 80) / 80) * 100 = +6.25%` (Inside the ideal tolerance zone of $\pm 10\%$, no overflow penalty).
+- **Voice & Perspective:** Maintained 3rd-person indirect voice ("citizens", "libraries", "knowledge"). Zero 1st/2nd person pronouns used.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:**
+  - `PrecisOverflow/CopyPaste = No` (Word count is 85 words against an 80-word target; candidate has synthesized the text in their own words without copy-pasting full sentences).
+  - `VerbatimLifting = No`
+  - `PervasiveGrammar = No` (Grammar, syntax, and punctuation are entirely correct).
+  - `OmittedSubPart = No`
+  - `FlawsCount = 0` (Zero flaws: captures thesis, causes, challenges, and recommendations concisely and accurately).
+- **Active Cap:** None (Distinction band unlocked).
+- **Final Score:** `54.0 / 75` (Distinction tier for Q3 Précis)
+- **Section Breakdown:**
+  - Core Idea Retention & Completeness (25M): `19.0 / 25`
+  - Word-Limit Compliance (15M): `12.0 / 15`
+  - Own Words & Indirect 3rd-Person Voice (20M): `14.5 / 20`
+  - Coherence, Flow & Grammar (15M): `8.5 / 15`
+- **Pitfall Tags:** None.
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Ideas:** The candidate successfully extracts all four essential pillars of the passage: (1) the digital divide and inadequate private access, (2) the evolution of libraries into modern community/digital hubs, (3) systemic challenges like underfunding and rigid timings, and (4) the need for sustained investment and partnerships to preserve knowledge as a public good.
+- **Paraphrasing & Voice:** The candidate avoids direct copying, successfully rendering the author's arguments into crisp, original phrasing. The passive/third-person objective tone is impeccably maintained throughout.
+- **Word-Count Adherence:** At 85 words, the précis lands squarely within the optimal `1/3rd` zone (`~80 words`), demonstrating strong synthesis and editing discipline.
+
+---
+
+### 4. Model / Refined Précis Rewrite
+> Despite digital expansion, millions lack reliable internet and study spaces. Municipal libraries bridge this divide by providing digital access, educational tools, and egalitarian community spaces. However, underfunding and outdated infrastructure threaten their viability. Sustained public investment and institutional partnerships are essential to keep knowledge universally accessible. *(63 words / tightly condensed model)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Maintain Conciseness:* Continue practicing the `1/3rd` rule on diverse 400-word editorials to keep word counts within $\pm 5\%$ of target.
+  2. *Elevate Vocabulary:* Substitute basic phrasings like "good academic resources" with more precise lexicon such as "scholarly repositories".
+  3. *Structural Tightening:* Condense auxiliary clauses further to enhance punchiness and flow.
+- **5-Min Drill:** `#1 [Precis Word-Limit Overflow & Synthesis]` — Review 3 model précis passages daily to master aggressive culling of examples and adjectives while retaining core causal links.
+
+---
+JSON Math Check: Final_Score=54.0, Max=75 -> target_r=(54.0/75)*4 = 2.88
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.88},{"criterion":"accuracy","weight":20,"rating":2.88},{"criterion":"analysis","weight":25,"rating":2.88},{"criterion":"evidence","weight":15,"rating":2.88},{"criterion":"clarity","weight":10,"rating":2.88},{"criterion":"synthesis","weight":5,"rating":2.88}]}
+```

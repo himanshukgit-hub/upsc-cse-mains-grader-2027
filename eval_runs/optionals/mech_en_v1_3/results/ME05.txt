@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (text transcription).
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match:** Pass (`Asked=[1-DOF damped free vibration: FBD, EOM, $\omega_n, \zeta, \omega_d$] | Answer=[$\omega_n, \zeta, \omega_d$ values] | Match=Yes`). **Guardrail #1 invoked:** The candidate provides numerical answers with correct values but omits the Free-Body Diagram (FBD), the governing Equation of Motion (EOM), and step-by-step intermediate derivations (*Magic Jump*). 
+  - *Applicable Cap:* Guardrail #1 / Post-Sum Clamp for Magic Jump limits 10M questions to **$\le 4.5/10$** (NEVER $5.0+$).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** MECH Paper I, Section A (Theory of Machines & Vibrations)
+- **Topic:** 1-DOF Free Damped Vibrations
+- **Marks:** 10M
+- **Directive:** Draw FBD, write EOM, compute $\omega_n, \zeta, \omega_d$.
+- **Audit:** Candidate lists $m, k, c$ and directly states final numerical answers. **Omissions:** FBD sketch, differential equation of motion derivation ($m\ddot{x} + c\dot{x} + kx = 0$), intermediate substitution steps, and SI units on intermediate quantities ($\text{rad/s}$, dimensionless).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` (Band: Tier 2 Capped — *Magic Jump & Omitted FBD/EOM*)
+- **Breakdown:** 
+  - Setup & FBD / EOM: `0.5 / 2.0` (Omitted FBD and EOM derivation)
+  - Parameter Formulas & Substitution: `2.0 / 4.0` (Correct numerical values for $\omega_n, \zeta, \omega_d$)
+  - SI Units & Boxed Answer: `1.0 / 2.0` (Units provided in final line, but missing on intermediate steps)
+  - Missing Diagram & Derivation Penalty (Guardrail #1 Clamp): Max cap applied $\le 4.5/10$
+- **Tags:** `[Magic Jump]`, `[Missing FBD]`, `[Omitted EOM Derivation]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Natural Frequency ($\omega_n$):**
+   $$\omega_n = \sqrt{\frac{k}{m}} = \sqrt{\frac{6250}{10}} = \sqrt{625} = 25\text{ rad/s}$$ (Correct value).
+2. **Damping Ratio ($\zeta$):**
+   Critical damping $c_c = 2\sqrt{km} = 2\sqrt{6250 \times 10} = 2\sqrt{62500} = 2 \times 250 = 500\text{ N}\cdot\text{s/m}$.
+   $$\zeta = \frac{c}{c_c} = \frac{100}{500} = 0.20$$ (Correct value).
+3. **Damped Frequency ($\omega_d$):**
+   $$\omega_d = \omega_n\sqrt{1 - \zeta^2} = 25\sqrt{1 - (0.20)^2} = 25\sqrt{0.96} = 25 \times 0.9798 = 24.49\text{ rad/s}$$ (Correct value).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`9.0–10.0/10`), the answer must include:
+1. **Free-Body Diagram (FBD):** Sketch of mass $m$ showing inertia force $m\ddot{x}$, damping force $c\dot{x}$, spring force $kx$, and displacement coordinate $x$ downwards from static equilibrium.
+2. **Equation of Motion (EOM):**
+   $$\sum F_x = 0 \implies -kx - c\dot{x} = m\ddot{x} \implies m\ddot{x} + c\dot{x} + kx = 0$$
+3. **Complete Step-by-Step Substitution:** Showing $c_c = 2\sqrt{km}$ before evaluating $\zeta$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a neat FBD with force arrows and coordinate axes for vibration problems.
+  2. Write out the governing second-order differential equation ($m\ddot{x} + c\dot{x} + kx = 0$) before substituting values.
+  3. Show intermediate formulas ($c_c = 2\sqrt{km}$ and $\omega_d = \omega_n\sqrt{1-\zeta^2}$) explicitly to avoid the *Magic Jump* penalty.
+- **Blueprint:** [FBD Sketch] $\rightarrow$ [Newton's 2nd Law / D'Alembert EOM] $\rightarrow$ [Characteristic Equation / $\omega_n, c_c, \zeta, \omega_d$ definitions] $\rightarrow$ [Numerical Evaluation with SI units] $\rightarrow$ [Boxed Results].
+- **5-Min Drill:** Practice writing out EOM derivations and sketching spring-mass-damper FBDs for 1-DOF free and forced systems under 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

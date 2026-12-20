@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (Prompt is fully available).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Urban heat islands, causes, and passive cooling mitigation strategies] | Answer=[Urban heat islands, causes, and passive cooling mitigation strategies] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 — Précis Writing (`75 Marks`)
+- **Passage Word Count:** 240 words
+- **Target Précis Length (~1/3rd):** ~80 words (Acceptable range: `72 – 88 words`, hard overflow threshold `> 100 words`)
+- **Candidate Word Count:** 118 words
+- **Word-Count Deviation:** `+47.5%` over the ideal 80-word target (Severe overflow, exceeding the `+15%` standard and triggering Guardrail 1).
+- **Voice & Style Check:** Candidate lapses into the 1st/2nd-person personal opinion (`"In my opinion, we must stop building..."`), violating the mandatory 3rd-person indirect reporting rule.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws (`FlawsCount = 3`):** 
+  1. Severe word-count overflow (`118 words` vs `80-word` target, `+47.5%` drift).
+  2. Direct violation of 3rd-person/objective voice with personal opinion (`"In my opinion, we must..."`).
+  3. Mild patchwork lifting of technical phrases from the source text.
+- **Active Cap:** Guardrail 1 Triggered (`Précis Word-Limit Overflow & Personal Opinion`). 
+  - *Hard Cap:* `<= 24.0 / 75`.
+- **Final Score:** `22.0 / 75` (Poor / Fail band due to hard rule violations).
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `8.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd`): `3.0 / 15.0`
+  - Own Words & 3rd-Person Voice: `4.0 / 20.0`
+  - Coherence, Flow & Grammar: `7.0 / 15.0`
+  - **Total:** `22.0 / 75`
+- **Tags (`02`):** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word Count & Length Violation:** The candidate wrote 118 words against a target of ~80 words. This exceeds the `+15%` threshold significantly, filling up unnecessary grid space and failing the core précis requirement of condensation.
+2. **First-Person Insertion:** The sentence *"In my opinion, we must stop building wide concrete roads..."* directly violates UPSC's rule against injecting 1st-person pronouns (`we`) and personal opinions. A précis must be entirely objective and in the 3rd person.
+3. **Redundancy & Detail Retention:** The candidate retained too many specific granular details and repetitive descriptive elements from the source instead of synthesizing them into a high-level summary.
+
+---
+
+### 4. Corrected / Model Précis Rewrite (~81 Words)
+> Urban heat islands develop when impervious surfaces and sparse vegetation trap solar radiation, impairing nocturnal cooling and exacerbating heat stress. Conventional planning aggravates this effect, surging air-conditioning demand and grid strain. Mitigating these risks requires passive cooling interventions, including high-albedo reflective roofs, permeable pavements, expanded tree canopies, and strict zoning reforms to protect water bodies and wind corridors. Integrating such measures into municipal codes effectively curbs energy consumption and enhances urban climate resilience without heavy financial outlays. *(81 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strict Word Count Adjudication:** Always calculate `1/3rd` of the passage before writing and stop firmly at the target word limit (+/- 10%).
+  2. **Zero 1st/2nd Person:** Completely purge pronouns like `I`, `we`, `our`, `you`, and prescriptive phrases like `"In my opinion"` or `"we must"`.
+  3. **High-Level Synthesis:** Condense multiple descriptive examples into umbrella terms rather than reproducing full sentences from the passage.
+- **5-Min Drill:** Précis Voice & Perspective Correction (`[Precis Copy-Paste / 1st-Person]`).
+
+---
+JSON Math Check: Final_Score=22, Max=75 -> target_r=(22/75)*4 = 1.1733
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.1733},{"criterion":"accuracy","weight":20,"rating":1.1733},{"criterion":"analysis","weight":25,"rating":1.1733},{"criterion":"evidence","weight":15,"rating":1.1733},{"criterion":"clarity","weight":10,"rating":1.1733},{"criterion":"synthesis","weight":5,"rating":1.1733}]}
+```

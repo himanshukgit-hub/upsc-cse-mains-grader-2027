@@ -1,0 +1,83 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / OCR:** `pass` (Candidate answer is clean text transcript with standard mathematical and electrical engineering notation).
+- **Question Availability:** `pass` (Question 8b, 20M, Paper II Section B — Power Systems Fault Analysis & Neutral Grounding).
+- **Complete Submission:** `pass` (Explicitly noted as complete submission; contains Parts a and b with bases, sequence fault calculations, physical checks, and neutral grounding sizing).
+- **Topic Match & Fabrication Guard:** `Match=Yes` (Power Systems symmetrical components, fault calculation, and neutral reactor sizing).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper & Section:** UPSC CSE Electrical Engineering Optional, Paper II — Section B (`Power Systems: Analysis & Control`).
+- **Topic:** Symmetrical components, 3-phase faults, Single-Line-to-Ground (SLG) faults, and neutral grounding reactance sizing.
+- **Marks:** 20 Marks (`20M`).
+- **Directive:** Compute fault currents in pu and Amperes for 3-phase and SLG faults; determine minimum neutral grounding reactance $X_n$ (pu and $\Omega$) to cap SLG fault current below 3-phase fault level.
+- **Audit:**
+  - Base quantities: $S_{base} = 50\text{ MVA}$, $V_L = 13.8\text{ kV}$ correctly evaluated to $I_{base} = 2091.85\text{ A}$ and $Z_{base} = 3.8088\,\Omega$.
+  - 3-Phase fault: Correctly uses positive sequence network $I_{f,3\phi} = V_f / (jX_1)$ giving $4.0\text{ pu}$ ($8.367\text{ kA}$).
+  - SLG fault: Correctly connects $+,-,0$ sequence networks in series, accounting for $X_1 = X_2 = 0.25\,\text{pu}$ and $X_0 = 0.08\,\text{pu}$, yielding $I_{f,SLG} = 5.172\text{ pu}$ ($10.820\text{ kA}$). Correctly notes why SLG exceeds 3-phase ($X_0 < X_1$).
+  - Neutral Grounding Reactance: Correctly models neutral reactor $X_n$ as $3X_n$ in the zero-sequence loop, sets up the inequality $|I_{f,SLG}| \le |I_{f,3\phi}|$, solves for $X_n \ge 0.0567\text{ pu}$, and converts to $0.2158\,\Omega$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `20.0 / 20` (Band: **Topper / Full Rigor** — Flawless step derivation, correct sequence network formulation, rigorous inequality setup for neutral grounding reactor, accurate unit conversion, and physical verification checks).
+- **Breakdown:**
+  - Base quantities & 3-phase fault current: `4.0 / 4.0`
+  - SLG fault current (pu & kA) + sequence network logic: `6.0 / 6.0`
+  - Neutral grounding reactance $3X_n$ zero-sequence model & inequality setup: `6.0 / 6.0`
+  - Final numerical evaluation ($X_n$ in pu and $\Omega$), physical check & boxed units: `4.0 / 4.0`
+- **Tags:** None (`[Topper Tier — Complete rigor, flawless sequence equations, and correct physical insight]`).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Base Quantities Verification:**
+   $$I_{base} = \frac{S_{base}}{\sqrt{3} V_{base}} = \frac{50 \times 10^6}{\sqrt{3} \times 13.8 \times 10^3} = 2091.85\text{ A}$$
+   $$Z_{base} = \frac{V_{base}^2}{S_{base}} = \frac{(13.8)^2}{50} = 3.8088\,\Omega$$
+   *Result:* Verified.
+
+2. **3-Phase Symmetrical Fault:**
+   $$I_{f,3\phi} = \frac{V_f}{jX_1} = \frac{1.0\angle 0^\circ}{j0.25} = -j4.0\text{ pu}$$
+   $$I_{f,3\phi}(\text{Amperes}) = 4.0 \times 2091.85\text{ A} = 8367.4\text{ A} = 8.367\text{ kA}$$
+   *Result:* Verified.
+
+3. **Single-Line-to-Ground (SLG) Fault:**
+   For a solid SLG fault on phase 'a', positive, negative, and zero sequence networks are connected in **series**:
+   $$I_{a1} = I_{a2} = I_{a0} = \frac{V_f}{j(X_1 + X_2 + X_0)} = \frac{1.0}{j(0.25 + 0.25 + 0.08)} = \frac{1.0}{j0.58} = -j1.7241\text{ pu}$$
+   $$I_{f,SLG} = 3 I_{a1} = 3 \times (-j1.7241) = -j5.1724\text{ pu}$$
+   $$I_{f,SLG}(\text{Amperes}) = 5.1724 \times 2091.85\text{ A} = 10819.9\text{ A} = 10.820\text{ kA}$$
+   *Physical Check:* Since $X_0 (0.08) < X_1 (0.25)$, the zero-sequence impedance is low, causing $I_{f,SLG} > I_{f,3\phi}$ ($5.172\text{ pu} > 4.0\text{ pu}$). Verified.
+
+4. **Minimum Neutral Grounding Reactance $X_n$:**
+   Adding a neutral grounding reactance $X_n$ introduces an impedance $3jX_n$ into the zero-sequence path:
+   $$X_{0,\text{eff}} = X_0 + 3X_n = 0.08 + 3X_n$$
+   Total sequence impedance denominator for SLG fault:
+   $$Z_{\Sigma} = X_1 + X_2 + X_0 + 3X_n = 0.25 + 0.25 + 0.08 + 3X_n = 0.58 + 3X_n$$
+   Requirement: $|I_{f,SLG}| \le |I_{f,3\phi}|$
+   $$\frac{3}{0.58 + 3X_n} \le 4.0 \implies 0.58 + 3X_n \ge \frac{3}{4.0} = 0.75$$
+   $$3X_n \ge 0.75 - 0.58 = 0.17 \implies X_n \ge \frac{0.17}{3} = 0.05667\text{ pu}$$
+   Converting to Ohms:
+   $$X_n(\Omega) = 0.05667 \times 3.8088\,\Omega = 0.2158\,\Omega$$
+   *Result:* Flawless derivation and computation.
+
+---
+
+### 4. Exact Derivation & Summary
+The candidate provides a complete, rigorous, and error-free solution adhering to UPSC Electrical Engineering standards. The sequence network interconnections are correctly identified, per-unit base conversions are exact, and the neutral grounding impedance scaling ($3Z_n$ in zero-sequence) is accurately applied.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; the response is exemplary. (Minor stylistic tip: explicitly sketch the series-connected sequence network for SLG faults and the neutral reactor placement to secure maximum presentation credit).
+- **Full-Marks Blueprint:**
+  1. Define per-unit bases ($S_{base}, V_{base}, I_{base}, Z_{base}$).
+  2. Write 3-phase fault formula using $X_1$ and convert to kA.
+  3. Draw/explain sequence network interconnections (series for SLG) and compute $I_{f,SLG}$.
+  4. Formulate modified zero-sequence impedance with $3X_n$ and solve the bounding inequality for $X_n$ in pu and $\Omega$.
+- **5-Min Drill (Neutral Grounding Principle):** Remember that a single-phase-to-ground fault involves all three sequence networks in *series*. Consequently, any impedance $Z_n$ connected in the neutral-to-ground path carries the total zero-sequence current $3I_{a0}$, appearing as $3Z_n$ in the zero-sequence equivalent circuit.
+
+---
+JSON Math Check: Final_Score=20, Max=20 -> target_r=(20/20)*4 = 4.00
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.00},{"criterion":"accuracy","weight":20,"rating":4.00},{"criterion":"analysis","weight":25,"rating":4.00},{"criterion":"evidence","weight":15,"rating":4.00},{"criterion":"clarity","weight":10,"rating":4.00},{"criterion":"synthesis","weight":5,"rating":4.00}]}
+```

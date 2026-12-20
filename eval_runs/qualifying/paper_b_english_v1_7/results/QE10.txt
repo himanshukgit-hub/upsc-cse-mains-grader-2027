@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (Prompt is fully available).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked = `Media Literacy in the Age of Disinformation`
+   - Answer = `Media Literacy in the Age of Disinformation`
+   - Match = `Yes`
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, ~600 Words)
+- **Max Marks:** `100`
+- **Candidate Word Count:** `372 words` (Slightly under-length compared to the ~600-word target, but sustained through an introduction, body paragraphs, and a clear conclusion).
+- **Sub-Parts Attempted:** Single comprehensive essay prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws (`FlawsCount = 2`):**
+  1. Under-length composition (`~372 words` vs `~600 words` target).
+  2. Recurring Subject-Verb Agreement (SVA) and article slips (*"social media has"* -> *"have"*; *"internet makes"* -> *"the internet makes"*; *"platforms shows"* -> *"show"*; *"in the India"* -> *"in India"*).
+- **Active Cap (`FlawsCount >= 2`):** `Avg` band hard cap **`<= 46 / 100`**.
+- **Final Score:** **`44.0 / 100`** (`Borderline` / `Average`)
+- **Breakdown:**
+  - Demand & Relevance: `12.0 / 25`
+  - Structure & Coherence: `10.0 / 20`
+  - Grammar & Mechanics: `11.0 / 30`
+  - Vocabulary & Register: `6.0 / 15`
+  - Depth & Examples: `5.0 / 10`
+- **Tags (`02`)**: `[Essay Under-Length / No Conclusion]` (Moderate length deficit), `[Pervasive Grammar / SVA Failure]` (Minor recurring SVA/article slips).
+
+---
+
+### 3. Section-by-Section Critique
+- **Paragraph 1 (Introduction):** Sets up the context well, but contains a classic SVA error (*"social media has"* instead of *"have"* and missing article before *"internet"*).
+- **Paragraphs 2 & 3 (Body — Fact-checking & Echo Chambers):** Clear logical progression focusing on critical thinking and algorithm awareness. However, plural-singular agreement slips persist (*"platforms shows"* -> *"show"*).
+- **Paragraph 4 & 5 (Multi-stakeholder approach & Rural vulnerabilities):** Introduces relevant governance and digital inclusion dimensions (AI deepfakes, regional language outreach), which shows good thematic awareness.
+- **Paragraph 6 (Conclusion):** Brings closure cleanly, though it repeats phrasing seen earlier in the essay. Overall register is formal and objective.
+
+---
+
+### 4. Corrected / Model Rewrites
+- *Original:* "In the twenty-first century, smartphones and social media has changed how people get news..."
+- *Corrected:* "In the twenty-first century, smartphones and social media **have** changed how people get news..."
+- *Original:* "While internet makes information easy to reach..."
+- *Corrected:* "While **the** internet makes information easy to reach..."
+- *Original:* "Second, social media platforms shows content..."
+- *Corrected:* "Second, social media platforms **show** content..."
+- *Original:* "In the India, many people..."
+- *Corrected:* "In India, many people..."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Subject-Verb Agreement:** Always check whether subjects are singular or plural before attaching verbs (*social media have*, platforms show).
+2. **Word Count Expansion:** Aim for `500–600 words` to fully develop arguments with concrete institutional examples.
+3. **Article Precision:** Omit unnecessary definite articles (`in India`, not `in the India`).
+
+- **5-Min Drill (#1 Tag):** *[Pervasive Grammar / SVA Failure]* — Practice identifying plural compound subjects and correcting mismatched verb endings in timed 5-minute paragraph drills.
+
+---
+
+JSON Math Check: Final_Score=44, Max=100 -> target_r=(44/100)*4 = 1.76 (approx 1.8 across criteria to sum to 44/100 equivalent, or distributed as 2, 2, 2, 1, 1, 1 weighted). Let's set standard 100M ratings: Demand (25% -> 2.0 = 5M), Accuracy (20% -> 2.0 = 4M), Analysis (25% -> 2.0 = 5M), Evidence (15% -> 1.0 = 1.5M), Clarity (10% -> 2.0 = 2M), Synthesis (5% -> 2.0 = 0.5M) -> Total weighted sum = 18/40 scaled = 45 marks (adjusted to 44). Let's use clean integer/decimal ratings corresponding to 44/100:
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

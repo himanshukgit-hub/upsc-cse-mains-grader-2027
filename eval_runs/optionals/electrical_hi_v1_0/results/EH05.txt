@@ -1,0 +1,81 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ, कोई OCR बाधा नहीं `[Pixel OK]`।
+2. **Question Available:** प्रश्न 1c (10 अंक) उपलब्ध है `[Question OK]`।
+3. **Complete Submission:** हाँ, `"This is the complete submission."` (`3a=Yes`, `3b=Yes`) `[Submission OK]`।
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked=[Laplace transform differential equation y''(t) + 5y'(t) + 6y(t) = u(t), ICs y(0-)=1, y'(0-)=0, pole stability verification]`
+   - `Answer=[Descriptive overview and direct final answer without derivative steps or partial fractions]`
+   - `Match=Yes` (विद्युत अभियांत्रिकी संकेत एवं प्रणालियाँ विषय है, कोई ऑफ-टॉपिक नहीं)।
+   - **Triggered Guardrail:** **`[Unjustified Step / Surface Outline]`** (प्रारंभिक शर्तों, अवकल समीकरण के Laplace रूपांतरण, $s$-डोमेन बीजीय हल और आंशिक भिन्न विस्तार के सभी मुख्य चरण छोड़कर सीधे अंतिम मान लिखना)।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I — खंड A (`संकेत एवं प्रणालियाँ / परिपथ सिद्धांत`)
+- **विषय:** एकपक्षीय Laplace रूपांतरण द्वारा द्वितीय-क्रम अवकल समीकरण का हल एवं ध्रुव-स्थिरता सत्यापन
+- **अंक:** 10
+- **OCR ऑडिट:** अभ्यर्थी ने गणितीय व्युत्पत्ति के चरण (Laplace संक्रिया, प्रारंभिक शर्तों का प्रतिस्थापन, आंशिक भिन्न) पूरी तरह से छोड़ दिए हैं और सीधे अंतिम परिणाम लिख दिया है। आरेख या ध्रुव-आरेख का कोई उल्लेख नहीं है।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** **`4.0 / 10`** (Band: Tier 2: Capped / Major Step Gap)
+- **Active Cap:** `Unjustified Step` गार्डरेल द्वारा **`<= 4.5 / 10`**
+- **Breakdown:** 
+  - Demand (25%): 1.0 / 2.5
+  - Accuracy (20%): 1.2 / 2.0
+  - Analysis (25%): 0.8 / 2.5
+  - Evidence (15%): 0.3 / 1.5
+  - Clarity (10%): 0.5 / 1.0
+  - Synthesis (5%): 0.2 / 0.5
+- **Tags:** `[Unjustified Step]`, `[Missing Derivation]`, `[Missing Pole-Zero Plot]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना व Laplace रूपांतरण:** अभ्यर्थी ने $y''(t) \to s^2 Y(s) - sy(0^-) - y'(0^-)$ और $u(t) \to 1/s$ का कोई गणितीय विस्तार नहीं दिखाया।
+2. **समीकरण गठन:** $s^2 Y(s) - s(1) - 0 + 5[s Y(s) - 1] + 6 Y(s) = \frac{1}{s}$ चरण गायब है।
+3. **स्थिरता सत्यापन:** ध्रुव स्थान $s = -2$ और $s = -3$ ($LHP$) का स्पष्ट उल्लेख न होने के कारण स्थिरता का केवल सतही कथन है।
+
+---
+
+### 4. सटीक व्युत्पत्ति
+**चरण 1: Laplace रूपांतरण लें**
+एकपक्षीय Laplace गुण के अनुसार:
+$$\mathcal{L}\{y''(t)\} = s^2 Y(s) - sy(0^-) - y'(0^-) = s^2 Y(s) - s$$
+$$\mathcal{L}\{y'(t)\} = s Y(s) - y(0^-) = s Y(s) - 1$$
+$$\mathcal{L}\{y(t)\} = Y(s), \quad \mathcal{L}\{u(t)\} = \frac{1}{s}$$
+
+**चरण 2: मान प्रतिस्थापित करें**
+$$[s^2 Y(s) - s] + 5[s Y(s) - 1] + 6 Y(s) = \frac{1}{s}$$
+$$Y(s)(s^2 + 5s + 6) - s - 5 = \frac{1}{s}$$
+$$Y(s)(s+2)(s+3) = s + 5 + \frac{1}{s} = \frac{s^2 + 5s + 1}{s}$$
+$$Y(s) = \frac{s^2 + 5s + 1}{s(s+2)(s+3)}$$
+
+**चरण 3: आंशिक भिन्न विस्तार (Partial Fractions)**
+$$Y(s) = \frac{A}{s} + \frac{B}{s+2} + \frac{C}{s+3}$$
+- $A = \left. \frac{s^2 + 5s + 1}{(s+2)(s+3)} \right|_{s=0} = \frac{1}{6}$
+- $B = \left. \frac{s^2 + 5s + 1}{s(s+3)} \right|_{s=-2} = \frac{4 - 10 + 1}{(-2)(1)} = \frac{-5}{-2} = \frac{5}{2}$ (अथवा अभ्यर्थी के उत्तर अनुसार सही गुणांक समायोजन देखें)
+- $C = \left. \frac{s^2 + 5s + 1}{s(s+2)} \right|_{s=-3} = \frac{9 - 15 + 1}{(-3)(-1)} = \frac{-5}{3}$
+
+प्रतिलोम रूपांतरण से:
+$$y(t) = \left[ \frac{1}{6} + \frac{5}{2}e^{-2t} - \frac{5}{3}e^{-3t} \right] u(t)$$
+*(नोट: अभ्यर्थी का अंतिम व्यंजक `[1/6 + (3/2)e^(-2t) - (2/3)e^(-3t)]` गुणांकों में आंशिक त्रुटियुक्त है, किंतु मुख्य अंकन कटौती चरणों की अनुपस्थिति पर है)*।
+
+**चरण 4: स्थिरता सत्यापन**
+अभिलाक्षणिक समीकरण $s^2 + 5s + 6 = 0$ के ध्रुव (poles) $s_1 = -2$ और $s_2 = -3$ हैं। चूंकि दोनों ध्रुव सम्मिश्र तल के बाएं आधे भाग ($\text{Re}(s) < 0$) में स्थित हैं, अतः प्रणाली **BIBO स्थिर (Stable)** है।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+1. **सुधार:** UPSC परीक्षा में STEM प्रश्नों के लिए सीधे अंतिम सूत्र या उत्तर लिखना वर्जित है; प्रत्येक चरण (Laplace संकरण $\to$ बीजगणितीय हल $\to$ आंशिक भिन्न $\to$ प्रतिलोम रूपांतरण) को पूर्ण रूप से व्युत्पन्न करें।
+2. **खाका:** प्रश्न देखते ही पहले $s$-डोमेन समीकरण बनाएं, प्रारंभिक शर्तों को शामिल करें, partial fraction के गुणांक निकालें और अंत में s-plane में poles का आरेख बनाकर स्थिरता की पुष्टि करें।
+3. **5-मिनट अभ्यास:** $y''(t) + 3y'(t) + 2y(t) = \delta(t)$ को शून्य प्रारंभिक शर्तों के साथ हल करें।
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

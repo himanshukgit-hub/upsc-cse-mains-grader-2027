@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No — text is fully legible).
+- **2. Question Available (`unresolved - missing question`):** No (Passage and Q2 sub-questions are provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states: `"This is the complete submission."`).
+- **4. Topic Match (`off_topic` -> ALL `0`):**
+  - `Asked=[Q2 Reading Comprehension on Scientific Progress & Paradigm Shifts]` | `Answer=[Exact lifting of sentences (a) to (e) directly corresponding to the 5 prompt questions]` | `Match=[Yes]`
+  - *Note on Verbatim Lifting:* The candidate has lifted sentences *verbatim* from the passage for all five sub-questions. This triggers **Guardrail 2 (Comprehension Verbatim Lifting)**, capping the score at `<= 40%` (`<= 6.0 / 15` per sub-question; `<= 30.0 / 75` total). It is evaluated as `Match=Yes` (on topic, answering the prompts), but penalized severely for failing to paraphrase in own words.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total, 5 sub-questions × `15 Marks` each).
+- **Word Count vs Target:** Each answer is an exact copy of the corresponding sentence from the passage (~15–22 words per answer).
+- **Sub-Parts Attempted:** All 5 sub-parts (a, b, c, d, e) attempted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=[N/A]` | `Q3_Overflow>25%=[N/A]` | `Comp_VerbatimLifting=[Yes]`
+- **Observed Flaws:** 
+  1. Complete verbatim lifting of passage text for all 5 sub-questions without any attempt at original paraphrasing (`[Comprehension Verbatim Lifting]`).
+  2. Zero demonstration of genuine comprehension through re-expression or synthesis.
+- **FlawsCount:** `N = 2` (triggers rigorous penalty).
+- **Final Score:** `25.0 / 75` (`33.3%` — Borderline / Poor band due to Guardrail 2 cap).
+- **Breakdown:** 
+  - Sub-part (a): `5.0 / 15` (Capped by Verbatim Lifting)
+  - Sub-part (b): `5.0 / 15` (Capped by Verbatim Lifting)
+  - Sub-part (c): `5.0 / 15` (Capped by Verbatim Lifting)
+  - Sub-part (d): `5.0 / 15` (Capped by Verbatim Lifting)
+  - Sub-part (e): `5.0 / 15` (Capped by Verbatim Lifting)
+- **Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **General Observation:** UPSC Civil Services Paper B explicitly mandates that candidates must answer reading comprehension questions **in their own words**. Copying or lifting consecutive sentences directly from the source text (even if factually correct) is penalized heavily, as it tests copying ability rather than reading comprehension and paraphrasing skill.
+- **Sub-Part (a):** Accurately targets the trajectory of science, but the answer is a 100% copy of the first sentence of the passage. (*Cap: 5.0/15*).
+- **Sub-Part (b):** Accurately identifies normal science's role, but lifted verbatim from sentence 2. (*Cap: 5.0/15*).
+- **Sub-Part (c):** Correctly states the trigger for a crisis, but lifted verbatim from sentence 4. (*Cap: 5.0/15*).
+- **Sub-Part (d):** Correctly describes the new paradigm, but lifted verbatim from sentence 5. (*Cap: 5.0/15*).
+- **Sub-Part (e):** Correctly lists consensus factors, but lifted verbatim from the final sentence. (*Cap: 5.0/15*).
+
+---
+
+### 4. Corrected / Model Rewrites (Own Words Paraphrase)
+- **Model Answer (a):** Rather than advancing in a straight line, science progresses through steady periods of puzzle resolution interrupted by sudden conceptual transformations.
+- **Model Answer (b):** During normal science, established paradigms function as foundational frameworks that establish acceptable research problems and experimental guidelines.
+- **Model Answer (c):** A scientific crisis arises when unresolved anomalies accumulate to a point where the existing theoretical model can no longer account for them, shattering faith in that paradigm.
+- **Model Answer (d):** Following a crisis, a novel paradigm arises to restructure previous observations under an entirely different set of theoretical premises.
+- **Model Answer (e):** Scientific agreement is shaped not purely by logic, but also by generational shifts, institutional inertia, and the theoretical elegance of competing models.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never lift verbatim:** Always translate the author's ideas into your own synonyms and sentence structures.
+  2. **Distil the core meaning:** Extract the precise analytical point requested rather than copying entire sentences.
+  3. **Maintain grammatical completeness:** Ensure answers stand alone as crisp, self-contained sentences.
+- **5-Min Drill:** Practice reading a 50-word paragraph and summarizing its central claim in one original sentence without using more than two identical content words.
+  - `#1 Tag: [Comprehension Verbatim Lifting]`
+
+---
+
+### JSON Math Check: Final_Score=25.0, Max=75 -> target_r=(25.0/75)*4 = 1.333
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.333},{"criterion":"accuracy","weight":20,"rating":1.333},{"criterion":"analysis","weight":25,"rating":1.333},{"criterion":"evidence","weight":15,"rating":1.333},{"criterion":"clarity","weight":10,"rating":1.333},{"criterion":"synthesis","weight":5,"rating":1.333}]}
+```

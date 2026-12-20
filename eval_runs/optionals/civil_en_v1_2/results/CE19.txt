@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness / OCR Legibility:** Clear markdown candidate submission. (`Pass`)
+2. **Question Availability:** Complete prompt provided. (`Pass`)
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`Pass`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked: Muskingum flood routing method ($K, x$, routing coefficients, step-by-step routing table, peak attenuation, time lag).
+   - Answer: Complete Muskingum routing calculation, coefficient checks, and attenuation/lag analysis.
+   - **Match:** `Yes`. (`Pass`)
+
+---
+
+### 1. Classification & Diagram/Audit
+- **Paper / Section:** Civil Engineering Optional Paper II, Section A (Hydrology & Water Resources Engineering).
+- **Topic:** Muskingum Channel Flood Routing.
+- **Marks:** 20M.
+- **Directive:** Verify stability criterion, compute coefficients $C_0, C_1, C_2$, tabulate outflows, and state peak attenuation and time lag.
+- **Audit:** All stability criteria, coefficients, arithmetic operations, rounding, peak attenuation, and time lag calculations are verified and 100% correct.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **20.0 / 20** *(Tier 5: Topper / Complete Rigor)*
+- **Breakdown:**
+  - Stability Check & Coefficients ($C_0, C_1, C_2$): `5.0 / 5`
+  - Step-by-Step Routing Table ($O_1$ to $O_5$): `10.0 / 10`
+  - Peak Attenuation, Time Lag & Summary: `5.0 / 5`
+- **Tags:** None (Flawless Topper submission).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Stability Condition:** The candidate correctly verified $2Kx \le \Delta t \le 2K(1-x)$, yielding $4.8\text{ h} \le 6.0\text{ h} \le 19.2\text{ h}$, confirming that all routing coefficients are positive and stable.
+2. **Routing Coefficients:** $D = 12.6\text{ h}$. $C_0 = 0.04762$, $C_1 = 0.42857$, $C_2 = 0.52381$. Sum check: $0.04762 + 0.42857 + 0.52381 = 1.00000$ (exact).
+3. **Routing Computations:**
+   - $O_1 = 0.04762(60) + 0.42857(20) + 0.52381(20) = 2.857 + 8.571 + 10.476 = 21.90\text{ m}^3/\text{s}$.
+   - $O_2 = 0.04762(120) + 0.42857(60) + 0.52381(21.905) = 5.714 + 25.714 + 11.474 = 42.90\text{ m}^3/\text{s}$.
+   - $O_3 = 0.04762(90) + 0.42857(120) + 0.52381(42.902) = 4.286 + 51.429 + 22.473 = 78.19\text{ m}^3/\text{s}$.
+   - $O_4 = 0.04762(50) + 0.42857(90) + 0.52381(78.187) = 2.381 + 38.571 + 40.955 = 81.91\text{ m}^3/\text{s}$.
+   - $O_5 = 0.04762(20) + 0.42857(50) + 0.52381(81.908) = 0.952 + 21.429 + 42.904 = 65.28\text{ m}^3/\text{s}$.
+4. **Attenuation & Lag:** Peak inflow $120.00\text{ m}^3/\text{s}$ at $t = 12\text{ h}$ routed to peak outflow $81.91\text{ m}^3/\text{s}$ at $t = 24\text{ h}$. Attenuation = $38.09\text{ m}^3/\text{s}$; Time Lag = $12\text{ h}$.
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+The candidate's response matches benchmark solution standards for UPSC Civil Engineering Optional Paper II.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; submission demonstrates exemplary rigor.
+- **Full-Marks Blueprint:** Statement of Muskingum storage equation ($S = K[xI + (1-x)O]$), explicit derivation of $C_0, C_1, C_2$, clear tabular presentation of routing steps, and graphical comparison of inflow vs. outflow hydrographs.
+- **5-Min Drill:** Always write out the continuity equation $\frac{dS}{dt} = I - O$ and explicitly verify $\sum C_i = 1.000$ before starting tabular calculations.
+
+---
+
+JSON Math Check: Final_Score=20, Max=20 -> target_r=(20/20)*4 = 4.00
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

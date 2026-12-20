@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible`: No)
+2. **Question Available:** Pass (`unresolved - missing question`: No)
+3. **Complete Submission:** Pass (`pending - incomplete submission`: Yes — explicit confirmation provided in prompt).
+4. **Topic Match:** Pass (`Asked=['Media Literacy in the Age of Disinformation'] | Answer=[Media Literacy in the Age of Disinformation] | Match=Yes`).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (Paper B)
+- **Max Marks:** `100 Marks`
+- **Candidate Word Count:** `~405 words` (Slightly under the optimal `~600` target, but well above the `< 350w` penalty threshold).
+- **Sub-Parts Attempted:** Single essay prompt fully addressed in continuous prose paragraphs.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Average` -> **Active Cap:** `Average` band (`<= 46.0 / 100`).
+- **Final Score:** `44.0 / 100` (`Average` / Borderline Safe for Essay component).
+- **Breakdown:** 
+  - Relevance & Prompt Demand (`25M`): `13.0 / 25`
+  - Structure & Coherence (`20M`): `10.0 / 20`
+  - Grammar, Syntax & Mechanics (`30M`): `11.0 / 30` *(Multiple SVA, article, and prepositions errors)*
+  - Vocabulary & Register (`15M`): `6.5 / 15` *(Somewhat colloquial register)*
+  - Depth & Examples (`10M`): `3.5 / 10` *(Generic illustrations without specific policy/tech mechanisms)*
+- **Tags (`02`):** `[Essay Under-Length / No Conclusion]` (Moderate length shortfall affecting depth)
+
+---
+
+### 3. Section-by-Section Critique
+- **Grammar & Syntax Slips:** 
+  - Paragraph 1: *"social media **has** changed"* -> should be plural verb *"have"* (`social media have changed`).
+  - Paragraph 1: *"While **the** internet makes information easy..."* -> missing definite article.
+  - Paragraph 2: *"messaging apps **uses**"* -> should be plural *"use"*.
+  - Paragraph 3: *"social media platforms **shows**"* -> should be plural *"show"*.
+  - Paragraph 5: *"In **the** India"* -> incorrect article with proper noun (*"In India"*).
+  - Paragraph 5: *"One of the major **challenge**"* -> plural required after "One of the" (*"One of the major challenges"*).
+- **Structure & Register:** The essay follows a standard 5-paragraph architecture with a clear introduction, body paragraphs, and conclusion. However, the register relies heavily on simple conversational phrasing (*"lots of people"*, *"fights and misunderstandings"* instead of *"polarization and social strife"*, *"wrong information"* instead of *"disinformation or fabricated narratives"*).
+- **Depth & Argumentation:** The arguments regarding echo chambers, fact-checking, and platform responsibility are relevant, but remain high-level and lack concrete institutional examples (e.g., mention of algorithmic amplification, Section 69A IT Act, or specific fact-checking networks).
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Original:** *"In the twenty-first century, smartphones and social media has changed how people get news..."*
+- **Corrected:** *"In the twenty-first century, smartphones and social media **have** changed how people **access** news and share their views."*
+- **Original:** *"In the India, many people in villages use internet for the first time..."*
+- **Corrected:** *"In **India**, many first-time internet users in rural areas can easily believe..."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Subject-Verb Agreement (SVA):** Always check plural subjects (*social media, platforms, apps*) against singular/plural verbs (*have, show, use*).
+2. **Article & Noun Precision:** Never use *"the"* before proper country names (*India*), and always use plural nouns after *"One of the..."*.
+3. **Elevate Vocabulary:** Replace everyday words like *fights* with *polarization*, *wrong information* with *disinformation*, and *shows* with *curates* or *amplifies*.
+- **5-Min Drill:** `#1 Tag: [Pervasive Grammar / SVA Failure]` — Run a mental SVA check on every noun-verb pair before writing your final draft in the exam booklet.
+
+---
+
+### JSON Math Check & Output
+- **Math Check:** Final Score = `44.0`, Max = `100` -> Target rating per criterion = `(44.0 / 100) * 4 = 1.76` (rounded to `1.8`).
+- **Criteria Weights:** demand (25), accuracy (20), analysis (25), evidence (15), clarity (10), synthesis (5).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

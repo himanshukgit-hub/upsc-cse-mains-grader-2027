@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Text submission provided`).
+- **2. Question Available:** Pass (`Q1 Essay on Digital Public Infrastructure and Financial Inclusion in India`).
+- **3. Complete Submission:** Pass (`3a: Yes, Complete submission provided; 3b: Yes, conclusion present`).
+- **4. Topic Match:** Asked = `Digital Public Infrastructure and Financial Inclusion in India` | Answer = `Digital Public Infrastructure and Financial Inclusion in India` | Match = **Yes**.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** ~156 words (Severely under-length; bullet-point dumping used instead of continuous prose paragraphs)
+- **Sub-Parts Attempted:** Essay format violated (used a numbered list in the middle).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = No`
+  - `PervasiveGrammar = Yes` (Severe, pervasive SVA and tense errors throughout)
+  - `OmittedSubPart / Under-Length Essay = Yes` (`156 words` < `350 words` threshold, plus bulleted list structure violation)
+  - **Active Cap:** Guardrail 3 (`<= 35/100` for pervasive grammar failure) and Guardrail 4 (`<= 40/100` for under-length essay / bulleted list) both trigger. The stricter cap applies: **`<= 35.0 / 100`**.
+- **Final Score:** **`28.0 / 100`** *(Poor / Fail Band)*
+- **Breakdown:** 
+  - Relevance & Prompt Demand: `10.0 / 25`
+  - Structure & Paragraph Coherence: `4.0 / 20`
+  - Grammar, Syntax & Mechanics: `6.0 / 30`
+  - Vocabulary, Register & Tone: `5.0 / 15`
+  - Depth of Thought & Examples: `3.0 / 10`
+  - *Sum:* `28.0 / 100` (Complies with Active Cap `<= 35.0`)
+- **Pitfall Tags:** 
+  - `[Pervasive Grammar / SVA Failure]`
+  - `[Essay Under-Length / No Conclusion]`
+  - `[Informal Register / Bullet-Point Dumping]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word Count & Structure:** At ~156 words, the submission falls far short of the ~600-word requirement and triggers Guardrail 4. Furthermore, using a numbered list (`Points of DPI: 1, 2, 3, 4`) violates the continuous prose paragraph requirement for UPSC essay writing.
+2. **Subject-Verb Agreement (SVA) & Tense Breakdown:** The text is riddled with fundamental SVA and tense errors:
+   - *"Digital Public Infrastructure (DPI) are..."* -> **Error:** DPI (singular entity) takes *is*.
+   - *"Lots of peoples is..."* -> **Error:** *Peoples* is incorrect here (use *people* or *a lot of people*), and plural subjects take *are*.
+   - *"poor peoples was not having..."* -> **Error:** Were not having / did not have.
+   - *"UPI have made..."* -> **Error:** UPI is singular; requires *has made*.
+   - *"Cyber frauds is..."* -> **Error:** Plural subject requires *are*.
+3. **Register & Vocabulary:** Uses informal phrasing (*"very big thing"*, *"tech stuff"*) instead of a formal, objective administrative register suitable for the Civil Services Examination.
+
+---
+
+### 4. Corrected / Model Rewrites (Sample Paragraph)
+> **Candidate Version:** *"Digital Public Infrastructure (DPI) are very big thing for India today. Lots of peoples is using UPI and Aadhaar for doing money transfer every day."*
+> 
+> **Corrected Version:** *"Digital Public Infrastructure (DPI) has transformed India's economic landscape. Millions of citizens utilize platforms such as UPI and Aadhaar for daily financial transactions, bridging historical banking gaps."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Eliminate SVA Errors:** Always match singular subjects with singular verbs (*DPI is*, *UPI has*, *fraud is*) and plural subjects with plural verbs.
+  2. **Maintain Continuous Prose:** Never use numbered bullet points in a UPSC essay; structure arguments into cohesive paragraphs with introductory and concluding sentences.
+  3. **Expand Length and Depth:** Build out the essay to ~600 words by adding analytical depth regarding financial inclusion, cybersecurity, and digital literacy rather than relying on brief, 2-line assertions.
+- **5-Min Drill:** `#1 [Pervasive Grammar / SVA Failure]` — Practice fixing subject-verb agreement in complex sentences daily to clear the 25% Paper B qualifying floor.
+
+---
+
+JSON Math Check: Final_Score=28.0, Max=100 -> target_r=(28.0/100)*4 = 1.12
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.12},{"criterion":"accuracy","weight":20,"rating":1.12},{"criterion":"analysis","weight":25,"rating":1.12},{"criterion":"evidence","weight":15,"rating":1.12},{"criterion":"clarity","weight":10,"rating":1.12},{"criterion":"synthesis","weight":5,"rating":1.12}]}
+```

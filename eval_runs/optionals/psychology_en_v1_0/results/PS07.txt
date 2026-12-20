@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes`).
+- **2. Question Available:** Pass (`Yes`).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match:** Asked = [Baddeley's Working Memory Model & Loftus Eyewitness Memory] | Answer = [Baddeley's Working Memory Model only; Loftus eyewitness research completely missing] | Match = [No for Part 2].
+*Note on Sub-Part Failure:* The candidate answered the first part on Baddeley's Working Memory Model exceptionally well with technical precision, but **completely skipped the second explicit sub-part** on evaluating Elizabeth Loftus's research on eyewitness memory reconstruction. Per mandatory guardrail `#2` (Sub-Part Ignored / Imbalanced), omitting an entire explicit sub-part triggers a strict hard cap.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Psychology Paper I, Section A (Cognitive Processes & Memory).
+- **Topic:** Working Memory & Eyewitness Memory Reconstruction.
+- **Marks / Word Limit:** 10 Marks / 150 Words (Candidate wrote ~110 words, stopping abruptly before Part 2).
+- **Directive:** Explain & Evaluate.
+- **Sub-Parts:** (1) Explain Baddeley's Working Memory Model; (2) Evaluate Loftus's research on eyewitness memory reconstruction. *(Note: Part 2 omitted entirely).*
+- **Schematic / Design / Empirical Audit:** Accurate description of Baddeley & Hitch (1974) and Baddeley (2000) components; zero mention of Loftus & Palmer (1974) or misinformation effect studies.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Low / Capped)*
+- **Breakdown:** 
+  - Demand Fulfillment: `1.0 / 2.5`
+  - Conceptual Accuracy: `1.2 / 2.0`
+  - Critical Analysis: `0.3 / 2.5`
+  - Empirical Evidence: `0.2 / 1.5`
+  - Clarity & Structure: `0.5 / 1.0`
+  - Synthesis & P1↔P2: `0.3 / 0.5`
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Missed the entire second half on Loftus eyewitness memory; triggered strict sub-part cap).*
+  - `[Missing Experiment / Empirical Evidence]` *(No Loftus & Palmer 1974 speed-estimation paradigm or weapon-focus effect cited).*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Part 1 (Baddeley's Model):** The opening operational definition and structural breakdown of Baddeley and Hitch (1974) and Baddeley's (2000) Episodic Buffer are crisp, accurate, and written in topper-grade psychometric prose. 
+- **Part 2 (Loftus Eyewitness Research — Missing):** The candidate abruptly stops after describing the working memory model, failing entirely to address Elizabeth Loftus's reconstructive memory paradigm, misinformation effect, or leading questions (*"smashed vs. hit"*). 
+- **Conclusion:** Absent due to word-limit exhaustion and incomplete sub-part coverage.
+
+---
+
+### 4. Missed High-Yield Psychology Additions
+1. **Loftus & Palmer (1974):** Citing the classic car-crash paradigm where verb manipulation (*smashed* `40.8 mph` vs. *contacted* `31.8 mph`) systematically altered memory reconstruction and false glass recognition.
+2. **Loftus & Zanni (1975):** The broken headlight study (*"Did you see a/the broken headlight?"*), demonstrating how presupposition implants false details into episodic memory.
+3. **Misinformation Effect Mechanism:** Explaining how retroactive interference and source-monitoring errors overwrite original memory traces during retrieval.
+4. **Paper I ↔ Paper II Bridge:** Connecting eyewitness unreliability to Paper II legal psychology, police interrogation biases, and false confessions in criminal justice.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Sub-Part Discipline:* Allocate strict time/word budgets (e.g., 75 words each for a 10M two-part question) to prevent omitting entire sub-questions.
+  2. *Empirical Grounding:* Always pair memory models with foundational experiments (Baddeley dual-task; Loftus misinformation).
+  3. *Balance:* Never let a detailed structural description consume the entire word limit at the expense of the evaluation directive.
+- **Topper Skeleton (150 words):**
+  - *Part 1 (60w):* Baddeley & Hitch (1974) 4-component model + Shallice & Warrington KF patient dissociation.
+  - *Part 2 (70w):* Loftus & Palmer (1974) smash/hit paradigm -> reconstructive memory & schema integration.
+  - *Synthesis (20w):* Working memory executive load moderates susceptibility to misinformation vulnerability.
+- **Next-Attempt Drill (5 Min):** Write a 150-word answer specifically addressing Loftus's misinformation effect, citing IV/DV, quantitative speed estimates (`40.8 vs 31.8 mph`), and source-monitoring error.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"PSY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

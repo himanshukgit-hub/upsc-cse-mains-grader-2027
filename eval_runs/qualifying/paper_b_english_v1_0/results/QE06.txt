@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`pending - incomplete submission` = No; 3a=Yes, complete submission flag provided).
+- **4. Topic Match:** Asked=[Urban heat islands, causes, and passive cooling interventions] | Answer=[Urban heat islands, causes, and passive cooling interventions] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Passage Length:** 240 words
+- **Target Précis Length (`1/3rd`):** ~80 words (Acceptable range: 72 to 92 words)
+- **Candidate Word Count:** 118 words
+- **Word-Count Deviation:** $\frac{118 - 80}{80} \times 100 = +47.5\%$ (Severe overflow `> +15%`)
+- **Sub-Part Attempted:** Précis (1 item, 75M)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = Yes` (Candidate wrote 118 words against an 80-word target, representing a `+47.5%` overflow, and injected 1st-person personal opinion: *"In my opinion, we must stop..."*).
+  - `VerbatimLifting = No` (Paraphrased reasonably well, but failed word limit and tone constraints).
+  - `PervasiveGrammarErrors = No`
+  - `OmittedSubPart = No`
+  - **Active Cap:** **Guardrail 1 Triggered** -> **Hard Cap at `<= 26.0 / 75` (`<= 35%`)**.
+- **Final Score:** `24.0 / 75` (`BORDERLINE / FAIL` tier due to hard cap)
+- **Breakdown:** 
+  - Core Idea Retention: `9.0 / 25`
+  - Word-Limit Compliance (`1/3rd`): `2.0 / 15` (Severe overflow)
+  - Own Words & 3rd-Person Voice: `5.0 / 20` (Violated by 1st-person interjection)
+  - Coherence & Flow: `8.0 / 15`
+  - *Sum before cap:* `24.0 / 75`. *Capped at `<= 26.0 / 75`*. Final = **`24.0 / 75`**.
+- **Pitfall Tags:** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word Limit Violation:** The target was approximately 80 words (`1/3rd` of 240 words). Writing 118 words exceeds the acceptable ceiling (`~92 words`) by a wide margin, making this a summary rather than a concise précis.
+2. **Tone Violation (1st-Person):** The candidate explicitly wrote *"In my opinion, we must stop..."*. UPSC Paper B Q3 instructions strictly mandate a neutral, objective, 3rd-person reported voice. Injecting personal opinion or prescriptive first-person pronouns severely penalizes the précis.
+3. **Condensation Efficiency:** While the prose flows reasonably well, it retains too many granular details (such as mentioning elderly people and outdoor workers separately, and detailing specific air conditioner power usage) instead of synthesizing them under broader systemic impacts.
+
+---
+
+### 4. Corrected / Model Rewrite
+**Model Précis (~82 words):**
+> Dense urban infrastructure traps solar radiation, creating heat islands that impair nocturnal cooling and aggravate heat stress. Conventional planning exacerbates this through impervious surfaces and surging air-conditioning loads. Mitigating these risks requires integrated municipal measures, including reflective coatings, expanded tree canopies, moisture-retaining pavements, and zoning laws protecting water bodies and wind corridors. Such passive strategies effectively lower surface temperatures, curb energy consumption, and build urban climate resilience without imposing heavy fiscal burdens.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strictly adhere to the 1/3rd word limit:** Always calculate the target word count before drafting and edit aggressively to stay within $\pm 10\%$.
+  2. **Eliminate 1st and 2nd person pronouns:** Never use *"I"*, *"we"*, or *"you"*. Report the author's argument entirely in the 3rd-person.
+  3. **Omit personal commentary:** Do not add `"In my opinion"` or policy recommendations not contained in the source passage.
+- **5-Min Drill:** #1 Tag — `[Precis Word-Limit Overflow]`. Practice condensation drills by taking 300-word editorials and forcing yourself to summarize the core argument in exactly 100 words without losing structural cause-and-effect links.
+
+---
+
+JSON Math Check: Final_Score=24.0, Max=75 -> target_r=(24.0/75)*4 = 1.28
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.28},{"criterion":"accuracy","weight":20,"rating":1.28},{"criterion":"analysis","weight":25,"rating":1.28},{"criterion":"evidence","weight":15,"rating":1.28},{"criterion":"clarity","weight":10,"rating":1.28},{"criterion":"synthesis","weight":5,"rating":1.28}]}
+```

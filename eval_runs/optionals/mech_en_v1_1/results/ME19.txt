@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean transcript text provided (no illegible scans).
+- **Question Available:** Valid Question 6a (20M ideal Rankine cycle analysis).
+- **Complete Submission:** `3a: Yes`, `3b: Yes` (complete candidate answer provided).
+- **Topic Match & Fabrication Guard:** Asked: Ideal Rankine cycle state points, T-s diagram, work terms, efficiency, SSC. Answer: Complete and rigorous thermodynamic formulation. `Match=Yes`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section B (Power Plants / Thermodynamics).
+- **Topic:** Ideal Rankine Cycle Analysis (Steam Power Plant).
+- **Marks:** 20M.
+- **Directive:** Sketch T-s diagram, calculate pump work, turbine work, net work, thermal efficiency, and specific steam consumption (SSC).
+- **Sub-Parts / Requirements:** T-s diagram, $w_p$, $w_t$, $w_{\text{net}}$, $\eta_{\text{th}}$, SSC.
+- **Audit:** All state points, work equations, dryness fraction, efficiency, and SSC derived correctly with explicit SI units and physical sanity checks.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20` *(Tier 5: Topper Rigor)*
+- **Breakdown:** 
+  - Setup & T-s Diagram: `3.8 / 4.0`
+  - Pump & Turbine Enthalpies: `4.0 / 4.0`
+  - Net Work & Thermal Efficiency: `4.0 / 4.0`
+  - SSC & Physical Sanity Checks: `3.8 / 4.0`
+  - Presentation & Boxed Results: `3.4 / 4.0`
+- **Tags:** None (exemplary Topper solution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** The candidate correctly states steady-flow assumptions and sketches the T-s diagram description with numbered states 1-2-3-4 across the saturation dome.
+- **Pump & Turbine Calculations:** 
+  - $w_p = v_f(P_2 - P_1) = 0.00101 \times (3000 - 10) = 3.0199 \text{ kJ/kg}$ (exact unit conversion $\text{m}^3/\text{kg} \times \text{kPa} = \text{kJ/kg}$).
+  - $h_2 = h_1 + w_p = 191.81 + 3.02 = 194.83 \text{ kJ/kg}$.
+  - Dryness fraction $x_4 = (6.9212 - 0.6492) / 7.5009 = 0.83617$, yielding $h_4 = 2192.59 \text{ kJ/kg}$.
+  - $w_t = 3230.9 - 2192.59 = 1038.31 \text{ kJ/kg}$.
+- **Efficiency & SSC:** 
+  - $q_{\text{in}} = 3230.9 - 194.83 = 3036.07 \text{ kJ/kg}$.
+  - $\eta_{\text{th}} = 1035.29 / 3036.07 = 34.10\%$.
+  - $\text{SSC} = 3600 / 1035.29 = 3.477 \text{ kg/kWh}$.
+- **Sanity Checks:** Excellent inclusion of back-work ratio ($0.29\%$) and Carnot efficiency ceiling comparison ($52.62\% > 34.10\%$).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+The candidate's solution is complete and mathematically exact. No steps are missing.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain exact precision through intermediate steps.
+  2. Continue including back-work ratio and Carnot bounds as powerful physical checks.
+  3. Ensure explicit labeling of all axes on the T-s diagram sketch.
+- **Full-Marks Blueprint:** Flawless execution. State table + Mollier/T-s plot + explicit unit conversion + physical limits.
+- **5-Min Drill:** Practice rapid $v_f \Delta P$ unit conversions and dryness fraction interpolations under time pressure.
+
+---
+
+JSON Math Check: Final_Score=19.0, Max=20 -> target_r=(19.0/20)*4 = 3.80
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

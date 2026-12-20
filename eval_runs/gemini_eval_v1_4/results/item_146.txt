@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes. Question 8 is fully visible in images 01–02.
+3. **Complete Submission (`pending - incomplete submission`):** Yes. 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"...disadvantage leaves in hiring"`? Yes (concludes sub-part c).
+   - `3c.` `3a=Yes` and `3b=Yes` -> Pass.
+4. **Essay (`qualitative_only`):** No (GS-IV Ethics Case Study).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = [Megha's case study on menstrual taboos in Tadchiroli] | Image Answer Topic = [Megha's case study on menstrual taboos in Tadchiroli] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section B (Case Study)
+- **Topic:** Professional & Social Ethics: Megha's Dilemma on Menstrual Taboos (`'Kurma Ghars'`) in Tadchiroli
+- **Max Marks / Word Limit:** 20 Marks / 250–300 words
+- **Sub-Parts Answered:** (a) Course of action for Megha; (b) Ethical principles & methods; (c) Menstruation and human rights.
+- **Visual Audit & Presentation:** The candidate uses clean numbering and sub-headings corresponding directly to the question's sub-parts. Underlining is selective (~15%). However, the layout relies heavily on disjointed bullet lists rather than structured prose paragraphs or formal administrative case-study formatting.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.0 / 20** (Average Band)
+- **5-Dimension Breakdown:**
+  1. *Stakeholder & Context Mapping:* `2.0 / 4.0`
+  2. *Dilemma & Tension Framing:* `1.5 / 3.0`
+  3. *Objective Option Analysis:* `1.5 / 4.0`
+  4. *Phased, Lawful & Pragmatic Action:* `2.0 / 4.0`
+  5. *Ethical & Constitutional Justification:* `2.0 / 5.0`
+- **Pitfall Tags (`03`):** 
+  - `[Assertion Without Evidence]` (Lacks concrete statutory, health, or sociological anchors like NHFS data, menstrual hygiene schemes, or CEDAW)
+  - `[Sub-Part Ignored / Imbalanced]` (Treats sub-part (a) as a flat list of 6 isolated bullet points without a cohesive, phased outreach strategy)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate bypasses formal stakeholder and dilemma framing and jumps straight into sub-part (a), missing the foundational mapping of Megha's dual identity (insider-outsider sociology student vs. traditional community member).
+- **Sub-Part (a) — Course of Action:** Presents 6 points ranging from cognitive tools to involving parents. While well-intentioned, the points read like a disjointed brainstorm rather than a nuanced, non-confrontational sociological strategy (e.g., failing to suggest community health workers like ASHA/ANM or involving local school teachers).
+- **Sub-Part (b) — Ethical Principles:** Identifies relevant concepts (*Socratic method, prudence, constitutional morality, utilitarianism, justice*). However, the linkage to *how* these principles guide community engagement remains superficial. Citing the *Sabarimala case* under constitutional morality is a strong touch.
+- **Sub-Part (c) — Human Rights & Menstruation:** Correctly links menstruation to natural rights, equality (`Art. 14`), and equal opportunity (loss of schooling/employment). However, it misses global human rights instruments (e.g., CEDAW, UN Special Rapporteur on water and sanitation) and health dimensions (reproductive tract infections from unhygienic isolation huts).
+
+---
+
+### 4. Missed High-Yield Value Additions
+1. **Constitutional & Legal Anchors:** `Art. 14`, `15`, `21` (Right to Health, Dignity, and Clean Environment); *Sabarimala judgment (2018)* on constitutional morality overriding discriminatory religious customs.
+2. **Sociological & Public Health Data:** Citing NFHS-5 data on menstrual hygiene awareness in rural areas; recognizing *intersectional patriarchy* where even educated women internalize stigma.
+3. **Institutional & Scheme Support:** Leveraging national menstrual hygiene schemes ( MoHFW's Menstrual Hygiene Scheme via ASHAs), Self-Help Groups (JEEVIKA/DAY-NRLM), and adolescent health clubs (*Rastriya Kishor Swasthya Karyakram*).
+4. **Ethical Thinkers:** Gandhi's *constructive program* (*Rachnatmak Karyakram*) and Amartya Sen's *capability approach* (removing un-freedoms that restrict women's educational and economic potential).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Avoid Disjointed Lists:* Frame case-study answers in structured paragraphs or coherent, phased bullet points rather than standalone micro-bullets.
+  2. *Deepen Sociological Nuance:* Balance respect for traditional tribal autonomy (PESA/Fifth Schedule sensitivities) with uncompromising rejection of practices endangering health and dignity.
+  3. *Incorporate Institutional Mechanisms:* Always integrate grassroot functionaries (ASHA, Anganwadi, SHGs) and state schemes into action plans.
+- **Model Upgrade (Topper Skeleton for Sub-Part A):**
+  - *Phase 1 (Empathy & Dialogue):* Informal, empathetic conversations with peer groups and female elders in the family; listening to the historical/cultural rationale without immediate pushback.
+  - *Phase 2 (Educational & Scientific Outreach):* Conducting awareness camps with ASHA workers on reproductive health, showcasing how isolation in *kurma ghars* causes severe infections and academic dropouts.
+  - *Phase 3 (Institutional Catalysts):* Partnering with school teachers and panchayat leaders to build safe, hygienic sanitation facilities within households, quietly rendering isolation huts obsolete.
+- **Next-Attempt Drill (5 Min):** Rewrite sub-part (a) into a structured 3-tier strategy (Immediate/Family level → Medium/Community & Health Worker level → Long-term/Institutional & Infrastructure level) without losing the non-confrontational tone.
+
+JSON Math Check: Final_Score=9.0, Max=20 -> target_r=(9.0/20)*4 = 1.80
+
+```json
+{"status":"rated","paper":"GS-IV Case Study","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":1.8},{"criterion":"tension","weight":20,"rating":1.8},{"criterion":"option","weight":20,"rating":1.8},{"criterion":"decision","weight":20,"rating":1.8},{"criterion":"safeguard","weight":20,"rating":1.8}]}
+```

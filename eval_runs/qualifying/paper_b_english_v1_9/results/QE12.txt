@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`pass`).
+2. **Question Available:** Prompt clearly available (`pass`).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` (`pass`).
+4. **Topic Match:** Asked=Précis of urban heat islands passage | Answer=Précis of urban heat islands passage | Match=Yes (`pass`).
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (75 Marks)
+- **Original Passage Length:** 240 words
+- **Target Précis Length (`1/3rd`):** ~80 words (Acceptable range: 72 to 92 words)
+- **Candidate Word Count:** 95 words
+- **Word-Count Drift:** `95` vs target `80` (+18.75% drift — mild-to-moderate overflow, but under the +25% strict hard overflow threshold of >100 words).
+- **Voice & Perspective:** 3rd person maintained; zero 1st/2nd person pronouns.
+- **Copy-Paste Check:** Paraphrased in candidate's own words; zero verbatim sentence copying.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - `(a)` Minor word-count drift (`95 words` vs `80 words` target, leading to a slight +18.75% overshoot).
+  - `(b)` Missed the secondary point regarding municipal zoning reforms and wind corridors.
+  - `FlawsCount = 1`
+- **Active Cap:** `FlawsCount = 1` -> **Good** Band Cap (`<= 48.0 / 75`).
+- **Final Score:** `45.0 / 75`
+- **Breakdown:** 
+  - Core Idea Retention & Completeness: `15.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd`): `9.0 / 15.0`
+  - Own Words & Indirect 3rd-Person Voice: `13.0 / 20.0`
+  - Coherence, Flow & Grammar: `8.0 / 15.0`
+- **Pitfall Tags:** `[Precis Word-Limit Overflow]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Ideas:** The candidate correctly captures the primary cause of urban heat islands (concrete, asphalt, lack of trees), the resulting health and grid pressures, and the primary mitigation tools (reflective roofs, trees, permeable pavements). However, it omits the crucial concluding points on zoning reforms, water body protection, and natural wind corridors.
+- **Word-Count & Conciseness:** At 95 words, the response exceeds the strict 80-word `1/3rd` target by 15 words. Précis writing requires ruthless pruning of non-essential modifiers (e.g., *"due to the fact that"*, *"elderly people"*).
+- **Grammar & Flow:** The prose is grammatically sound, fluent, and strictly adheres to the 3rd-person past/present reported voice without any personal opinions.
+
+---
+
+### 4. Model Rewrite / Précis Anchor (~80 words)
+> Dense concrete, dark asphalt, and scarce vegetation create urban heat islands, impairing nocturnal cooling and straining power grids through excessive air-conditioning use. Conventional planning often exacerbates this vulnerability. Cities can mitigate these effects cost-effectively by adopting passive cooling strategies—such as reflective coatings, urban tree canopies, and permeable pavements—alongside zoning reforms that protect water bodies and preserve natural wind corridors, thereby enhancing long-term climate resilience. *(73 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Prune Wordiness:** Replace clunky transitional phrases like *"due to the fact that"* with concise equivalents like *"because"*.
+2. **Capture Holistic Scope:** Ensure all major pillars of the conclusion (such as zoning and wind corridors) are briefly synthesized rather than dropped.
+3. **Strict Grid Monitoring:** Practice counting boxes during drafting to remain strictly within the `T ± 10%` window.
+- **5-Min Drill:** `#1 Tag: [Precis Word-Limit Overflow]` — Practice reducing a 240-word passage to exactly 75–85 words without losing secondary structural reforms.
+
+---
+
+### JSON Math Check: Final_Score=45.0, Max=75 -> target_r=(45.0/75)*4 = 2.4
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

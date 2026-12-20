@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear. (`No`)
+2. **Question Available:** Yes, Question 1a (10 marks) from Mechanical Engineering Paper I (SOM — Principal Stresses & Mohr's Circle). (`No`)
+3. **Complete Submission:** Yes. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Gate 4 Fabrication Guard:** 
+   - Asked = [SOM Principal Stresses & Mohr's Circle, MECH-P1] | Answer = [Harappan urban planning, Citadel, Great Bath, drainage system] | Match = [No]
+   - Since `Match = No` (strictly unrelated academic subject / GS History), this is an **Off-Topic** submission.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH-P1, Section A (Mechanics & SOM)
+- **Topic:** Strength of Materials — Principal Stresses & Mohr's Circle
+- **Marks:** 10M
+- **Directive:** Determine principal stresses and maximum shear stress using Mohr's circle.
+- **FBD / Diagram & OCR Audit:** Zero engineering content, equations, or diagrams provided. The candidate answer is entirely unrelated Ancient Indian History / Art & Culture prose (Harappan urban planning).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` (Off-Topic Tier)
+- **Breakdown:** 
+  - Setup & Diagram: `0.0 / 2.0`
+  - Derivation & Governing Relations: `0.0 / 5.0`
+  - Numerical Calculation & SI Units: `0.0 / 2.0`
+  - Diagram / Dimensionless Check: `0.0 / 1.0`
+- **Tags:** `[Off-Topic / Irrelevant Subject]`, `[Zero Engineering Content]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** The candidate completely omitted the required Mohr's circle construction, coordinate axes ($\sigma, \tau$), center coordinates $C = (\frac{\sigma_x+\sigma_y}{2}, 0) = (50, 0)\text{ MPa}$, and radius $R = \sqrt{(\frac{\sigma_x-\sigma_y}{2})^2 + \tau_{xy}^2} = 50\text{ MPa}$.
+- **Derivation & Governing Relations:** No governing equations for principal stresses ($\sigma_{1,2} = \frac{\sigma_x+\sigma_y}{2} \pm R$) or maximum shear stress ($\tau_{\max} = R$) were written. Instead, a paragraph discussing Harappan civic governance was provided.
+- **Numerical Calculation & SI Units:** No calculations performed.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To solve this 10M SOM question correctly:
+1. **Given Data:** $\sigma_x = 80\text{ MPa}$, $\sigma_y = 20\text{ MPa}$, $\tau_{xy} = 40\text{ MPa}$.
+2. **Mohr's Circle Parameters:**
+   - Center of circle $C = \left(\frac{\sigma_x + \sigma_y}{2}, 0\right) = \left(\frac{80 + 20}{2}, 0\right) = (50, 0)\text{ MPa}$.
+   - Radius of circle $R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{\left(\frac{80 - 20}{2}\right)^2 + (40)^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$.
+3. **Principal Stresses:**
+   - $\sigma_1 = C + R = 50 + 50 = 100\text{ MPa}$ (Major principal stress).
+   - $\sigma_2 = C - R = 50 - 50 = 0\text{ MPa}$ (Minor principal stress).
+   - *Invariant Check:* $\sigma_1 + \sigma_2 = 100 + 0 = 100\text{ MPa} = \sigma_x + \sigma_y = 80 + 20 = 100\text{ MPa}$ (Verified).
+4. **Maximum Shear Stress:**
+   - $\tau_{\max} = R = 50\text{ MPa}$.
+5. **Mohr's Circle Sketch:** Draw $\sigma$-axis horizontally and $\tau$-axis vertically, plot points $A(80, 40)$ and $B(20, -40)$, draw circle of radius $50$ centered at $(50, 0)$, and clearly mark principal planes and $\tau_{\max}$.
+   - **Boxed Final Answer:** $\sigma_1 = 100\text{ MPa}$, $\sigma_2 = 0\text{ MPa}$, $\tau_{\max} = 50\text{ MPa}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure prompt-to-answer alignment before writing (do not paste General Studies or History notes into Mechanical Engineering Optional papers).
+  2. Always construct Mohr's circle with explicit center $C$ and radius $R$ before extracting principal stresses.
+  3. Box final numerical values with exact SI units (`MPa`).
+- **Full-Marks Blueprint:** Clean Mohr's circle diagram + center/radius formulas + step-by-step substitution + stress invariant check + boxed answers.
+- **5-Min Drill:** Practice 5 rapid Mohr's circle problems varying shear and normal stress signs to master sign conventions and quadrant placement without calculation errors.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.00
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

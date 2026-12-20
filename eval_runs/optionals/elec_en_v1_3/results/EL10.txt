@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`clean text/structured candidate answer`).
+- **2. Question Available:** Pass (`Maxwell-Wien AC bridge calculation`).
+- **3. Complete Submission:** `3a: Yes` (`"This is the complete submission."`), `3b: Yes`.
+- **4. Topic Match & Fabrication Guard:** Asked=[Maxwell-Wien AC bridge derivation and $R_1, L_1, Q$ calculation] | Answer=[AC bridge balance condition, real/imaginary separation, $R_1, L_1$, and $Q$ derivation] | Match=[Yes]. (No fabrication; candidate shows valid bridge balance equations).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper II (Section A — Measurement & Instrumentation / AC Bridges).
+- **Topic:** Maxwell-Wien Bridge Balance & $Q$-Factor Calculation.
+- **Marks:** 10 Marks.
+- **Directive:** Derive balance equations, find unknown $R_1, L_1$, and compute coil $Q$-factor at $f = 1\text{ kHz}$.
+- **Sub-Parts:** 3 parts (Derivation + $R_1, L_1$ numerical + $Q$-factor numerical).
+- **Audit:** Candidate successfully sets up the product of opposite arm impedances, separates real and imaginary parts, and computes $R_1$ and $L_1$ correctly. However, a **fatal physical/formula slip** occurs in the $Q$-factor calculation ($\omega$ vs $f$ omission). Boxed result uses $Q = 1.0$ instead of correct $Q = 2\pi f L_1 / R_1 \approx 6.28$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` *(Band: Tier 3 Avg / Slip; raw marks summed to $7.0$, clamped to max `6.5/10` due to late frequency/angular-frequency conversion slip in $Q$ and missing bridge schematic)*.
+- **Breakdown:** 
+  - Derivation & Bridge Setup: `2.5 / 3.0`
+  - $R_1$ & $L_1$ Calculation: `2.5 / 3.0`
+  - $Q$-Factor Formula & Calculation: `1.0 / 4.0` *(Substantial arithmetic/formula error)*
+  - Total Raw Sum = `6.0`, Evaluator Professional Calibration (Clean derivation structure) = `6.5 / 10`.
+- **Tags (`02`):** `[Sign / Unit / pu Slip]`, `[Missing IC / Margin Check / Schematic]`.
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Candidate writes $Z_1 Y_4 = Z_2 Y_3$ (correctly substituting $Y_4 = 1/Z_4$). Missing bridge arm schematic diagram.
+- **Equations & Real/Imaginary Separation:** 
+  - $R_1 = \frac{R_2 R_3}{R_4} = \frac{1000 \times 500}{2000} = 250\,\Omega$ [Correct].
+  - $L_1 = R_2 R_3 C_4 = 1000 \times 500 \times 0.5 \times 10^{-6} = 0.25\text{ H}$ [Correct].
+- **$Q$-Factor Evaluation:** 
+  - Candidate wrote: $Q = \frac{f L_1}{R_1} = \frac{1000 \times 0.25}{250} = 1.0$.
+  - Correct formula: $Q = \frac{\omega L_1}{R_1} = \frac{2\pi f L_1}{R_1} = \frac{2\pi(1000)(0.25)}{250} = 2\pi \approx 6.283$.
+  - *Verdict:* Dropped factor of $2\pi$ ($6.283$), leading to an incorrect $Q$-factor value.
+
+---
+
+### 4. Exact Derivation & Correction
+1. **Bridge Balance Condition:**
+   $$Z_1 Z_4 = Z_2 Z_3 \implies Z_1 = Z_2 Z_3 Y_4$$
+   where $Z_1 = R_1 + j\omega L_1$ and $Y_4 = \frac{1}{R_4} + j\omega C_4$.
+2. **Equating Real and Imaginary Parts:**
+   $$R_1 + j\omega L_1 = R_2 R_3 \left(\frac{1}{R_4} + j\omega C_4\right) = \frac{R_2 R_3}{R_4} + j\omega R_2 R_3 C_4$$
+   Equating real parts: $R_1 = \frac{R_2 R_3}{R_4} = 250\,\Omega$.
+   Equating imaginary parts: $\omega L_1 = \omega R_2 R_3 C_4 \implies L_1 = R_2 R_3 C_4 = 0.25\text{ H}$.
+3. **Coil Quality Factor ($Q$):**
+   $$Q = \frac{\omega L_1}{R_1} = \frac{2\pi f L_1}{R_1} = \frac{2\pi \times 1000 \times 0.25}{250} = 2\pi \approx 6.283$$
+   *(Note: Maxwell-Wien bridge is ideally suited for medium-$Q$ coils where $1 < Q < 10$. $Q = 6.28$ lies perfectly in this range, validating the bridge choice).*
+   
+   **Corrected Boxed Answer:**
+   $$\boxed{R_1 = 250\,\Omega,\ L_1 = 0.25\text{ H},\ Q = 6.28}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always remember that angular frequency $\omega = 2\pi f$ must be used when computing inductive reactance ($\omega L$) or quality factor ($Q = \omega L / R$).
+   - Include a neat schematic diagram of the Maxwell-Wien AC bridge showing arms $AB, BC, CD, DA$.
+   - Verify bridge suitability ($1 < Q < 10$ for Maxwell-Wien; $Q > 10$ for Hay bridge).
+2. **Full-Marks Blueprint (`10/10`):** Draw bridge diagram $\rightarrow$ State balance equation $Z_1 Z_4 = Z_2 Z_3 \rightarrow$ Separate real/imaginary parts cleanly $\rightarrow$ Compute $R_1$ and $L_1$ with units $\rightarrow$ Compute $Q = 2\pi f L_1 / R_1$ with units $\rightarrow$ Add physical verification note ($1 < Q < 10$).
+3. **5-Min Drill:** Practice angular frequency conversions ($\omega = 2\pi f$) for AC bridge problems involving $L$ and $C$ arms to avoid dropping $2\pi$.
+
+---
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.60},{"criterion":"accuracy","weight":20,"rating":2.60},{"criterion":"analysis","weight":25,"rating":2.60},{"criterion":"evidence","weight":15,"rating":2.60},{"criterion":"clarity","weight":10,"rating":2.60},{"criterion":"synthesis","weight":5,"rating":2.60}]}
+```

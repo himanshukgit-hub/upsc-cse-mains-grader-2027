@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (`not available`? No).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states *"This is the complete submission."*).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Why early river-valley civilizations developed centralized administrative systems] | Answer=[Candidate explains monsoon floods, lack of individual household capacity, and emergence of centralized authorities] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0 Marks`
+- **Candidate Word Count:** `56 words` (Optimal for a 15-mark reading comprehension question targeting `60–90 words`).
+- **Sub-Parts Attempted:** 1 / 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = No` (Candidate successfully rephrases the core points: *"unpredictable floods every year"*, *"had to coordinate canals"*, *"Individual households could not manage the labour"*, *"centralized authorities came up"*).
+  - `PervasiveGrammar = No` (Grammar and syntax are sound, with only minor stylistic looseness like *"came up"* instead of *"emerged"*).
+  - `OmittedSubPart = No`
+  - `Tier = Good / Solid`
+- **Active Cap:** None (No hard guardrails triggered; scored on standard rubric).
+- **Final Score:** **`10.0 / 15`** (`Good` / `Solid Qualified`)
+- **Breakdown:** 
+  - Comprehension & Accuracy: `4.5 / 6.0`
+  - Paraphrasing (Own Words): `3.0 / 4.5`
+  - Grammar & Clarity: `2.0 / 3.0`
+  - Conciseness & Focus: `0.5 / 1.5`
+- **Tags (`02`):** `[]` (Clean response, no severe penalties).
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension & Accuracy:** The candidate correctly identifies the two primary drivers mentioned in the text: the physical challenges of annual floods requiring coordinated infrastructure (canals, storage, embankments) and the inability of isolated households to mobilize labor or resolve water disputes.
+- **Paraphrasing (Own Words):** Good effort at rephrasing. Phrases like *"faced unpredictable floods every year"*, *"had to coordinate"*, and *"on their own"* effectively avoid verbatim copying while retaining strict fidelity to the source passage.
+- **Grammar & Clarity:** The sentences are grammatically complete and easy to follow. However, the phrasal verb *"came up"* is slightly informal for a formal UPSC Civil Services evaluation; *"arose"*, *"emerged"*, or *"evolved"* would be more appropriate register.
+- **Conciseness & Focus:** At `56 words`, the answer is concise and directly addresses the question without unnecessary padding or external information.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate Original:** *"Early river-valley settlements faced unpredictable floods every year, so they had to coordinate canals, grain storage, and embankments. Individual households could not manage the labour needed or settle water disputes on their own, so centralized authorities came up to enforce rules for everyone."*
+- **Refined Polish (Distinction Level, ~42 words):** *"Erratic river flooding necessitated shared infrastructure—such as canals, embankments, and granaries—whose scale exceeded household capacity. Centralized governance therefore evolved to coordinate communal labour, arbitrate water-allocation disputes, and enforce collective rules."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Elevate Lexical Register:** Replace conversational verbs like *"came up"* with formal equivalents (*"emerged"*, *"evolved"*, or *"instituted"*).
+2. **Tighten Linkage:** Use tighter transitional connectors (e.g., *"consequently"*, *"therefore"*) to elevate the academic tone of the response.
+3. **Precision in Vocabulary:** Ensure nouns and modifiers match the formal socio-economic register of UPSC passages.
+
+- **5-Min Drill (#1 Tag):** *Paraphrasing Practice* — Take 3 sentences from any standard editorial, underline key verbs and nouns, and rewrite them entirely using synonyms without altering the core meaning or introducing outside opinions.
+
+---
+
+JSON Math Check: Final_Score=10.0, Max=15 -> target_r=(10.0/15)*4 = 2.67
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

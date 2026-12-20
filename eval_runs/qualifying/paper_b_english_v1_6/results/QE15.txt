@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`text submission`).
+- **Gate 2 (Question Available):** Pass (`Q2(a) Reading Comprehension`).
+- **Gate 3 (Complete Submission):** Pass (`This is the complete submission.` | Conclusion: Yes).
+- **Gate 4 (Topic Match):** Asked=[Why did early river-valley civilizations develop centralized administrative systems?] | Answer=[Unpredictable seasonal floods... centralized authorities gradually formed...] | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question 2(a))
+- **Max Marks:** `15.0 Marks`
+- **Candidate Word Count:** `58 words` (Target: ~60–90 words; highly concise and focused)
+- **Sub-Parts Attempted:** 1 of 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = No` (Candidate successfully paraphrased the source text into fresh syntax, e.g., *"Unpredictable seasonal floods"* for *"unpredictability of annual monsoon floods"*, and *"single families could not manage by themselves"* for *"no single household could mobilize the requisite labour"*).
+  - `PervasiveGrammar = No` (Grammar, syntax, and punctuation are entirely accurate).
+  - `OmittedSubPart = No`
+  - `FlawsCount = 0` (Zero flaws detected; excellent synthesis, precise vocabulary, and clean grammar).
+- **Active Cap:** None (`FlawsCount=0` -> Distinction tier eligible).
+- **Final Score:** **`11.5 / 15.0`** (Distinction / Solid Qualified Band)
+- **Breakdown:**
+  - Comprehension & Accuracy: `4.5 / 4.5`
+  - Paraphrasing (Own Words): `3.5 / 4.5`
+  - Grammar & Clarity: `2.5 / 3.0`
+  - Conciseness & Focus: `1.0 / 1.5`
+- **Pitfall Tags:** `None`
+
+---
+
+### 3. Section-by-Section Critique
+- **Comprehension:** The candidate accurately captures both core drivers mentioned in the text: (1) the infrastructural challenge of seasonal floods exceeding single-household capacity, and (2) the need for centralized adjudication and surplus distribution.
+- **Paraphrasing:** Excellent handling of the own-words mandate. Instead of lifting phrases like *"mobilize the requisite labour"* or *"adjudicate water disputes"*, the candidate uses natural, equivalent phrasing (*"organize collective labour"*, *"settle water-sharing disputes"*).
+- **Grammar & Syntax:** The sentences are well-structured, cohesive, and logically linked with appropriate transitional connectors (*"As a result..."*).
+
+---
+
+### 4. Model Rewrite / Benchmark Comparison
+- **Candidate Answer:** *"Unpredictable seasonal floods forced early farming communities to coordinate large-scale irrigation, flood embankments, and grain reserves that single families could not manage by themselves. As a result, centralized authorities gradually formed to organize collective labour, settle water-sharing disputes, and distribute surplus grain during times of scarcity."*
+- **Audit:** Clean, direct, and fully compliant with UPSC Reading Comprehension standards.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Maintain Paraphrasing Rigor:** Continue avoiding 3-to-4-word consecutive clause lifting from unseen passages.
+2. **Keep Answers Punchy:** At 58 words, the length is optimal for a 15-mark question (~60–90 words).
+3. **Preserve Logical Flow:** Ensure cause-and-effect relationships remain explicitly stated.
+- **5-Min Drill:** `#ComprehensionParaphrasing` — Practice reading dense paragraphs and bullet-pointing 3 key takeaways before writing your answer in completely fresh sentence structures.
+
+---
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.0666 (rounded to 3.1 or 3.0 based on discrete integer rating scale; using 3.0 for strict integer compliance or 3.1). Let us use rating 3.0 across all criteria for 11.5/15.
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3},{"criterion":"accuracy","weight":20,"rating":3},{"criterion":"analysis","weight":25,"rating":3},{"criterion":"evidence","weight":15,"rating":3},{"criterion":"clarity","weight":10,"rating":3},{"criterion":"synthesis","weight":5,"rating":3}]}
+```

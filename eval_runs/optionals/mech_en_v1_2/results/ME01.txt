@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text. (`Pass`)
+2. **Question Available:** Question 1a (10 Marks) is clearly available. (`Pass`)
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`Pass`)
+4. **Topic Match & Fabrication Guard:** 
+   - Asked: `SOM / Principal Stresses & Mohr's Circle (sigma_x = 80 MPa, sigma_y = 20 MPa, tau_xy = 40 MPa)`
+   - Answer: `Urban planning of Harappan cities, Mohenjo-daro, Citadel, Great Bath, Lower Town, orthogonal grid, baked bricks.`
+   - **Match = No** (Completely unrelated academic subject: History / Ancient Indian Archaeology instead of Mechanical Engineering SOM).
+   - **Trigger Off-Topic Protocol:** Immediate disqualification of score (`Final Score: 0 / 10`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I (Section A — Mechanics & SOM)
+- **Topic:** Strength of Materials — Principal Stresses & Mohr's Circle
+- **Marks:** `10M`
+- **Directive:** Determine principal stresses and maximum shear stress using Mohr's circle.
+- **Sub-Parts:** Principal stresses ($\sigma_1, \sigma_2$) and Maximum shear stress ($\tau_{\max}$).
+- **Audit:** Candidate answer is completely off-topic (History/Ancient Civilization instead of Mechanical Engineering SOM). No FBD, no Mohr's circle, no stress equations, and zero mechanical calculations provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic Tier)*
+- **Breakdown:** `Demand: 0.0 | Accuracy: 0.0 | Analysis: 0.0 | Evidence: 0.0 | Clarity: 0.0 | Synthesis: 0.0`
+- **Tags:** `[Off-Topic / Zero]`, `[Subject Mismatch]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** Completely missing. No reference to normal/shear stress axes ($\sigma$-$\tau$), coordinate system, or Mohr's circle construction.
+- **Derivation, Signs & Units:** No governing equations for principal stresses ($\sigma_{1,2} = \frac{\sigma_x+\sigma_y}{2} \pm \sqrt{(\frac{\sigma_x-\sigma_y}{2})^2 + \tau_{xy}^2}$) or maximum shear stress ($\tau_{\max} = R$).
+- **Dimensionless / Limit & Sub-Part Check:** Both sub-parts omitted due to answering an entirely different optional subject.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To solve the asked question for a machine element with $\sigma_x = 80\text{ MPa}$, $\sigma_y = 20\text{ MPa}$, and $\tau_{xy} = 40\text{ MPa}$:
+1. **Center of Mohr's Circle ($C$):**
+   $$\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2} = \frac{80 + 20}{2} = 50\text{ MPa},\quad C = (50, 0)$$
+2. **Radius of Mohr's Circle ($R$):**
+   $$R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{\left(\frac{80 - 20}{2}\right)^2 + (40)^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$$
+3. **Principal Stresses ($\sigma_1, \sigma_2$):**
+   $$\sigma_1 = \sigma_{\text{avg}} + R = 50 + 50 = 100\text{ MPa}$$
+   $$\sigma_2 = \sigma_{\text{avg}} - R = 50 - 50 = 0\text{ MPa}$$
+4. **Maximum Shear Stress ($\tau_{\max}$):**
+   $$\tau_{\max} = R = 50\text{ MPa}$$
+5. **Boxed Final Answer:**
+   $$\boxed{\sigma_1 = 100\text{ MPa},\ \sigma_2 = 0\text{ MPa},\ \tau_{\max} = 50\text{ MPa}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Verify question paper numbering before attempting answers to avoid catastrophic subject mismatch.
+  2. Always construct Mohr's circle with explicit axes ($\sigma$ horizontal, $\tau$ vertical) showing center $C$ and radius $R$.
+  3. State SI units (`MPa`) and box final numerical answers clearly.
+- **Full-Marks Blueprint:** Clean Mohr's circle sketch $\rightarrow$ Center & Radius formulation $\rightarrow$ Principal stress calculation $\rightarrow$ Max shear stress verification via stress invariants ($\sigma_1+\sigma_2 = \sigma_x+\sigma_y = 100\text{ MPa}$) $\rightarrow$ Boxed results.
+- **5-Min Drill:** Practice 5 rapid Mohr's circle problems involving combined axial and shear loading to build procedural fluency under exam time constraints.
+
+---
+
+JSON Math Check: Final_Score=0.0, Max=10 -> target_r=(0.0/10)*4 = 0.00
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

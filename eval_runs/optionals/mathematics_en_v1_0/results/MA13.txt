@@ -1,0 +1,80 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — transcribed text is completely clear and readable. (`No`)
+2. **Question Available (`unresolved - missing question`):** No — candidate prompt and solution text are fully provided. (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** Yes — prompt states *"This is the complete submission"* and the candidate answer concludes with the final verified value. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `Verify Lagrange's Mean Value Theorem for f(x) = x(x-1)(x-2) on [0, 1/2]`
+   - Answer = `LMVT setup, derivative, secant slope, quadratic equation, root selection in (0, 1/2)`
+   - Match = `Yes`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Mathematics Paper I, Section A (Calculus / Real Analysis).
+- **Topic:** Rolle's Theorem & Lagrange's Mean Value Theorem (LMVT).
+- **Marks:** `10M`.
+- **Directive:** Verify Lagrange's Mean Value Theorem.
+- **Sub-Parts:** Single continuous derivation with interval check.
+- **Audit:** Clean algebraic expansion, correct endpoint evaluation, accurate quadratic formula application, explicit numerical domain check ($c_2 \in (0, 1/2)$). Boxed final answer present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` (Topper Tier)
+- **Step-Marking Breakdown:**
+  - Hypothesis & Continuity/Differentiability Setup: `2.0 / 2.0`
+  - Derivative & Secant Slope Computation: `3.0 / 3.0`
+  - Quadratic Equation & Root Derivation: `3.0 / 3.0`
+  - Domain Verification & Final Conclusion: `1.5 / 2.0` *(minor deduction for omitting explicit statement of hypotheses: continuity on closed $[0, 1/2]$ and differentiability on open $(0, 1/2)$)*
+- **Active Tags:** `[Missing Hypothesis / Domain Check]` *(minor note: candidate mentioned the interval for $c$ but omitted explicit citation of polynomial continuity/differentiability hypotheses).*
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** $f(x) = x^3 - 3x^2 + 2x$ is a polynomial function. Polynomials are continuous everywhere on $\mathbb{R}$ and differentiable everywhere on $\mathbb{R}$. Therefore, $f(x)$ is continuous on $[0, 1/2]$ and differentiable on $(0, 1/2)$, satisfying all hypotheses of LMVT. *(Candidate applied the theorem correctly but did not explicitly state the continuity and differentiability conditions).*
+- **Derivation & Calculation Check:**
+  - $f(0) = 0$ [Correct]
+  - $f(1/2) = \frac{1}{2}(\frac{-1}{2})(\frac{-3}{2}) = \frac{3}{8}$ [Correct]
+  - Secant slope: $\frac{f(1/2) - f(0)}{1/2 - 0} = \frac{3/8}{1/2} = \frac{3}{4}$ [Correct]
+  - Derivative: $f'(x) = 3x^2 - 6x + 2$ [Correct]
+  - Equation: $3c^2 - 6c + 2 = \frac{3}{4} \implies 12c^2 - 24c + 5 = 0$ [Correct]
+  - Roots: $c = \frac{24 \pm \sqrt{576 - 4(12)(5)}}{24} = \frac{24 \pm \sqrt{576 - 240}}{24} = \frac{24 \pm \sqrt{336}}{24} = 1 \pm \frac{\sqrt{21}}{6}$ [Correct]
+- **Boundary & Domain Check:**
+  - $\sqrt{21} \approx 4.58257$
+  - $c_1 = 1 + \frac{4.5826}{6} = 1 + 0.7638 = 1.7638 \notin (0, 1/2)$ [Discarded correctly]
+  - $c_2 = 1 - \frac{4.5826}{6} = 1 - 0.7638 = 0.2362 \in (0, 1/2)$ [Verified correctly]
+
+---
+
+### 4. Exact Correct Derivation / Complete Structure
+To achieve absolute 10/10 perfection without any minor hypothesis deduction, structure the proof as follows:
+
+1. **State Hypotheses explicitly:** 
+   - *"Since $f(x) = x(x-1)(x-2) = x^3 - 3x^2 + 2x$ is a polynomial function, it is continuous on $[0, 1/2]$ and differentiable on $(0, 1/2)$. Thus, Lagrange's Mean Value Theorem is applicable."*
+2. **Compute Endpoint Values:**
+   - $f(0) = 0$, $f(1/2) = 3/8$.
+3. **Apply LMVT Formula:**
+   - $\exists c \in (0, 1/2)$ such that $f'(c) = \frac{f(1/2) - f(0)}{\frac{1}{2} - 0} = \frac{3}{4}$.
+4. **Solve Quadratic:**
+   - $3c^2 - 6c + 2 = \frac{3}{4} \implies 12c^2 - 24c + 5 = 0$.
+   - $c = \frac{24 \pm \sqrt{336}}{24} = 1 \pm \frac{\sqrt{21}}{6}$.
+5. **Select Valid Root:**
+   - Since $c_2 = 1 - \frac{\sqrt{21}}{6} \approx 0.2362 \in (0, 1/2)$, LMVT is verified. $\blacksquare$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Explicit Hypothesis Mention:** Always write *"Since $f(x)$ is a polynomial, it is continuous on $[a,b]$ and differentiable on $(a,b)$"* before applying LMVT or Rolle's theorem.
+2. **Exact Radical Form Retention:** Retain exact radical form $1 - \frac{\sqrt{21}}{6}$ alongside decimal approximations.
+3. **Boxed Conclusion:** Clearly enclose the final verified value of $c$ in a rectangular box.
+
+- **Full-Marks Blueprint:** Hypothesis check $\to$ Endpoint evaluation $\to$ Derivative formula setup $\to$ Quadratic reduction $\to$ Root interval testing $\to$ Boxed exact result.
+- **Next-Attempt Drill (5 Min):** Verify LMVT for $f(x) = \sin x$ on $[0, \pi/2]$ and explicitly state the continuity and differentiability justifications on the closed and open intervals.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

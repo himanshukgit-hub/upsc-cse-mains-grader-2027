@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `Pass` (Plain text input provided).
+2. **Question Available:** `Pass` (Valid Q3 Précis prompt and passage provided).
+3. **Complete Submission:** `Pass` (3a: Yes, 3b: Yes).
+4. **Topic Match:** Asked=Précis of passage on public libraries in the digital era | Answer=Précis of passage on public libraries in the digital era | **Match=Yes**.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing
+- **Max Marks:** 75 Marks
+- **Original Passage Word Count:** 240 words
+- **Target Précis Word Count (`1/3rd`):** ~80 words (Acceptable range: 72 to 88 words)
+- **Candidate Précis Word Count:** 81 words
+- **Word-Count Deviation:** $81 - 80 = +1.25\%$ (Well within the ideal `T ± 10%` zone; **No Word-Limit Overflow**).
+- **Voice & POV Check:** 3rd-person maintained; zero 1st/2nd person pronouns (`I`, `we`, `you`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste`: `No` (Word count is 81 words, exactly on target; however, examine sentence overlap and condensation quality).
+  - `VerbatimLifting`: **`Yes`** (The candidate has copy-pasted or very closely mirrored multiple full sentences almost word-for-word from the original passage: e.g., *"Public libraries in the digital era are evolving from quiet repositories of printed books into vibrant community learning hubs"*, *"Millions of citizens still lack reliable broadband..."*, *"Modern municipal libraries bridge this divide..."*, *"However, chronic underfunding..."*). Précis writing requires **synthesis and paraphrasing in one's own words**, not stringing together copied sentences from the source text.
+  - `PervasiveGrammar`: `No` (Grammar and syntax of the copied sentences are correct, but original synthesis is absent).
+  - `OmittedSubPart`: `No`
+  - `Tier`: `Average` (Due to heavy reliance on verbatim copying/patchwork of source sentences rather than true own-words condensation).
+  
+- **Active Cap:** Précis copy-paste / patchwork penalty applies. Max score restricted to **Average / Borderline band (`27.0 – 37.0 / 75`)**.
+- **Final Score:** **`33.0 / 75`** (Average Band)
+- **Breakdown:**
+  - Core Idea Retention (Captures main points): `14.0 / 25.0`
+  - Word-Limit Compliance (`~80w` target achieved): `14.0 / 15.0`
+  - Own Words & 3rd-Person Voice (Failed own-words mandate due to verbatim sentence lifting): `3.0 / 20.0`
+  - Coherence & Grammar (Smooth flow of copied sentences): `2.0 / 15.0`
+- **Tags (`02`):** `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Idea & Length:** The candidate correctly identified the central theme (digital evolution of public libraries, community role, funding challenges, and need for renewal) and hit the exact word-count target (81 words).
+- **The Copy-Paste Flaw:** In précis writing, UPSC penalizes stringing together verbatim sentences from the source passage. By copying entire clauses like *"Public libraries in the digital era are evolving from quiet repositories..."* and *"Modern municipal libraries bridge this divide..."*, the candidate fails to demonstrate genuine synthesis and condensation skills. A proper précis must rewrite the core arguments using fresh, concise phrasing.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Précis (`78 words`):**
+  > Transforming from quiet book repositories into vibrant digital learning hubs, modern municipal libraries provide essential broadband, study spaces, and educational workshops to underserved citizens. Beyond offering equitable civic spaces, these institutions face severe threats from underfunding, outdated collections, and restricted hours. Sustained municipal investment, professional staffing, and school collaborations are vital to ensure libraries remain accessible knowledge commons rather than commercialized commodities.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy-paste sentences:** Always read the passage, close it, and rewrite the core ideas entirely in your own vocabulary.
+  2. **Condense details:** Group secondary points (broadband, study spaces) into broader concepts (equitable public access).
+  3. **Maintain flow:** Ensure that when linking ideas, the transitions are built by your own syntax, not borrowed verbatim.
+- **5-Min Drill (#1 Tag):** `[Precis Copy-Paste / 1st-Person]` — Practice taking a 300-word editorial and reducing it to 100 words using synonyms and altered sentence structures without looking at the original text.
+
+---
+
+JSON Math Check: Final_Score=33.0, Max=75 -> target_r=(33.0/75)*4 = 1.76
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.76},{"criterion":"accuracy","weight":20,"rating":1.76},{"criterion":"analysis","weight":25,"rating":1.76},{"criterion":"evidence","weight":15,"rating":1.76},{"criterion":"clarity","weight":10,"rating":1.76},{"criterion":"synthesis","weight":5,"rating":1.76}]}
+```

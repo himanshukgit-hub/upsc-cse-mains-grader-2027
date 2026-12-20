@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No — typed submission).
+2. **Question Available (`unresolved - missing question`):** No (Prompt and prompt text are fully available).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, complete ~600-word essay provided).
+4. **Topic Match (`off_topic`):** `Asked=['Artificial Intelligence and the Future of Employment in India'] | Answer=['Artificial intelligence has moved rapidly...'] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Word Count:** 527 words (Target: ~600 words; slightly under-length by ~70 words, but well-structured and substantive).
+- **Sub-Parts Attempted:** Single essay prompt fully addressed in continuous prose paragraphs.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=[N/A]` | `Q3_Overflow>25%=[N/A]`
+- **Observed Flaws:**
+  1. *Length / Depth:* Word count is ~527 words (slightly below the 540–660 ideal band for a 100M essay, though not severely short under Guardrail 4).
+  2. *Nuance:* Economic analysis is strong, but legal liability/copyright issues regarding AI training data could have been touched upon.
+  - **FlawsCount = 1** (Minor word count drift/conciseness clamp).
+- **Final Score:** **`60.0 / 100`** (`Good` band, capped at `<= 60/100` due to `FlawsCount = 1`).
+- **Breakdown:**
+  - Demand & Relevance (25M): `18.0 / 25`
+  - Structure & Coherence (20M): `13.5 / 20`
+  - Grammar, Syntax & Mechanics (30M): `22.5 / 30`
+  - Vocabulary & Register (15M): `11.0 / 15`
+  - Depth & Examples (10M): `5.0 / 10`
+- **Tags:** `[None — High-quality professional prose with minor length/depth trim]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent hook connecting technological evolution to India's demographic and digital reality. Sets a clear thesis on task automation versus institutional transition.
+- **Body Paragraphs:** Smooth transitions exploring task displacement in IT-BPM, skill polarization, formalization of the informal sector through vernacular voice tools, and regulatory frameworks. The syntax is clean, varied, and sophisticated.
+- **Grammar & Mechanics:** Virtually zero subject-verb agreement or tense errors. Collocations such as *"skill polarization"*, *"micro-credentialing"*, and *"vernacular voice interfaces"* demonstrate a strong formal register.
+- **Conclusion:** Decisive and forward-looking, neatly tying together human adaptability and public policy.
+
+---
+
+### 4. Corrected / Model Rewrites
+*No major structural rewrites needed; the submission is of high quality. A minor expansion in body paragraph 3 to reach ~580 words would elevate it into the Distinction band (`63–75M`).*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Expand Word Count:** Aim closer to 570–600 words to ensure complete development of arguments without feeling truncated.
+2. **Deepen Policy Specifics:** Mention specific institutional mechanisms like NITI Aayog's National Strategy for AI or digital public infrastructure (DPI) frameworks.
+3. **Maintain Paragraph Balance:** Ensure body paragraphs are relatively even in length to sustain visual and logical flow.
+
+- **5-Min Drill (#1 Tag):** *Always ensure the essay touches upon institutional accountability and ethical guardrails when discussing disruptive technologies.*
+
+---
+
+JSON Math Check: Final_Score=60.0, Max=100 -> target_r=(60.0/100)*4 = 2.4
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

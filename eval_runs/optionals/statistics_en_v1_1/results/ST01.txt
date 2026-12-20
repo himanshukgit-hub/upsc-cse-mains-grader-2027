@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear (`No`).
+2. **Question Available:** Available (`No`).
+3. **Complete Submission:** `"This is the complete submission."` = Yes (`3a=Yes`, `3b=Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - **Asked:** Chebychev's inequality proof and WLLN deduction for i.i.d. random variables (Statistics Optional Paper I).
+   - **Answer:** Gupta Empire's provincial administration (Bhuktis, Uparikas, Vishayas, Land grants, Agrahara).
+   - **Match:** `No` (Unrelated academic subject — History).
+   - **Action:** Trigger off-topic protocol (`Final Score: 0 / 10`), skip detailed steps, emit ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper I, Section A (Probability & Limit Theorems)
+- **Topic:** Chebychev's Inequality & WLLN
+- **Marks:** 10 Marks
+- **Sub-Parts:** 2 parts (State & prove Chebychev's inequality; Deduce WLLN)
+- **Table/OCR Audit:** Entirely off-topic response pertaining to Ancient Indian History.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`0.0 / 10`** (Band: Off-Topic / Zero | Match=No)
+- **Breakdown:** Demand: `0/10` | Accuracy: `0/10` | Derivation/Rigor: `0/10`
+- **Pitfall Tags:** `[Off-Topic / Unrelated Subject]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Candidate Submission Analysis:** The candidate has completely missed the statistical question on Chebychev's inequality and WLLN, submitting an essay on the administrative structure and land grant system of the Gupta Empire (History Optional topic). 
+- **Mathematical & Statistical Rigor:** Absent. No probability theory, expectations, variances, or limit theorems are present.
+
+---
+
+### 4. Exact Derivation / Model Solution (Required Standard)
+1. **Chebychev's Inequality:** Let $X$ be a random variable with finite mean $E[X] = \mu$ and finite variance $\text{Var}(X) = \sigma^2 < \infty$. For any $\epsilon > 0$:
+   $$P(|X - \mu| \ge \epsilon) \le \frac{\sigma^2}{\epsilon^2}$$
+   *Proof:* Using Markov's inequality for the non-negative random variable $Y = (X-\mu)^2$:
+   $$P(|X-\mu| \ge \epsilon) = P((X-\mu)^2 \ge \epsilon^2) \le \frac{E[(X-\mu)^2]}{\epsilon^2} = \frac{\sigma^2}{\epsilon^2}$$
+2. **Deduction of WLLN (Chebychev's Form):** Let $X_1, X_2, \dots, X_n$ be i.i.d. random variables with common mean $\mu$ and finite variance $\sigma^2 < \infty$. Let $\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i$. Then $E[\bar{X}_n] = \mu$ and $\text{Var}(\bar{X}_n) = \frac{\sigma^2}{n}$. Applying Chebychev's inequality to $\bar{X}_n$:
+   $$P(|\bar{X}_n - \mu| \ge \epsilon) \le \frac{\sigma^2}{n \epsilon^2}$$
+   Taking the limit as $n \to \infty$:
+   $$\lim_{n \to 1} P(|\bar{X}_n - \mu| \ge \epsilon) = 0$$
+   Thus, $\bar{X}_n \xrightarrow{p} \mu$ (Weak Law of Large Numbers).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the question paper carefully to ensure Statistics Optional questions are answered instead of History or GS topics.
+  2. State regularity conditions explicitly ($E[X^2] < \infty$, i.i.d. assumption).
+  3. Box final limit statements and convergence modes ($\xrightarrow{p}$).
+- **Full-Marks Blueprint:** Define $Y=(X-\mu)^2$ $\to$ Apply Markov inequality $\to$ Substitute variance $\to$ Form sample mean $\bar{X}_n$ $\to$ Compute mean and variance of $\bar{X}_n$ $\to$ Take limit $n \to \infty$.
+- **Next-Attempt Drill (5 Min):** Re-derive Chebychev's inequality and WLLN on paper from first principles without looking at notes.
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

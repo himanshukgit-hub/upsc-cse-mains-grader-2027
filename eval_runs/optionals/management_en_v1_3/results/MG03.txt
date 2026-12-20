@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`Text submission`).
+2. **Question Available:** Pass (`Available`).
+3. **Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** Pass (`Asked=CAPM, WACC, debt tax shield | Answer=CAPM, WACC, debt tax shield | Match=Yes`). Note: Candidate contains severe formula fabrication (`Match=Yes`, triggering Guardrail #3).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management)
+- **Topic:** Cost of Equity (CAPM) & Weighted Average Cost of Capital (WACC)
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Compute / Solve
+- **Sub-Parts:** (1) Cost of Equity via CAPM; (2) Post-tax Cost of Debt; (3) WACC computation.
+- **Audit:** Candidate attempts all sub-parts but exhibits critical conceptual and formula fabrications.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 10` (Low / Formula Fabrication Band; capped by Guardrail #3)
+- **Score Breakdown:**
+  - Formula & Setup: `0.5 / 2.5` (Incorrect CAPM and after-tax debt formulas)
+  - Intermediate Working: `1.0 / 4.0` (Arithmetically derived from flawed inputs)
+  - Units & Sensitivity: `0.5 / 1.5` (Units included, but no sensitivity/WACC stability note)
+  - Managerial Interpretation: `0.5 / 2.0` (Bare concluding number without economic rationale)
+- **Tags:** `[Theory / Formula Fabrication]`, `[No Interpretation]`, `[Stale Case / Regime]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & CAPM Computation:** The candidate states the CAPM formula incorrectly as $k_e = R_f + \beta \times R_m$ instead of $k_e = R_f + \beta(R_m - R_f)$ (the Market Risk Premium). Multiplying beta directly by total market return $R_m$ ($1.2 \times 13\% = 15.6\%$) grossly distorts the risk premium, yielding an inflated cost of equity ($21.60\%$).
+- **After-Tax Cost of Debt:** The candidate commits a catastrophic tax shield inversion: $k_d = r_d(1 + t) = 10\%(1 + 0.25) = 12.50\%$. Interest is tax-deductible; therefore, the correct post-tax cost of debt is $r_d(1 - t) = 10\%(1 - 0.25) = 7.50\%$. Adding tax instead of subtracting it penalizes debt financing, fundamentally misrepresenting Modigliani–Miller tax shield economics.
+- **WACC & Conclusion:** Although the weighted averaging arithmetic ($0.60 \times k_e + 0.40 \times k_d$) is correctly structured, it operates on completely fabricated intermediate rates, resulting in an erroneous WACC of $17.96\%$.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Correct CAPM Specification:** $k_e = R_f + \beta(R_m - R_f) = 6\% + 1.2(13\% - 6\%) = 6\% + 1.2(7\%) = 14.40\%$.
+2. **Correct Post-Tax Debt:** $k_d = 10\%(1 - 0.25) = 7.50\%$.
+3. **Correct WACC Table:** $WACC = (0.60 \times 14.40\%) + (0.40 \times 7.50\%) = 8.64\% + 3.00\% = 11.64\%$.
+4. **Structural Insight:** Mentioning market-value weights vs. book-value weights and the U-shaped WACC curve under Trade-off Theory (*Modigliani–Miller with corporate taxes*).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always subtract $R_f$ from $R_m$ when computing the Market Risk Premium in CAPM.
+  2. Apply the corporate tax shield as $(1 - t)$ to reduce the pre-tax cost of debt, never $(1 + t)$.
+  3. Present WACC computations in a structured tabular format showing source, weights, and after-tax costs.
+- **Quant Working Table Blueprint:**
+  $$\begin{array}{|l|c|c|c|c|}
+  \hline
+  \textbf{Source} & \textbf{Weights (w)} & \textbf{Pre-Tax Cost} & \textbf{Tax / Adj} & \textbf{Weighted Cost (w} \times \textbf{k)} \\ \hline
+  \text{Equity (CAPM)} & 0.60 & 14.40\% & - & 8.64\% \\ \hline
+  \text{Debt} & 0.40 & 10.00\% & (1 - 0.25) = 7.50\% & 3.00\% \\ \hline
+  \textbf{Total WACC} & \mathbf{1.00} & & & \mathbf{11.64\%} \\ \hline
+  \end{array}$$
+- **5-Min Drill:** `#FormulaFabricationGuard #CAPMandWACC` — Memorize standard finance identities: $k_e = R_f + \beta(MRP)$ and $k_d = r_d(1 - t)$.
+
+---
+
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

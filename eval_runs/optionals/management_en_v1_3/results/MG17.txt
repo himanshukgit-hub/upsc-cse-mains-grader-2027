@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear.
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = CAPM, WACC, Stability, Indian Corporate Capital Allocation | Answer = Exact CAPM ($14.40\%$), post-tax WACC ($11.64\%$), WACC stability table, MM/Trade-Off theory, DuPont ROIC, Tata/ITC (`Match=Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management)
+- **Topic:** Cost of Capital, CAPM, WACC, Capital Structure Stability & Indian Corporate Allocation
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Compute, Evaluate
+- **Sub-Parts:** (i) CAPM & Post-Tax WACC computation; (ii) WACC stability evaluation; (iii) Indian corporate capital allocation link.
+- **OCR / Content Audit:** Clean markdown structure, precise intermediate working table, exact formulas ($k_e = R_f + \beta(R_m - R_f)$ and $k_d = r_d(1-t)$), correct weighted cost aggregation ($11.64\%$), and high-level theoretical integration (MM Proposition II, Trade-Off Theory, DuPont ROIC, and contemporary Indian corporate alignment).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper Tier)*
+- **Score Breakdown:**
+  - Formula Setup & Intermediate Working (CAPM & Post-Tax $k_d$): `2.5 / 2.5`
+  - WACC Working Table & Weighted Aggregation ($11.64\%$): `2.0 / 2.0`
+  - WACC Stability & MM/Trade-Off Theory Critique: `1.25 / 1.5`
+  - P1↔P2 Bridge & Indian Corporate / SEBI Link: `1.25 / 1.0` *(Bonus precision)*
+- **Applied Tags:** None *(Exemplar Topper Answer)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Computation:** The candidate immediately establishes mathematical rigor by computing $k_e = 6\% + 1.2(7\%) = 14.40\%$ and post-tax $k_d = 7.50\%$ without intermediate errors or formula fabrication.
+- **Working Table:** The 4-column WACC table is exceptionally clean, laying out weights ($0.60, 0.40$), after-tax costs, and weighted products to arrive at exact $WACC = 11.64\%$.
+- **Theory & Stability (WACC U-Shape):** Integrates **Modigliani–Miller Proposition II** and **Trade-Off Theory** to explain why WACC is not permanently downward sloping—explicitly highlighting financial distress costs and **Hamada equation** systematic risk amplification.
+- **P1↔P2 Strategic Bridge:** Connects P1 DuPont ROIC spread ($ROIC > WACC$) to P2 strategic capital allocation, citing **Tata Group/ITC** deleveraging discipline and **SEBI corporate bond market** reforms (`2025–27`).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Pecking Order Theory:** Briefly noting **Myers–Majluf asymmetric information** would add nuance to why Indian firms prefer internal accruals over external debt despite tax shields.
+2. **Book vs. Market Weights:** Explicitly stating that market-value weights reflect true marginal capital cost whereas book values cause historical distortion.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Already optimal.* Ensure market-value weight assumption is explicitly stated if question parameters permit.
+  2. Maintain this exact tabular density for all 10M numericals in Paper I.
+  3. Keep the P1↔P2 bridge tight and institutionalized (SEBI/IBC/RBI).
+- **Matrix / Quant Blueprint:**
+  `[Source | Weight (w) | After-Tax Cost (k) | Weighted Cost (w*k)]` -> Sum = $WACC$.
+- **5-Min Drill:** `#1 Financial Management Numerical Rigor` — always show intermediate setup formulas before substituting numbers to secure full step-marks.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

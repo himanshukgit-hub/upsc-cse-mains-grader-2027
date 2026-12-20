@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — text submission is clear and legible.
+2. **Question Available (`unresolved - missing question`):** No — question is fully available.
+3. **Complete Submission (`pending - incomplete submission`):** Yes — explicitly stated as the complete submission.
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = [Mohr's circle / transformation equations, principal stresses, max shear stress, orientation of principal planes for $\sigma_x=80, \sigma_y=20, \tau_{xy}=40$] 
+   - Answer = [Principal stresses $\sigma_1 = 100$ MPa, $\sigma_2 = 0$ MPa, $\tau_{\max} = 50$ MPa, skipping intermediate steps/Mohr's circle and orientation $\theta_p$] 
+   - Match = [Yes]. The candidate addresses the correct Strength of Materials topic with correct numerical values ($\sigma_1 = \frac{80+20}{2} + \sqrt{(\frac{80-20}{2})^2 + 40^2} = 50 + \sqrt{30^2 + 40^2} = 50 + 50 = 100\text{ MPa}$; $\sigma_2 = 50 - 50 = 0\text{ MPa}$; $\tau_{\max} = R = 50\text{ MPa}$), but **omits the orientation of principal planes $\theta_p$** and **omits the construction/derivation via Mohr's circle or transformation equations** (Magic Jump / Omitted Sub-Part). Guard 4 is satisfied (`Match=Yes`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section A (Strength of Materials / Compound Stress)
+- **Topic:** Principal Stresses, Maximum Shear Stress & Principal Plane Orientation
+- **Marks:** 10M
+- **Directive:** Derive / Calculate via Mohr's circle or transformation equations
+- **Sub-Parts:** (1) Principal stresses $\sigma_1, \sigma_2$, (2) Maximum shear stress $\tau_{\max}$, (3) Orientation of principal planes $\theta_p$.
+- **Audit:** Candidate correctly evaluated the final numerical values for $\sigma_1, \sigma_2$, and $\tau_{\max}$, but completely omitted Part 3 (orientation of principal planes $\theta_p$) and skipped intermediate transformation formulas or Mohr's circle geometry (center $C$ and radius $R$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Capped / Omitted Sub-Part & Magic Jump)*
+- **Breakdown:** 
+  - Numerical Accuracy of $\sigma_1, \sigma_2, \tau_{\max}$: `3.0 / 5.0`
+  - Derivation / Transformation Equations / Mohr's Circle Setup: `1.0 / 3.0`
+  - Principal Plane Orientation ($\theta_p$) & Diagram: `1.0 / 2.0`
+- **Tags:** `[Magic Jump]`, `[Omitted Sub-Part]`, `[Missing Mohr's Circle / Transformation Equations]`, `[Missing Principal Plane Orientation]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Center & Radius Calculation:** 
+   - Center $C = \frac{\sigma_x + \sigma_y}{2} = \frac{80 + 20}{2} = 50\text{ MPa}$. (Implicitly used correctly).
+   - Radius $R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$.
+2. **Principal Stresses:**
+   - $\sigma_1 = C + R = 50 + 50 = 100\text{ MPa}$ (Correct).
+   - $\sigma_2 = C - R = 50 - 50 = 0\text{ MPa}$ (Correct).
+   - Maximum shear stress $\tau_{\max} = R = 50\text{ MPa}$ (Correct).
+3. **Major Omissions:**
+   - **Magic Jump / Omitted Derivation:** The candidate jumped straight to final answers without showing transformation equations ($\sigma_{n}, \tau_n$) or constructing Mohr's circle.
+   - **Omitted Sub-Part:** Failed to calculate or state the orientation of the principal planes ($\theta_p$). Per Guardrail #2 and #4, omitting an entire sub-part or requirement caps the score strictly at `<= 50%` (`5.0/10`).
+
+---
+
+### 4. Exact Correct Derivation & Mohr's Circle Construction
+1. **Transformation Equations:**
+   $$\sigma_n = \frac{\sigma_x + \sigma_y}{2} + \frac{\sigma_x - \sigma_y}{2}\cos 2\theta + \tau_{xy}\sin 2\theta$$
+   $$\tau_n = -\frac{\sigma_x - \sigma_y}{2}\sin 2\theta + \tau_{xy}\cos 2\theta$$
+2. **Principal Stresses:**
+   $$\sigma_{1,2} = \frac{80 + 20}{2} \pm \sqrt{\left(\frac{80 - 20}{2}\right)^2 + 40^2} = 50 \pm \sqrt{900 + 1600} = 50 \pm 50$$
+   $$\sigma_1 = 100\text{ MPa},\quad \sigma_2 = 0\text{ MPa}$$
+3. **Maximum Shear Stress:**
+   $$\tau_{\max} = \frac{\sigma_1 - \sigma_2}{2} = \frac{100 - 0}{2} = 50\text{ MPa}$$
+4. **Orientation of Principal Planes ($\theta_p$):**
+   $$\tan 2\theta_p = \frac{2\tau_{xy}}{\sigma_x - \sigma_y} = \frac{2(40)}{80 - 20} = \frac{80}{60} = \frac{4}{3}$$
+   $$2\theta_p = \tan^{-1}\left(\frac{4}{3}\right) = 53.13^\circ \implies \theta_{p1} = 26.56^\circ,\quad \theta_{p2} = 116.56^\circ$$
+5. **Mohr's Circle Elements:** Center at $(50, 0)$ MPa, radius $R = 50$ MPa, intersecting normal stress axis at $0$ and $100$ MPa.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always write out the governing transformation equations or state Mohr's circle center $C$ and radius $R$ explicitly before jumping to numerical values.
+  2. Never omit sub-parts (such as the orientation of principal planes $\theta_p$).
+  3. Sketch a neat Mohr's circle showing coordinates $(\sigma_x, \tau_{xy})$ and $(\sigma_y, -\tau_{xy})$ to secure full step marks.
+- **Full-Marks Blueprint:** Setup FBD / stressed element $\to$ State $C$ and $R$ formulas $\to$ Compute $\sigma_1, \sigma_2, \tau_{\max} \to$ Compute $\tan 2\theta_p$ and $\theta_{p1}, \theta_{p2} \to$ Draw Mohr's circle $\to$ Box final answers with units (MPa, degrees).
+- **5-Min Drill:** Practice a 3-minute compound stress problem ensuring $\theta_p$ and Mohr's circle coordinates are never skipped.
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

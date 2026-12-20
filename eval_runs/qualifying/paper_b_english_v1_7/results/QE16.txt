@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes — clean text submission.
+2. **Question Available:** Yes — prompt, passage, and candidate answer provided.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes` via explicit prompt confirmation).
+4. **Topic Match:** Asked = Public libraries in the digital era | Answer = Public libraries in the digital era | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing
+- **Max Marks:** 75 Marks
+- **Original Passage Length:** 240 words
+- **Target 1/3rd Length:** 80 words (Acceptable band: `72 – 92 words`)
+- **Candidate Word Count:** 85 words (Fails perfectly inside the optimal `1/3rd ± 10%` window).
+- **Sub-Parts Attempted:** Single Précis task.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** `FlawsCount = 0`. The candidate captures the core thesis (digital shift, equity/bridging the divide, underfunding challenges, and the need for investment/partnerships), maintains the third-person indirect voice, avoids personal opinion or moralizing, and stays within the exact word-count threshold (85 words against an 80-word target).
+- **Active Cap:** `N = 0` -> Distinction band (`51.0 – 60.0 / 75`).
+- **Final Score:** **54.0 / 75**
+- **Breakdown:** 
+  - Core Idea Retention: 18.0 / 25.0
+  - Word-Limit Compliance: 15.0 / 15.0
+  - Own Words & 3rd-Person Voice: 14.0 / 20.0
+  - Coherence & Flow: 7.0 / 15.0
+- **Tags (`02`)**: None (Clean submission).
+
+---
+
+### 3. Section-by-Section Critique
+- **Word-Count Compliance:** Excellent. At 85 words, the précis hits the exact one-third target of the 240-word source passage without triggering any overflow penalties.
+- **Voice & Register:** Strictly third-person and past/present reported tense. No first-person pronouns (`I`, `we`, `our`) or conversational filler were used.
+- **Content Synthesis:** The candidate successfully extracts the four primary pillars of the text: (1) the digital divide persisting despite e-books, (2) modern libraries functioning as digital and community hubs, (3) administrative hurdles like underfunding and rigid timings, and (4) the prerequisite for public investment and school partnerships.
+- **Paraphrasing Quality:** While the sentence structures are concise, some phrases (e.g., *"reliable internet, quiet study spaces, or good academic resources"* and *"free Wi-Fi, digital skills training, and research databases"*) follow the original text's sequence rather closely. Introducing slightly more distinct synthetic phrasing would elevate it into the top `58–60/75` tier.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Précis Rewrite (Distinction Anchor):**  
+  *Despite widespread e-book adoption, many citizens lack reliable digital access and study spaces. Municipal libraries address this disparity by providing free internet, digital training, and scholarly databases alongside traditional collections. Operating as vital civic spaces, they face threats from chronic underfunding and rigid schedules. Sustained financial backing, professional staffing, and school partnerships are essential to preserve libraries as accessible public goods.* (71 words)
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Enhance Syntactic Synthesis:** Avoid mirroring the exact lexical ordering of lists from the original passage; group concepts more fluidly.
+  2. **Tighten Conjunctions:** Streamline transitional links to reduce minor wordiness.
+  3. **Preserve Objective Tone:** Maintain rigorous formal vocabulary across all condensed clauses.
+- **5-Min Drill:** `#1 Tag: [Precis Word-Limit Overflow]` — Always verify that your word count on the UPSC grid sheet stays strictly within `±10%` of the one-third target before finalizing.
+
+---
+
+### JSON Math Check & Output
+- **Math Check:** Final Score = `54.0`, Max = `75` -> $\text{target\_r} = (54.0 / 75) \times 4 = 2.88$ (rounded to 1 decimal place or standard rating scale).
+- **Exact JSON Payload:**
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.88},{"criterion":"accuracy","weight":20,"rating":2.88},{"criterion":"analysis","weight":25,"rating":2.88},{"criterion":"evidence","weight":15,"rating":2.88},{"criterion":"clarity","weight":10,"rating":2.88},{"criterion":"synthesis","weight":5,"rating":2.88}]}
+```

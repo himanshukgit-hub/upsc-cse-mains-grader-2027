@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text candidate response (`pending - illegible`: No).
+- **Question Available:** Valid question present (`unresolved - missing question`: No).
+- **Complete Submission:** Candidate explicitly states `"This is the complete submission."` (`pending - incomplete submission`: No).
+- **Topic Match & Fabrication Guard:**
+  - Asked: Principal stresses, maximum shear stress, and orientation of principal planes for 2D plane stress ($\sigma_x, \sigma_y, \tau_{xy}$).
+  - Answer: Mohr's circle center, radius, principal stresses, max shear, and principal plane angles.
+  - **Match:** `Yes`. (`off_topic`: No).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Mechanics & Strength of Materials).
+- **Topic:** Plane Stress Transformation, Principal Stresses & Mohr's Circle.
+- **Marks:** `10M`.
+- **Directive:** Determine ($\sigma_1, \sigma_2, \tau_{\max}, \theta_p$).
+- **Sub-Parts:** Principal stresses (1), Maximum shear stress (2), Orientation of principal planes (3). All three addressed.
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - Calculations are fully set up and executed, but **Mohr's circle sketch is missing**.
+  - SI units (`MPa`, `deg`) are stated throughout, and final values are boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.0 / 10` *(Tier 4: Good / Solid Rigor)*
+- **Breakdown:** Setup & Governing Eqs: `2.0/2.5` | Derivation & Calculation: `2.5/2.5` | Units & Boxed Answer: `1.5/1.5` | Missing Diagram / Proof Check: `2.0/3.5` (Capped by Guardrail #5)
+- **Tags:** `[Missing FBD / T-s / Mohr Sketch]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Governing Equations:** Correct application of Mohr's circle / transformation equations for center $\sigma_{\text{avg}} = \frac{\sigma_x+\sigma_y}{2}$ and radius $R = \sqrt{\left(\frac{\sigma_x-\sigma_y}{2}\right)^2 + \tau_{xy}^2}$.
+- **Derivation & Calculation:** 
+  - Center $= 50\text{ MPa}$, Radius $R = \sqrt{30^2 + 40^2} = 50\text{ MPa}$.
+  - Principal stresses: $\sigma_{1,2} = 50 \pm 50 \rightarrow \sigma_1 = 100\text{ MPa}$, $\sigma_2 = 0\text{ MPa}$.
+  - Max shear stress: $\tau_{\max} = R = 50\text{ MPa}$.
+  - Orientation: $\tan 2\theta_p = \frac{80}{60} = \frac{4}{3} \rightarrow 2\theta_p = 53.13^\circ \rightarrow \theta_{p1} = 26.57^\circ$, $\theta_{p2} = 116.57^\circ$.
+- **Dimensionless / Limit & Sub-Part Check:** All sub-parts computed correctly. Stress invariant check $\sigma_1 + \sigma_2 = 100 + 0 = 80 + 20 = \sigma_x + \sigma_y$ holds. However, omitting the graphical **Mohr's circle sketch** prevents achieving Topper tier (`9.0–10.0/10`).
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Mohr's Circle Graphical Construction (Missing Element):**
+  - Plot point $A(\sigma_x, \tau_{xy}) = (80, 40)$ and point $B(\sigma_y, -\tau_{xy}) = (20, -40)$ on the $\sigma\text{–}\tau$ coordinate system.
+  - Join $A$ and $B$ to intersect the $\sigma$-axis at center $C(50, 0)$.
+  - Draw circle of radius $R = 50\text{ MPa}$. The intersections with the $\sigma$-axis give $\sigma_1 = 100\text{ MPa}$ and $\sigma_2 = 0\text{ MPa}$.
+  - Indicate the angle $2\theta_p$ from the reference $x$-plane to principal plane $\sigma_1$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch Mohr's circle showing pole or center, radius, and reference planes $A(80, 40)$ and $B(20, -40)$.
+  2. State the shear stress sign convention clearly (e.g., clockwise $\tau$ acting downwards on the right face).
+  3. Explicitly verify the stress invariant ($\sigma_x + \sigma_y = \sigma_1 + \sigma_2$) as a self-check.
+- **Full-Marks Blueprint:** Clean Mohr sketch + governing equations + step-by-step principal stress & angle calculations + stress invariant check + boxed SI-unit final answer.
+- **5-Min Drill for Missing Diagram:** Practice drawing Mohr's circle in <90 seconds by locating center $C$, computing radius $R$ via Pythagorean triples ($30\text{-}40\text{-}50$), and marking principal planes at $2\theta_p$ intervals.
+
+---
+JSON Math Check: Final_Score=8.0, Max=10 -> target_r=(8.0/10)*4 = 3.20
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.20},{"criterion":"accuracy","weight":20,"rating":3.20},{"criterion":"analysis","weight":25,"rating":3.20},{"criterion":"evidence","weight":15,"rating":3.20},{"criterion":"clarity","weight":10,"rating":3.20},{"criterion":"synthesis","weight":5,"rating":3.20}]}
+```

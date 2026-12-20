@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; 3a: Yes, 3b: Yes).
+4. **Topic Match:** Pass (`off_topic` = No).
+   - `Asked=[CAPM, post-tax WACC computation, stability, Indian corporate capital allocation] | Answer=[CAPM Ke 14.40%, Kd 7.50%, WACC 11.64% working table, MM/Trade-off stability critique, P1 DuPont ROIC to P2 strategy bridge, Tata/ITC deleveraging, SEBI bond market 2025-27] | Match=Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Paper I, Section B (Financial Management & Corporate Finance).
+- **Topic:** CAPM, WACC, Capital Structure (Modigliani–Miller / Trade-Off Theory), and Indian Corporate Capital Allocation.
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Compute, Evaluate.
+- **Sub-Parts:** 
+  1. Compute Cost of Equity via CAPM ($R_f=6\%, \beta=1.2, R_m=13\%$).
+  2. Compute post-tax WACC (60% Equity, 40% 10% Debt, tax 25%).
+  3. Evaluate WACC stability.
+  4. Evaluate Indian corporate capital allocation.
+- **Audit:** Exceptional candidate answer. Features flawless financial formula application ($k_e = 14.4\%$, $k_d = 7.5\%$, $WACC = 11.64\%$), a clean 4-column WACC working table, advanced theoretical anchoring (*MM Proposition II, Hamada Equation, Trade-Off Theory*), a vital **P1↔P2 Bridge** (*DuPont ROIC vs WACC spread*), and contemporary Indian corporate grounding (*Tata/ITC deleveraging, SEBI bond market depth 2025–27*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper-Grade Tier)*
+- **Breakdown:** 
+  - Formula Setup & Correctness: `2.5 / 2.5`
+  - Intermediate Working & Table: `2.5 / 2.5`
+  - Managerial Interpretation & Stability: `1.0 / 1.5`
+  - Indian Corporate Allocation & P1↔P2 Bridge: `1.0 / 1.5`
+- **Tags Applied:** None (Exemplar Topper Answer).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Computation:** The candidate correctly sets up the CAPM equation $k_e = 6\% + 1.2(13\% - 6\%) = 14.40\%$ and computes the after-tax cost of debt $k_d = 10\%(1 - 0.25) = 7.50\%$. No formula fabrication is present.
+- **Working Table & WACC Derivation:** The 4-column weighted cost table cleanly establishes the math: Equity weighted cost = `8.64%`, Debt weighted cost = `3.00%`, total $WACC = 11.64\%$. 
+- **Stability & Theory Evaluation:** The candidate successfully addresses WACC stability by citing **Modigliani–Miller Proposition II** and the **Trade-Off Theory**, recognizing the U-shaped cost of capital curve where tax shields are eventually offset by financial distress costs and rising equity beta ($\beta_L$).
+- **Indian Corporate Allocation & P1↔P2 Bridge:** The linkage of P1 DuPont ROIC framework to P2 strategic capital allocation ($ROIC > WACC$) provides a stellar inter-paper bridge, explaining recent deleveraging trends at Tata Group and ITC alongside SEBI corporate bond market reforms.
+
+---
+
+### 4. Missed High-Yield Additions
+While the answer is near-comprehensive for a 150-word constraint, the candidate could have explicitly noted:
+1. **Book vs Market Weights:** A one-line caveat that market-value weights are theoretically superior to book-value weights in WACC computation.
+2. **Fisher's Separation Theorem:** Mentioning that wealth maximization requires investing in projects where $\text{IRR} > \text{WACC}$.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this exact structural discipline (Equation $\to$ Table $\to$ Theory $\to$ Indian Case) for all 10M numericals.
+  2. Explicitly state the assumption of constant operating risk when applying WACC to new capital budgeting projects.
+  3. Ensure units (`%`, decimal weights) are consistently formatted throughout.
+- **Quant Working Blueprint (WACC):**
+  - Columns: `[Source | Weight (w) | After-Tax Cost (k) | Weighted Cost (w*k)]`.
+  - Sum of weighted costs = $WACC (k_o)$.
+- **5-Min Drill:** Re-verify tax shield adjustments on debt ($1 - t$) and ensure CAPM market risk premium is calculated as $(R_m - R_f)$ rather than multiplied raw by $R_m$.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

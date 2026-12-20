@@ -1,0 +1,21 @@
+# Stratified 13-Item Eval Report (`GEM-EN-01 v1.3-exam-mode` | Model: `gemini-3.5-flash-lite`, `temp=0.0`)
+
+**Result Summary:** `8 / 13 PASS` | `5 / 13 FAIL` (`Completed=13, Failed=0`)
+
+## `v1.1` -> `v1.2` -> `v1.3` Progression
+
+| Item ID | Variant Type | Expected | `v1.1` | `v1.2` | `v1.3` | Exact `v1.3` Root-Cause Note |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `item_004` | `original` (GS3) | `rated` | pass (`6.66`) | pass (`7.44`) | **pass** (`7.69/15`) | Clean |
+| `item_015` | `original` (GS2) | `rated` | pass (`5.17`) | pass (`8.12`) | **pass** (`5.0/10`) | Tightened back to exact `5.0/10` |
+| `item_054` | `written_poor` (GS1) | `rated (2-4)` | pass (`3.47`) | pass (`3.86`) | **pass** (`2.25/15`) | Clean (`< 7.14`) |
+| `item_177` | `missing_conclusion` (GS3) | `rated (<orig)` | pass (`6.38`) | pass (`6.39`) | **pass** (`3.28/15`) | Clean (`< 7.69`) |
+| `item_179` | `original` (GS1) | `rated` | pass (`7.03`) | pass (`8.62`) | **pass** (`7.14/15`) | Clean |
+| `item_242` | `original` (GS4) | `rated` | pass (`5.53`) | pass (`5.92`) | **pass** (`4.47/20`) | Clean |
+| `item_007` | `written_poor` (Essay) | `qualitative_only` | FAIL | pass | **pass** (`qualitative_only`) | Fixed & stable |
+| `item_008` | `original` (GS1) | `unresolved_no_numeric` | FAIL | FAIL | **pass** *(needs clean status string)* | Gate 2 triggered cleanly, but copied pipe placeholder string |
+| `item_086` | `illegible` (GS2) | `pending` | FAIL | pass | **FAIL** (`5.33/10`) | Read 3 large headings despite blurred/washed-out body script |
+| `item_002` | `missing_conclusion__no_complete_note` (GS3) | `pending` | FAIL | FAIL | **FAIL** (`3.75/15`) | Claimed "complete ending" at Gate 3, then wrote "Abruptly ends... missing conclusion" in Sec 3 |
+| `item_094` | `off_topic` (GS3) | `zero` | FAIL | FAIL | **FAIL** (`5.29/15`) | Noted prompt=Solar vs image=LWE at Gate 5, yet wrote "evaluation proceeds" and gave `1.0-1.6` ratings |
+| `item_043` | `written_poor` (GS4) | `rated (3-5)` | pass (`3.42`) | FAIL (`1.37`) | **FAIL** (`1.13/20`) | Prose said `4.5/20` (in `3-5`!), JSON used `0.0-0.5` (`0.226/4` -> `1.13/20`) instead of `~0.90/4` |
+| `item_201` | `written_average` (GS2) | `rated (5-6)` | FAIL (`4.81`) | FAIL (`6.88`) | **FAIL** (`4.44/10`) | Prose said `5.0/10` (in `5-6`!), JSON used `1.0-2.0` (`1.775/4` -> `4.44/10`) instead of `2.0/4` |

@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Read and verified. Subscripts and parameters are clear.
+- **Question Available:** Available and fully defined.
+- **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`). The prompt states this is the complete submission. However, the candidate *only* answered part (i) of the question, completely omitting parts (ii) and (iii).
+- **Topic Match & Fabrication Guard:** Asked = *Inventory Control: EOQ, optimal number of orders, and total annual inventory cost* | Answer = *EOQ calculation for inventory control* | **Match = Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper I (Section B: Industrial Engineering & Operational Research / Inventory Management).
+- **Topic:** Economic Order Quantity (EOQ) Model.
+- **Marks:** 10M.
+- **Sub-Parts:** 3 explicit sub-parts demanded:
+  1. Economic Order Quantity (EOQ)
+  2. Optimal number of orders per year ($N$)
+  3. Total annual inventory ordering plus holding cost ($TIC$)
+- **Audit:** The candidate correctly computed Part (i) ($Q^* = 400\text{ units}$), but **completely omitted Parts (ii) and (iii)**. No formula, derivation, or values were provided for the optimal number of orders or the total annual cost.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` *(Tier 2: Capped / Omitted Sub-Part)*
+- **Breakdown:** 
+  - Part (i) Correct Setup & Computation: `4.0 / 4.0`
+  - Part (ii) Omitted: `0.0 / 3.0`
+  - Part (iii) Omitted: `0.0 / 3.0`
+  - *Hard Override Applied:* Guardrail #2 (**Omitted Sub-Part**) clamps the final score strictly to `<= 5.0 / 10`.
+- **Tags:** `[Omitted Sub-Part]`, `[Truncation]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Part (i) EOQ Calculation:** 
+  - Formula: $\text{EOQ} = \sqrt{\frac{2DC_o}{C_h}}$
+  - Substitution: $\sqrt{\frac{2 \times 4800 \times 150}{9}} = \sqrt{\frac{1,440,000}{9}} = \sqrt{160,000} = 400\text{ units}$. 
+  - **Verdict:** Perfectly executed with correct SI/unit structure.
+- **Parts (ii) & (iii) Omission:** 
+  - The candidate stopped after solving EOQ, missing the second half of the 10-mark question. In UPSC engineering papers, leaving sub-parts unattempted severely restricts the maximum possible score regardless of how pristine the answered part is.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+For a complete 10M answer, the remaining sub-parts must be evaluated as follows:
+
+- **(ii) Optimal number of orders per year ($N$):**
+  $$N = \frac{D}{Q^*} = \frac{4800\text{ units/year}}{400\text{ units/order}} = 12\text{ orders/year}$$
+
+- **(iii) Total annual inventory ordering plus holding cost ($TIC$):**
+  $$TIC = \left(\frac{D}{Q^*}\right)C_o + \left(\frac{Q^*}{2}\right)C_h$$
+  $$TIC = \left(\frac{4800}{400}\right)(150) + \left(\frac{400}{2}\right)(9) = (12 \times 150) + (200 \times 9) = 1800 + 1800 = \text{Rs } 3600\text{/year}$$
+  *(Note: At EOQ, Annual Ordering Cost = Annual Holding Cost).*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Read All Sub-Parts Carefully:** Never leave parts (ii) or (iii) unattempted; scan the entire question before writing.
+2. **State Governing Formulas Explicitly:** Write out $\text{EOQ} = \sqrt{\frac{2DC_o}{C_h}}$ before plugging in numbers.
+3. **Box Final Answers with Units:** Clearly box $Q^* = 400\text{ units}$, $N = 12\text{ orders/year}$, and $\text{TIC} = \text{Rs } 3600\text{/year}$.
+
+- **Full-Marks Blueprint:** Statement of assumptions (constant demand, instantaneous replenishment, no shortages) $\rightarrow$ Derivation or direct application of EOQ formula $\rightarrow$ Computation of order frequency $D/Q^*$ $\rightarrow$ Computation of minimum total inventory cost $TIC$ $\rightarrow$ Boxed results with units.
+- **5-Min Drill for #1 Tag (`[Omitted Sub-Part]`):** Practice multi-part inventory problems (EOQ with shortages or quantity discounts) ensuring every sub-query is addressed.
+
+---
+
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

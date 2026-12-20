@@ -1,0 +1,51 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Passed` (clean text representation, all indicator terms, sums, and algebraic expansions fully legible).
+- **Gate 2 (Question Available):** `Passed` (Question 2a is fully specified).
+- **Gate 3 (Complete Submission):** `Passed` (`3a: Yes`, `3b: Yes` — explicitly noted as complete submission).
+- **Gate 4 (Topic Match & Fabrication Guard):** 
+  - Asked: SRSWOR variance derivation using indicator variables & unbiasedness of sample variance estimator.
+  - Answer: Indicator setup, covariance derivation, exact algebraic reduction of $\text{Var}(\bar{y})$, and unbiasedness proof for $\frac{N-n}{Nn}s^2$.
+  - Match: `Yes`. (No fabrication or bogus theorems).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper & Section:** Statistics Paper II, Section A (Sampling Theory).
+- **Topic:** Simple Random Sampling Without Replacement (SRSWOR).
+- **Marks:** 15M.
+- **Audit:** Excellent handling of indicator random variables $a_i$, exact combinatorial joint probability $E[a_i a_j]$, variance-covariance algebra, and the final sample variance unbiasedness proof. Boxed final answer present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **15.0 / 15** *(Band: Topper / Complete Rigor)*
+- **Breakdown:** 
+  - Indicator setup & moments: `3.5/3.5`
+  - $\text{Var}(\bar{y})$ derivation & algebraic reduction: `6.0/6.0`
+  - Unbiased estimator proof & limit check: `5.5/5.5`
+- **Tags:** None (Flawless derivation and rigorous algebraic execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Indicator Setup:** $E[a_i] = n/N$, $\text{Var}(a_i) = \frac{n(N-n)}{N^2}$, and $\text{Cov}(a_i, a_j) = -\frac{n(N-n)}{N^2(N-1)}$ are correctly derived using hypergeometric sampling probabilities.
+2. **Variance Derivation:** The expansion of $\text{Var}(\bar{y}) = \frac{1}{n^2}\left[\sum Y_i^2 \text{Var}(a_i) + \sum_{i \neq j} Y_i Y_j \text{Cov}(a_i, a_j)\right]$ and its subsequent algebraic simplification to $\frac{N-n}{Nn} S^2$ is mathematically rigorous and free of algebraic slips.
+3. **Unbiased Estimator:** The proof showing $E[s^2] = S^2$ and hence $E\left[\frac{N-n}{Nn} s^2\right] = \text{Var}(\bar{y})$ is exact. The limit check ($N \to \infty$ yielding $\sigma^2/n$) confirms conceptual depth.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*All necessary steps, regularity checks, and limits were included by the candidate.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:** None required; maintain this level of algebraic clarity and structural rigor for all 15M/20M proofs.
+- **Full-Marks Blueprint:** Define indicators $\to$ state marginal/joint moments $\to$ expand quadratic form for variance $\to$ factor into sum of squares $S^2$ $\to$ prove $E[s^2] = S^2$ $\to$ box final estimator.
+- **Next-Attempt Drill:** Re-verify Stratified Sampling Neyman allocation and cost-optimal allocation proofs under the same rigorous framework.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

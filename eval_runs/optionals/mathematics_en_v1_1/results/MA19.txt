@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean markdown candidate text (`Yes`).
+- **Question Available:** Prompt contains explicit Question 2a text and complete candidate solution (`Yes`).
+- **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and proof/derivation finishes cleanly (`Yes`).
+- **Topic Match:** Asked = [Modern Algebra: First Isomorphism Theorem & $\mathbb{R}/\mathbb{Z} \cong S^1$] | Answer = [First Isomorphism Theorem statement, proof steps, well-definedness, isomorphism properties, and $\mathbb{R}/\mathbb{Z} \cong S^1$ application] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper II, Section A (Modern Algebra)
+- **Topic:** Groups, Homomorphisms, Quotient Groups, First Isomorphism Theorem, and Circle Group Isomorphism
+- **Marks:** 20 Marks
+- **Directive:** State and prove, then Apply
+- **Visual Audit:** Clean logical breakdown. All major proof steps (normality, induced map, well-definedness, homomorphism, injectivity, surjectivity) and application steps (homomorphism, kernel, surjectivity) are explicitly present and rigorously written.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **19.0 / 20** *(Topper Tier)*
+- **Step-Marking Breakdown:**
+  - Statement & Normality of Kernel: **3.0 / 3.0**
+  - Induced Map & Well-Definedness: **4.0 / 4.0**
+  - Homomorphism, Injectivity & Surjectivity of $\psi$: **5.0 / 5.0**
+  - $\mathbb{R} \to S^1$ Homomorphism & Surjectivity: **3.5 / 4.0**
+  - Kernel Calculation ($\ker\phi = \mathbb{Z}$) & Conclusion: **3.5 / 4.0**
+- **Tags (`03`):** None (Exemplar Topper Script)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** The candidate correctly states the First Isomorphism Theorem for groups. The normality of $K = \ker\phi$ in $G$ is properly justified using the standard conjugation property $gkg^{-1} \in K$.
+- **Derivation & Isomorphism Verification:** The induced map $\psi: G/K \to \operatorname{Im}\phi$ is defined unambiguously. **Crucially, the candidate explicitly demonstrates well-definedness** ($g_1 K = g_2 K \implies \phi(g_1) = \phi(g_2)$), which is frequently omitted by aspirants and costs marks. Homomorphism, injectivity, and surjectivity are cleanly established with reverse-implication steps.
+- **Application Verification:** The homomorphism $\phi: (\mathbb{R}, +) \to (S^1, \cdot)$ given by $\phi(x) = e^{2\pi i x}$ is tested correctly via exponential laws. Surjectivity maps every $z = e^{i\theta} \in S^1$ back to $\theta/(2\pi) \in \mathbb{R}$. The kernel is correctly identified as the set of integers $\mathbb{Z}$. Invoking the First Isomorphism Theorem completes the isomorphism $\mathbb{R}/\mathbb{Z} \cong S^1$. Minor stylistic note: specifying that $\theta/(2\pi)$ lies in $\mathbb{R}$ when $\theta$ is taken from $[0, 2\pi)$ or $\mathbb{R}$ makes the surjectivity argument airtight.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+The candidate's solution is complete, rigorous, and meets all UPSC mathematical standards. No structural corrections are required.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Maintain this level of explicit well-definedness checking for all quotient-space and quotient-group mapping questions.
+  2. Clearly state domain and range boundaries when proving surjectivity in topological/algebraic group mappings.
+  3. Box final isomorphism conclusions clearly to aid rapid examiner audits.
+- **Full-Marks Blueprint:**
+  1. Statement of theorem with hypothesis ($\phi: G \to G'$ homomorphism).
+  2. Proof of $K \trianglelefteq G$.
+  3. Construction of $\psi(gK) = \phi(g)$ and proof of **well-definedness**.
+  4. Proof of group homomorphism property, left-kernel injectivity, and target surjectivity.
+  5. Construction of explicit mapping $\phi: \mathbb{R} \to S^1$, verification of homomorphism, calculation of $\ker\phi = \mathbb{Z}$, and invocation of theorem.
+- **Next-Attempt Drill (5 Min):** Practice proving the *Second* and *Third* Isomorphism Theorems for groups to reinforce quotient group mechanics.
+
+---
+JSON Math Check: Final_Score=19, Max=20 -> target_r=(19/20)*4 = 3.80
+```json
+{"status":"rated","paper":"MATH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

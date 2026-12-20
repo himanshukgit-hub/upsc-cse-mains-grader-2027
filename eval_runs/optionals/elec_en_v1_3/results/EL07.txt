@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Prompt contains clear question text (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a` = Yes, `3b` = Yes).
+4. **Topic Match & Fabrication Guard:** Asked=[Power Electronics: 1-phase fully controlled bridge rectifier $V_0, I_0$, input pf] | Answer=[Derivation of $V_0$, evaluation for $230\text{ V}$, $30^\circ$, continuous load] | Match=Yes. 
+- *Observation:* The candidate provides a clean, rigorous derivation of the average output voltage $V_0$ and evaluates it correctly for $230\text{ V}, 50\text{ Hz}, \alpha=30^\circ$. However, as per **Guardrail #2 [Omitted Sub-Part]**, the candidate **completely skips** the computation of load current $I_0$ and input power factor ($\text{pf}$), which were explicitly demanded in the prompt (*"calculate $I_0$ and input power factor"*). Proportional cap strictly applies.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper I, Section B (`Power Electronics & Electric Drives`).
+- **Topic:** Single-phase fully controlled bridge rectifier with continuous $RL$ load.
+- **Marks:** 10 Marks.
+- **Directive:** Derive average output voltage $V_0$, calculate $I_0$ and input power factor.
+- **Sub-Parts & Audit:** 
+  - Part 1 (Derivation of $V_0$): Fully correct, rigorous integration limits ($\alpha$ to $\pi+\alpha$).
+  - Part 2 (Numerical evaluation of $V_0$): Correct ($179.33\text{ V}$).
+  - Part 3 (Calculation of $I_0$ and input $\text{pf}$): **Omitted entirely**.
+- **Schematic / Unit Audit:** Units provided for $V$ ($V_s, V_m, V_0$), but missing $I_0$ ($\text{A}$) and input power factor evaluation due to omission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Band: Capped / Major Step Gap; clamped by Guardrail #2 [Omitted Sub-Part] to `<=5.0/10` or base partial credit capped at `<=5.5/10` for incomplete sub-parts).*
+- **Breakdown:** 
+  - Derivation & numerical for $V_0$: `5.0 / 6.0`
+  - Calculation of $I_0$ and input pf: `0.5 / 4.0` (missing)
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Circuit / Waveform Schematic]`.
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Conduction:** Correctly identifies SCR pairs $T_1\text{–}T_2$ and $T_3\text{–}T_4$ conduction interval ($\alpha$ to $\pi+\alpha$).
+- **Integration of $V_0$:** 
+  $$\frac{1}{\pi}\int_{\alpha}^{\pi+\alpha} V_m\sin(\omega t)\,d(\omega t) = \frac{2V_m}{\pi}\cos\alpha$$
+- **Numerical Substitution:** 
+  $$V_m = \sqrt{2}\times 230 = 325.269\text{ V}$$
+  $$V_0 = \frac{2 \times 325.269}{\pi}\cos(30^\circ) = 207.07 \times 0.866025 = 179.33\text{ V}$$
+- **Omitted Calculations ($I_0$ & Input pf):**
+  - $I_0 = \frac{V_0 - E}{R}$ (for $RLE$ load) or $\frac{V_0}{R} = \frac{179.33}{10} = 17.93\text{ A}$ (for pure $RL$).
+  - Input power factor for continuous load with rectangular line current ($I_s = \pm I_0$): 
+    $$\text{pf} = \frac{P}{S} = \frac{V_0 I_0}{V_s I_s} = \frac{(2V_m/\pi)\cos\alpha \cdot I_0}{V_{rms} I_0} = \frac{2\sqrt{2}}{\pi}\cos\alpha = \frac{2\sqrt{2}}{\pi}\frac{\sqrt{3}}{2} \approx 0.780 \text{ lagging}$$
+
+---
+
+### 4. Exact Derivation & Missing Completion
+To secure full marks (`10/10`), the candidate must complete the remaining sub-parts:
+1. **Calculate $I_0$:** Given $R = 10\,\Omega$ and ripple-free continuous current:
+   $$I_0 = \frac{V_0}{R} = \frac{179.33\text{ V}}{10\,\Omega} = 17.93\text{ A}$$
+2. **Calculate Input Power Factor:** The source current $i_s$ is a square wave of amplitude $I_0$ and duration $\pi$ per half-cycle. Its fundamental RMS component is $I_{s1} = \frac{2\sqrt{2}}{\pi}I_0$. The displacement angle between $v_s$ and $i_{s1}$ is $\alpha = 30^\circ$.
+   $$\text{Displacement Factor (DF)} = \cos\alpha = \cos 30^\circ = 0.866$$
+   $$\text{Current Distortion Factor ($\text{DPF}$ or $\nu$)} = \frac{I_{s1}}{I_s} = \frac{2\sqrt{2}/\pi}{\sqrt{2}} = \frac{2}{\pi} \approx 0.6366$$
+   $$\text{Input Power Factor} = \text{DF} \times \text{DPF} = \frac{2\sqrt{2}}{\pi}\cos\alpha = 0.780\text{ lagging}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Read All Sub-Parts:** Never stop after finishing the derivation step; always check if numerical values ($I_0$, power factor) are requested.
+2. **Include Circuit & Waveform Diagrams:** Sketching the bridge schematic and $v_o, i_s$ waveforms guarantees full presentation credit.
+3. **State Source Current Harmonics:** For fully controlled rectifiers, explicitly write out source current Fourier terms and power factor derivations.
+
+**Full-Marks Blueprint:**
+- Circuit schematic + $v_o, i_s$ waveforms (`2M`).
+- Definite integral derivation of $V_0 = \frac{2V_m}{\pi}\cos\alpha$ (`3M`).
+- Numerical calculation of $V_0 = 179.33\text{ V}$ (`2M`).
+- Computation of $I_0 = 17.93\text{ A}$ (`1.5M`).
+- Computation of input $\text{pf} = 0.780$ lagging (`1.5M`).
+
+**5-Min Drill (`[Omitted Sub-Part]`):** Practice 10M power electronics numericals under strict 7-minute time limits, ensuring all terminal quantities ($V_0, I_0, P, Q, \text{pf}$, ripple) are calculated before moving to the next question.
+
+---
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

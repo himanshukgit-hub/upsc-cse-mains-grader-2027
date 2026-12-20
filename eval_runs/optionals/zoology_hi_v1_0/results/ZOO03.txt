@@ -1,0 +1,96 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No)
+2. **Question Available:** No (`unresolved - missing question` = No)
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`)
+4. **Topic Match:** Yes (`Match = Yes` — candidate attempts *Balanoglossus* and *Branchiostoma* evolutionary affinities, though containing extreme biological fabrication).
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर/खंड:** प्राणिविज्ञान वैकल्पिक (हिंदी माध्यम), पेपर I, खंड अ (`Non-Chordata & Chordata`)
+- **विषय:** *Balanoglossus* एवं *Branchiostoma* की विकासात्मक बंधुताएँ
+- **अंक/शब्द:** `10 अंक`, `150 शब्द`
+- **निर्देश:** परीक्षण कीजिए (Examine)
+- **आडिट:** उत्तर में कोई नामांकित आरेख, जातिवृत्तीय तुलना तालिका या सही द्विपद नामकरण का वैज्ञानिक आधार नहीं है। इसके विपरीत, उत्तर में गंभीर जैविक अशुद्धियाँ और गढ़ी गई संरचनाएँ मौजूद हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:** 
+  - `OmittedSubPart=N`
+  - `P1_Taxa/Molecular(2+)=N` (`0` सही द्विपद नाम/तकनीकी पद; *Balanoglossus* और *Branchiostoma* का उल्लेख है किंतु वर्गिकी पूरी तरह गलत है) -> ट्रिगर **`[GS-ification]` / `[Taxonomic / Pathway Fabrication]`**
+  - `P2_Diagram/Cycle=N` (`[नामांकित आरेख/चक्र: ...] ` अनुपस्थित)
+  - `P3_P1P2_Functional=N`
+  - `P4_2024_27=N`
+  - `MissingCount = 4` (`>=2`) -> Active Cap = **`4.5/10`** (Hard Cap due to `MissingCount >= 2` & `GS-ification` / Fabrication).
+- **अंतिम अंक (Final Score):** **`1.0 / 10`** (दिए गए उत्तर में सभी तथ्य वैज्ञानिक रूप से पूरी तरह गलत और गढ़े हुए हैं—उदा. *Balanoglossus* को Mollusca में रखना, स्टोमोकॉर्ड को अस्थिभूत दंडबताना, *Branchiostoma* में कपाल, नेत्र और मेटानैफ्रिक वृक्क बताना। Guardrail #3 के अनुसार गलत तथ्यों के बावजूद `Match=Yes` होने पर अंक शून्य नहीं बल्कि न्यूनतम अंक बैंड `1.0–3.5/10` में से **`1.0 / 10`** दिए जाते हैं)।
+- **विभाजन:** `Demand: 0.2, Accuracy: 0.1, Analysis: 0.2, Evidence: 0.1, Clarity: 0.3, Synthesis: 0.1` (Raw sum = 1.0)
+- **टैग:** `[Taxonomic / Pathway Fabrication]`, `[Missing Labelled Diagram]`, `[Missing Binomial / Underlining]`, `[GS-ification]`
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** उम्मीदवार ने *Balanoglossus* और *Branchiostoma* के बारे में सही परिचयात्मक और विकासात्मक बंधुताओं को लिखने के बजाय पूरी तरह से असत्य और भ्रामक तथ्यों से शुरुआत की है।
+- **मुख्य भाग (Body):** *Balanoglossus* (हेमीकॉर्डेटा) को मोलस्का मानकर उसमें "कब्जेदार कैल्शियम कवच" और "रेडुला" बताना, तथा स्टोमोकॉर्ड को "अस्थिभूत कशेरुक दंड" बताना पूरी तरह से गढ़ा हुआ (`Fabrication`) है। इसी प्रकार *Branchiostoma* (सेफालोकॉर्डेटा) में क्रेनिएट लक्षण (कपाल, कैमरा नेत्र, तीन-कक्षीय हृदय) और "मेटानैफ्रिक वृक्क" का उल्लेख पूर्णतया त्रुटिपूर्ण है, क्योंकि *Branchiostoma* एक अचपलीय (acraniate) प्रोटोकॉर्डेट है जिसमें सोलेनोसाइट्स होते हैं और कोई क्रेनियम या पेशीय हृदय नहीं होता।
+- **निष्कर्ष:** वैज्ञानिक तथ्यों की गंभीर कमी और भ्रामक प्रकटन के कारण उत्तर मूल्यांकन के मानक पर विफल रहता है।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु
+1. ***Balanoglossus* की बंधुताएँ:** हेमीकॉर्डेटा को इकाइनोडर्मेटा (टॉर्नेरिया लार्वा व एंटोकोइलोस सीलोम) और कॉर्डेटा (स्टोमोकॉर्ड, ग्रसनी क्लोम छिद्र) के बीच की संयोजक कड़ी मानना चाहिए था।
+2. ***Branchiostoma* की बंधुताएँ:** सेफालोकॉर्डेटा के मूलभूत कॉर्डेट लक्षण (स्थायी नोटोकॉर्ड, पृष्ठीय तंत्रिका रज्जु, एंडोस्टाइल, फेरिंजियल बास्केट) और कशेरुकियों से उनकी पृष्ठीय/आंतरिक समानताएँ।
+3. **आरेख:** *Balanoglossus* (शुंड, कॉलर, धड़) और *Branchiostoma* (मायोट्स, फेरिंजियल स्लिट्स, नोटोकॉर्ड) का नामांकित रेखाचित्र।
+
+---
+
+### 5. शीर्ष 3 सुधार, आरेख एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी टैक्सोनॉमिक संघ या कार्यिकी (जैसे *Balanoglossus* को मोलस्का बताना या *Amphioxus* में कपाल बताना) न गढ़ें।
+  2. *Balanoglossus* के स्टोमोकॉर्ड (मुखीय डाइवर्टिकुलम) और इकाइनोडर्म लार्वा समानता को स्पष्ट करें।
+  3. उत्तर में हमेशा नामांकित आरेख और मानक द्विपद नाम (*<u>Balanoglossus clavigerus</u>*, *<u>Branchiostoma lanceolatum</u>*) का उपयोग करें।
+- **आरेख रूपरेखा:** `[नामांकित आरेख/चक्र: Balanoglossus (शुंड, कॉलर, कॉलर पट्टा, गिल छिद्र) एवं Branchiostoma (नोटोकॉर्ड सिर से पूंछ तक, तंत्रिका रज्जु, मायोट्स)]`
+- **5-मिनट अभ्यास:** *Balanoglossus* और *Branchiostoma* के 3-3 विशिष्ट कॉर्डेट/प्रोटोकॉर्डेट लक्षणों को तालिकाबद्ध करने का 5 मिनट अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=1.0, Max=10 -> target_r=(1.0/10)*4 = 0.40
+
+```json
+{
+  "status": "rated",
+  "paper": "ZOO-HI",
+  "max_marks": 10,
+  "criteria": [
+    {
+      "criterion": "demand",
+      "weight": 25,
+      "rating": 0.4
+    },
+    {
+      "criterion": "accuracy",
+      "weight": 20,
+      "rating": 0.4
+    },
+    {
+      "criterion": "analysis",
+      "weight": 25,
+      "rating": 0.4
+    },
+    {
+      "criterion": "evidence",
+      "weight": 15,
+      "rating": 0.4
+    },
+    {
+      "criterion": "clarity",
+      "weight": 10,
+      "rating": 0.4
+    },
+    {
+      "criterion": "synthesis",
+      "weight": 5,
+      "rating": 0.4
+    }
+  ]
+}
+```

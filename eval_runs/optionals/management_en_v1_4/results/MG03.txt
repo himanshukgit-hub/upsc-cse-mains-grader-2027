@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (Text transcription provided).
+2. **Question Available:** Pass (Valid Paper I Financial Management numerical).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** `Asked=[CAPM Cost of Equity & Post-Tax WACC] | Answer=[Candidate attempted CAPM & WACC formulas with numerical steps] | Match=Yes`. (Note: Candidate commits critical formula fabrications, triggering Guardrail #3).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management).
+- **Topic:** Cost of Capital — CAPM ($k_e$) and Weighted Average Cost of Capital (WACC).
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Compute / Calculate.
+- **Sub-Parts:** (1) Cost of Equity via CAPM; (2) Post-Tax Cost of Debt & WACC.
+- **Matrix / Table Audit:** Absent (Missing structural 5-column WACC table).
+- **Scholar / Regulatory Audit:** Absent (No mention of Modigliani-Miller tax shield, Trade-off theory, or SEBI/RBI bond yield context).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:** `OmittedSubPart=N | Matrix/Table=N | Critique/P1-P2=N | IndianCase=N`
+- **Active Cap:** `[Theory / Formula Fabrication]` (Guardrail #3) -> Formula errors in CAPM ($k_e = R_f + \beta(R_m - R_f)$ vs candidate using $R_m$ raw) and after-tax debt ($k_d = r_d(1-t)$ vs candidate multiplying by $(1+t)$). Per instructions, formula fabrications score within the low tier (`1.0–3.5 / 10`) and are NOT scored `0.0`.
+- **Final Score:** **`2.5 / 10`**
+- **Breakdown:** 
+  - Formula & Setup: `0.5 / 2.5` (Fabricated formulas)
+  - Intermediate Working Steps: `1.0 / 4.5` (Flawed execution)
+  - Units & Sensitivity: `0.5 / 1.5`
+  - Managerial Interpretation: `0.5 / 1.5`
+- **Pitfall Tags:** `[Theory / Formula Fabrication]`, `[Missing Matrix / Quant Table]`, `[No Interpretation]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts a direct numerical computation of the firm's hurdle rate using CAPM and WACC parameters. However, fundamental formula errors invalidate the mathematical output.
+- **Body & Mathematical Rigor:**
+  1. *Cost of Equity (CAPM):* The candidate uses $k_e = R_f + \beta \times R_m = 6\% + 1.2(13\%) = 21.60\%$. **Correction:** The standard CAPM formula is $k_e = R_f + \beta(R_m - R_f)$, incorporating the *Market Risk Premium* ($R_m - R_f = 13\% - 6\% = 7\%$). Correct $k_e = 6\% + 1.2(7\%) = 14.40\%$.
+  2. *After-Tax Cost of Debt:* The candidate computes $k_d = 10\%(1 + 0.25) = 12.50\%$. **Correction:** Interest is tax-deductible; hence corporate taxes *reduce* the net cost of debt. The correct formula is $k_d = r_d(1 - t) = 10\%(1 - 0.25) = 7.50\%$. Adding tax increases borrowing cost incorrectly.
+  3. *WACC:* Using the flawed inputs, WACC is computed as $17.96\%$. With correct inputs ($0.60 \times 14.4\% + 0.40 \times 7.5\% = 8.64\% + 3.00\% = 11.64\%$), the hurdle rate is significantly lower.
+- **Conclusion:** Concludes with a bare numerical hurdle rate without any sensitivity analysis, managerial interpretation of debt tax shields, or WACC stability caveats under the Trade-off Theory.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Correct CAPM Architecture:** Explicitly defining Market Risk Premium ($R_m - R_f$) as the slope of the Security Market Line (SML).
+2. **Tax-Shield Mechanics:** Explaining *why* debt is tax-deductible under Indian Income Tax Act Sec 36(1)(iv)/(iii), yielding $k_d(1-t)$.
+3. **Structured WACC Table:** Presenting data in a 5-column schedule (`Source | Weight | Cost | Tax Adj | Weighted Cost`).
+4. **Strategic Link (P1 ↔ P2):** Connecting WACC minimization to **Modigliani-Miller (1963) Corporate Tax Shield** ($V_L = V_U + tD$) and **Trade-off Theory** (balancing tax shields against financial distress costs).
+5. **Indian Corporate Grounding:** Citing how large Indian conglomerates (*Tata / Reliance*) manage capital structures within RBI/SEBI corporate bond yield constraints.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize standard financial formulas: $k_e = R_f + \beta(R_m - R_f)$ and $k_d = r_d(1-t)$.
+  2. Always structure financial management numericals in a clear tabular format.
+  3. Conclude every FM numerical with a managerial decision rule and sensitivity note.
+- **Matrix / Quant Blueprint (WACC Table):**
+  $$\begin{array}{|l|c|c|c|c|}
+  \hline
+  \text{Source} & \text{Weight } (w) & \text{Pre-Tax Cost} & \text{Tax/Net } (1-t) & \text{Weighted Cost } (w \times k) \\
+  \hline
+  \text{Equity (CAPM)} & 0.60 & 14.40\% & 1.00 & 8.64\% \\
+  \text{Debt} & 0.40 & 10.00\% & 0.75 (t=25\%) & 3.00\% \\
+  \hline
+  \textbf{WACC } (k_o) & \mathbf{1.00} & & & \mathbf{11.64\%} \\
+  \hline
+  \end{array}$$
+- **5-Min Drill:** `#Theory-Formula-Fabrication` — Re-verify CAPM market risk premium subtraction and debt tax-shield subtraction before plugging numbers into WACC.
+
+---
+
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.00},{"criterion":"accuracy","weight":20,"rating":1.00},{"criterion":"analysis","weight":25,"rating":1.00},{"criterion":"evidence","weight":15,"rating":1.00},{"criterion":"clarity","weight":10,"rating":1.00},{"criterion":"synthesis","weight":5,"rating":1.00}]}
+```

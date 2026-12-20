@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate response. (`No` issue)
+2. **Question Available:** Question provided and recognized. (`No` issue)
+3. **Complete Submission:** `"This is the complete submission."` = Yes. (`Yes`)
+4. **Topic Match & Fabrication Guard:**
+   - Asked: `Electrical Engineering (Control Systems - Gain Margin, Phase Margin, Stability of G(s) = 10 / [s(s+1)(s+4)])`
+   - Answer: `Light-dependent reactions of photosynthesis, thylakoid membranes, chloroplasts, Calvin-Benson cycle, RuBisCO.`
+   - **Match = No** (Completely unrelated biology/botany topic substituted for Electrical Engineering control systems).
+
+**STOP — Off-Topic Triggered.**
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** UPSC CSE Electrical Engineering Optional Paper II, Section A (Control Systems).
+- **Topic:** Frequency-Domain Stability Analysis (Bode Plot, Gain Margin, Phase Margin).
+- **Marks:** 15M.
+- **Directive:** Determine GM, PM, and assess closed-loop stability.
+- **Candidate OCR Audit:** Zero electrical engineering content provided. The candidate has submitted an entirely unrelated answer describing the biological process of photosynthesis (thylakoid membranes, photophosphorylation, Calvin cycle).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Match=No)*
+- **Breakdown:** Demand: `0/25` | Accuracy: `0/20` | Analysis: `0/25` | Evidence: `0/15` | Clarity: `0/10` | Synthesis: `0/5`
+- **Pitfall Tags:** `[Off-Topic / Misplaced Optional Answer]`, `[Zero Electrical Engineering Content]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Missing. No block diagram, open-loop transfer function substitution, or frequency response setup.
+- **Equations, Signs & Units:** None attempted for control systems.
+- **Margins & Final Check:** Completely absent.
+
+---
+
+### 4. Exact Correct Derivation (Reference Solution)
+1. **Open-Loop Transfer Function:** 
+   $$G(s) = \frac{10}{s(s+1)(s+4)} = \frac{10}{s^3 + 5s^2 + 4s}$$
+2. **Phase Crossover Frequency ($\omega_{pc}$):**
+   Substitute $s = j\omega$:
+   $$G(j\omega) = \frac{10}{-\omega^2(5) + j(4\omega - \omega^3)}$$
+   For phase to be $-180^\circ$, the imaginary part must be zero:
+   $$4\omega - \omega^3 = 0 \implies \omega_{pc} = 2\text{ rad/s}$$
+3. **Gain Margin (GM):**
+   Evaluate magnitude at $\omega_{pc} = 2$:
+   $$|G(j2)| = \frac{10}{2^2(5)} = \frac{10}{20} = 0.5$$
+   $$\text{GM} = \frac{1}{|G(j2)|} = 2 = 6.02\text{ dB}$$
+4. **Gain Crossover Frequency ($\omega_{gc}$):**
+   Set $|G(j\omega)| = 1$:
+   $$\frac{10}{\omega\sqrt{(1+\omega^2)(16+\omega^2)}} = 1 \implies \omega_{gc} \approx 1.28\text{ rad/s}$$
+5. **Phase Margin (PM):**
+   $$\angle G(j\omega_{gc}) = -90^\circ - \tan^{-1}(\omega_{gc}) - \tan^{-1}\left(\frac{\omega_{gc}}{4}\right) \approx -125.4^\circ$$
+   $$\text{PM} = 180^\circ + \angle G(j\omega_{gc}) = 180^\circ - 125.4^\circ = 54.6^\circ$$
+6. **Stability Verdict:** Since $\text{GM} > 0\text{ dB}$ ($2 > 1$) and $\text{PM} > 0^\circ$ ($54.6^\circ > 0$), the closed-loop system is **stable**.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure the correct subject booklet is used (Electrical Engineering Optional P2 vs Botany/Biology).
+  2. Substitute $s = j\omega$ into the open-loop transfer function to find phase crossover frequency where $\angle G(j\omega) = -180^\circ$.
+  3. Compute magnitude at $\omega_{pc}$ to determine Gain Margin and phase at $\omega_{gc}$ for Phase Margin.
+- **Full-Marks Blueprint:** Characteristic equation $\to$ Magnitude & Phase expressions $\to \omega_{pc}$ calculation $\to$ GM in dB $\to \omega_{gc}$ calculation $\to$ PM in degrees $\to$ Stability conclusion.
+- **5-Min Drill:** Practice finding $\omega_{pc}$ by equating the imaginary part of $G(j\omega)$ to zero for standard 3rd-order systems.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.00
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

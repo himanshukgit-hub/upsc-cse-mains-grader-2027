@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`text submitted`).
+- **Gate 2 (Question Available):** Pass (`Question provided`).
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes`, `3b: Yes`).
+- **Gate 4 (Topic Match):** `Asked=[Media Literacy in the Age of Disinformation] | Answer=[Media Literacy in the Age of Disinformation] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Topic:** Media Literacy in the Age of Disinformation
+- **Candidate Word Count:** ~435 words (slightly below the optimal ~600-word target, but well above the 350-word under-length penalty threshold).
+- **Sub-Parts Attempted:** Single continuous prose essay with intro, 4 body paragraphs, and a conclusion.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[N/A] | VerbatimLifting=[N/A] | PervasiveGrammarErrors=[No — clean syntax with minor isolated slips] | OmittedSubPart=[No] -> Active Cap: None`.
+- **Final Score:** **`64.0 / 100`** *(Band: Distinction / Strong Pass)*
+- **Breakdown:** 
+  - Relevance & Prompt Demand: `18.0 / 25`
+  - Structure & Paragraph Coherence: `15.0 / 20`
+  - Grammar, Syntax & Mechanics: `19.0 / 30` (Minor article/SVA slips like "In the India", "One of the major challenge")
+  - Vocabulary, Register & Tone: `8.0 / 15`
+  - Depth of Thought & Examples: `4.0 / 10`
+- **Tags (`02`):** `[None — Solid Qualified Essay]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro & Structure:** The essay opens with a clear thesis connecting connectivity, disinformation, and civic necessity. Paragraphs follow a logical progression (verification, echo chambers, platform accountability, regional vulnerability, and conclusion).
+- **Grammar & Mechanics Audit:** 
+  - *Slip 1:* `"In the India, rural and first-time..."` -> Incorrect article usage (*"In India,"* or *"In the Indian context,"*).
+  - *Slip 2:* `"One of the major challenge is..."` -> SVA error with "One of the + plural noun" (`One of the major challenges is...`).
+- **Register & Depth:** The prose maintains a formal, objective tone suited for UPSC Paper B. However, depth could be enhanced by citing specific instances (e.g., Deepfakes in electoral contexts, DPI initiatives like Bhashini for vernacular fact-checking).
+
+---
+
+### 4. Corrected / Model Sentences
+- *Original:* "In the India, rural and first-time internet users..."
+- *Corrected:* "In India, rural and first-time internet users..."
+- *Original:* "One of the major challenge is that fact-checking often reaches..."
+- *Corrected:* "One of the major challenges is that fact-checking often reaches..."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Fix Subject-Verb Agreement:** Always follow `"One of the"` with a plural noun (`challenges`) taking a singular verb (`is`).
+2. **Eliminate Redundant Articles:** Remove unnecessary definite articles before proper nouns (`In India` instead of `In the India`).
+3. **Expand Essay Length & Depth:** Aim closer to `500–600 words` by incorporating concrete contemporary examples (e.g., deepfake legislation, intermediary guidelines) to secure top-tier marks (`70+`).
+
+- **5-Min Drill (#1 Tag):** `#SVA-Rule-OneOfThe` — Practicing plural head-nouns after *one of / each of / neither of* to prevent recurring agreement errors.
+
+---
+
+JSON Math Check: Final_Score=64.0, Max=100 -> target_r=(64.0/100)*4 = 2.56
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.56},{"criterion":"accuracy","weight":20,"rating":2.56},{"criterion":"analysis","weight":25,"rating":2.56},{"criterion":"evidence","weight":15,"rating":2.56},{"criterion":"clarity","weight":10,"rating":2.56},{"criterion":"synthesis","weight":5,"rating":2.56}]}
+```

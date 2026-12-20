@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting across all 3 pages is legible, clear, and well-lit.
+2. **Question Available (`unresolved - missing question`):** Yes. The question text is fully printed on image 01.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"Ophon II :- I will escalate the issue"` — Note: The answer cuts off mid-sentence on Option II (stops right after stating the option heading, missing the detailed pros/cons and parts b/c entirely).
+   - `3c.` Since `3a=Yes` and `3b` indicates an abrupt mid-sentence cutoff on the final visible page, the submission is **incomplete in content** (only Sub-part A and a fragment of Sub-part B are attempted). We will grade what is present while applying the mandatory sub-part omission penalty.
+4. **Essay (`qualitative_only`):** No (this is a GS-IV Case Study).
+5. **Topic Match (`off_topic` -> ALL `0`):** Yes (Matches Q12 about school sexual assault and ethical dilemmas).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Type:** GS-IV Ethics, Integrity & Aptitude (Section B — Administrative Case Study)
+- **Topic:** Child Safety, Institutional Cover-up, Professional Integrity vs. Complicity
+- **Max Marks / Word Limit:** 20 Marks / 250–300 words
+- **Directive:** Analyze dilemmas (a), evaluate options (b), and suggest government/school safety measures (c).
+- **OCR & Structural Audit:** 
+  - The aspirant attempts sub-part (a) with 8 bulleted points.
+  - Sub-part (b) starts with *“Ophon I :- obey the administration and try to hide the case”* (with positive/negative implications) and abruptly cuts off at *“Ophon II :- I will escalate the issue”* on the last page. 
+  - **Sub-part (c) is completely omitted.**
+  - *Pitfall Trigger:* Severe sub-part omission (entire part C skipped, part B truncated).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 20` *(Average / Rework Required)*
+- **5-Dimension Breakdown:**
+  - Stakeholder Mapping & Context: `1.0 / 3.0`
+  - Dilemma Framing: `2.0 / 4.0`
+  - Option Evaluation: `1.5 / 4.0`
+  - Course of Action / Phased Plan: `0.5 / 4.0`
+  - Ethical & Constitutional Justification: `1.5 / 5.0`
+- **Pitfall Tags (`03`, `04`):**
+  - `[Sub-Part Ignored / Imbalanced]` *(Skipped entire sub-part C and truncated sub-part B)*
+  - `[Assertion Without Evidence]` *(Dilemmas listed as raw keywords rather than professional tensions)*
+  - `[Word-Limit / Time-Pressure Breach]` *(Incomplete answer ending abruptly)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The aspirant begins with a direct opening sentence acknowledging the gravity of the sexual assault and management negligence. However, it takes up valuable space without formally mapping stakeholders.
+- **Sub-Part (a) — Ethical Dilemmas:** Lists 8 points. While points like *"Professional commitment v/s personal ethics"* and *"Stake of reputation v/s stake of so many girl child"* touch upon core tensions, many points are redundant or imprecise (*"Moral muteness"*, *"Ignorance on part of management"* are systemic facts/flaws rather than the actor's inner ethical dilemmas).
+- **Sub-Part (b) — Option Evaluation:** Option I is framed correctly as obedience to management with consequences listed (saving reputation vs. enabling further crimes and cognitive dissonance). However, **Option II is left unfinished**, and a proper normative synthesis / chosen course of action (phased short/medium/long-term plan) is completely missing.
+- **Sub-Part (c) — Measures:** Completely omitted due to time/space exhaustion.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Legal & Statutory Frameworks:** Mentioning mandatory reporting under **POCSO Act, 2012** (Sec. 19/21 penalizing failure to report child sexual abuse) and **Juvenile Justice Act**.
+- **Institutional Safeguards:** **National Commission for Protection of Child Rights (NCPCR)** guidelines for school safety, mandatory CCTV in common areas, background checks for support staff, and POSH committees.
+- **Ethical Thinkers & Tests:** *Kant's Categorical Imperative* (treating children as ends in themselves, never as collateral damage for school reputation), *Nolan's Principle of Objectivity & Honesty*, and the *Sunlight Test*.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave sub-parts unanswered:* Sub-part (c) carries ~30–40% of the marks in a 3-part case study. Skipping it caps your score immediately.
+  2. *Deepen dilemma framing:* State dilemmas as clashes of ethical values (*Duty of care and child safety* vs. *Organizational loyalty and career self-preservation*), not random bullet lists.
+  3. *Complete your course of action:* Always provide a firm, lawful, phased resolution (immediate rescue/reporting + medium-term institutional audit + long-term cultural change).
+- **Model Upgrade (Topper Skeleton for Part b & c):**
+  - *Chosen Option:* Escalate immediately to law enforcement (POCSO) and district administration while ensuring whistleblower protection and victim counseling.
+  - *Phased Action:* Immediate police complaint under POCSO Sec. 19 + internal suspension of accused staff; Medium-term establishment of a transparent grievance redressal box and parent-teacher safety committee; Long-term mandatory background verification of all staff.
+- **Next-Attempt Drill (5 Min):** Rewrite Sub-part (a) for this exact case study in 4 sharp, value-laden lines contrasting *Institutional Loyalty vs. Constitutional Morality* and *Prudential Silence vs. Moral Courage*.
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=20 -> target_r=(6.5/20)*4 = 1.30
+
+```json
+{"status":"rated","paper":"GS-IV Sec-B Case Study","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":1.3},{"criterion":"tension","weight":20,"rating":1.3},{"criterion":"option","weight":20,"rating":1.3},{"criterion":"decision","weight":20,"rating":1.3},{"criterion":"safeguard","weight":20,"rating":1.3}]}
+```

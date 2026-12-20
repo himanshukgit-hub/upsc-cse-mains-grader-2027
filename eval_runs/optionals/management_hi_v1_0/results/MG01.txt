@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`No`)
+2. **Question Available (`unresolved - missing question`):** No (`No`)
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes (`Yes`), 3b: Yes (`Yes`)
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked=[पूंजी परिसंपत्ति मूल्य निर्धारण मॉडल (CAPM) और इक्विटी लागत का अनुमान]
+   - Answer=[प्लेट विवर्तनिकी (Plate Tectonics), स्थलमंडल, अभिसारी महासागरीय-महाद्वीपीय सीमाएं, वाडाती-बेनिऑफ]
+   - Match=[No] -> **IMMEDIATELY STOP**, `Final Score: 0 / Max`, केवल **ALL-ZERO JSON** दें।
+
+### 1. वर्गीकरण एवं OCR समीक्षा
+- **प्रश्नपत्र/खंड:** प्रबंधन वैकल्पिक (Management Optional) प्रश्नपत्र I, खंड B
+- **विषय:** वित्तीय प्रबंधन (Financial Management) — CAPM मॉडल
+- **अंक/शब्द सीमा:** 10 अंक / 150 शब्द
+- **निर्देश:** व्याख्या करें (Explain)
+- **OCR व विषय वस्तु स्थिति:** अभ्यर्थी का उत्तर पूरी तरह से भूविज्ञान (Geography / Geology - Plate Tectonics) से संबंधित है, जो कि प्रबंधन वैकल्पिक के "पूंजी परिसंपत्ति मूल्य निर्धारण मॉडल (CAPM)" के पाठ्यक्रम से पूर्णतः असंबद्ध (`Match=No`) है।
+
+### 2. अंक-पत्र एवं त्रुटि टैग
+- **Pillar Check:** 
+  - `OmittedSubPart=N`
+  - `P1_Frameworks/Theorists(2+)=N`
+  - `P2_Matrix/Quant=N`
+  - `P3_P1P2_Corporate=N`
+  - `P4_2024_27=N`
+  - `MissingCount=4` -> `Active Cap = 0.0` (`off_topic` गार्डरेल लागू)
+- **अंतिम अंक (Final Score):** `0.0 / 10` (विषय से पूर्णतः असंबद्ध उत्तर / Off-Topic)
+- **आयामवार अंक:** `demand: 0, accuracy: 0, analysis: 0, evidence: 0, clarity: 0, synthesis: 0` (`Raw Sum = 0.0`)
+- **टैग:** `[GS-ification]`, `[Theory / Formula Fabrication]`
+
+### 3. खंडवार समालोचना
+- **भूमिका:** उत्तर CAPM ($k_e = R_f + \beta(R_m - R_f)$), व्यवस्थित जोखिम ($\beta$), और इक्विटी की लागत से संबंधित होना चाहिए था।
+- **मुख्य भाग:** अभ्यर्थी ने इसके स्थान पर भूगोल (Plate Tectonics, Wadati-Benioff zones) का उत्तर लिख दिया है, जिससे प्रबंधन वैकल्पिक के दृष्टिकोण से यह शून्य अंक के योग्य है।
+- **निष्कर्ष:** कोई प्रासंगिक वित्तीय निष्कर्ष या कॉर्पोरेट अनुप्रयोग (जैसे Tata/Reliance WACC या SEBI नियम) अनुपस्थित है।
+
+### 4. छूटे संदर्भ
+- **CAPM सूत्र:** $k_e = R_f + \beta(R_m - R_f)$
+- **घटक:** जोखिम-मुक्त दर ($R_f$), बीटा ($\beta$ - व्यवस्थित जोखिम गुणांक), बाजार जोखिम प्रीमियम ($R_m - R_f$)
+- **कॉर्पोरेट उपयोग:** WACC गणना, पूंजी बजटन (NPV/IRR) में छूट दर निर्धारण।
+
+### 5. शीर्ष 3 सुधार, रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:** 
+  1. प्रश्न पत्र और वैकल्पिक विषय की मांग (Financial Management) को ध्यान से पढ़ें।
+  2. गलत विषय का उत्तर लिखने से बचें (इससे नकारात्मक मूल्यांकन या शून्य अंक मिलते हैं)।
+  3. वित्त और लेखांकन प्रश्नों में हमेशा मानक सूत्र ($k_e$) और चरों की परिभाषा लिखें।
+- **मैट्रिक्स/गणित रूपरेखा:** 
+  `CAPM सूत्र` $\to$ `बीटा ($\beta$) की व्याख्या` $\to$ `बाजार जोखिम प्रीमियम` $\to$ `इक्विटी लागत अनुमान`
+- **5-मिनट अभ्यास:** CAPM के घटकों को परिभाषित करते हुए एक संख्यात्मक उदाहरण (जैसे $R_f = 6\%, \beta = 1.2, R_m = 13\%$) हल करें।
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.0
+
+```json
+{"status":"rated","paper":"MGMT-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

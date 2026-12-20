@@ -1,0 +1,77 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate response provided. (`status: pass`)
+2. **Question Available:** Valid Question 7b (15 marks) from Paper II Section B (Digital Communication / Error Control Codes). (`status: pass`)
+3. **Complete Submission:** Prompt explicitly states: *"This is the complete submission."* (`3a: Yes`, `3b: Yes`). (`status: pass`)
+4. **Topic Match & Fabrication Guard:** Asked=[Digital Communication — Linear Block Code $(7,4)$, Parity matrix $P$, $H$ matrix, $d_{min}$, error correction $t$, syndrome decoding of $r$] | Answer=[Constructs $H$, finds $d_{min}=3$, $t=1$, syndrome computation sketch] | Match=[Yes]. No fabrication guard triggered. (`status: pass`)
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Optional Paper II, Section B (`P2-B`)
+- **Unit / Topic:** Digital Communication — Error Control Coding / Linear Block Codes (`(7,4)` Systematic Code)
+- **Question Type / Marks:** Numerical & Analytical Derivation (`15M`)
+- **Directive:** Construct $H$, determine $d_{min}$, $t$, and decode received vector $r$.
+- **Audit:** The candidate correctly constructs the parity-check matrix $H = [P^T \mid I_3]$ and determines $d_{min} = 3$ and $t = 1$. However, the syndrome decoding step for $r = [1, 0, 1, 1, 0, 1, 1]$ is incomplete/heuristic (*"computing only bit-1 mod 2... corrected codeword is approximately..."*) without explicitly calculating the transpose multiplication $S = r H^T$ (or $S^T = H r^T$) and matching it to the corresponding column of $H$ to locate the exact error position.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15.0` *(Band: Tier 4 Good / Minor Omission Slip)*
+- **Breakdown:**
+  - $H$ matrix construction & dimension check: `3.5 / 3.5`
+  - $d_{min}$ determination & reasoning: `3.0 / 3.0`
+  - Error-correcting capability $t$: `1.5 / 1.5`
+  - Syndrome decoding of $r$ (computational step & error location): `2.5 / 7.0` (heuristic answer without explicit matrix-vector syndromic lookup)
+- **Tags (`02`):** `[Unjustified Step / Surface Arithmetic]`, `[Missing Syndrome Vector Calculation]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Generator & Parity-Check Matrices ($G$ and $H$):**
+   - Given $G = [I_4 \mid P]$, with $k = 4, n = 7, m = 3$.
+   - $P = \begin{bmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 0 & 1 \end{bmatrix}$.
+   - Parity-check matrix $H = [P^T \mid I_3]$:
+     $$H = \begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\ 1 & 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 1 & 0 & 0 & 1 \end{bmatrix}$$
+   - **Verification:** Dimension is $3 \times 7$. Correct.
+
+2. **Minimum Hamming Distance ($d_{min}$):**
+   - For a linear block code, $d_{min}$ equals the minimum number of columns of $H$ that sum to zero (are linearly dependent).
+   - Candidate notes no single column is all-zero ($d_{min} \ge 2$) and checks column combinations to establish $d_{min} = 3$. Correct.
+
+3. **Error-Correcting Capability ($t$):**
+   - $t = \lfloor \frac{d_{min} - 1}{2} \rfloor = \lfloor \frac{3 - 1}{2} \rfloor = 1$ bit. Correct.
+
+4. **Syndrome Decoding for $r = [1, 0, 1, 1, 0, 1, 1]$:**
+   - Syndrome $S^T = H r^T \pmod 2$:
+     $$\begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\ 1 & 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 1 & 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} 1 \\ 0 \\ 1 \\ 1 \\ 0 \\ 1 \\ 1 \end{bmatrix} \pmod 2 = \begin{bmatrix} 1(1) + 0(0) + 1(1) + 1(1) + 1(0) + 0(1) + 0(1) \\ 1(1) + 1(0) + 1(1) + 0(1) + 0(0) + 1(1) + 0(1) \\ 0(1) + 1(0) + 1(1) + 1(1) + 0(0) + 0(1) + 1(1) \end{bmatrix} \pmod 2$$
+     $$= \begin{bmatrix} 1 + 0 + 1 + 1 + 0 + 0 + 0 \\ 1 + 0 + 1 + 0 + 0 + 1 + 0 \\ 0 + 0 + 1 + 1 + 0 + 0 + 1 \end{bmatrix} \pmod 2 = \begin{bmatrix} 3 \\ 3 \\ 3 \end{bmatrix} \pmod 2 = \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix}$$
+   - Syndrome $S = [1, 1, 1]^T$. Comparing $S$ with the columns of $H$: column 3 of $H$ is $[1, 1, 1]^T$.
+   - Thus, the error is in the **3rd bit** ($e = [0, 0, 1, 0, 0, 0, 0]$).
+   - Corrected codeword $c = r \oplus e = [1, 0, 1, 1, 0, 1, 1] \oplus [0, 0, 1, 0, 0, 0, 0] = \mathbf{[1, 0, 0, 1, 0, 1, 1]}$.
+
+---
+
+### 4. Exact Derivation & Correction
+The candidate correctly found $H, d_{min},$ and $t$, but guessed the syndrome and corrected codeword rather than performing the exact matrix multiplication $S = H r^T$. In UPSC examinations, showing the explicit matrix multiplication for syndrome calculation is mandatory to claim full marks.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always write out the explicit matrix product $S = H r^T \pmod 2$ rather than writing *"computing only bit-1"* or *"approximately"*.
+  2. Match the resulting syndrome vector column-by-column with $H$ to identify the exact error location index.
+  3. Form the corrected codeword via modulo-2 addition $c = r \oplus e$.
+- **Full-Marks Blueprint:**
+  - Define $H = [P^T \mid I_{n-k}]$.
+  - State the theorem relating $d_{min}$ to the minimum number of linearly dependent columns of $H$.
+  - Compute $t = \lfloor (d_{min}-1)/2 \rfloor$.
+  - Evaluate $S = H r^T$, match column $j$, flip the $j$-th bit of $r$ to obtain $c$.
+- **5-Min Drill:** Practice syndrome decoding for $(7,4)$ cyclic and linear block codes given arbitrary received vectors $r$ under single-bit error conditions.
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

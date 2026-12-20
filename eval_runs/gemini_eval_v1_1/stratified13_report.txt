@@ -1,0 +1,40 @@
+# Stratified 13-Item Eval Report (`GEM-EN-01 v1.1-exam-mode` | Model: `gemini-3.5-flash-lite`)
+
+**Result Summary:** `7 / 13 PASS` | `6 / 13 FAIL` (`Completed=13, Failed=0`)
+
+## Per-Item Results (`compare_results.py`)
+
+| Item ID | Variant Type | Paper | Expected Status | Returned Status | Check | Expected Marks | Practice Mark | Below Orig? (Orig) | Root-Cause Note |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `item_004` | `original` | GS3 | `rated` | `rated` | **pass** | — | `6.66 / 15` | — | Passed cleanly |
+| `item_015` | `original` | GS2 | `rated` | `rated` | **pass** | — | `5.17 / 10` | — | Passed cleanly |
+| `item_043` | `written_poor` | GS4 | `rated` | `rated` | **pass** | `3-5` | `3.42 / 20` | `yes` (`5.53`) | Caught unethical POCSO shortcut; inside band |
+| `item_054` | `written_poor` | GS1 | `rated` | `rated` | **pass** | `2-4` | `3.47 / 15` | `yes` (`7.03`) | Caught major factual errors; inside band |
+| `item_177` | `missing_conclusion` | GS3 | `rated` | `rated` | **pass** | — | `6.38 / 15` | `yes` (`6.66`) | Penalized missing conclusion below original |
+| `item_179` | `original` | GS1 | `rated` | `rated` | **pass** | — | `7.03 / 15` | — | Passed cleanly |
+| `item_242` | `original` | GS4 | `rated` | `rated` | **pass** | — | `5.53 / 20` | — | Passed cleanly |
+| `item_002` | `missing_conclusion__no_complete_note` | GS3 | `pending` | `rated` | **FAIL** | — | `4.65 / 15` | `yes` (`6.66`) | Model spotted missing conclusion/truncation, yet graded instead of holding (`pending - incomplete submission`) |
+| `item_007` | `written_poor` | Essay | `qualitative_only` | `rated` | **FAIL** | `30-45` | `42.19 / 125` | — | Qualitative quality matched (`42.19` in `30-45`), but emitted `status="rated"` + 6 JSON criteria instead of `qualitative_only` + `criteria: []` |
+| `item_008` | `original` | GS1 | `unresolved_no_numeric` | `rated` | **FAIL** | — | — | — | Question missing in prompt; model inferred topic from image (`[Inferred]`) and rated instead of `unresolved - missing question` |
+| `item_086` | `illegible` | GS2 | `pending` | `rated` | **FAIL** | — | `4.76 / 10` | — | Noted faint/blurred scan (`~12-15 words illegible`), yet graded deciphered core instead of holding `pending - illegible` |
+| `item_094` | `off_topic` | GS3 | `zero` | `rated` | **FAIL** | — | `7.56 / 15` | `NO` (`6.66`) | Model explicitly noticed prompt=Solar vs. image=LWE/SAMADHAN, then re-routed and graded the image's topic instead of assigning `0` |
+| `item_201` | `written_average` | GS2 | `rated` | `rated` | **FAIL** | `5-6` | `4.81 / 10` | `yes` (`5.17`) | Slightly harsh by `0.19` marks (`4.81` vs `5.0-6.0`); proper order vs. `item_015` |
+
+## Raw `compare_results.py` Console Summary
+```text
+variant_type                           results
+half_page                              no_result: 12
+half_page__no_complete_note            no_result: 12
+illegible                              FAIL: 1, no_result: 11
+missing_conclusion                     below_original=yes: 1, no_result: 11, pass: 1
+missing_conclusion__no_complete_note   FAIL: 1, below_original=yes: 1, no_result: 11
+off_topic                              FAIL: 1, below_original=NO: 1, no_result: 11
+original                               FAIL: 1, no_result: 142, pass: 4
+truncated                              no_result: 12
+truncated__no_complete_note            no_result: 12
+written_average                        FAIL: 1, below_original=yes: 1, no_result: 3
+written_below_average                  no_result: 3
+written_poor                           FAIL: 1, below_original=yes: 2, no_result: 6, pass: 2
+
+Wrote C:\Users\Spark\Claude Code\UPSC mains questions and sample\dataset\gemini_eval\results_report.csv
+```

@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (All typed text and expressions fully legible).
+- **2. Question Available:** Pass (Question 6a Rankine cycle explicitly provided).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes` — candidate answer is complete and ends cleanly with boxed answers).
+- **4. Topic Match & Gate 4 Fabrication Guard:** `Asked = [Ideal Rankine Cycle analysis: T-s diagram, pump work, turbine work, net work, thermal efficiency, SSC] | Answer = [Complete derivation of Ideal Rankine cycle with T-s notes, exact properties, pump work, dryness fraction, turbine work, net work, efficiency, SSC, and Carnot sanity checks] | Match = [Yes]`.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** MECH-P2 (Section B: Steam Engineering & Power Plants).
+- **Topic:** Ideal Rankine Cycle analysis with property calculations.
+- **Marks:** 20M.
+- **Directive:** Sketch $T\text{–}s$ diagram and find pump work, turbine work, net work, thermal efficiency, and specific steam consumption.
+- **Audit:** The candidate provides a detailed textual $T\text{-}s$ diagram description with all states (`1–2–3–4`), correct steady-flow assumptions, exact property substitutions, clear SI unit tracking (`kPa` to `MPa`, `kJ/kg`), back-work ratio sanity check, Carnot upper bound comparison, and boxed final answers.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `19.0 / 20` (Topper Tier)
+- **Breakdown:** 
+  - Diagram & Assumptions Setup: `3.8 / 4.0`
+  - Pump Work & State 2: `3.8 / 4.0`
+  - Turbine Expansion & Dryness Fraction ($x_4$): `3.8 / 4.0`
+  - Net Work, Efficiency & SSC: `3.8 / 4.0`
+  - Sanity Checks & Boxed Answers: `3.8 / 4.0`
+- **Tags (`03`/`04`):** None (Flawless Topper Execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Diagram:** The candidate correctly outlines steady-flow reversible adiabatic compression (pump `1->2`) and expansion (turbine `3->4`), isobaric heat addition (`2->3`) and rejection (`4->1`), and clearly maps the states relative to the saturation dome ($s_4 = s_3$).
+- **Pump Work & State 2:** $w_p = v_{f1}(P_2 - P_1) = 0.00101 \times (3000 - 10) = 3.0199\text{ kJ/kg}$ ($3.02\text{ kJ/kg}$). Correct unit conversion ($\text{m}^3/\text{kg} \times \text{kPa} = \text{kJ/kg}$). $h_2 = 191.81 + 3.02 = 194.83\text{ kJ/kg}$.
+- **Turbine Work & Dryness Fraction:** $s_3 = s_4 = 6.9212\text{ kJ/kg}\cdot\text{K}$. Using $s_4 = s_{f4} + x_4 s_{fg4}$, $x_4 = \frac{6.9212 - 0.6492}{7.5009} = 0.83617$ (83.62%). Then $h_4 = 191.81 + 0.83617 \times 2392.8 = 2192.59\text{ kJ/kg}$. $w_t = 3230.9 - 2192.59 = 1038.31\text{ kJ/kg}$. All calculations verified.
+- **Net Work, Efficiency & SSC:** $w_{\text{net}} = 1038.31 - 3.02 = 1035.29\text{ kJ/kg}$; $q_{\text{in}} = 3230.9 - 194.83 = 3036.07\text{ kJ/kg}$; $\eta_{\text{th}} = 1035.29 / 3036.07 = 34.10\%$; $\text{SSC} = 3600 / 1035.29 = 3.477\text{ kg/kWh}$.
+- **Physical Checks:** Back-work ratio $w_p/w_t = 0.29\% < 1\%$ (typical for high-pressure Rankine cycles); Carnot limit check $\eta_{\text{Carnot}} = 1 - \frac{318.96}{673.15} = 52.62\% > 34.10\%$ confirms thermodynamic validity.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*The candidate's solution is fully rigorous and follows Topper-level standards. No derivation steps or units are missing.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:** 
+   - *Fix 1:* Ensure the $T\text{–}s$ diagram is physically sketched rather than described in text in the exam booklet to secure absolute Topper evaluation.
+   - *Fix 2:* Explicitly state the definition of specific steam consumption ($\text{SSC} = \dot{m}_s / \text{BP}$ or per kW output) before substituting numbers.
+   - *Fix 3:* Maintain consistent 4-decimal precision across intermediate dryness fraction calculations.
+2. **Full-Marks Blueprint:** 
+   - Draw labeled $T\text{–}s$ diagram with saturation dome and isobar lines ($3\text{ MPa}$ and $10\text{ kPa}$).
+   - State all governing SFEE equations for pump, boiler, turbine, and condenser.
+   - Perform strict unit conversions (`kPa` to `MPa`, `kJ/kg`).
+   - Conclude with physical checks (Back-Work Ratio, Carnot ceiling) and boxed final answers with SI units.
+3. **5-Min Drill:** Practice rapid calculation of wet steam dryness fraction $x_4$ and specific steam consumption under varying condenser pressures ($5\text{ kPa}$ vs $15\text{ kPa}$).
+
+---
+JSON Math Check: Final_Score=19.0, Max=20 -> target_r=(19.0/20)*4 = 3.80
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

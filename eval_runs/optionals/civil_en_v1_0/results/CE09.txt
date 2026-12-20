@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass. Text transcription is clear and legible.
+- **2. Question Available:** Pass. Question is fully specified.
+- **3. Complete Submission:** Pass. Explicitly marked as complete submission.
+- **4. Topic Match & Fabrication Guard:** Asked = *Terzaghi's bearing capacity of square footing ($q_u, q_{ns}$)* | Answer = *Terzaghi's square footing formula with exact factors, terms, and values* | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section B (Geotechnical Engineering).
+- **Topic:** Soil Mechanics & Foundation Engineering (Shallow Foundations — Terzaghi's Bearing Capacity).
+- **Marks:** 10M.
+- **Directive:** Determine (Compute $q_u$ and $q_{ns}$).
+- **Sub-Parts:** Single integrated numerical calculation.
+- **Audit:** Clean substitution of Terzaghi's bearing capacity equation for a square footing. Correct formula parameters used ($1.3$ for $s_c$, $0.4$ for $s_\gamma$). **Critical Slip:** Candidate forgot to subtract overburden surcharge $\gamma D_f$ when computing net safe bearing capacity $q_{ns}$ (computed $q_u / \text{FOS}$ directly instead of net ultimate $q_{nu} / \text{FOS} + \gamma D_f$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` *(Tier 3 — Average / Mid-Way Slip)*
+- **Breakdown:** Setup & Formula: `3.0/3.0` | Term-by-Term Substitution: `2.5/3.0` | Ultimate Bearing Capacity $q_u$: `1.0/1.0` | Net Safe Bearing Capacity $q_{ns}$ / Overburden Slip: `0.0/3.0`
+- **Tags:** `[Unit / Sign / Arithmetic Slip]`, `[Gross vs Net Bearing Capacity Error]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Formula Setup:** Candidate correctly identifies Terzaghi's bearing capacity equation for a square footing ($B \times B$):
+   $$q_u = 1.3 c N_c + \gamma D_f N_q + 0.4 \gamma B N_\gamma$$
+   This is fully correct for square footings under Terzaghi's theory ($s_c = 1.3, s_\gamma = 0.4$).
+2. **Term Calculations:**
+   - Cohesion term: $1.3 \times 15 \times 25 = 487.5\text{ kPa}$ (Correct).
+   - Surcharge term: $18 \times 1.5 \times 12 = 324.0\text{ kPa}$ (Correct).
+   - Width term: $0.4 \times 18 \times 2.0 \times 10 = 144.0\text{ kPa}$ (Correct).
+3. **Ultimate Bearing Capacity ($q_u$):**
+   $$q_u = 487.5 + 324.0 + 144.0 = 955.5\text{ kPa}$$
+   This is mathematically accurate.
+4. **Net Safe Bearing Capacity ($q_{ns}$) — The Slip:**
+   Candidate divides gross ultimate capacity directly by FOS:
+   $$q_{ns} = \frac{955.5}{3.0} = 318.5\text{ kPa}$$
+   *Critique:* Safe bearing capacity must be computed from **net ultimate bearing capacity** ($q_{nu} = q_u - \gamma D_f$), dividing the net ultimate capacity by FOS, and then adding back the overburden pressure $\gamma D_f$ to obtain the gross safe bearing capacity, OR directly finding net safe bearing capacity as $q_{ns} = \frac{q_u - \gamma D_f}{\text{FOS}} + \gamma D_f$. Dividing gross ultimate bearing capacity directly by FOS is a fundamental geotechnical error.
+
+---
+
+### 4. Correct Derivation & Code Verification
+- **Gross Ultimate Bearing Capacity:** $q_u = 955.5\text{ kPa}$.
+- **Net Ultimate Bearing Capacity ($q_{nu}$):**
+  $$q_{nu} = q_u - \gamma D_f = 955.5 - (18 \times 1.5) = 955.5 - 27.0 = 928.5\text{ kPa}$$
+- **Net Safe Bearing Capacity ($q_{ns}$):**
+  $$q_{ns} = \frac{q_{nu}}{\text{FOS}} = \frac{928.5}{3.0} = 309.5\text{ kPa}$$
+- **Gross Safe Bearing Capacity ($q_s$):**
+  $$q_s = \frac{q_{nu}}{\text{FOS}} + \gamma D_f = 309.5 + 27.0 = 336.5\text{ kPa}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always distinguish between **gross** ($q_u$) and **net** ($q_{nu} = q_u - \gamma D_f$) bearing capacities.
+  2. Apply the Factor of Safety (FOS) strictly to the **net ultimate** bearing capacity ($q_{nu}$), not the gross capacity ($q_u$).
+  3. Clearly state whether the required safe bearing capacity is **net safe** ($q_{ns} = q_{nu}/\text{FOS}$) or **gross safe** ($q_s = q_{ns} + \gamma D_f$).
+- **Full-Marks Blueprint:** Write formula $\rightarrow$ substitute shape factors ($s_c=1.3, s_\gamma=0.4$) $\rightarrow$ compute $q_u = 955.5\text{ kPa}$ $\rightarrow$ compute net ultimate $q_{nu} = 928.5\text{ kPa}$ $\rightarrow$ divide by $\text{FOS}=3$ to get $q_{ns} = 309.5\text{ kPa}$ $\rightarrow$ box final answers with SI units (`kPa`).
+- **5-Min Drill:** Practice 3 consecutive shallow foundation problems ensuring you subtract $\gamma D_f$ before applying FOS.
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.6},{"criterion":"accuracy","weight":20,"rating":2.6},{"criterion":"analysis","weight":25,"rating":2.6},{"criterion":"evidence","weight":15,"rating":2.6},{"criterion":"clarity","weight":10,"rating":2.6},{"criterion":"synthesis","weight":5,"rating":2.6}]}
+```

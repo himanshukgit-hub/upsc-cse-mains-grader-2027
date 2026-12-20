@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible. (`No`).
+2. **Question Available (`unresolved - missing question`):** Yes, the question text is provided in the prompt. (`Yes`).
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? (`Yes`)
+   - `3b.` Final handwritten line of last image (verbatim): `"Lack of collateral => No land ... lower income. No credit. <= No collateral"` (`Yes`, mid-sentence cutoff due to single-page submission).
+   - `3c.` If `3a=No` AND `3b=No` -> N/A. (Proceeding with evaluation of the provided single page).
+4. **Essay (`qualitative_only`):** No (GS-III, 15-marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = `Feminisation of agriculture, women's systemic exclusion in land, credit, extension, govt initiatives` | Image Answer Topic = `Feminisation of agriculture due to labour migration, systemic exclusion in land ownership and access to credit` | Match = `Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** General Studies III (Economy / Agriculture)
+- **Topic:** Feminisation of Agriculture & Systemic Exclusion of Women Farmers
+- **Max Marks & Word Limit:** 15 Marks | 250 Words (Candidate's submission is incomplete, covering only ~1 page / ~110 words, ending abruptly at credit/collateral).
+- **Directive:** Discuss (Examine multiple dimensions: land ownership, credit, extension services, and government initiatives).
+- **Sub-Parts:** 
+  1. Role of women & systemic exclusion w.r.t. land ownership, access to credit, and agri-extension services.
+  2. Government initiatives taken in this regard.
+- **Visual Audit & Legibility:** Neat, legible handwriting with clear headings. However, the answer is **severely incomplete** (only ~110 words written, ending midway through sub-part II without covering extension services or government initiatives).
+- **Quoted Body Phrases:** *"Due to migration of labour to urban areas, India is witnessing feminisation of agriculture in recent times..."*, *"II. Access to credit - 1. Lack of collateral => No land => lower income. No credit <= No collateral"*.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` (Below Average / Incomplete Submission)
+- **5-Dimension Breakdown:**
+  - *Demand & Directive Fulfillment (30%):* `1.0 / 4.5` (Covered feminisation introduction and land/credit partially; missed extension services entirely and omitted all government initiatives).
+  - *Content Depth, Accuracy & Value Addition (30%):* `1.0 / 4.5` (Correctly notes land ownership stats ~13-14%, but lacks deep empirical anchors, schemes, or institutional mechanisms).
+  - *Structure, Flow & Balance (20%):* `0.8 / 3.0` (Good structural start with clear Roman numerals, but cuts off abruptly due to time/space failure).
+  - *Presentation & Micro-Visuals (10%):* `0.4 / 1.5` (Clean sub-headings; uses causal arrow notation `=>`, but lacks flowcharts or maps).
+  - *Word Discipline & Administrative Temperament (10%):* `0.3 / 1.5` (Severe word-limit and time-management breach — wrote only ~110 words against the 250-word requirement).
+- **Pitfall Tags (`03`):** `[Sub-Part Ignored / Imbalanced]`, `[Word-Limit / Time-Pressure Breach]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens with a sound contextual observation on the *feminisation of agriculture* driven by male rural-urban migration. However, it lacks a formal bridge into the core systemic exclusion pillars.
+- **Body:** 
+  - *Land Ownership:* Correctly identifies that despite high workforce participation, only ~13–14% of operational land holdings are in women's names, citing inheritance law awareness gaps and social/familial pressure.
+  - *Access to Credit:* Captures the vicious cycle of "no land title $\rightarrow$ lack of collateral $\rightarrow$ financial exclusion." 
+  - *Omissions:* The candidate **completely misses** the third core pillar (Agri-extension services: lack of female extension workers, KVK training gaps, mechanization unsuited for women) and **entirely skips** the second major sub-part regarding government initiatives.
+- **Conclusion:** Completely missing due to premature cutoff.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Land & Credit Anchors:** *Mahila Kisan Sashaktikaran Pariyojana (MKSP)*, Joint Land Titling policies under various State revenue acts, and *Kisan Credit Card (KCC)* collateral-free limits for women through Joint Liability Groups (JLGs).
+- **Extension & Tech Schemes:** *Sub-Mission on Agricultural Mechanization (SMAM)* (subsidies for women-friendly tools), *Krishi Vigyan Kendras (KVK)* dedicated women empowerment cells.
+- **Economic Survey / NITI Aayog Data:** Recognizing women as cultivators under the operational landholding census, and leveraging Self-Help Groups (DAY-NRLM) for agri-preneurship (*Krishi Sakhis*).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Complete All Sub-Parts:* Never leave out entire structural demands (extension services and government initiatives were completely unaddressed).
+  2. *Manage Writing Speed & Word Budget:* A 15-marker requires 3 pages (~250 words); stopping at 1 page caps your score at `<= 40%` regardless of initial quality.
+  3. *Integrate Scheme Anchors:* Enrich economic answers with specific programmatic interventions (e.g., MKSP, KCC-JLG, Krishi Sakhis).
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Define feminisation of agriculture (Economic Survey note: rising share of female-headed operational holdings vs. systemic title exclusion).
+  - *Body Paragraphs:*
+    - *Land:* Inheritance bottlenecks (Hindu Succession Amendment Act gaps in enforcement); operational holding stats.
+    - *Credit:* JLG models and collateral-free KCC lending limitations.
+    - *Extension:* Lack of gender-disaggregated training and female extension personnel.
+  - *Government Initiatives:* MKSP under DAY-NRLM, interest subvention for women SHGs, Krishi Sakhis training barefoot professionals.
+  - *Conclusion:* Transitioning women from "agricultural laborers" to "decision-making agri-entrepreneurs" for inclusive rural growth (`SDG 5 & 8`).
+- **Next-Attempt Drill (5 Min):** Write a 60-word micro-conclusion and government initiative section for this exact question focusing on *DAY-NRLM Krishi Sakhis* and *Joint Land Titling*.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

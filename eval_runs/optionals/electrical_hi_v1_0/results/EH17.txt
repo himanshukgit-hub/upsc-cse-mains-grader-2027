@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `Yes` (स्कैन पाठ स्पष्ट, सभी मान, सबस्क्रिप्ट और बॉक्स-उत्तर सुपाठ्य)।
+2. **Question Available:** `Yes` (प्रश्न स्पष्ट रूप से थेवेनिन समतुल्य और MPT पर आधारित है)।
+3. **Complete Submission:** `Yes` (अभ्यर्थी के इनपुट में स्पष्ट रूप से उल्लेख है: *"This is the complete submission."* और सभी उप-भाग—$V_{th}, R_{th}, R_L, P_{max}, \eta$—हल किए गए हैं)।
+4. **Topic Match & Fabrication Guard:** `Asked=[Thevenin equivalent, MPT for 24V, 6Ohm, 3Ohm, 4Ohm circuit] | Answer=[V_th=8V, R_th=6Ohm, R_L=6Ohm, P_max=2.67W, eta=50%] | Match=Yes`। कोई समीकरण fabrication नहीं है; सभी चरण पूर्णतः सटीक हैं।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** विद्युत अभियांत्रिकी प्रश्नपत्र I (खंड A — परिपथ सिद्धांत)
+- **विषय:** थेवेनिन समतुल्य एवं अधिकतम शक्ति स्थानांतरण (Maximum Power Transfer Theorem)
+- **अंक:** 10 (10M)
+- **OCR व प्रस्तुति ऑडिट:** अभ्यर्थी ने परिपथ संरचना, वोल्टेज विभाजन, $R_{th}$ गणना में समांतर-श्रेणी संयोजन, MPT की अवकलन व्युत्पत्ति ($dP_L/dR_L = 0$), $P_{max}$ संख्यात्मक मान तथा दक्षता ($50\%$) को बॉक्स-उत्तर के साथ बेहद सुव्यवस्थित ढंग से प्रस्तुत किया है। सभी SI मात्रक ($\text{V, }\Omega\text{, W, }\%$) त्रुटिरहित हैं।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** **`10.0 / 10`** (Topper Band; Active Cap = None)
+- **Breakdown:** 
+  - मांग (Demand): 25/25
+  - शुद्धता (Accuracy): 20/20
+  - विश्लेषण (Analysis): 25/25
+  - साक्ष्य/व्युत्पत्ति (Evidence): 15/15
+  - स्पष्टता व आरेख (Clarity): 10/10
+  - संश्लेषण (Synthesis): 5/5
+- **Tags:** `[Topper Rigor]`, `[Complete Derivation]`, `[SI Units Verified]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना व आरेख:** नोड $X$ पर खुला-परिपथ वोल्टेज $V_{th} = 24 \times \frac{3}{6+3} = 8.0\text{ V}$ पूरी तरह सही है क्योंकि टर्मिनल $A\text{–}B$ खुला होने के कारण $4\,\Omega$ प्रतिरोध से कोई धारा प्रवाहित नहीं होती।
+2. **समीकरण, चिह्न व मात्रक:** स्रोत को निष्क्रिय करने पर $R_{th} = (6 \parallel 3) + 4 = 2 + 4 = 6.0\,\Omega$। यह गणना भी पूर्णतः सही है।
+3. **MPT व्युत्पत्ति व मान:** $P_{max} = \frac{V_{th}^2}{4R_{th}} = \frac{8^2}{4 \times 6} = \frac{64}{24} = 2.67\text{ W}$ और $\eta = 50\%$ का मान तथा बॉक्स-उत्तर UPSC टॉपर मानक के अनुरूप हैं।
+
+---
+
+### 4. सटीक व्युत्पत्ति
+- $V_{th} = 24 \times \frac{3}{9} = 8.0\text{ V}$
+- $R_{th} = (6 \times 3)/(6 + 3) + 4 = 2 + 4 = 6.0\,\Omega$
+- $R_L = R_{th} = 6.0\,\Omega$
+- $P_{max} = \frac{8^2}{4 \times 6} = \frac{64}{24} = 2.67\text{ W}$
+- $\eta = \frac{R_L}{R_{th} + R_L} \times 100\% = 50\%$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व अभ्यास
+- **सुधार:** इस उत्तर में किसी सुधार की आवश्यकता नहीं है; यह एक आदर्श 10/10 टॉपर उत्तर है।
+- **खाका:** परीक्षा में ऐसे परिपथ प्रश्नों हेतु हमेशा (i) मूल परिपथ आरेख, (ii) $V_{th}$ हेतु खुला-परिपथ आरेख, (iii) $R_{th}$ हेतु निष्क्रिय स्रोत आरेख, और (iv) अंतिम बॉक्स-उत्तर का प्रारूप बनाए रखें।
+- **5-मिनट अभ्यास:** यदि इसी परिपथ में टर्मिनल $A\text{–}B$ के पार $2\,\Omega$ का एक अतिरिक्त लोड शंट में जोड़ दिया जाए, तो नए थेवेनिन समतुल्य का अभ्यास करें।
+
+---
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.0
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

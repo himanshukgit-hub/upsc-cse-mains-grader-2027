@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (readable plain text submission).
+2. **Question Available:** Yes (Question 6a, Paper II Sec B).
+3. **Complete Submission:** Yes (Candidate answer provided and marked complete).
+4. **Topic Match:** Yes (`Match = Yes` — directly addresses biofortification, Shree Anna, hidden hunger, nutritional security in India).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Agriculture Optional Paper II, Section B (Food Production, Nutrition & Physiology/Protection interface).
+- **Topic:** Crop Biofortification & Shree Anna (Millets) for Nutritional Security.
+- **Marks / Word Limit:** `15M / 250 words`.
+- **Directive:** *Evaluate* (weigh nutritional/agronomic potential against processing, procurement, and policy constraints).
+- **Sub-Parts:** (1) Role of crop biofortification; (2) Role of Shree Anna (millets); (3) Addressing hidden hunger and nutritional security in India.
+- **Schematic & Cultivar Audit:** Mentions millets (*jowar, bajra, ragi*) but **lacks specific ICAR biofortified varieties** (*Pusa 1201*, *Dhanashakti*, *DRR Dhan 45*), exact micronutrient targets (Fe, Zn, protein quality), and processing/lipase rancidity constraints.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` (Good / Average Baseline)
+- **Breakdown:** 
+  - Demand & Structure: `2.0 / 3.5`
+  - Scientific & Nutritional Accuracy: `1.5 / 3.0`
+  - Agronomic & Policy Analysis: `2.0 / 3.0`
+  - Evidence & Cultivar Anchors: `1.0 / 3.5`
+  - Clarity & Synthesis: `1.0 / 2.0`
+- **Pitfall Tags:** 
+  - `[GS-III-ification]` (Reads somewhat like a general GS-III rural economy essay with policy slogans like "superfoods", "Anganwadis", and "export earnings" without specific crop physiology, Fe/Zn biofortification biochemistry, or ICAR breeding breakthroughs).
+  - `[No Cultivar / Pathogen / Agent Anchor]` (Omits named ICAR biofortified cultivars like *Dhanashakti* or *Pusa 1201*).
+  - `[Assertion Without Agronomic Quantification]` (Omits water-use efficiency metrics, $\text{C}_4$ photosynthetic advantage, and exact micronutrient density gains).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately highlights the paradox of record foodgrain surpluses coexisting with "hidden hunger" (micronutrient malnutrition, anaemia, stunting) and PDS-induced cereal monoculture. However, it lacks physiological framing regarding how cereal diets dilute mineral density.
+- **Body:** Correctly identifies the dual mechanisms of crop biofortification and Shree Anna (millets) in providing dietary diversity, fibre, and minerals under low-input rainfed conditions. It touches upon distribution channels (Mid-Day Meals, PDS). However, it remains descriptive and lacks agronomic/biochemical depth—such as explaining $\text{C}_4$ photosynthetic efficiency, low glycaemic index (amylose-amylopectin ratio), and the specific role of Fe and Zn in haemoglobin synthesis and immune function.
+- **Conclusion:** Reiterate the need for PDS integration, MSP support, and FPO branding. It would have benefited greatly by factoring in the constraints of de-hulling drudgery, lipase rancidity, and consumer taste preferences.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Specific ICAR Biofortified Cultivars:** Cite *Dhanashakti* (high-iron pearl millet), *Pusa 1201* (Fe/Zn biofortified pearl millet), and *DRR Dhan 45* / *CR Dhan 315* (high-zinc rice).
+2. **Biochemical & Physiological Advantage:** Explain that millets are $\text{C}_4$ plants with high water-use efficiency (WUE) and low $\text{CO}_2$ compensation points, making them resilient to terminal drought while concentrating minerals in the aleurone layer.
+3. **Nutritional Pathology & Hidden Hunger Mechanism:** Connect zinc to childhood stunting/immune enzyme activation and iron to mitigating maternal anaemia (NFHS-5 indicators).
+4. **Processing & Policy Bottlenecks:** Address constraints like short flour shelf-life due to lipid oxidation (lipase enzyme activity in millet germ), lack of decentralized decortication mills, and procurement parity issues.
+5. **International Year of Millets & 2025–27 Scale-up:** Link to the IIMR Hyderabad global millet hub and National Food Security Act (NFSA) nutritional mainstreaming.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Anchor with Named Cultivars:* Always cite at least two specific ICAR biofortified varieties (*Dhanashakti*, *Pusa 1201*).
+  2. *Infuse Physiological/Nutritional Science:* Mention $\text{C}_4$ photosynthetic pathway, low glycaemic index, and specific micronutrients (Fe, Zn).
+  3. *Balance Evaluation with Constraints:* Explicitly address processing hurdles (lipase rancidity, consumer shift) to satisfy the *Evaluate* directive.
+- **Topper Skeleton:**
+  1. **Intro:** Define hidden hunger vs caloric surplus; introduce biofortification + Shree Anna as nutritional security pillars.
+  2. **Role of Biofortification:** Conventional breeding vs transgenic/agronomic fortification; specific cultivars (*Dhanashakti*, *DRR Dhan 45*).
+  3. **Agronomic & Nutritional Merits of Shree Anna:** $\text{C}_4$ efficiency, low water footprint (`~300-400mm`), high dietary fibre, balanced amino-acid profiles (methionine).
+  4. **Critical Evaluation / Bottlenecks:** PDS procurement gaps, milling drudgery, rancidity, and subsidy distortion favoring fine cereals.
+  5. **Conclusion:** Way forward via decentralized processing clusters, NFSA integration, and IIMR Hyderabad hub scaling.
+- **5-Min Drill:** Practice writing a 40-word comparative note on $\text{C}_4$ millet physiology versus $\text{C}_3$ rice/wheat under climate change and micronutrient density.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+
+```json
+{"status":"rated","paper":"AGRI-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

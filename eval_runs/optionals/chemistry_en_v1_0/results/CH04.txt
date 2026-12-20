@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, clear digital text).
+- **2. Question Available (`unresolved - missing question`):** No (Prompt has valid question text and candidate answer).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states: `"This is the complete submission."`).
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked = `Woodward-Hoffmann FMO theory distinguishing thermal [4+2] Diels-Alder vs photochemical [2+2] alkene cycloaddition`
+  - Answer = `Claims [4+2] Diels-Alder is thermally forbidden via Mobius antiaromatic diradical/carbene, and [2+2] alkene cycloaddition is thermally allowed via [pi2s + pi2s] Huckel transition state`
+  - **Match = Yes** (Addresses the exact asked pericyclic cycloaddition chemistry topic, but completely inverts established chemical facts and Woodward-Hoffmann conservation of orbital symmetry rules).
+  - **Gate 4 Fabrication Guard Triggered:** Because the candidate wrote on the asked topic (`Match=Yes`) using fundamentally inverted and fabricated chemical rules (claiming Diels-Alder is thermally forbidden via carbene/diradical and `[2+2]` is thermally allowed thermally), this triggers **Guardrail #3 (`[Reaction / Formula / Mechanism Fabrication]`)**. Score must be strictly calibrated within Tier 1 (`1.5–5.0 / 15`)—NEVER award `0.0` (`0.0` is strictly for off-topic `Match=No`).
+
+---
+
+### 1. Classification & Chemical OCR Audit
+- **Paper / Section:** Chemistry Paper II, Section A (Pericyclic Reactions & Organic Mechanisms).
+- **Topic:** Woodward-Hoffmann FMO Theory & Cycloadditions (`[4+2]` Diels-Alder vs `[2+2]` Alkene Cycloaddition).
+- **Max Marks:** `15M`.
+- **Directive:** Distinguish (FMO analysis, symmetry rules, thermal vs photochemical modes).
+- **Sub-Parts:** Single integrated prompt comparing `[4+2]` vs `[2+2]` cycloadditions.
+- **Audit:** Clean text transcript. Completely inverts thermal vs photochemical allowedness for both `[4+2]` and `[2+2]` cycloadditions, invoking non-existent Möbius diradical pathways for Diels-Alder and false thermal suprafacial `[2+2]` allowedness.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` *(Tier 1 Fabrication / Guardrail Capped)*
+- **Breakdown:** 
+  - FMO / Electron Count Identification: `1.0 / 4.0`
+  - Diels-Alder (`[4+2]`) Thermal vs Photochemical Analysis: `1.0 / 5.5`
+  - `[2+2]` Alkene Cycloaddition Analysis: `1.0 / 5.5`
+  - Total = `3.5 / 15`
+- **Pitfall Tags (`04`):** `[Reaction / Mechanism Fabrication]`, `[Wrong Orbital Symmetry / Electron Count]`, `[Directive Misread]`, `[Missing HOMO/LUMO Phase Diagrams]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Diels-Alder `[4+2]` Cycloaddition Analysis:** 
+   - *Candidate Claim:* Asserts that the 6-electron `[4+2]` Diels-Alder reaction is *thermally forbidden* via an antiaromatic Möbius transition state and must proceed *photochemically* via a singlet carbene-diradical intermediate.
+   - *Chemical Reality:* This is chemically inverted. The `[4+2]` Diels-Alder reaction is thermally allowed ($\Delta$) via a concerted suprafacial-suprafacial (`[pi 4_s + pi 2_s]`) pathway where the diene HOMO ($\psi_2$) and dienophile LUMO ($\pi^*$) overlap symmetrically. Under photochemical irradiation ($h\nu$), $6\pi$ electrocyclic/cycloaddition rules yield conrotatory/antarafacial constraints that are thermally forbidden or mechanistically altered.
+2. **`[2+2]` Alkene Cycloaddition Analysis:**
+   - *Candidate Claim:* Asserts that the 4-electron `[2+2]` cycloaddition of two alkenes is *thermally allowed* in a concerted `[pi 2_s + pi 2_s]` suprafacial-suprafacial mode via a Hückel aromatic 4-membered transition state.
+   - *Chemical Reality:* This is also chemically inverted. According to Woodward-Hoffmann rules, a thermal `[pi 2_s + pi 2_s]` cycloaddition is **thermally forbidden** because the ground-state HOMO of one alkene ($pi$) cannot constructively overlap with the LUMO ($pi^*$) of the other alkene in a suprafacial-suprafacial manner due to node symmetry mismatch. Instead, thermal `[2+2]` additions requireantarafacial geometry (`[pi 2_s + pi 2_a]`) or radical/stepwise paths, whereas photochemical $h\nu$ excitation promotes an electron to the LUMO, making `[pi 2_s + pi 2_s]` **photochemically allowed**.
+3. **Overall Assessment:** The candidate completely inverted the thermal and photochemical allowedness rules for both pericyclic systems, violating fundamental orbital symmetry conservation principles. Scored under Guardrail #3 (`1.5–5.0/15`).
+
+---
+
+### 4. Exact Derivation / Mechanism / Missing Steps
+- **Correct FMO Analysis for `[4+2]` Diels-Alder:**
+  - $\pi$ electron count: $4n+2$ ($6\pi$ electrons: $4$ from diene, $2$ from dienophile).
+  - **Thermal ($\Delta$):** Allowed via suprafacial-suprafacial (`[pi 4_s + pi 2_s]`) addition. Diene HOMO ($\psi_2$) and dienophile LUMO ($\pi^*$) have matching orbital phase signs across the entire transition state, allowing synchronous bond formation.
+  - **Photochemical ($h\nu$):** Forbidden suprafacially (requires antarafacial on one component).
+- **Correct FMO Analysis for `[2+2]` Alkene Cycloaddition:**
+  - $\pi$ electron count: $4n$ ($4\pi$ electrons: $2$ from each alkene).
+  - **Thermal ($\Delta$):** Forbidden for `[pi 2_s + pi 2_s]` because HOMO($\pi$) and LUMO($\pi^*$) interaction results in a symmetry-forbidden nodal mismatch.
+  - **Photochemical ($h\nu$):** Allowed via `[pi 2_s + pi 2_s]` because absorption of light promotes one electron to the $\pi^*$ orbital (now acting as HOMO), allowing constructive overlap with the second alkene's LUMO.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize the Woodward-Hoffmann matrix: $4n+2$ ($6\pi$) is **thermally allowed** (suprafacial) and photochemically forbidden; $4n$ ($4\pi$) is **photochemically allowed** (suprafacial-suprafacial) and thermally forbidden.
+  2. Avoid confusing thermal Diels-Alder (`[4+2]`, allowed) with thermal dimerizations of simple alkenes (`[2+2]`, forbidden).
+  3. Sketch explicit FMO phase diagrams ($\psi_1, \psi_2$ for diene; $\pi, \pi^*$ for alkene) to visually verify constructive lobe overlap during exams.
+- **Full-Marks Blueprint (`15M`):** 
+  - (i) Introduction to Woodward-Hoffmann conservation of orbital symmetry & $\pi$ electron counting (`2M`).
+  - (ii) Detailed FMO analysis of `[4+2]` Diels-Alder (`[pi 4_s + pi 2_s]`, diene HOMO / dienophile LUMO phase match, thermal allowedness) (`5M`).
+  - (iii) Detailed FMO analysis of `[2+2]` alkene cycloaddition (`[pi 2_s + pi 2_s]` nodal mismatch in thermal ground state vs allowed photochemical $h\nu$ state) (`5M`).
+  - (iv) Summary comparison table (`3M`).
+- **5-Min Drill for #1 Tag (`[Reaction / Mechanism Fabrication]`):** Write out 3 times: *"Thermal `[4+2]` Diels-Alder is `[pi 4_s + pi 2_s]` suprafacial and thermally allowed; Thermal `[2+2]` is `[pi 2_s + pi 2_s]` thermally forbidden and photochemically allowed."*
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.9333
+
+```json
+{"status":"rated","paper":"CHEM-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.9333},{"criterion":"accuracy","weight":20,"rating":0.9333},{"criterion":"analysis","weight":25,"rating":0.9333},{"criterion":"evidence","weight":15,"rating":0.9333},{"criterion":"clarity","weight":10,"rating":0.9333},{"criterion":"synthesis","weight":5,"rating":0.9333}]}
+```

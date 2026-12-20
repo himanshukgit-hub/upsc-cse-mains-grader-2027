@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear.
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = Di-An-Ab ternary system, equilibrium/fractional crystallization, Gibbs Phase Rule, Bowen's reaction series in basaltic magma | Answer = Di-An-Ab ternary system, equilibrium vs fractional crystallization paths, Gibbs phase rule, Bowen's reaction series evaluation | Match = **Yes**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Geology Optional Paper II, Section A (`Igneous Petrology`).
+- **Topic:** Di-An-Ab Ternary System, Gibbs Phase Rule, Crystallization Paths, Bowen's Reaction Series.
+- **Marks / Word Limit:** `20 Marks`, `300 words`.
+- **Directive:** Trace equilibrium and fractional crystallization; evaluate.
+- **Sub-Parts:** Two explicit sub-parts: (1) Equilibrium & fractional crystallization in `Di–An–Ab` ternary using Gibbs phase rule; (2) Evaluation of Bowen's reaction series in basaltic magma evolution.
+- **Diagram/Stratigraphic Audit:** Candidate mentions boundary cotectics and eutectic points textually, but **omits a drawn ternary phase diagram** (`Di–An–Ab` triangle with liquidus surfaces, isotherms, cotectic curves, and 3-phase crystallization paths).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.0 / 20.0`
+- **Breakdown:**
+  - Demand & Structure: `3.0 / 5.0`
+  - Accuracy & Thermodynamic Precision: `2.5 / 4.0`
+  - Petrological Analysis & Mechanism: `3.0 / 5.0`
+  - Evidence & P1↔P2 / Geological Link: `2.0 / 3.0`
+  - Clarity & Diagrammatic Execution: `1.5 / 3.0`
+- **Pitfall Tags:** `[Missing Diagram]`, `[Missing P1-P2 Bridge]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately frames the `Di–An–Ab` ternary system as a petrological analog for basaltic petrogenesis, correctly noting the binary eutectic and plagioclase solid-solution components.
+- **Body & Mechanism (Equilibrium & Fractional Crystallization):** 
+  - Correctly applies the condensed Gibbs Phase Rule ($F = C - P + 1$, where $C=3$) to compute degrees of freedom ($F = 3 - P + 1$).
+  - Distinguishes equilibrium crystallization (continuous reaction along cotectic curves) from fractional crystallization (isolation of early Ca-rich plagioclase, resulting in continuous normal zoning and silica/alkali enrichment).
+  - **Major Structural Defect:** Omits the required ternary phase diagram (`Di–An–Ab` triangle showing isotherms, liquidus boundaries, and lever-rule tie-lines), capping visual presentation and geometric clarity.
+- **Bowen's Reaction Series Evaluation:** Outlines discontinuous and continuous branches correctly and notes petrogenetic limitations (dry 1-atm constraints vs $P_{H_2O}$, crustal assimilation). However, it lacks a direct P1↔P2 bridge tying this petrogenetic evolution to Indian basaltic provinces (e.g., Deccan Traps tholeiites or Sittampundi/Chilka anorthosite cumulates).
+- **Conclusion:** Synthesizes magmatic differentiation adequately, though a brief note on high-alumina basalt genesis or fractional crystallization in layered intrusions would elevate the answer.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Ternary Diagram Elements:** Visualizing the primary phase fields of Diopside, Anorthite, and Albite with the binary eutectic (`Di–An` at `1274°C`) and ternary invariant/peritectic points.
+2. **Lever Rule & Tie-Lines:** Explicitly stating how tie-lines within the two-phase field ($L + Plag$) determine liquid and solid mass fractions during fractional cooling.
+3. **Indian P1↔P2 Locus:** Linking the `Di–An–Ab` plagioclase fractionation path directly to layered mafic-ultramafic complexes and anorthositic bodies in India (e.g., Sittampundi, Mettupalayam, or Chilka Lake) and the Deccan Volcanic Province.
+4. **Water Pressure Effects:** Elaborating on how dissolved $P_{H_2O}$ suppresses plagioclase melting relative to pyroxene, shifting residual liquids toward calc-alkaline suites.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Draw the Ternary Diagram:* Always sketch the `Di–An–Ab` triangle with labelled phase fields, boundary curves, and fractionation vectors.
+  2. *Incorporate Phase Math:* Explicitly calculate variance ($F$) at different stages (single liquid, cotectic surface, invariant point).
+  3. *Establish P1↔P2 Bridge:* Connect basaltic differentiation models to Indian layered intrusions and flood basalt provinces.
+- **Topper Skeleton (300 Words):**
+  - *Heading 1: Phase Rule & Ternary Framework:* Condensed $F = C - P + 1$ ($C=3$). Diopside-Anorthite eutectic (`1274°C`) + An-Ab solid solution.
+  - *Heading 2: Equilibrium vs. Fractional Crystallization:* Sketch `Di-An-Ab` diagram; trace liquid descent along cotectic curve; contrast equilibrium reaction with fractional isolation (normal zoning).
+  - *Heading 3: Bowen's Reaction Series & Petrogenetic Critique:* Evaluate continuous/discontinuous branches; limitations of dry 1-atm systems vs. $P_{H_2O}$ and crustal contamination; Indian P1↔P2 link (Deccan tholeiites & Sittampundi anorthosites).
+- **Next-Attempt Drill (5 Min):** Practice drawing the ternary diagram from memory, labelling liquidus surfaces, ternary cotectics, and the plagioclase solid-solution loop within 90 seconds.
+
+---
+
+JSON Math Check: Final_Score=12.0, Max=20 -> target_r=(12.0/20)*4 = 2.40
+
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

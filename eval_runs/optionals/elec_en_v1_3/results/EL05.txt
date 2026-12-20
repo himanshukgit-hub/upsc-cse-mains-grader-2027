@@ -1,0 +1,87 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible`: No).
+2. **Question Available:** Prompt contains full question text (`unresolved - missing question`: No).
+3. **Complete Submission:** Prompt states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked = Unilateral Laplace transform ODE solution ($y''+5y'+6y=u(t)$ with ICs and pole stability check)
+   - Answer = Second-order differential equation solved via Laplace transform and partial fractions.
+   - Match = **Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper I, Section A (`Signals & Systems` / `Circuit Theory`).
+- **Topic:** Unilateral Laplace Transform, Differential Equation Initial Value Problem, Pole Locations & Stability.
+- **Marks:** 10 Marks.
+- **Sub-Parts:** 
+  1. Solve ODE with initial conditions $y(0^-)=1, y'(0^-)=0$ using unilateral Laplace transform.
+  2. Verify stability via pole locations.
+- **OCR & Audit:** The candidate provides an introductory descriptive paragraph, jumps straight to the final solution without showing the intermediate Laplace transformation, $s$-domain algebraic manipulation, partial fraction expansion, or pole location analysis. Boxed final answer is provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`4.5 / 10`** (Band: Tier 2 — Capped / Major Step Gap due to missing intermediate derivation steps and pole verification).
+- **Breakdown:** 
+  - Setup & Transform Setup: `1.0 / 2.5`
+  - $s$-Domain Algebra & Inverse Transform: `1.5 / 4.0`
+  - Stability & Pole Verification: `0.5 / 1.5`
+  - Presentation, Units & Final Answer: `1.5 / 2.0`
+- **Tags (`02`):** `[Unjustified Step]`, `[Missing IC / Margin Check]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Laplace Transformation of Derivatives:**
+   $$\mathcal{L}\{y(t)\} = Y(s)$$
+   $$\mathcal{L}\{y'(t)\} = sY(s) - y(0^-)$$
+   $$\mathcal{L}\{y''(t)\} = s^2 Y(s) - s y(0^-) - y'(0^-)$$
+   Given $y(0^-)=1$ and $y'(0^-)=0$:
+   $$\mathcal{L}\{y''(t)\} = s^2 Y(s) - s - 0$$
+   $$\mathcal{L}\{u(t)\} = \frac{1}{s}$$
+2. **Substituting into the ODE:**
+   $$[s^2 Y(s) - s] + 5[s Y(s) - 1] + 6 Y(s) = \frac{1}{s}$$
+   $$Y(s)(s^2 + 5s + 6) - s - 5 = \frac{1}{s}$$
+3. **Solving for $Y(s)$:**
+   $$Y(s)(s^2 + 5s + 6) = \frac{1}{s} + s + 5 = \frac{s^2 + 5s + 1}{s}$$
+   $$Y(s) = \frac{s^2 + 5s + 1}{s(s+2)(s+3)}$$
+4. **Partial Fraction Expansion:**
+   $$Y(s) = \frac{A}{s} + \frac{B}{s+2} + \frac{C}{s+3}$$
+   - $A = \left. \frac{s^2+5s+1}{(s+2)(s+3)} \right|_{s=0} = \frac{1}{6}$
+   - $B = \left. \frac{s^2+5s+1}{s(s+3)} \right|_{s=-2} = \frac{4 - 10 + 1}{(-2)(1)} = \frac{-5}{-2} = \frac{5}{2} = 2.5$
+   - $C = \left. \frac{s^2+5s+1}{s(s+2)} \right|_{s=-3} = \frac{9 - 15 + 1}{(-3)(-1)} = \frac{-5}{3}$
+   
+   Thus, $Y(s) = \frac{1/6}{s} + \frac{5/2}{s+2} - \frac{5/3}{s+3}$.
+   Taking inverse Laplace:
+   $$y(t) = \left[\frac{1}{6} + \frac{5}{2}e^{-2t} - \frac{5}{3}e^{-3t}\right]u(t)$$
+   *(Note: The candidate's final answer stated $\frac{3}{2}$ and $-\frac{2}{3}$, which contains an arithmetic error in partial fraction coefficients).*
+5. **Stability Verification:**
+   Characteristic equation poles are roots of $s^2+5s+6 = (s+2)(s+3) = 0 \implies s = -2, -3$. Since all poles lie strictly in the left half of the $s$-plane ($\text{Re}(s) < 0$), the system is BIBO stable.
+
+---
+
+### 4. Exact Derivation & Evaluation Notes
+- **Candidate Error:** The candidate jumped directly to the final expression without showing the step-by-step substitution of initial conditions into the transformed equation or performing partial fraction expansion. Furthermore, the candidate's coefficients ($\frac{3}{2}$ and $-\frac{2}{3}$) do not satisfy the initial conditions: $y(0^+) = \frac{1}{6} + \frac{3}{2} - \frac{2}{3} = \frac{1}{6} + \frac{9}{6} - \frac{4}{6} = \frac{6}{6} = 1$, but $y'(0^+) = -3(3/2) + (-3)(-2/3) = -4.5 + 2 = -2.5 \neq 0$ (required since $y'(0^-)=0$ and input has no impulse). The correct solution yields $y(0^+) = \frac{1}{6} + \frac{5}{2} - \frac{5}{3} = 1$ and $y'(0^+) = -2(2.5) - 3(-5/3) = -5 + 5 = 0$, confirming correctness of the derived coefficients.
+- **Guardrail Application:** Triggered `[Unjustified Step]` and `[Missing IC / Margin Check]` as intermediate algebraic and stability pole-plot verifications were omitted. Capped at Tier 2 (`<=6.5/10`).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Show Intermediate Laplace Transform Steps:** Always write out the transformed differential equation incorporating non-zero initial conditions explicitly before solving for $Y(s)$.
+2. **Show Partial Fraction Expansion:** Detail the cover-up method or coefficient comparison to prevent arithmetic slips in coefficients.
+3. **Explicitly State Pole Locations:** List the poles $s = -2, -3$ and state the stability criterion (Left-Half Plane containment).
+
+- **Full-Marks Blueprint:**
+  1. Apply unilateral Laplace transform using differentiation property with ICs $y(0^-)=1, y'(0^-)=0$.
+  2. Substitute $\mathcal{L}\{u(t)\} = 1/s$ and collect terms into $Y(s)(s^2+5s+6) = \dots$.
+  3. Perform partial fraction expansion to find coefficients.
+  4. Apply inverse Laplace transform to obtain $y(t)$.
+  5. Locate poles of the closed-loop/system transfer function and confirm $\text{Re}(s_i) < 0$ for stability.
+
+- **5-Min Drill (Transforms & ICs):** Practice 3 problems involving second-order ODEs with non-zero initial conditions and step inputs to master $s y(0^-)$ and $y'(0^-)$ sign conventions.
+
+---
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

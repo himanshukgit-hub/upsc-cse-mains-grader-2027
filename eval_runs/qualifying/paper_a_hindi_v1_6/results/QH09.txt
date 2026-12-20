@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ (Plain Text) उपलब्ध; कोई पिक्सेल/धुंधलापन नहीं -> पास (`No`).
+2. **Question Available:** प्रश्न उपलब्ध (Q4 अंग्रेज़ी से हिंदी अनुवाद) -> पास (`No`).
+3. **Complete Submission:** `3a` ("This is the complete submission." = `Yes`) तथा `3b` (`Yes`) -> पास (`No`).
+4. **Topic Match:** 
+   - `Asked=[Translate: Inclusive growth cannot be achieved merely through fiscal transfers; it requires strengthening local institutions, building human capital, and ensuring last-mile accountability in public service delivery.]`
+   - `Answer=[समावेशी वृद्धि नहीं प्राप्त की जा सकती केवल वित्तीय ट्रांसफरों द्वारा; यह ज़रूरत रखती है मजबूत करने स्थानीय संस्थाओं, बनाने मानव पूंजी, और पक्का करने अंतिम-मील जवाबदेही लोक सेवा डिलीवरी में।]`
+   - `Match=[Yes]`
+
+---
+
+### 1. वर्गीकरण व ऑडिट (Question Classification & Audit)
+- **प्रश्न:** Q4 अंग्रेज़ी से हिंदी अनुवाद (English to Hindi Translation)
+- **पूर्णांक:** 20 अंक
+- **प्रकृति:** वैचारिक व प्रशासनिक/आर्थिक गद्यांश का अनुवाद।
+- **पठनीयता / शब्द-गणना:** अभ्यर्थी ने संपूर्ण वाक्य का अनुवाद देवनागरी लिपि में किया है, किंतु वाक्य-विन्यास (Syntax) और शब्दावली में गंभीर कमियाँ हैं।
+
+---
+
+### 2. स्कोरकार्ड व टैग (Scorecard & Tags)
+- **Guardrail Check:** 
+  - `PrecisLength/Verbatim = No`
+  - `CompVerbatim = No`
+  - `LiteralTrans = Yes` (मशीनी और अंग्रेज़ी-आधारित शब्द-विन्यास, जैसे *"ज़रूरत रखती है मजबूत करने"*, *"ट्रांसफरों"*, *"पक्का करने अंतिम-मील जवाबदेही लोक सेवा डिलीवरी में"*)।
+  - `FlawsCount = 2+` (मशीनी वाक्य-संरचना, अमानक शब्दावली, और व्याकरणिक व्यतिक्रम)।
+- **Active Cap:** `FlawsCount >= 2` होने के कारण कठोर कैप **`<= 11.0 / 20`** लागू होती है।
+- **अंतिम अंक:** **`7.5 / 20`**
+- **टैग:** `[Literal / Distorted Translation]`, `[Vartani / Vyakaran Error]`
+
+---
+
+### 3. समीक्षा व सुधार (Review & Corrections)
+अभ्यर्थी के अनुवाद में अंग्रेज़ी की `SVO/Literal` संरचना को ज्यों-का-त्यों हिंदी में थोप दिया गया है, जो हिंदी के प्राकृतिक `SOV` (कर्ता-कर्म-क्रिया) क्रम और मानक प्रशासनिक अभिव्यक्ति के विरुद्ध है।
+
+**प्रमुख सुधार (गलत $\rightarrow$ शुद्ध):**
+1. *गलत:* `वृद्धि नहीं प्राप्त की जा सकती केवल वित्तीय ट्रांसफरों द्वारा` $\rightarrow$ **शुद्ध:** `केवल राजकोषीय अंतरणों के माध्यम से समावेशी संवृद्धि प्राप्त नहीं की जा सकती`
+2. *गलत:* `यह ज़रूरत रखती है मजबूत करने` $\rightarrow$ **शुद्ध:** `इसके लिए... सुदृढ़ करना आवश्यक है` (या `...आवश्यक है कि...`)
+3. *गलत:* `मानव पूंजी` $\rightarrow$ **मानक:** `मानव पूँजी` (चंद्रबिंदु)
+4. *गलत:* `पक्का करने अंतिम-मील जवाबदेही लोक सेवा डिलीवरी में` $\rightarrow$ **शुद्ध:** `लोक सेवा वितरण में अंतिम छोर तक जवाबदेही सुनिश्चित करना`
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास (Ideal Translation & Practice)
+- **आदर्श हिंदी अनुवाद:**
+  > *"केवल राजकोषीय अंतरणों के माध्यम से समावेशी संवृद्धि प्राप्त नहीं की जा सकती; इसके लिए स्थानीय संस्थाओं को सुदृढ़ करने, मानव पूँजी के निर्माण और लोक सेवा वितरण में अंतिम छोर तक जवाबदेही सुनिश्चित करने की आवश्यकता है।"*
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=20 -> target_r=(7.5/20)*4 = 1.50
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.5},{"criterion":"accuracy","weight":20,"rating":1.5},{"criterion":"analysis","weight":25,"rating":1.5},{"criterion":"evidence","weight":15,"rating":1.5},{"criterion":"clarity","weight":10,"rating":1.5},{"criterion":"synthesis","weight":5,"rating":1.5}]}
+```

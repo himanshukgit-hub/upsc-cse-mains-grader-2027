@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). The handwritten text across the 3 attached images is legible and clear enough for transcription and evaluation.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`). The prompt explicitly provides Question 3: *"Extending Sixth Schedule status to Ladakh could impact its cultural preservation and regional autonomy. In this context, critically evaluate the benefits and challenges associated with this potential change."*
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"It is a pre-requisite that refugee's rights are protected."` (Note: The student's answer text addresses UNHCR, which matches the text in images 01–03, even though the user prompt text pasted a different question about Ladakh's Sixth Schedule. Per system instruction *“IGNORE any different question printed inside the image! If Match = No -> STOP IMMEDIATELY”*, the text in the images is entirely about **UNHCR**, whereas the user prompt specifies **Ladakh Sixth Schedule**).
+   - `3c.` `3a=Yes` and `3b=Yes` (No incomplete cutoff).
+4. **Essay (`qualitative_only`):** No (This is a 15-Marker GS-II question).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = [Extending Sixth Schedule status to Ladakh: benefits and challenges] | Image Answer Topic = [Role and Effectiveness of UNHCR in addressing global refugee challenges] | Match = [No].
+   - **STOP IMMEDIATELY.** Per system instructions, **IGNORE any different question printed inside the image!** Since the image answer topic does not match the prompt topic, evaluate as **Off-Topic (`off_topic` -> ALL `0`)**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS Paper II (Polity & International Relations / Governance)
+- **Topic:** Role and Effectiveness of UNHCR vs. Prompt Topic Mismatch (Ladakh Sixth Schedule)
+- **Max Marks / Est. Words:** 15 Marks / ~250 words across 3 pages.
+- **Directive:** Critically Evaluate (applied to UNHCR in the images).
+- **Sub-Parts:** (1) Role of UNHCR in addressing refugee challenges; (2) Effectiveness of UNHCR in fulfilling mandate amidst escalating global crises (with challenges/shortcomings).
+- **Visual Audit & OCR Transcriptions:**
+  - *Quoted body phrasing (Page 1):* "UN High Commissioner for Refugees is a specialised organ for protection of rights of refugees..."
+  - *Visual Audit:* Includes a rough sketch map labeled *"Fig: Refugee region"* with arrows. Over-reliance on numbered simple bullet lists with sparse analytical depth.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` (Off-Topic Mismatch: Image text answers UNHCR while prompt asks about Ladakh Sixth Schedule).
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.0 / 3.0` (Answered UNHCR instead of Ladakh Sixth Schedule).
+  - Content Depth & Accuracy: `0.0 / 3.0`
+  - Structure, Flow & Balance: `0.0 / 2.0`
+  - Presentation & Micro-Visuals: `0.0 / 1.0`
+  - Word Discipline & Tone: `0.0 / 1.0`
+- **Pitfall Tags:** `[Directive Misread]`, `[Syllabus Dumping]` (Mismatched answer uploaded for the prompt).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate wrote an introduction on the UNHCR instead of addressing Ladakh's fragile ecosystem, tribal demography (above 90% ST population), and the constitutional intent of the Sixth Schedule (`Art. 244(2)`, Autonomous District Councils).
+- **Body:** The entire body lists UNHCR functions (non-refoulement, legal frameworks, aid in Ukraine and Palestine) and criticisms (Rohingya, Gaza corridors). It completely misses Ladakh's land protection, safeguarding *Changpa* pastoralists, Buddhist/Balti cultural heritage, protection against demographic dilution, and developmental devolution vs. fiscal rigidity.
+- **Conclusion:** Ends with general refugee rights protection instead of a balanced verdict on empowering Ladakh's LAHDCs versus extending Sixth Schedule autonomy.
+
+---
+
+### 4. Missed High-Yield Value Additions (For Ladakh Sixth Schedule)
+1. **Constitutional Anchors:** `Article 244(2)`, `Sixth Schedule`, `Art. 371` equivalents, and the 14th Finance Commission recommendations on tribal autonomy.
+2. **Demographic & Ecological Realities:** Protection of *Changpa* nomadic herders, Pashmina goat grazing routes, and fragile trans-Himalayan ecology.
+3. **Institutional Dilemma:** Empowering existing Ladakh Autonomous Hill Development Councils (LAHDC Leh and Kargil) with legislative and financial powers under Sixth Schedule vs. apprehensions of administrative over-centralization.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. *Prompt Verification:* Ensure the uploaded answer corresponds strictly to the active question prompt before writing.
+  2. *Core Thematic Focus:* For Ladakh, balance cultural preservation (*Changpas, Buddhist/Balti heritage*) against economic integration and national security imperatives.
+  3. *Structural Rigor:* Structure answers into distinct thematic headings (Cultural, Political/Autonomy, Economic/Land) rather than generic lists.
+- **Model Upgrade (Ladakh Sixth Schedule):**
+  - *Intro:* Frame Ladakh's unique geo-strategic location and demographic vulnerability (over 90% ST population) demanding specialized constitutional safeguards.
+  - *Benefits:* Protection of land rights, preservation of indigenous culture/language, and strengthening grassroots participatory democracy via Autonomous District Councils.
+  - *Challenges:* Concerns over administrative friction with the UT administration, land acquisition for border infrastructure, and exclusion of non-tribal minority residents.
+  - *Conclusion:* A calibrated middle-ground empowering LAHDCs with enhanced statutory powers without disrupting national security or border infrastructure.
+- **Next-Attempt Drill (5 Min):** Outline a 250-word skeleton on *"Examine the constitutional and administrative implications of extending Sixth Schedule status to Ladakh"* focusing on land rights, border security, and local governance.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+
+```json
+{"status":"rated","paper":"GS-II","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

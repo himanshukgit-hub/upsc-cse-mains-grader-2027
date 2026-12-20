@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`pending - illegible`: No).
+2. **Question Available:** Prompt clearly states question and candidate answer (`unresolved - missing question`: No).
+3. **Complete Submission:** Candidate answer provided, explicit note states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = Bartlett & Ghoshal I-R Grid and Perlmutter's EPRG Framework | Answer = Summarizes Bartlett-Ghoshal I-R 4-cell matrix and Perlmutter's EPRG orientation. (`Match=Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section B (International Business & Strategic Management).
+- **Topic:** Multinational Strategy Frameworks (Bartlett & Ghoshal I-R Grid, Perlmutter's EPRG Framework).
+- **Marks / Word Limit:** `15M` / `250 words`.
+- **Directive:** Explain (Define core axes, sub-constructs, and strategic typologies).
+- **Sub-Parts:** Two explicit sub-parts — (1) Bartlett & Ghoshal I-R Grid, (2) Perlmutter's EPRG Framework. Both addressed.
+- **Audit:** The candidate's answer correctly outlines both classical international business frameworks. However, it reads somewhat descriptively, lacking an ASCII/Markdown matrix visualization, critical boundary conditions (e.g., organizational friction in Transnational structures), and contemporary Indian multinational case applications (e.g., Tata Motors/JLR, TCS, or Dr. Reddy's).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `8.5 / 15` (Band: Good / Interview-Grade)
+- **Raw Breakdown:** Demand: `2.0/3.0` | Accuracy: `2.5/3.0` | Analysis: `2.0/3.0` | Structure: `2.0/3.0`
+- **Pitfall Tags:** 
+  - `[Descriptive / Zero Mechanism]` (Explains frameworks textually without a comparative matrix or operational trade-off mechanism)
+  - `[Missing Matrix / Quant Table]` (Omits the required Bartlett-Ghoshal 2x2 grid and EPRG summary matrix)
+  - `[Stale Case / Regime]` (Lacks contemporary Indian MNC application, such as Tata-JLR Transnational integration or EPRG shift to Geocentric global hubs)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate immediately launches into Bartlett & Ghoshal, which is efficient given the 250-word constraint, but misses a broader framing hook on the tension between globalization (Levitt) and localization.
+- **Body Paragraph 1 (Bartlett & Ghoshal I-R Grid):** Correctly identifies the dual pressures (Cost Reduction/Global Integration vs. Local Responsiveness) and names all four strategic typologies: *International, Multidomestic, Global, and Transnational*. However, it omits the organizational characteristics (e.g., decentralized federation vs. coordinated federation vs. integrated network).
+- **Body Paragraph 2 (Perlmutter's EPRG Framework):** Accurately defines *Ethnocentric, Polycentric, Regiocentric, and Geocentric* orientations. However, it fails to link EPRG stages to firm evolution (e.g., starting ethnocentric during initial export stages and maturing to geocentric as global value chains deepen).
+- **Conclusion:** Absent. The answer cuts off abruptly after defining EPRG without synthesizing how both frameworks guide modern cross-border corporate architecture.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Bartlett & Ghoshal 2x2 Matrix:** Explicit ASCII representation of Pressure for Global Integration (Vertical) vs. Pressure for Local Responsiveness (Horizontal).
+2. **Organisational Anatomy Link:** Connecting *Transnational* strategy to an *Integrated Network* structure with dispersed, interdependent, and specialized resources.
+3. **Indian MNC Application:** Citing **Tata Motors / JLR** as a Transnational strategy balancing UK engineering heritage with Indian scale, or **TCS** utilizing a Geocentric EPRG talent pool across global delivery centres.
+4. **P1 ↔ P2 Bridge:** Linking Perlmutter's staffing orientations (especially Ethnocentric vs. Geocentric) to **P1 HRM/SHRM** frameworks (Ulrich HRBP and Hofstede's cultural dimensions).
+
+---
+
+### 5. Top 3 Fixes, Matrix Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a clear 2x2 ASCII matrix for Bartlett & Ghoshal's I-R Grid to immediately secure Topper-tier visual formatting.
+  2. Add an explicit comparative or evolutionary linkage between Perlmutter's EPRG orientations and internationalisation stages (Uppsala model).
+  3. Ground the theoretical frameworks in a real-world Indian multinational case (e.g., Tata Group or Dr. Reddy's Laboratories).
+- **Matrix Blueprint (Bartlett & Ghoshal I-R Grid):**
+  ```text
+  High │ Multidomestic Strategy      │ Transnational Strategy
+       │ (High Local, Low Global)    │ (High Local, High Global)
+  Loc  ├─────────────────────────────┼─────────────────────────────
+  Resp │ International Strategy      │ Global Strategy
+       │ (Low Local, Low Global)     │ (Low Local, High Global)
+       └─────────────────────────────┴─────────────────────────────
+                     Low               High
+                     Global Integration Pressure
+  ```
+- **5-Min Drill (`[Missing Matrix / Tag]`):** Never present multi-cell IB frameworks in running paragraph form alone; always pair them with a clean 2x2 matrix and anchor them with an Indian corporate case study to bridge theory and practice.
+
+---
+
+JSON Math Check: Final_Score=8.5, Max=15 -> target_r = (8.5/15) * 4 = 2.267
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.27},{"criterion":"accuracy","weight":20,"rating":2.27},{"criterion":"analysis","weight":25,"rating":2.27},{"criterion":"evidence","weight":15,"rating":2.27},{"criterion":"clarity","weight":10,"rating":2.27},{"criterion":"synthesis","weight":5,"rating":2.27}]}
+```

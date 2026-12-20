@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** स्पष्ट पाठ्य प्रस्तुति — `No`
+2. **Question Available (`unresolved - missing question`):** प्रश्न उपलब्ध है — `No`
+3. **Complete Submission (`pending - incomplete submission`):** `"This is the complete submission."` उपस्थित है व समापन स्वच्छ है — `Yes` (3a=Yes, 3b=Yes)
+4. **Topic Match & Fabrication Guard (`off_topic`):**
+   - Asked = *Mohr's circle / रूपांतरण समीकरणों का उपयोग करके मुख्य प्रतिबल, अधिकतम अपरूपण प्रतिबल एवं मुख्य तलों का अभिविन्यास व्युत्पन्न कीजिए।*
+   - Answer = *दी गई मानों से सीधे अंतःस्थापित परिणाम (बिना Mohr's circle या मध्यवर्ती रूपांतरण समीकरणों के सीधे मान लिखना)*
+   - Match = `Yes` (सिविल अभियांत्रिकी / SOM / Mohr's Circle से पूरी तरह संबंधित है)।
+   - **Guardrail Check:** अभ्यर्थी ने मध्यवर्ती चरण, व्युत्पत्ति, Mohr's circle आरेख और मुख्य तलों का अभिविन्यास ($\theta_p$) पूरी तरह छोड़ दिया है और सीधे मान लिख दिए हैं। यह **[Magic Jump]** और **[Directive Misread / Missing Diagram]** गार्डरेल को ट्रिगर करता है।
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** सिविल अभियांत्रिकी पेपर I, खंड A (पदार्थों की सामर्थ्य / SOM)
+- **विषय:** समतलीय प्रतिबल (Plane Stress), Mohr's Circle एवं मुख्य प्रतिबल
+- **अंक:** 10M
+- **आरेख/OCR ऑडिट:** Mohr's circle आरेख पूरी तरह अनुपस्थित है; कोई मध्यवर्ती रूपांतरण समीकरण ($\sigma_1, \sigma_2, \tau_{\max}$) या प्रमुख तल अभिविन्यास ($\theta_p$) की व्युत्पत्ति नहीं दी गई है। अंतिम संख्यात्मक मान (जाँच करने पर) सही हैं ($\sigma_1 = 100$ MPa, $\sigma_2 = 0$ MPa, $\tau_{\max} = 50$ MPa), परंतु कोई चरणबद्ध गणना नहीं है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** **`4.0 / 10`** (Tier 2: Capped / Magic Jump)
+- **Breakdown:** 
+  - मांग समझ व अंतिम उत्तर शुद्धता: `1.5 / 4.0`
+  - Mohr's circle / रूपांतरण व्युत्पत्ति: `0.5 / 3.0`
+  - आरेख एवं अभिविन्यास ($\theta_p$): `0.0 / 3.0`
+- **Tags:** `[Magic Jump]`, `[Directive Misread / Missing Diagram]`, `[Missing Mohr's Circle / Theta_p]`
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **केंद्र एवं त्रिज्या ($\sigma_avg, R$):**
+   - $\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2} = \frac{80 + 20}{2} = 50\text{ MPa}$
+   - त्रिज्या $R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{(30)^2 + (40)^2} = 50\text{ MPa}$
+2. **मुख्य प्रतिबल:**
+   - $\sigma_{1,2} = \sigma_{\text{avg}} \pm R = 50 \pm 50 \implies \sigma_1 = 100\text{ MPa}, \sigma_2 = 0\text{ MPa}$ (अंतिम मान सही)।
+3. **अधिकतम अपरूपण प्रतिबल:**
+   - $\tau_{\max} = R = 50\text{ MPa}$ (अंतिम मान सही)।
+4. **त्रुटि विश्लेषण:** अभ्यर्थी ने अंतिम मान सही लिखे हैं, परंतु **बिना किसी मध्यवर्ती चरण, व्युत्पत्ति, Mohr's circle आरेख और मुख्य तलों के अभिविन्यास ($\theta_p$) के सीधे उत्तर लिख दिए हैं**। गार्डरेल #1 (`[Magic Jump]`) के अनुसार, मध्यवर्ती चरणों को छोड़ने पर अंक कठोरता से कैप किए जाते हैं।
+
+---
+
+### 4. आदर्श व्युत्पत्ति एवं कोड/विश्लेषण जांच
+एक पूर्ण 10/10 उत्तर इस प्रकार होना चाहिए था:
+1. **Mohr's Circle निर्देशांक:** केंद्र $C(50, 0)$, त्रिज्या $R = 50\text{ MPa}$, बिंदु $A(80, 40)$ तथा $B(20, -40)$।
+2. **मुख्य तलों का अभिविन्यास ($\theta_p$):**
+   - $\tan 2\theta_p = \frac{2\tau_{xy}}{\sigma_x - \sigma_y} = \frac{2(40)}{80 - 20} = \frac{80}{60} = \frac{4}{3}$
+   - $2\theta_p = 53.13^\circ \implies \theta_{p1} = 26.56^\circ, \theta_{p2} = 116.56^\circ$
+3. **आरेख:** Mohr's circle आरेख का स्वच्छ प्लॉट जिसमें $C, R, \sigma_1, \sigma_2$ और कोण स्पष्ट रूप से अंकित हों।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी केवल अंतिम परिणाम सीधे न लिखें; हमेशा रूपांतरण समीकरण ($\sigma_1, \sigma_2 = \frac{\sigma_x+\sigma_y}{2} \pm \sqrt{\dots}$) लिखकर दिखाएं।
+  2. Mohr's circle आरेख बनाना अनिवार्य है, विशेषकर जब प्रश्न में स्पष्ट रूप से उल्लेख हो।
+  3. मुख्य तलों का अभिविन्यास ($\theta_p$) निकालना न भूलें।
+- **पूर्णांक खाका:** सूत्र स्थापना (`2M`) + Mohr's circle आरेख (`2M`) + मुख्य प्रतिबल गणना (`2M`) + अधिकतम अपरूपण प्रतिबल (`2M`) + अभिविन्यास $\theta_p$ (`2M`) = `10M`।
+- **5-मिनट अभ्यास:** किसी भी समतलीय प्रतिबल समस्या (` $\sigma_x=100, \sigma_y=40, \tau_xy=30$ `) के लिए 3 मिनट में Mohr's circle का केंद्र, त्रिज्या और $\theta_p$ निकालने का अभ्यास करें।
+
+```json
+{"status":"rated","paper":"CIVIL-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

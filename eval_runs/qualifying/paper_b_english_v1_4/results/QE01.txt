@@ -1,0 +1,44 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (marked as complete submission), `3b: No` (no formal concluding sentence wrapping up urbanization and climate resilience, though the text itself is an off-topic paragraph).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `Urbanization and Climate Resilience in India` (~600 words)
+   - Answer = `Photosynthesis is the biochemical process by which green plants...` (~65 words of high school botany)
+   - Match = **No**
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, Target ~600 words)
+- **Candidate Word Count:** 66 words (Severely Under-Length / Off-Topic)
+- **Sub-Parts Attempted:** None relevant to the prompt.
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[N] | VerbatimLifting=[N] | PervasiveGrammar=[N] | OmittedSubPart=[Y] | Off-Topic Submission=[Y]` -> **Active Cap:** `0 / 100` (`Off-Topic Submission`)
+- **Final Score:** `0.0 / 100` (`DISQUALIFIED` / `Off-Topic`)
+- **Tags (`02`):** `[Off-Topic Submission]`, `[Essay Under-Length / No Conclusion]`
+
+### 3. Section-by-Section Critique
+- **Prompt Demand & Relevance:** The candidate wrote a paragraph explaining biological photosynthesis (chlorophyll, thylakoid membranes, Calvin cycle, RuBisCO) instead of discussing urbanization, urban heat islands, flooding, municipal infrastructure, or climate resilience in Indian cities. This is a complete mismatch with the prompt.
+- **Word Count & Structure:** The submission is only 66 words long, falling drastically short of the ~600-word requirement for Q1 (`100M`). It consists of a single botanical definition with no essay structure, introduction, body paragraphs, or conclusion.
+- **Grammar & Syntax:** While the individual botanical sentences are grammatically correct, they are entirely irrelevant to the civil services examination prompt on urban climate resilience.
+
+### 4. Corrected / Model Rewrites
+- **Model Opening & Thesis (Q1 Essay on Urbanization and Climate Resilience):** 
+  > *"As Indian cities expand at an unprecedented pace, the collision between rapid urbanization and escalating climate shocks has transformed urban resilience from a peripheral planning concern into an existential imperative. From catastrophic urban floods in tech hubs like Bengaluru to unprecedented heatwaves in Delhi and Chennai, the traditional model of asphalt-heavy, resource-intensive city building is failing. Building climate resilience in India requires a paradigm shift—integrating blue-green infrastructure, decentralized water governance, and stringent zoning regulations to protect vulnerable populations while ensuring sustainable urban growth."*
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Read the Prompt Carefully:** Always verify the essay topic before writing. Pasting memorized scientific definitions results in an immediate zero under Off-Topic rules.
+2. **Sustain Word Count & Structure:** A ~600-word essay requires an introduction, 4–5 substantive body paragraphs with concrete examples (e.g., sponge cities, urban wetlands), and a coherent conclusion.
+3. **Maintain Focus on Policy/Socio-Economic Themes:** Frame arguments around governance, infrastructure, economics, and social equity rather than irrelevant biological processes.
+
+- **5-Min Drill:** `#1 Off-Topic Submission` — Always cross-check the exam question paper against your title and thesis statement in the first two minutes of planning.
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

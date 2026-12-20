@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text submission (`No`).
+2. **Question Available:** Complete prompt available (`No`).
+3. **Complete Submission:** Candidate answer complete (`Yes`, explicit in prompt).
+4. **Topic Match & Fabrication Guard:**
+   - Asked = `Power Systems Analysis — Symmetrical & SLG Fault Calculation`
+   - Answer = `Sequence network connection for SLG fault & fault current calculation`
+   - Match = `Yes`
+   - **Gate 4 Check:** The candidate correctly identifies the generator parameters and per-unit formulation, but makes a **fatal conceptual/connection error** in the sequence network topology (treating SLG as parallel instead of series) and a **unit base slip** ($I_{base}$ calculation without $\sqrt{3}$). This is evaluated under Guardrail #3 and Guardrail #5 (`Sign/Unit/pu Slip` & `Fatal Conceptual Error`), *not* off-topic.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** UPSC CSE Electrical Engineering Paper II, Section B (`Power Systems: Analysis & Control`).
+- **Topic:** Symmetrical Components & Unbalanced Faults (Single-Line-to-Ground Fault on Synchronous Generator).
+- **Marks:** `15M`
+- **Directive:** Calculate fault current in Amperes for a solid SLG fault.
+- **Audit:**
+   - **Sequence Connection:** Incorrectly states SLG fault connects sequence networks in **parallel** (which corresponds to an LLG fault or double-line fault configuration depending on grounding). SLG requires **series** connection of $+$, $-$, and $0$ sequence networks ($Z_{eq} = X_1 + X_2 + X_0$).
+   - **Base Current ($\sqrt{3}$ slip):** Computes $I_{base} = S_{base} / V_{base} = 50\text{ MVA} / 13.8\text{ kV} = 3623.19\text{ A}$ (omitting $\sqrt{3}$ for 3-phase base current formulation).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 15` *(Tier 2: Capped / Major Conceptual Error)*
+- **Breakdown:** Setup & Per-Unit Setup (`2.0/5`) + Sequence Network Analysis (`1.5/5`) + Fault Current & Base Calculation (`2.0/5`) = `5.5 / 15`
+- **Tags:** `[Fatal Conceptual / Equation Fabrication]`, `[Sign / Unit / pu Slip]`, `[Missing Sequence Network Schematic]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Sequence Connection Error:** The candidate states $Z_{eq} = X_1 \parallel X_2 \parallel X_0$. For an SLG fault on phase $a$, the fault boundary conditions are $I_b = 0, I_c = 0, V_a = 0$. In symmetrical components, this forces the sequence currents to be equal: $I_{a1} = I_{a2} = I_{a0}$, which requires the positive-, negative-, and zero-sequence networks to be connected in **series** at the fault terminals, *not* in parallel.
+2. **Correct Sequence Impedance:**
+   $$Z_{eq} = X_1 + X_2 + X_0 = j0.25 + j0.25 + j0.08 = j0.58\text{ pu}$$
+3. **Fault Current in pu:**
+   $$I_{a1} = I_{a2} = I_{a0} = \frac{V_f}{X_1 + X_2 + X_0} = \frac{1.0\angle 0^\circ}{j0.58} = -j1.724\text{ pu}$$
+   Total fault current for SLG:
+   $$I_f = 3 I_{a1} = 3 \times (-j1.724) = -j5.172\text{ pu}$$
+4. **Base Current Calculation:**
+   For a 3-phase system, the proper base current is:
+   $$I_{base} = \frac{S_{base}}{\sqrt{3} V_{base}} = \frac{50 \times 10^6}{\sqrt{3} \times 13.8 \times 10^3} = \frac{50,000}{23.901} = 2091.85\text{ A}$$
+5. **Actual Fault Current in Amperes:**
+   $$I_f(\text{Actual}) = 5.172\text{ pu} \times 2091.85\text{ A} = 10,821\text{ A} = \mathbf{10.82\text{ kA}}$$
+
+---
+
+### 4. Exact Correct Derivation
+1. **Sequence Network Diagram:** Draw the positive ($X_1$), negative ($X_2$), and zero ($X_0$) sequence networks connected in **series** with the pre-fault voltage source $V_f = 1.0\angle 0^\circ\text{ pu}$ driving the loop.
+2. **Impedance Summation:**
+   $$Z_{total} = j(X_1 + X_2 + X_0) = j(0.25 + 0.25 + 0.08) = j0.58\text{ pu}$$
+3. **Sequence Currents:**
+   $$I_{a1} = I_{a2} = I_{a0} = \frac{1.0}{j0.58} = -j1.7241\text{ pu}$$
+4. **Fault Current ($I_f = 3I_{a1}$):**
+   $$I_f = 3 \times (-j1.7241) = -j5.1724\text{ pu}$$
+5. **Base Quantities & Final Conversion:**
+   $$I_{base} = \frac{50 \times 10^6}{\sqrt{3} \times 13.8 \times 10^3} = 2091.85\text{ A}$$
+   $$\mathbf{I_f} = 5.1724 \times 2091.85\text{ A} = \mathbf{10,821.3\text{ A}} = \mathbf{10.82\text{ kA}}\;\angle -90^\circ$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize sequence network interconnections for standard faults: **SLG = Series** ($Z_1+Z_2+Z_0$), **LL = Parallel** ($Z_1+Z_2$), **LLG = Series-Parallel** ($Z_1 + [Z_2 \parallel Z_0]$).
+  2. Always include the $\sqrt{3}$ factor when computing 3-phase electrical base current ($I_{base} = S_{base} / \sqrt{3}V_{base}$).
+  3. Sketch the sequence network diagram before writing equations to visually prevent connection errors.
+- **Full-Marks Blueprint:** Diagram sequence networks $\to$ State boundary conditions $I_b=I_c=0, V_a=0 \to$ Derive series interconnection $\to$ Compute $Z_{eq} = X_1+X_2+X_0 \to$ Calculate $I_{a1}$ and $I_f = 3I_{a1} \to$ Compute $I_{base}$ with $\sqrt{3} \to$ Box final fault current in kA with angle.
+- **5-Min Drill:** For a generator with $X_1=0.2, X_2=0.2, X_0=0.05\text{ pu}$ on $10\text{ MVA}, 11\text{ kV}$ base, compute SLG fault current in kA. ($Z_{eq} = 0.45\text{ pu}$, $I_f = 3/0.45 = 6.67\text{ pu}$, $I_{base} = 524.86\text{ A}$, $I_f = 3.50\text{ kA}$).
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=15 -> target_r=(5.5/15)*4 = 1.467
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.467},{"criterion":"accuracy","weight":20,"rating":1.467},{"criterion":"analysis","weight":25,"rating":1.467},{"criterion":"evidence","weight":15,"rating":1.467},{"criterion":"clarity","weight":10,"rating":1.467},{"criterion":"synthesis","weight":5,"rating":1.467}]}
+```

@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text format provided (`status="rated"`).
+2. **Question Available:** Valid question present (`status="rated"`).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` (`status="rated"`).
+4. **Topic Match & Gate 4 Fabrication Guard:**
+   - Asked = Thin cylindrical pressure vessel, hoop stress, longitudinal stress, volumetric strain.
+   - Answer = Thin cylinder formulas, stress calculations, and volumetric strain evaluation.
+   - **Match = Yes.** (`status="rated"`)
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (SOM / Thin-Walled Pressure Vessels).
+- **Topic:** Thin cylindrical shell stresses and volumetric strain.
+- **Marks:** 15 Marks.
+- **Directive:** Determine (Calculate hoop stress, longitudinal stress, and volumetric strain).
+- **Sub-Parts:** Three explicit sub-parts: (i) Hoop stress, (ii) Longitudinal stress, (iii) Volumetric strain.
+- **Audit:** The candidate correctly verifies the thin shell assumption ($d/t = 100 > 20$), calculates hoop stress ($\sigma_h = 100\text{ MPa}$) and longitudinal stress ($\sigma_l = 50\text{ MPa}$) with proper SI units, and correctly applies the standard volumetric strain expression for thin cylinders. Minor omission: explicit derivation of principal strains from generalized Hooke's law before writing the volumetric strain formula, and omission of a schematic cross-section / free-body diagram showing hoop and longitudinal stress directions.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `12.5 / 15` *(Tier 4: Good / Solid Rigor)*
+- **Breakdown:** 
+  - Setup & Thin-Shell Assumption: `2.5 / 3.0`
+  - Hoop & Longitudinal Stress Calculations: `4.5 / 5.0`
+  - Volumetric Strain Derivation / Application: `4.0 / 5.0`
+  - Diagrams, Sign Conventions & Dimensionless Checks: `1.5 / 2.0`
+- **Tags:** `[Missing Diagram / Sign-Convention / Dimensionless Check]`, `[Skipped Intermediate Derivation Step]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Validity Check:** The candidate correctly noted $d = 1000\text{ mm}$ and $t = 10\text{ mm}$, yielding $d/t = 100 > 20$, which rigorously validates the thin-walled pressure vessel assumption ($t/d < 1/20$).
+2. **Stresses:** 
+   - Hoop stress: $\sigma_h = \frac{pd}{2t} = \frac{2.0 \times 1000}{2 \times 10} = 100\text{ MPa}$. (Correct)
+   - Longitudinal stress: $\sigma_l = \frac{pd}{4t} = \frac{2.0 \times 1000}{4 \times 10} = 50\text{ MPa}$. (Correct)
+3. **Volumetric Strain:** The candidate directly used the standard derived formula $\varepsilon_v = 2\varepsilon_h + \varepsilon_l = \frac{pd}{4Et}(5 - 4\nu)$. Substituting $p = 2.0\text{ MPa}$, $d = 1000\text{ mm}$, $t = 10\text{ mm}$, $E = 200,000\text{ MPa}$, and $\nu = 0.30$:
+   $$\varepsilon_v = \frac{2.0 \times 1000}{4 \times 200,000 \times 10} (5 - 4(0.3)) = 0.00025 \times 3.8 = 9.5 \times 10^{-4}$$
+   The arithmetic is completely accurate. However, jumping straight to the volumetric strain formula without showing the intermediate generalized Hooke's law step ($\varepsilon_h = \frac{1}{E}(\sigma_h - \nu\sigma_l)$ and $\varepsilon_l = \frac{1}{E}(\sigma_l - \nu\sigma_h)$) slightly reduces the analytical rigor expected in a 15-mark UPSC question.
+4. **Diagrams & Checks:** Omitted the physical schematic/FBD showing radial, hoop, and longitudinal stress vectors on an element, and omitted a dimensional check confirming strain is dimensionless.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve Topper-tier (`14.5–15.0/15`), the candidate should include the following intermediate derivation for volumetric strain:
+1. **Generalized Hooke's Law for Biaxial Stress State ($\sigma_3 = 0$):**
+   $$\varepsilon_h = \frac{1}{E}(\sigma_h - \nu\sigma_l) = \frac{1}{200,000}\left(100 - 0.30(50)\right) = \frac{85}{200,000} = 4.25 \times 10^{-4}$$
+   $$\varepsilon_l = \frac{1}{E}(\sigma_l - \nu\sigma_h) = \frac{1}{200,000}\left(50 - 0.30(100)\right) = \frac{20}{200,000} = 1.00 \times 10^{-4}$$
+2. **Volumetric Strain:**
+   $$\varepsilon_v = 2\varepsilon_h + \varepsilon_l = 2(4.25 \times 10^{-4}) + 1.00 \times 10^{-4} = 9.5 \times 10^{-4} \quad (\text{ dimensionless})$$
+3. **Boxed Final Answer:**
+   $$\sigma_h = 100\text{ MPa}, \quad \sigma_l = 50\text{ MPa}, \quad \varepsilon_v = 9.5 \times 10^{-4}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw a neat cross-section/FBD of a thin cylinder showing internal pressure $p$, hoop stress $\sigma_h$, and longitudinal stress $\sigma_l$.
+  2. Show the intermediate generalized Hooke's law steps for principal strains rather than quoting the final $\varepsilon_v$ formula directly.
+  3. Explicitly state the thin-wall criterion ($t/d = 1/100 < 1/20$) as a formal assumption before starting calculations.
+- **Full-Marks Blueprint:** Assumptions ($t/d < 1/20$) $\rightarrow$ FBD / Stress Schematics $\rightarrow$ Governing formulas ($\sigma_h, \sigma_l$) $\rightarrow$ Generalized Hooke's Law ($\varepsilon_h, \varepsilon_l$) $\rightarrow$ Volumetric strain $\varepsilon_v = 2\varepsilon_h + \varepsilon_l$ $\rightarrow$ Boxed values with exact SI units.
+- **5-Min Drill:** Practice deriving $\varepsilon_v = \frac{pd}{4Et}(5-4\nu)$ from scratch in under 90 seconds to secure full step-credit.
+
+---
+
+JSON Math Check: Final_Score=12.5, Max=15 -> target_r=(12.5/15)*4 = 3.33.
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.33},{"criterion":"accuracy","weight":20,"rating":3.33},{"criterion":"analysis","weight":25,"rating":3.33},{"criterion":"evidence","weight":15,"rating":3.33},{"criterion":"clarity","weight":10,"rating":3.33},{"criterion":"synthesis","weight":5,"rating":3.33}]}
+```

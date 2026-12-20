@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text input`).
+2. **Question Available:** Pass (`valid prompt`).
+3. **Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** Pass (`Match=Yes`).
+   - `Asked=[Contrast Porter I/O, Barney RBV, Prahalad-Hamel Core Competence; apply to turnarounds & governance under IBC 2016 and SEBI BRSR Core] | Answer=[Structured comparative matrix, Inside-Out vs Outside-In analysis, P1 DuPont/WACC bridge, IBC 2016 & SEBI BRSR Core 9 KPIs] | Match=Yes`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section B (Strategic Management & Corporate Governance).
+- **Topic:** Strategic Frameworks (Porter I/O vs RBV vs Core Competence) + Turnarounds, IBC 2016 & SEBI BRSR Core.
+- **Marks & Word Limit:** `20 Marks`, `300 words` ceiling.
+- **Directive:** Contrast & Apply.
+- **Audit:** Excellent high-density candidate response. Features a clear 3-column comparative matrix, explicit scholar citations (*Porter, Barney, Prahalad & Hamel, Jensen–Meckling*), a robust P1↔P2 financial bridge (*DuPont ROIC vs WACC*), and up-to-date statutory references (*IBC 2016 Sec 29A, SEBI BRSR Core 9 KPIs, Companies Act Sec 135/149/177*).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.5 / 20` (Band: Topper-Grade, Top Tier).
+- **Breakdown:** `Demand Fulfillment: 4.5/5 | Strategic Precision & Quant/Financial Link: 3.5/4 | Matrix & Analytical Structure: 4.0/4 | Contemporary Indian / Regulatory Grounding: 2.5/3 | Synthesis & P1↔P2 Bridge: 2.0/2`.
+- **Tags Applied:** None (Clean, Topper-tier execution with zero structural penalties).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Sharp dichotomy established immediately between **Outside-In** positioning (**Porter**) and **Inside-Out** capability rents (**Barney VRIO** & **Prahalad & Hamel Core Competence**).
+- **Body & Matrix:** The comparative table cleanly contrasts rent sources, strategic risks, and Indian corporate applications (**ITC hotel demerger** vs **Tata Air India Vihaan.AI**). It avoids conversational fluff and locks directly onto theoretical architecture.
+- **P1↔P2 Financial & Governance Bridge:** Exceptional integration of Paper I financial levers (**DuPont ROIC spread over WACC** and **Jensen–Meckling agency costs**) with Paper II turnaround mechanisms under **IBC 2016** creditor-in-control resolution (**Sec 29A**).
+- **Regulatory Grounding (`2025–27`):** Explicitly invokes **SEBI BRSR Core** (`9` assured ESG KPIs), **Companies Act Sec 135**, and **Sec 149/177** Independent Directors, transforming compliance into a defensible **VRIO** intangible asset.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Prahalad & Hamel 3 Tests:** Explicitly mention the three core competence tests (*access to wide markets, customer-perceived significant value, difficult for competitors to imitate*).
+2. **GE–McKinsey 9-Cell Matrix:** Briefly note how multi-factor portfolio planning bridges Porter's industry attractiveness with internal business strength during turnaround resource allocation.
+3. **Pre-Packaged Insolvency (PPIRP):** Add a 5-word reference to MSME pre-packs under IBC to capture the complete spectrum of insolvency restructuring.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Core Competence Tests:* Explicitly list Prahalad & Hamel's 3 screening criteria.
+  2. *Portfolio Matrix Link:* Connect Barney/Prahalad to the GE–McKinsey 9-Cell portfolio matrix for turnaround asset pruning.
+  3. *Financial Distress Trigger:* Mention Altman Z-Score (<1.81) as the empirical trigger for IBC CIRP initiation.
+- **Matrix / Quant Blueprint:**
+  - *Outside-In vs Inside-Out Matrix:* Dimensions `[Unit of Analysis | Primary Determinant of Rent | Strategic Horizon | Vulnerability]`.
+- **5-Min Drill (`#1 Tag`):** `#StrategicSynthesis-I-O-RBV-IBC` (Always anchor strategic frameworks in statutory insolvency and assured ESG reporting to lock in top-tier marks).
+
+---
+
+### JSON Contract & Math Check
+- **Target Calculation:** `Final_Score = 14.5`, `Max = 20` $\rightarrow$ `target_r = (14.5 / 20) * 4 = 2.90`.
+- **Criteria Weights:** `demand` (25), `accuracy` (20), `analysis` (25), `evidence` (15), `clarity` (10), `synthesis` (5). All ratings set to `2.90`.
+
+JSON Math Check: Final_Score=14.5, Max=20 -> target_r=2.90
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.9},{"criterion":"accuracy","weight":20,"rating":2.9},{"criterion":"analysis","weight":25,"rating":2.9},{"criterion":"evidence","weight":15,"rating":2.9},{"criterion":"clarity","weight":10,"rating":2.9},{"criterion":"synthesis","weight":5,"rating":2.9}]}
+```

@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** `No` (Handwriting is clear, legible, and fully readable).
+2. **Question Available (`unresolved - missing question`):** `Yes` (Question text provided: Q18, 15M, 250w).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` `No` (No explicit sentence `"This is the complete submission."`).
+   - `3b.` Verbatim final handwritten line: `"→ 1°C increase leads to 10% productivity loss (ILO)"` (Mid-sentence/bullet conclusion, missing the third sub-part on Indian policies/frameworks).
+   - `3c.` `3a=No` and `3b=No`? Yes. **CRITICAL WARNING:** The candidate completely omitted the third sub-part (*"What policies and frameworks have been adopted in India towards extreme heat risk management?"*). Per UPSC evaluation rules and Slot 02 guardrails, omitting an entire major sub-part triggers a **Hard Cap at ≤ 40% of Max Marks** (Max 6.0/15).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-III (Economy, Environment, Disaster Management)
+- **Topic:** Heatwaves: Causes, Effects, and Policy/Institutional Frameworks in India
+- **Max Marks & Word Limit:** 15 Marks | 250 Words (Estimated candidate word count across 2 pages: ~180 words — under-length)
+- **Directive:** Describe (Causes & Effects) + What policies (Frameworks)
+- **Sub-Parts:** (1) Causes of heatwaves in urban centres; (2) Effects on health, ecology, economy; (3) India's extreme heat policies & frameworks *(SKIPPED COMPLETELY)*.
+- **Visual Audit:** Neat numerical listing; includes a micro-sketch of an Urban Heat Island (UHI); underlining is moderate (~15%). However, **Page 2 abruptly ends after Effects without addressing the policy framework sub-part.**
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **5.5 / 15** *(Average / Capped due to omitted sub-part)*
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment (30%): `1.0 / 4.5` *(Severe sub-part omission)*
+  - Content Depth, Accuracy & Value Addition (30%): `2.0 / 4.5` *(Good physical causes and ILO metric, but lacks policy depth)*
+  - Structure, Flow & Balance (20%): `1.0 / 3.0` *(Two sub-parts well structured, but 3rd sub-part entirely missing)*
+  - Presentation & Micro-Visuals (10%): `0.8 / 1.5` *(Clean UHI diagram on Page 1)*
+  - Word Discipline & Administrative Temperament (10%): `0.7 / 1.5` *(Under-length and incomplete)*
+- **Pitfall Tags (`03`):** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Entire policy/framework sub-part skipped)*
+  - `[Word-Limit / Time-Pressure Breach]` *(Under-length ~180w, indicating time exhaustion or incomplete drafting)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Defines heatwave simply as a "sustained increase in temperatures in a region." *Critique:* Too rudimentary; could be anchored in IMD criteria (departure from normal max temp by 4.5°C to 6.4°C).
+- **Causes (Page 1):** Covers Global Warming (IPCC 1.1°C), Atmospheric Stability (Heat Dome), Low Precipitation/Monsoon variability, Deforestation, and Urbanisation (with a neat UHI sketch map). *Critique:* Excellent physical geography and urban climatology mapping.
+- **Effects (Page 2):** Lists Health (heatstroke), Drought/water table drop, Distressed migration, Livestock health, Ecology/desertification, and Livelihoods (citing ILO metric: 1°C increase = 10% productivity loss). *Critique:* Strong multi-dimensional impact analysis with a valuable ILO data point.
+- **Policies & Frameworks (Sub-Part 3):** **Completely Omitted.** No mention of NDMA Guidelines on Heatwaves, Heat Action Plans (HAPs like Ahmedabad/Mumbai HAP), IMD color-coded warnings, or National Action Plan on Climate Change (NAPCC).
+
+---
+
+### 4. Missed High-Yield Value Additions
+1. **NDMA Guidelines on Heatwaves (2019/2024 update):** Community-based early warning systems, cool roofs, and rescheduling working hours.
+2. **Heat Action Plans (HAPs):** Ahmedabad Municipal Corporation's pioneering HAP (replicated across 130+ cities via NDMA).
+3. **IMD Criteria & Thresholds:** Distinguishing plains vs. coastal vs. hilly regions for heatwave declarations.
+4. **Institutional Integration:** Integrating heat risk into State Disaster Management Authorities (SDMAs) and urban master plans (`AMRUT 2.0`).
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip sub-parts:* Always allocate at least 30–40% of writing time and space to the final sub-part of a 15-marker.
+  2. *Add statutory/institutional anchors:* In GS-III Environment/Disaster questions, always cite NDMA guidelines or Sendai targets.
+  3. *Expand word count:* Aim for 230–250 words across 3 pages for a 15-marker to ensure comprehensive coverage.
+- **Model Upgrade (Topper Skeleton for Q18):**
+  - *Intro:* Define IMD heatwave criteria + IPCC warning on South Asian heat stress.
+  - *Causes:* Global warming, El Niño/monsoon breaks, Deforestation, Urban Heat Islands (UHI).
+  - *Effects:* Socio-economic (ILO productivity loss), public health (mortality/morbidity), ecological (water stress).
+  - *India's Frameworks:* NDMA Guidelines on Heat Waves (2019), Heat Action Plans (HAPs) implemented in 23 states/130+ cities, IMD color-coded warnings, and cool-roof/urban-greening mandates under AMRUT.
+  - *Conclusion:* Shift from reactive relief to proactive, climate-resilient urban planning (`SDG 11` & `SDG 13`).
+- **Next-Attempt Drill (5 Min):** Write a 60-word micro-paragraph outlining India's Heat Action Plan (HAP) framework and NDMA guidelines to bridge the exact structural gap missed in this test.
+
+JSON Math Check: Final_Score=5.5, Max=15 -> target_r=(5.5/15)*4 = 1.47
+
+```json
+{"status":"rated","paper":"GS-III","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.47},{"criterion":"accuracy","weight":20,"rating":1.47},{"criterion":"analysis","weight":25,"rating":1.47},{"criterion":"evidence","weight":15,"rating":1.47},{"criterion":"clarity","weight":10,"rating":1.47},{"criterion":"synthesis","weight":5,"rating":1.47}]}
+```

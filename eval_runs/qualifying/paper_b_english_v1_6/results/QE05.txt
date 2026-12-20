@@ -1,0 +1,87 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (`clean typed submission`).
+- **Gate 2 (Question Availability):** Pass (`available`).
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes`, `3b: Yes`).
+- **Gate 4 (Topic Match):** `Asked=[Q4 Usage & Vocabulary 50M] | Answer=[Complete 5-part Q4 submission] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4 Usage & Vocabulary (`50 Marks total`, 5 sub-sections × 10M each).
+- **Format:** Sub-sections (a) to (e).
+- **Audit:** Evaluated item-by-item against standard UPSC English grammar, fixed prepositions, idiom usage rules, lexical opposites, and sentence transformation rules.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | FlawsCount=3+` (multiple errors across sub-sections).
+- **Item-by-Item Breakdown:**
+  - **(a) Sentence Correction (10M / 5 items = 2M each):**
+    - (i) *"He prefers coffee more than tea."* -> Incorrect ("more than" is redundant; correct is *to*). **`0/2`**
+    - (ii) *"No sooner he arrived than it rained."* -> Incorrect (missing auxiliary *did*: "No sooner **did** he arrive..."). **`0/2`**
+    - (iii) *"She gave me many advice."* -> Incorrect ("advice" is uncountable, cannot take *many* or plural *s*; should be *much advice* or *a piece of advice*). **`0/2`**
+    - (iv) *"If I was you, I would resign."* -> Incorrect (subjunctive mood requires *were*: "If I **were** you..."). **`0/2`**
+    - (v) *"The quality of these mangoes are poor."* -> Incorrect (subject is head noun *quality*, singular; requires *is*). **`0/2`**
+    - *Sub-total (a):* `0.0 / 10`
+  - **(b) Fill in Prepositions (10M / 5 items = 2M each):**
+    - (i) oblivious *from* -> Incorrect (correct is *of* or *to*). **`0/2`**
+    - (ii) abide *with* (candidate wrote "with") -> Incorrect (correct is *by*). **`0/2`**
+    - (iii) acquitted *from* -> Incorrect (correct is *of*). **`0/2`**
+    - (iv) indulge *into* -> Incorrect (correct is *in*). **`0/2`**
+    - (v) senior *than* -> Incorrect (correct is *to*). **`0/2`**
+    - *Sub-total (b):* `0.0 / 10`
+  - **(c) Idioms — Use in Sentences (10M / 5 items = 2M each):**
+    - (i) *"Bolt from the blue means sudden shock."* -> Failed (merely defined the idiom instead of constructing an original sentence using it). **`0/2`**
+    - (ii) *"Burn the midnight oil means study at night."* -> Failed (definition only). **`0/2`**
+    - (iii) *"Nip in the bud means stop early."* -> Failed (definition only). **`0/2`**
+    - (iv) *"At sixes and sevens means confused."* -> Failed (definition only). **`0/2`**
+    - (v) *"Read between the lines means understand hidden meaning."* -> Failed (definition only). **`0/2`**
+    - *Sub-total (c):* `0.0 / 10`
+  - **(d) Antonyms (10M / 5 items = 2M each):**
+    - (i) Ephemeral -> *Short* (Too weak/imprecise; antonym is *Permanent / Eternal / Lasting*). **`0.5/2`**
+    - (ii) Benevolent -> *Kind* (Synonym, not antonym! Antonym is *Malevolent / Cruel / Malicious*). **`0/2`**
+    - (iii) Pragmatic -> *Practical* (Synonym! Antonym is *Impractical / Idealistic / Utopian*). **`0/2`**
+    - (iv) Mitigate -> *Reduce* (Synonym! Antonym is *Aggravate / Intensify / Worsen*). **`0/2`**
+    - (v) Candid -> *Honest* (Synonym! Antonym is *Evasive / Deceitful / Secretive*). **`0/2`**
+    - *Sub-total (d):* `0.5 / 10`
+  - **(e) Rewrite as Directed (10M / 5 items = 2M each):**
+    - (i) *"The ledger is examined by the auditor."* -> Incorrect tense shift (original: "examined" [simple past] -> passive should be "was examined"). **`0/2`**
+    - (ii) *"She said that she is leaving now."* -> Incorrect tense shift in indirect speech (*is* -> *was*, *now* -> *then*). **`0/2`**
+    - (iii) *"He is so proud that he can apologize."* -> Altered meaning / illogical (*can* instead of *cannot*). **`0/2`**
+    - (iv) *"Nobody did not praise his honesty."* -> Double negative (means everyone criticized him; should be "Nobody failed to praise..." or "Not a single person didn't..."). **`0/2`**
+    - (v) *"Let us go for a walk, isn't it?"* -> Incorrect tag (correct tag for *Let us* is *shall we*). **`0/2`**
+    - *Sub-total (e):* `0.0 / 10`
+
+- **Final Score:** `0.5 / 50` *(Poor / Fail Band)* | **Tags:** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Part (a):** Every single item missed core grammatical rules: `prefer` takes *to*, inversion with `No sooner` requires auxiliary inversion (*did he arrive*), `advice` is uncountable, unreal conditionals require *were*, and SVA is governed by the head noun *quality* (`is`).
+2. **Part (b):** All fixed prepositions were incorrectly recalled (*oblivious of/to*, *abide by*, *acquitted of*, *indulge in*, *senior to*).
+3. **Part (c):** The prompt explicitly asked to **use idioms in sentences**, not merely write dictionary definitions. Writing definitions yields zero marks.
+4. **Part (d):** Confused antonyms with synonyms (writing "Kind" for Benevolent, "Practical" for Pragmatic, "Reduce" for Mitigate, "Honest" for Candid).
+5. **Part (e):** Failed basic transformation rules: missed past tense in passive conversion, failed backshift in indirect narration, reversed meaning with incorrect degree transformation (`can` instead of `can't`), created a double negative, and used the wrong question tag for *Let us*.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **(a) Corrections:** (i) He prefers coffee **to** tea. (ii) No sooner **did** he arrive **than** it rained. (iii) She gave me much advice / a piece of advice. (iv) If I **were** you, I would resign. (v) The quality of these mangoes **is** poor.
+- **(b) Prepositions:** (i) of / to (ii) by (iii) of (iv) in (v) to.
+- **(c) Idiom Sentences:** (i) The sudden transfer order came as a **bolt from the blue** for the manager. (ii) She **burned the midnight oil** to clear the UPSC civil services exam. (iii) Corruption in public administration must be **nipped in the bud**. (iv) After the sudden resignation of the CEO, the board was **at sixes and sevens**. (v) A good diplomat always **reads between the lines** during international negotiations.
+- **(d) Antonyms:** (i) Permanent / Eternal (ii) Malevolent / Cruel (iii) Impractical / Idealistic (iv) Aggravate / Intensify (v) Evasive / Deceitful.
+- **(e) Transformations:** (i) The ledger **was** examined by the auditor. (ii) She said that she **was leaving then**. (iii) He is **so** proud **that he cannot** apologize. (iv) **Nobody failed to** praise his honesty. (v) Let us go for a walk, **shall we**?
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Read Instructions Carefully:** Never define idioms when asked to use them in sentences.
+2. **Master Fixed Prepositions & SVA:** Memorize standard pairings (*prefer...to*, *senior...to*, *abide by*, *acquitted of*).
+3. **Revise Transformation Rules:** Pay strict attention to tense consistency in active/passive and direct/indirect speech.
+- **5-Min Drill:** `#1 Idiom Usage in Sentences`
+
+---
+JSON Math Check: Final_Score=0.5, Max=50 -> target_r=(0.5/50)*4 = 0.04
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":0.04},{"criterion":"accuracy","weight":20,"rating":0.04},{"criterion":"analysis","weight":25,"rating":0.04},{"criterion":"evidence","weight":15,"rating":0.04},{"criterion":"clarity","weight":10,"rating":0.04},{"criterion":"synthesis","weight":5,"rating":0.04}]}
+```

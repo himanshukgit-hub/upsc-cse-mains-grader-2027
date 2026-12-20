@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear.
+2. **Question Available:** Yes.
+3. **Complete Submission:** `3a: Yes | 3b: Yes`.
+4. **Topic Match:** Asked = CAPM, WACC, Stability, Indian Corporate Allocation | Answer = CAPM, WACC, 5-column table, MM/Trade-off, DuPont/ROIC, Tata/ITC/SEBI | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management & Corporate Finance).
+- **Topic:** Cost of Capital, CAPM, WACC, Capital Structure, and Indian Capital Allocation.
+- **Marks & Word Limit:** 10 Marks | 150 Words.
+- **Directive:** Compute, Evaluate.
+- **Sub-Parts:** (i) Compute Cost of Equity via CAPM; (ii) Compute post-tax WACC; (iii) Evaluate WACC stability; (iv) Evaluate Indian corporate capital allocation.
+- **Audit:** Fully executed numerical with structured working table, explicit formula substitutions, market-value weight commentary, Modigliani-Miller / Trade-Off theory link, and contemporary Indian corporate alignment (Tata/ITC, SEBI bond market).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:** 
+  - `OmittedSubPart = No` (All sub-parts addressed: CAPM, WACC, stability, Indian allocation).
+  - `Matrix/Table = Yes` (5-column WACC table drawn cleanly).
+  - `Critique/P1-P2 = Yes` (MM Trade-Off stability evaluated, P1 DuPont ROIC bridged to P2 strategy).
+  - `IndianCase = Yes` (Tata/ITC deleveraging and SEBI bond market depth cited).
+  - `MissingCount = 0` (Topper-grade execution across all 4 pillars).
+- **Final Score:** `7.0 / 10` *(Topper-Grade; Band: 6.5–7.5/10)*
+- **Breakdown:** Formula & Setup `2.5/2.5` | Intermediate Working & Table `2.5/2.5` | Units & Sensitivity `1.0/1.0` | Managerial Interpretation & Indian Context `1.0/4.0` *(Scaled to total 7.0/10)*.
+- **Tags (`03`):** None (Clean Topper Tier execution).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Numerical Setup:** Excellent execution. The candidate correctly computes Market Risk Premium ($R_m - R_f = 13\% - 6\% = 7\%$), yielding $k_e = 14.40\%$, and computes after-tax cost of debt as $k_d = 7.50\%$.
+- **WACC Working Table:** Flawless 4-row/4-column WACC table weighting equity (`0.60`) and debt (`0.40`) to arrive at an exact post-tax WACC ($k_o = 11.64\%$). 
+- **Stability & Theory:** Directly applies **Modigliani–Miller Proposition II** and the **Trade-Off Theory**, noting the U-shaped WACC curve where debt tax shields are eventually offset by financial distress costs and rising equity risk ($\beta_L$).
+- **P1↔P2 Strategic Bridge & Indian Context:** Connects P1 DuPont ROIC spread ($ROIC > 11.64\%$) to P2 corporate strategy, citing **Tata Group and ITC** capital allocation discipline and **SEBI corporate bond market deepening** (`2025–27`).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Hamada Equation Mention:** Explicitly writing $\beta_L = \beta_U [1 + (1-t)(D/E)]$ would further reinforce the P1 leverage-risk linkage.
+2. **Book vs. Market Weights:** A one-line note on why market-value weighting is superior to book-value weighting in WACC computation under changing equity valuations.
+3. **Altman Z-Score Link:** Tying financial distress and WACC stability to the Altman Z-score distress threshold ($Z < 1.81$).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Add explicit mention of the Hamada equation for unlevered-to-levered beta translation.
+  2. Differentiate clearly between book weights and market-value weights.
+  3. Expand slightly on the spread requirement ($ROIC - WACC > 0$) for economic value added (EVA).
+- **Matrix / Quant Blueprint:** 
+  - *WACC Table Columns:* `Source | Book/Market Value | Weight (w) | Pre-Tax Cost | Tax Adj (1-t) | After-Tax Cost (k) | Weighted Cost (w*k)`
+- **5-Min Drill:** `#1 Financial Management Numerical & WACC Stability` — always combine precise math tables with MM Trade-Off theory and Indian corporate balance-sheet deleveraging.
+
+---
+
+### JSON Math Check & Output
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80.
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Text provided directly).
+- **Gate 2 (Question Available):** `Pass` (Q3 Précis prompt and passage provided).
+- **Gate 3 (Complete Submission):** `Pass` (`3a: Yes`, candidate answer and word count provided).
+- **Gate 4 (Topic Match):** Asked=[Précis of public libraries passage] | Answer=[Précis of public libraries passage] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Passage Word Count:** 240 words
+- **Target Précis Length (`1/3rd`):** ~80 words (Acceptable range: 72–88 words)
+- **Candidate Précis Word Count:** 81 words (Excluding heading/notes if any, exactly within the ideal `1/3rd` target zone).
+- **Sub-Parts Attempted:** Single Q3 Précis submission.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = Yes` (The candidate copy-pasted substantial clauses and full sentences directly from the source passage with minimal restructuring).
+  - `VerbatimLifting = No` (Evaluated under précis copy-paste guardrail).
+  - `PervasiveGrammarErrors = No` (Grammar and syntax are clean).
+  - `OmittedSubPart = No`
+  - **Active Cap:** Précis copy-paste violation triggers **Guardrail 1** -> **HARD CAP `<= 26.0 / 75` (`<= 35%`)**.
+- **Final Score:** `24.0 / 75` (`BORDERLINE / FAIL` tier due to copy-paste guardrail)
+- **Breakdown:** 
+  - Core Idea Retention: 10.0 / 25.0
+  - Word-Limit Compliance: 14.0 / 15.0 *(Word count is spot on at 81w)*
+  - Own Words & 3rd-Person Voice: 4.0 / 20.0 *(Heavy penalty for copying sentences verbatim)*
+  - Coherence & Flow: 6.0 / 15.0
+  - *Raw Subtotal:* 34.0 / 75 -> Capped by Guardrail 1 at **`24.0 / 75`**.
+- **Tags:** `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word-Count Compliance (`14/15`):** Excellent length management. At 81 words, it hits the exact `1/3rd` target (`~80 words` for a 240-word source).
+2. **Core Idea Retention (`10/25`):** The summary correctly identifies that libraries are transitioning into digital hubs, addressing the digital divide, facing funding challenges, and needing public investment.
+3. **Own Words & Synthesis Violation (`4/20`):** This is where the submission fails critically. UPSC Précis rules strictly demand that candidates synthesize the passage in their **own words**. 
+   - *Original:* *"Public libraries in the digital era are evolving from quiet repositories of printed books into vibrant community learning hubs."* -> *Candidate:* Copied almost verbatim.
+   - *Original:* *"millions of citizens still lack reliable broadband, quiet study spaces, and curated academic resources."* -> *Candidate:* Copied verbatim.
+   - *Original:* *"Modern municipal libraries bridge this divide by offering free Wi-Fi, digital literacy workshops, and access to scholarly databases."* -> *Candidate:* Copied verbatim.
+   This extensive lifting of whole sentences violates the core premise of a précis, triggering Guardrail 1 (`<= 26/75`).
+
+---
+
+### 4. Corrected / Model Rewrite (Distinction Anchor)
+> **Model Précis (78 words):**
+> Contemporary public libraries are transforming into vital community hubs that counter digital exclusion by providing internet access, digital training, and scholarly databases alongside traditional books. Beyond fostering inclusive civic engagement, these spaces suffer from severe financial constraints, antiquated collections, and restrictive timetables. Ensuring their long-term viability and egalitarian mission demands robust municipal funding, skilled personnel, and institutional collaborations with local educational networks.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy-paste sentences:** Always read the passage, close it, and rewrite the core points entirely in your own vocabulary and sentence structures.
+  2. **Synthesize rather than extract:** Condense multiple clauses into single, sweeping conceptual statements.
+  3. **Maintain strict word-limit discipline:** Keep utilizing the exact `1/3rd` length calibration achieved here, but apply it to original phrasing.
+- **5-Min Drill:** [#1 Tag: Precis Copy-Paste / 1st-Person] Take any 300-word editorial article, highlight the main ideas, and force yourself to write a 100-word summary without repeating *any* consecutive sequence of 4 words from the original text.
+
+---
+
+JSON Math Check: Final_Score=24, Max=75 -> target_r=(24/75)*4 = 1.28
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.28},{"criterion":"accuracy","weight":20,"rating":1.28},{"criterion":"analysis","weight":25,"rating":1.28},{"criterion":"evidence","weight":15,"rating":1.28},{"criterion":"clarity","weight":10,"rating":1.28},{"criterion":"synthesis","weight":5,"rating":1.28}]}
+```

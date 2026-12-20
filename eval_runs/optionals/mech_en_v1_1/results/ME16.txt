@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text submission (`pending - illegible`: No)
+- **Question Available:** Prompt contains full question and candidate response (`unresolved - missing question`: No)
+- **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and ends cleanly (`pending - incomplete submission`: No)
+- **Topic Match & Fabrication Guard:** 
+  - Asked: Fluid Mechanics (Reynolds number derivation, $Re$, Darcy-Weisbach head loss $h_f$, $Q$, pumping power).
+  - Answer: Derives Reynolds criterion, calculates $Re = 2\times 10^5$ (turbulent), $h_f = 8.155\text{ m}$, $Q = 0.0157\text{ m}^3/\text{s}$, and $P = 1.257\text{ kW}$.
+  - Match = Yes (`off_topic`: No).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Paper II, Section A (Fluid Mechanics & Pipe Flow)
+- **Topic:** Internal Incompressible Pipe Flow (Reynolds criterion, $Re$, Darcy-Weisbach head loss, Volume Flow Rate, Pumping Power)
+- **Total Marks:** `20M`
+- **Sub-Parts:** Derivation of Reynolds criterion, $Re$ calculation + flow regime, Head loss $h_f$, Volume flow rate $Q$, Pumping power $P$.
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - Candidate provides neat step-by-step calculations with explicit SI units. 
+  - *Missing Element:* The prompt explicitly requests to **"Derive the Reynolds criterion"**, which the candidate omitted (jumped straight to the formula $Re = \rhoVD/\mu$). This triggers **Guardrail #2 (Omitted Sub-Part)** and **Guardrail #5 (Missing Derivation Proof)**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.0 / 20.0` *(Tier 4 Good / Capped due to omitted derivation)*
+- **Breakdown:** Setup & Governing Equations: `3.0/4.0` | Numerical Computation & SI Units: `4.0/4.0` | Reynolds Criterion Derivation: `1.0/4.0` | Flow Regime, Head Loss & Pumping Power Verification: `6.0/8.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Skipped Intermediate Derivation Step]`, `[Missing FBD / CV Sketch]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Reynolds Criterion Derivation (`1.0/4.0`):**
+   - *Critique:* The prompt specifically asked to **derive** the Reynolds criterion. The candidate wrote the definition $Re = \rhoVD/\mu$ directly without showing dimensional homogeneity or Reynolds' pipe-flow experiment / Navier-Stokes non-dimensionalization (scaling inertia forces $\rho (V \cdot \nabla) V$ vs viscous forces $\mu \nabla^2 V$).
+2. **Reynolds Number & Regime (`3.5/4.0`):**
+   - $Re = \frac{1000 \times 2.0 \times 0.10}{10^{-3}} = 200,000 = 2.0 \times 10^5$. Correctly identifies $Re > 4000 \implies$ fully turbulent flow.
+3. **Darcy-Weisbach Head Loss (`4.0/4.0`):**
+   - $h_f = 0.02 \times \left(\frac{200}{0.10}\right) \times \left(\frac{2^2}{2 \times 9.81}\right) = 40 \times 0.20387 = 8.155\text{ m}$. Exact and verified.
+4. **Volume Flow Rate & Pumping Power (`4.0/4.0`):**
+   - $Q = \frac{\pi}{4}(0.10)^2(2.0) = 0.015708\text{ m}^3/\text{s}$.
+   - $P = \rho g Q h_f = 1000 \times 9.81 \times 0.015708 \times 8.155 = 1256.64\text{ W} = 1.257\text{ kW}$. Exact and verified.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To earn full marks (`20/20`), the candidate must include the **Reynolds Criterion Derivation**:
+- **Dimensional Analysis (Buckingham $\Pi$ Theorem) or Navier-Stokes Scaling:**
+  - Navier-Stokes momentum equation per unit volume:
+    $$\rho \left(\frac{\partial \mathbf{V}}{\partial t} + (\mathbf{V}\cdot\nabla)\mathbf{V}\right) = -\nabla p + \mu \nabla^2 \mathbf{V} + \rho\mathbf{g}$$
+  - Non-dimensionalizing variables using characteristic length $D$, velocity $V$, pressure $\rho V^2$:
+    $$\text{Inertia force scale} \sim \frac{\rho V^2}{D}, \quad \text{Viscous force scale} \sim \frac{\mu V}{D^2}$$
+  - Taking the ratio of inertia forces to viscous forces yields the dimensionless Reynolds number:
+    $$Re = \frac{\text{Inertia Forces}}{\text{Viscous Forces}} = \frac{\rho V^2 / D}{\mu V / D^2} = \frac{\rho V D}{\mu} = \frac{V D}{\nu}$$
+  - Physical significance: Determines transition from laminar to turbulent flow in internal pipe flow ($Re_{\text{crit}} \approx 2300$, fully turbulent for $Re > 4000$).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - **Never skip explicit derivations:** When a question asks to *derive* a criterion ($Re$), provide the fundamental N-S scaling or Buckingham $\Pi$ analysis before substituting numbers.
+   - **Include flow schematics:** Sketch the horizontal pipe control volume showing pressure drop $\Delta p = \rho g h_f$ and velocity profile.
+   - **State assumptions clearly:** Incompressible, steady, fully developed turbulent flow, constant friction factor $f = 0.02$.
+2. **Full-Marks Blueprint:** Derivation of $Re$ (`4M`) + $Re$ calculation & regime justification (`4M`) + Darcy-Weisbach head loss calculation (`4M`) + $Q$ & $P$ accounting (`4M`) + system diagram & units (`4M`).
+3. **5-Min Drill (Reynolds Derivation):** Practice writing the Navier-Stokes viscous-to-inertial scaling ratio in under 90 seconds.
+
+---
+
+JSON Math Check: Final_Score=14.0, Max=20 -> target_r=(14.0/20)*4 = 2.80
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

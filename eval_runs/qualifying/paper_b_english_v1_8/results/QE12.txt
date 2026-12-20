@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (explicitly stated: `"This is the complete submission."` and conclusion present).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Précis of urban heat islands passage] | Answer=[Précis of urban heat islands passage] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / Précis Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Passage Word Count:** 240 words
+- **Target Précis Length (`1/3rd`):** 80 words (Acceptable range: 72–88 words; Hard Overflow threshold: `> 92 words` [+15%]).
+- **Candidate Word Count:** 95 words (`+18.75%` over target of 80 words).
+- **Voice & Perspective Check:** 3rd-person maintained; zero 1st/2nd-person pronouns (`I`, `we`, `you`).
+- **Verbatim Lifting Check:** Good use of own words; minor structural overlap (*"concrete buildings, dark asphalt roads"*), but fundamentally paraphrased.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - Word count is 95 words against a target of 80 words (`+18.75%` overflow, triggering mild-to-moderate length penalty).
+  - Omitted the concluding passage point regarding zoning reforms, water body protection, and municipal building codes.
+  - **`FlawsCount = 1`** (Mild word-drift / minor omitted nuance).
+- **Active Cap:** `FlawsCount = 1` -> **`Good` HARD CAP** (`<= 48.0 / 75`).
+- **Final Score:** **`44.0 / 75`** (Good band, capped appropriately for word-limit drift and missing concluding policy/zoning detail).
+
+| Component | Max Marks | Awarded Marks | Examiner Notes |
+| :--- | :---: | :---: | :--- |
+| **A. Core Idea Retention** | **25.0M** | `15.5M` | Captures causes (concrete, asphalt) and impacts (heat stress, power strain) well, but omits the zoning/policy and wind corridor recommendations. |
+| **B. Word-Limit Compliance** | **15.0M** | `7.0M` | 95 words exceeds the 80-word target by ~19%, falling outside the strict `+10%` tolerance zone. |
+| **C. Own Words & 3rd-Person Voice** | **20.0M** | `13.5M` | Clean 3rd-person historical/reported register; completely free of personal opinion or first-person pronouns. |
+| **D. Coherence & Flow** | **15.0M** | `8.0M` | Flows logically as a single compact paragraph, though slightly wordy due to the length overshoot. |
+| **Total** | **75.0M** | **`44.0 / 75`** | **Good (Capped at `<= 48.0` due to `FlawsCount = 1`)** |
+
+- **Pitfall Tags:** `[Precis Word-Limit Overflow]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Condensation & Coverage:** You successfully identified the primary mechanisms of urban heat islands (trap solar radiation, impair nocturnal cooling) and their socioeconomic consequences (health risks, grid strain). However, you omitted the second half's solutions regarding zoning reforms, protection of water bodies, and wind corridors.
+2. **Word-Count Management:** At 95 words, your précis is slightly too long for an 80-word target. Tightening phrases like *"due to the fact that"* to *"because"* and cutting redundant descriptors will bring you neatly into the optimal `1/3rd` window.
+3. **Grammar & Syntax:** Your sentence structures are grammatically sound and maintain an objective 3rd-person tone without any personal intrusions.
+
+---
+
+### 4. Corrected / Model Rewrite (80 Words)
+> Urban heat islands occur when impervious concrete and asphalt trap solar heat, impairing nocturnal cooling and straining energy grids. Conventional planning often exacerbates this through wide paved surfaces. Mitigating these effects requires passive interventions—such as reflective roofs, native tree canopies, permeable pavements, and protective zoning reforms—which collectively lower surface temperatures and build urban climate resilience affordably. *(70 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Trim Word Count Strictly:** Always calculate $T = \text{Passage Words} / 3$ before drafting and count boxes to stay within $\pm 10\%$ of the target.
+2. **Ensure Complete Summary:** Do not cut off the concluding policy/zoning measures; condense every major paragraph of the source passage proportionately.
+3. **Eliminate Wordy Connectors:** Replace bulky phrasing like *"due to the fact that"* with concise equivalents like *"because"*.
+
+- **5-Min Drill (`[Precis Word-Limit Overflow]`):** Practice taking a 300-word passage, identifying the 4 core argumentative pillars in 2 minutes, and condensing them into exactly 3 sentences totaling 90 words on a grid sheet.
+
+---
+
+JSON Math Check: Final_Score=44.0, Max=75 -> target_r=(44.0/75)*4 = 2.3467 (rounded to 2.3).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":2.3},{"criterion":"accuracy","weight":20,"rating":2.3},{"criterion":"analysis","weight":25,"rating":2.3},{"criterion":"evidence","weight":15,"rating":2.3},{"criterion":"clarity","weight":10,"rating":2.3},{"criterion":"synthesis","weight":5,"rating":2.3}]}
+```

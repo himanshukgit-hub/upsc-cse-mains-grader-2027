@@ -1,0 +1,55 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Pass`).
+2. **Question Available (`unresolved - missing question`):** No (`Pass`).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a = Yes`, `Pass`).
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+   - **Asked:** Civil Engineering Paper II — Environmental Engineering: BOD reaction kinetics & Activated Sludge Process (ASP) aeration tank design (`6 MLD`, `BOD_5 = 175 mg/L`, `F/M = 0.35/day`).
+   - **Answer:** Essay on India's Monetary Policy Committee (MPC), repo rate, and inflation targeting framework (GS-III Economics).
+   - **Match = No.** (Completely off-subject script: Economics script submitted for a Civil Engineering Optional design prompt).
+   - **Action:** Trigger **Off-Topic / Zero Band**, skip steps 1–5, award `0.0 / 15`, and emit ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II — Section B (Environmental Engineering)
+- **Topic:** Activated Sludge Process (ASP) Design & BOD Kinetics
+- **Marks:** `15M`
+- **Candidate Status:** Submitted an unrelated General Studies (Economics) response regarding the Monetary Policy Committee (MPC).
+- **Audit:** Zero technical overlap with environmental engineering, wastewater treatment, BOD kinetics, or ASP tank sizing formulas.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic Tier)*
+- **Breakdown:** `0 / 15`
+- **Tags (`03`):** `[Off-Topic / Zero]`, `[Directive Misread]`
+
+### 3. Step-by-Step Verification & Critique
+- The candidate completely misread or swapped the examination script, answering an Economics / GS-III monetary policy prompt instead of the assigned Civil Engineering environmental design question.
+- No equations for BOD kinetics ($BOD_t = L_0(1 - 10^{-k_D t})$) or ASP parameters ($V = \frac{Q S_0}{(F/M) X}$) are present.
+
+### 4. Exact Correct Derivation / Code Checks (Reference Solution)
+1. **BOD Reaction Kinetics:**
+   - First-stage carbonaceous BOD exertion follows the monomolecular depletion equation: $\frac{dL_t}{dt} = -K_D L_t \implies L_t = L_0 10^{-k_D t}$ (where base-10 $k_D \approx 0.1\text{ d}^{-1}$ at $20^\circ\text{C}$).
+   - Temperature correction via van 't Hoff–Arrhenius relationship: $k_T = k_{20}(1.047)^{T-20}$.
+2. **ASP Aeration Tank Design:**
+   - **Given Data:** $Q = 6\text{ MLD} = 6000\text{ m}^3/\text{d}$, $S_0 = 175\text{ mg/L} = 175\text{ g/m}^3$, $F/M = 0.35\text{ d}^{-1}$.
+   - Assume MLSS concentration $X = 2000\text{ mg/L} = 2000\text{ g/m}^3$ (typical range $2000\text{--}4000\text{ mg/L}$).
+   - **Aeration Volume ($V$):**
+     $$\frac{F}{M} = \frac{Q S_0}{V X} \implies V = \frac{Q S_0}{(F/M) X} = \frac{6000\text{ m}^3/\text{d} \times 175\text{ g/m}^3}{0.35\text{ d}^{-1} \times 2000\text{ g/m}^3} = \frac{1,050,000}{700} = 1500\text{ m}^3$$
+   - **Hydraulic Retention Time (HRT, $\theta$):**
+     $$\theta = \frac{V}{Q} = \frac{1500\text{ m}^3}{6000\text{ m}^3/\text{d}} = 0.25\text{ days} = 6\text{ hours}$$
+   - **Volumetric BOD Loading:**
+     $$\text{VL} = \frac{Q S_0}{V} = \frac{6000 \times 175}{1500} = 700\text{ g } \text{BOD}_5/\text{m}^3\text{-d} = 0.7\text{ kg/m}^3\text{-d}$$ (checks out within standard conventional ASP range $0.3\text{--}0.6$ to $1.0$).
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Verify question paper numbering before writing answers to prevent cross-subject script substitution.
+  2. Memorize standard ASP design parameters ($F/M = 0.2\text{--}0.5\text{ d}^{-1}$, MLSS $X = 2000\text{--}4000\text{ mg/L}$, HRT $4\text{--}8\text{ h}$).
+  3. Clearly state base-10 vs base-$e$ convention when applying BOD rate constants.
+- **Full-Marks Blueprint:** Define BOD kinetics explicitly $\to$ compute daily organic load $Q S_0$ $\to$ apply $F/M$ loading formula to find tank volume $V$ $\to$ calculate HRT and volumetric loading rate $\to$ state CPHEEO/IS standards and box final volume.
+- **5-Min Drill:** Practice rapid unit conversions from `MLD` and `mg/L` to `m^3/d` and `g/m^3` to prevent order-of-magnitude errors in design problems.
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.00
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.00},{"criterion":"accuracy","weight":20,"rating":0.00},{"criterion":"analysis","weight":25,"rating":0.00},{"criterion":"evidence","weight":15,"rating":0.00},{"criterion":"clarity","weight":10,"rating":0.00},{"criterion":"synthesis","weight":5,"rating":0.00}]}
+```

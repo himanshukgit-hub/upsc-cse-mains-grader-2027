@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्कैन/पाठ्य इनपुट स्पष्ट है। `No` (स्पष्ट इनपुट)।
+2. **Question Available:** प्रश्न संख्या 6b (15 अंक) स्पष्ट रूप से उपलब्ध है। `No`.
+3. **Complete Submission:** इनपुट में `"This is the complete submission."` स्पष्ट रूप से दिया गया है और उत्तर संरचित है। `3a: Yes`, `3b: Yes`.
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked = तुल्यकालिक जनित्र (Synchronous Generator) E_f, delta व विनियमन गणना` 
+   - `Answer = E_f,ph, E_f,L व % विनियमन की सही गणना; फेजर आरेख और शक्ति कोण delta छोड़ा गया है`
+   - `Match = Yes`
+   - **गार्डरेल जाँच:** अभ्यर्थी ने मूल समीकरण $E_f = V_{ph} + j I_a X_s$ का सही प्रयोग किया है और मान सटीक निकाले हैं, परंतु निर्देशानुसार **शक्ति कोण $\delta$** और **फेजर आरेख** छोड़ दिए गए हैं। अतः **गार्डरेल #2 (`[Omitted Sub-Part]`)** और **गार्डरेल #4 (`[Missing Diagram / Sub-Part]`)** लागू होते हैं। 
+   - **कैप (Cap):** 15M प्रश्न हेतु उप-भाग छूटने पर अधिकतम कैप **`<= 7.5/15`** (या यदि आंशिक व्युत्पत्ति अच्छी हो तो Tier 3 partial credit के साथ संयोजित)। यहाँ अभ्यर्थी ने $\delta$ की गणना नहीं की है, अतः स्कोर **`7.5 / 15`** पर सीमित होगा।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** विद्युत अभियांत्रिकी प्रश्नपत्र I (खंड B — ऊर्जा रूपांतरण / विद्युत मशीनें)
+- **विषय:** तुल्यकालिक जनित्र (Synchronous Generator / Cylindrical Rotor)
+- **कुल अंक:** 15 अंक (`15M`)
+- **उप-भाग स्थिति:** $E_{f,ph}, E_{f,L}$, % विनियमन सही निकाले गए हैं; किंतु **शक्ति कोण $\delta = \tan^{-1}\left(\frac{I_a X_s \cos\phi}{V_{ph} + I_a X_s \sin\phi}\right)$** और **फेजर आरेख** पूरी तरह छोड़े गए हैं।
+- **मात्रक एवं प्रस्तुति:** SI मात्रक ($\text{V}, \text{kV}, \text{A}, \Omega, \%$) सही लिखे गए हैं और अंतिम उत्तर बॉक्स में हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं टैग
+- **Final Score:** **`7.5 / 15`** *(Tier 3: Partial Credit with Sub-Part Omission Cap)*
+- **Breakdown:** 
+  - मांग एवं विधि (Demand & Method): `3.0 / 4.0`
+  - संख्यात्मक सटीकता (Numerical Accuracy): `2.5 / 4.0`
+  - विश्लेषण एवं उप-भाग पूर्णता (Analysis & Sub-Part Completion): `1.0 / 4.0` (डेल्टा व फेजर छूटे)
+  - प्रस्तुति, मात्रक एवं आरेख (Presentation & Units): `1.0 / 3.0`
+- **Active Cap Applied:** `[Omitted Sub-Part / Missing Diagram]` $\rightarrow$ अधिकतम कैप `<= 7.5 / 15`।
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Phasor Diagram]`, `[Missing Delta Calculation]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **फेज वोल्टेज एवं आर्मेचर धारा:**
+   - $V_{ph} = \frac{11000}{\sqrt{3}} = 6350.85\text{ V}$ (सत्य)
+   - $I_a = \frac{10 \times 10^6}{\sqrt{3} \times 11000} = 524.86\text{ A}$ (सत्य)
+2. **प्रेरित EMF ($E_f$):**
+   - वास्तविक भाग $= 6350.85 + (524.86 \times 10 \times 0.6) = 9500.04\text{ V}$
+   - काल्पनिक भाग $= 524.86 \times 10 \times 0.8 = 4198.91\text{ V}$
+   - $|E_{f,ph}| = \sqrt{9500.04^2 + 4198.91^2} = 10386.60\text{ V} \approx 10.39\text{ kV}$ (सत्य)
+   - $E_{f,L} = \sqrt{3} \times 10386.60 = 17990.12\text{ V} \approx 17.99\text{ kV}$ (सत्य)
+3. **वोल्टेज विनियमन (% Regulation):**
+   - $\text{VR} = \frac{10386.60 - 6350.85}{6350.85} \times 100 = 63.55\%$ (सत्य)
+4. **छूटे हुए भाग (Omissions):**
+   - शक्ति कोण $\delta = \angle E_f - \angle V_ph = \tan^{-1}\left(\frac{4198.91}{9500.04}\right) \approx 23.83^\circ$ नहीं निकाला गया।
+   - पश्चगामी pf हेतु फेजर आरेख ($V_{ph}, I_a, I_a X_s, E_f$ दर्शाते हुए) नहीं बनाया गया।
+
+---
+
+### 4. सटीक व्युत्पत्ति एवं पूर्ण हल
+यदि शक्ति कोण $\delta$ और फेजर आरेख भी जोड़े जाएं तो पूर्ण हल इस प्रकार होगा:
+- **शक्ति कोण ($\delta$):**
+  $$\delta = \tan^{-1}\left( \frac{I_a X_s \cos\phi}{V_{ph} + I_a X_s \sin\phi} \right) = \tan^{-1}\left( \frac{4198.91}{9500.04} \right) = 23.83^\circ$$
+- **फेजर आरेख:**
+  संदर्भ अक्ष पर $V_{ph} \angle 0^\circ$, इससे $\phi = 36.87^\circ$ पश्चगामी पर $I_a$, $I_a X_s$ धारा के लंबवत ($\theta = 90^\circ - \phi$), और परिणामी सदिश $E_f = V_{ph} + jI_a X_s$ जिसका कोण $\delta = 23.83^\circ$ है।
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका एवं अभ्यास
+1. **सुधार (Improvement):** संख्यात्मक प्रश्नों में यदि 'शक्ति कोण ($\delta$)' या 'फेजर आरेख' का उल्लेख प्रश्न में हो या न हो, उसे हमेशा हल करें क्योंकि यह तुल्यकालिक मशीनों के मूल्यांकन का अनिवार्य हिस्सा है।
+2. **खाका (Blueprint):** 
+   - चरण 1: $V_{ph}$ और $I_a$ की गणना (मात्रक सहित)।
+   - चरण 2: फेजर समीकरण $E_f = V_{ph} \angle 0^\circ + I_a \angle -\phi \cdot jX_s$ लिखना।
+   - चरण 3: $E_{f,ph}, E_{f,L}, \delta$ और % विनियमन निकालना।
+   - चरण 4: स्पष्ट फेजर आरेख बनाना।
+3. **5-मिनट अभ्यास (Practice):** एक $6.6\text{ kV}$, $5\text{ MVA}$ तुल्यकालिक जनित्र ($X_s = 8\,\Omega$) के लिए $0.8$ अग्रगामी (leading) pf पर $E_f$ और $\delta$ ज्ञात करें।
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

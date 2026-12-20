@@ -1,0 +1,78 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`Pass`).
+2. **Question Available:** Prompt contains full question text (`Pass`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and ends cleanly (`Pass`).
+4. **Topic Match & Fabrication Guard:**
+   - **Asked:** Randomized Block Design (RBD) linear model, sum of squares partitioning, degrees of freedom, and F-test for treatment equality.
+   - **Answer:** Writes an RBD model, partitions sum of squares, states degrees of freedom, and writes an F-test.
+   - **Match:** `Yes`. 
+   - **Fabrication/Conceptual Audit:** The candidate's submission contains multiple fatal conceptual and structural errors characteristic of Tier 1 / Tier 2 mock scripts:
+     - Includes a block-treatment interaction term $(\alpha\beta)_{ij}$ in a single-observation-per-cell RBD (where interaction is completely *aliased* with experimental error and cannot be estimated).
+     - Incorrectly writes the sum of squares partition as $SST = SSB + SSTr - SSE$ (introducing a negative sign and subtracting error).
+     - Wrong degrees of freedom: $df(\text{Blocks}) = b$ (instead of $b-1$), $df(\text{Treatments}) = v$ (instead of $v-1$), and $df(\text{Error}) = bv - b - v$ (instead of $(b-1)(v-1)$), with total $bv$ (instead of $bv-1$).
+     - Inverts the F-ratio as $F = MSE / MSTr$ instead of $F = MSTr / MSE$.
+   - **Guardrail #1 Applied:** Because the candidate addresses the correct topic (RBD) but exhibits severe conceptual fabrications and inverted statistics ($\text{Match=Yes}$), this script must be scored under **Tier 1 / Tier 2** rather than `0.0`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Optional Paper II, Section A
+- **Topic:** Design of Experiments (DOE) — Randomized Block Design (RBD)
+- **Marks:** 15 Marks
+- **Sub-Parts:** Linear model, Sum of Squares partition, Degrees of freedom, F-test for treatment equality.
+- **Audit:** The candidate's response fails standard ANOVA partitioning rules, degrees of freedom accounting, and variance ratio testing. No structured ANOVA table was provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **3.0 / 15** 
+- **Breakdown:** 
+  - Model Setup & Intent: `1.5 / 5.0` (Correctly identifies $b$ blocks and $v$ treatments but erroneously adds an unestimable interaction term).
+  - Sum of Squares & Degrees of Freedom: `0.5 / 5.0` (Incorrect partitioning formula and all degrees of freedom counts wrong).
+  - F-Test & Decision Rule: `1.0 / 5.0` (Mentions testing treatment equality and comparing with tabulated F, but inverts the F-ratio as $MSE/MSTr$).
+- **Pitfall Tags:** 
+  - `[Fatal Conceptual / Fabricated Theorem]` (Inverting F-ratio, adding interaction to single-observation RBD).
+  - `[Wrong df]` ($b, v, bv - b - v$ instead of $b-1, v-1, (b-1)(v-1)$).
+  - `[Missing Table]` (Failure to provide the standard ANOVA table structure).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Linear Model:** The candidate writes $y_{ij} = \mu + \alpha_i + \beta_j + (\alpha\beta)_{ij} + e_{ij}$. In an RBD with *one observation per cell*, the degrees of freedom are $bv - 1$. There are $b$ block parameters and $v$ treatment parameters. The remaining $bv - b - v + 1 = (b-1)(v-1)$ degrees of freedom are pooled into error. Because there is only one observation per cell, **interaction $(\alpha\beta)_{ij}$ and experimental error $e_{ij}$ cannot be separated**; including $(\alpha\beta)_{ij}$ makes the model over-parameterized and non-identifiable. The correct model has no interaction term: $y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij}$.
+2. **Sum of Squares Partition:** The candidate writes $SST = SSB + SSTr - SSE$. This violates basic orthogonal sum of squares partitioning. The correct partition is $SST = SSB + SSTr + SSE$, where total variation is the sum of block sum of squares, treatment sum of squares, and error sum of squares.
+3. **Degrees of Freedom:** The candidate states $df(\text{Blocks}) = b$, $df(\text{Treatments}) = v$, and $df(\text{Error}) = bv - b - v$, with total $bv$. The correct values are $b-1$ for blocks, $v-1$ for treatments, $(b-1)(v-1)$ for error, and $bv-1$ for total.
+4. **F-Test:** The candidate computes $F = MSE / MSTr$. An F-test for treatment equality tests whether treatment means are equal by comparing treatment variance to error variance; hence, the correct ratio is $F = MSTr / MSE$ (where $MSTr = SSTr / (v-1)$ and $MSE = SSE / [(b-1)(v-1)]$), which follows an $F_{v-1, (b-1)(v-1)}$ distribution under $H_0$. Inverting it tests the null hypothesis that treatments have *zero* variance relative to error in the wrong tail.
+
+---
+
+### 4. Exact Derivation / Corrected Theory
+For an RBD with $v$ treatments and $b$ blocks (one observation per cell):
+1. **Correct Linear Model:**
+   $$y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij}, \quad i = 1, \dots, v; \;\; j = 1, \dots, b$$
+   where $\mu$ is overall mean, $\tau_i$ is the $i$-th treatment effect ($\sum \tau_i = 0$), $\beta_j$ is the $j$-th block effect ($\sum \beta_j = 0$), and $\varepsilon_{ij} \sim i.i.d. N(0, \sigma^2)$.
+2. **Sum of Squares Partition:**
+   $$SST = SSTr + SSB + SSE$$
+   where:
+   - $SST = \sum_{i=1}^v \sum_{j=1}^b (y_{ij} - \bar{y}_{..})^2 \quad [df = bv - 1]$
+   - $SSTr = b \sum_{i=1}^v (\bar{y}_{i.} - \bar{y}_{..})^2 \quad [df = v - 1]$
+   - $SSB = v \sum_{j=1}^b (\bar{y}_{.j} - \bar{y}_{..})^2 \quad [df = b - 1]$
+   - $SSE = \sum_{i=1}^v \sum_{j=1}^b (y_{ij} - \bar{y}_{i.} - \bar{y}_{.j} + \bar{y}_{..})^2 \quad [df = (b-1)(v-1)]$
+3. **ANOVA Table & F-Test:**
+   - Test $H_0: \tau_1 = \tau_2 = \dots = \tau_v = 0$ vs $H_1: \text{at least one } \tau_i \neq 0$.
+   - Test Statistic: 
+     $$F = \frac{MSTr}{MSE} = \frac{SSTr / (v-1)}{SSE / [(b-1)(v-1)]}$$
+   - Decision Rule: Reject $H_0$ at significance level $\alpha$ if $F > F_{\alpha; \, v-1, \, (b-1)(v-1)}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never include interaction $(\alpha\beta)_{ij}$ in single-observation RBD models; degrees of freedom are exhausted, requiring interaction to be assumed zero and pooled into error.
+  2. Always use additive sum of squares ($SST = SSTr + SSB + SSE$), never subtract error.
+  3. Form the F-ratio with treatment mean square in the numerator and error mean square in the denominator ($MSTr / MSE$).
+- **Full-Marks Blueprint:** Define model -> state constraints ($\sum \tau_i = 0, \sum \beta_j = 0$) -> write SS partition and exact algebraic formulas -> construct the 5-column ANOVA table (Source, df, SS, MS, F) -> state exact $F$ distribution with degrees of freedom.
+- **Next-Attempt Drill (5 Min):** Re-derive the expected mean squares $E[MSTr]$ and $E[MSE]$ under the RBD fixed-effects model to prove algebraically why $F = MSTr / MSE$ is the exact valid test statistic.
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.40},{"criterion":"analysis","weight":25,"rating":0.40},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

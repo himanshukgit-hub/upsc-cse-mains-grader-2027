@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Typed submission, perfectly legible).
+2. **Question Available:** Yes (Question text explicitly provided).
+3. **Complete Submission:** Yes (Prompt states `"This is the complete submission."` and conclusion is complete).
+4. **Topic Match:** Yes (`Asked = Cournot's duopoly model | Answer = Cournot duopoly model | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Economics Optional Paper I, Section A (Advanced Micro Economics).
+- **Topic:** Cournot Duopoly Model of Oligopoly.
+- **Marks/Word Limit:** `10M / 150 words`.
+- **Directive:** Explain.
+- **Sub-Parts:** 1 main descriptive/analytical part (Assumptions, Reaction Functions, Cournot-Nash Equilibrium determination, Output/Price outcomes).
+- **Diagram/Equation Audit:** Missing explicit reaction function equations and graphical derivation ($R_1, R_2$ curves intersecting). Text describes the mechanism cleanly but omits the algebraic formulation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Interview-Grade)*
+- **Breakdown:** 
+  - Demand & Structure: `1.5/2.5`
+  - Accuracy & Equations: `1.0/2.0`
+  - Analytical Rigor: `1.5/2.5`
+  - Economic Terminology: `1.0/1.5`
+  - Clarity & Precision: `1.0/1.5`
+- **Tags:** `[Missing Diagram / Equation]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening hook. Citing Augustin Cournot (1838) and the classic mineral water spring example establishes immediate academic authority within the prescribed word limit (`~150 words`).
+- **Body & Mechanism:** The candidate correctly identifies the core behavioral assumption: simultaneous quantity setting where each firm treats its rival's output as given (Cournot variation expectation $\frac{dq_j}{dq_i} = 0$). The mention of reaction function intersection leading to Cournot-Nash equilibrium is accurate.
+- **Equilibrium Outcomes:** The candidate correctly notes that price lies above marginal cost and below the monopoly level. However, stating *"each firm produces one-third of the competitive output (total industry output equals two-thirds of competitive supply)"* is slightly imprecise without stating the linear demand assumption ($P = a - b(q_1 + q_2)$) from which $q_1 = q_2 = \frac{a-c}{3b}$ is derived.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Algebraic Reaction Function:** Explicitly writing $q_1 = \frac{a - c - bq_2}{2b}$ demonstrates microeconomic rigor.
+2. **Comparison with Bertrand / Stackelberg:** A single concluding sentence contrasting Cournot output ($\frac{2}{3}$) with Collusion/Monopoly ($\frac{1}{2}$) and Bertrand ($1$) anchors the comparative static insight.
+3. **Stability Condition:** Mentioning the stability requirement of reaction functions (slope condition $|\frac{dq_1}{dq_2}| < |\frac{dq_2}{dq_1}|$ or Marshallian/Walrasian stability).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Write out the basic linear inverse demand function $P = a - bQ$ and profit maximization condition $\frac{\partial \pi_1}{\partial q_1} = 0$.
+  2. State the explicit reaction function equations for both firms.
+  3. Include a micro-sketch of the reaction curves $R_1(q_2)$ and $R_2(q_1)$ intersecting at the Cournot-Nash point $E$.
+
+- **Topper Skeleton (150w):**
+  - *Assumptions:* Homogeneous product, simultaneous quantity choice, zero/constant MC.
+  - *Reaction Function:* Firm 1 maximizes $\pi_1 = [a - b(q_1+q_2)]q_1 - cq_1 \implies R_1: q_1 = \frac{a-c-bq_2}{2b}$.
+  - *Equilibrium:* Symmetry yields $q_1 = q_2 = \frac{a-c}{3b}$, Total $Q^* = \frac{2(a-c)}{3b}$, $P^* = \frac{a+2c}{3}$.
+  - *Critique:* Assumes static adjustment; superseded by Stackelberg (sequential) or Bertrand (price competition).
+
+- **Next-Attempt Drill (5 Min):** Practice deriving Cournot reaction functions and drawing intersecting linear reaction curves with clearly labelled axes ($q_1$ vs $q_2$) from memory.
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

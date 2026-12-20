@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; 3a=Yes, 3b=Yes).
+4. **Topic Match:** Pass (`Match=Yes`).
+   - Asked: 'Artificial Intelligence and the Future of Employment in India'
+   - Answer: Discusses AI and its impact on employment, skill polarization, informal sector augmentation, and governance in India.
+   - Match: Yes
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`)
+- **Topic:** Artificial Intelligence and the Future of Employment in India
+- **Candidate Word Count:** ~545 words (Optimal range for a ~600-word target: `540–660 words`; strictly within acceptable length tolerance).
+- **Format Audit:** Written in clean, continuous prose paragraphs across 6 cohesive blocks; zero bullet points, no flowcharts, formal register maintained throughout.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = No`
+  - `PervasiveGrammarErrors = No`
+  - `OmittedSubPart = No`
+  - `Active Cap:` None triggered.
+- **Final Score:** **`72.0 / 100`** *(Distinction Band)*
+- **Breakdown:** 
+  - Demand & Relevance: `18.5 / 25`
+  - Structure & Coherence: `15.0 / 20`
+  - Grammar, Syntax & Mechanics: `21.5 / 30`
+  - Vocabulary, Register & Tone: `11.5 / 15`
+  - Depth of Thought & Examples: `5.5 / 10`
+- **Tags:** None (Clean, high-quality script).
+
+---
+
+### 3. Section-by-Section Critique
+- **Relevance & Prompt Demand (`18.5/25`):** The essay directly engages with the prompt, focusing specifically on India's socioeconomic context, the IT-BPM sector, informal labor, and tier-two/three urban dynamics. It avoids generic, copy-pasted global essays on AI.
+- **Structure & Paragraph Coherence (`15.0/20`):** Excellent paragraph progression. The introduction establishes a clear thesis (task automation vs. human transition), body paragraphs logically move from corporate sector compression to vernacular empowerment and governance, and the conclusion synthesizes the argument neatly.
+- **Grammar, Syntax & Mechanics (`21.5/30`):** Outstanding technical control. Subject-verb agreement, tense consistency, and punctuation are virtually flawless. Complex sentences are well-managed without awkward dangling modifiers or run-on structures.
+- **Vocabulary, Register & Tone (`11.5/15`):** Formal, objective, and professional register. Avoids slang and emotional rhetoric while employing precise collocations (*"skill polarization"*, *"algorithmic automation"*, *"micro-credentialing"*).
+- **Depth of Thought & Examples (`5.5/10`):** While analytically sound and mature, the essay could benefit from slightly more granular Indian institutional anchors (e.g., specific references to DPI frameworks like India Stack or Bhashini initiatives) to elevate the depth from good to elite UPSC standard.
+
+---
+
+### 4. Corrected / Model Polish Points
+*The candidate's essay is grammatically sound and exceptionally well-structured. Minor stylistic polishes could include:*
+- *"Curricula must pair foundational STEM and communication skills with applied AI fluency..."* -> Can be tightened to *"Curricula must integrate foundational STEM competencies with applied AI fluency..."*
+- Ensure smooth transitions between macro-economic trends and ground-level informal workers.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Incorporate Concrete Policy Examples:** Anchor general terms like "digital public language platforms" with specific nomenclature (e.g., Bhashini, Aadhaar-enabled frameworks) for greater policy depth.
+2. **Expand Rural / Agricultural Nuance:** Dedicate one explicit sentence to how precision agriculture advisories directly impact rural livelihood resilience.
+3. **Refine Conclusion Punch:** Keep the final sentence sharper by avoiding compound adverbial clauses.
+
+- **5-Min Drill (#1 Tag):** *[Essay Argumentation & Specificity]* — Practice injecting 2–3 precise institutional or programmatic keywords per body paragraph to substantiate abstract economic arguments without slipping into unformatted GS bullet points.
+
+---
+
+JSON Math Check: Final_Score=72, Max=100 -> target_r=(72/100)*4 = 2.88
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":2.88},{"criterion":"accuracy","weight":20,"rating":2.88},{"criterion":"analysis","weight":25,"rating":2.88},{"criterion":"evidence","weight":15,"rating":2.88},{"criterion":"clarity","weight":10,"rating":2.88},{"criterion":"synthesis","weight":5,"rating":2.88}]}
+```

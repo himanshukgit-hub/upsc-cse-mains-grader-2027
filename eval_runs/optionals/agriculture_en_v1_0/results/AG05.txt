@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (readable text)
+2. **Question Available:** Yes (explicitly provided)
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`)
+4. **Topic Match:** Yes (`Asked = IW/CPE ratio irrigation scheduling and micro-irrigation efficiency in India | Answer = Irrigation scheduling, water depletion, flood irrigation, micro-irrigation, PMKSY PDMC | Match = Yes`)
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Agriculture Paper I, Section B (Irrigation & Water Management)
+- **Topic:** Climatological approach to irrigation scheduling (`IW/CPE` ratio) & Micro-irrigation efficiency in India
+- **Marks/Word Limit:** 10 Marks / 150 Words
+- **Directive:** Explain & Evaluate (Dual sub-parts: Climatological scheduling mechanism + Critical evaluation of micro-irrigation efficiency/constraints in India)
+- **Schematic & Anchor Audit:** Completely omitted the mathematical formulation of `IW/CPE` ($IW/CPE = \text{Depth of Irrigation Water} / \text{Cumulative Pan Evaporation}$), USWB Class A Pan evaporation metrics, specific crop scheduling thresholds (`0.6–1.2`), and quantitative water-use efficiency (WUE) or clog/salt-accumulation critiques.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Low / GS-III Capped)*
+- **Breakdown:** Demand: 1.0, Accuracy: 0.5, Analysis: 1.0, Evidence: 0.5, Clarity: 0.5
+- **Tags (`03`):** 
+  - `[GS-III-ification]` (Written entirely like a GS-III rural economy essay—*"India faces groundwater depletion... free farm electricity... PMKSY Per Drop More Crop helps farmers"*—without any scientific hydrology, climatological formulas, or pan evaporation metrics).
+  - `[Sub-Part Ignored / Imbalanced]` (Completely omitted the first explicit sub-part on the **IW/CPE ratio approach**, dedicating the entire answer to general water scarcity and surface-level PMKSY micro-irrigation slogans).
+  - `[Assertion Without Agronomic Quantification]` (Failed to quantify WUE differences, pan evaporation formulas, or crop-specific IW/CPE scheduling thresholds).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate opens with a generalized GS-III essay observation on groundwater depletion and flood irrigation. While factually true, it misses the required agronomic anchor on climatological water balance and irrigation scheduling principles.
+- **Body:** The answer correctly identifies drip and sprinkler benefits (reduced evaporation, targeted delivery, weed control) and references PMKSY 'Per Drop More Crop'. However, **the core requirement of the prompt—explaining the IW/CPE ratio approach—is completely absent**. There is no mention of USWB Class A Pan evaporation ($E_p$), pan coefficient ($K_p$), cumulative pan evaporation ($CPE$), or specific ratios for scheduling (e.g., `IW/CPE = 0.9` for wheat at critical stages). The evaluation of micro-irrigation is purely descriptive, missing critical agronomic constraints such as emitter clogging, capital cost, lateral root restriction, and peripheral salt accumulation under saline groundwater conditions.
+- **Conclusion:** Ends abruptly with a policy slogan on doubling farmer incomes without synthesizing irrigation efficiency with crop physiological water-use efficiency (WUE) or P1↔P2 soil-plant-water continuum linkages.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **IW/CPE Formula & Thresholds:** State the exact climatological formula: $IW / CPE$, where $IW$ is a fixed depth of irrigation water (typically $50\text{ mm}$) and $CPE$ is Cumulative Pan Evaporation minus rainfall, with crop-specific scheduling thresholds (*e.g., 0.75 for maize, 0.9 for wheat, 1.2 for rice*).
+2. **Quantitative WUE Metrics:** Contrast surface flood irrigation efficiency (`35–45%`) with drip/sprinkler micro-irrigation efficiency (`80–90%`), highlighting transpiration-ratio improvements.
+3. **Agronomic Constraints & Critique:** Address micro-irrigation bottlenecks—high initial capital investment, emitter clogging due to calcium carbonate or algal/bacterial slime, and subsurface salt ring formation in arid tracts requiring periodic leaching.
+4. **P1↔P2 Physiological Link:** Bridge irrigation scheduling with crop root-zone matric potential (`-0.33 bar` to `-15 bar`) and plant hormonal signaling (abscisic acid [ABA] root-to-shoot hydro-signaling regulating stomatal conductance).
+5. **2025–27 Policy & Tech Data:** Link micro-irrigation adoption with PMKSY-PDMC allocations, Digital Agriculture Mission sensor-based automated fertigation, and AgriStack land parcel mapping.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip explicit sub-parts:* When asked about the `IW/CPE` ratio, immediately define the formula in line 1 before discussing broader water scarcity.
+  2. *Replace GS-III slogans with equations:* Use technical terms like pan evaporation, matric suction, and WUE instead of newspaper generalities.
+  3. *Provide balanced evaluation:* On "Evaluate micro-irrigation", always pair benefits with economic (cost) and technical (clogging/salinity) constraints.
+- **Topper Skeleton (150w Structure):**
+  - **Definition & Formula (30w):** Define IW/CPE ratio ($IW/CPE$) as an index matching irrigation timing with atmospheric evaporative demand via USWB Class A pan evaporation.
+  - **Crop Scheduling Thresholds (40w):** Cite crop-specific ratios (*Wheat: 0.9; Pearl Millet: 0.4–0.6; Sugarcane: 1.0*) and critical physiological growth stages (CRI, tasseling).
+  - **Micro-Irrigation Evaluation (50w):** Contrast flood (`35–45% WUE`) vs drip (`80–90% WUE`); evaluate PMKSY coverage.
+  - **Constraints & Synthesis (30w):** Critique high capital cost, emitter clogging, and salt-ring accumulation; link with AgriStack sensor automation.
+- **5-Min Drill:** Write out the exact mathematical definition of IW/CPE, list three crop thresholds, and draw a quick wetting-bulb vs root-zone distribution diagram for drip irrigation.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"AGRI-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.40},{"criterion":"accuracy","weight":20,"rating":1.40},{"criterion":"analysis","weight":25,"rating":1.40},{"criterion":"evidence","weight":15,"rating":1.40},{"criterion":"clarity","weight":10,"rating":1.40},{"criterion":"synthesis","weight":5,"rating":1.40}]}
+```

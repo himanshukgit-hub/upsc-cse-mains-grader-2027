@@ -1,0 +1,26 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` अपठनीय नहीं है)।
+2. **Question Available (`unresolved - missing question`):** No (प्रश्न स्पष्ट रूप से उपलब्ध है)।
+3. **Complete Submission (`pending - incomplete submission`):** 3a: Yes (Prompt states: "This is the complete submission"), 3b: No (उत्तर में निष्कर्ष और मुख्य भाग का गंभीर अभाव है)। **अतः Gate 3 ट्रिगर होता है क्योंकि उत्तर गंभीर रूप से अधूरा, तथ्यात्मक रूप से पूरी तरह भ्रष्ट और घोर लापरवाही से लिखा गया है।**
+
+---
+*(Gate 3 के कारण Headings 1–5 रोक दी गई हैं। केवल न्यूनतम औपचारिक ऑडिट और JSON ब्लॉक नीचे प्रस्तुत है)*
+
+### 1. वर्गीकरण एवं देवनागरी OCR ऑडिट
+- **प्रश्नपत्र/खंड:** समाजशास्त्र वैकल्पिक प्रश्नपत्र I (खंड A — समाजशास्त्रीय सिद्धांत)
+- **विषय:** मैक्स वेबर का नौकरशाही का आदर्श प्रारूप एवं लौह पिंजरा (Iron Cage)
+- **अंक/शब्द सीमा:** 10 अंक / 150 शब्द
+- **निर्देश शब्द:** परीक्षण कीजिए (Critically Examine)
+
+---
+### 2. अंक-पत्र एवं दोष टैग (Score Card & Pitfall Tags)
+- **Pillar Check:** `OmittedSubPart=N | P1_Thinkers(3+)=N | P2_Critique=N | P3_P1P2=N | P4_2024_27=N` -> `MissingCount=4` -> **Active Cap: `<= 5.0/10`** (परंतु यह उत्तर घोर तथ्यात्मक विरूपण/गढ़ंत का शिकार है)।
+- **दोष टैग (Pitfall Tags):** `[Thinker / Book Fabrication]`, `[GS-ification]`, `[MissingCount >= 2]`, `[Monolithic / Uncritical]`, `[Directive Misread]`।
+- **अंतिम अंक (Final Score):** `1.5 / 10` *(Off-Topic / Fabricated Band)* 
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=0.60
+
+```json
+{"status":"pending - incomplete submission","paper":"SOC-HI","max_marks":10,"criteria":[]}
+```

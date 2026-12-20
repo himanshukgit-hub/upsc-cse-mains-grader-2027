@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Clear text)
+2. **Question Available:** Yes
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`)
+4. **Topic Match:** Yes (`Match = Yes`)
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Sec:** Agriculture Paper I, Section A (Soil Science & Agronomy)
+- **Topic:** Saline vs Sodic Soils & Chemical Reclamation
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Differentiate and Explain
+- **Sub-Parts:** 2 explicit parts (1. Saline vs Sodic differentiation, 2. Sodic reclamation chemistry + crop linkages)
+- **Schematics & Cultivars:** Excellent comparative parameter table, Schoonover Gypsum Requirement equation, CSSRI cultivars (*CSR 30*, *CR Dhan 416*, *KRL 210*), and Digital Agriculture Mission mapping context.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper-Grade)*
+- **Breakdown:** Demand: `2.0/2.5` | Accuracy: `2.0/2.0` | Analysis: `1.5/2.5` | Evidence/Cultivars: `1.0/1.5` | Clarity: `0.5/1.5`
+- **Pitfall Tags:** `[None]` (Flawless technical execution with high-density soil chemistry, P1↔P2 bridge, and 2025–27 ICAR context).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Differentiation:** Opens immediately with accurate CSSRI/USDA diagnostic parameters (`ECe`, `ESP`, `SAR`, `pH`), clearly contrasting osmotic stress in saline white alkali soils versus physical clay dispersion in sodic black alkali soils.
+- **Body & Reclamation Chemistry:** Provides the exact Schoonover ion-exchange equation ($\text{Na}_2\text{-Clay} + \text{CaSO}_4 \to \text{Ca-Clay} + \text{Na}_2\text{SO}_4$) and details biological acceleration via *Sesbania aculeata* (dhaincha) green manuring to dissolve native calcium carbonate under waterlogged conditions.
+- **P1↔P2 & Contemporary Synthesis:** Seamlessly bridges soil chemistry (Paper I) with stress physiology and breeding (Paper II) by citing salt-tolerant cultivars (*CSR 30*, *CR Dhan 416*, *KRL 210*) and modern geospatial soil mapping tools under the Digital Agriculture Mission.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **SAR Calculation Formula:** Mentioning $\text{SAR} = \frac{\mathrm{Na^+}}{\sqrt{(\mathrm{Ca^{2+}} + \mathrm{Mg^{2+}})/2}}$ adds mathematical rigour.
+2. **Gypsum Requirement (GR) Calculation:** Briefly noting that GR neutralizes residual sodium carbonate (RSC) would deepen soil-testing precision.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Retain this exact structured comparative table format.
+  2. Keep chemical equations balanced and explicitly state leaching mechanisms.
+  3. Maintain the inter-disciplinary P1↔P2 crop linkage (*CSR 30* / *KRL 210*).
+- **Topper Skeleton:** 
+  - *Heading 1:* Diagnostic Parameters (Table)
+  - *Heading 2:* Dispersion Physics vs Osmotic Stress
+  - *Heading 3:* Gypsum Reaction & *Sesbania* Bio-Amelioration
+  - *Heading 4:* CSSRI Genotypes & AgriStack Integration
+- **5-Min Drill:** Practice writing out the Schoonover ion-exchange equation and CSSRI salt-tolerant variety names from memory within 90 seconds.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+```json
+{"status":"rated","paper":"AGRI-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

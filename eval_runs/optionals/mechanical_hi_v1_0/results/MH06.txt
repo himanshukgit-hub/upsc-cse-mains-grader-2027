@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` illegible = No).
+- **2. Question Available (`unresolved - missing question`):** No.
+- **3. Complete Submission (`pending - incomplete submission`):** 
+  - `3a`: `"This is the complete submission."` present? **Yes**.
+  - `3b`: Clean conclusion? **Yes**.
+- **4. Topic Match & Fabrication Guard (`off_topic`):** 
+  - `Asked=[EOQ, Annual Orders, Total Inventory Cost (IE/OR)] | Answer=[EOQ calculated as 400 units] | Match=[Yes]`
+  - Topic is fully relevant (Manufacturing Management / OR - EOQ model).
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I — खंड B (विनिर्माण प्रबंधन एवं औद्योगिक अभियांत्रिकी / संक्रिया विज्ञान)
+- **विषय:** इन्वेंटरी नियंत्रण मॉडल (EOQ, आदेश संख्या, कुल लागत)
+- **अंक:** 10 (लघु उत्तरीय प्रश्न)
+- **निर्देश व उप-भाग:** (i) EOQ ज्ञात करना, (ii) प्रति वर्ष आदेशों की संख्या, (iii) कुल वार्षिक इन्वेंटरी लागत।
+- **OCR व प्रस्तुति ऑडिट:** उम्मीदवार ने वार्षिक मांग ($D$), आदेश लागत ($C_o$), और धारण लागत ($C_h$) सही लिखे हैं तथा भाग (i) की सटीक गणना (EOQ = 400 इकाई) प्रस्तुत की है। **परन्तु उप-भाग (ii) और (iii) को पूर्णतः छोड़ दिया गया है।**
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `5.0 / 10` *(Tier 2: Omitted Sub-Part / Incomplete Sub-parts)*
+- **Breakdown:** 
+  - मांग/लागत पहचान व EOQ व्युत्पत्ति/गणना: `4.5 / 5.0`
+  - उप-भाग (ii) एवं (iii) [आदेश संख्या व कुल लागत]: `0.5 / 5.0` (छूटे हुए उप-भाग)
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Sub-Check]`
+- **Active Cap Applied:** **`<=5.0/10`** (गार्डरेल #2 के अनुसार उप-भाग छूटने पर अधिकतम सीमा 5.0 है)।
+
+---
+
+### 3. चरणबद्ध सत्यापन
+- **स्थापना/सूत्र:** EOQ का सूत्र $EOQ = \sqrt{\frac{2DC_o}{C_h}}$ पूर्णतः सही लिखा गया है और मान सही रखे गए हैं।
+- **व्युत्पत्ति व गणना (भाग i):** 
+  $$\sqrt{\frac{2 \times 4800 \times 150}{9}} = \sqrt{\frac{1,440,000}{9}} = \sqrt{160,000} = 400 \text{ इकाई}$$ 
+  गणना त्रुटिरहित है।
+- **छूटे हुए उप-भाग (भाग ii & iii):**
+  - (ii) प्रति वर्ष इष्टतम आदेशों की संख्या ($N = D / EOQ$) नहीं निकाली गई।
+  - (iii) कुल वार्षिक इन्वेंटरी आदेश एवं धारण लागत ($TC = \frac{D}{EOQ}C_o + \frac{EOQ}{2}C_h$) नहीं निकाली गई।
+
+---
+
+### 4. छूटे हुए चरण एवं पूर्ण उत्तर प्रारूप
+
+#### छूटे हुए उप-भागों का हल:
+**(ii) प्रति वर्ष इष्टतम आदेशों की संख्या:**
+$$N = \frac{D}{EOQ} = \frac{4800}{400} = 12 \text{ आदेश/वर्ष}$$
+$$\boxed{N = 12 \text{ आदेश/वर्ष}}$$
+
+**(iii) कुल वार्षिक इन्वेंटरी आदेश एवं धारण लागत ($TC$):**
+$$\text{आदेश लागत} = \frac{D}{EOQ} \times C_o = 12 \times 150 = \text{Rs } 1800$$
+$$\text{धारण लागत} = \frac{EOQ}{2} \times C_h = \frac{400}{2} \times 9 = 200 \times 9 = \text{Rs } 1800$$
+$$\text{कुल न्यूनतम वार्षिक इन्वेंटरी लागत} (TC) = 1800 + 1800 = \text{Rs } 3600$$
+$$\boxed{TC = \text{Rs } 3600/\text{वर्ष}}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रश्न के सभी उप-भागों [विशेषकर (ii) और (iii)] को कभी न छोड़ें, भले ही मुख्य भाग (EOQ) हल हो गया हो।
+  2. कुल लागत ($TC$) में आदेश लागत और धारण लागत के बराबर होने के सिद्धांत ($OSC = HC$) का उल्लेख करें।
+  3. अंतिम उत्तरों को स्पष्ट रूप से बॉक्स में बंद करें।
+- **खाका:** दिए गए मान $\rightarrow$ EOQ सूत्र व गणना $\rightarrow$ आदेशों की संख्या ($D/Q$) $\rightarrow$ कुल लागत समीकरण ($TC = (D/Q)C_o + (Q/2)C_h$) $\rightarrow$ बॉक्स अंतिम उत्तर।
+- **5-मिनट अभ्यास:** EPQ (Economic Production Quantity) मॉडल के लिए परिमित पुनर्भरण दर $(1 - D/P)$ के साथ कुल लागत व्युत्पत्ति का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

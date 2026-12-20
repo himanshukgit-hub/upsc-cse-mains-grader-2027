@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission (`No`).
+- **2. Question Available (`unresolved - missing question`):** Question is fully specified (`No`).
+- **3. Complete Submission (`pending - incomplete submission`):** Prompt explicitly states *"This is the complete submission."* (`3a: Yes`).
+- **4. Topic Match & Fabrication Guard (`off_topic`):**
+  - Asked: Control Systems (Bode magnitude asymptotic plot, Gain Margin, Phase Margin, stability for $G(s) = 10/[s(s+1)(s+4)]$).
+  - Answer: Discusses Bode plot definitions, identifies the pole at the origin and corner frequencies $\omega = 1\text{ rad/s}, 4\text{ rad/s}$, slopes $-20, -40, -60\text{ dB/dec}$, defines GM/PM qualitatively, and asserts stability because $K=10$ is moderate.
+  - **Match:** `Yes`. (Relevant Control Systems subject matter, but qualitative surface prose without quantitative asymptote calculations, crossover frequencies, phase calculations, or actual GM/PM numerical derivations).
+  - **Guardrail #1 / #4 Applied:** `[Unjustified Step / Surface Outline]` & `[Directive Misread / Missing Calculation & Plot]`. The candidate provides a purely qualitative textbook description instead of computing the phase crossover frequency $\omega_{pc}$, gain crossover frequency $\omega_{gc}$, Gain Margin in dB, and Phase Margin in degrees. Per rubric, surface prose/outline with missing analytical derivation/calculation is capped at **Tier 2** (`<= 7.0 / 15`).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Paper II, Section A (`Control Systems`).
+- **Topic:** Frequency-Domain Analysis, Asymptotic Bode Plot, Gain Margin, Phase Margin, Stability.
+- **Marks:** `15M`.
+- **Directive:** Sketch asymptotic Bode magnitude plot, calculate Gain Margin (dB), Phase Margin (deg), and determine closed-loop stability.
+- **Presentation Audit:** Candidate provides text-based qualitative definitions and identifies pole locations/slopes, but **omits** the asymptotic Bode magnitude plot sketch, phase plot, $\omega_{pc}$, $\omega_{gc}$, exact GM calculation, and Phase Margin calculation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 15` *(Tier 2: Major Step Gap / Surface Outline)*
+- **Breakdown:** 
+  - Identification of transfer function poles & low-frequency asymptotic slope ($K/s \implies -20\text{ dB/dec}$) & corner frequencies ($\omega_1=1, \omega_2=4$): `2.5 / 5.0`
+  - Asymptotic Bode magnitude sketch & phase derivation: `1.0 / 4.0`
+  - Calculation of $\omega_{pc}, \omega_{gc}$, Gain Margin (dB), and Phase Margin (deg): `1.5 / 5.0`
+  - Stability verdict & rigorous reasoning: `1.0 / 1.0`
+- **Pitfall Tags:** `[Unjustified Step]`, `[Directive Misread / Missing Calculation & Plot]`, `[Omitted Sub-Part]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Transfer Function & Asymptotes:** $G(s) = \frac{10}{s(s+1)(s+4)} = \frac{2.5}{s(s+1)(0.25s+1)}$. 
+   - Low frequency asymptote: $20\log_{10}(10/\omega) = 20 - 20\log_{10}\omega\text{ dB}$. At $\omega = 1\text{ rad/s}$, magnitude is $20\text{ dB}$, slope $-20\text{ dB/dec}$.
+   - Corner frequencies: $\omega_1 = 1\text{ rad/s}$ (slope changes to $-40\text{ dB/dec}$) and $\omega_2 = 4\text{ rad/s}$ (slope changes to $-60\text{ dB/dec}$). Candidate correctly identifies these poles and slopes.
+2. **Missing Quantitative Derivations:**
+   - **Gain Margin (GM):** Requires finding phase crossover frequency $\omega_{pc}$ where $\angle G(j\omega_{pc}) = -180^\circ$.
+     $$\angle G(j\omega) = -90^\circ - \tan^{-1}\omega - \tan^{-1}(0.25\omega) = -180^\circ$$
+     $$\implies \tan^{-1}\omega + \tan^{-1}(0.25\omega) = 90^\circ \implies \omega_{pc} = \sqrt{4} = 2\text{ rad/s}$$
+     Magnitude at $\omega_{pc}$: $|G(j2)| = \frac{10}{2\sqrt{1^2+2^2}\sqrt{4^2+2^2}} = \frac{10}{2\sqrt{5}\sqrt{20}} = \frac{10}{2(10)} = 0.5\text{ pu}$.
+     $$\text{GM} = 20\log_{10}(1/0.5) = 20\log_{10}(2) = 6.02\text{ dB}$$.
+   - **Phase Margin (PM):** Requires finding gain crossover frequency $\omega_{gc}$ where $|G(j\omega_{gc})| = 1$. Solving $|G(j\omega)| = 1$ yields $\omega_{gc} \approx 1.285\text{ rad/s}$. Then $\text{PM} = 180^\circ + \angle G(j\omega_{gc}) \approx 31.2^\circ$.
+
+---
+
+### 4. Exact Correct Derivation
+To secure full marks (`15/15`), the solution must include:
+1. **Asymptotic Magnitude Sketch:** Labeled axes ($\text{dB}$ vs $\log\omega$), straight-line segments starting at $(0.1, 40\text{ dB})$ through $(1, 20\text{ dB})$, bending at $\omega=1$ to $-40\text{ dB/dec}$, and at $\omega=4$ to $-60\text{ dB/dec}$.
+2. **Phase Crossover Frequency & Gain Margin:**
+   $$\angle G(j\omega) = -90^\circ - \tan^{-1}\omega - \tan^{-1}(0.25\omega)$$
+   Setting $\angle G(j\omega_{pc}) = -180^\circ \implies \omega_{pc} = 2\text{ rad/s}$.
+   $$|G(j2)| = \frac{10}{2 \cdot \sqrt{5} \cdot \sqrt{20}} = 0.5$$
+   $$\text{GM} = -20\log_{10}(0.5) = +6.02\text{ dB}$$
+3. **Gain Crossover Frequency & Phase Margin:**
+   Solving $\frac{10}{\omega\sqrt{1+\omega^2}\sqrt{16+\omega^2}} = 1 \implies \omega_{gc} \approx 1.285\text{ rad/s}$.
+   $$\angle G(j1.285) = -90^\circ - \tan^{-1}(1.285) - \tan^{-1}(0.3213) = -90^\circ - 52.1^\circ - 17.8^\circ = -159.9^\circ$$
+   $$\text{PM} = 180^\circ + (-159.9^\circ) = +20.1^\circ$$
+4. **Stability Verdict:** Since $\text{GM} > 0\text{ dB}$ and $\text{PM} > 0^\circ$ (with $\omega_{gc} < \omega_{pc}$), the closed-loop system is **stable**.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch both magnitude and phase Bode plots with explicit straight-line asymptotic approximations and corner frequency markers.
+  2. Compute $\omega_{pc}$ by equating the total phase angle to $-180^\circ$, rather than relying on qualitative prose.
+  3. Compute $\omega_{gc}$ and evaluate Phase Margin using $\text{PM} = 180^\circ + \angle G(j\omega_{gc})$.
+- **Full-Marks Blueprint:** Transfer function $\to$ Bode sketch (asymptotic lines + actual curve) $\to$ Phase angle equation $\to \omega_{pc} \text{ & } \text{GM} \to \omega_{gc} \text{ & } \text{PM} \to$ Stability conclusion.
+- **5-Min Drill:** Practice finding $\omega_{pc}$ and $\text{GM}$ for third-order systems $K/[s(s+a)(s+b)]$ using the relation $\omega_{pc} = \sqrt{ab}$.
+
+---
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

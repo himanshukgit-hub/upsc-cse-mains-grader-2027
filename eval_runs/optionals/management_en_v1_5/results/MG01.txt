@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic`):** 
+   - Asked: Capital Asset Pricing Model (CAPM) and its role in estimating a firm's cost of equity (Management Optional Paper I, Financial Management).
+   - Answer: Plate tectonics, lithosphere, asthenosphere, subduction zones, Wadati-Benioff zones, and volcanic arcs (Geography / Geology Optional).
+   - **Match = No (`off_topic`).** 
+   - Triggering **Guardrail #4 / Off-Topic Zero Protocol**: Entirely unrelated academic subject. Score must be `0.0 / 10`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management).
+- **Topic:** Capital Asset Pricing Model (CAPM) & Cost of Equity.
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Explain.
+- **Sub-Parts:** (1) Explain CAPM; (2) Role in estimating a firm's cost of equity.
+- **Candidate OCR / Content Audit:** The candidate's submitted answer discusses physical geography (plate tectonics, subduction, seismicity) instead of corporate finance, systematic risk ($\beta$), risk-free rate ($R_f$), market risk premium ($R_m - R_f$), and cost of equity ($k_e$). Complete subject mismatch (`off_topic`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:** 
+  - `OmittedSubPart = Yes`
+  - `Matrix/Table = No`
+  - `Critique/P1-P2 = No`
+  - `IndianCase = No`
+  - `MissingCount = 3`
+- **Final Score:** `0.0 / 10` (Off-Topic Zero)
+- **Breakdown:** Demand: `0/10` | Accuracy: `0/10` | Analysis: `0/10` | Evidence: `0/10` | Clarity: `0/10`
+- **Pitfall Tags:** `[Off-Topic / Zero]`, `[Sub-Part Ignored]`, `[Generic MBA / GS-Essay Trap]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate has submitted an answer on physical geology (plate tectonics and subduction zones) completely unrelated to Financial Management or the Capital Asset Pricing Model (CAPM).
+- **Body:** No mention is made of financial risk-return trade-offs, systematic vs. unsystematic risk, beta ($\beta$), or the CAPM equation ($k_e = R_f + \beta(R_m - R_f)$).
+- **Conclusion:** Fails entirely to address how CAPM estimates a firm's cost of equity for capital budgeting or WACC determination.
+
+---
+
+### 4. Missed High-Yield Additions
+- **Core CAPM Formula:** $k_e = R_f + \beta(R_m - R_f)$.
+- **Assumptions:** Single-period horizon, frictionless capital markets, homogeneous expectations, risk-free borrowing and lending.
+- **Managerial Application:** Serves as the primary benchmark for discounting cash flows in capital budgeting and establishing hurdle rates.
+- **Empirical Limitations:** Zero-beta CAPM, Fama-French 3-factor/5-factor extensions, and market anomalies (size and value effects).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Read the question paper carefully before writing to ensure complete subject alignment (Management vs. Geography).
+   - Memorize core financial equations and their variables ($k_e, R_f, \beta, R_m$).
+   - Structure 10-mark answers with a clear formula definition, assumptions, and managerial utility.
+2. **Quant Blueprint:** State the CAPM formula clearly $\to$ Define each component ($\beta$ as measure of systematic risk) $\to$ Explain its role in WACC calculations.
+3. **5-Min Drill:** Define CAPM, write out the equation, state two key assumptions, and explain why unsystematic risk is assumed away through portfolio diversification.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.00
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

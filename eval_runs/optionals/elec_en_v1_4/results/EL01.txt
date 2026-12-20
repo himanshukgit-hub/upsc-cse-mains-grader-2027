@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text. (`Pass`)
+2. **Question Available:** Available. (`Pass`)
+3. **Complete Submission:** `3a: Yes`, `3b: Yes`. (`Pass`)
+4. **Topic Match & Fabrication Guard:** 
+   - Asked=[Maximum Power Transfer Theorem in DC resistive network using Thevenin's equivalent — Paper I Circuit Theory] 
+   - Answer=[Mauryan administration, Emperor Ashoka, Kautilya's Arthashastra, Rock Edict XIII, Dhammaghosha] 
+   - Match=`No` (Candidate answered a History question instead of Electrical Engineering Circuit Theory).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** ELEC Paper I (Section A) — Circuit Theory
+- **Topic:** Maximum Power Transfer Theorem & Thevenin's Equivalent
+- **Marks:** 10M
+- **Directive:** State and prove
+- **Sub-Parts:** None (single essay-style proof)
+- **Circuit/OCR Audit:** Complete off-topic submission. No circuit schematic, no Thevenin voltage/resistance derivation, no differential calculus for power optimization ($dP_L/dR_L = 0$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` (Band: Off-Topic / `Match=No`)
+- **Breakdown:** 
+  - Demand: `0.0 / 2.5`
+  - Accuracy: `0.0 / 2.0`
+  - Analysis: `0.0 / 2.5`
+  - Evidence: `0.0 / 1.5`
+  - Clarity: `0.0 / 1.0`
+  - Synthesis: `0.0 / 0.5`
+- **Tags:** `[Off-Topic / Unrelated Subject]`, `[Zero Marks Awarded]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Missing. Candidate provided an excerpt on Mauryan history (Ashoka, Arthashastra, Rock Edicts) instead of a Thevenin equivalent circuit and load resistor $R_L$.
+- **Equations, Signs & Units:** Absent. No mathematical expression for power delivered to load $P_L = I^2 R_L = \left(\frac{V_{th}}{R_{th}+R_L}\right)^2 R_L$.
+- **Calculus / Proof:** Absent. Fails to differentiate $P_L$ with respect to $R_L$ and equate to zero to prove $R_L = R_{th}$.
+
+---
+
+### 4. Exact Derivation & Expected Answer
+To score full marks (`10/10`) for this classic Circuit Theory question:
+1. **Statement:** A load resistance $R_L$ connected to a DC network extracts maximum power when $R_L$ equals the Thevenin resistance $R_{th}$ looking back into the terminals.
+2. **Thevenin Model Schematic:** Draw a Thevenin voltage source $V_{th}$ in series with $R_{th}$, connected across terminals $A\text{–}B$ to load resistor $R_L$.
+3. **Power Equation:** 
+   $$P_L = I^2 R_L = \left(\frac{V_{th}}{R_{th} + R_L}\right)^2 R_L$$
+4. **Differentiation for Maxima:**
+   $$\frac{dP_L}{dR_L} = V_{th}^2 \left[ \frac{(R_{th} + R_L)^2 - R_L \cdot 2(R_{th} + R_L)}{(R_{th} + R_L)^4} \right] = 0$$
+   $$\implies R_{th} + R_L - 2R_L = 0 \implies R_L = R_{th}$$
+5. **Maximum Power Calculation:**
+   $$P_{max} = \frac{V_{th}^2}{4 R_{th}}$$
+   with efficiency $\eta = 50\%$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure you read the correct question paper (Paper I Electrical Engineering vs History Optional).
+  2. Always draw the Thevenin equivalent circuit with source $V_{th}$, internal resistance $R_{th}$, and load $R_L$.
+  3. Show complete calculus derivation ($dP_L/dR_L = 0$) rather than writing unrelated humanities essays.
+- **Blueprint:** Thevenin Circuit Diagram $\rightarrow$ Load Power Expression $\rightarrow$ First Derivative wrt $R_L \rightarrow$ Equate to Zero $\rightarrow$ Prove $R_L=R_{th} \rightarrow$ Compute $P_{max}$.
+- **5-Min Drill:** Practice deriving the AC version of Maximum Power Transfer ($Z_L = Z_{th}^*$) and DC maximum power transfer within 4 minutes.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.0
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

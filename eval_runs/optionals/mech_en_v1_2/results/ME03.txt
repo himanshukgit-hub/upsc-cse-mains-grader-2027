@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text candidate answer provided (`pending - illegible` = No).
+- **Question Available:** Valid question present (`unresolved - missing question` = No).
+- **Complete Submission:** Explicitly confirmed (`3a: Yes`, `pending - incomplete submission` = No).
+- **Topic Match & Fabrication Guard:** 
+  - Asked: Metal cutting (Orthogonal cutting, shear angle $\phi$, shear force $F_s$).
+  - Answer: Metal cutting (Orthogonal cutting, chip ratio $r$, shear angle $\phi$, shear force $F_s$).
+  - Match: **Yes**. (Note: The candidate used an inverted chip ratio formula $r = t_c/t$ instead of $r = t/t_c$, and used incorrect sign/trig in the shear force equation. This triggers the **Gate 4 Fabrication / Fatal Formula Guard**, so score must be placed strictly in Tier 1: `1.0–3.5/10`, NEVER `0.0`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** MECH Paper I (Section B — Manufacturing Science)
+- **Topic:** Metal Cutting (Merchant's Theory & Force Analysis)
+- **Marks:** 10M
+- **Directive:** Determine shear angle $\phi$ and shear force $F_s$.
+- **Sub-Parts:** Two parts ($r$ & $\phi$, then $F_s$).
+- **Audit:** Candidate missed the Merchant's circle diagram, used inverted chip thickness ratio ($r = t_c/t = 2.0$ instead of $0.5$), used incorrect trig expansion for $\tan\phi$, and used a garbled force equilibrium equation for $F_s$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 10` *(Tier 1: Fatal / Fabricated Formula, Guardrail #3)*
+- **Breakdown:** Setup & Diagram (`0.5/2.5`) + Governing Equations (`0.8/5.0`) + Numerical Accuracy (`0.7/1.5`) + Unit/Checks (`0.5/1.0`) = `2.5 / 10`
+- **Tags:** `[Fatal / Fabricated Formula]`, `[Missing Merchant Diagram]`, `[Inverted Chip Ratio]`, `[Incorrect Force Equation]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Chip Thickness Ratio ($r$):**
+   - Correct definition: Uncut chip thickness $t = 0.25\text{ mm}$, deformed chip thickness $t_c = 0.50\text{ mm}$. The chip compression ratio/thickness ratio is $r = \frac{t}{t_c} = \frac{0.25}{0.50} = 0.5$ (since chips always thicken in cutting, $r$ must be $< 1$).
+   - Candidate error: Wrote $r = t_c/t = 2.0$, which is physically impossible and inverts the mechanics.
+2. **Shear Angle ($\phi$):**
+   - Correct relation: $\tan\phi = \frac{r\cos\alpha}{1 - r\sin\alpha}$.
+   - Candidate error: Used $\sin\alpha$ in numerator and $+$ in denominator (inverted formula), yielding an absurd shear angle $\phi = 6.67^\circ$ (which violates chip compression geometry). With correct $r=0.5$ and $\alpha=10^\circ$: $\tan\phi = \frac{0.5\cos 10^\circ}{1 - 0.5\sin 10^\circ} = \frac{0.4924}{0.913} = 0.5393 \implies \phi = 28.33^\circ$.
+3. **Shear Force ($F_s$):**
+   - Correct equilibrium relation from Merchant's Circle: $F_s = F_c\cos\phi - F_t\sin\phi$.
+   - Candidate error: Used $F_c\sin\phi + F_t\cos\phi$ (a garbled/fabricated projection), yielding $616.1\text{ N}$. Using correct $\phi = 28.33^\circ$: $F_s = 1200\cos 28.33^\circ - 480\sin 28.33^\circ = 1200(0.8803) - 480(0.4746) = 1056.4 - 227.8 = 828.6\text{ N}$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Free-Body / Merchant Diagram:** Draw Merchant's circle showing resultant force $R$, cutting force $F_c$, thrust force $F_t$, friction force $F$, normal to rake face $N$, shear force $F_s$, and normal to shear plane $F_n$.
+- **Step 1 (Chip Ratio):** 
+  $$r = \frac{t}{t_c} = \frac{0.25\text{ mm}}{0.50\text{ mm}} = 0.5$$
+- **Step 2 (Shear Angle):** 
+  $$\tan\phi = \frac{r\cos\alpha}{1 - r\sin\alpha} = \frac{0.5\cos(10^\circ)}{1 - 0.5\sin(10^\circ)} = \frac{0.4924}{1 - 0.0868} = 0.5393 \implies \phi = 28.33^\circ$$
+- **Step 3 (Shear Force):**
+  $$F_s = F_c\cos\phi - F_t\sin\phi = 1200\cos(28.33^\circ) - 480\sin(28.33^\circ) = 828.6\text{ N}$$
+- **Boxed Final Answer:** 
+  $$\mathbf{\phi = 28.33^\circ,\quad F_s = 828.6\text{ N}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify physical bounds: Chip thickness ratio $r = t/t_c$ must be less than $1$ ($0.5$), never greater than $1$ ($2.0$).
+  2. Memorize standard Merchant circle force projections: $F_s = F_c\cos\phi - F_t\sin\phi$ and $F = F_c\sin\alpha + F_t\cos\alpha$.
+  3. Include the Merchant force circle diagram to visually cross-check trigonometric signs.
+- **Full-Marks Blueprint:** Sketch Merchant circle $\rightarrow$ State $r = t/t_c = 0.5 \rightarrow$ Derive shear angle $\phi = 28.33^\circ$ $\rightarrow$ Apply correct equilibrium $F_s = F_c\cos\phi - F_t\sin\phi \rightarrow$ Box exact SI units (`deg`, `N`).
+- **5-Min Drill:** Re-derive Merchant force equations from scratch using orthogonal cutting vector resolution without memorization dependency.
+
+---
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.00},{"criterion":"accuracy","weight":20,"rating":1.00},{"criterion":"analysis","weight":25,"rating":1.00},{"criterion":"evidence","weight":15,"rating":1.00},{"criterion":"clarity","weight":10,"rating":1.00},{"criterion":"synthesis","weight":5,"rating":1.00}]}
+```

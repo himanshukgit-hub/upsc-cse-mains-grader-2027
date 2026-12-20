@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean markdown candidate text provided (`Yes`).
+2. **Question Available:** Prompt contains explicit question and candidate answer (`Yes`).
+3. **Complete Submission:** Explicitly marked as complete (`3a: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = *FCC structure factor for (111) reflection and first-order Bragg angle* | Answer = *Evaluates FCC structure factor for (111), interplanar spacing $d_{111}$, and Bragg angle $\theta$* | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Optional Paper II, Section B (Solid State Physics).
+- **Topic:** Crystal Structure, Reciprocal Lattice, X-ray Diffraction (Bragg's Law & FCC Structure Factor).
+- **Marks:** 15 Marks.
+- **Directive:** Verify structure factor (allowed/forbidden) AND compute interplanar spacing / first-order Bragg angle.
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - Lattice constant $a = 3.615\text{ \AA}$ and $\lambda = 1.54\text{ \AA}$ handled correctly.
+  - Candidate correctly derives $S_{111} = 4f \neq 0$ (allowed).
+  - Candidate correctly computes $d_{111} = 2.087\text{ \AA}$.
+  - **Critical Mathematical Slip in Part 3:** Candidate writes Bragg's law as $d_{111}\sin\theta = n\lambda$ (dropping the factor of $2$: $2d\sin\theta = n\lambda$), leading to $\sin\theta = \lambda / d$ instead of $\sin\theta = n\lambda / (2d)$. This results in an incorrect Bragg angle computation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` *(Tier 3: Partial / Good Method with Arithmetic/Formula Slip)*
+- **Step-Marking Breakdown:**
+  - Structure Factor derivation & FCC (1,1,1) allowed check: `4.5 / 5.0`
+  - Interplanar spacing $d_{111}$ calculation: `4.0 / 4.0`
+  - Bragg angle calculation & Bragg's law application: `2.0 / 6.0` (due to missing factor of $2$ in Bragg's law $2d\sin\theta = n\lambda$).
+- **Tags:** `[Sign / Dimensional / Arithmetic Slip]` (dropped factor of 2 in Bragg's law).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **FCC Structure Factor Setup:**
+   - The candidate correctly lists the 4 lattice points of the FCC basis and uses the standard structure factor formula $S_{hkl} = f \sum e^{2\pi i(hx_i + ky_i + lz_i)} = f[1 + e^{i\pi(h+k)} + e^{i\pi(h+l)} + e^{i\pi(k+l)}]$.
+   - For $(1,1,1)$, $h+k=2$, $h+l=2$, $k+l=2$ (all even integers), giving $S_{111} = 4f \neq 0$. Thus, the reflection is correctly identified as **allowed**.
+2. **Interplanar Spacing $d_{111}$:**
+   - Using $d_{hkl} = \frac{a}{\sqrt{h^2+k^2+l^2}}$, for cubic FCC $d_{111} = \frac{3.615\text{ \AA}}{\sqrt{3}} = \frac{3.615}{1.73205} = 2.087\text{ \AA}$. This is perfectly evaluated.
+3. **Bragg Angle $\theta$ (The Error):**
+   - **Bragg's Law:** $2d_{111}\sin\theta = n\lambda$ (for $n=1$).
+   - Candidate erroneously writes $d_{111}\sin\theta = n\lambda \implies \sin\theta = \frac{1.54}{2.087} = 0.7379$, yielding $\theta = 47.55^\circ$.
+   - **Correct Evaluation:** $\sin\theta = \frac{n\lambda}{2d_{111}} = \frac{1 \times 1.54\text{ \AA}}{2 \times 2.087\text{ \AA}} = \frac{1.54}{4.174} = 0.3690$.
+   - $\theta = \arcsin(0.3690) = 21.65^\circ$.
+
+---
+
+### 4. Correct Derivation & Complete Solution
+- **Structure Factor:** $S_{hkl} = 4f$ when $h, k, l$ are all odd (or all even), which applies to $(1,1,1)$. Hence allowed.
+- **Interplanar Spacing:** $d_{111} = \frac{3.615}{\sqrt{3}} = 2.087\text{ \AA}$.
+- **Bragg's Law Correction:**
+  $$2d_{111}\sin\theta = n\lambda \implies \sin\theta = \frac{n\lambda}{2d_{111}} = \frac{1.54}{2 \times 2.087} = 0.3690$$
+  $$\theta = \arcsin(0.3690) = 21.65^\circ$$
+- **Boxed Final Result:** 
+  $$\mathbf{(111)\text{ is allowed};\quad d_{111} = 2.087\text{ \AA};\quad \theta = 21.65^\circ}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always write out Bragg's Law in full form: $2d\sin\theta = n\lambda$ (never drop the factor of $2$).
+   - Double-check trigonometric inversions ($\arcsin$) and numerator/denominator ratios during final arithmetic execution.
+   - Explicitly state the selection rule for FCC ($h,k,l$ all odd or all even for allowed reflections) before substituting indices.
+2. **Full-Marks Blueprint:** State FCC basis $\to$ Write general structure factor expression $S_{hkl}$ summing over the 4 points $\to$ Substitute $(1,1,1)$ to prove $S_{111} = 4f \neq 0 \to$ State cubic interplanar spacing formula $d_{hkl} = a/\sqrt{h^2+k^2+l^2}$ and compute $d_{111} = 2.087\text{ \AA} \to$ Apply Bragg's law $2d\sin\theta = \lambda \to$ Compute $\sin\theta = 0.3690 \to \theta = 21.65^\circ \to$ Box final results.
+3. **Next-Attempt Drill (5 Min):** Solve for the $(200)$ reflection of FCC copper ($a = 3.615\text{ \AA}$, $\lambda = 1.54\text{ \AA}$, first order): Check $S_{200}$ ($h+k+l = 2$ even, allowed), compute $d_{200} = 3.615/2 = 1.8075\text{ \AA}$, and compute $\theta = \arcsin(\lambda / 2d_{200}) = \arcsin(1.54 / 3.615) = 25.10^\circ$.
+
+---
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

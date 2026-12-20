@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass.
+2. **Question Available:** Pass.
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = [Compute EOQ, annual orders, total relevant inventory cost; examine ABC-VED and Bullwhip effect modifications on classical EOQ] | Answer = [EOQ numerical + brief ABC-VED and Bullwhip definitions] | Match = **Yes**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper II, Section A (Operations Research, SCM & Operations).
+- **Topic:** Inventory Management (EOQ, Total Cost, ABC-VED Matrix, Lee's Bullwhip Effect).
+- **Marks / Word Limit:** `20 Marks / 300 Words`.
+- **Directive:** `Compute` (Exact mathematical calculation with working steps) & `Examine` (Evaluate theoretical modifications and operational trade-offs).
+- **Sub-Parts:** 
+  1. Compute EOQ, annual orders, and total relevant inventory cost.
+  2. Examine how ABC-VED classification and the Bullwhip Effect modify classical EOQ.
+- **Audit:** Clean mathematical setup and execution for Part 1. Part 2 correctly names ABC-VED and the Bullwhip Effect but completely omits the required 3x3 ABC-VED matrix, Lee et al. (1997) mechanisms, and Indian supply chain case integration.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:** `OmittedSubPart=No` | `Matrix/Table=No` (missing 3x3 ABC-VED matrix) | `Critique/P1-P2=Yes` (links EOQ assumptions to Bullwhip variability) | `IndianCase=No` (missing Indian SCM link like Maruti JIT or ITC e-Choupal).
+- **Active Cap Enforcement:** The candidate correctly computes all numerical outputs but lacks a 3x3 matrix, formal scholar citations for the Bullwhip effect (*Lee, Padmanabhan & Whang, 1997*), and Indian corporate grounding. Because exactly 1 pillar (`IndianCase/Matrix`) is missing while maintaining solid math, the candidate is capped at the **Good** tier (`<= 12.0 / 20`).
+- **Final Score:** **`11.5 / 20`** (Good Tier)
+- **Breakdown:** 
+  - *Mathematical Derivation & Accuracy:* `4.5 / 5`
+  - *Theoretical Depth (ABC-VED & Bullwhip):* `3.5 / 7`
+  - *Structure, Matrix & Real-World Grounding:* `3.5 / 8`
+- **Pitfall Tags:** `[Missing Matrix / Quant Table]`, `[Stale Case / Regime]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Numerical Calculation:** The candidate correctly states the classical EOQ formula and computes $Q^* = 632.46$ units, annual orders ($\approx 19$), and total relevant inventory cost ($\text{Rs } 15,178.93$). The working schedule properly verifies the equality of ordering and holding costs at the economic order quantity.
+- **ABC-VED Modification:** The candidate correctly defines ABC (Pareto consumption value) and VED (operational criticality). However, it stops at a verbal description. An answer of this weight requires an explicit **3x3 ABC-VED Matrix** to demonstrate how matrix intersection zones (e.g., *Vital-Class A* vs. *Desirable-Class C*) dictate safety stock levels and continuous review systems, overriding static EOQ reorder points.
+- **Bullwhip Effect Modification:** The candidate accurately identifies that upstream order volatility violates EOQ's assumption of steady, deterministic demand. To reach top-tier marks, this section needed to unpack **Lee, Padmanabhan & Whang's 4 Drivers** (*Demand Signal Processing, Order Batching, Price Fluctuations, and Shortage Gaming*) and connect them to remedies like **VMI (Vendor Managed Inventory)**, **CPFR**, or **ONDC/EDI protocols**.
+- **Conclusion:** The response lacks an Indian corporate anchor (such as *Maruti Suzuki's Manesar vendor park* or *ITC's e-Choupal agri-SCM*). Integrating these would bridge Paper I working capital management with Paper II supply chain resilience.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **3x3 ABC-VED Matrix:** A matrix mapping annual consumption value (A, B, C) against criticality (V, E, D) to show how inventory control policies shift from periodic review (Class C) to continuous double-bin monitoring (Vital-A).
+2. **Lee, Padmanabhan & Whang (1997) Framework:** Explicitly detailing the 4 drivers of the Bullwhip Effect that invalidate classical EOQ's deterministic demand rate $D$.
+3. **P1 ↔ P2 Bridge:** Linking holding cost ($H$) and inventory carrying cost directly to **Working Capital Management** (cash conversion cycle) and **WACC** in Paper I.
+4. **Indian Corporate Grounding:** Citing **Maruti Suzuki's JIT tiered supplier parks** or **ITC e-Choupal** to illustrate how digital SCM integration dampens upstream order variance.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Draw the 3x3 ABC-VED Matrix:* Always construct the matrix when discussing joint inventory classification to secure full marks on the theoretical sub-part.
+  2. *Detail Bullwhip Drivers:* Enumerate the 4 specific causes identified by Lee et al. (1997) rather than generalizing demand amplification.
+  3. *Incorporate Indian Case Context:* Connect inventory smoothing to Maruti Suzuki JIT or retail quick-commerce dark-store replenishment.
+- **Matrix / Quant Blueprint (ABC-VED Interaction):**
+  - **Axes:** Horizontal = Usage Value (A: >70%, B: 20%, C: <10%); Vertical = Criticality (Vital, Essential, Desirable).
+  - **Cell Application:** *AV/AE* items demand continuous review, zero stockout tolerance, and buffered safety stock, overriding standard EOQ assumptions. *CD/CE* items permit bulk EOQ batching with minimal safety stock.
+- **5-Min Drill:** *Tag:* `[Missing Matrix / Quant Table]` — Never rely solely on prose when examining multi-variable classification models like ABC-VED; always structure the intersection in a 2x2 or 3x3 matrix.
+
+---
+
+```json
+JSON Math Check: Final_Score=11.5, Max=20 -> target_r=(11.5/20)*4 = 2.30
+```
+
+```json
+{"status":"rated","paper":"MGMT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.3},{"criterion":"accuracy","weight":20,"rating":2.3},{"criterion":"analysis","weight":25,"rating":2.3},{"criterion":"evidence","weight":15,"rating":2.3},{"criterion":"clarity","weight":10,"rating":2.3},{"criterion":"synthesis","weight":5,"rating":2.3}]}
+```

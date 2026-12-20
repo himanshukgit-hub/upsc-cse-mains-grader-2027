@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility:** Pass (Text is crisp and fully legible).
+- **Question Availability:** Pass (Question is explicitly provided and matches standard UPSC P2 Rankine cycle numericals).
+- **Complete Submission:** Pass (`3a: Yes`, candidate explicitly noted: *"This is the complete submission."*).
+- **Topic Match & Fabrication Guard:** `Asked=[Ideal Rankine cycle analysis, T-s diagram, pump work, turbine work, net work, thermal efficiency, SSC] | Answer=[Candidate performs exact state calculations, dryness fraction, energy balances, and physical checks] | Match=Yes`.
+
+---
+
+### 1. Classification & Diagram/Audit
+- **Paper / Section:** MECH Paper II, Section B (Steam Engineering & Power Plants).
+- **Topic:** Ideal Rankine Cycle Analysis.
+- **Marks:** 20M.
+- **Directive:** Sketch `T-s` diagram and calculate pump work, turbine work, net work, thermal efficiency, and specific steam consumption (SSC).
+- **Audit:** The candidate provides a clear textual description of the `T-s` diagram states ($1 \rightarrow 2 \rightarrow 3 \rightarrow 4$), executes exact property conversions ($\text{MPa} \rightarrow \text{kPa}$ for pump work), computes dryness fraction and enthalpies without unit slips, includes back-work ratio and Carnot limit checks, and boxes all final values with correct SI units.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`20.0 / 20`** *(Tier 5: Topper)*
+- **Breakdown:** Setup & Assumptions (`4.0`), Derivation & State Table (`10.0`), Numerical & Unit Consistency (`4.0`), Dimensionless / Physical Checks & Boxed Answers (`2.0`).
+- **Tags:** None (Exemplary Topper-tier execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Assumptions:** Explicitly lists steady-flow, reversible adiabatic pump/turbine, isobaric heat addition/rejection, and negligible KE/PE change. Describes the `T-s` dome geometry and state points.
+2. **Pump Work & State 2:** Uses $w_p = v_{f1}(P_2 - P_1) = 0.00101 \times (3000 - 10) = 3.0199\text{ kJ/kg}$ (correct unit conversion from MPa to kPa). Computes $h_2 = 191.81 + 3.02 = 194.83\text{ kJ/kg}$.
+3. **Turbine Expansion & State 4:** Imposes isentropic expansion ($s_4 = s_3 = 6.9212$), computes dryness fraction $x_4 = 0.83617$, enthalpy $h_4 = 2192.59\text{ kJ/kg}$, and turbine work $w_t = 1038.31\text{ kJ/kg}$.
+4. **Efficiency, SSC & Sanity Checks:** Computes $w_{\text{net}} = 1035.29\text{ kJ/kg}$, $q_{\text{in}} = 3036.07\text{ kJ/kg}$, $\eta_{\text{th}} = 34.10\%$, and $\text{SSC} = 3.477\text{ kg/kWh}$. Validates results with back-work ratio ($0.29\% < 1\%$) and Carnot efficiency limit ($52.62\% > 34.10\%$).
+
+---
+
+### 4. Exact Correct Derivation & Reference Solution
+- **State 1 (Condenser Exit - Saturated Liquid at $10\text{ kPa}$):**
+  $h_1 = h_{f} = 191.81\text{ kJ/kg}$, $s_1 = s_{f} = 0.6492\text{ kJ/kg}\cdot\text{K}$, $v_1 = v_{f} = 0.00101\text{ m}^3/\text{kg}$.
+- **State 2 (Pump Exit - Compressed Liquid at $3.0\text{ MPa}$):**
+  $w_p = v_1(P_2 - P_1) = 0.00101 \times (3000 - 10) = 3.02\text{ kJ/kg}$.
+  $h_2 = h_1 + w_p = 191.81 + 3.02 = 194.83\text{ kJ/kg}$.
+- **State 3 (Boiler Exit - Superheated Steam at $3.0\text{ MPa}, 400^\circ\text{C}$):**
+  $h_3 = 3230.9\text{ kJ/kg}$, $s_3 = 6.9212\text{ kJ/kg}\cdot\text{K}$.
+- **State 4 (Turbine Exit - Wet Steam at $10\text{ kPa}$):**
+  $s_4 = s_3 = 6.9212 = s_{f4} + x_4 s_{fg4} = 0.6492 + x_4 (7.5009) \implies x_4 = 0.8362$.
+  $h_4 = h_{f4} + x_4 h_{fg4} = 191.81 + 0.8362(2392.8) = 2192.59\text{ kJ/kg}$.
+  $w_t = h_3 - h_4 = 3230.9 - 2192.59 = 1038.31\text{ kJ/kg}$.
+- **Performance Parameters:**
+  $w_{\text{net}} = w_t - w_p = 1038.31 - 3.02 = 1035.29\text{ kJ/kg}$.
+  $q_{\text{in}} = h_3 - h_2 = 3230.9 - 194.83 = 3036.07\text{ kJ/kg}$.
+  $\eta_{\text{th}} = \frac{w_{\text{net}}}{q_{\text{in}}} = \frac{1035.29}{3036.07} = 0.3410 = 34.10\%$.
+  $\text{SSC} = \frac{3600}{w_{\text{net}}} = \frac{3600}{1035.29} = 3.477\text{ kg/kWh}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; the candidate's solution is exemplary.
+- **Full-Marks Blueprint:** Sketch labeled saturation dome with states $1 \rightarrow 2 \rightarrow 3 \rightarrow 4$, state property table, explicit pump work formulation with unit conversion, dryness fraction calculation, energy balance, and physical limit checks.
+- **5-Min Drill:** Practice rapid dry-saturated vs superheated Rankine expansion computations and Mollier chart ($h\text{-}s$) consistency checks under exam time constraints.
+
+---
+
+JSON Math Check: Final_Score=20.0, Max=20 -> target_r=(20.0/20)*4 = 4.00
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

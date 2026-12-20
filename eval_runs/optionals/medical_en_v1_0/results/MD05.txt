@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Text response provided).
+2. **Question Available:** Yes (Question 5a on MDR-TB management protocol).
+3. **Complete Submission:** Yes (User prompt explicitly states: *"This is the complete submission."*).
+4. **Topic Match:** Yes (Candidate answered about Tuberculosis management and public health challenges; however, the answer suffers from severe thematic and technical failure).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Optional Paper II (Section B — Community Medicine & National Health Programs / General Medicine).
+- **Topic:** Diagnostic algorithm and NTEP management protocol for Multi-Drug Resistant Tuberculosis (MDR-TB).
+- **Marks & Limit:** 10 Marks / 150 Words.
+- **Directive:** Discuss.
+- **Sub-Parts:** (1) Diagnostic algorithm for MDR-TB; (2) NTEP management protocol.
+- **Audit:** Zero anatomical landmarks, zero diagnostic microbiology tests (CBNAAT/Truenat, *rpoB* gene), zero NTEP drug regimens (`BPaLM`), zero side-effect monitoring (QTc, LFT), zero P1↔P2 pathophysiology bridge. Pure Class-12 public health awareness essay.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **2.0 / 10** *(Off-Topic / Lay-Biology / Capped Band)*
+- **Breakdown:** 
+  - Demand & Structure: 0.5 / 2.5
+  - Accuracy & Pathophysiology: 0.5 / 2.0
+  - Clinical Analysis: 0.5 / 2.5
+  - Evidence & Protocols: 0.2 / 1.5
+  - Clarity & Vocabulary: 0.3 / 1.0
+  - P1↔P2 Synthesis: 0.0 / 0.5
+- **Pitfall Tags:** 
+  - `[Lay-Biology / GS-II-ification]` *(Severe: Answer reads like a general newspaper awareness essay on hygiene and nutrition without diagnostic tools, drug MOAs, or clinical protocols).*
+  - `[Sub-Part Ignored / Imbalanced]` *(Both explicit sub-parts—Diagnostic Algorithm and NTEP Management Protocol—completely omitted).*
+  - `[Stale Guidelines / Law]` *(Zero mention of modern molecular diagnostics or current NTEP all-oral regimens).*
+  - `[Assertion Without Mechanism]` *(Vague statements about taking "government antibiotic course" without naming drugs or dosing schedules).*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts a public health introduction on poverty and overcrowding but fails to define MDR-TB microbiologically (resistance to at least Isoniazid and Rifampicin) or clinically.
+- **Body / Main Analysis:** The entire body consists of generic lay advice (*"cover their mouths", "well-ventilated rooms", "protein-rich food"*). There is complete omission of the core medical science expectations: upfront rapid molecular testing (**CBNAAT / Truenat / LPA**) and the current NTEP **6-month all-oral `BPaLM` regimen** (**Bedaquiline + Pretomanid + Linezolid + Moxifloxacin**). 
+- **Conclusion:** Ends with generalized administrative duties for ASHA workers instead of clinical follow-up metrics, sputum culture conversion timelines, or nutritional support schemes (**Ni-kshay Poshan Yojana**).
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Diagnostic Algorithm:** Upfront molecular testing via **CBNAAT (GeneXpert) / Truenat** detecting `rpoB` gene mutations for Rifampicin resistance, paired with **Line Probe Assay (LPA)** for INH (`katG`/`inhA`) and fluoroquinolones.
+2. **NTEP `BPaLM` Regimen (2024–2027):** The 6-month (`26 weeks`) all-oral regimen comprising **Bedaquiline** (ATP synthase inhibitor), **Pretomanid** (mycolic acid synthesis inhibitor / NO donor), **Linezolid** (`600 mg` 50S ribosomal inhibitor), and **Moxifloxacin** (`400 mg` DNA gyrase inhibitor).
+3. **Safety Monitoring & Clinical Governance:** Baseline and monthly **ECG for QTc interval prolongation** (Bedaquiline/Moxifloxacin), complete blood counts for Linezolid-induced myelosuppression, and LFTs.
+4. **Social & Financial Support:** **Ni-kshay Poshan Yojana** direct benefit transfer enhanced to **`Rs 1,000/month`** for nutritional support.
+5. **Paper I ↔ Paper II Bridge:** *M. tuberculosis* cell wall mycolic acid structure and cord factor virulence (*trehalose dimycolate* inhibiting phagosome-lysosome fusion) bridging directly to drug targets.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Eradicate GS-II prose:* Never write public-health narrative essays ("eat healthy, cover mouth") for a Medical Science Optional paper; substitute with molecular tests, gene mutations, and clinical drug schedules.
+  2. *Address every sub-part:* Split the answer explicitly into Heading A (Diagnostic Algorithm) and Heading B (NTEP Protocol).
+  3. *Incorporate current guidelines:* Replace outdated DOTS references with modern NTEP `BPaLM` protocols and Ni-kshay financial frameworks.
+- **Topper Skeleton (150 Words / 10M):**
+  - **Diagnostics:** Upfront CBNAAT/Truenat (`rpoB` mutation) + Line Probe Assay (LPA for `katG`/`inhA` & fluoroquinolones).
+  - **NTEP BPaLM Regimen (6 Months All-Oral):** Bedaquiline + Pretomanid + Linezolid + Moxifloxacin (replaces toxic injectable kanamycin regimens).
+  - **Monitoring:** Baseline/monthly ECG (QTc tracking), CBC (myelosuppression), and sputum culture conversion at 2 & 4 months.
+  - **Support:** Ni-kshay Poshan Yojana (`Rs 1,000/mo`) + Ni-kshay Mitra.
+- **Next-Attempt Drill (5 Min):** Write out from memory the exact drug composition of the NTEP `BPaLM` regimen, their intracellular mechanisms of action (Paper I bridge), and the baseline investigations required prior to initiating Bedaquiline.
+
+---
+
+JSON Math Check: Final_Score=2.0, Max=10 -> target_r=(2.0/10)*4 = 0.80
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.8},{"criterion":"accuracy","weight":20,"rating":0.8},{"criterion":"analysis","weight":25,"rating":0.8},{"criterion":"evidence","weight":15,"rating":0.8},{"criterion":"clarity","weight":10,"rating":0.8},{"criterion":"synthesis","weight":5,"rating":0.8}]}
+```

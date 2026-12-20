@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Body handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes (`Yes/No`). Question text and sub-parts are fully available in the prompt images.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes (`Yes/No`).
+   - `3b.` Final handwritten line of last image (verbatim): `"In situations such as these, adequate safeguards and rehabilitation must be ensured for minimal risks and suffering."`? Yes (`Yes/No`).
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** N/A (GS-IV Case Study).
+5. **Topic Match (`off_topic` -> ALL `0`):** Asked Prompt Topic = [Case Study: Anti-encroachment drive, Simanta ADC dilemma, protest, options, dilemmas, qualities] | Image Answer Topic = [Case Study: Anti-encroachment drive, Simanta ADC dilemma, protest, options, dilemmas, qualities] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Subject:** GS-IV (Ethics, Integrity & Aptitude) — Section B Case Study
+- **Question Number:** Q.7 (20 Marks, 250–300 words)
+- **Topic:** Administrative Ethics — Anti-encroachment drive, minority/vulnerable displacement, mob agitation, rule of law vs. humanitarian crisis, officer's dilemma and required civil service values.
+- **Sub-Parts Answered:** (a) Options available, (b) Most appropriate option and why, (c) Ethical dilemmas, (d) Qualities of a public servant. All four sub-parts attempted.
+- **Visual & Layout Audit:** Neat pagination, clear sub-headings matching question parts `(a)`, `(b)`, `(c)`, and `(d)`, structured options with pros/cons, and concrete value examples (e.g., citing IPS Chetan Rathore). Word count is slightly above standard (~320 words across ~4 pages), but dense and well-structured.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **11.5 / 20** *(Good Topper-Competitive Band)*
+- **5-Dimension Breakdown:**
+  1. *Stakeholder Mapping & Context (15%):* 3.5 / 3.0
+  2. *Dilemma Framing (20%):* 4.5 / 4.0
+  3. *Option Evaluation (20%):* 3.5 / 4.0
+  4. *Phased/Pragmatic Decision & Safeguards (20%):* 4.0 / 4.0
+  5. *Ethical Justification & Values (25%):* 4.0 / 5.0
+- **Pitfall Tags (`03`):** `[None]` (Solid, disciplined case study response).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Dilemmas (Sub-part c):** The candidate starts directly with ethical dilemmas, framing clear tensions (*Court orders vs. safety*, *Rule of law vs. mob chaos*, *Environmental protection vs. indigenous land rights*). This is crisp and precise.
+- **Options Available & Evaluation (Sub-part a):** Outlines three clear options (Proceed despite risk, Call off completely, Call backup and engage with welfare dialogue). Merits and demerits are logically deduced for Options 1 and 2, though Option 3's demerit section spills over slightly.
+- **Best Option & Justification (Sub-part b):** Selects Option 3 correctly, showing practical administrative wisdom (combining enforcement with dialogue and rehabilitation) rather than cowardly capitulation or reckless confrontation. Justified via Kantian deontology and duty.
+- **Qualities Required (Sub-part d):** Identifies Integrity, Emotional Intelligence, Dedication, and Tolerance. The inclusion of a real administrative example (*IPS Chetan Rathore diffusing protests*) adds high-yield application value.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Administrative/Statutory Framework:** Explicit mention of the **Scheduled Tribes and Other Traditional Forest Dwellers (FRA) 2006**, **Fifth Schedule** safeguards, or **Second ARC 3rd/5th Reports** (Crisis Management / Public Order) would strengthen institutional grounding.
+- **Phased Action Plan:** Explicitly structuring Option 3 into *Immediate* (temporary shelter/cooling down), *Medium* (re-verification under FRA/rehabilitation packages), and *Long-term* (mitigating human-elephant conflict via eco-corridors without arbitrary displacement) would elevate the answer to a 13.5+ level.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Ensure balanced sub-part formatting so that option demerits do not bleed awkwardly across page breaks.
+  2. Integrate specific legal statutes governing forest/tribal evictions (*FRA 2006*) alongside Kantian ethics.
+  3. Structure the final course of action into clear temporal phases (Immediate vs. Medium-term).
+- **Model Upgrade (Topper Skeleton):**
+  - *Stakeholders:* Evicted tribals/women/children, District Admin (Simanta), Forest Dept, Local Press, Wildlife (Elephant conservation).
+  - *Dilemma:* Legality & Ecological necessity vs. Compassion & Procedural sensitivity towards vulnerable groups.
+  - *Action:* Option 3 + FRA compliance check + structured dialogue with women leaders via local civil society.
+- **Next-Attempt Drill (5 Min):** Rewrite the "Course of Action" for an administrative clash using a 3-step temporal framework (Immediate containment, Medium-term legal/rehabilitative review, Long-term ecological prevention).
+
+---
+JSON Math Check: Final_Score=11.5, Max=20 -> target_r=(11.5/20)*4 = 2.30
+```json
+{"status":"rated","paper":"GS-IV Sec-B Case Study","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":2.3},{"criterion":"tension","weight":20,"rating":2.3},{"criterion":"option","weight":20,"rating":2.3},{"criterion":"decision","weight":20,"rating":2.3},{"criterion":"safeguard","weight":25,"rating":2.3}]}
+```

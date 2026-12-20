@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No, typed clear text submission).
+- **2. Question Available (`unresolved - missing question`):** No (Question 3b text is fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** 
+  - 3a (`"This is the complete submission."` present?): Yes.
+  - 3b (Clean end?): Yes.
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - `Asked=[Electrocyclic ring closure of (2E,4Z,6E)-octa-2,4,6-triene via FMO, symmetry correlation, stereochemistry] | Answer=[Complete Woodward-Hoffmann FMO analysis, nodal phases, con/disrotatory paths, and cis/trans product stereochemistry] | Match=[Yes]`
+  - Fabrication Check: Clean, rigorous, and accurate Woodward-Hoffmann FMO analysis.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Chemistry Paper II, Section A (Pericyclic Reactions & Organic Photochemistry).
+- **Topic:** Electrocyclic ring closure of $6\pi$ trienes, FMO theory, symmetry correlation, and stereochemical outcome.
+- **Marks Allocated:** `20 Marks`.
+- **Directive:** Analyze and predict exact product stereochemistry.
+- **Audit:** Excellent handling of the $6\pi$ system, $\psi_3$ vs $\psi_4^*$ HOMO identification, disrotatory ($\Delta$) vs conrotatory ($h\nu$) rotational modes, and specific terminal methyl stereochemical tracking in $(2E,4Z,6E)$-octa-2,4,6-triene. Boxed final answer present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `18.5 / 20` *(Tier 5: Topper Complete Rigor)*
+- **Breakdown:** 
+  - $\pi$-Electron count & $4n+2$ classification: `3.0 / 3.0`
+  - Thermal ($\Delta$) FMO analysis ($\psi_3$, disrotatory, *cis* product): `6.0 / 6.0`
+  - Photochemical ($h\nu$) FMO analysis ($\psi_4^*$, conrotatory, *trans* product): `6.0 / 6.0`
+  - Symmetry correlation / stereochemical methyl tracking & boxed result: `3.5 / 5.0` (Minor omission: formal orbital symmetry correlation diagram via $\sigma_v / C_2$ symmetry elements is sketched conceptually but not fully explicitly detailed).
+- **Tags (`04`):** None (Exemplar Topper Script).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **$\pi$-Electron Count:** Correctly identifies $(2E,4Z,6E)$-octa-2,4,6-triene as a $6\pi$-electron system ($4n+2$, $n=1$), classifying it under thermal disrotatory and photochemical conrotatory electrocyclic rules.
+2. **Thermal ($\psi_3$ HOMO):** Correctly identifies $\psi_3$ as the thermal HOMO with 2 nodes, demonstrating that terminal lobes have the same phase (symmetric relative to $C_2$ axis / antisymmetric relative to $\sigma_h$), requiring a **disrotatory** mode for constructive $\sigma$ overlap.
+3. **Photochemical ($\psi_4^*$ HOMO):** Correctly identifies photoexcitation to $\psi_4^*$ (3 nodes, antisymmetric relative to $C_2$ / symmetric relative to $\sigma_h$), necessitating **conrotatory** rotational mode.
+4. **Stereochemical Outcome:** Tracks $(2E,4Z,6E)$ stereochemistry impeccably. Out-out methyl termini under disrotatory motion yield *cis*-5,6-dimethylcyclohexa-1,3-diene; conrotatory motion yields *trans*-5,6-dimethylcyclohexa-1,3-diene (racemic).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To elevate this to an absolute 20/20 Topper script, the candidate could explicitly draw:
+1. The 6 FMO energy levels ($\psi_1$ through $\psi_6^*$) with nodal distributions and phase signs ($+$ and $-$).
+2. The correlation diagram connecting reactant symmetry ($C_2$ or $\sigma_v$) to product symmetry during ring closure.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly sketch the $6\pi$ orbital phase diagram showing $\psi_3$ and $\psi_4^*$ nodal planes.
+  2. State the exact molecular point group correlation ($C_s$ to $C_s$ for disrotatory vs $C_2$ to $C_2$ for conrotatory).
+  3. Include a clear Newman or chair projection of the resulting cyclohexadiene dimethyl groups.
+- **Full-Marks Blueprint:** Definition $\to$ $\pi$ count $\to$ FMO sketches ($\psi_3, \psi_4^*$) $\to$ Thermal disrotatory mechanistic arrow/rotation $\to$ Photochemical conrotatory mechanism $\to$ Substrate $(2E,4Z,6E)$ geometry mapping $\to$ Boxed stereochemical outcome.
+- **5-Min Drill:** Practice the $4n$ ($4\pi$ cyclobutene) vs $4n+2$ ($6\pi$ cyclohexadiene) thermal/photochemical matrix to prevent under-exam confusion.
+
+---
+
+```json
+{"status":"rated","paper":"CHEM-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

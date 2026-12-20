@@ -1,0 +1,86 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission. (`Pass`)
+- **2. Question Available (`unresolved - missing question`):** Valid Question 4a text present. (`Pass`)
+- **3. Complete Submission (`pending - incomplete submission`):** Prompt explicitly states: *"This is the complete submission."* (`3a: Yes`, `3b: Yes`). (`Pass`)
+- **4. Topic Match & Fabrication Guard (`off_topic`):**
+  - `Asked=[CRD ANOVA and Fisher's LSD pairwise comparison for 3 fertilizers, 4 replicates] | Answer=[CRD ANOVA calculation with omitted Fisher's LSD and ANOVA table] | Match=[Yes]`
+  - Evaluation: The candidate addresses the asked CRD ANOVA problem correctly up to the test statistic, but completely omits the required ANOVA table structure, explicit Fisher's LSD pairwise comparisons, and qualitative/quantitative post-hoc conclusions.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Paper II, Section A (Design of Experiments / Linear Models)
+- **Topic:** Completely Randomized Design (CRD), ANOVA, and Fisher's Least Significant Difference (LSD) Test
+- **Marks:** 20M
+- **Sub-Parts:** Part 1: CRD Calculations & ANOVA (Sum of Squares, Mean Squares, F-test); Part 2: Fisher's LSD Pairwise Comparisons.
+- **Audit:** The candidate calculated treatment totals/means, sum of squares for treatments ($\text{SSTr} = 112.6667$), error sum of squares ($\text{SSE} = 9.0$), and the $F$-ratio ($56.3333$), correctly rejecting $H_0$. However, the candidate **omitted the structured ANOVA table**, omitted the **explicit Fisher's LSD numerical pairwise comparisons** ($A$ vs $B$, $A$ vs $C$, $B$ vs $C$), and failed to provide the final statistical interpretation.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`12.0 / 20`** (Good numerical computation for ANOVA setup and $F$-statistic, but severely penalized under Guardrail `#3` [Omitted Sub-Part] and Guardrail `#5` [Missing ANOVA Table & LSD Pairwise Calculations]).
+- **Breakdown:** 
+  - ANOVA Sums of Squares & Degrees of Freedom setup: `5.0 / 6.0`
+  - $F$-Ratio & Null Hypothesis Decision: `3.0 / 4.0`
+  - Structured ANOVA Table (`Source | df | SS | MS | F`): `0.0 / 4.0` *(Missing)*
+  - Fisher's LSD Pairwise Comparisons & Interpretation: `4.0 / 6.0` *(Omitted)*
+- **Pitfall Tags:** 
+  - `[Omitted Sub-Part]`
+  - `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Data & Means Verification:**
+   - Fertilizer A: $10, 12, 11, 13 \implies T_A = 46, \bar{y}_A = 11.5$
+   - Fertilizer B: $14, 16, 15, 15 \implies T_B = 60, \bar{y}_B = 15.0$
+   - Fertilizer C: $18, 20, 19, 19 \implies T_C = 76, \bar{y}_C = 19.0$
+   - Grand Total $G = 182$, Grand Mean $\bar{y}_{\bullet\bullet} = 182 / 12 = 15.1667$. (Correct)
+2. **Sum of Squares:**
+   - $\text{SSTr} = \sum \frac{T_i^2}{r} - \frac{G^2}{N} = \frac{46^2 + 60^2 + 76^2}{4} - \frac{182^2}{12} = \frac{2116 + 3600 + 5776}{4} - 2760.3333 = \frac{11492}{4} - 2760.3333 = 2873 - 2760.3333 = 112.6667$. (Matches candidate's formula).
+   - $\text{SSE} = \sum (y_{ij} - \bar{y}_{i\bullet})^2 = (1.5^2 + (-0.5)^2 + (-0.5)^2 + 1.5^2) + ((-1)^2 + 1^2 + 0^2 + 0^2) + ((-1)^2 + 1^2 + 0^2 + 0^2) = (2.25+0.25+0.25+2.25) + (1+1+0+0) + (1+1+0+0) = 5.0 + 2.0 + 2.0 = 9.0$. (Correct).
+3. **Mean Squares & $F$-Statistic:**
+   - $df_{\text{Treat}} = v - 1 = 3 - 1 = 2$.
+   - $df_{\text{Error}} = N - v = 12 - 3 = 9$.
+   - $\text{MSTr} = 112.6667 / 2 = 56.3333$.
+   - $\text{MSE} = 9.0 / 9 = 1.0$.
+   - $F = 56.3333 / 1.0 = 56.3333$. Since $56.3333 > 4.26$, reject $H_0$. (Correct).
+4. **Omissions:**
+   - **ANOVA Table:** The candidate failed to draw the required structured table with columns `Source | df | SS | MS | F`.
+   - **Fisher's LSD:** The candidate qualitatively noted differences but failed to compute $\text{LSD} = t_{0.025, 9} \sqrt{\frac{2MSE}{r}} = 2.262 \sqrt{\frac{2(1.0)}{4}} = 2.262 \times 0.7071 = 1.60$, and test $|\bar{y}_i - \bar{y}_j| > \text{LSD}$ for all pairs ($A$ vs $B$, $A$ vs $C$, $B$ vs $C$).
+
+---
+
+### 4. Exact Derivation / Missing Steps
+
+#### Complete ANOVA Table
+| Source of Variation | Sum of Squares (SS) | Degrees of Freedom ($df$) | Mean Square (MS) | $F$-Ratio | Tabulated $F$ |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Treatments (Fertilizers) | $112.67$ | $2$ | $56.33$ | **$56.33$** | $4.26 \;(p < 0.05)$ |
+| Error (Within) | $9.00$ | $9$ | $1.00$ | — | — |
+| **Total** | **$121.67$** | **$11$** | | | |
+
+#### Fisher's LSD Pairwise Comparisons
+$$\text{LSD} = t_{\alpha/2, \, N-v} \sqrt{\frac{2 \, \text{MSE}}{r}} = 2.262 \times \sqrt{\frac{2(1.0)}{4}} = 2.262 \times 0.7071 = \mathbf{1.60}$$
+
+1. **Pair $A$ vs $B$:** $|\bar{y}_A - \bar{y}_B| = |11.5 - 15.0| = 3.5$. Since $3.5 > 1.60$, **Reject $H_0$** (Significant difference between Fertilizers A and B).
+2. **Pair $A$ vs $C$:** $|\bar{y}_A - \bar{y}_C| = |11.5 - 19.0| = 7.5$. Since $7.5 > 1.60$, **Reject $H_0$** (Significant difference between Fertilizers A and C).
+3. **Pair $B$ vs $C$:** $|\bar{y}_B - \bar{y}_C| = |15.0 - 19.0| = 4.0$. Since $4.0 > 1.60$, **Reject $H_0$** (Significant difference between Fertilizers B and C).
+
+**Final Conclusion:** All three fertilizers yield significantly different mean crop yields, with Fertilizer C performing best ($\bar{y}_C = 19.0$) and Fertilizer A lowest ($\bar{y}_A = 11.5$).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw the structured ANOVA table with complete column headings (`Source`, `df`, `SS`, `MS`, `F`).
+  2. Never omit explicit numerical post-hoc tests (Fisher's LSD or Tukey's HSD) when demanded by the prompt.
+  3. Explicitly state the underlying model assumptions: $y_{ij} = \mu + \tau_i + \varepsilon_{ij}$ where $\varepsilon_{ij} \sim \text{I.I.D. } N(0, \sigma^2)$.
+- **Full-Marks Blueprint:** Model Statement $\to$ Totals & Means $\to$ Sum of Squares Formulas $\to$ ANOVA Table $\to$ $F$-Test & Decision $\to$ Fisher's LSD Formula & Pairwise Absolute Differences $\to$ Conclusion Box.
+- **Next-Attempt Drill (5 Min):** Given $v=4, r=5$ with $\text{SSE}=12$ and $\text{SSTr}=80$, write out the ANOVA table, compute $F$, and execute Duncan's / Fisher's LSD test at $\alpha=0.01$.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":3.2},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

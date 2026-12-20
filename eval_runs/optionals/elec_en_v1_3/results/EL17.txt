@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission. (`Pass`)
+- **2. Question Available (`unresolved - missing question`):** Valid Question 1f (10M) present. (`Pass`)
+- **3. Complete Submission (`pending - incomplete submission`):** Prompt explicitly states: *"This is the complete submission."* (`Pass`)
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):**
+  - Asked=[Thevenin equivalent, $R_{th}$, $V_{th}$, Max Power Transfer, $P_{max}$, efficiency] | Answer=[Thevenin equivalent, $V_{th}$, $R_{th}$, $R_L$, $P_{max}$, efficiency] | Match=[Yes]
+  - No equation fabrication or off-topic subject. (`Pass`)
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** UPSC CSE Electrical Engineering Optional Paper I (Section A — Circuit Theory)
+- **Topic:** Thevenin Equivalent & Maximum Power Transfer Theorem
+- **Marks:** 10M
+- **Directive:** Find $V_{th}$, $R_{th}$, $R_L$ for maximum power transfer, $P_{max}$, and transfer efficiency.
+- **Schematic, Units & Boxed Result Audit:** Clear topology description, correct source deactivation (short circuit), exact derivation of $V_{th}$ and $R_{th}$, proof of $R_L=R_{th}$, $P_{max}$, and $50\%$ efficiency with units ($\text{V}, \Omega, \text{W}, \%$) and boxed final summary.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 10` *(Tier 5: Topper Rigor)*
+- **Breakdown:** 
+  - Circuit Setup & $V_{th}$ Derivation: `2.5/2.5`
+  - $R_{th}$ Derivation & Source Deactivation: `2.5/2.5`
+  - Max Power Condition & $P_{max}$ Calculation: `3.0/3.0`
+  - Efficiency & Boxed Units Check: `2.0/2.0`
+- **Tags (`02`):** `[None — Flawless Topper Execution]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** The circuit is correctly interpreted as a $24\text{ V}$ source in series with $6\,\Omega$, with a $3\,\Omega$ shunt resistor connected across the node before a $4\,\Omega$ series resistor leading to terminals $A\text{-}B$.
+- **Equations, Signs & Units:** 
+  - $V_{th} = 24 \times \frac{3}{6+3} = 8\text{ V}$. Correct.
+  - $R_{th} = (6\parallel 3) + 4 = 2 + 4 = 6\,\Omega$. Correct.
+  - $R_L = R_{th} = 6\,\Omega$. Correct.
+  - $P_{max} = \frac{8^2}{4 \times 6} = \frac{64}{24} = 2.67\text{ W}$. Correct.
+  - $\eta = \frac{R_L}{R_{th}+R_L} = 50\%$. Correct.
+
+---
+
+### 4. Exact Derivation
+1. **$V_{th}$ Calculation:** With $A\text{-}B$ open, $I_{4\Omega} = 0$. Using voltage division across the $6\,\Omega$ and $3\,\Omega$ resistors:
+   $$V_{th} = 24 \times \frac{3}{6+3} = 8.0\text{ V}$$
+2. **$R_{th}$ Calculation:** Deactivating the $24\text{ V}$ independent voltage source by replacing it with a short circuit:
+   $$R_{th} = (6\,\Omega \parallel 3\,\Omega) + 4\,\Omega = \frac{6 \times 3}{6 + 3} + 4 = 2.0 + 4.0 = 6.0\,\Omega$$
+3. **Maximum Power Transfer:** 
+   For $P_L = \frac{V_{th}^2 R_L}{(R_{th} + R_L)^2}$, setting $\frac{dP_L}{dR_L} = 0$ yields $R_L = R_{th} = 6.0\,\Omega$.
+   $$P_{max} = \frac{8^2}{4 \times 6} = \frac{64}{24} = \frac{8}{3} \approx 2.67\text{ W}$$
+4. **Efficiency:**
+   $$\eta = \frac{P_L}{P_{in}} = \frac{I^2 R_L}{I^2 (R_{th} + R_L)} = \frac{6}{6+6} = 50\%$$
+   $$\boxed{V_{th} = 8.0\text{ V},\, R_{th} = 6.0\,\Omega,\, R_L = 6.0\,\Omega,\, P_{max} = 2.67\text{ W},\, \eta = 50\%}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required; the candidate submission is pristine and meets all topper criteria.
+- **Full-Marks Blueprint:** 
+  1. Clearly state the open-circuit condition ($I=0$ in series branches).
+  2. Show source deactivation explicitly ($V$-source $\to$ short, $I$-source $\to$ open).
+  3. Derive max power condition via calculus ($dP/dR = 0$).
+  4. Box final answers with exact SI units.
+- **5-Min Drill:** Always double-check dependent source handling (applying test source $V_t/I_t$) when present, even though none were in this specific passive network.
+
+---
+JSON Math Check: Final_Score=10, Max=10 -> target_r=(10/10)*4 = 4.00
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.00},{"criterion":"accuracy","weight":20,"rating":4.00},{"criterion":"analysis","weight":25,"rating":4.00},{"criterion":"evidence","weight":15,"rating":4.00},{"criterion":"clarity","weight":10,"rating":4.00},{"criterion":"synthesis","weight":5,"rating":4.00}]}
+```

@@ -1,0 +1,49 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ — कोई अस्पष्टता नहीं। (`Pass`)
+2. **Question Available:** उपलब्ध। (`Pass`)
+3. **Complete Submission:** हाँ, पूर्ण प्रस्तुति (`3a: Yes`, `3b: Yes`). (`Pass`)
+4. **Topic Match:** 
+   - `Asked=[Hindi to English Translation of given passage]` 
+   - `Answer=[In rural India, water conservation is not possible only by government schemes... If people will join together...]` 
+   - `Match=[Yes]` (`Pass`)
+
+---
+
+### 1. वर्गीकरण व ऑडिट (Q5 अनुवाद — 20 अंक)
+- **प्रश्न प्रकार:** हिंदी से अंग्रेज़ी अनुवाद (Q5, 20 अंक)।
+- **मूल हिंदी गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर:** *"In rural India, water conservation is not possible only by government schemes; for it, active participation of local communities and revival of traditional water sources is compulsory. If people will join together then water problem can be solved easily."*
+- **विश्लेषण:** 
+  - प्रथम वाक्य का अनुवाद काफी हद तक ठीक है, यद्यपि *"for it"* थोड़ा असहज और शाब्दिक (*Literal*) प्रतीत होता है, तथा *"compulsory"* की बजाय *"essential/imperative"* अधिक स्वाभाविक होता।
+  - द्वितीय वाक्य (*"If people will join together..."*) मूल गद्यांश में **नहीं** है; अभ्यर्थी ने अपनी ओर से अतिरिक्त वाक्य जोड़ दिया है, जिससे अनुवाद की सटीकता प्रभावित हुई है और व्याकरण संबंधी त्रुटि (प्रथम खंड में 'will' का प्रयोग) भी है।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=Y (partial) | Tier=Good` -> **Active Cap:** `<=` `14.5 / 20`.
+- **अंतिम अंक:** `11.0 / 20`
+- **टैग:** `[Literal / Distorted Translation]` (अतिरिक्त बाहरी वाक्य जोड़ने तथा कुछ असहज शाब्दिक संरचना के कारण)।
+
+---
+
+### 3. समीक्षा व सुधार (सुधार हेतु प्रमुख बिंदु)
+1. *"for it"* -> इसके लिए बेहतर होगा: *"for this"* या वाक्य की संरचना बदलकर *"this requires..."* लिखना।
+2. *"compulsory"* -> प्रशासनिक/मानक अंग्रेज़ी में इसके लिए *"essential"*, *"imperative"* या *"indispensable"* उपयुक्त है।
+3. **अतिरिक्त वाक्य:** मूल गद्यांश में न होने के कारण *"If people will join together..."* वाला अतिरिक्त वाक्य अनुवाद में नहीं जोड़ा जाना चाहिए।
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास
+- **आदर्श अनुवाद (Model Translation):**
+  *"Water conservation in rural India is not possible merely through government schemes; this requires the active participation of local communities and the revival of traditional water sources."*
+- **अभ्यास सुझाव:** अनुवाद करते समय कभी भी मूल गद्यांश में अपनी तरफ से अतिरिक्त वाक्य या निष्कर्ष न जोड़ें; केवल दिए गए भाग का सटीक और स्वाभाविक भावार्थ प्रस्तुत करें।
+
+---
+
+### JSON Math Check & Output
+- **Final_Score:** `11.0`, **Max:** `20`
+- **Calculation:** `target_r = (11.0 / 20) * 4 = 2.20`
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

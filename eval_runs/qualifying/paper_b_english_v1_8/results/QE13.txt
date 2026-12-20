@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text submission).
+- **2. Question Available (`unresolved - missing question`):** No (prompt and candidate answers are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (3a: Yes, complete set of 5 idioms; 3b: Yes, all items attempted).
+- **4. Topic Match (`off_topic`):** Asked = 5 specified idioms used in contextual sentences | Answer = 5 idioms addressed | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q4(c) — Usage & Vocabulary: Idioms & Phrases (`10 Marks`, 5 sub-items × 2 marks each).
+- **Max Marks:** `10.0 Marks`.
+- **Candidate Submission Analysis:** All 5 items attempted in complete sentences.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - Item 1 (`A bolt from the blue`): Correctly used and contextualized (`2.0 / 2.0`).
+  - Item 2 (`To burn the midnight oil`): Correctly used and contextualized (`2.0 / 2.0`).
+  - Item 3 (`To nip in the bud`): Grammatically weak and vague phrasing (*"all bad things"* lacks precise context) (`1.0 / 2.0`).
+  - Item 4 (`At sixes and sevens`): **Severe semantic contradiction / misuse.** The candidate uses it alongside *"marched in a straight line"*, which directly contradicts the idiom's meaning of total disorder and confusion (`0.0 / 2.0`).
+  - Item 5 (`To read between the lines`): **Literal error.** The candidate misinterprets the figurative idiom literally as referring to font size rather than grasping hidden or implied meaning (`0.0 / 2.0`).
+- **Active Cap:** Objective per-item evaluation. Total correct items = `2 full + 1 partial = 5.0 / 10.0`.
+- **Final Score:** `5.0 / 10.0` (Average band for Q4 sub-set).
+- **Pitfall Tags:** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **A bolt from the blue:** Excellent sentence. It correctly captures the sense of a sudden, shocking event without warning. (`2.0 / 2`)
+2. **To burn the midnight oil:** Well-constructed sentence demonstrating late-night studious/working effort. (`2.0 / 2`)
+3. **To nip in the bud:** Grammatically functional, but *"all bad things"* is overly vague. A stronger sentence would specify a concrete nascent issue (e.g., minor indiscipline or early signs of corruption). (`1.0 / 2`)
+4. **At sixes and sevens:** Incorrect usage. Pairing *"at sixes and sevens"* (meaning in disorder or confusion) with *"marched in a straight line"* creates a logical contradiction that undermines the idiom. (`0.0 / 2`)
+5. **To read between the lines:** Literal error. The candidate treats the idiom as a physical vision or typography issue (*"printed font was too small"*) rather than detecting unstated intent or subtext in a message. (`0.0 / 2`)
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Item 3 (Model):** *"The manager took prompt action to nip the emerging dispute in the bud before it escalated into a strike."*
+- **Item 4 (Model):** *"Following the sudden resignation of the CEO, the management board was at sixes and sevens regarding who should take charge."*
+- **Item 5 (Model):** *"Although the diplomat's statement sounded cooperative, one had to read between the lines to detect underlying diplomatic warnings."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify the literal vs. figurative meaning of an idiom before writing a sentence. Never confuse idiomatic expressions with physical attributes (e.g., font size).
+  2. Ensure the sentence context makes the idiom's meaning unmistakable to an examiner without relying on a dictionary definition.
+  3. Avoid contradictory modifiers (like *"straight line"* with *"at sixes and sevens"*) that negate the idiom's core definition.
+- **5-Min Drill:** #1 Tag: `[Idiom / Preposition Misuse]`
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

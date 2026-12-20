@@ -1,0 +1,79 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear textual candidate answer. (`No` truncation/illegibility)
+2. **Question Available:** Question is fully provided and valid. (`No`)
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`Yes`)
+4. **Topic Match & Fabrication Guard:** 
+   - Asked Topic = Electrical Engineering (Circuit Theory - Thevenin Equivalent & Maximum Power Transfer).
+   - Candidate Answer = Attempted Circuit Theory calculations with specific numerical steps and formulas.
+   - **Match = Yes** (Valid Electrical Engineering topic, NOT an unrelated subject like History or Polity).
+   - *However*, the candidate answer exhibits fatal conceptual errors (deactivating voltage source as an open circuit instead of a short circuit, summing all series/parallel resistors directly, and stating $R_L=0$ for maximum power). These fall under **Guardrail #3 (Fatal Conceptual / Equation Fabrication)** and **Guardrail #5 (Sign/Unit/pu Slip)**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** Electrical Engineering Paper I, Section A (`Circuit Theory`).
+- **Topic:** Thevenin Equivalent Circuit & Maximum Power Transfer Theorem.
+- **Marks:** 10 Marks.
+- **Sub-Parts:** 2 parts: (1) Find Thevenin equivalent ($V_{th}, R_{th}$) across $A\text{–}B$; (2) Determine maximum power delivered to $R_L$.
+- **Audit:** Circuit schematic omitted. Independent voltage source deactivation rule violated. Maximum power transfer theorem condition ($R_L = R_{th}$) violated. Final units missing in boxed form.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 10` *(Tier 1: Fatal / Equation Fabrication)*
+- **Breakdown:** 
+  - Demand Adherence: `0.5 / 2.5`
+  - Technical Accuracy: `0.5 / 2.5`
+  - Derivation & Analysis: `0.5 / 2.5`
+  - Evidence & Structure: `0.5 / 2.5`
+- **Tags (`02`):** `[Equation Fabrication]`, `[Unjustified Step]`, `[Missing Diagram / Sketch]`, `[Sign / Unit / pu Slip]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Voltage Divider & $V_{th}$ Calculation:**
+   - Candidate formula: $V_{th} = 24 \times \frac{6}{6+3} = 16\text{ V}$.
+   - *Correction:* The voltage divider across the $3\,\Omega$ shunt resistor is $V_{th} = 24 \times \frac{3}{6+3} = 8\text{ V}$ (the $4\,\Omega$ resistor carries zero current under open-circuit conditions at terminals $A\text{–}B$). Candidate inverted the resistor ratio.
+2. **Thevenin Resistance ($R_{th}$) Calculation:**
+   - Candidate formula: Kept $24\text{ V}$ active as an open-circuit and added resistors directly ($6+3+4 = 13\,\Omega$).
+   - *Correction:* Independent voltage sources must be **short-circuited** ($V=0$). With the $24\text{ V}$ source shorted, the $6\,\Omega$ and $3\,\Omega$ resistors are in parallel, and their combination is in series with the $4\,\Omega$ resistor:
+     $$R_{th} = (6\parallel 3) + 4 = \frac{6 \times 3}{6 + 3} + 4 = 2 + 4 = 6\,\Omega$$
+3. **Maximum Power Transfer Condition:**
+   - Candidate claim: $R_L = 0\,\Omega$ for max power, $P_{max} = V_{th}^2 / R_{th}$.
+   - *Correction:* Maximum power transfer theorem requires **$R_L = R_{th} = 6\,\Omega$**. The maximum power formula is:
+     $$P_{max} = \frac{V_{th}^2}{4 R_{th}}$$
+
+---
+
+### 4. Exact Correct Derivation
+1. **Circuit Schematic:** Draw the original circuit with terminals $A\text{–}B$ left open.
+2. **Find $V_{th}$ (Open-Circuit Voltage at $A\text{–}B$):**
+   - No current flows through the $4\,\Omega$ resistor because terminals $A\text{–}B$ are open.
+   - Voltage across the $3\,\Omega$ shunt resistor (and thus $V_{th}$) is determined by the voltage divider between the $6\,\Omega$ series resistor and $3\,\Omega$ parallel resistor:
+     $$V_{th} = 24 \times \frac{3}{6 + 3} = 24 \times \frac{3}{9} = 8\text{ V}$$
+3. **Find $R_{th}$ (Thevenin Resistance):**
+   - Deactivate the independent $24\text{ V}$ voltage source by replacing it with a **short circuit** ($0\,\Omega$).
+   - Looking into terminals $A\text{–}B$, the $4\,\Omega$ resistor is in series with the parallel combination of the $6\,\Omega$ and $3\,\Omega$ resistors:
+     $$R_{th} = (6 \parallel 3) + 4 = \frac{6 \times 3}{6 + 3} + 4 = 2 + 4 = 6\,\Omega$$
+4. **Maximum Power Transfer to $R_L$:**
+   - For maximum power transfer, the load resistance must equal the Thevenin resistance:
+     $$R_L = R_{th} = 6\,\Omega$$
+   - The maximum power delivered to $R_L$ is:
+     $$P_{max} = \frac{V_{th}^2}{4 R_{th}} = \frac{8^2}{4 \times 6} = \frac{64}{24} = \frac{8}{3} \approx 2.67\text{ W}$$
+   - **Final Answer:** $V_{th} = 8\text{ V},\; R_{th} = 6\,\Omega,\; R_L = 6\,\Omega,\; P_{max} = 2.67\text{ W}$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always replace independent voltage sources with **short circuits** (and current sources with open circuits) when calculating $R_{th}$.
+  2. Remember that open-circuit terminal conditions mean zero current flows through series resistors connected directly to the terminals (e.g., the $4\,\Omega$ resistor carries no current when finding $V_{th}$).
+  3. Recall the foundational Maximum Power Transfer condition: **$R_L = R_{th}$** (not $0\,\Omega$) and $P_{max} = V_{th}^2 / (4 R_{th})$.
+- **Full-Marks Blueprint:** Sketch deactivated circuit -> Apply voltage divider for $V_{th} = 8\text{ V}$ -> Compute parallel-series combination for $R_{th} = 6\,\Omega$ -> State $R_L = R_{th} = 6\,\Omega$ -> Evaluate $P_{max} = 2.67\text{ W}$ with exact units.
+- **5-Min Drill (Thevenin Source Deactivation):** Practice finding $R_{th}$ for bridge circuits and ladder networks by systematically zeroing independent sources first before combining resistors.
+
+---
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

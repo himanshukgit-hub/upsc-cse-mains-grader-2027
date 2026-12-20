@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission — Pass.
+2. **Question Available:** Complete prompt and answer present — Pass.
+3. **Complete Submission:** `3a: Yes` (explicitly stated: "This is the complete submission."). Clean end — Pass.
+4. **Topic Match & Fabrication Guard:** Asked=[Simply supported beam reactions, SFD, BMD, max bending moment] | Answer=[Reactions and SFD computed; **BMD and max bending moment completely omitted**] | Match=[Yes — addresses asked topic]. Because BMD and max bending moment are entirely missing, this triggers **Guardrail #2: Omitted Sub-Part**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section A (Strength of Materials / Structural Analysis)
+- **Topic:** Determinate Beam Reactions, SFD and BMD
+- **Marks:** 10M
+- **Directive:** Compute reactions, draw/tabulate SFD and BMD ordinates, and find maximum bending moment.
+- **Audit:** Candidate computes support reactions ($R_A = R_B = 75\text{ kN}$) and SFD ordinates correctly, **but completely omits the Bending Moment Diagram (BMD) ordinates and the maximum bending moment calculation**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` *(Tier 2: Capped due to Omitted Sub-Part)*
+- **Breakdown:** 
+  - Reactions & SFD setup: `3.5 / 5`
+  - BMD ordinates & Maximum Bending Moment: `1.5 / 5` (omitted)
+- **Tags:** `[Omitted Sub-Part]`, `[Missing SFD / BMD]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Reactions:** Total load $= wL + W = (20 \times 6) + 30 = 120 + 30 = 150\text{ kN}$. By symmetry, $R_A = R_B = 150 / 2 = 75\text{ kN}$. *(Correct)*
+- **SFD Ordinates:** $V_A = +75\text{ kN}$; just left of mid-span $V_{C-} = 75 - (20 \times 3) = +15\text{ kN}$; just right of mid-span $V_{C+} = 15 - 30 = -15\text{ kN}$; at $B$, $V_B = -75\text{ kN}$. *(Correct)*
+- **Omitted Sub-Part:** The prompt explicitly asks to "draw/tabulate SFD and BMD ordinates, and find the maximum bending moment." The candidate stops after SFD, completely skipping BMD ordinates and peak bending moment calculation. Per Guardrail #2, omitting a major sub-part strictly caps the score at `<= 50%` (`<= 5.0 / 10`).
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+- **Bending Moment Calculations:**
+  - Bending moment equation for span AC ($0 \le x \le 3\text{ m}$): $M(x) = R_A x - \frac{w x^2}{2} = 75 x - 10 x^2$.
+  - At $x = 0$ ($A$): $M_A = 0\text{ kN-m}$.
+  - At $x = 1.5\text{ m}$ (where $V = 0$): $M_{1.5} = 75(1.5) - 10(1.5)^2 = 112.5 - 22.5 = 90\text{ kN-m}$.
+  - At $x = 3\text{ m}$ ($C$): $M_C = 75(3) - 10(3)^2 = 225 - 90 = 135\text{ kN-m}$.
+  - By symmetry, $M_B = 0\text{ kN-m}$.
+- **Maximum Bending Moment:** Occurs at mid-span $C$ ($x = 3\text{ m}$), where $M_{\max} = 135\text{ kN-m}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never leave out second-half deliverables (BMD when SFD is asked, or vice versa).
+  2. Write out bending moment equations $M(x)$ for each segment bounded by concentrated loads.
+  3. Identify the point of zero shear ($V = 0$) to verify local maxima/minima in the bending moment curve.
+- **Full-Marks Blueprint:** Reactions $\to$ SFD values at all critical sections $\to$ BM equations/values at $A, C, B$ $\to$ Locate max BM at mid-span ($135\text{ kN-m}$) $\to$ Box final answers with consistent units (`kN`, `kN-m`).
+- **5-Min Drill:** Practice combined UDL + central point load beams: write $M(x)$, integrate $V(x) = dM/dx = 0$, and evaluate peak moments in under 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

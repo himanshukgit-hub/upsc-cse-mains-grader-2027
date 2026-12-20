@@ -1,0 +1,47 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` = STOP). Text is legible.
+2. **Question Available (`unresolved - missing question`):** No (`Yes` = STOP).
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (Prompt states: "This is the complete submission.") | `3b: Yes`.
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked: "राष्ट्रीय शिक्षा नीति 2020 और मातृभाषा में शिक्षा का महत्व" (National Education Policy 2020 and the Importance of Mother Tongue in Education).
+   - Answer: "ब्लैक होल अंतरिक्ष में वे खगोलीय पिंड हैं..." (Black holes are astronomical bodies in space...).
+   - Match: **No** (`Match=No`). 
+   - **Action:** Stop evaluation due to completely unrelated content (Off-Topic). Assign `0 / 100` and ALL-ZERO JSON.
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q1 निबंध (100 अंक, ~600 शब्द)
+- **विषय-माँग:** राष्ट्रीय शिक्षा नीति 2020 (NEP-2020) और मातृभाषा/भारतीय भाषाओं में उच्च व स्कूली शिक्षा के प्रावधान, लाभ, चुनौतियाँ एवं भविष्य।
+- **अभ्यर्थी उत्तर:** ब्लैक होल और खगोलीय पिंडों (खगोल विज्ञान) पर लिखा गया है।
+- **विषय-मिलान (Topic Match):** **असफल (Match = No)** — पूर्णतः असंबद्ध (Off-Topic) विषय।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **अंतिम अंक:** `0 / 100`
+- **दोष टैग:** `[Off-Topic / Irrelevant Response]`
+- **300M अर्हता निर्णय:** `DISQUALIFIED (< 75 / 300)` *(चूँकि यह प्रश्न-पत्र का मुख्य भाग है और विषय ही पूर्णतः गलत लिखा गया है)*।
+
+---
+
+### 3. खंड-वार समीक्षा
+- **विषय-बोध एवं प्रासंगिकता:** अभ्यर्थी ने NEP-2020 या मातृभाषा शिक्षा पर लिखने के बजाय अंतरिक्ष विज्ञान (ब्लैक होल) पर निबंध लिख दिया है। यह UPSC मुख्य परीक्षा मूल्यांकन नियमों के अंतर्गत **पूर्णतः अप्रासंगिक (Off-Topic)** माना जाता है।
+- **परिणामस्वरूप:** इस उत्तर के लिए कोई अंक नहीं दिए जा सकते।
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+- **आदर्श दृष्टिकोण:** परीक्षा हॉल में प्रश्न पत्र को ध्यानपूर्वक पढ़ें ("राष्ट्रीय शिक्षा नीति 2020 और मातृभाषा में शिक्षा")। गलत विषय पर लिखने से पूरे 100 अंक व्यर्थ हो जाते हैं।
+- **मातृभाषा शिक्षा पर मुख्य बिंदु:** 
+  - वैचारिक स्पष्टता और संज्ञानात्मक विकास।
+  - तकनीकी, चिकित्सा और उच्च शिक्षा में भारतीय भाषाओं का प्रवेश (NEP-2020 के प्रावधान)।
+  - 'भाषिणी' (Bhashini) और डिजिटल अनुवाद उपकरणों की भूमिका।
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

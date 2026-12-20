@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Read complete text submission (`pending - illegible` = No).
+- **Question Available:** Prompt explicitly provides the question and candidate answer (`unresolved - missing question` = No).
+- **Complete Submission:** Prompt explicitly states: *"This is the complete submission."* (`3a=Yes`, `3b=Yes`).
+- **Topic Match & Fabrication Guard:** Asked: Thin cylindrical pressure vessel stress & volumetric strain (SOM, Paper I). Candidate Answer: Addresses hoop stress, longitudinal stress, and mentions volumetric strain. Match = Yes.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Paper I, Section A (Mechanics & Strength of Materials).
+- **Topic:** Thin-Walled Pressure Vessels & Generalized Hooke's Law (Volumetric Strain).
+- **Marks:** `15M`.
+- **Directive:** Determine hoop stress, longitudinal stress, and volumetric strain.
+- **Sub-Parts:** 3 parts (Hoop stress, Longitudinal stress, Volumetric strain).
+- **Audit:** Thin-shell validity check ($d/t = 100 > 20$) verified correctly. Hoop and longitudinal stresses computed accurately with clean unit handling (`MPa`). Volumetric strain sub-part is **omitted** (candidate explicitly states formula and numerical value were omitted).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` 
+  *(Band: Tier 2 / Omitted Sub-Part Clamp. Hard-override cap for omitting an entire explicit sub-part like volumetric strain is `<= 7.5 / 15`)*.
+- **Breakdown:** 
+  - Setup & Thin-Shell Validity ($d/t = 100 > 20$): `2.5 / 3.0`
+  - Hoop Stress & Longitudinal Stress Derivation/Numericals: `4.0 / 4.0`
+  - Volumetric Strain ($\varepsilon_v$ derivation and numerical computation): `1.0 / 8.0` (Omitted)
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Volumetric Strain Computation]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Validity Check:** $d = 1.0\text{ m} = 1000\text{ mm}$, $t = 10\text{ mm}$. Ratio $d/t = 100 > 20$, confirming thin cylinder assumptions are valid. **Correct.**
+2. **Hoop (Circumferential) Stress ($\sigma_h$):** 
+   $$\sigma_h = \frac{pd}{2t} = \frac{2.0\text{ MPa} \times 1000\text{ mm}}{2 \times 10\text{ mm}} = 100\text{ MPa}.$$ **Correct.**
+3. **Longitudinal Stress ($\sigma_l$):** 
+   $$\sigma_l = \frac{pd}{4t} = \frac{2.0\text{ MPa} \times 1000\text{ mm}}{4 \times 10\text{ mm}} = 50\text{ MPa}.$$ **Correct.**
+4. **Volumetric Strain ($\varepsilon_v$):** Omitted by candidate. For a thin cylindrical vessel under internal pressure, volumetric strain is given by:
+   $$\varepsilon_v = 2\varepsilon_h + \varepsilon_l = \frac{pd}{4Et}(5 - 4\nu) \quad \text{or} \quad \frac{\sigma_h}{E}(2 - \nu) + \frac{\sigma_l}{E}(1 - 2\nu).$$
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To secure full marks (`13.5–15.0 / 15`), the candidate needed to complete the volumetric strain calculation using Generalized Hooke's Law:
+
+- **Circumferential (Hoop) Strain:** 
+  $$\varepsilon_h = \frac{1}{E} (\sigma_h - \nu \sigma_l) = \frac{100 - (0.30 \times 50)}{200 \times 10^3} = \frac{85}{200 \times 10^3} = 4.25 \times 10^{-4}.$$
+- **Longitudinal Strain:** 
+  $$\varepsilon_l = \frac{1}{E} (\sigma_l - \nu \sigma_h) = \frac{50 - (0.30 \times 100)}{200 \times 10^3} = \frac{20}{200 \times 10^3} = 1.00 \times 10^{-4}.$$
+- **Volumetric Strain:** 
+  $$\varepsilon_v = 2\varepsilon_h + \varepsilon_l = 2(4.25 \times 10^{-4}) + 1.00 \times 10^{-4} = 9.50 \times 10^{-4} \quad (\text{or } 0.00095).$$
+- Alternatively via formula:
+  $$\varepsilon_v = \frac{pd}{4Et}(5 - 4\nu) = \frac{2.0 \times 10^6\text{ N/m}^2 \times 1.0\text{ m}}{4 \times (200 \times 10^9\text{ N/m}^2) \times 0.010\text{ m}} [5 - 4(0.3)] = \frac{2 \times 10^6}{8 \times 10^7} [3.8] = 0.025 \times 3.8 = 9.50 \times 10^{-4}.$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Never Leave Sub-Parts Unsolved:** Even if time is short, write down the governing formula and substitute values to secure partial step-marks.
+2. **Memorize Volumetric Strain Derivation:** $\varepsilon_v = 2\varepsilon_h + \varepsilon_l$ is a high-yield standard result in SOM thin-cylinder questions.
+3. **Unit Consistency Check:** Always ensure pressures (`MPa` or $\text{N/mm}^2$) and elastic moduli (`GPa` or $\text{kN/mm}^2$) are matched in identical units before substitution.
+
+- **Blueprint:** State thin cylinder assumptions ($d/t > 20$) $\rightarrow$ compute $\sigma_h$ and $\sigma_l$ $\rightarrow$ apply Generalized Hooke's Law for strains $\rightarrow$ compute $\varepsilon_v = 2\varepsilon_h + \varepsilon_l$.
+- **5-Min Drill:** Re-derive $\varepsilon_v$ for a thin spherical shell ($\varepsilon_v = 3\varepsilon_h = \frac{3pd}{4Et}(1-\nu)$) to contrast with the cylindrical vessel formula.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (`"This is the complete submission."`), `3b: Yes`.
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked=[Monetary policy transmission, structural rigidities in developing economies, bank lending behavior, financial inclusion] 
+   - Answer=[The Mansabdari system introduced by Emperor Akbar, zat and sawar ranks, jagirs] 
+   - Match=[No] -> **OFF-TOPIC SUBMISSION DETECTED.** Candidate wrote a Medieval Indian History answer on the Mughal administrative system instead of the requested English précis on monetary policy.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (`75 Marks`, ~1/3rd Grid Sheet)
+- **Max Marks:** `75.0`
+- **Source Passage Length:** `240 words` (Target Précis Length: `~80 words`)
+- **Candidate Answer Length:** `51 words`
+- **Sub-Parts Attempted:** 1 / 1 (Off-topic content)
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[No] | PervasiveGrammar=[No] | OmittedSubPart=[No] | OffTopic=[Yes] | Tier=[Poor]` -> **Active Cap:** Off-topic submission triggers immediate **`0 / Max`** and ALL-ZERO JSON ratings.
+- **Final Score:** `0.0 / 75.0`
+- **Breakdown:** 
+  - Demand & Core Idea Retention: `0.0 / 25.0`
+  - Word-Limit & Grid Compliance: `0.0 / 15.0`
+  - Own Words & 3rd-Person Voice: `0.0 / 20.0`
+  - Coherence & Grammar: `0.0 / 15.0`
+- **Tags (`02`):** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Complete Topic Mismatch:** The question requires a précis of an economic passage discussing *monetary policy transmission, banking rigidities, and financial inclusion*. The candidate has submitted a rote history note on the *Mughal Mansabdari system (Akbar, zat, sawar, jagirs)*. 
+2. **Zero Evaluation Eligibility:** Because the submission has no thematic overlap with the source passage, no credit can be awarded for condensation, paraphrasing, or précis-writing technique.
+
+---
+
+### 4. Model Rewrite (Précis)
+For reference, a model précis of the passage (~80 words) in the third person:
+> *Monetary policy transmission in developing economies is frequently hindered by structural barriers such as shallow bond markets, sticky deposit rates, and high non-performing assets, which make banks risk-averse. Additionally, supply-side food shocks distort headline inflation signals. To ensure efficient credit flow to productive sectors, central banks must foster deeper financial inclusion, implement transparent benchmark lending rates, and strengthen insolvency resolution mechanisms.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Carefully read the prompt and source passage before writing; do not reproduce memorized static GS content.
+  2. Ensure the summary strictly reflects the provided text without importing external subjects.
+  3. Maintain the 1/3rd word-limit constraint for précis writing.
+- **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — Always verify that your written response directly addresses the specific text provided in Question 3.
+
+---
+
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

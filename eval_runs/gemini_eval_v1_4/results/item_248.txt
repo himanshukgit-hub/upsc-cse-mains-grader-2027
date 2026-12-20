@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** **Yes** — Inspecting the small handwritten body sentences across both pages reveals severe, heavy blurring, overexposure, and washed-out blue ink smudges that make clean, word-for-word transcription across the body impossible. 
+2. **Question Available (`unresolved - missing question`):** No (Question provided in prompt: *Explain the importance of the principle of 'complete justice' as outlined in the Indian Constitution...*).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? **Yes**
+   - `3b.` Final handwritten line of last image (verbatim): `"..."` — The closing lines are entirely blurred and illegible, preventing verification of a formal conclusion or way forward.
+   - `3c.` If `3a=No` AND `3b=No` -> N/A.
+4. **Essay (`qualitative_only`):** No (GS-II 10-marker).
+5. **Topic Match (`off_topic` -> ALL `0`):** Prompt Question = *Importance of 'complete justice' under Article 142* | Image Answer Topic = *Importance of complete justice under Article 142* | Match = **Yes**.
+
+*Evaluation Hold Enforced:* Due to the severe lack of pixel sharpness and legibility across the handwritten body text (Gate 1), grading confidence is compromised. A qualitative review of the visible structure and intent is provided below, followed by the required evaluation hold status JSON.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-II (Polity & Constitution)
+- **Topic:** Principle of 'Complete Justice' (`Article 142`) and Judicial Rulings
+- **Max Marks / Est. Words:** 10 Marks / ~130–150 words across 2 pages
+- **Directive:** Explain
+- **Sub-Parts:** (1) Importance of the principle of 'complete justice' in the Indian Constitution; (2) Key judicial rulings contributing to its realization.
+- **Visual Audit & Legibility:** Severe horizontal blur and low contrast throughout. The text is largely unreadable (`[illegible — approx. 120 words]`). Visible structural cues indicate standard heading-bullet formatting (*"Importance of complete justice"*, referencing Article 142 and case laws), but specific case names and legal reasoning cannot be transcribed with fidelity.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** Hold / Evaluation Pending Sharp Rescan (`- / 10`)
+- **5-Dimension Breakdown:** Not numerically scored due to illegibility gate breach.
+- **Pitfall Tags (`03`):** `[illegible body text]`, `[Sub-Part Imbalance risk]`
+
+### 3. Section-by-Section Critique
+- **Introduction:** Appears to correctly invoke **Article 142** of the Constitution, which empowers the Supreme Court to pass such decree or make such order as is necessary for doing "complete justice" in any cause or matter pending before it.
+- **Body:** Due to heavy blurring, specific arguments detailing the *importance* (balancing rule of law with substantive equity, overcoming procedural rigidities) and *judicial precedents* (e.g., *Union Carbide v. Union of India*, *Supreme Court Bar Association v. UOI*, *A.R. Antulay*, or recent environmental/human rights rulings) cannot be verified. 
+- **Conclusion:** The closing lines are illegible, but structural intent points toward balancing judicial activism with judicial restraint under the separation of powers.
+
+### 4. Missed High-Yield Value Additions
+- **Articles & Constitutional Provisions:** `Article 142` (Complete Justice), `Article 141` (Law declared by SC binding on all courts), `Article 21` (Right to Life & Dignity).
+- **Landmark Supreme Court Rulings:** 
+  - *Union Carbide Corp. v. Union of India (1991)* (pioneering use of Art. 142 to bypass procedural laws for Bhopal gas victims).
+  - *Supreme Court Bar Association v. UOI (1998)* (clarifying that Art. 142 supplements statutory law, cannot supplant it or bypass fundamental legislative enactments).
+  - *State of Punjab v. Rafique Masih (2015)* / environmental and demolition guidelines (preventing arbitrary executive action).
+- **Institutional Balance:** Reference to the 2nd ARC or academic critiques regarding judicial overreach vs. substantive equity (*Niti vs. Nyaya*).
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Upload Sharper Scans:** Ensure adequate lighting and camera focus so handwritten body text is fully legible without smudging.
+  2. **Legal Nuance:** Explicitly distinguish between substantive equity (*Nyaya*) and procedural law (*Niti*), while noting the caveat that Art. 142 cannot override express statutory provisions.
+  3. **Case Law Precision:** Cite exact precedents rather than generic references to "supreme court rulings."
+- **Model Upgrade (Topper Skeleton for 10M):**
+  - *Intro (30w):* Define Article 142 as the constitutional anchor for substantive justice, bridging statutory gaps.
+  - *Importance (50w):* Substantive over procedural justice; dismantling systemic bottlenecks; enforcing fundamental rights.
+  - *Key Rulings (50w):* *Bhopal Gas case* (compensation mechanism); *SCBA v. UOI* (constitutional boundaries/caution against judicial legislation).
+  - *Conclusion (20w):* Harmonizing judicial activism with institutional restraint and separation of powers.
+- **Next-Attempt Drill (5 Min):** Write a 50-word analytical paragraph on the distinction between *legality* and *complete justice*, highlighting the limits of Article 142 per the *Supreme Court Bar Association* ruling.
+
+---
+
+```json
+{"status":"pending - illegible","paper":"GS-II","max_marks":10,"criteria":[]}
+```

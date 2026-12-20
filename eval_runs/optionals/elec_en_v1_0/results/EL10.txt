@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text / readable (`Yes`).
+2. **Question Available:** Prompt contains valid question text (`Yes`).
+3. **Complete Submission:** Marked as complete submission (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = Measurement & Instrumentation (Maxwell-Wien Bridge) | Answer = Maxwell-Wien Bridge | Match = Yes.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper II (Section A — Measurement & Instrumentation)
+- **Topic:** AC Bridges (Maxwell-Wien Bridge for Inductance & $Q$-factor measurement)
+- **Marks:** 10M
+- **Directive:** Derive balance equations and find unknown $R_1, L_1$ and coil $Q$-factor at $f = 1\text{ kHz}$.
+- **Schematic / Unit Audit:** Candidate correctly sets up $Z_1 Y_4 = Z_2 Z_3$, derives $R_1$ and $L_1$, but commits a **fatal frequency/angular frequency slip** in the $Q$-factor calculation ($\omega = 2\pi f$ omitted, using $Q = f L_1 / R_1$ instead of $Q = \omega L_1 / R_1$). Units are stated, but the final $Q$-factor value is numerically off by a factor of $2\pi \approx 6.283$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` (Band: Average / Partial Credit — Guardrail #5 Sign / Unit / Angular Frequency Slip)
+- **Breakdown:** Setup & Balance derivation `2.5/3.5` + $R_1, L_1$ numerical computation `2.5/2.5` + $Q$-factor derivation/computation `1.5/4.0` = `6.5 / 10`.
+- **Tags:** `[Sign / Unit / pu Slip]` (specifically, omitting $2\pi$ when converting frequency $f$ to angular frequency $\omega$).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Bridge Balance Setup:** The bridge condition for balance is $Z_1 Z_4 = Z_2 Z_3$. With arm 1 inductive ($Z_1 = R_1 + j\omega L_1$) and arm 4 parallel ($Y_4 = 1/R_4 + j\omega C_4$), the equation becomes:
+   $$Z_1 = Z_2 Z_3 Y_4 \implies R_1 + j\omega L_1 = R_2 R_3 \left(\frac{1}{R_4} + j\omega C_4\right) = \frac{R_2 R_3}{R_4} + j\omega R_2 R_3 C_4$$
+   Equating real and imaginary parts gives:
+   $$R_1 = \frac{R_2 R_3}{R_4}, \quad L_1 = R_2 R_3 C_4$$
+   *(Candidate successfully derives this).*
+2. **Numerical Computation of $R_1$ and $L_1$:**
+   $$R_1 = \frac{1000 \times 500}{2000} = 250\,\Omega$$
+   $$L_1 = 1000 \times 500 \times 0.5 \times 10^{-6} = 0.25\text{ H}$$
+   *(Candidate computes this accurately).*
+3. **Coil Quality Factor ($Q$):**
+   The definition of the quality factor of an inductive coil is $Q = \frac{\omega L_1}{R_1} = \frac{2\pi f L_1}{R_1}$.
+   The candidate incorrectly computes $Q = \frac{f L_1}{R_1} = \frac{1000 \times 0.25}{250} = 1.0$, dropping the $2\pi$ factor.
+   Correct $Q$:
+   $$Q = \frac{2\pi (1000) (0.25)}{250} = 2\pi \approx 6.283$$
+
+---
+
+### 4. Exact Correct Derivation
+- **Balance Equations:**
+  $$Z_1 = R_1 + j\omega L_1, \quad Z_2 = R_2, \quad Z_3 = R_3, \quad Z_4 = \frac{R_4}{1 + j\omega R_4 C_4}$$
+  $$Z_1 Z_4 = Z_2 Z_3 \implies (R_1 + j\omega L_1)\frac{R_4}{1 + j\omega R_4 C_4} = R_2 R_3$$
+  $$(R_1 + j\omega L_1)R_4 = R_2 R_3 (1 + j\omega R_4 C_4) = R_2 R_3 + j\omega R_2 R_3 R_4 C_4$$
+  Equating real parts: $R_1 R_4 = R_2 R_3 \implies R_1 = \frac{R_2 R_3}{R_4}$.
+  Equating imaginary parts: $\omega L_1 R_4 = \omega R_2 R_3 R_4 C_4 \implies L_1 = R_2 R_3 C_4$.
+- **Values:**
+  - $R_1 = \frac{1000 \times 500}{2000} = 250\,\Omega$
+  - $L_1 = 1000 \times 500 \times 0.5 \times 10^{-6} = 0.25\text{ H}$
+  - $Q = \frac{\omega L_1}{R_1} = \frac{2\pi(1000)(0.25)}{250} = 2\pi = 6.283$
+- **Boxed Final Answer:**
+  $$\mathbf{R_1 = 250\,\Omega, \quad L_1 = 0.25\text{ H}, \quad Q = 6.283}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always write out angular frequency $\omega = 2\pi f$ explicitly when computing inductive reactance ($\omega L$) or quality factor ($Q$).
+   - Include the bridge schematic diagram showing arms 1, 2, 3, 4 and detector/supply nodes.
+   - Mention the suitability range of the Maxwell-Wien bridge ($1 < Q < 10$, here $Q = 6.283$, which is well-suited).
+2. **Full-Marks Blueprint:** Diagram + AC bridge balance derivation via complex impedances + substitution of numerical values + explicit formula $Q = \omega L / R$ with $2\pi$ included + units and boxed results.
+3. **5-Min Drill:** Practice AC bridge derivations (Maxwell, Hay, Schering, Wien) ensuring all $j\omega C$ terms and quality-factor definitions are cross-checked for the $2\pi$ factor.
+
+---
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.6},{"criterion":"accuracy","weight":20,"rating":2.6},{"criterion":"analysis","weight":25,"rating":2.6},{"criterion":"evidence","weight":15,"rating":2.6},{"criterion":"clarity","weight":10,"rating":2.6},{"criterion":"synthesis","weight":5,"rating":2.6}]}
+```

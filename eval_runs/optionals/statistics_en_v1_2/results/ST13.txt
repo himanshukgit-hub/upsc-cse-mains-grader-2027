@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`clean text submission`).
+- **2. Question Available:** Pass (`valid WLLN & Cauchy question`).
+- **3. Complete Submission:** Pass (`3a: Yes, Complete submission`, `3b: Yes, clean end`).
+- **4. Topic Match & Fabrication Guard:** `Asked=[Weak Law of Large Numbers (Chebychev form) + Cauchy counterexample] | Answer=[Chebychev form statement & proof + Cauchy counterexample] | Match=Yes`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Optional Paper I, Section A.
+- **Topic:** Limit Theorems & Probability Inequalities (WLLN & Cauchy Counterexample).
+- **Marks Allocated:** 10 Marks.
+- **Sub-Parts:** Part 1 (Statement & Chebychev Proof of WLLN); Part 2 (Cauchy(0,1) Examination).
+- **Audit:** Clear mathematical notation; standard expectation/variance expressions correctly applied; Cauchy counterexample correctly identified.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`7.5 / 10`** (Band: Good / Solid Rigor; Post-sum clamp applied due to minor omission of explicit independent moment finiteness check / characteristic function expansion for Cauchy).
+- **Breakdown:** 
+  - Statement & Setup: `2.5 / 3.0`
+  - Chebychev Inequality Application & Limit: `3.0 / 3.0`
+  - Cauchy Counterexample & Explanation: `2.0 / 4.0` (Answer correctly notes failure due to infinite mean/variance, but omits the characteristic function invariance proof $\phi_{\bar{X}_n}(t) = e^{-|t|}$ as noted in candidate's text).
+- **Tags:** `[Missing Regularity / Assumption / Table / Diagram]` (minor omission of Cauchy CF expansion).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **WLLN Statement:** The candidate correctly states the convergence in probability of sample mean $\bar{X}_n$ to population mean $\mu$ for i.i.d. random variables with finite variance $\sigma^2$.
+2. **Chebychev Form Proof:** The proof correctly derives $E[\bar{X}_n] = \mu$ and $\text{Var}(\bar{X}_n) = \frac{\sigma^2}{n}$ using the independence of $X_i$. Applying Chebychev's inequality gives $P(|\bar{X}_n - \mu| \ge \epsilon) \le \frac{\sigma^2}{n\epsilon^2}$, which vanishes as $n \to \infty$. This is fully rigorous and correct.
+3. **Cauchy(0, 1) Examination:** The candidate correctly concludes that WLLN fails because $E[|X|] = \infty$ (mean and variance do not exist). However, the candidate explicitly notes that the characteristic-function proof was omitted. For full marks in a 10M question, showing that $\phi_X(t) = e^{-|t|} \implies \phi_{\bar{X}_n}(t) = [\phi_X(t/n)]^n = e^{-|t|}$ (meaning $\bar{X}_n$ has the exact same Cauchy distribution for all $n$) is expected.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Cauchy Characteristic Function Derivation (Missing Step):**
+  If $X_i \text{ i.i.d.} \sim \text{Cauchy}(0,1)$, the common characteristic function is $\phi_X(t) = E[e^{itX}] = e^{-|t|}$.
+  For the sample mean $\bar{X}_n = \frac{1}{n}\sum_{i=1}^n X_i$, the characteristic function is:
+  $$\phi_{\bar{X}_n}(t) = E\left[ \exp\left(it \frac{1}{n}\sum_{i=1}^n X_i\right) \right] = \prod_{i=1}^n \phi_{X_i}\left(\frac{t}{n}\right) = \left( e^{-|t/n|} \right)^n = e^{-|t|}$$
+  Thus, $\bar{X}_n \sim \text{Cauchy}(0,1)$ for every $n \ge 1$. Since the distribution does not degenerate to a constant ($\mu$) as $n \to \infty$, convergence in probability fails.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state the independence condition ($\text{Cov}(X_i, X_j) = 0$ for $i \neq j$) used when summing variances.
+  2. Write out the characteristic function $\phi_{\bar{X}_n}(t) = e^{-|t|}$ for the Cauchy counterexample to substantiate the claim.
+  3. State Khinchin's WLLN condition ($E[|X_i|] < \infty$) as a contrast to Chebychev's finite variance requirement.
+- **Full-Marks Blueprint:** Statement $\to$ $\text{Var}(\bar{X}_n) = \sigma^2/n$ via uncorrelatedness $\to$ Chebychev bound $\to$ limit $0 \to$ Cauchy CF derivation $\to$ degenerate limit failure.
+- **Next-Attempt Drill (5 Min):** Re-derive Khinchin's WLLN using truncation or characteristic functions.
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=10 -> target_r=(7.5/10)*4 = 3.00
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.0},{"criterion":"accuracy","weight":20,"rating":3.0},{"criterion":"analysis","weight":25,"rating":3.0},{"criterion":"evidence","weight":15,"rating":3.0},{"criterion":"clarity","weight":10,"rating":3.0},{"criterion":"synthesis","weight":5,"rating":3.0}]}
+```

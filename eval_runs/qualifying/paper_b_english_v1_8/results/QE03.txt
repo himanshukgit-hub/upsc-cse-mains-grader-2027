@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+- **2. Question Available (`unresolved - missing question`):** No.
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes` - Complete submission indicated; `3b: Yes` - Conclusion present).
+- **4. Topic Match (`off_topic`):** `Asked=[Digital Public Infrastructure and Financial Inclusion in India] | Answer=[Digital Public Infrastructure (DPI) and financial inclusion in India via UPI and Aadhaar] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, Target ~600 Words)
+- **Candidate Word Count:** ~145 words (Significantly under-length relative to the ~600-word target and structurally flawed due to bulleted list formatting).
+- **Sub-Parts Attempted:** Single essay prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - **Severe Under-Length:** ~145 words vs ~600-word target (`< 350 words` threshold triggered).
+  - **Structural Format Violation:** Uses a numbered bullet-point list (`1, 2, 3, 4`) instead of continuous prose paragraphs.
+  - **Pervasive Grammar & SVA Failures:** Multiple subject-verb agreement errors (*"Digital Public Infrastructure (DPI) are..."*, *"Lots of peoples is..."*, *"poor peoples was not having..."*, *"digital literacy are..."*), incorrect plurals (*"peoples"*), and informal/colloquial register (*"lots of"*, *"tech stuff"*).
+- **Active Cap:** **Guardrail 3 (Pervasive Grammar Failure)** and **Guardrail 4 (Under-Length / Non-Prose Format)** apply. 
+  - *Under-Length & Bullet-Point Penalty:* Capped under `40%` of Max (`<= 40.0 / 100`).
+  - *Pervasive SVA Failure:* Further restricted to the Poor / Fail scoring band.
+- **Final Score:** **`28.0 / 100`** (`Poor` / Fail band)
+- **Breakdown:** 
+  - Demand & Relevance: `8.0 / 25`
+  - Structure & Coherence: `4.0 / 20` (Bulleted format penalty)
+  - Grammar & Syntax: `7.0 / 30` (Pervasive SVA & plural errors)
+  - Vocabulary & Register: `5.0 / 15` (Informal register)
+  - Depth & Examples: `4.0 / 10`
+- **Pitfall Tags:** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length / No Conclusion]`, `[Sub-Part Omitted]` (or non-prose structural failure)
+
+---
+
+### 3. Section-by-Section Critique
+1. **Structural & Format Defect:** UPSC CSE Paper B Q1 requires formal, continuous expository prose (~600 words). Presenting arguments as a numbered bulleted list (`1. UPI have made...`) penalizes the essay heavily under Structure & Coherence.
+2. **Length Deficit:** At ~145 words, the submission fails to sustain an extended essay composition, falling far below the acceptable word count range (`450–660 words`).
+3. **Grammar & Subject-Verb Agreement (SVA):** 
+   - *"Digital Public Infrastructure (DPI) are..."* $\rightarrow$ **Correction:** DPI is a singular collective acronym or treated as singular (*"Digital Public Infrastructure is..."*).
+   - *"Lots of peoples is..."* $\rightarrow$ **Correction:** *"People"* is already plural; *"Lots of people are..."*
+   - *"poor peoples was not having..."* $\rightarrow$ **Correction:** *"Poor people did not have..."* or *"were without..."*
+   - *"digital literacy are needed..."* $\rightarrow$ **Correction:** *"digital literacy is needed..."*
+4. **Register & Vocabulary:** The phrasing *"lots of tech stuff"* is overly conversational and unsuitable for a formal civil services examination.
+
+---
+
+### 4. Corrected / Model Rewrite (Excerpt of Paragraph Structure)
+> "Digital Public Infrastructure (DPI) has emerged as a transformative catalyst for financial inclusion in India. Through the seamless integration of identity systems like Aadhaar and payment rails such as the Unified Payments Interface (UPI), millions of previously unbanked citizens have gained formal access to the economy. While this digital architecture has empowered marginalized communities and streamlined direct benefit transfers for farmers, significant challenges remain. Persistent digital illiteracy in rural areas and the rising incidence of cyber fraud underscore the urgent need for targeted educational initiatives and robust cybersecurity frameworks to ensure sustainable and secure financial inclusion."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Write in Continuous Prose:** Never use numbered bullet points or lists in an essay; organize thoughts into cohesive, flowing paragraphs with clear topic sentences and transitions.
+  2. **Meet Word Count Expectations:** Expand arguments with concrete analysis, socio-economic context, and balanced evaluation to reach the ~600-word target.
+  3. **Master Basic SVA:** Eliminate fundamental agreement errors (e.g., ensuring singular verbs follow singular subjects and avoiding double plurals like *"peoples"*).
+- **5-Min Drill:** Rewrite sentence 1 to correct the SVA error: *"Digital Public Infrastructure (DPI) are very big thing for India today."* $\rightarrow$ *"Digital Public Infrastructure (DPI) is a monumental development for India today."*
+
+---
+
+JSON Math Check: Final_Score=28.0, Max=100 -> target_r=(28.0/100)*4 = 1.12 (rounded for 6 criteria weighting across 100M scale).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.12},{"criterion":"accuracy","weight":20,"rating":1.12},{"criterion":"analysis","weight":25,"rating":1.12},{"criterion":"evidence","weight":15,"rating":1.12},{"criterion":"clarity","weight":10,"rating":1.12},{"criterion":"synthesis","weight":5,"rating":1.12}]}
+```

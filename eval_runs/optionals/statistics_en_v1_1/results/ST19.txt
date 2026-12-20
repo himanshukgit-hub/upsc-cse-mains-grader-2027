@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** Pass. Text is fully clear and legible.
+2. **Question Available (`unresolved - missing question`):** Pass. Question text for 6b is fully specified.
+3. **Complete Submission (`pending - incomplete submission`):** Pass. Explicitly stated as complete (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - Asked = *Neyman-Pearson Fundamental Lemma statement, proof, and application to $\text{Exp}(\lambda)$ with $n=4, \alpha=0.05$ finding MP region and power*.
+   - Answer = *States NP lemma, proves sufficiency, existence, and necessity, sets up likelihood ratio for $\text{Exp}(\lambda)$, derives critical region $\sum X_i < 1.3665$, and computes exact power $0.2932$*.
+   - **Match = Yes**. (No fabrication or off-topic content).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Paper I, Section B (Statistical Inference: Neyman-Pearson Lemma & UMP Tests)
+- **Question Number:** Q6b (`20 Marks`)
+- **Sub-Parts:** Part 1 (State & prove NP Lemma), Part 2 (Application to $\text{Exp}(\lambda)$ with $n=4, \alpha=0.05$), Part 3 (Exact Power calculation).
+- **Audit:** All components, probability pivot distributions ($\chi^2_8$), critical values, and boxed final answers are mathematically rigorous, cleanly formatted, and correct.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`19.0 / 20.0`** (Topper / Full-Rigor Band)
+- **Breakdown:** 
+  - NP Lemma Statement & Proof (Sufficiency, Existence, Necessity): `9.5 / 10`
+  - $\text{Exp}(\lambda)$ Likelihood Ratio & Critical Region Setup: `4.5 / 5`
+  - Pivot Derivation & Exact Power Calculation: `5.0 / 5`
+- **Pitfall Tags:** None. All regularity conditions, $df$ counts, and tail directions are handled with precision.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Neyman–Pearson Lemma Proof:** The candidate correctly states the test form using a randomized boundary convention $0 \le \gamma \le 1$ when $f_1 = k f_0$. The proof of sufficiency correctly exploits the non-negativity of $(\phi^* - \phi)(f_1 - k f_0)$ across the three sub-regions of the sample space. Existence via right-continuous tail probability $G(k)$ and the randomized probability $\gamma$ is well-formulated. Necessity is established via uniqueness of the integral equality.
+2. **Application to $\text{Exp}(\lambda)$:** The likelihood ratio $\frac{L_1}{L_0} = 2^n e^{-\sum X_i}$ is correctly simplified. Monotonicity with respect to $\sum X_i$ is properly justified.
+3. **Distribution Pivot & Critical Value:** For $X_i \sim \text{Exp}(\lambda)$, $2\lambda \sum X_i \sim \chi^2_{2n}$. With $n=4$, $2n = 8$ degrees of freedom. Under $H_0 (\lambda=1)$, $2 \sum X_i \sim \chi^2_8$. Equating $P_0(2 \sum X_i < 2c) = 0.05$ using the given lower quantile $\chi^2_{8, 0.95} = 2.733$ yields $2c = 2.733 \implies c = 1.3665$. The critical region $\sum X_i < 1.3665$ is exact.
+4. **Power Calculation:** Under $H_1 (\lambda=2)$, $2\lambda_1 \sum X_i = 4 \sum X_i \sim \chi^2_8$. The power is evaluated as $P_1(\sum X_i < 1.3665) = P(4 \sum X_i < 5.466) = P(\chi^2_8 < 5.466) = 0.2932$, matching the given value.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+*The candidate's solution is exemplary and complete. No major steps or regularity conditions are missing.*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes (Minor polish for perfection):**
+  1. Explicitly state the regularity condition that the support $\{x : f(x;\theta) > 0\}$ does not depend on $\theta$ (though standard for $\text{Exp}(\lambda)$, stating it demonstrates thoroughness).
+  2. Write out the explicit substitution for the randomized boundary probability $\gamma$ in the proof existence step.
+  3. Box both intermediate critical values ($2c = 2.733$ and $c = 1.3665$) to aid rapid examiner verification.
+- **Full-Marks Blueprint:** Statement ($\text{2M}$) $\to$ Sufficiency Proof ($\text{3M}$) $\to$ Existence & Necessity ($\text{3M}$) $\to$ Likelihood Ratio & Monotonicity ($\text{3M}$) $\to$ $\chi^2$ Pivot & $c$ Calculation ($\text{4M}$) $\to$ Exact Power under $H_1$ ($\text{5M}$).
+- **Next-Attempt Drill (5 Min):** Re-verify the $\chi^2$ degrees of freedom conversion ($n=4 \implies 2n = 8$) and ensure the inequality direction for $\sum X_i < c$ is preserved under negative exponentiation of likelihood ratios.
+
+---
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

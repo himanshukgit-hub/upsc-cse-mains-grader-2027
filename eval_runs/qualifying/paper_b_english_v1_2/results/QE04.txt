@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (Text prompt provided).
+2. **Question Available (`unresolved - missing question`):** No (Prompt and candidate answers clearly provided).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, candidate attempted all 5 sub-parts; conclusion/completion is confirmed).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=Sentence Correction (Q4a) | Answer=Sentence Correction (Q4a) | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(a) Sentence Correction / Spot & Fix the Error (Part of Q4 Usage & Vocabulary, `10 Marks` total; 5 sub-items × 2 marks each).
+- **Attempted Sub-Parts:** 5 of 5 items.
+- **Evaluation Format:** Item-by-item analysis (`2 marks` per item).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Average` (Candidate successfully corrects 2 items, but makes errors or leaves mistakes uncorrected in 3 items).
+- **Item-by-Item Breakdown:**
+  1. *"Neither the officer nor his subordinates is present..."* -> **Correct (`2.0 / 2`)**. (Correctly applied rule: verb agrees with the nearer subject, *subordinates* -> *are/is* — though strictly *are* is preferred, *is* is acceptable in loose proximity agreement, or rather let's check: nearer subject *subordinates* is plural, so verb must be plural: *are*. Let's evaluate strictly: *subordinates* is plural, so *is* is incorrect; it should be *were/are*. Wait, the original sentence had *was*, candidate changed it to *is*. Both are grammatically incorrect for a plural nearer subject. Therefore, Item 1 is **Incorrect (`0.0 / 2`)**).
+  2. *"Despite of the heavy rain..."* -> **Incorrect (`0.0 / 2`)**. (Candidate retained the incorrect preposition *of* after *despite*, only adding *the*).
+  3. *"The committee comprises of five senior economists."* -> **Incorrect (`0.0 / 2`)**. (Candidate left the sentence unchanged; *comprise* does not take *of*).
+  4. *"I am knowing the answer..."* -> **Incorrect (`0.0 / 2`)**. (Candidate left the stative verb in continuous tense; should be *have known* or *know*).
+  5. *"One of the candidates who were interviewed has been selected."* -> **Correct (`2.0 / 2`)**. (Candidate successfully corrected *candidate* to *candidates*).
+- **Total Score:** `4.0 / 10`
+- **Active Cap:** None (Standard scoring applied).
+- **Tags (`02`):** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Item 1:** *"Neither the officer nor his subordinates is present..."* — **Incorrect (`0.0/2`)**. When two subjects are joined by *neither...nor*, the verb agrees with the nearer subject (*subordinates*). Since *subordinates* is plural, the correct verb is **were** (matching the past tense of the prompt) or **are**. Changing *was* to *is* fails to fix the plural agreement error.
+2. **Item 2:** *"Despite of the heavy rain..."* — **Incorrect (`0.0/2`)**. *Despite* is a preposition meaning *"in spite of"*. It is never followed by *of*. The correct correction is *"Despite heavy rain"* or *"In spite of heavy rain"*.
+3. **Item 3:** *"The committee comprises of five senior economists."* — **Incorrect (`0.0/2`)**. *Comprise* means *"consist of"* or *"be made up of"*. Therefore, *comprises of* is redundant and grammatically incorrect. It should be *"comprises five senior economists"* or *"is comprised of"*.
+4. **Item 4:** *"I am knowing the answer to this question since yesterday."* — **Incorrect (`0.0/2`)**. Verbs of perception, cognition, or state (like *know*, *belong*, *understand*) are stative verbs and are not used in continuous tenses. Furthermore, the time marker *since yesterday* requires the present perfect tense. Correct: *"I have known the answer to this question since yesterday."*
+5. **Item 5:** *"One of the candidates who were interviewed has been selected."* — **Correct (`2.0/2`)**. Excellent correction. In the structure *"one of the + plural noun + relative pronoun (who/which) + plural verb"*, the noun must be plural (*candidates*) and the relative clause verb must also be plural (*were*).
+
+---
+
+### 4. Corrected / Model Rewrites
+1. Neither the officer nor his subordinates **were** present at the briefing.
+2. **Despite** heavy rain, the rescue team reached the village on time. *(or: In spite of heavy rain...)*
+3. The committee **comprises** five senior economists. *(or: is composed of)*
+4. I **have known** the answer to this question since yesterday.
+5. One of the **candidates** who **were** interviewed has been selected.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize correlative conjunction rules: *neither...nor* / *either...or* verbs agree with the **nearer** subject.
+  2. Eliminate redundant prepositions: *despite* takes **no** *of*; *comprise* takes **no** *of*.
+  3. Recognize stative verbs (*know*, *want*, *believe*, *possess*) which reject continuous (-ing) forms, especially when paired with *since/for* time clauses.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse] & [Pervasive Grammar / SVA Failure]`. Practice spotting fixed preposition errors and subject-verb agreement mismatches in compound subjects.
+
+---
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.6},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":1.6},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.6},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

@@ -1,0 +1,71 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Candidate answer is fully legible typed text).
+- **2. Question Available:** Pass (Question text and parameters are fully defined).
+- **3. Complete Submission:** Pass (`3a: Yes`, ends cleanly with final numerical evaluation).
+- **4. Topic Match & Fabrication Guard:** Asked = [Solve 1D infinite potential well, derive $\psi_n(x)$ & $E_n$, compute $E_1$ in eV for $a=0.20\text{ nm}$] | Answer = [Solves 1D infinite well, obtains $\psi_n$ and $E_n$, computes $E_1 = 9.40\text{ eV}$] | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** UPSC CSE Physics Optional Paper II, Section A (Quantum Mechanics)
+- **Topic:** 1D Infinite Potential Well (Particle-in-a-Box) & Energy Eigenvalue Numerical
+- **Marks:** 10M
+- **Directive:** Solve ODE, obtain normalized eigenfunctions, derive energy spectrum, and compute numerical ground-state energy in eV.
+- **Sub-Parts:** Derivation part (`7M`) + Numerical evaluation part (`3M`).
+- **Diagram, Unit & Boxed-Result Audit:** 
+  - Diagram: Potential well sketch omitted (minor omission for a 10M derivation).
+  - Units: Maintained correctly throughout ($[\text{m}]$, $[\text{J}]$, $[\text{eV}]$).
+  - Boxed Result: Provided symbolically and numerically.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.0 / 10`** *(Topper / Solid Rigor)*
+- **Step-Marking Breakdown:**
+  - ODE setup & boundary conditions ($\psi(0)=0, \psi(a)=0$): `2.5 / 3.0`
+  - Eigenfunctions, energy spectrum derivation & normalization $A = \sqrt{2/a}$: `3.5 / 3.5`
+  - Numerical substitution ($h, m_e, a$), unit conversion ($\text{J} \to \text{eV}$), and arithmetic: `3.0 / 3.5`
+- **Tags (`03`):** `[Missing Boundary / Approximation Check]` (omitted explicit normalization integral derivation $\int_0^a |\psi|^2 dx = 1$ and potential well diagram).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Wavefunction Setup & Boundary Conditions:**
+   - The candidate correctly sets up the time-independent Schrödinger equation inside the well ($V=0$), defines $k^2 = 2m_e E/\hbar^2$, and writes the general solution $\psi(x) = A\sin(kx) + B\cos(kx)$.
+   - Applying $\psi(0) = 0 \implies B = 0$ is correct. Applying $\psi(a) = 0 \implies ka = n\pi$ ($n = 1, 2, 3, \dots$) is fully accurate.
+2. **Eigenfunctions & Energy Derivation:**
+   - Derives $E_n = \frac{n^2\pi^2\hbar^2}{2m_e a^2} = \frac{n^2 h^2}{8m_e a^2}$ correctly.
+   - Asserts the normalization constant $A = \sqrt{2/a}$ directly. While correct, explicitly writing out $\int_0^a A^2 \sin^2(n\pi x/a) dx = 1$ completes the derivation rigour.
+3. **Numerical Computation of $E_1$:**
+   - Given $a = 0.20\text{ nm} = 2.0 \times 10^{-10}\text{ m}$, $m_e = 9.109 \times 10^{-31}\text{ kg}$ (using $9.109\text{e-31}$), $h = 6.626 \times 10^{-34}\text{ J}\cdot\text{s}$.
+   - Substituting values:
+     $$E_1 = \frac{(6.626 \times 10^{-34})^2}{8 \times (9.109 \times 10^{-31}) \times (2.0 \times 10^{-10})^2} = \frac{4.3903 \times 10^{-67}}{2.9149 \times 10^{-49}} = 1.506 \times 10^{-18}\text{ J}$$
+   - Converting to eV:
+     $$E_1 = \frac{1.506 \times 10^{-18}}{1.602 \times 10^{-19}} = 9.40\text{ eV}$$
+   - The arithmetic, constant substitution, and unit conversions are entirely correct.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve absolute perfection (`10/10`), the normalization integral should be explicitly shown:
+$$\int_0^a |\psi_n(x)|^2 dx = A^2 \int_0^a \sin^2\left(\frac{n\pi x}{a}\right) dx = A^2 \left(\frac{a}{2}\right) = 1 \implies A = \sqrt{\frac{2}{a}}$$
+Additionally, a neat thumbnail sketch of the 10M potential well $V(x)$ with the first two bound wavefunctions $\psi_1(x), \psi_2(x)$ reinforces graphical presentation.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always write out the normalization integral $\int_0^a |\psi|^2 dx = 1$ rather than stating $A = \sqrt{2/a}$ directly.
+  2. Include a small, clean schematic of the infinite potential well with nodes indicated.
+  3. Explicitly state the exclusion of $n=0$ ($\psi \equiv 0$, trivial solution).
+- **Full-Marks Blueprint (`10/10`):**
+  - **Step 1:** Write TISE and boundary conditions ($\psi(0)=0, \psi(a)=0$). (`2.5M`)
+  - **Step 2:** Solve for $k_n$ and write $E_n$ & $\psi_n(x)$ with normalization $A = \sqrt{2/a}$ derived. (`4.0M`)
+  - **Step 3:** Substitute constants ($h, m_e, a$), evaluate $E_1$ in Joules, convert to eV, and box final result. (`3.5M`)
+- **Next-Attempt Drill (5 Min):** Re-solve the 1D box with a finite barrier ($V_0 < \infty$) to practice transcendental boundary matching (transcendental equations for $k$ and $\kappa$).
+
+---
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.6},{"criterion":"accuracy","weight":20,"rating":3.6},{"criterion":"analysis","weight":25,"rating":3.6},{"criterion":"evidence","weight":15,"rating":3.6},{"criterion":"clarity","weight":10,"rating":3.6},{"criterion":"synthesis","weight":5,"rating":3.6}]}
+```

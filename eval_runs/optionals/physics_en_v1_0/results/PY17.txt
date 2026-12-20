@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean markdown candidate text provided (`pending - illegible` = No).
+2. **Question Available:** Prompt text provides explicit question and candidate answer (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt confirms `"This is the complete submission."` (`3a` = Yes, `3b` = Yes).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = Deriving skin depth $\delta$ for a good conductor & numerical evaluation for copper at $1\text{ GHz}$ | Answer = Derives complex wavevector, good conductor approximation, skin depth formula, dimensional check, and correct numerical evaluation for copper | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Paper I, Section B (Electromagnetism & EM Waves).
+- **Topic:** Plane EM waves in conductors, skin depth, approximation checks, and numerical substitution.
+- **Marks:** 10M.
+- **Directive:** Derive AND Compute.
+- **Diagram, Unit & Boxed-Result Audit:** Clean step-by-step derivation, explicit dimensional verification, proper SI units used, and final result boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`10.0 / 10` (Topper Tier)**
+- **Step-Marking Breakdown:**
+  - Maxwell curl equations & complex wavevector setup: `2.0 / 2.0`
+  - Good-conductor approximation check ($\sigma \gg \omega\varepsilon$): `2.0 / 2.0`
+  - Skin depth derivation ($\delta = \sqrt{2/\omega\mu\sigma}$) & dimensional check: `3.0 / 3.0`
+  - Numerical computation for copper at $1\text{ GHz}$ & boxed result: `3.0 / 3.0`
+- **Pitfall Tags:** None. Exemplar Topper execution.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Boundary Conditions:** Starts correctly from Maxwell's curl equations in a linear, isotropic, source-free ohmic conducting medium ($\mathbf{J} = \sigma\mathbf{E}$).
+- **Derivation & Approximation:** Accurately derives the dispersion relation $k^2 = \omega^2\mu\varepsilon + i\omega\mu\sigma$. Explicitly computes the ratio $\sigma/(\omega\varepsilon_0) \approx 1.04 \times 10^9 \gg 1$ at $1\text{ GHz}$, fully validating the good-conductor approximation ($k^2 \approx i\omega\mu\sigma$).
+- **Square Root & Attenuation Constant:** Correctly utilizes $\sqrt{i} = \frac{1+i}{\sqrt{2}}$ to extract the attenuation constant $\alpha = \sqrt{\frac{\omega\mu\sigma}{2}}$ and phase constant $\beta$.
+- **Numerical Evaluation:** 
+  $$\delta = \sqrt{\frac{2}{(2\pi \times 10^9) \times (4\pi \times 10^{-7}) \times (5.8 \times 10^7)}} = \sqrt{\frac{2}{4.5795 \times 10^{11}}} \approx 2.09 \times 10^{-6}\text{ m} = 2.09\ \mu\text{m}$$
+  Arithmetic and unit conversion are pristine.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+*None missing.* The candidate's derivation matches the standard rigorous UPSC Topper benchmark:
+1. Maxwell curl equations:
+   $$\nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t} \implies \nabla \times (\nabla \times \mathbf{E}) = -\mu \frac{\partial}{\partial t}(\sigma\mathbf{E} + \varepsilon \frac{\partial \mathbf{E}}{\partial t})$$
+2. For harmonic time dependence $e^{-i\omega t}$, $\nabla^2 \mathbf{E} - k^2 \mathbf{E} = 0$, where $k^2 = \omega^2\mu\varepsilon + i\omega\mu\sigma$.
+3. Under $\sigma \gg \omega\varepsilon$, $k \approx \sqrt{i\omega\mu\sigma} = (1+i)\sqrt{\frac{\omega\mu\sigma}{2}} = \beta + i\alpha$.
+4. Skin depth $\delta = \frac{1}{\alpha} = \sqrt{\frac{2}{\omega\mu\sigma}}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes (Not Applicable — Full Credit Awarded):**
+  1. Maintain this level of explicit numerical substitution and intermediate unit tracking across all Section B numericals.
+  2. Continue stating the physical approximation ratio ($\sigma / \omega\varepsilon \gg 1$) explicitly before dropping terms.
+  3. Keep boxing final answers with precise SI units ($\mu\text{m}$).
+- **Full-Marks Blueprint:** Statement of Maxwell equations $\to$ vector wave equation in lossy medium $\to$ complex wave number $k$ $\to$ condition $\sigma \gg \omega\varepsilon$ $\to$ extraction of attenuation constant $\alpha$ $\to$ definition of skin depth $\delta = 1/\alpha$ $\to$ dimensional check $\to$ numerical substitution with proper frequency and conductivity values $\to$ boxed final answer.
+- **Next-Attempt Drill (5 Min):** Extend this derivation to compute the high-frequency surface resistance $R_s = \frac{1}{\sigma\delta} = \sqrt{\frac{\omega\mu}{2\sigma}}$ for copper at $1\text{ GHz}$ to practice connected multi-part EM wave problems.
+
+---
+JSON Math Check: Final_Score=10.0, Max=10 -> target_r=(10.0/10)*4 = 4.00
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

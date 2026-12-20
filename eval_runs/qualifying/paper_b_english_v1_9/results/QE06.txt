@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; submission is marked complete).
+4. **Topic Match:** Asked=Précis of passage on Urban Heat Islands | Answer=Précis on Urban Heat Islands | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / Précis Grid Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Word Count:** 240 words
+- **Target Précis Word Count (`1/3rd`):** 80 words (Acceptable range: 72 to 88 words; Hard Overflow Threshold: `> 100 words` / `> +25%`).
+- **Candidate Précis Word Count:** 118 words (`+47.5%` over target!).
+- **Grid / Constraints Audit:** 
+  - Word count exceeds the `1/3rd` target by `> +25%` (118 words vs. 80 words target).
+  - Contains a direct 1st-person personal opinion violation: *"In my opinion, we must stop building wide concrete roads and start planting more trees everywhere."*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - `[Precis Word-Limit Overflow]` (`118 words` against an 80-word target, a `+47.5%` overflow exceeding the `+25%` severe limit).
+  - `[Precis Copy-Paste / 1st-Person]` (Injection of 1st-person personal opinion: *"In my opinion, we must..."*).
+  - `FlawsCount = 2` (Overflow + 1st-person/opinion injection).
+- **Active Cap:** Triggers **Guardrail 1** -> **HARD CAP `<= 24.0 / 75`**.
+- **Final Score:** `22.0 / 75`
+- **Breakdown:** 
+  - Core Idea Retention: `9.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd`): `2.0 / 15.0` (Severe overflow)
+  - Own Words & 3rd-Person Voice: `4.0 / 20.0` (1st-person opinion violation)
+  - Coherence & Flow: `7.0 / 15.0`
+- **Tags:** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Core Idea & Content:** The candidate correctly identifies the main causes (concrete, asphalt, low vegetation) and mitigation strategies (reflective roofs, permeable pavements, wind corridors). However, the inclusion of personal opinion violates core précis rules.
+2. **Word Count & Compression:** At 118 words, the candidate failed the strict `1/3rd` length requirement (target ~80 words). A précis must be concise and condense the text without ballooning.
+3. **Voice & Register:** Précis writing requires strict 3rd-person indirect reporting. Inserting *"In my opinion, we must..."* violates the objective register mandated by UPSC.
+
+---
+
+### 4. Corrected / Model Précis Rewrite (Target ~80 Words)
+> Urban heat islands develop when impervious urban surfaces absorb and slowly release solar radiation, severely impairing nighttime cooling and worsening heat stress. Conventional planning often exacerbates this through wide paved corridors. Mitigating these effects requires passive cooling measures, including reflective roof coatings, native tree canopies, permeable pavements, and strict zoning reforms to protect water bodies and wind corridors, ultimately enhancing climate resilience and energy efficiency without excessive costs. *(77 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strictly adhere to the `1/3rd` word limit:** If the passage is 240 words, keep your précis close to 80 words (maximum 88 words).
+  2. **Eliminate 1st and 2nd-person pronouns:** Never use *"I"*, *"we"*, or *"our"*, and never add personal opinions or policy recommendations not explicitly stated as the author's summary.
+  3. **Condense aggressively:** Omit redundant examples and conversational transitions ("Also", "In my opinion").
+- **5-Min Drill:** `#1 Tag: [Precis Word-Limit Overflow]` — Before writing, divide the original word count by 3, write down your target word limit in the margin, and edit down your draft to stay within a $\pm 10\%$ band.
+
+---
+
+### JSON Math Check & Output
+- **Final Score:** `22.0` (out of `75` max marks).
+- **Normalization to 4-point Scale:** `(22.0 / 75) * 4 = 1.17` (rounded to `1.2`).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.2},{"criterion":"evidence","weight":15,"rating":1.2},{"criterion":"clarity","weight":10,"rating":1.2},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

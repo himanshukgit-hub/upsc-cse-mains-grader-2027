@@ -1,0 +1,74 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text submission is fully readable).
+2. **Question Available:** `No` (Question text and prompt are fully present).
+3. **Complete Submission:** `3a: Yes` (`"This is the complete submission."`), `3b: Yes`.
+4. **Topic Match & Fabrication Guard:**
+   - `Asked = [RBD linear model, SS partitioning, df, F-test for treatments]`
+   - `Answer = [RBD linear model with interaction, faulty SS partition SST=SSB+SSTr-SSE, wrong df, impossible interaction test, inverted F-ratio]`
+   - `Match = [Yes]` — The candidate attempts the exact statistical design (RBD), but includes **fatal conceptual fabrications** (claiming interaction is estimable with one observation per cell, writing $SST = SSB + SSTr - SSE$, $df_{Error} = bv-b-v$, and $F = MSE / MSTr$). Under **Gate 4 / Guardrail #1**, because the candidate addresses the correct topic with fabricated theorems and inverted signs, **`Match=Yes`** and the score is strictly restricted to **Tier 1 (`1.5–4.0 / 15`)**—`0.0` is strictly reserved for off-topic subjects.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Paper II, Section A (Design of Experiments).
+- **Topic:** Randomized Block Design (RBD) — Linear Model, SS Partitioning, Degrees of Freedom, and F-Test.
+- **Marks:** 15M.
+- **Sub-Parts:** Linear model (4M), SS partition (4M), Degrees of freedom (4M), F-test (3M).
+- **Audit:** The candidate's response contains multiple fundamental errors across every single sub-part, including an impossible factorial model formulation for single-observation RBD, erroneous algebraic signs in the sum of squares partition, incorrect degrees of freedom formulae, and inverted F-ratio test statistics.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 15` *(Tier 1: Fatal Conceptual / Fabricated Theorem)*
+- **Step-Marking Breakdown:**
+  - Linear Model Setup: `0.5 / 4.0`
+  - Sum of Squares Partition: `0.5 / 4.0`
+  - Degrees of Freedom: `0.5 / 4.0`
+  - F-Test & Decision: `0.5 / 3.0`
+- **Tags:**
+  - `[Fatal Conceptual / Fabricated Theorem]`
+  - `[Algebra / Moment / Distribution Slip]`
+  - `[Wrong df]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Linear Model:** The candidate writes $y_{ij} = \mu + \alpha_i + \beta_j + (\alpha\beta)_{ij} + \varepsilon_{ij}$. **Critique:** In a standard RBD with **one observation per cell** ($bv$ total observations), the block-treatment interaction $(\alpha\beta)_{ij}$ is completely **aliased with (or confounded by) the experimental error $\varepsilon_{ij}$**. It is mathematically impossible to estimate or test interaction effects without replication. The correct model is purely additive: $y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij}$.
+2. **Sum of Squares Partition:** The candidate writes $SST = SSB + SSTr - SSE$. **Critique:** Total sum of squares is always partitioned into additive orthogonal components: $SST = SS(\text{Blocks}) + SS(\text{Treatments}) + SS(\text{Error})$. Subtracting error is algebraically absurd and violates Pythagorean decomposition in linear models.
+3. **Degrees of Freedom:** The candidate writes $df(\text{Blocks}) = b$, $df(\text{Treatments}) = v$, $df(\text{Error}) = bv - b - v$, and $df(\text{Total}) = bv$. **Critique:** Correct degrees of freedom are: Total $bv - 1$, Blocks $b - 1$, Treatments $v - 1$, and Error $(b - 1)(v - 1) = bv - b - v + 1$ (note the missing $+1$ and wrong total df $bv-1$).
+4. **F-Test:** The candidate computes $F = MSE / MSTr$ and compares against $F_{tabulated}$. **Critique:** This is an **inverted F-ratio**. To test treatment equality $H_0: \tau_i = 0$, the correct test statistic is $F = MSTr / MSE$ (Treatment Mean Square divided by Error Mean Square), which follows an $F_{v-1, (b-1)(v-1)}$ distribution under $H_0$.
+
+---
+
+### 4. Correct Derivation / Standard Results
+For an RBD with $b$ blocks and $v$ treatments (one observation $y_{ij}$ per cell):
+- **Linear Model:** 
+  $$y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij}, \quad i = 1, \dots, v; \; j = 1, \dots, b$$
+  where $\mu$ is overall mean, $\tau_i$ is $i$-th treatment effect ($\sum \tau_i = 0$), $\beta_j$ is $j$-th block effect ($\sum \beta_j = 0$), and $\varepsilon_{ij} \sim i.i.d. N(0, \sigma^2)$.
+- **Sum of Squares Partition:**
+  $$SST = SSTr + SSB + SSE$$
+  where $SST = \sum_{i}\sum_{j}(y_{ij} - \bar{y}_{\bullet\bullet})^2$, $SSTr = b \sum_{i}(\bar{y}_{i\bullet} - \bar{y}_{\bullet\bullet})^2$, $SSB = v \sum_{j}(\bar{y}_{\bullet j} - \bar{y}_{\bullet\bullet})^2$, and $SSE = \sum_{i}\sum_{j}(y_{ij} - \bar{y}_{i\bullet} - \bar{y}_{\bullet j} + \bar{y}_{\bullet\bullet})^2$.
+- **Degrees of Freedom Table:**
+  - Blocks: $b - 1$
+  - Treatments: $v - 1$
+  - Error: $(b - 1)(v - 1) = bv - b - v + 1$
+  - Total: $bv - 1$
+- **F-Test for Treatments:**
+  $$\text{Compute } F_{tr} = \frac{MSTr}{MSE} = \frac{SSTr / (v - 1)}{SSE / [(b - 1)(v - 1)]}$$
+  Reject $H_0: \tau_1 = \dots = \tau_v = 0$ at level $\alpha$ if $F_{tr} > F_{\alpha; \, v-1, \, (b-1)(v-1)}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Recognize that single-observation RBD models are strictly **additive**; interaction $(\alpha\beta)_{ij}$ cannot be separated from error $\varepsilon_{ij}$.
+  2. Ensure Sum of Squares are strictly additive ($SST = SSTr + SSB + SSE$), never subtractive.
+  3. Formulate the F-ratio as $MSTr / MSE$ (Numerator degrees of freedom first, denominator error degrees of freedom second).
+- **Full-Marks Blueprint:** State model assumptions $\to$ write additive equation $\to$ derive SS identity via vector projection / algebraic expansion $\to$ tabulate exact source, df, SS, MS, and F-ratio.
+- **Next-Attempt Drill (5 Min):** Write down the complete ANOVA table structure for an RBD with $4$ treatments and $6$ blocks, explicitly calculating $df$ for each source and stating the numerator/denominator of the treatment F-test.
+
+---
+JSON Math Check: Final_Score=2.0, Max=15 -> target_r=(2.0/15)*4 = 0.533
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.53},{"criterion":"accuracy","weight":20,"rating":0.53},{"criterion":"analysis","weight":25,"rating":0.53},{"criterion":"evidence","weight":15,"rating":0.53},{"criterion":"clarity","weight":10,"rating":0.53},{"criterion":"synthesis","weight":5,"rating":0.53}]}
+```

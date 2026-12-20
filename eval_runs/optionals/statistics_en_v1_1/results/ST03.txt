@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:**
+  - `Asked=[State & prove Rao-Blackwell Theorem + Lehmann-Scheffe additional condition for UMVUE] | Answer=[Rao-Blackwell statement with inverted variance formula + false Lehmann-Scheffe claim that sufficiency alone guarantees UMVUE without completeness] | Match=[Yes]`
+  - *Fabrication Guard Analysis:* The candidate explicitly addresses the Rao-Blackwell and Lehmann-Scheffe theorems, but includes catastrophic fundamental misconceptions and fabricated algebraic identities (claiming conditioning *increases* variance $\text{Var}(E[T|S]) = \text{Var}(T) + E[\text{Var}(T|S])$ and that completeness is unnecessary for UMVUE). Under Guardrail `#1` and Tier 1, this must be graded within the **`1.0–2.5 / 10`** band — **NEVER `0.0`** because the script directly addresses the asked Statistics topics.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Paper I, Section B (Statistical Inference)
+- **Topic:** Rao–Blackwell & Lehmann–Scheffe Theorems
+- **Marks:** 10M
+- **Directive:** State, Prove, State Additional Condition
+- **Sub-Parts:** 
+  1. State & prove Rao–Blackwell Theorem.
+  2. State additional condition (completeness) for unique UMVUE under Lehmann–Scheffe.
+- **Audit:** Complete text provided. Contains fatal conceptual errors and inverted variance formulas.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`1.5 / 10`** (Band: Tier 1 — Fatal Conceptual / Fabricated Theorem)
+- **Breakdown:** 
+  - Statement of R-B Setup: `0.5 / 2.5`
+  - Rao–Blackwell Proof & Variance Inequality: `0.0 / 4.0` *(Inverted variance relation: claimed conditioning increases variance)*
+  - Lehmann–Scheffe & Completeness Condition: `1.0 / 3.5` *(False claim that completeness is unnecessary)*
+- **Pitfall Tags:** 
+  - `[Fatal Conceptual / Fabricated Theorem]`
+  - `[Algebra / Moment / Distribution Slip]`
+  - `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Rao–Blackwell Statement & Setup:** The candidate correctly states that $T$ is an unbiased estimator of $\theta$ and $S$ is a sufficient statistic, defining $\phi(S) = E[T|S]$. However, this is immediately derailed in the proof step.
+2. **Variance Decomposition / Proof:** The candidate writes $\text{Var}(\phi(S)) = \text{Var}(T) + E[\text{Var}(T|S)]$, which is algebraically and conceptually inverted. The correct law of total variance is $\text{Var}(T) = \text{Var}(E[T|S]) + E[\text{Var}(T|S)]$, which rearranges to:
+   $$\text{Var}(\phi(S)) = \text{Var}(T) - E[\text{Var}(T|S)] \le \text{Var}(T)$$
+   Stating that conditioning *increases* variance and advising conditioning on an "ancillary statistic" to reduce variance represents a complete breakdown of statistical inference principles.
+3. **Lehmann–Scheffe & Completeness:** The candidate asserts that *"any unbiased estimator T that is a function of a sufficient statistic S is automatically the unique UMVUE without needing completeness, because sufficiency alone guarantees uniqueness."* This is entirely false; sufficiency alone only ensures reduction of data without loss of information, whereas **completeness** (or bounded completeness) is mathematically required to guarantee the uniqueness of the UMVUE via the Lehmann–Scheffe theorem.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Correct Rao–Blackwell Proof:**
+  Let $T$ be an unbiased estimator of $\tau(\theta)$ with $E_\theta[T^2] < \infty$, and let $S$ be a sufficient statistic for $\theta$. Define the Rao–Blackwell estimator as $\phi(S) = E[T|S]$.
+  1. **Unbiasedness:** By the law of iterated expectations, $E_\theta[\phi(S)] = E_\theta[E[T|S]] = E_\theta[T] = \tau(\theta)$. Thus $\phi(S)$ is unbiased for $\tau(\theta)$.
+  2. **Statistic Property:** Since the conditional distribution of $\mathbf{X}$ given $S = s$ does not depend on $\theta$ (by sufficiency), $\phi(S) = E[T|S = s]$ is a function of $s$ alone and does not depend on unknown parameters $\theta$.
+  3. **Variance Reduction:** By the conditional variance decomposition identity:
+     $$\text{Var}_\theta(T) = \text{Var}_\theta(E[T|S]) + E_\theta[\text{Var}(T|S)] = \text{Var}_\theta(\phi(S)) + E_\theta[\text{Var}(T|S)]$$
+     Since conditional variance is non-negative ($E_\theta[\text{Var}(T|S)] \ge 0$), it follows that:
+     $$\text{Var}_\theta(\phi(S)) \le \text{Var}_\theta(T)$$
+     Equality holds if and only if $\text{Var}(T|S) = 0$ a.s., meaning $T$ is already a function of $S$ almost surely.
+- **Lehmann–Scheffe Additional Condition:**
+  To guarantee that $\phi(S)$ is the **unique UMVUE**, $S$ must be **complete** in addition to being sufficient. If $S$ is complete and sufficient, then any unbiased estimator of $0$ depending only on $S$ is identically zero a.s., ensuring uniqueness.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize the correct Law of Total Variance ($\text{Var}(T) = \text{Var}(E[T|S]) + E[\text{Var}(T|S)]$) to prove that Rao-Blackwellization *reduces or preserves* variance.
+  2. Never confuse ancillary statistics with sufficient statistics; sufficiency is what eliminates parameter dependence in the conditional expectation.
+  3. Always couple sufficiency with **completeness** when invoking the Lehmann–Scheffe theorem for uniqueness.
+- **Full-Marks Blueprint:** 
+  1. State R-B theorem hypotheses ($T$ unbiased, $E[T^2]<\infty$, $S$ sufficient).
+  2. Prove unbiasedness via iterated expectation $E[E[T|S]] = \tau(\theta)$.
+  3. Prove variance inequality using total variance decomposition and non-negativity of conditional variance.
+  4. State Lehmann–Scheffe theorem explicitly, highlighting that completeness of $S$ is the necessary and sufficient condition for *uniqueness* of the UMVUE.
+- **Next-Attempt Drill (5 Min):** Write out from memory the 3-step proof of Rao–Blackwell and state the Lehmann–Scheffe theorem for complete sufficient statistics.
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.60},{"criterion":"accuracy","weight":20,"rating":0.60},{"criterion":"analysis","weight":25,"rating":0.60},{"criterion":"evidence","weight":15,"rating":0.60},{"criterion":"clarity","weight":10,"rating":0.60},{"criterion":"synthesis","weight":5,"rating":0.60}]}
+```

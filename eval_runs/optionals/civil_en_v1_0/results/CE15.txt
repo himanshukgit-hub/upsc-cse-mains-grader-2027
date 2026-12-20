@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Clear text candidate submission).
+- **Gate 2 (Question Available):** `Pass` (Valid Open Channel Flow hydraulic jump problem).
+- **Gate 3 (Complete Submission):** `Pass` (Explicitly flagged as complete submission).
+- **Gate 4 (Topic Match & Fabrication Guard):** `Asked = [Open Channel Flow - Hydraulic Jump conjugate depth y2, head loss delta_E, and jump classification] | Answer = [Computes unit discharge q, V1, Fr1 = 3.786, Belanger y2 = 1.95 m, head loss delta_E = 1.19 m] | Match = [Yes]`.
+  - *Note on Gate 4:* The candidate addresses the exact asked Civil Engineering OCF topic using valid Belanger momentum equations without any fabricated formulas or unsafe code violations.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section A (Fluid Mechanics, OCF & Hydraulics).
+- **Topic:** Open Channel Flow — Hydraulic Jump (Conjugate Depth, Energy Loss, Jump Classification).
+- **Marks:** 15M.
+- **Sub-Parts / Requirements:** 
+  1. Compute post-jump conjugate depth $y_2$.
+  2. Compute head loss $\Delta E$.
+  3. Classify the hydraulic jump based on $Fr_1$.
+- **Audit:** The candidate computes $y_1, V_1, Fr_1$, applies the Belanger equation for $y_2$, and computes head loss $\Delta E$. However, **Sub-Part 3 (Jump Classification)** is missing from the candidate's answer text. A proper hydraulic jump analysis requires explicitly classifying the jump based on $Fr_1$ (e.g., $2.5 < Fr_1 < 4.5 \implies$ Oscillating Jump). Additionally, including a specific energy ($E\text{--}y$) or momentum ($M\text{--}y$) profile sketch is a standard Topper requirement.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` *(Tier 4 Good — Capped due to omitted sub-part / missing classification and diagram)*
+- **Breakdown:** 
+  - Pre-jump & Froude number setup: `3.5 / 4.0`
+  - Conjugate depth $y_2$ computation: `4.0 / 4.5`
+  - Head loss $\Delta E$ computation: `3.0 / 3.5`
+  - Jump classification & diagram: `0.0 / 3.0`
+- **Tags (`03`):** `[Omitted Sub-Part]`, `[Missing Diagram]`, `[Directive Misread]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Pre-Flow & Froude Number:**
+   - $q = \frac{Q}{b} = \frac{9.0}{3.0} = 3.0\text{ m}^2/\text{s}$. (Correct)
+   - $V_1 = \frac{q}{y_1} = \frac{3.0}{0.40} = 7.50\text{ m/s}$. (Correct)
+   - $Fr_1 = \frac{V_1}{\sqrt{g y_1}} = \frac{7.50}{\sqrt{9.81 \times 0.40}} = 3.786$. (Correct, verified $Fr_1 > 1$).
+2. **Conjugate Depth ($y_2$):**
+   - Belanger equation: $y_2 = \frac{y_1}{2}\left(\sqrt{1 + 8 Fr_1^2} - 1\right) = \frac{0.40}{2}\left(\sqrt{1 + 8(3.786)^2} - 1\right) = 1.951\text{ m}$. (Correct arithmetic).
+3. **Head Loss ($\Delta E$):**
+   - $\Delta E = \frac{(y_2 - y_1)^3}{4 y_1 y_2} = \frac{(1.951 - 0.40)^3}{4(0.40)(1.951)} = \frac{3.732}{3.122} = 1.195\text{ m}$. (Correct arithmetic).
+4. **Omitted Element (Jump Classification):**
+   - The candidate failed to classify the jump. With $Fr_1 = 3.786$, the jump falls in the **Oscillating Jump** range ($2.5 < Fr_1 < 4.5$), which produces rough surface waves and oscillatory behavior.
+
+---
+
+### 4. Exact Correct Derivation & Complete Solution
+- **Given:** $b = 3.0\text{ m}$, $Q = 9.0\text{ m}^3/\text{s}$, $y_1 = 0.40\text{ m}$, $g = 9.81\text{ m/s}^2$.
+- **Step 1:** $q = 3.0\text{ m}^2/\text{s}$, $V_1 = 7.50\text{ m/s}$, $Fr_1 = 3.786$ (Supercritical).
+- **Step 2:** $y_2 = 1.95\text{ m}$.
+- **Step 3:** $\Delta E = 1.19\text{ m}$.
+- **Step 4 (Jump Classification):** Since $2.5 < Fr_1 = 3.786 < 4.5$, the hydraulic jump is classified as an **Oscillating Jump** (surface waves can cause erosion downstream).
+- **Power Dissipated (Bonus Topper Computation):** $P = \rho g Q \Delta E = 1000 \times 9.81 \times 9.0 \times 1.195 = 105.47\text{ kW}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always answer every sub-part requested in the prompt (explicitly state jump classification).
+  2. Draw a neat specific energy ($E\text{--}y$) or hydraulic jump profile sketch showing $y_1, y_2, y_c$, and energy loss $\Delta E$.
+  3. Extend energy calculations to power dissipated ($P = \rho g Q \Delta E$) to secure Topper distinction.
+- **Full-Marks Blueprint:** $q \to V_1 \to Fr_1 > 1 \to \text{Belanger } y_2 \to \Delta E \to \text{Jump Classification } (2.5 < 3.786 < 4.5 \implies \text{Oscillating}) \to \text{Sketch} \to \text{Boxed Answers}$.
+- **5-Min Drill (Omitted Sub-Part):** Memorize standard USBR hydraulic jump classifications: $Fr_1 = 1.0\text{--}1.7$ (Undular), $1.7\text{--}2.5$ (Weak), $2.5\text{--}4.5$ (Oscillating), $4.5\text{--}9.0$ (Steady), $>9.0$ (Strong).
+
+---
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

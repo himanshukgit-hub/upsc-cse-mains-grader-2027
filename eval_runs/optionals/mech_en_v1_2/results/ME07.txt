@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Text-based submission, fully legible).
+- **2. Question Available:** Pass (Question and candidate answer are fully provided).
+- **3. Complete Submission:** Pass (Marked as complete submission `3a: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked: [Reynolds number, pipe flow regime, Darcy-Weisbach head loss, pumping power] | Answer: [Reynolds number calculation, flow regime classification, head loss, pumping power] | **Match = Yes**. (Note: The candidate used a Fanning/Darcy confused formula $4f$ instead of Darcy $f$, which triggers a mid-way slip / formula confusion guardrail, but since it is on the asked topic, it receives valid step-marking under Guardrail #4, NOT zero).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section A (Fluid Mechanics & Pipe Flow)
+- **Topic:** Internal Pipe Flow, Reynolds Number, Darcy-Weisbach Head Loss, and Pumping Power
+- **Marks:** 15M
+- **Sub-Parts:** 3 parts (Reynolds number & regime classification, head loss calculation, discharge & pumping power computation).
+- **Audit:** Clean arithmetic execution, but contains a classic friction factor definition confusion ($4f$ used where Darcy $f = 0.02$ was explicitly provided). Units and values are clearly stated with a boxed final answer.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.5 / 15** *(Tier 3: Average Step-Credit)*
+- **Breakdown:** Setup & Reynolds Number (4.0/4.0) + Head Loss Calculation with Friction Factor Confusion (2.5/6.0) + Discharge & Pumping Power (3.0/5.0)
+- **Tags:** `[Mid-Way Slip]`, `[Darcy vs Fanning Friction Factor Confusion]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Reynolds Number:** The candidate correctly writes the Reynolds number expression $Re = \frac{\rho V D}{\mu}$, substitutes standard SI values ($1000 \times 2.0 \times 0.10 / 10^{-3}$), and correctly determines $Re = 200,000$. The classification ($Re > 4000 \implies$ turbulent flow) is accurate. **(Full credit for Part 1)**.
+- **Darcy-Weisbach Head Loss:** The prompt explicitly stated **Darcy friction factor $f = 0.02$**. The standard Darcy-Weisbach equation is $h_f = f \frac{L}{D} \frac{V^2}{2g}$. However, the candidate used the Fanning-formulated expression $h_f = 4f \frac{L}{D} \frac{V^2}{2g}$ (multiplying $f$ by 4), which is a common mix-up between Darcy $f$ and Fanning friction factor $C_f$ (since Darcy $f = 4 C_f$). Using $4 \times 0.02 = 0.08$ instead of $0.02$ quadruples the frictional resistance term. With $f_{\text{Darcy}} = 0.02$, correct head loss is $h_f = 0.02 \times \frac{200}{0.10} \times \frac{2.0^2}{2 \times 9.81} = 8.15\text{ m}$. **(Major deduction for friction factor definition slip)**.
+- **Discharge & Pumping Power:** Discharge $Q = A V = \frac{\pi}{4}(0.1)^2 \times 2.0 = 0.01571\text{ m}^3/\text{s}$ is correct. Pumping power $P = \rho g Q h_f$ correctly propagates the candidate's $h_f$ value, yielding $5.03\text{ kW}$. While the arithmetic based on their $h_f$ is internally consistent, the underlying $h_f$ is off by a factor of 4 due to the friction factor confusion.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+1. **Reynolds Number:**
+   $$Re = \frac{\rho V D}{\mu} = \frac{1000 \times 2.0 \times 0.10}{10^{-3}} = 200,000 \quad (\text{Turbulent Flow, } Re > 4000)$$
+2. **Correct Darcy-Weisbach Head Loss:**
+   $$h_f = f_{\text{Darcy}} \frac{L}{D} \frac{V^2}{2g} = 0.02 \times \frac{200\text{ m}}{0.10\text{ m}} \times \frac{(2.0\text{ m/s})^2}{2 \times 9.81\text{ m/s}^2} = 40 \times 0.2039 = 8.15\text{ m}$$
+3. **Discharge & Pumping Power:**
+   $$Q = A V = \frac{\pi}{4}(0.10)^2 \times 2.0 = 0.01571\text{ m}^3/\text{s}$$
+   $$P = \rho g Q h_f = 1000 \times 9.81 \times 0.01571 \times 8.15 = 1256.8\text{ W} = \mathbf{1.26\text{ kW}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always distinguish between **Darcy friction factor ($f$)** and **Fanning friction factor ($C_f$ or $f'$ where $f = 4C_f$)**.
+  2. State the governing Darcy-Weisbach equation in its standard form before substitution.
+  3. Include control-volume sketches or system assumptions (steady, incompressible flow).
+- **Full-Marks Blueprint:** Define $Re$, classify flow, state Darcy-Weisbach equation with explicit notation for Darcy $f$, compute $h_f = 8.15\text{ m}$, calculate $Q$, and determine exact pumping power of $1.26\text{ kW}$ with SI units boxed.
+- **5-Min Drill:** Write out three times: *"Darcy $f = 4 \times$ Fanning $f_{\text{Fanning}}$"* to eliminate friction factor substitution errors.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=15 -> target_r=(9.5/15)*4 = 2.53
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.53},{"criterion":"accuracy","weight":20,"rating":2.53},{"criterion":"analysis","weight":25,"rating":2.53},{"criterion":"evidence","weight":15,"rating":2.53},{"criterion":"clarity","weight":10,"rating":2.53},{"criterion":"synthesis","weight":5,"rating":2.53}]}
+```

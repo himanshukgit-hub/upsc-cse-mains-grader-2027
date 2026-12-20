@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text).
+2. **Question Available:** `No` (Question text provided).
+3. **Complete Submission:** `Yes` (User specifies complete submission; however, the candidate answer is incomplete as it cuts off after causes and omits consequences).
+4. **Topic Match:** `Yes` (Direct match: Industrial Revolution in Britain).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** History Optional Paper II, Section B (World History)
+- **Topic:** Causes and Consequences of the Industrial Revolution in Britain
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Analyze
+- **Sub-Parts:** (1) Causes; (2) Global socio-economic consequences.
+- **Density Audit:** Identifies structural causes (Enclosure, coal/iron, capital, steam/water frame, patent protection), but **completely omits the second explicit sub-part (global socio-economic consequences)**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Capped)*
+- **5-Dimension Breakdown:**
+  - Demand (25%): `0.9 / 2.5`
+  - Accuracy (20%): `0.8 / 2.0`
+  - Analysis (25%): `0.9 / 2.5`
+  - Evidence (15%): `0.3 / 1.5`
+  - Clarity (10%): `0.4 / 1.0`
+  - Synthesis (5%): `0.2 / 0.5`
+- **Pitfall Tags:** `[Sub-Part Ignored / Imbalanced]`, `[Word-Limit / Time-Pressure Breach]`
+
+---
+
+### 3. Critique
+- **Introduction & Causes:** The candidate sets up a solid structural explanation for British exceptionalism, correctly citing the Enclosure Acts, geographic advantages (coal, iron, canals), capital accumulation from Atlantic commerce, and technological innovations (Watt, Arkwright) backed by patent laws. 
+- **Omitted Sub-Part (Consequences):** The answer abruptly stops after listing causes, completely omitting the global socio-economic consequences (urban class formation, E.P. Thompson's working-class consciousness, global free trade, Lancashire textile imperialism destroying Indian/global handicrafts, and environmental shifts). As per hard guardrails, skipping an explicit sub-part heavily caps the script (`≤ 40%`).
+- **Historiography & Evidence:** Lacks named historians (**Eric Hobsbawm**, **E.P. Thompson**, **T.S. Ashton**) and primary economic data points.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Historians:** Eric Hobsbawm (*The Age of Revolution* — dual revolution thesis) and E.P. Thompson (*The Making of the English Working Class*).
+2. **Global Consequences:** Transition from mercantilism to industrial free trade; global division of labour turning colonies into raw-material suppliers.
+3. **Social Impact:** Emergence of the bourgeoisie and industrial proletariat; "standard of living" debate.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never omit an explicit sub-part (always allocate at least 40% of the word limit to consequences).
+  2. Integrate standard economic historians (Hobsbawm, Ashton) to anchor causal factors.
+  3. Connect British industrialization to global shifts (e.g., Lancashire cotton crushing foreign traditional manufacturing).
+- **Topper Skeleton (150 Words):**
+  - *Causes (75w):* Enclosure Acts + coal/iron endowment + Atlantic trade capital + Watt/Arkwright tech (**Hobsbawm**).
+  - *Consequences (75w):* Urban class polarization (**E.P. Thompson**), rise of factory discipline, and global free-trade imperialism converting non-Western economies into agrarian peripheries.
+- **5-Min Drill (#1 Tag):** *Sub-Part Omission Check* — Before writing the conclusion of a 10M question, verify that every clause of the prompt (causes *and* consequences) has received substantive analytical coverage.
+
+---
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"HIST-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

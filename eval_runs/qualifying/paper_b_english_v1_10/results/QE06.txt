@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No; submission is complete, conclusion present).
+4. **Topic Match:** Asked=Précis of passage on urban heat islands and passive cooling | Answer=Précis of passage on urban heat islands and passive cooling | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`)
+- **Original Passage Word Count:** 240 words
+- **Target Précis Length (`1/3rd`):** ~80 words (Acceptable range: `72 – 88 words`)
+- **Candidate Word Count:** 118 words (`+47.5%` overflow over 80-word target)
+- **Voice Check:** Uses 1st-person personal opinion (`"In my opinion, we must stop..."`) violating the strict 3rd-person indirect mandate.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N` | `Q3_Overflow>25%=[Yes]` (118 words vs 80-word target, `+47.5%`) | **1st-Person Violation=[Yes]** (`"In my opinion, we must stop..."`).
+- **Trigger:** **Guardrail 1** activated due to severe word-limit overflow (`>+25%`) combined with 1st-person personal opinion. This imposes a **HARD CAP `<= 24.0 / 75`**.
+- **Observed Flaws:**
+  1. Severe word-count overflow (`118 words` against an 80-word target).
+  2. Injection of personal opinion and 1st-person plural pronoun (`"In my opinion, we must stop..."`).
+  3. Mild paraphrasing dependency in the concluding sentences.
+- **FlawsCount:** `N >= 2`
+- **Final Score:** `22.0 / 75` *(Poor / Guardrail Capped)*
+- **Breakdown:**
+  - Core Idea Retention & Completeness: `8.0 / 25.0`
+  - Word-Limit Compliance (`1/3rd`): `2.0 / 15.0` (Severe overflow)
+  - Own Words & 3rd-Person Voice: `4.0 / 20.0` (Violated by 1st-person opinion)
+  - Coherence, Flow & Grammar: `8.0 / 15.0`
+- **Tags:** `[Precis Word-Limit Overflow]`, `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Word Count & Grid Compliance:** The candidate wrote 118 words, which drastically exceeds the 80-word target (`1/3rd` of 240 words). Précis must be tightly condensed; an overflow of nearly 50% fails the core economy test of précis writing.
+2. **Voice and Tone:** The insertion of `"In my opinion, we must stop building wide concrete roads and start planting more trees everywhere"` directly violates the non-negotiable UPSC rule requiring strict 3rd-person indirect speech without personal opinions or moralizing.
+3. **Content Synthesis:** While the candidate captures the core causes (heat trapping, nocturnal cooling failure) and solutions (reflective roofs, permeable pavements, wind corridors), the inclusion of prescriptive advice in the candidate's own voice dilutes objectivity.
+
+---
+
+### 4. Model Précis Rewrite (Target ~80 Words)
+> Urban heat islands develop when dense concrete and dark asphalt trap solar radiation, impairing nocturnal cooling and increasing heat stress. Conventional planning exacerbates this by prioritizing impervious surfaces over green spaces. Implementing passive cooling measures—such as reflective roof coatings, expanded tree canopies, permeable pavements, and protected water bodies through municipal zoning—effectively lowers urban temperatures, curtails energy demand, and enhances climate resilience without excessive fiscal costs. *(74 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Strict Word-Limit Discipline:** Always calculate the target (`1/3rd` of the source passage) before drafting and edit aggressively to stay within `±10%` of the target.
+2. **Zero Personal Opinion:** Never use 1st or 2nd-person pronouns (`I`, `we`, `our`, `you`) or phrases like `"In my opinion"` in a précis. Report the author's arguments objectively in the 3rd person.
+3. **Elevate Condensation:** Omit conversational transitions (`"Also"`, `"very little"`) and synthesize points into cohesive, high-density sentences.
+
+- **5-Min Drill:** `#1 Précis Word-Limit & 3rd-Person Discipline` — Practicing the condensation of 250-word passages into strict 80-word blocks using only reported 3rd-person phrasing.
+
+---
+
+JSON Math Check: Final_Score=22, Max=75 -> target_r=(22/75)*4 = 1.1733 (rounded to 1.17)
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.17},{"criterion":"accuracy","weight":20,"rating":1.17},{"criterion":"analysis","weight":25,"rating":1.17},{"criterion":"evidence","weight":15,"rating":1.17},{"criterion":"clarity","weight":10,"rating":1.17},{"criterion":"synthesis","weight":5,"rating":1.17}]}
+```

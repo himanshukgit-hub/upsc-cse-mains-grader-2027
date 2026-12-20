@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text submission`).
+2. **Question Available:** Pass (`valid Q4(c) Idioms & Phrases mock item`).
+3. **Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** Asked = [5 specific idioms used in sentences] | Answer = [5 sentences attempting the idioms] | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(c) Usage & Vocabulary — Idioms & Phrases
+- **Max Marks:** `10.0` (5 items × 2 marks each)
+- **Word Count:** ~65 words across 5 sentences.
+- **Sub-Parts Attempted:** 5 / 5.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Item-by-Item Audit (5 items × 2M):**
+  1. *"The sudden resignation of the chief engineer came as a bolt from the blue for the project team."* -> **2.0 / 2.0**. (Flawless usage; clear, sophisticated context).
+  2. *"She burned the midnight oil to complete her thesis before the deadline."* -> **2.0 / 2.0**. (Accurate idiom, natural and correct sentence structure).
+  3. *"We should nip in the bud all bad things."* -> **0.5 / 2.0**. (Vague, childish phrasing `"all bad things"`, and slightly clumsy syntax; misses the standard collocation of nipping a problem/menace/trend in the bud).
+  4. *"The disciplined soldiers marched in a straight line at sixes and sevens."* -> **0.0 / 2.0**. (Direct contradiction error: `"disciplined soldiers marched in a straight line"` directly opposes the meaning of `"at sixes and sevens"`, which means in total disorder/confusion. The candidate misunderstood the idiom's meaning).
+  5. *"He had to read between the lines because the printed font was too small."* -> **0.0 / 2.0**. (Literal error: used `"read between the lines"` in a physical visual sense rather than its figurative idiom meaning of grasping hidden or implied intent).
+- **FlawsCount:** `3` (Items 3, 4, and 5 exhibit semantic/usage flaws).
+- **Final Score:** `4.5 / 10.0` (Average / Borderline for Q4 subset).
+- **Tags:** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Item 1 (`A bolt from the blue`):** Excellent execution. The context of a sudden resignation hitting a project team perfectly captures an unexpected, shocking event.
+2. **Item 2 (`To burn the midnight oil`):** Perfect. Standard collocation used naturally and grammatically.
+3. **Item 3 (`To nip in the bud`):** Weak and colloquial. `"all bad things"` is too vague for formal UPSC writing. Better: *"The administration took pre-emptive steps to nip the emerging unrest in the bud."*
+4. **Item 4 (`At sixes and sevens`):** Factually contradictory. Marching in a straight line is the exact opposite of being `"at sixes and sevens"` (which means disorganized or in utter confusion). Better: *"After the sudden transfer of the manager, the office was at sixes and sevens."*
+5. **Item 5 (`To read between the lines`):** Literal misuse. Idioms are non-literal expressions. Using `"read between the lines"` because a font is small treats the idiom as literal visual decoding. Better: *"Although the official statement appeared cordial, she read between the lines and sensed deep underlying friction."*
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Item 3:** *"The authorities resolved to nip the nascent protests in the bud before they escalated."*
+- **Item 4:** *"Following the sudden resignation of the board directors, the corporate strategy was left at sixes and sevens."*
+- **Item 5:** *"Though the diplomat's speech was polite, anyone who read between the lines could discern a subtle warning."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never mix literal physical descriptions with abstract idioms (Item 5 font error).
+  2. Ensure the sentence context logically aligns with the idiom's actual definition rather than contradicting it (Item 4 line vs. disorder error).
+  3. Avoid vague catch-alls like `"all bad things"` in favor of precise vocabulary.
+- **5-Min Drill:** #1 Tag: `[Idiom / Preposition Misuse]` — Memorize that idioms require figurative context, not literal or contradictory framing.
+
+---
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.8
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.8},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes`)
+- **2. Question Available:** Pass (`Yes`)
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`)
+- **4. Topic Match:** Pass (`Yes` — Cournot Duopoly Model, Paper I Section A Microeconomics).
+  `Asked = [Cournot duopoly model of oligopoly pricing and output] | Answer = [Cournot duopoly model assumptions, reaction curves, equilibrium output and pricing] | Match = [Yes]`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper I, Section A (Advanced Micro Economics — Market Structures)
+- **Topic:** Cournot Duopoly Model
+- **Marks / Limit:** `10M` / `150 words`
+- **Directive:** Explain
+- **Sub-Parts:** Single integrated prompt on pricing and output determination.
+- **Diagram / Equation Audit:** Candidate describes reaction curves and output proportions verbally, but omits the explicit inverse demand equation, firm profit maximization setup, and first-order conditions ($\partial \pi_i / \partial q_i = 0$). No labelled reaction curve diagram ($R_1, R_2$ in $q_1-q_2$ space) is sketched.
+- **Scholar / Data Audit:** Accurately cites Augustin Cournot (1838) and the classic spring duopoly setting.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Average Baseline)*
+- **5-Dimension Breakdown:**
+  - Demand (Weight 25): `2.20`
+  - Accuracy (Weight 20): `2.20`
+  - Analysis (Weight 25): `2.20`
+  - Evidence (Weight 15): `2.20`
+  - Clarity (Weight 10): `2.20`
+  - Synthesis (Weight 5): `2.20`
+  *(Target Rating `r = (5.5 / 10) * 4 = 2.20`)*
+- **Tags Applied:** `[Missing Diagram / Equation]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent, concise hook naming Augustin Cournot (1838) and the homogeneous product mineral water spring framework. Establishes simultaneous quantity-setting behavior immediately.
+- **Body:** Clearly articulates the core Cournot behavioural assumption ($\frac{dE(q_j)}{dq_i} = 0$ — each firm treats rival's quantity as given), the derivation of reaction functions, and the intersection point. Accurately states that each firm produces $\frac{1}{3}$ and total industry output is $\frac{2}{3}$ of the competitive level, leading to intermediate pricing ($P_m > P_c > P_cournot$).
+- **Critique / Omissions:** The answer remains purely descriptive prose. It lacks the mathematical backbone ($\pi_i = P(q_1+q_2)q_i - c_i q_i$) and the required labelled reaction function diagram ($R_1, R_2$ intersecting at the Cournot–Nash equilibrium $E$). Without equations or curves, it stays capped in the *Average Baseline* tier.
+
+---
+
+### 4. Missed High-Insights & Additions
+1. **Algebraic Proof:** Setting linear inverse demand $P = a - b(q_1 + q_2)$ and zero MC, $\pi_1 = [a - b(q_1 + q_2)]q_1$, FOC $\frac{\partial \pi_1}{\partial q_1} = a - 2bq_1 - bq_2 = 0 \implies q_1 = \frac{a - bq_2}{2b}$ (Reaction Function $R_1$).
+2. **Comparison Matrix:** Contrast Cournot equilibrium output ($\frac{2}{3}$ competitive) with Collusion/Monopoly output ($\frac{1}{2}$ competitive) and Bertrand price competition ($P=MC$).
+3. **Dynamic Stability:** Mentioning the stability condition (slope condition: $|\frac{dR_2}{dq_1}| < |\frac{dq_2}{dR_1}|$ or reaction curve stability via cobweb adjustment).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always include the explicit inverse demand equation and FOC maximization step.
+  2. Draw and label a clean $q_1$ vs $q_2$ reaction curve diagram with intersection $E$ and Stackelberg leader-follower asymmetry points.
+  3. State the Lerner Index formulation for Cournot oligopoly ($L = \frac{s_i}{|\varepsilon|}$, where $s_i$ is market share).
+- **Topper Skeleton (150w):**
+  - *Setup (30w):* Assumptions (homogeneous good, simultaneous quantity choice, conjectural variation $\frac{dq_j}{dq_i} = 0$).
+  - *Math / Curve (60w):* $\pi_i = (a - bQ)q_i - c q_i \implies R_i(q_j)$. Sketch $q_1-q_2$ diagram showing $R_1, R_2$ intersection.
+  - *Equilibrium & Pricing (60w):* Symmetric Cournot–Nash output $q_1 = q_2 = \frac{a-c}{3b}$, industry output $\frac{2(a-c)}{3b}$, pricing above MC ($P > c$), and comparison with Stackelberg first-mover advantage.
+- **5-Min Drill:** Practice deriving Stackelberg output from Cournot reaction functions to master quantity leadership asymmetries.
+
+---
+
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.20},{"criterion":"accuracy","weight":20,"rating":2.20},{"criterion":"analysis","weight":25,"rating":2.20},{"criterion":"evidence","weight":15,"rating":2.20},{"criterion":"clarity","weight":10,"rating":2.20},{"criterion":"synthesis","weight":5,"rating":2.20}]}
+```

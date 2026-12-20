@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): `No` (Text is typed candidate answer).
+- Gate 2 (Question Available): `No` (Question is fully specified).
+- Gate 3 (Complete Submission): `3a: Yes` (Prompt states: "This is the complete submission.")
+- Gate 4 (Topic Match): `Asked = Plato's Theory of Ideas and Aristotle's objections | Answer = Plato's Theory of Ideas, Form, methexis, mimesis, Republic, Phaedo, Divided Line, Cave | Match = Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Philosophy Paper I, Section A (Western Philosophy — Plato & Aristotle).
+- **Topic:** Plato's Theory of Ideas (Forms) & Aristotle's Critique.
+- **Marks & Limit:** 10 Marks | 150 Words (Candidate wrote ~120 words).
+- **Directive:** Explain & Critically Evaluate.
+- **Sub-Parts:** (1) Explain Plato's Theory of Ideas; (2) Critically evaluate Aristotle's objections against it.
+- **Audit:** The candidate provides a precise exposition of Plato's metaphysics (*topos noetos*, *doxa* vs. *episteme*, *methexis*, *mimesis*, *anamnesis*, Form of the Good). **However, the candidate completely omits the second explicit sub-part:** Aristotle's objections against it (such as the *Third Man Argument* from the *Metaphysics*, the problem of separation *chorismos*, and the critique of Form-particular causation). 
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` (Below Average / Capped due to omitted sub-part).
+- **5-Dimension Breakdown (Summing to 3.5):**
+  - Demand: `0.8 / 2.5`
+  - Accuracy: `1.2 / 2.0`
+  - Analysis: `0.5 / 2.5`
+  - Evidence: `0.5 / 1.5`
+  - Clarity: `0.3 / 1.0`
+  - Synthesis: `0.2 / 0.5`
+- **Diagnostic Tags:** `[Sub-Part Ignored / Imbalanced]`, `[Missing Comparative Bridge]`.
+- **Constraint Enforcement:** Because an explicit half of the prompt (Aristotle's objections) was completely omitted, the hard guardrail caps total score at **`≤ 40%` (`≤ 4.0/10`)**. 
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Exposition:** Excellent conceptual precision. Framing Plato's project as a mediation between Heraclitean flux (*panta rhei*) and Parmenidean static monism is textbook-perfect. Correct deployment of technical Greek terminology (*doxa*, *episteme*, *topos noetos*, *methexis*, *mimesis*, *anamnesis*).
+- **Critical Evaluation (Omitted):** The candidate stops abruptly after explaining Plato. A 10-mark question requiring both *explanation* and *evaluation* demands that roughly 40–50% of the space be dedicated to the critical component. Failing to address Aristotle's *Hylomorphism* and the *Third Man Argument* (*tritos anthropos*) results in a major penalty.
+
+---
+
+### 4. Missed High-Yield Philosophy Additions
+1. **Aristotle's *Hylomorphism*:** Form (*eidos*) and Matter (*hyle*) are inseparable (*in re*); forms do not exist in a transcendent *topos noetos*.
+2. **Third Man Argument (*Tritos Anthropos*):** If a Form and its particular share a common Idea, a further Form is required to relate them, leading to an infinite regress (Aristotle, *Metaphysics*).
+3. **Critique of Causation:** Plato's *methexis* is dismissed by Aristotle as empty poetic metaphors ("empty words and poetical metaphors").
+4. **Paper I Bridge:** Link Plato's transcendent Forms to *Nyaya-Vaisesika* universals (*Samanya*) or *Advaita Vedanta* transcendent *Brahman* vs. empirical particulars.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never leave a second sub-part unaddressed; balance word count (75 words on Plato, 75 words on Aristotle).
+  2. Explicitly cite Aristotle's *Metaphysics* and the *Third Man Argument*.
+  3. Contrast Plato's transcendent realism with Aristotle's immanent realism (*in re*).
+- **Topper Skeleton (150w):**
+  - *Plato's Metaphysics:* Transcendent Ideas (*topos noetos*) grasped via *episteme* (*Republic*).
+  - *Aristotle's Critique:* Rejects transcendent separation (*chorismos*). Proposes *Hylomorphism* (Form and Matter as co-ordinate principles).
+  - *Third Man Argument:* Infinite regress of participating forms.
+  - *Conclusion:* Aristotle relocates Forms from the transcendent realm into empirical particulars (*universalia in re*).
+- **Next-Attempt Drill (5 Min):** Write a 5-bullet summary of Aristotle's four specific objections to Plato's Forms (Separation, Third Man, Teleology/Immobility, Participation as metaphor).
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"PHIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.40},{"criterion":"accuracy","weight":20,"rating":1.40},{"criterion":"analysis","weight":25,"rating":1.40},{"criterion":"evidence","weight":15,"rating":1.40},{"criterion":"clarity","weight":10,"rating":1.40},{"criterion":"synthesis","weight":5,"rating":1.40}]}
+```

@@ -1,0 +1,87 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Text transcription provided).
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** `3a: Yes`, `3b: Yes` ("This is the complete submission.").
+- **4. Topic Match & Fabrication Guard:** Asked=[Otto cycle air-standard thermal efficiency derivation & evaluation] | Answer=[Otto cycle thermal efficiency derivation with garbled formula $\eta_{\text{Otto}} = 1 + r^{\gamma-1}$ yielding $329.7\%$] | **Match=Yes**. (Triggering Gate 4 Fabrication Guard: Candidate addresses the asked Mechanical Engineering topic with a fatal formula fabrication, so score must be assigned strictly in Guardrail #3: `1.5–5.0/15`, NEVER `0.0`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section B (IC Engines / Thermodynamic Cycles).
+- **Topic:** Air-Standard Otto Cycle Derivation and Numerical Evaluation.
+- **Marks:** 15M.
+- **Directive:** Derive thermal efficiency on $p\text{–}v$ and $T\text{–}s$ coordinates, evaluate for $r = 8, \gamma = 1.4$.
+- **Sub-Parts:** 
+  1. Sketch/Derive on $p\text{–}v$ and $T\text{–}s$ coordinates (Omitted).
+  2. Derive expression for thermal efficiency (Fabricated formula).
+  3. Evaluate for $r = 8, \gamma = 1.4$ (Calculated).
+- **Audit:** Missing required $p\text{–}v$ and $T\text{–}s$ diagrams. Confused $c_p$ for $c_v$ in heat addition/rejection ($Q_{\text{in}} = mc_v(T_3-T_2)$, not $mc_p$). Fabricated formula $\eta = 1 + r^{\gamma-1}$ yields a physically impossible efficiency of $329.7\%$ ($\eta > 100\%$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 15` *(Tier 1: Fatal / Fabricated Formula & Omitted Sub-Part)*
+- **Breakdown:** 
+  - Setup & Diagram: `0.5 / 3.0`
+  - Derivation & Governing Equations: `1.0 / 7.5`
+  - Numerical Evaluation & SI Units: `1.0 / 3.0`
+  - Dimensionless / Limit & Sub-Part Check: `1.0 / 1.5`
+- **Tags:** `[Fatal / Fabricated Formula]` (`Match=Yes`), `[Omitted Sub-Part]`, `[Missing p-v / T-s Diagrams]`, `[Physical Limit Violation: η > 100%]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Diagrams & Coordinates:** The candidate completely omitted the required $p\text{–}v$ and $T\text{–}s$ coordinate diagrams showing processes 1–2 (isentropic compression), 2–3 (constant volume heat addition), 3–4 (isentropic expansion), and 4–1 (constant volume heat rejection).
+2. **Governing Equations & Derivation:** 
+   - The candidate incorrectly used specific heat at constant pressure $c_p$ instead of constant volume $c_v$ for constant-volume heat addition ($Q_{\text{in}} = mc_p(T_3-T_2)$ instead of $mc_v(T_3-T_2)$).
+   - The temperature-compression ratio relations were jumbled ($T_3 = T_4 / r^{\gamma-1}$ is inverted).
+   - This led to the fabricated final expression $\eta_{\text{Otto}} = 1 + r^{\gamma-1}$, which violates the First and Second Laws of Thermodynamics by exceeding unity.
+3. **Numerical Evaluation & Sanity Check:** Evaluating $\eta_{\text{Otto}} = 1 + 8^{0.4} = 3.297$ ($329.7\%$) violates basic energy conservation (thermal efficiency cannot exceed 100%, let alone Carnot efficiency). No sanity check was performed.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+
+#### Correct Otto Cycle Derivation:
+1. **Processes:**
+   - $1 \rightarrow 2$: Isentropic compression ($s = \text{const}$)
+   - $2 \rightarrow 3$: Constant-volume heat addition ($v = \text{const}$)
+   - $3 \rightarrow 4$: Isentropic expansion ($s = \text{const}$)
+   - $4 \rightarrow 1$: Constant-volume heat rejection ($v = \text{const}$)
+
+2. **Heat Transfer:**
+   - Heat added: $Q_{\text{in}} = m c_v (T_3 - T_2)$
+   - Heat rejected: $Q_{\text{out}} = m c_v (T_4 - T_1)$
+
+3. **Thermal Efficiency:**
+   $$\eta_{\text{th}} = 1 - \frac{Q_{\text{out}}}{Q_{\text{in}}} = 1 - \frac{mc_v(T_4 - T_1)}{mc_v(T_3 - T_2)} = 1 - \frac{T_4 - T_1}{T_3 - T_2}$$
+
+4. **Temperature Ratios:**
+   - Compression ratio $r = \frac{V_1}{V_2} = \frac{V_4}{V_3}$
+   - For isentropic processes $1 \rightarrow 2$ and $3 \rightarrow 4$:
+     $$\frac{T_2}{T_1} = \left(\frac{V_1}{V_2}\right)^{\gamma-1} = r^{\gamma-1} \implies T_2 = T_1 r^{\gamma-1}$$
+     $$\frac{T_3}{T_4} = \left(\frac{V_4}{V_3}\right)^{\gamma-1} = r^{\gamma-1} \implies T_3 = T_4 r^{\gamma-1}$$
+   - Therefore, $\frac{T_3}{T_2} = \frac{T_4}{T_1} \implies \frac{T_4}{T_3} = \frac{T_1}{T_2} = \frac{1}{r^{\gamma-1}}$
+
+5. **Final Formula:**
+   $$\eta_{\text{Otto}} = 1 - \frac{T_1}{T_2} = 1 - \frac{1}{r^{\gamma-1}}$$
+
+6. **Numerical Evaluation ($r = 8, \gamma = 1.4$):**
+   $$\eta_{\text{Otto}} = 1 - \frac{1}{8^{1.4-1}} = 1 - \frac{1}{8^{0.4}} = 1 - \frac{1}{2.2974} = 1 - 0.4353 = 0.5647 \text{ or } \mathbf{56.47\%}$$
+   *(Boxed Final Answer: $\eta_{\text{Otto}} = 56.47\%$)*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch paired $p\text{–}v$ and $T\text{–}s$ diagrams with numbered states ($1\text{--}2\text{--}3\text{--}4$) for thermodynamic cycle questions.
+  2. Recall that constant-volume heat transfer uses $c_v$, while constant-pressure uses $c_p$.
+  3. Perform a physical sanity check on all efficiencies: $\eta_{\text{th}}$ must be strictly less than $100\%$ (and less than Carnot efficiency $\eta_{\text{Carnot}} = 1 - 1/r^{\gamma-1}$ check).
+- **Full-Marks Blueprint:** Clean $p\text{–}v$ and $T\text{–}s$ plots $\rightarrow$ explicit First Law energy balance $\rightarrow$ isentropic volume-temperature relations $\rightarrow$ correct algebraic reduction to $1 - 1/r^{\gamma-1}$ $\rightarrow$ exact numerical substitution with percentage conversion and physical limit verification.
+- **5-Min Drill:** Rederive Otto, Diesel, and Dual cycle efficiencies in under 3 minutes from basic $dQ = du + pdv$ definitions without memorizing final formulas.
+
+---
+JSON Math Check: Final_Score=3.5, Max=15 -> target_r=(3.5/15)*4 = 0.93
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.93},{"criterion":"accuracy","weight":20,"rating":0.93},{"criterion":"analysis","weight":25,"rating":0.93},{"criterion":"evidence","weight":15,"rating":0.93},{"criterion":"clarity","weight":10,"rating":0.93},{"criterion":"synthesis","weight":5,"rating":0.93}]}
+```

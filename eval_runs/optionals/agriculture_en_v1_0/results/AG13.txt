@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No — text-based candidate submission (`Yes`).
+2. **Question Available:** No — question text explicitly provided (`No`).
+3. **Complete Submission:** Yes — candidate submission provided with a complete conclusion (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked: *Mechanisms of herbicide selectivity and management of herbicide resistance in wheat* | Answer: *Selectivity mechanisms and Phalaris minor resistance management in wheat* | Match = `Yes`.
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40. All 6 criteria ratings set to 2.40.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Paper I, Section A (Weed Science / Agronomy)
+- **Topic:** Herbicide selectivity mechanisms and herbicide resistance management in wheat (*Phalaris minor*)
+- **Marks & Word Limit:** 10M / 150 words
+- **Directive:** Explain / Elucidate
+- **Sub-Parts:** 2 sub-parts (1. Selectivity mechanisms; 2. Management of herbicide resistance in wheat)
+- **Schematic & Cultivar/Anchor Status:** Mentions *Phalaris minor*, isoproturon, clodinafop, pinoxaden, sulfosulfuron, pyroxasulfone, atrazine (maize GST example), pendimethalin, and 2,4-D. Lacks an explicit biochemical pathway or structural formula schematic, but demonstrates solid agricultural science content.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Good / Interview-Grade)*
+- **Breakdown:** Demand: 1.5 | Accuracy: 1.2 | Analysis: 1.3 | Evidence: 1.0 | Clarity: 0.6 | Synthesis: 0.4
+- **Tags (`03`):** 
+  - `[No Cultivar / Pathogen / Agent Anchor]` (Minor deduction for omitting specific wheat cultivars adapted to weed-competitive zero-till systems like HD 3086 or DBW 187).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately defines herbicide selectivity based on differential plant morphology, physiological absorption, and biochemical inactivation.
+- **Body — Selectivity Mechanisms:** Correctly outlines differential uptake/retention (cuticular differences), spatial/depth protection (pendimethalin placement), and metabolic degradation (detoxification via glutathione conjugation). 
+- **Body — Resistance Management:** Identifies the classic case study of isoproturon resistance in *Phalaris minor* (littleseed canarygrass) in the Indo-Gangetic Plains rice-wheat system. Correctly prescribes mode-of-action rotation (ACCase inhibitors like clodinafop-propargyl, ALS inhibitors like sulfosulfuron), stale seedbed technique, and zero-tillage resource conservation technologies.
+- **Conclusion:** Implicitly integrated into the concise management strategy.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Biochemical Precision:** Differentiate exact enzyme targets—ACCase inhibitors (clodinafop-propargyl / pinoxaden) inhibiting lipid biosynthesis in grass weeds vs ALS inhibitors (sulfosulfuron) blocking branched-chain amino acid synthesis (valine, leucine, isoleucine).
+2. **Agronomic Integration:** Incorporate competitive crop geometry (narrower row spacing, higher seeding rate of `100 kg/ha` for wheat) and Happy Seeder zero-tillage residue management.
+3. **P1↔P2 Linkage:** Connect weed-competitive ideotypes (*e.g., wheat varieties with early vigor and droopy lower leaves*) to suppress *Phalaris minor* germination.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add exact enzyme targets (ACCase vs ALS vs PS-II) for each herbicide group.
+  2. Include a micro-tabular classification of selectivity mechanisms (Differential interception, Root placement, Metabolic inactivation).
+  3. Explicitly mention resistance mechanisms in *Phalaris minor* (target-site mutation vs enhanced cytochrome P450-mediated metabolism).
+- **Topper Skeleton:**
+  - *Heading 1: Principles of Selectivity* (Morphological cuticles, Spatial placement, Biochemical GST detoxification).
+  - *Heading 2: Phalaris minor Resistance Crisis in IGPs* (Isoproturon shift to ACCase/ALS resistance).
+  - *Heading 3: Multi-Pronged IWM Strategy* (Rotation of chemical families, zero-till Happy Seeder, competitive crop canopy).
+- **5-Min Drill:** Memorize the mode of action groups for wheat herbicides (ACCase: clodinafop; ALS: sulfosulfuron; PS-II: isoproturon; Synthetic Auxin: 2,4-D).
+
+---
+
+```json
+{"status":"rated","paper":"AGRI-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

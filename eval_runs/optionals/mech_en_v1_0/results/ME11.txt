@@ -1,0 +1,78 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text / readable numerical expressions. (`No`)
+2. **Question Available:** Prompt contains clear problem statement. (`No`)
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` and ends cleanly with final answers. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Gate 4 Fabrication Guard:**
+   - Asked = [Counterflow heat exchanger heat duty, water mass flow rate, and heat transfer area using LMTD]
+   - Answer = [Computed $Q = 252\text{ kW}$, $\dot{m}_c = 1.206\text{ kg/s}$, $\Delta T_{\text{lm}} = 69.88^\circ\text{C}$, and final area $A = 0.00721\text{ m}^2$ with a unit conversion slip in heat transfer coefficient $U$ or area calculation]
+   - Match = [Yes]
+   - Gate 4 Guard: Valid heat transfer energy balance and LMTD equations applied.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Paper II, Section A (Heat Transfer)
+- **Topic:** Counterflow Heat Exchanger Design (Energy Balance & LMTD Method)
+- **Marks:** 10M
+- **Directive:** Find heat duty ($Q$), water flow rate ($\dot{m}_c$), and heat transfer area ($A$).
+- **Visual & Unit Audit:** Correct use of energy balance equations and LMTD formula for counterflow arrangement. However, a major unit conversion slip occurred in Step 4 where $U = 500\text{ W/m}^2\cdot\text{K}$ (or $\text{W/m}^2\cdot^\circ\text{C}$) was divided directly into $Q$ in kW without converting $Q$ to Watts ($252,000\text{ W}$) or $U$ to $\text{kW/m}^2\cdot^\circ\text{C}$, leading to an area $A$ off by a factor of 1,000 ($0.00721\text{ m}^2$ instead of $7.21\text{ m}^2$). No schematic counterflow $T\text{–}A$ temperature profile sketch provided.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`6.5 / 10`** *(Tier 3 Avg / Good Setup with Unit Slip)*
+- **Breakdown:** 
+  - Energy Balance & Flow Rate Setup: `2.5 / 3.0`
+  - LMTD Calculation & Counterflow Logic: `2.5 / 3.0`
+  - Area Computation & Unit Consistency: `1.5 / 4.0`
+- **Tags:** `[Mid-Way Slip]`, `[Missing Diagram / T-s / T-A]`, `[Unit Conversion Error]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Heat Duty ($Q$):** 
+   $$\dot{Q} = \dot{m}_h c_{ph} (T_{h,\text{in}} - T_{h,\text{out}}) = 2.0\text{ kg/s} \times 2.1\text{ kJ/kg}\cdot\text{K} \times (150 - 90)^\circ\text{C} = 252\text{ kW}$$
+   *Evaluation:* Completely correct.
+2. **Water Flow Rate ($\dot{m}_c$):** 
+   $$\dot{Q} = \dot{m}_c c_{pc} (T_{c,\text{out}} - T_{c,\text{in}}) \implies 252 = \dot{m}_c \times 4.18 \times (75 - 25)$$
+   $$\dot{m}_c = \frac{252}{209} = 1.206\text{ kg/s}$$
+   *Evaluation:* Completely correct.
+3. **Counterflow LMTD ($\Delta T_{\text{lm}}$):**
+   - $\Delta T_1 = T_{h,\text{in}} - T_{c,\text{out}} = 150 - 75 = 75^\circ\text{C}$
+   - $\Delta T_2 = T_{h,\text{out}} - T_{c,\text{in}} = 90 - 25 = 65^\circ\text{C}$
+   $$\Delta T_{\text{lm}} = \frac{\Delta T_1 - \Delta T_2}{\ln(\Delta T_1/\Delta T_2)} = \frac{75 - 65}{\ln(75/65)} = \frac{10}{\ln(1.1538)} = \frac{10}{0.1431} = 69.88^\circ\text{C}$$
+   *Evaluation:* Correct terminal temperature assignments for counterflow and correct logarithmic mean temperature difference.
+4. **Heat Transfer Area ($A$) — *Mid-Way Unit Slip*:**
+   $$\dot{Q} = U A \Delta T_{\text{lm}} \implies A = \frac{\dot{Q}}{U \cdot \Delta T_{\text{lm}}}$$
+   Candidate substituted $Q = 252\text{ kW}$ and $U = 500\text{ W/m}^2\cdot\text{K}$ directly without matching units:
+   $$A = \frac{252}{500 \times 69.88} = 0.00721\text{ m}^2$$
+   *Critique:* $Q$ is in kW ($\text{kJ/s} = 252,000\text{ W}$), while $U$ is in $\text{W/m}^2\cdot\text{K}$. Dividing kW by W without converting creates a $1000\times$ error. The correct area is $A = \frac{252,000}{500 \times 69.88} = 7.21\text{ m}^2$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Corrected Area Calculation:**
+  $$\dot{Q} = 252\text{ kW} = 252,000\text{ W}$$
+  $$A = \frac{252,000\text{ W}}{500\text{ W/m}^2\cdot\text{K} \times 69.88\text{ K}} = 7.211\text{ m}^2$$
+- **Corrected Final Answer Box:**
+  $$\mathbf{\dot{Q} = 252\text{ kW}, \quad \dot{m}_c = 1.206\text{ kg/s}, \quad A = 7.21\text{ m}^2}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always convert heat transfer rate $\dot{Q}$ from $\text{kW}$ to $\text{W}$ when $U$ is given in $\text{W/m}^2\cdot\text{K}$.
+   - Sketch the counterflow temperature profile ($T$ vs Area/Length) to visually verify terminal temperature differences $\Delta T_1$ and $\Delta T_2$.
+   - Explicitly write out formula substitutions with units at each step to catch dimensional inconsistencies before finalizing numbers.
+2. **Full-Marks Blueprint:** 
+   - Sketch counterflow heat exchanger temperature distribution diagram.
+   - State energy balance $\dot{Q} = (\dot{m}c_p\Delta T)_h = (\dot{m}c_p\Delta T)_c$ and solve for $\dot{m}_c$.
+   - Determine counterflow terminal differences $\Delta T_1 = T_{h,in} - T_{c,out}$ and $\Delta T_2 = T_{h,out} - T_{c,in}$.
+   - Compute LMTD and substitute with consistent SI units ($Q$ in Watts, $U$ in $\text{W/m}^2\cdot\text{K}$) to yield area $A$ in $\text{m}^2$.
+3. **5-Min Drill for Unit Consistency:** Whenever mixing heat transfer coefficients in $\text{W/m}^2\cdot\text{K}$ with heat loads in $\text{kW}$, immediately write $\text{kW} \times 10^3 = \text{W}$ in the numerator before division.
+
+---
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.60},{"criterion":"accuracy","weight":20,"rating":2.60},{"criterion":"analysis","weight":25,"rating":2.60},{"criterion":"evidence","weight":15,"rating":2.60},{"criterion":"clarity","weight":10,"rating":2.60},{"criterion":"synthesis","weight":5,"rating":2.60}]}
+```

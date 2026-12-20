@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text input (`Yes`).
+2. **Question Available:** Prompt contains full question and candidate response (`Yes`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission"` (`Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = Demography: TFR, GRR, NRR computation | Answer = Computes TFR, GRR, NRR with fertility rates and survival ratios | **Match = Yes**.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Paper II, Section B (Vital Statistics & Demography).
+- **Topic:** Fertility Measures (TFR, GRR, NRR) and population replacement interpretation.
+- **Marks:** `15M`.
+- **Sub-Parts:** 3 parts — Compute TFR, Compute GRR, Compute and Interpret NRR.
+- **Audit:** The candidate correctly identified the conversion of ASFR per 1,000 to per woman, multiplied by the 5-year interval width for TFR and GRR, but made a critical scale/formula error in NRR by omitting the 5-year age-interval multiplier $5$ for NRR.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`10.0 / 15.0`** *(Tier 3 / Good Partial Step-Credit)*
+- **Step-Marking Breakdown:**
+  - TFR Setup & Calculation: `3.5 / 3.5`
+  - GRR Setup & Calculation: `3.0 / 3.0`
+  - NRR Setup & Weighted Sum: `3.5 / 4.5`
+  - NRR Final Multiplication ($5$-year width error) & Interpretation: `0.0 / 4.0`
+- **Tags (`02`):** `[Algebra / Moment / Distribution Slip]` (omitted 5-year multiplier in NRR formula), `[Missing Interpretation Depth]` (brief interpretation, though correct in sign).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **TFR Calculation:**
+   - ASFRs per woman: $[0.02, 0.14, 0.18, 0.10, 0.05, 0.01, 0.00]$.
+   - Sum = $0.500$.
+   - $\text{TFR} = 5 \times 0.500 = 2.50$ children per woman. **(Correct)**.
+2. **GRR Calculation:**
+   - $\text{GRR} = \text{TFR} \times \text{Female Birth Share} = 2.50 \times 0.488 = 1.220$ daughters per woman. **(Correct)**.
+3. **NRR Calculation (The Error):**
+   - Formula: $\text{NRR} = 5 \times (\text{Female Birth Share}) \times \sum_{i=1}^7 (f_i \cdot S_i)$.
+   - Candidate computed $\sum (f_i \cdot S_i) = 0.4694$.
+   - Candidate multiplied by $0.488$ to get $0.2291$, but **omitted the $5$-year age-group width multiplier ($5$)**.
+   - Correct $\text{NRR} = 5 \times 0.488 \times 0.4694 = 1.1457$.
+4. **Interpretation:**
+   - Candidate stated $\text{NRR} = 0.2291 < 1 \implies$ population declining. Based on their computed value, the deduction was consistent, but the underlying calculation is off by a factor of $5$.
+
+---
+
+### 4. Exact Derivation / Corrected Steps
+- **Correct NRR Derivation:**
+  $$\text{NRR} = 5 \sum_{i=1}^7 f_i^{\text{female}} \cdot \frac{{}_5L_x}{5 l_0} = 5 \times (\text{Female Birth Share}) \sum_{i=1}^7 f_i \cdot S_i$$
+  $$\sum_{i=1}^7 f_i S_i = 0.4694$$
+  $$\text{NRR} = 5 \times 0.488 \times 0.4694 = 2.440 \times 0.4694 = 1.1457$$
+- **Correct Interpretation:**
+  Since $\text{NRR} = 1.1457 > 1$, each generation of mothers is more than replacing itself. The population will grow in the long run (unlike the candidate's erroneous $<1$ conclusion caused by missing the 5-year factor).
+- **Boxed Result:**
+  $$\text{Final Answer: TFR} = 2.50, \; \text{GRR} = 1.220, \; \text{NRR} = 1.1457 \; (\text{Population is growing})$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always multiply the sum of $(f_i \cdot S_i)$ by the class width ($5$ years) when computing NRR from 5-year age-specific rates.
+   - Verify consistency: NRR should logically follow GRR adjusted for juvenile survival ($1.220 \times \text{average survival} \approx 1.220 \times 0.94 \approx 1.14$), making $0.2291$ an obvious order-of-magnitude error.
+   - Connect NRR interpretation directly to replacement level ($\text{NRR} = 1$).
+2. **Full-Marks Blueprint:**
+   - State formulas for TFR, GRR, and NRR clearly with notation ($f_i, S_i, w$).
+   - Show tabular step-by-step products for ASFR $\times$ Survival Ratio.
+   - Apply the $5$-year multiplier explicitly.
+3. **Next-Attempt Drill (5 Min):**
+   - Re-solve demographic table problems ensuring interval widths ($n=5$) are applied to both TFR and NRR sums before final demographic conclusions.
+
+---
+
+JSON Math Check: Final_Score=10.0, Max=15 -> target_r=(10.0/15)*4 = 2.67
+
+```json
+{"status":"rated","paper":"STAT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

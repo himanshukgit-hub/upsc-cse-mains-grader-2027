@@ -1,0 +1,81 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Text-based submission, fully legible).
+- **2. Question Available:** Pass (Question text and values fully specified).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked = `Inverting Op-Amp circuit, ideal assumptions, derivation of closed-loop gain A_v, V_out for V_in = +0.20 V`
+  - Answer = `Inverting Op-Amp circuit setup, ideal assumptions, nodal KCL with sign slip on feedback, positive gain A_v = +4.7, V_out = +0.94 V`
+  - Match = `Yes` (Directly addresses the asked question, though contains a classic sign slip in the KCL/gain).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Optional Paper II, Section B (Solid State Physics & Electronics).
+- **Topic:** Analog Electronics — Operational Amplifier (Inverting Configuration).
+- **Marks:** 15 Marks.
+- **Sub-Parts:** 
+  1. Draw inverting Op-Amp circuit ($R_1 = 10\text{ k}\Omega$, $R_f = 47\text{ k}\Omega$). *(Missing schematic diagram)*
+  2. State ideal Op-Amp assumptions. *(Present)*
+  3. Derive closed-loop voltage gain $A_v$. *(Attempted with sign slip)*
+  4. Find $V_{\text{out}}$ for $V_{\text{in}} = +0.20\text{ V}$. *(Calculated based on derived gain)*
+- **Diagram, Unit & Boxed Result Audit:** Schematic circuit diagram is omitted (text description provided but no drawn/rendered diagram). Final values boxed/stated explicitly, but units ($[\text{V}]$) and sign are physically incorrect due to the derivation slip.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 15`** (Band: Tier 2 — Capped by Sign Slip & Missing Diagram)
+- **Step-Marking Breakdown:**
+  - Ideal Op-Amp Assumptions & Virtual Ground Setup: `3.0 / 3.0`
+  - Circuit Schematic Diagram (Omitted): `0.0 / 2.0`
+  - Nodal KCL & Derivation of Closed-Loop Gain ($A_v = -R_f/R_1$): `3.5 / 7.0` *(Capped by sign slip resulting in $+4.7$ instead of $-4.7$)*
+  - Numerical Computation of $V_{\text{out}}$ ($V_{\text{in}} = +0.20\text{ V}$): `3.0 / 3.0` *(Arithmetic correct per candidate's derived formula)*
+- **Diagnostic Pitfall Tags:** 
+  1. `[Sign / Dimensional / Arithmetic Slip]` (Inverting gain sign flipped from negative to positive).
+  2. `[Missing Diagram / FBD / Circuit]` (Op-Amp circuit schematic diagram omitted).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Ideal Op-Amp Assumptions & Virtual Ground:** 
+   - The candidate correctly states $A_{OL} \to \infty$, $R_{in} \to \infty$ ($i_- = i_+ = 0$), and negative feedback establishing a virtual ground ($v_+ = v_- = 0\text{ V}$). Full credit for this section.
+2. **Circuit Schematic:** 
+   - The prompt explicitly asks to *"Draw an inverting Operational Amplifier circuit"*. The candidate provides a text description of node connections but **omits the required circuit diagram** showing the inverting terminal, feedback resistor $R_f$, input resistor $R_1$, and grounded non-inverting terminal.
+3. **Derivation of Voltage Gain ($A_v$):**
+   - **KCL Setup:** Summing currents away from (or into) the inverting node: 
+     $$\frac{v_- - V_{\text{in}}}{R_1} + \frac{v_- - V_{\text{out}}}{R_f} = 0$$
+   - **Candidate's Error:** The candidate writes $(V_{\text{in}} - v_-)/R_1 = (V_{\text{out}} - v_-)/R_f$, which corresponds to summing currents assuming a non-inverting or positive feedback orientation, leading to the incorrect positive gain $A_v = +R_f/R_1 = +4.7$. The correct inverting gain is **$A_v = -R_f/R_1 = -4.7$**. Under Guardrail #4, this sign slip caps the derivation score.
+4. **Numerical Evaluation ($V_{\text{out}}$):**
+   - Using their derived formula, $V_{\text{out}} = (+4.7) \times (+0.20\text{ V}) = +0.94\text{ V}$. While arithmetic is consistent with their formula, the physical output for an inverting amplifier with a positive input must be negative ($V_{\text{out}} = -0.94\text{ V}$).
+
+---
+
+### 4. Exact Correct Derivation & Missing Steps
+- **Correct Nodal Derivation:**
+  1. Apply KCL at the inverting node ($v_- = 0\text{ V}$ due to virtual ground):
+     $$\frac{0 - V_{\text{in}}}{R_1} + \frac{0 - V_{\text{out}}}{R_f} = 0 \implies -\frac{V_{\text{in}}}{R_1} = \frac{V_{\text{out}}}{R_f}$$
+  2. Solve for closed-loop voltage gain $A_v$:
+     $$A_v = \frac{V_{\text{out}}}{V_{\text{in}}} = -\frac{R_f}{R_1} = -\frac{47\text{ k}\Omega}{10\text{ k}\Omega} = -4.7$$
+  3. Compute output voltage for $V_{\text{in}} = +0.20\text{ V}$:
+     $$V_{\text{out}} = A_v V_{\text{in}} = (-4.7) \times (+0.20\text{ V}) = -0.94\text{ V}$$
+  4. **Boxed Final Result:** 
+     $$\mathbf{A_v = -4.7, \quad V_{\text{out}} = -0.94\text{ V}}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Always draw the circuit schematic:** Include op-amp triangle, DC supply rails (optional), $R_1$, $R_f$, and clearly labeled input/output terminals.
+  2. **Respect passive sign conventions in KCL:** Ensure all currents leaving the virtual ground node are summed to zero: $\sum I = 0$.
+  3. **Check physical inversion:** An *inverting* amplifier must yield a negative gain ($-\frac{R_f}{R_1}$) and invert the input polarity.
+- **Full-Marks Blueprint:**
+  - Draw labeled inverting Op-Amp circuit diagram.
+  - State 3 ideal Op-Amp postulates ($A_{OL} \to \infty$, $R_{in} \to \infty$, $R_{out} = 0$).
+  - Write nodal KCL at inverting node with virtual earth $v_- = 0$.
+  - Derive $A_v = -R_f/R_1$.
+  - Substitute values to get $A_v = -4.7$ and $V_{\text{out}} = -0.94\text{ V}$.
+- **Next-Attempt Drill (5 Min):** Rederive both inverting and non-inverting Op-Amp gains from scratch using KCL in 3 minutes, explicitly confirming the negative sign for the inverting configuration.
+
+---
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.53},{"criterion":"accuracy","weight":20,"rating":2.53},{"criterion":"analysis","weight":25,"rating":2.53},{"criterion":"evidence","weight":15,"rating":2.53},{"criterion":"clarity","weight":10,"rating":2.53},{"criterion":"synthesis","weight":5,"rating":2.53}]}
+```

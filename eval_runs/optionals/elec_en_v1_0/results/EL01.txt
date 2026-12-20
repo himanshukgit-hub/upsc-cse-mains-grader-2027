@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text (`No`).
+2. **Question Available:** Question explicitly stated (`No`).
+3. **Complete Submission:** Marked complete (`Yes`).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = [Electrical Engineering Paper I (Section A): Maximum Power Transfer Theorem for a DC resistive network using Thevenin's equivalent] 
+   - Answer = [Mauryan administrative apparatus, Emperor Ashoka, Kautilya's Arthashastra, Kalinga war, Dhammaghosha] 
+   - Match = **No** (Completely unrelated academic subject — Ancient Indian History / GS Paper I).
+   - **Gate 4 Fabrication Guard Triggered:** Unrelated subject -> `Match = No` -> STOP. Emit ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** ELEC Paper I — Section A (`Circuit Theory`)
+- **Topic:** Maximum Power Transfer Theorem (DC resistive network via Thevenin equivalent)
+- **Marks:** 10M
+- **Directive:** State and prove
+- **Candidate Performance:** Total off-topic response discussing Mauryan administration and Ashoka's Edicts instead of DC circuits, Thevenin equivalents, and differentiation for maximum power transfer ($dP_L/dR_L = 0$). Zero electrical engineering concepts, equations, or diagrams present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` (Off-Topic)
+- **Breakdown:** 
+  - Demand Fulfillment: `0.0 / 2.5`
+  - Technical Accuracy: `0.0 / 2.0`
+  - Mathematical Rigor: `0.0 / 2.5`
+  - Evidence & Diagrams: `0.0 / 1.5`
+  - Clarity & Formatting: `0.0 / 1.0`
+  - Engineering Synthesis: `0.0 / 0.5`
+- **Tags:** `[Off-Topic / Irrelevant Subject]`
+
+---
+
+### 3. Step-by-Step Verification
+- **Setup & Schematic:** Missing. Candidate provided a history essay instead of a Thevenin equivalent circuit schematic ($V_{th}$ in series with $R_{th}$ connected to load $R_L$).
+- **Equations, Signs & Units:** Missing. No circuit equations ($V_L = \frac{R_L}{R_{th}+R_L} V_{th}$), power expressions ($P_L = I_L^2 R_L$), or differentiation steps.
+- **Margins & Final Check:** Failed completely due to subject mismatch.
+
+---
+
+### 4. Exact Correct Derivation (Reference Standard)
+1. **Statement:** Maximum power is delivered from a linear bilateral DC network to a load resistor $R_L$ when the load resistance equals the Thevenin equivalent resistance of the network looking back into the terminals ($R_L = R_{th}$).
+2. **Thevenin Representation:** Replace the entire active network connected to terminals $A\text{–}B$ by its Thevenin equivalent: a voltage source $V_{th}$ in series with resistance $R_{th}$, connected to load $R_L$.
+3. **Power Expression:** 
+   $$I_L = \frac{V_{th}}{R_{th} + R_L}$$
+   $$P_L = I_L^2 R_L = \left(\frac{V_{th}}{R_{th} + R_L}\right)^2 R_L$$
+4. **Differentiation for Maximum Power:** Differentiate $P_L$ with respect to $R_L$ and set to zero:
+   $$\frac{dP_L}{dR_L} = V_{th}^2 \left[ \frac{(R_{th} + R_L)^2 - R_L \cdot 2(R_{th} + R_L)}{(R_{th} + R_L)^4} \right] = 0$$
+   $$(R_{th} + R_L) - 2R_L = 0 \implies R_L = R_{th}$$
+5. **Maximum Power:** Substituting $R_L = R_{th}$:
+   $$P_{max} = \frac{V_{th}^2}{(R_{th} + R_{th})^2} R_{th} = \frac{V_{th}^2}{4 R_{th}}$$
+   *(Note: Efficiency at maximum power transfer is $\eta = \frac{P_{out}}{P_{total}} = \frac{I^2 R_L}{I^2(R_{th}+R_L)} = \frac{R_L}{2R_L} = 50\%$).*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Verify question paper code and section before attempting (ensure Electrical Engineering answers are written for Electrical optional).
+   - Never write humanities/history prose for STEM numerical and derivation questions.
+   - Always draw the Thevenin equivalent circuit diagram showing $V_{th}, R_{th}$, and $R_L$ explicitly.
+2. **Full-Marks Blueprint:** Statement ($\text{1M}$) + Thevenin schematic ($\text{2M}$) + Power equation setup ($\text{3M}$) + Derivative $\frac{dP_L}{dR_L} = 0$ proof ($\text{3M}$) + $P_{max}$ formula and $50\%$ efficiency note ($\text{1M}$).
+3. **5-Min Drill:** Practice deriving $R_L = R_{th}$ and $P_{max} = V_{th}^2 / 4R_{th}$ in under 4 minutes with clean algebraic steps and boxed final results.
+
+---
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

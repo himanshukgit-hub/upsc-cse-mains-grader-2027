@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Text legible, equations and notation clear).
+2. **Question Available:** Yes (Prompt provided complete question and candidate answer).
+3. **Complete Submission:** Yes (Candidate answer is complete with intro, threshold equations, IPM integration, failure audit, and P1↔P2 synthesis).
+4. **Topic Match:** Yes (Matches Paper II Section B: IPM, EIL/ETL, host-plant resistance, biocontrol, rice/cotton pests).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper II, Section B (Plant Protection, Entomology & Breeding Synthesis)
+- **Topic:** Quantitative IPM thresholds (EIL/ETL), host-plant resistance, biocontrol in rice and cotton
+- **Marks / Word Limit:** 20 Marks / 300 words
+- **Directive:** Synthesize (Integrate multiple dimensions: thresholds + resistance breeding + biocontrol + critical audit + P1↔P2 bridge)
+- **Sub-Parts:** Quantitative thresholds, Host-plant resistance & biocontrol (Rice & Cotton), Critical failure audit, P1↔P2 & ICAR synthesis.
+- **Schematic & Cultivar / ICAR Audit:** Excellent inclusion of EIL equation, equilibrium-ETL-EIL graph reference, named cultivars (*Pusa Samba 1850*, *CR Dhan 416*), biocontrol agents (*Trichogramma chilonis*, *HaNPV*, *Trichoderma viride*), and 2025–27 ICAR-NCIPM / AgriStack context.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `14.5 / 20` *(Topper-Grade)*
+- **Breakdown:** Demand: `3.63` | Accuracy: `2.90` | Analysis: `3.63` | Evidence: `2.18` | Clarity: `1.45` | Synthesis: `0.73`
+- **Tags:** `[None]` — Exemplary multi-disciplinary technical integration.
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** Crisp opening linking population ecology, Disease Triangle, and EIL/ETL to agronomic habitat manipulation. Sets a high academic tone.
+- **Body:** 
+  - **Thresholds:** Correctly states the EIL formula $EIL = C / (V \cdot I \cdot D \cdot K)$ and defines the dynamic relationship with ETL. Cites realistic thresholds for cotton (Pink Bollworm) and rice (Yellow Stem Borer).
+  - **Host-Plant Resistance & Biocontrol:** Precise pairing of genetic resistance (*Pusa Samba 1850* with *xa13+Xa21*, *CR Dhan 416*) and microbial/macrobial biocontrol (*Pseudomonas fluorescens*, *Trichogramma chilonis*, HaNPV, *Bt* toxins).
+  - **Critical Failure Audit:** Excellent agronomic and economic critique addressing Pink Bollworm resistance to BG-II *Bt* cotton due to refuge non-compliance and secondary sucking pest (*Bemisia tabaci*) resurgence.
+- **Conclusion / P1↔P2 Synthesis:** Integrates Paper I nitrogen management (LCC-based N application to prevent succulent, blast-susceptible tissues) and HDPS cotton with Paper II CRISPR/SDN-1 gene editing and ICAR-NCIPM AI advisories.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Disease Triangle Parameters:** Explicitly reference how host susceptibility, virulent pathogen races (*Magnaporthe oryzae* pathotypes), and favorable microclimate (high humidity/temperature) drive EIL shifts.
+2. **Economic Variables:** Define components of the EIL denominator ($C$ = cost of management per area, $V$ = market value per unit produce, $I$ = injury per pest density, $D$ = damage per unit injury, $K$ = proportional reduction in pest population).
+3. **Pest Resurgence Mechanism:** Detail how broad-spectrum synthetic pyrethroids destroy natural predators (e.g., *Chrysoperla carnea*, spiders), triggering *Bemisia tabaci* outbreaks.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Expand slightly on the exact mathematical variables of the EIL equation.
+  2. Add a small ASCII or box schematic of the EIL/ETL time-density graph.
+  3. Ensure refuge compliance percentages (`20%` non-Bt border rows) are explicitly quantified in the failure audit.
+- **Topper Skeleton (300w Flow):**
+  - *Para 1 (45w):* Ecological foundation (Disease Triangle, EIL/ETL population equilibrium).
+  - *Para 2 (80w):* Quantitative thresholds & insect/pathogen examples (YSB, PBW equations).
+  - *Para 3 (80w):* Host-plant resistance (*xa13+Xa21*, *Bt*) + Biocontrol (*Trichogramma*, *HaNPV*, *Trichoderma*).
+  - *Para 4 (95w):* Critical failure audit (refuge failure, sucking pest resurgence) + P1↔P2 ICAR-NCIPM synthesis (HDPS, LCC, CRISPR).
+- **5-Min Drill:** Practice writing out the EIL equation and its variables from memory along with specific ICAR insect-resistant cultivars in under 90 seconds.
+
+---
+
+JSON Math Check: Final_Score=14.5, Max=20 -> target_r=(14.5/20)*4 = 2.90
+```json
+{"status":"rated","paper":"AGRI-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":2.90},{"criterion":"accuracy","weight":20,"rating":2.90},{"criterion":"analysis","weight":25,"rating":2.90},{"criterion":"evidence","weight":15,"rating":2.90},{"criterion":"clarity","weight":10,"rating":2.90},{"criterion":"synthesis","weight":5,"rating":2.90}]}
+```

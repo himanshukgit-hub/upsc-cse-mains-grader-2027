@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (Text provided clearly).
+- **Gate 2 (Question Available):** Pass (Q4(c) Idioms & Phrases is fully available).
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes`, `3b: Yes`).
+- **Gate 4 (Topic Match):** `Asked=[Idioms & Phrases] | Answer=[Idioms & Phrases] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q4(c) Usage & Vocabulary — Idioms & Phrases (`10 Marks`, 5 sub-items × 2 marks each).
+- **Format:** Original sentence construction using specified idioms.
+- **Submission Status:** Complete.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[No] | PervasiveGrammar=[No] | OmittedSubPart=[No] | Tier=[Average / Mixed Quality]`
+- **Active Cap:** Average tier (`<= 5.5 / 10`). Several idioms are used correctly, but item 3 is overly vague and item 4 commits a major conceptual misuse of the idiom's literal/figurative boundary.
+- **Final Score:** **`5.0 / 10`** (`Average`)
+- **Breakdown:** 
+  - Item 1 (`A bolt from the blue`): `2.0 / 2`
+  - Item 2 (`To burn the midnight oil`): `2.0 / 2`
+  - Item 3 (`To nip in the bud`): `0.5 / 2`
+  - Item 4 (`At sixes and sevens`): `0.0 / 2`
+  - Item 5 (`To read between the lines`): `0.5 / 2`
+- **Tags:** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Item-by-Item Critique
+1. **A bolt from the blue:** *"The sudden resignation of the chief engineer came as a bolt from the blue for the project team."*
+   - **Critique:** Excellent. Grammatically sound, natural register, and the context unambiguously demonstrates the meaning (a sudden, unexpected shock). (**Score: 2.0 / 2**)
+2. **To burn the midnight oil:** *"She burned the midnight oil to complete her thesis before the deadline."*
+   - **Critique:** Correct usage. Standard collocation, perfect tense integration, and clear context (working late into the night). (**Score: 2.0 / 2**)
+3. **To nip in the bud:** *"We should nip in the bud all bad things."*
+   - **Critique:** Too vague. *"All bad things"* is overly simplistic and unidiomatic; it fails to demonstrate precision in how the idiom applies to stopping a developing problem early. (**Score: 0.5 / 2**)
+4. **At sixes and sevens:** *"The disciplined soldiers marched in a straight line at sixes and sevens."*
+   - **Critique:** Contradictory and incorrect. *"At sixes and sevens"* means being in a state of total confusion, disorder, or disarray. Pairing it with *"disciplined soldiers marched in a straight line"* creates a logical contradiction and misuses the phrase. (**Score: 0.0 / 2**)
+5. **To read between the lines:** *"He had to read between the lines because the printed font was too small."*
+   - **Critique:** Literal fallacy. *"Read between the lines"* is a figurative idiom meaning to grasp a hidden or implied meaning. Using it to describe literal small font distorts the idiom entirely. (**Score: 0.5 / 2**)
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Item 3 Correction:** *"The manager decided to **nip** the emerging labour dispute **in the bud** before it could disrupt factory operations."*
+- **Item 4 Correction:** *"Following the sudden resignation of the CEO, the company's marketing and sales departments were **at sixes and sevens**."*
+- **Item 5 Correction:** *"Although the diplomat's official statement was polite, political analysts were able to **read between the lines** and detect underlying tensions."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never use idioms literally** (e.g., small font for *read between the lines*). They are figurative expressions.
+2. **Avoid logical contradictions** (e.g., pairing *at sixes and sevens* with disciplined marching in a straight line).
+3. **Provide specific, professional contexts** rather than vague placeholders like *"all bad things"*.
+- **5-Min Drill:** `#1 Idiom / Preposition Misuse` — Always test an idiom's definition against your sentence to ensure the context proves the figurative meaning without contradiction.
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

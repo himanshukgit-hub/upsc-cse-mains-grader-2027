@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ, कोई OCR त्रुटि नहीं। (`3a: Yes`, `3b: Yes`)
+2. **Question Available:** प्रश्न पूर्णतः उपलब्ध है।
+3. **Complete Submission:** हाँ, अभ्यर्थी ने संपूर्ण उत्तर दिया है (*"This is the complete submission."*)।
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked=[अवस्था-अंतरिक्ष नियंत्रणीयता, प्रेक्षणीयता एवं अवस्था संक्रमण आव्यूह e^(At)] | Answer=[नियंत्रणीयता, प्रेक्षणीयता व Laplace प्रतिलोम e^(At)] | Match=Yes`
+   - कोई घातक समीकरण fabrication नहीं है; प्रेक्षणीयता आव्यूह की सारणिक शून्य ($det(Q_o) = 0$) और रैंक 1 होने का सही निष्कर्ष निकाला गया है। हालांकि, $e^{At}$ की दूसरी पंक्ति आंशिक रूप से छोड़ी गई है।
+
+---
+
+### 1. वर्गीकरण व OCR ऑडिट
+- **पेपर/खंड:** विद्युत अभियांत्रिकी प्रश्नपत्र II, खंड A (`नियंत्रण प्रणालियाँ`)
+- **विषय:** अवस्था-अंतरिक्ष प्रतिनिधित्व (State-Space Analysis: नियंत्रणीयता, प्रेक्षणीयता एवं $e^{At}$)
+- **अंक:** 10 अंक (`10M`)
+- **प्रस्तुति ऑडिट:** नियंत्रणीयता और प्रेक्षणीयता के लिए आव्यूह $Q_c$ व $Q_o$ का सही निर्माण; $e^{At}$ निकालने के लिए लाप्लास प्रतिलोम विधि का सही प्रारंभ, परंतु दूसरी पंक्ति का प्रतिलोम अधूरा छोड़ दिया गया है।
+
+---
+
+### 2. स्कोर कार्ड व टैग
+- **Final Score:** **`7.0 / 10`** (Tier 4: Good / Solid Rigor, अधूरी दूसरी पंक्ति के कारण सीमित)
+- **Breakdown:** 
+  - मांग की पूर्ति: 2.0 / 2.0
+  - गणितीय शुद्धता: 1.5 / 2.0 (पहली पंक्ति और प्रेक्षणीयता सही, दूसरी पंक्ति अधूरी)
+  - विश्लेषण व स्पष्टीकरण: 1.5 / 2.0
+  - साक्ष्य/व्युत्पत्ति: 1.0 / 1.5
+  - स्पष्टता व आरेख: 1.0 / 1.0
+- **Tags:** `[Omitted Sub-Part]`, `[Surface / Incomplete Syndrome]` *(e^(At) की दूसरी पंक्ति अधूरी)*
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **नियंत्रणीयता ($Q_c$):** 
+   - $A = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix}, B = \begin{bmatrix} 0 \\ 1 \end{bmatrix}$
+   - $AB = \begin{bmatrix} 1 \\ -3 \end{bmatrix}$
+   - $Q_c = \begin{bmatrix} B & AB \end{bmatrix} = \begin{bmatrix} 0 & 1 \\ 1 & -3 \end{bmatrix}$
+   - $\det(Q_c) = 0(-3) - 1(1) = -1 \neq 0 \implies \text{rank}(Q_c) = 2$ (पूर्णतः नियंत्रणीय)। **(सटीक)**
+2. **प्रेक्षणीयता ($Q_o$):**
+   - $C = \begin{bmatrix} 1 & 1 \end{bmatrix}$
+   - $CA = \begin{bmatrix} 1 & 1 \end{bmatrix} \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} = \begin{bmatrix} -2 & -2 \end{bmatrix}$
+   - $Q_o = \begin{bmatrix} C \\ CA \end{bmatrix} = \begin{bmatrix} 1 & 1 \\ -2 & -2 \end{bmatrix}$
+   - $\det(Q_o) = 1(-2) - 1(-2) = 0 \implies \text{rank}(Q_o) = 1 < 2$ (अप्रेक्षणीय)। **(सटीक)**
+3. **अवस्था संक्रमण आव्यूह ($e^{At} = \mathcal{L}^{-1}\{(sI-A)^{-1}\}$):**
+   - $(sI-A) = \begin{bmatrix} s & -1 \\ 2 & s+3 \end{bmatrix}$
+   - $\det(sI-A) = s(s+3) + 2 = s^2 + 3s + 2 = (s+1)(s+2)$
+   - $(sI-A)^{-1} = \frac{1}{(s+1)(s+2)} \begin{bmatrix} s+3 & 1 \\ -2 & s \end{bmatrix}$
+   - अभ्यर्थी ने पंक्ति 1 का प्रतिलोम निकाला है, किंतु पंक्ति 2 $\left(\mathcal{L}^{-1}\left\{\frac{-2}{(s+1)(s+2)}\right\} \text{ और } \mathcal{L}^{-1}\left\{\frac{s}{(s+1)(s+2)}\right\}\right)$ को अधूरा छोड़ दिया है।
+
+---
+
+### 4. सटीक व्युत्पत्ति (पूर्ण उत्तर)
+- **पंक्ति 2 का प्रतिलोम:**
+  - प्रविष्टि $(2,1): \frac{-2}{(s+1)(s+2)} = \frac{-2}{s+1} + \frac{2}{s+2} \implies -2e^{-t} + 2e^{-2t}$
+  - प्रविष्टि $(2,2): \frac{s}{(s+1)(s+2)} = \frac{-1}{s+1} + \frac{2}{s+2} \implies -e^{-t} + 2e^{-2t}$
+- **अंतिम $e^{At}$ आव्यूह:**
+  $$\mathbf{e^{At}} = \begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \end{bmatrix}$$
+  *(सत्यापन: $t=0$ रखने पर $e^{A(0)} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix} = I$ — पूर्णतः सत्यापित)*
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका एवं अभ्यास
+- **सुधार:** किसी भी व्युत्पत्ति (विशेषकर $e^{At}$) में मध्य में चरणों को न छोड़ें; सभी पंक्तियों/स्तंभों का प्रतिलोम पूर्ण करें।
+- **खाका:** $Q_c$ और $Q_o$ की जांच के बाद, $(sI-A)^{-1}$ के व्युत्क्रम आव्यूह के चारों अवयवों के आंशिक भिन्न लिखकर उन्हें स्पष्ट रूप से काल-प्रांत में बदलें।
+- **5-मिनट अभ्यास:** इसी प्रणाली के लिए केली-हैमिल्टन प्रमेय (Cayley-Hamilton Theorem) का उपयोग करके $e^{At}$ ज्ञात करने का अभ्यास करें।
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"ELEC-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

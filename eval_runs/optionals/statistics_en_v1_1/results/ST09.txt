@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (Clear text submission).
+- **2. Question Available:** Pass (`Question 5b`).
+- **3. Complete Submission:** `3a: Yes`, `3b: Yes` (Declared complete submission).
+- **4. Topic Match & Fabrication Guard:**
+  - `Asked=[Assumptions & Proof of Gauss-Markov Theorem for OLS estimator being BLUE] | Answer=[Assumptions, OLS setup, unbiasedness, linear class C = (X'X)^(-1)X' + D, DX=0, covariance matrix expansion & variance comparison] | Match=[Yes]`
+  - **Match:** `Yes` (Directly addresses the Gauss-Markov theorem and BLUE proof).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Paper I, Section B (Linear Inference & Gauss-Markov Theorem).
+- **Topic:** Gauss-Markov Linear Model & BLUE Property of OLS Estimator.
+- **Marks:** 10M.
+- **Sub-Parts:** (1) State assumptions; (2) Prove $\hat{\boldsymbol{\beta}}$ is BLUE.
+- **Table / Diagram / Regularity Audit:** The candidate states the basic Gauss-Markov model and error assumptions, derives linearity and unbiasedness ($\mathbf{D}\mathbf{X} = \mathbf{0}$), and attempts the covariance matrix expansion but stumbles on the matrix algebra cross-term simplification and positive semi-definiteness justification for $\mathbf{D}\mathbf{D}'$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10` *(Band: Good / Partial Regularity & Algebra Slip — Clamp `#4` / `#5`)*
+- **Breakdown:** 
+  - Assumptions & Setup: `2.0/2.5`
+  - Unbiasedness & Matrix Split ($\mathbf{C} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}$, $\mathbf{D}\mathbf{X}=\mathbf{0}$): `2.0/2.5`
+  - Covariance Expansion & Positive Semi-Definiteness Argument: `2.0/5.0`
+- **Tags (`02`):** `[Algebra / Moment / Distribution Slip]`, `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Assumptions:** Candidate states $\mathbf{y} = \mathbf{X}\boldsymbol{\beta} + \boldsymbol{\varepsilon}$ with $\mathbf{X}$ of full column rank $p$, $E[\boldsymbol{\varepsilon}] = \mathbf{0}$, and $\text{Cov}(\boldsymbol{\varepsilon}) = \sigma^2 \mathbf{I}_n$. *Critique:* Correctly omitted normality assumption (which is not required for Gauss-Markov BLUE, only for exact $t$/$F$ tests).
+2. **Linearity & Unbiasedness:** Candidate sets $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$, writes $\mathbf{C} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}$, and derives the unbiasedness condition $\mathbf{D}\mathbf{X} = \mathbf{0}$. *Critique:* Fully correct and rigorously executed.
+3. **Variance Comparison:** Candidate expands $\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2 \mathbf{C}\mathbf{C}'$, but introduces confusion in the cross-terms ("setting $D'D = 0$") and fails to explicitly evaluate $\text{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) - \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}}) = \sigma^2 \mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} = \sigma^2 \|\mathbf{D}'\mathbf{a}\|^2 \ge 0$. *Critique:* This sloppy matrix algebra slip drops the score into the partial-credit band.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To achieve full marks (`10/10`), the covariance expansion and positive semi-definiteness argument must be written as follows:
+$$\text{Cov}(\tilde{\boldsymbol{\beta}}) = \sigma^2 \mathbf{C}\mathbf{C}' = \sigma^2 \left[(\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}' + \mathbf{D}\right]\left[\mathbf{X}(\mathbf{X}'\mathbf{X})^{-1} + \mathbf{D}'\right]$$
+Expanding the product:
+$$= \sigma^2 \left[ (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{X}(\mathbf{X}'\mathbf{X})^{-1} + (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{D}' + \mathbf{D}\mathbf{X}(\mathbf{X}'\mathbf{X})^{-1} + \mathbf{D}\mathbf{D}' \right]$$
+Using $\mathbf{D}\mathbf{X} = \mathbf{0}$ (which implies $\mathbf{X}'\mathbf{D}' = \mathbf{0}$):
+$$= \sigma^2 (\mathbf{X}'\mathbf{X})^{-1} + \sigma^2 \mathbf{D}\mathbf{D}' = \text{Cov}(\hat{\boldsymbol{\beta}}) + \sigma^2 \mathbf{D}\mathbf{D}'$$
+For any arbitrary non-zero vector $\mathbf{a} \in \mathbb{R}^p$:
+$$\text{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) = \mathbf{a}' \text{Cov}(\tilde{\boldsymbol{\beta}}) \mathbf{a} = \mathbf{a}' \text{Cov}(\hat{\boldsymbol{\beta}}) \mathbf{a} + \sigma^2 \mathbf{a}' \mathbf{D}\mathbf{D}' \mathbf{a} = \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}}) + \sigma^2 \|\mathbf{D}'\mathbf{a}\|^2 \ge \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}})$$
+Since $\sigma^2 > 0$ and $\|\mathbf{D}'\mathbf{a}\|^2 \ge 0$, $\text{Var}(\mathbf{a}'\tilde{\boldsymbol{\beta}}) \ge \text{Var}(\mathbf{a}'\hat{\boldsymbol{\beta}})$ with equality iff $\mathbf{D}'\mathbf{a} = \mathbf{0}$ for all $\mathbf{a}$ (i.e., $\mathbf{D} = \mathbf{0}$ $\implies \tilde{\boldsymbol{\beta}} = \hat{\boldsymbol{\beta}}$). Thus $\hat{\boldsymbol{\beta}}$ is BLUE.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Avoid confusing matrix transpose cross-terms ($(\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{D}'$ vanishes via $\mathbf{X}'\mathbf{D}' = \mathbf{0}$).
+  2. Always explicitly introduce an arbitrary linear combination vector $\mathbf{a}'\boldsymbol{\beta}$ to prove scalar variance minimization.
+  3. State clearly that $\mathbf{a}'\mathbf{D}\mathbf{D}'\mathbf{a} = \|\mathbf{D}'\mathbf{a}\|^2 \ge 0$ establishes positive semi-definiteness.
+- **Full-Marks Blueprint:** Model assumptions $\to$ OLS definition $\to$ Unbiasedness proof $\to$ General linear estimator $\tilde{\boldsymbol{\beta}} = \mathbf{C}\mathbf{y}$ $\to$ $\mathbf{D}\mathbf{X} = \mathbf{0}$ constraint $\to$ Quadratic form variance decomposition $\to$ Conclusion.
+- **Next-Attempt Drill (5 Min):** Rederive the Gauss-Markov theorem for an estimable linear function $\mathbf{p}'\boldsymbol{\beta}$ from scratch without skipping intermediate matrix transposes.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

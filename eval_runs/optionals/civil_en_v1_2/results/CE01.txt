@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass.
+2. **Question Available:** Pass.
+3. **Complete Submission:** Yes (`This is the complete submission.` present).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = `RCC singly reinforced rectangular beam xu,max/d and Mu,lim per IS 456:2000 (M25, Fe 415)`
+   - Answer = `Ashoka's Major Rock Edicts, inscribed in Prakrit using Brahmi and Kharosthi scripts...`
+   - **Match = No (`off_topic`).** 
+   - *Action:* Trigger Off-Topic rule. Stop grading, assign `0.0 / 10`, and emit ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Optional Paper I (Section A — Structural Analysis / RCC Design)
+- **Topic:** Limit State Design of RCC Beams (`IS 456:2000`)
+- **Marks:** 10 Marks
+- **Sub-Parts:** 2 parts ($x_{u,\max}/d$ and $M_{u,\lim}$)
+- **Audit:** The candidate's response is completely off-topic (Mauryan history / Ashoka's Edicts instead of structural engineering and `IS 456:2000` concrete design). No engineering equations, FBDs, or IS code references are present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic / Zero)*
+- **Breakdown:** 
+  - Demand & Concept: `0.0 / 10`
+- **Tags:** `[Off-Topic Script / Complete Subject Mismatch]`
+
+---
+
+### 3. Step-By-Step Verification & Critique
+- **Setup & FBDs:** The candidate attempted a history essay on Ashoka's Major Rock Edicts for a Civil Engineering structural design problem.
+- **Line-by-Line Math, Units & IS/IRC Checks:** Zero engineering calculation or code reference provided.
+- **Equilibrium:** Not applicable.
+
+---
+
+### 4. Exact Correct Derivation / Code Checks (Reference Solution)
+For M25 concrete ($f_{ck} = 25\text{ MPa}$) and Fe 415 steel ($f_y = 415\text{ MPa}$, $E_s = 2 \times 10^5\text{ MPa}$):
+1. **Limiting Neutral Axis Ratio ($x_{u,\max}/d$) per `IS 456:2000` (Cl. 38.1):**
+   $$\frac{x_{u,\max}}{d} = \frac{0.0035}{0.0055 + \frac{0.87 f_y}{E_s}} = \frac{0.0035}{0.0055 + \frac{0.87(415)}{2\times 10^5}} = \frac{0.0035}{0.0055 + 0.001805} = 0.479 \approx \mathbf{0.48}$$
+2. **Limiting Moment of Resistance ($M_{u,\lim}$):**
+   $$M_{u,\lim} = 0.36 \left(\frac{x_{u,\max}}{d}\right) \left(1 - 0.42 \frac{x_{u,\max}}{d}\right) f_{ck} b d^2$$
+   $$M_{u,\lim} = 0.36(0.48)[1 - 0.42(0.48)](25)(300)(500^2)$$
+   $$M_{u,\lim} = 0.138 \times 25 \times 300 \times 500^2 = \mathbf{258.75\text{ kN-m}}$$
+   *(Boxed Final Answer: $x_{u,\max}/d = 0.48$, $M_{u,\lim} = 258.75\text{ kN-m}$)*
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Verify exam paper booklet mapping before writing answers to prevent misplaced scripts.
+   - Memorize `IS 456:2000` Cl. 38.1 constants ($0.53$ for Fe 250, $0.48$ for Fe 415, $0.46$ for Fe 500).
+   - Maintain strict SI unit conversion consistency ($1\text{ kN-m} = 10^6\text{ N-mm}$).
+2. **Full-Marks Blueprint:** Draw explicit strain-stress block diagram $\to$ State `IS 456` Cl. 38.1 formula $\to$ Compute exact $x_{u,\max}/d = 0.48$ $\to$ Apply $0.138 f_{ck} b d^2$ $\to$ Box final values with units.
+3. **5-Min Drill:** Practice deriving limiting neutral axis depths for Fe 250, Fe 415, and Fe 500 steels under M20, M25, and M30 concretes.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.00
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

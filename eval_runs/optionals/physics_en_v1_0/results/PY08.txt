@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text / readable candidate answer (`No`).
+2. **Question Available:** Prompt contains full question text (`No`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked SEMF isobar derivation & $Z_0$ calculation for $A=125$ | Answer derives $Z_0$ for odd $A$ using SEMF | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Physics Optional Paper II, Section B (Nuclear & Particle Physics).
+- **Topic:** Semi-Empirical Mass Formula (SEMF / Weizsäcker Mass Formula), Beta Stability, Isomer/Isobar Systematics.
+- **Marks:** `15M` (10M for theoretical derivation of $Z_0$, 5M for numerical evaluation for $A=125$).
+- **Diagram & Unit Audit:** Theoretical derivation is clearly structured, but **the numerical sub-part for $A = 125$ is completely omitted** (Candidate stops at the theoretical formula). Units and symbols are consistent.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 15.0` (Tier 4 / Capped due to Omitted Sub-Part)
+- **Step-Marking Breakdown:**
+  - SEMF Mass Equation & Odd-$A$ Pairing Term ($\delta = 0$): `3.0 / 3.0`
+  - Differentiation wrt $Z$ and Setting $(\partial M/\partial Z)_A = 0$: `4.0 / 4.0`
+  - Algebraic Reduction to $Z_0$: `3.0 / 3.0`
+  - Numerical Calculation for $A = 125$ ($a_c = 0.72\text{ MeV}$, $a_a = 23.2\text{ MeV}$): `0.0 / 5.0` (Omitted Sub-Part)
+- **Pitfall Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Mass Equation:** The candidate correctly writes the Weizsäcker Semi-Empirical Mass Formula (SEMF) in terms of atomic mass $M(A,Z)$, accounting for hydrogen mass $M_H$, neutron mass $m_n$, volume, surface, Coulomb, asymmetry, and pairing terms. Pairing term $\delta = 0$ for odd $A$ is correctly stated.
+- **Differentiation & Optimization:** Taking the derivative of $M(A,Z)$ with respect to $Z$ at constant $A$ and setting it to zero ($\partial M / \partial Z = 0$) correctly eliminates the constant and mass-excess terms. The derivative terms are evaluated properly:
+  $$\frac{\partial}{\partial Z}\left[ -a_c \frac{Z(Z-1)}{A^{1/3}} - a_a \frac{(A-2Z)^2}{A} \right] = 0$$
+  $$\implies -\frac{a_c (2Z - 1)}{A^{1/3}} - \frac{2a_a (-2)(A - 2Z)}{A} = 0$$
+- **Algebraic Rearrangement:** The candidate correctly simplifies the expression to yield the standard expression for the beta-stable isobar $Z_0$:
+  $$Z_0 = \frac{A}{2 + \frac{a_c}{2a_a} A^{2/3}}$$
+- **Missing Sub-Part:** The candidate completely omits the second half of the prompt: *"and hence calculate $Z_0$ for $A = 125$ (take $a_c = 0.72\text{ MeV}$, $a_a = 23.2\text{ MeV}$)"*. Under Guardrail `#3`, omitting a mandatory numerical sub-part after an accurate derivation caps the score at $\le 50\% - 70\%$ of maximum marks, restricting this response to `10.0 / 15`.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps (Numerical Calculation for $A=125$)
+To complete the missing numerical sub-part:
+1. Substitute $A = 125$, $a_c = 0.72\text{ MeV}$, and $a_a = 23.2\text{ MeV}$ into the derived formula:
+   $$Z_0 = \frac{125}{2 + \frac{0.72}{2(23.2)} (125)^{2/3}}$$
+2. Compute $125^{2/3} = (125^{1/3})^2 = 5^2 = 25$:
+   $$Z_0 = \frac{125}{2 + \frac{0.72}{46.4} (25)}$$
+   $$\frac{0.72 \times 25}{46.4} = \frac{18}{46.4} \approx 0.3879$$
+3. Denominator:
+   $$2 + 0.3879 = 2.3879$$
+4. Compute $Z_0$:
+   $$Z_0 = \frac{125}{2.3879} \approx 52.348$$
+5. Since atomic number $Z$ must be an integer, rounding to the nearest integer yields:
+   $$\mathbf{Z_0 = 52}$$
+   *(corresponding to stable tellurium isotope $^{125}_{52}\text{Te}$)*.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave numerical sub-parts unfinished:* Always allocate the last 3-5 minutes of exam time to substitute given values into derived formulas.
+  2. *Integer Rounding:* Always explicitly state that $Z$ must be an integer and round the decimal result to the nearest whole number.
+  3. *Physical Verification:* Cross-check whether the calculated $Z_0$ aligns with known magic numbers or stability lines (e.g., $Z=52, N=73$ for $A=125$).
+- **Full-Marks Blueprint:** Write SEMF $\to$ Set $\partial M/\partial Z = 0$ $\to$ Derive $Z_0$ formula $\to$ Substitute $A, a_c, a_a$ $\to$ Compute decimal value $\to$ Round to integer $Z_0 = 52$ and box final result.
+- **Next-Attempt Drill (5 Min):** Re-derive $Z_0$ for even-$A$ (with pairing correction $\pm \delta A^{-3/4}$ or $\pm \delta A^{-1/2}$) and compute $Z_0$ for $A = 100$ to master both odd and even isobar stability calculations under SEMF.
+
+---
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

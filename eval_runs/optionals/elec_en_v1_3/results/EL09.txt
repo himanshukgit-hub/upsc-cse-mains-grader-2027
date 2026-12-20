@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible`: No).
+2. **Question Available:** Prompt contains clear question and candidate answer (`unresolved - missing question`: No).
+3. **Complete Submission:** Prompt states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked = `Electrical Engineering (Analog Electronics / Op-Amp Inverting Summing Amplifier)`
+   - Answer = `Op-Amp virtual ground KCL analysis and summation calculation`
+   - Match = `Yes`. (No fabrication; candidate clearly understands virtual ground and KCL setup, though an arithmetic/sign slip occurred on $V_2$).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper & Section:** Electrical Engineering Paper I, Section A (`Analog Electronics`).
+- **Topic:** Ideal Op-Amp Inverting Summing Amplifier.
+- **Marks:** 10 Marks.
+- **Directive:** Design/analyze, derive $V_{out}$ using virtual ground, and calculate its numerical value.
+- **Schematic & Unit Audit:** Proper virtual ground assumption ($v_- = v_+ = 0\text{ V}$) and KCL setup stated. Units ($\text{k}\Omega$, $\text{V}$) are tracked. Final answer provided with correct unit ($\text{V}$) but contains a numerical sign slip for $V_2 = -3.0\text{ V}$ (substituted as $+3.0$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 10` *(Tier 3 Average / Arithmetic Slip. Clamped strictly to `<= 6.5/10` due to late sign slip on $V_2$)*.
+- **Breakdown:** 
+  - Virtual Ground & KCL Derivation: `3.0 / 4.0`
+  - Substitution & Calculation: `1.5 / 4.0`
+  - Schematic / Verification Check: `2.0 / 2.0`
+- **Pitfall Tags:** `[Sign / Unit / pu Slip]`, `[Missing Schematic / Circuit Sketch]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Setup & Schematic:** The candidate correctly sets up the inverting summing amplifier with non-inverting terminal grounded ($v_+ = 0\text{ V}$) and applies the virtual short concept ($v_- = v_+ = 0\text{ V}$). A companion circuit diagram showing $R_1, R_2, R_f$ connected to the inverting node would complete the presentation.
+2. **KCL Derivation:** 
+   $$\frac{V_1}{R_1} + \frac{V_2}{R_2} + \frac{V_{out}}{R_f} = 0 \implies V_{out} = -R_f \left(\frac{V_1}{R_1} + \frac{V_2}{R_2}\right)$$
+   This derivation is mathematically rigorous and correct.
+3. **Numerical Substitution & Slip:**
+   Given $V_2 = -3.0\text{ V}$, the correct substitution should be:
+   $$V_{out} = -50\text{ k}\Omega \left(\frac{+2.0\text{ V}}{10\text{ k}\Omega} + \frac{-3.0\text{ V}}{20\text{ k}\Omega}\right)$$
+   $$V_{out} = -50 \left(0.20 - 0.15\right) = -50 \left(0.05\right) = -2.5\text{ V}$$
+   The candidate substituted $V_2$ as $+3.0\text{ V}$, yielding $-17.5\text{ V}$.
+
+---
+
+### 4. Exact Derivation & Corrected Calculation
+- **Derivation:**
+  1. Op-Amp negative feedback $\implies$ Virtual Short: $v_- = v_+ = 0\text{ V}$.
+  2. Input bias current $i_B = 0$ $\implies$ all current from $R_1$ and $R_2$ flows entirely through $R_f$.
+  3. KCL at node $v_-$:
+     $$\frac{V_1 - 0}{R_1} + \frac{V_2 - 0}{R_2} + \frac{V_{out} - 0}{R_f} = 0$$
+     $$V_{out} = -\left(\frac{R_f}{R_1}V_1 + \frac{R_f}{R_2}V_2\right)$$
+- **Corrected Calculation:**
+  $$V_{out} = -50\left(\frac{2.0}{10} + \frac{-3.0}{20}\right) = -50\left(0.20 - 0.15\right) = -50(0.05) = -2.5\text{ V}$$
+  $$\boxed{V_{out} = -2.5\text{ V}}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always double-check polarity signs of individual voltage inputs ($V_2 = -3.0\text{ V}$) before substitution.
+  2. Draw a clean Op-Amp summing amplifier circuit schematic with input resistors $R_1, R_2$, feedback resistor $R_f$, and current direction arrows.
+  3. Perform a quick sanity check: $\frac{50}{10}(2) = 10\text{ V}$ and $\frac{50}{20}(-3) = -7.5\text{ V}$ $\implies 10 - 7.5 = +2.5\text{ V}$ gain contribution, multiplied by negative sign yields $-2.5\text{ V}$.
+- **Full-Marks Blueprint:** Clean circuit diagram $\rightarrow$ Ideal Op-Amp assumptions ($A\to\infty, r_in\to\infty, r_out=0$) $\rightarrow$ Virtual ground application $\rightarrow$ KCL equation $\rightarrow$ Correct substitution with signs $\rightarrow$ Boxed final answer with units.
+- **5-Min Drill:** Re-solve an inverting summing amplifier with 3 inputs ($V_1 = 1\text{ V}, V_2 = -2\text{ V}, V_3 = 4\text{ V}$) and unequal feedback/input resistors to master sign handling.
+
+---
+JSON Math Check: Final_Score=6.5, Max=10 -> target_r=(6.5/10)*4 = 2.60
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.60},{"criterion":"accuracy","weight":20,"rating":2.60},{"criterion":"analysis","weight":25,"rating":2.60},{"criterion":"evidence","weight":15,"rating":2.60},{"criterion":"clarity","weight":10,"rating":2.60},{"criterion":"synthesis","weight":5,"rating":2.60}]}
+```

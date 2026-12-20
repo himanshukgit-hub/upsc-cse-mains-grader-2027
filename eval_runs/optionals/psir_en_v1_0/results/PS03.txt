@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text).
+2. **Question Available:** `No` (Question is provided in the prompt).
+3. **Complete Submission:** `Yes` (Prompt explicitly states: "This is the complete submission.").
+4. **Topic Match:** `Yes` (Candidate attempts John Rawls's theory of justice).
+
+---
+
+### 1. Classification & OCR Audit
+* **Paper & Section:** PSIR Paper I — Section A (Political Theory & Thought)
+* **Topic:** John Rawls's Theory of Justice as Fairness and Core Principles
+* **Marks & Word Budget:** 10 Marks / ~150 words (Standard Short Note)
+* **Directive:** Examine
+* **Sub-Parts:** (i) Theory of justice as fairness; (ii) Core principles.
+* **Visual & Scholar Density Audit:** Highly flawed text with severe fabrications and misattributions. Zero structured sub-headings or micro-visuals.
+
+---
+
+### 2. Score Card & Pitfall Tags
+* **Final Score:** `1.5 / 10` *(Below Average / Severe Error Band)*
+* **5-Dimension Breakdown:**
+  * **Demand (25%):** `0.5 / 2.5` *(Failed to accurately explain justice as fairness or its two principles; inverted entire philosophy)*
+  * **Accuracy (20%):** `0.2 / 2.0` *(Attributed Robert Nozick's book to Rawls, inverted Rawlsian principles into utilitarianism/libertarianism)*
+  * **Analysis (25%):** `0.4 / 2.5` *(Superficial inversion of Sandel's critique)*
+  * **Evidence (15%):** `0.1 / 1.5` *(Fabricated book attribution and core concepts)*
+  * **Clarity (10%):** `0.3 / 1.0` *(Cohere in grammar, but catastrophically misleading in political science substance)*
+* **Pitfall Tags:** 
+  * `[Scholar / Concept Fabrication]` *(Attributed *Anarchy, State, and Utopia* to Rawls instead of Nozick; attributed entitlement theory to Rawls instead of Nozick)*
+  * `[Assertion Without Evidence]` *(Completely inverted Rawls's anti-utilitarian stance, liberty priority, and difference principle)*
+  * `[Monolithic / Uncritical]` *(Presents a distorted caricature without engaging actual Rawlsian architecture)*
+
+---
+
+### 3. Section-by-Section Critique
+* **Introduction:** Completely misattributed. John Rawls published *A Theory of Justice* in 1971, not 1982. *Anarchy, State, and Utopia* (1974) is Robert Nozick's libertarian critique of Rawls, not Rawls's book. Furthermore, Rawls's entire philosophical project was constructed as a direct moral and political assault *against* utilitarianism, not to defend it.
+* **Body (Original Position & Principles):** The candidate fundamentally misunderstands the *original position* and *veil of ignorance*. Rawls posited that individuals are behind a veil of ignorance—meaning they *do not* know their wealth, class, or natural assets—precisely to ensure impartiality. The candidate asserts the exact opposite. Moreover, Rawls championed the *lexical priority of liberty*, whereas the candidate claims Rawls "rejected the priority of individual liberty." Finally, Rawls's *difference principle* mandates that inequalities are justified only if they work to the maximum benefit of the least advantaged (maximin rule), not to enrich "richest industrialists first."
+* **Conclusion (Communitarian Critique):** Michael Sandel's critique of Rawls in *Liberalism and the Limits of Justice* (1982) attacks Rawls precisely for positing an abstract, *unencumbered self* stripped of social attachments. The candidate commits a gross attribution error by claiming Sandel "strongly praised" this concept as historically rooted, whereas Sandel actually condemned it as atomistic and culturally rootless.
+
+---
+
+### 4. Missed High-Yield Scholarly Additions
+1. **John Rawls (*A Theory of Justice*, 1971):** The *veil of ignorance*, *original position*, and the two lexical principles of justice (equal basic liberties + fair equality of opportunity + the *difference principle*).
+2. **Anti-Utilitarian Stance:** Rawls's famous dictum that *"Justice is the first virtue of social institutions, as truth is to systems of thought... each person possesses an inviolability founded on justice that even the welfare of society as a whole cannot override."*
+3. **Robert Nozick (*Anarchy, State, and Utopia*, 1974):** The actual source of the entitlement theory and historical-process justice, critiquing Rawlsian pattern-based redistribution as a violation of self-ownership.
+4. **Michael Sandel (*Liberalism and the Limits of Justice*, 1982):** The communitarian critique of Rawls's unencumbered self and the priority of the right over the good.
+5. **Amartya Sen (*The Idea of Justice*, 2009):** Critique of Rawls's institutional institutionalism (*Niti*) in favor of a realization-focused comparative approach (*Nyaya*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+* **Top 3 Fixes:**
+  1. *Never mix up primary thinkers and their books:* Always distinguish John Rawls (*A Theory of Justice*) from Robert Nozick (*Anarchy, State, and Utopia*).
+  2. *Master the core mechanics:* Memorize the exact definition of the *veil of ignorance* (unawareness of one's social standing) and the *difference principle* (maximizing the welfare of the *least* advantaged, not industrialists).
+  3. *Accurately portray critics:* Know that communitarians like Michael Sandel criticized Rawls's liberal individualism rather than praising it.
+* **Model Upgrade (Topper Skeleton):**
+  * **Intro:** Define Rawlsian justice as fairness (*A Theory of Justice*, 1971) reviving normative contractarianism against utilitarianism.
+  * **Body Paragraph 1 (Mechanisms):** Unpack the *original position* behind the *veil of ignorance* ensuring fairness through rational choice under uncertainty.
+  * **Body Paragraph 2 (Two Principles):** Detail the lexical priority: (1) Equal basic liberties; (2a) Fair equality of opportunity and (2b) The *difference principle* (maximin criterion).
+  * **Conclusion / Critiques:** Contrast with Nozick's entitlement theory (libertarian) and Sandel's communitarian critique of the unencumbered self.
+* **Next-Attempt Drill (5 Min):** Write a 100-word precise summary of Rawls's two principles of justice without mentioning Nozick, ensuring the difference principle explicitly protects the least advantaged.
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"PSIR-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.6},{"criterion":"accuracy","weight":20,"rating":0.4},{"criterion":"analysis","weight":25,"rating":0.6},{"criterion":"evidence","weight":15,"rating":0.4},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":0.6}]}
+```

@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ, कोई अस्पष्टता नहीं (`Yes`).
+2. **Question Available:** प्रश्न पूर्णतः उपलब्ध है (`Yes`).
+3. **Complete Submission:** `This is the complete submission.` कथन मौजूद है (`3a: Yes`).
+4. **Topic Match & Fabrication Guard:** 
+   - `Asked=[पतला बेलनाकार दाब पात्र: परिधीय व अनुदैर्ध्य प्रतिबल, आयतनिक विकृति] | Answer=[Thin cylindrical pressure vessel hoop stress, longitudinal stress, volumetric strain formula noted but numeric part omitted] | Match=Yes`
+   - कोई गढ़ा हुआ या उल्टा सूत्र नहीं, बल्कि भाग 3 का संख्यात्मक भाग अधूरा छोड़ा गया है।
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **प्रश्नपत्र / खंड:** यांत्रिक अभियांत्रिकी प्रश्नपत्र I, खंड A (SOM / दाब पात्र)।
+- **प्रश्न / अंक:** प्रश्न 3a (`15 अंक`)।
+- **छात्र का प्रदर्शन:** उम्मीदवार ने पतले खोल की शर्त ($d/t = 100 > 20$) की सही पहचान की है और परिधीय प्रतिबल ($\sigma_h$) तथा अनुदैर्ध्य प्रतिबल ($\sigma_l$) की सही गणना की है। परंतु, उप-भाग 3 (आयतनिक विकृति $\varepsilon_v$) की अंतिम संख्यात्मक गणना छोड़ दी गई है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `7.5 / 15` *(Tier 2 / गार्डरेल #2 Omitted Sub-Part कैप)*
+- **Breakdown:** `[प्रतिबल स्थापना व मान: 5.5] + [आयतनिक विकृति अधूरा: 2.0] = 7.5 / 15`
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Volumetric Strain Calculation]`
+
+---
+
+### 3. चरणबद्ध सत्यापन
+1. **स्थापना व ज्यामितीय सत्यापन:** 
+   - $d = 1000\text{ mm}$, $t = 10\text{ mm}$, $p = 2.0\text{ MPa}$, $E = 200\text{ GPa}$, $\nu = 0.30$।
+   - $t/d = 10/1000 = 1/100 < 1/20$ (पतले बेलन की मान्यता पूर्णतः वैध)।
+2. **प्रतिबल गणना ($\sigma_h$ एवं $\sigma_l$):**
+   - $\sigma_h = \frac{pd}{2t} = \frac{2.0 \times 1000}{2 \times 10} = 100\text{ MPa}$ (सटीक)।
+   - $\sigma_l = \frac{pd}{4t} = \frac{2.0 \times 1000}{4 \times 10} = 50\text{ MPa}$ (सटीक)।
+3. **आयतनिक विकृति ($\varepsilon_v$) उप-भाग:**
+   - सामान्यीकृत हुक नियम के अनुसार: $\varepsilon_v = 2\varepsilon_h + \varepsilon_l = \frac{pd}{4Et}(5 - 4\nu)$ या $\frac{\sigma_h}{E}(1 - 2\nu) + \frac{2\sigma_l}{E}(1 - 2\nu)$ रूप में।
+   - उम्मीदवार ने केवल सैद्धांतिक सूत्र लिखकर संख्यात्मक मान छोड़ दिया है, जिसके कारण **गार्डरेल #2 (Omitted Sub-Part)** लागू होकर स्कोर को $\le 7.5/15$ पर सीमित करता है।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+उप-भाग 3 हेतु पूर्ण संख्यात्मक हल:
+- परिधीय विकृति: $\varepsilon_h = \frac{\sigma_h - \nu\sigma_l}{E} = \frac{100 - 0.30 \times 50}{200 \times 10^3} = \frac{85}{200 \times 10^3} = 4.25 \times 10^{-4}$
+- अनुदैर्ध्य विकृति: $\varepsilon_l = \frac{\sigma_l - \nu\sigma_h}{E} = \frac{50 - 0.30 \times 100}{200 \times 10^3} = \frac{20}{200 \times 10^3} = 1.0 \times 10^{-4}$
+- आयतनिक विकृति: $\varepsilon_v = 2\varepsilon_h + \varepsilon_l = 2(4.25 \times 10^{-4}) + 1.0 \times 10^{-4} = 9.5 \times 10^{-4}$
+- वैकल्पिक प्रत्यक्ष सूत्र से:
+  $$\varepsilon_v = \frac{pd}{4Et}(5 - 4\nu) = \frac{2.0 \times 1000}{4 \times 200 \times 10^3 \times 10}(5 - 4 \times 0.30) = \frac{2000}{8 \times 10^6}(3.8) = 0.00025 \times 3.8 = 9.5 \times 10^{-4}$$
+- **अंतिम उत्तर बॉक्स:** $\boxed{\varepsilon_v = 9.5 \times 10^{-4}}$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी किसी उप-भाग या अंतिम संख्यात्मक मान को अधूरा न छोड़ें, विशेषकर जब डेटा ($E, \nu$) स्पष्ट रूप से दिया गया हो।
+  2. मात्रक संगति (`MPa` और `GPa`) का विशेष ध्यान रखें।
+  3. हुक के नियम से प्राप्त विकृतियों के मानों को जोड़कर अंतिम आयतनिक विकृति अवश्य निकालें।
+- **खाका:** पतली दीवार मान्यता $\rightarrow \sigma_h, \sigma_l$ निर्धारण $\rightarrow$ हुक नियम से $\varepsilon_h, \varepsilon_l \rightarrow \varepsilon_v = 2\varepsilon_h + \varepsilon_l$ गणना।
+- **5-मिनट अभ्यास:** $d = 1.2\text{ m}, t = 12\text{ mm}, p = 3.0\text{ MPa}$ वाले दाब पात्र के लिए $\varepsilon_v$ स्वयं हल करें।
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

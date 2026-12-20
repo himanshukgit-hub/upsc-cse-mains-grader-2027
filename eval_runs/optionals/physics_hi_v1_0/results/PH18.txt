@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`>95%` स्पष्ट LaTeX पाठ)।
+- **Question Available (`unresolved - missing question`):** No (प्रश्न स्पष्ट रूप से उपलब्ध है)।
+- **Complete Submission (`pending - incomplete submission`):**
+  - `3a`: Yes ("This is the complete submission." उपस्थित है)।
+  - `3b`: Yes (उत्तरी-रचना और आंकिक भाग पूर्ण है)।
+- **Topic Match & Fabrication Guard (`off_topic`):**
+  - `Asked = [3D degenerate Fermi gas at T=0 K: E_F(0), <E>, P derivation, and numerical values + degeneracy check for Copper (n = 8.47e28 m^-3)]`
+  - `Answer = [Derivation of E_F, <E>, P, Copper numerical values, Fermi temperature, and 300K degeneracy validation]`
+  - `Match = Yes`.
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** भौतिकी वैकल्पिक प्रश्नपत्र II, खंड B (ठोस अवस्था भौतिकी / सांख्यिकीय यांत्रिकी)।
+- **प्रश्न संख्या:** Q8b (`15 अंक`)।
+- **मूल्यांकन मानक:** उम्मीदवार ने 3D अपभ्रष्ट फर्मी गैस के लिए $E_F$, $\langle E \rangle$, तथा $P$ के सूत्र की व्युत्पत्ति सटीक रूप से की है, तांबे ($n = 8.47 \times 10^{28}\text{ m}^{-3}$) के लिए सभी आंकिक मान सही निकाले हैं, और $T = 300\text{ K}$ पर अपभ्रष्टता की शर्त ($T \ll T_F$) का सुंदर भौतिक सत्यापन किया है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `14.5 / 15` (Topper / पूर्ण कठोरता बैंड)
+- **Step-Marking Breakdown:**
+  - $E_F$ व्युत्पत्ति व k-आकाश आयतन: `4.5 / 4.5`
+  - $\langle E \rangle$ व दाब $P$ समाकलन व्युत्पत्ति: `4.0 / 4.0`
+  - तांबे हेतु आंकिक गणना ($E_F, T_F, P, \langle E \rangle$): `3.5 / 3.5`
+  - अपभ्रष्टता जांच ($300\text{ K} \ll T_F$) एवं बॉक्स उत्तर: `2.5 / 3.0` (मात्राओं के SI मात्रक और स्पष्ट अंतःसंबंध प्रस्तुति में सूक्ष्म सुधार संभव)।
+- **Tags:** कोई त्रुटि टैग नहीं (`No errors triggered`).
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **फर्मी ऊर्जा ($E_F$):**
+   - $k$-आकाश में कुल अवस्थाएं प्रति इकाई आयतन: $N/V = 2 \times \frac{4}{3}\pi k_F^3 / (2\pi)^3 = \frac{k_F^3}{3\pi^2}$।
+   - $k_F = (3\pi^2 n)^{1/3}$ और $E_F = \frac{\hbar^2 (3\pi^2 n)^{2/3}}{2m_e}$ — पूर्णतः सही।
+2. **औसत ऊर्जा व दाब:**
+   - $E_{\text{tot}} = \int_0^{E_F} E g(E) dE = \frac{3}{5} N E_F \implies \langle E \rangle = \frac{3}{5}E_F$ — त्रुटिरहित।
+   - $P = \frac{2}{3}\frac{E_{\text{tot}}}{V} = \frac{2}{5} n E_F$ — सही।
+3. **आंकिक मान (तांबा):**
+   - $n = 8.47 \times 10^{28}\text{ m}^{-3}$ हेतु $E_F \approx 7.03\text{ eV}$ व $T_F \approx 81,600\text{ K}$ सटीक हैं। $T/T_F = 300/81600 \approx 0.0037 \ll 1$ तापीय संवहन और अपभ्रष्टता की उत्कृष्ट पुष्टि करता है। दाब $P \approx 3.82 \times 10^{10}\text{ Pa}$ भी विमीय रूप से सही है।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- पूर्ण व्युत्पत्ति मानक भौतिकी संहिताओं के अनुरूप है। $g(E) = \frac{V}{2\pi^2}\left(\frac{2m_e}{\hbar^2}\right)^{3/2} E^{1/2}$ को स्पष्ट रूप से दर्शाना उत्तर को और अधिक बल देता है।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. अवस्था घनत्व $g(E)$ का स्पष्ट व्यंजक लिखकर शुरुआत करें।
+  2. आंकिक मानों में जूल ($\text{J}$) से इलेक्ट्रॉन-वोल्ट ($\text{eV}$) रूपांतरण कारक ($1\text{ eV} = 1.602 \times 10^{-19}\text{ J}$) स्पष्ट लिखें।
+  3. दाब की गणना में पास्कल ($\text{Pa}$) या गीगापास्कल ($\text{GPa}$) मात्रक स्पष्ट रूप से बॉक्स में दर्शाएं।
+- **पूर्णांक खाका:** UPSC भौतिकी वैकल्पिक परीक्षा में इस स्तर का उत्तर सर्वोच्च `300–345/500` अंक प्रक्षेपवक्र के बिल्कुल अनुकूल है।
+- **अगला अभ्यास (5 Min):** 2D और 1D अपभ्रष्ट फर्मी गैस के लिए फर्मी ऊर्जा और अवस्था घनत्व का तुलनात्मक व्युत्पत्ति अभ्यास करें।
+
+---
+JSON Math Check: Final_Score=14.5, Max=15 -> target_r=(14.5/15)*4 = 3.867
+```json
+{"status":"rated","paper":"PHY-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.87},{"criterion":"accuracy","weight":20,"rating":3.87},{"criterion":"analysis","weight":25,"rating":3.87},{"criterion":"evidence","weight":15,"rating":3.87},{"criterion":"clarity","weight":10,"rating":3.87},{"criterion":"synthesis","weight":5,"rating":3.87}]}
+```

@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (readable typed candidate submission).
+2. **Question Available:** Yes.
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = Auxins (physiological roles & agricultural applications) | Answer = IAA, polar transport, cell elongation, apical dominance, rooting, herbicides | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Botany Optional Paper II, Section B (Plant Physiology & Biochemistry / Phytohormones).
+- **Topic:** Physiological roles and agricultural applications of Auxins.
+- **Marks & Word Limit:** `10M` / `150 words`.
+- **Directive:** *Discuss* (detail both physiological mechanisms and agricultural uses).
+- **Sub-Parts:** Two explicit components—(1) Physiological roles, (2) Agricultural applications.
+- **Visuals / Formatting Check:** Candidate presents a clean prose paragraph without structural diagrams, signalling pathways (**TIR1/AFB–AUX/IAA** cascade), or chemical precursors (**Trp**-dependent pathways).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Average Baseline)*
+- **Breakdown:** Demand: `1.4/2.5` | Accuracy: `1.2/2.0` | Analysis: `1.4/2.5` | Evidence: `0.8/1.5` | Clarity: `0.5/1.0` | Synthesis: `0.2/0.5`
+- **Pitfall Tags:** 
+  - `[Descriptive / Zero Mechanism]` (Mentions cell elongation and apical dominance without naming the **acid-growth hypothesis**, expansins, or auxin-receptor **TIR1/AFB** transcriptional repressor degradation).
+  - `[Missing Diagram / Flowchart]` (Omitted polar auxin transport mechanism or molecular signalling cascade).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate correctly identifies Indole-3-acetic acid (IAA) as the primary natural auxin synthesized in shoot apices with basipetal polar transport. However, it lacks biochemical context (derived from Tryptophan via IPA or IAM pathways).
+- **Body (Physiological & Agricultural Roles):** The physiological list is accurate: cell elongation, apical dominance, adventitious rooting, parthenocarpy, and abscission delay. The agricultural applications (*IBA/NAA* for rooting, *2,4-D* as a selective broad-leaf herbicide) are correct and directly relevant. However, the explanation remains at a surface-level textbook outline (`~80w`), missing receptor-level mechanisms and contemporary agronomic updates.
+- **Conclusion:** Integrated cleanly into the applications, but lacks a bridge to P1 morphogenetic tissue culture (auxin:cytokinin ratio) or modern agricultural biotechnology.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Molecular Signalling Pathway:** **TIR1/AFB** F-box proteins, **AUX/IAA** repressor proteins, and **ARF** (Auxin Response Factors) gene activation.
+2. **Acid-Growth Hypothesis:** Proton pumps ($H^+$-ATPases) lowering apoplastic pH, activating **expansins**, and loosening cellulose microfibrils for cell elongation.
+3. **P1 Morphogenesis Bridge:** High auxin-to-cytokinin ratio inducing root organogenesis versus high cytokinin inducing shoot bud differentiation in callus culture.
+4. **Contemporary Agro-Biotech Update:** Synthetic auxin herbicides and their resistance mechanisms (*auxin-resistant mutants* like *tir1*), along with auxin transport inhibitors (*TIBA*, *NPA*) used in crop architecture management.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add the **Acid-Growth Hypothesis** mechanism for cell elongation.
+  2. Mention the **TIR1/AFB–AUX/IAA** nuclear signalling cascade.
+  3. Include a simple schematic flowchart of polar auxin transport (PIN proteins).
+- **Topper Skeleton (150w):**
+  - *Biosynthesis & Transport:* Trp-derived IAA, chemiosmotic polar transport via influx (*AUX1*) and efflux (*PIN*) carriers.
+  - *Physiological Roles:* Acid-growth hypothesis (expansins); apical dominance (*PIN* re-routing); parthenocarpy.
+  - *Agronomic Applications:* IBA/NAA adventitious rooting in micropropagation; *2,4-D* synthetic auxin selective broad-leaf weedicide; P1 tissue-culture regeneration ratio.
+- **Next-Attempt Drill (5 Min):** Draw and label the chemiosmotic polar transport model across a plant cell membrane, highlighting pH gradients and *PIN* efflux carrier localization.
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=10 -> target_r=(5.5/10)*4 = 2.20
+
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.2},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

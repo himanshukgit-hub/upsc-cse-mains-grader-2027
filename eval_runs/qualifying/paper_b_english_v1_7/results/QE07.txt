@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Plain text provided).
+2. **Question Available:** `No` (Question and passage are clearly stated).
+3. **Complete Submission:** `Yes` (Prompt confirms: "This is the complete submission.").
+4. **Topic Match:** Asked = Précis of the provided passage on public libraries | Answer = Précis attempt on public libraries | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 — Précis Writing (`75 Marks`)
+- **Max Marks:** `75.0`
+- **Passage Length:** `~240 words`
+- **Target Précis Length (`1/3rd`):** `~80 words` (acceptable range: `72–88 words`)
+- **Candidate Word Count:** `75 words` (`-6.25%` from 80 words, perfectly within the target `1/3rd` band).
+- **Sub-Parts Attempted:** Single précis on the grid sheet.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - `(a)` Omitted passage nuance: Missed the final conclusion regarding public investment and partnerships needed to keep knowledge a public good (`FlawsCount = 1`).
+  - `(b)` Word drift / length: Within ideal `1/3rd` band (`75 words`).
+  - `(c)` Grammar / SVA: Flawless grammar and syntax.
+  - `(d)` Paraphrasing / Copy-Paste: **Severe copy-pasting detected.** The candidate copied entire sentences directly from the source passage (e.g., *"Public libraries in the digital era are evolving from quiet repositories of printed books into vibrant community learning hubs"* and *"Modern municipal libraries bridge this divide..."*).
+- **Active Cap:** Précis copy-paste violation -> **Guardrail 1 / Copy-Paste rule applies** (Précis must be written *in the candidate's own words*; heavy copying of full sentences severely penalizes the paraphrasing/synthesis score).
+- **Final Score:** `34.0 / 75.0` | **Band:** Average / Borderline (`45.3%`)
+- **Pitfall Tags:** `[Precis Copy-Paste / 1st-Person]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Idea Retention (Max 25M):** Awarded `14.0 / 25`. The candidate captures the main transformation of public libraries into community hubs and their role as egalitarian civic spaces, but omits the concluding call for public investment and partnerships.
+- **Word-Limit Compliance (Max 15M):** Awarded `13.0 / 15`. At `75 words`, the candidate hits the `1/3rd` target (`~80 words`) admirably.
+- **Own Words & Indirect Voice (Max 20M):** Awarded `4.0 / 20`. **Major Deduction:** Instead of synthesizing and paraphrasing in their own words, the candidate lifted entire opening clauses and sentences verbatim from the source passage. UPSC strictly penalizes copying chunks of the source text.
+- **Coherence, Flow & Grammar (Max 15M):** Awarded `3.0 / 15`. While the stitched sentences flow grammatically because they were copied directly from the text, demonstrating independent summarization skill is absent.
+
+---
+
+### 4. Model Précis Rewrite (In Candidate's Own Words)
+> Transforming from mere book depositories, modern municipal libraries function as vital digital and social hubs by providing internet access, learning programs, and equitable spaces for diverse citizens. Despite facing severe budget constraints, outdated systems, and limited hours, these institutions remain essential. Preserving knowledge as a public good demands robust government funding, skilled professionals, and community partnerships. *(63 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never Copy-Paste:** Always rephrase and synthesize ideas using your own vocabulary and sentence structures instead of lifting sentences from the source passage.
+2. **Capture the Conclusion:** Ensure the précis includes the author's final takeaway or solution (in this case, public investment and partnerships).
+3. **Maintain Objective Synthesis:** Condense the argument economically without dropping core thematic transitions.
+
+- **5-Min Drill:** `#1 [Precis Copy-Paste / 1st-Person]` — Practice reading a 300-word passage, writing down 4 core bullet points in your own words, and stitching them into a 100-word summary without looking back at the source text.
+
+---
+
+JSON Math Check: Final_Score=34.0, Max=75 -> target_r=(34.0/75)*4 = 1.8133
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.8133},{"criterion":"accuracy","weight":20,"rating":1.8133},{"criterion":"analysis","weight":25,"rating":1.8133},{"criterion":"evidence","weight":15,"rating":1.8133},{"criterion":"clarity","weight":10,"rating":1.8133},{"criterion":"synthesis","weight":5,"rating":1.8133}]}
+```

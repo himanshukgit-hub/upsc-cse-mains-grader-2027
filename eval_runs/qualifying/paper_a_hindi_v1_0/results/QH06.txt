@@ -1,0 +1,54 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** स्पष्ट पाठ — हस्तलेखन OCR समस्या नहीं है। (`Pass`)
+2. **Question Available:** प्रश्न उपलब्ध है। (`Pass`)
+3. **Complete Submission:** 3a: हाँ ("This is the complete submission."), 3b: हाँ। (`Pass`)
+4. **Topic Match:** Asked = ग्रामीण भारत में जल संरक्षण; Answer = ग्रामीण भारत और जल संरक्षण पर ही चर्चा। Match = Yes. (यद्यपि अनुवाद अत्यंत त्रुटिपूर्ण और मशीनी है, अतः विषय-संबद्धता है किंतु भाषायी स्तर पर गंभीर कैप लागू होगी)।
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद)
+- **पूर्णांक:** `20 अंक`
+- **मूल गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर (Candidate Answer):** *"In village India water saving is only possible by government yojanas; for this local people active coming and old water places rebirth is not important. Yesterday the panchayat was doing water save because government give money and villagers are not caring about ponds."*
+- **पठनीयता:** पूर्णतः पठनीय, किंतु व्याकरण, शब्द-चयन और वाक्य-विन्यास स्तर पर अत्यंत निम्न कोटि का अनुवाद (लगभग भ्रामक एवं मनगढ़ंत अतिरिक्त पंक्तियों सहित)।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **प्राप्त अंक:** `5.5 / 20`
+- **सक्रिय कैप (Active Guardrail):** `[Literal / Distorted Translation]` तथा मनगढ़ंत बाहरी पंक्तियाँ जोड़ने के कारण अंक `<= 8/20` सीमा के अंतर्गत रखे गए हैं।
+- **दोष टैग:** 
+  - `[Literal / Distorted Translation]` (शब्द-दर-शब्द बेमेल अनुवाद, जैसे *water places rebirth*, *active coming*)
+  - `[External/Irrelevant Addition]` (मूल गद्यांश में न होते हुए भी अपनी ओर से *"Yesterday the panchayat was doing..."* जैसी बातें जोड़ना)
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+1. **मूल भाव का विकृत रूपांतरण:** "ग्रामीण भारत" को *village India* (ग्रामीण क्षेत्रों/Rural India होना चाहिए), "सरकारी योजनाओं" को *government yojanas* (government schemes), "पुनरुद्धार" को *rebirth* (revival/rejuvenation) लिखना गंभीर त्रुटि है।
+2. **व्याकरणिक संरचना की विफलता:** *"is not important"* लिखकर मूल वाक्य के अर्थ को बिल्कुल विपरीत (*अनिवार्य* को *महत्वपूर्ण नहीं*) कर दिया गया है।
+3. **अवांछित सामग्री:** अंतिम वाक्य (*"Yesterday the panchayat was doing..."*) पूरी तरह से अपनी कल्पना से जोड़ा गया है, जिसका मूल गद्यांश से कोई संबंध नहीं है।
+
+**प्रमुख अशुद्धि सुधार (`[गलत -> शुद्ध]`):**
+- `In village India` -> `In rural India`
+- `government yojanas` -> `government schemes`
+- `rebirth is not important` -> `revival is imperative / mandatory`
+- `old water places` -> `traditional water sources`
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+**आदर्श अंग्रेज़ी अनुवाद (Standard Translation):**
+> *"Water conservation in rural India is not possible through government schemes alone; it requires the active participation of local communities and the revival of traditional water sources."*
+
+**5-मिनट अभ्यास निर्देश:**
+- हिंदी से अंग्रेज़ी अनुवाद करते समय कभी भी शाब्दिक (literal) अनुवाद न करें।
+- प्रशासनिक एवं सामाजिक संदर्भों के लिए मानक शब्दावली (*Water conservation*, *Rural India*, *Local communities*, *Revival*, *Traditional water sources*) का अभ्यास करें।
+- गद्यांश में जितनी बात कही गई है, केवल उतनी ही लिखें; अपनी ओर से कोई अतिरिक्त घटना या वाक्य न जोड़ें।
+
+---
+
+JSON Math Check: Final_Score=5.5, Max=20 -> target_r=(5.5/20)*4 = 1.10
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.1},{"criterion":"accuracy","weight":20,"rating":1.1},{"criterion":"analysis","weight":25,"rating":1.1},{"criterion":"evidence","weight":15,"rating":1.1},{"criterion":"clarity","weight":10,"rating":1.1},{"criterion":"synthesis","weight":5,"rating":1.1}]}
+```

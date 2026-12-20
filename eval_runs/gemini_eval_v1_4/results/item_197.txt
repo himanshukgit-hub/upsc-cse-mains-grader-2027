@@ -1,0 +1,6 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** Inspecting the three attached handwritten pages, the text is extremely faint, blurry, and washed-out blue ink. However, major headings and flowchart outlines (*"Disaster Risk Management"*, *"mitigation"*, *"adaptation"*, *"Analysis of success/effects"*) are partially discernable. Let us verify body sentences: >30% are blurry/out-of-focus smudges that cannot be transcribed reliably word-for-word (`Yes`). **STOP IMMEDIATELY**, skip Headings 1–5 and marks, and emit the hold status JSON below.
+
+```json
+{"status":"pending - illegible","paper":"GS-III","max_marks":15,"criteria":[]}
+```

@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes — candidate answer is textually clear and fully legible.
+2. **Question Available:** Yes — Q6c (15M, 250 words) explicitly stated in prompt.
+3. **Complete Submission:** Yes — explicit prompt confirmation provided ("This is the complete submission.").
+4. **Topic Match:** Yes — Major thermal burns, ATLS primary survey, and Parkland formula match General Surgery (Paper II). Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Paper II, Section B (General Surgery)
+- **Topic:** Major Thermal Burns & ATLS Resuscitation Protocol
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Outline the ATLS primary survey and Parkland fluid resuscitation protocol.
+- **Sub-Parts Audited:** (1) ATLS Primary Survey (ABCDE with inhalation injury cues); (2) %TBSA Estimation (Rule of Nines); (3) Parkland Fluid Resuscitation Protocol (Formula, split timing, titration).
+- **Diagram / Flowchart / Clinical Marker Audit:** Missing schematic of Rule of Nines or fluid titration algorithm; strong clinical terminology (inhalation injury markers, Ringer's Lactate split, urine output titration).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.0 / 15` (Good / Interview-Grade)
+- **Breakdown:** 
+  - Demand & Structure: `2.5 / 3.5`
+  - Clinical & Preclinical Accuracy: `3.0 / 3.5`
+  - Protocol Precision (ATLS / Parkland): `2.5 / 4.0`
+  - Diagram / Synthesis / P1 Bridge: `2.0 / 4.0`
+- **Pitfall Tags:** `[Missing Diagram / Flowchart]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately anchors the physiological trigger—thermal-induced systemic capillary leak syndrome, inflammatory cascade, and third-space fluid loss leading to hypovolemic burn shock.
+- **Body & Clinical Protocol:** 
+  - *ATLS Primary Survey:* Correctly steps through ABCDE. Excellent inclusion of inhalation injury clinical markers (singed nasal hairs, carbonaceous sputum, hoarseness) and the absolute necessity of early endotracheal intubation before airway edema causes complete obstruction.
+  - *TBSA & Parkland Formula:* Accurately states Wallace's Rule of Nines (`9%` head, `9%` each upper limb, `18%` anterior trunk, `18%` posterior trunk, `18%` each lower limb, `1%` perineum). Correctly writes out the Parkland equation: $4\text{ mL} \times \text{Weight (kg)} \times \% \text{TBSA}$, with the precise `50%` in the first `8 hours` (calculated from the time of injury, *not* arrival) and `50%` over the next `16 hours`.
+- **Conclusion / Management Polish:** Briefly notes titration to urine output (`0.5–1.0 mL/kg/hr` in adults), though omits crystalloid choice details (Balanced salt solution/Ringer's Lactate) and monitoring parameters (MAP, lactate clearance).
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Airway Management Rationale:** Explicitly state that progressive pharyngeal/laryngeal edema develops rapidly within the first 24 hours, making prophylactic intubation life-saving.
+2. **Urine Output Target & Endpoint:** Explicitly cite adult urine output targets (`0.5–1.0 mL/kg/hr`) and pediatric targets (`1.0–1.5 mL/kg/hr`) as the primary titration metric for the Parkland infusion.
+3. **Electrolyte & Adjunct Management:** Mention tetanus prophylaxis, early enteral nutrition to prevent Curling's ulcers/translocation, and silver sulfadiazine/mafenide acetate topical burn wound care.
+4. **P1 ↔ P2 Bridge:** Connect the systemic inflammatory response syndrome (SIRS) and loss of endothelial barrier integrity to complement activation, histamine/cytokine release, and massive plasma extravasation.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a quick ASCII box or schematic of Wallace's Rule of Nines for visual verification.
+  2. Emphasize that the 8-hour clock starts from the **time of burn injury**, not hospital arrival (a classic exam pitfall).
+  3. Add the precise urine output titration goal and endpoint to complete the resuscitation protocol.
+- **Topper Skeleton:**
+  - *Pathophysiology:* Thermal injury $\rightarrow$ Mast cell degranulation $\rightarrow$ Capillary permeability $\rightarrow$ Hypovolemic burn shock.
+  - *ATLS ABCDE:* Airway (Inhalation cues $\rightarrow$ early intubation) $\rightarrow$ Breathing ($\mathrm{FiO_2}$ 1.0) $\rightarrow$ Circulation (2 wide-bore IVs, RL) $\rightarrow$ Disability $\rightarrow$ Exposure (prevent hypothermia).
+  - *Parkland Protocol:* $4\text{ mL} \times \text{wt} \times \text{TBSA}$; `50%` in `0–8h` from injury, `50%` in `8–24h`; titrate to urine output (`0.5–1.0 mL/kg/h`).
+- **5-Min Drill:** Practice writing out the exact Parkland formula, Rule of Nines percentage distribution, and ATLS burn resuscitation triage criteria under timed pressure.
+
+---
+
+JSON Math Check: Final_Score=10.0, Max=15 -> target_r=(10.0/15)*4 = 2.67
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.67},{"criterion":"accuracy","weight":20,"rating":2.67},{"criterion":"analysis","weight":25,"rating":2.67},{"criterion":"evidence","weight":15,"rating":2.67},{"criterion":"clarity","weight":10,"rating":2.67},{"criterion":"synthesis","weight":5,"rating":2.67}]}
+```

@@ -1,0 +1,49 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No unreadable portions or broken Devanagari matras. Pass.
+2. **Question Available:** Question explicitly provided. Pass.
+3. **Complete Submission:** `3a: Yes` ("This is the complete submission."). Pass.
+4. **Topic Match:** 
+   - `Asked=[राष्ट्रीय शिक्षा नीति 2020 और मातृभाषा में शिक्षा का महत्व / National Education Policy 2020 and the importance of mother tongue in education]` 
+   - `Answer=[ब्लैक होल, खगोलीय पिंड, गुरुत्वाकर्षण, अल्बर्ट आइंस्टीन, सुपरनोवा विस्फोट आदि / Black holes, celestial bodies, gravity, Einstein, supernova, etc.]` 
+   - `Match=No` (The candidate has written an essay on **Black Holes**, whereas the asked topic is **National Education Policy 2020 and Mother Tongue in Education**). 
+
+**Decision:** Off-Topic (`Match = No`). As per the instructions, an entirely unrelated essay on a different topic triggers the **Off-Topic / Zero Score** rule for this question.
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q1 निबंध (100 अंक, ~600 शब्द)
+- **विषय:** "राष्ट्रीय शिक्षा नीति 2020 और मातृभाषा में शिक्षा का महत्व"
+- **अभ्यर्थी उत्तर विषय:** ब्लैक होल और खगोलीय विज्ञान (पूर्णतः असंबंधित/Off-Topic)
+- **शब्द-संख्या:** ~75 शब्द (अत्यल्प शब्द-संख्या एवं पूर्णतः भटकाव)
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Guardrail Check:** `Topic Match = No | Off-Topic Breach = Yes`
+- **Active Cap:** `0 / 100` (असंबंधित विषय के कारण शून्य अंक)
+- **अंतिम अंक:** **`0 / 100`**
+- **टैग:** `[Off-Topic / Unrelated Essay]`, `[Essay-Format / Length Breach]`
+- **300M अर्हता निर्णय (आंशिक/एकल प्रश्न मूल्यांकन हेतु):** विषय-विपरीत होने के कारण इस प्रश्न पर `0` अंक दिए गए हैं।
+
+---
+
+### 3. समीक्षा व सुधार
+1. **मुख्य दोष:** अभ्यर्थी ने प्रश्न में पूछे गए विषय (NEP 2020 और मातृभाषा) के स्थान पर अंतरिक्ष विज्ञान (ब्लैक होल) पर निबंध लिख दिया है। UPSC मुख्य परीक्षा में प्रश्न की माँग के विपरीत लिखने पर संपूर्ण अंक काट लिए जाते हैं।
+2. **शब्द-संख्या दोष:** निर्धारित शब्द-सीमा (~600 शब्द) के विपरीत मात्र ~75 शब्दों में उत्तर समाप्त कर दिया गया है।
+3. **सुधार:** परीक्षा कक्ष में प्रश्न-पत्र ध्यान से पढ़ें। सुनिश्चित करें कि निबंध का शीर्षक और विषय वही हो जो परीक्षा में पूछा गया है।
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास
+* **आदर्श विषय-प्रवेश (NEP 2020 व मातृभाषा):** 
+  > *"शिक्षा किसी भी राष्ट्र के निर्माण की रीढ़ होती है। किसी भी बालक के बौद्धिक विकास, मौलिक चिंतन और सृजनात्मकता की नींव उसकी अपनी मातृभाषा में ही सबसे सुदृढ़ होती है। राष्ट्रीय शिक्षा नीति (NEP) 2020 इसी अकाट्य सत्य को रेखांकित करते हुए प्राथमिक से लेकर उच्च और तकनीकी शिक्षा तक मातृभाषा के प्रयोग को प्राथमिकता देती है..."*
+* **अभ्यास:** 2027 के लिए 'भारतीय भाषाओं के डिजिटल सशक्तिकरण' या 'NEP 2020 और मातृभाषा' पर 500-600 शब्दों की रूपरेखा बनाकर लिखने का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

@@ -1,0 +1,50 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** स्पष्ट पाठ (`Yes`, `pending - illegible = No`)
+- **Question Available:** प्रश्न उपलब्ध है (`Yes`, `unresolved - missing question = No`)
+- **Complete Submission:** हाँ, यह पूर्ण सबमिशन है (`3a: Yes`, `3b: Yes`)
+- **Topic Match & Fabrication Guard:** `Asked=[M/M/1 queueing model parameters rho, L_s, L_q, W_s, W_q] | Answer=[Candidate attempted rho, L_s, L_q correctly, but omitted W_s, W_q and Little's law verification] | Match=[Yes]`
+
+---
+
+### 1. वर्गीकरण व आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I, खंड B (औद्योगिक अभियांत्रिकी एवं संक्रिया विज्ञान — पंक्ति सिद्धांत / Queueing Theory)
+- **प्रश्न:** 6a (15 अंक) — $M/M/1$ पंक्ति मॉडल ($\lambda = 12/\text{hr}, \mu = 15/\text{hr}$)
+- **औडिट:** उम्मीदवार ने उपयोगिता $\rho$, प्रणाली में कार्य $L_s$, तथा पंक्ति लंबाई $L_q$ की सही गणना की है, परंतु $W_s, W_q$ की गणना और लिटिल नियम सत्यापन को छोड़ दिया है।
+
+### 2. स्कोर कार्ड व त्रुटि टैग
+- **Final Score:** `7.5 / 15` *(Tier 2: Omitted Sub-Part / Incomplete Output)*
+- **Breakdown:** स्थापना व आधार सूत्र: `2.5/5.0` | मुख्य गणना ($\rho, L_s, L_q$): `5.0/5.0` | छूटे हुए भाग ($W_s, W_q$, लिटिल नियम): `0.0/5.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Missing W_s/W_q Verification]`
+
+### 3. चरणबद्ध सत्यापन
+- **स्थापना एवं मॉडल पहचान:** $M/M/1$ प्वॉसों-घातांकी प्रणाली की सही पहचान और $\lambda = 12$, $\mu = 15$ का प्रतिस्थापन।
+- **मुख्य गणना:**
+  - उपयोगिता $\rho = \frac{\lambda}{\mu} = \frac{12}{15} = 0.80$ (सही)।
+  - प्रणाली में कार्य $L_s = \frac{\rho}{1-\rho} = \frac{0.80}{0.20} = 4.0$ कार्य (सही)।
+  - पंक्ति लंबाई $L_q = \frac{\rho^2}{1-\rho} = \frac{0.64}{0.20} = 3.2$ कार्य (सही)।
+- **छूटे हुए उप-भाग:** $W_s, W_q$ तथा लिटिल नियम ($W_s = L_s/\lambda$) का सत्यापन पूरी तरह से छोड़ दिया गया है, जिस कारण गार्डरेल #2 के तहत अंक `7.5/15` पर क्लैम्प किए गए हैं।
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **प्रणाली में औसत समय ($W_s$):** 
+  $$W_s = \frac{1}{\mu - \lambda} = \frac{1}{15 - 12} = \frac{1}{3}\text{ घंटा} = 20\text{ मिनट}$$
+- **पंक्ति में औसत प्रतीक्षा समय ($W_q$):** 
+  $$W_q = \frac{\rho}{\mu - \lambda} = \frac{0.80}{3} = 0.2667\text{ घंटा} = 16\text{ मिनट}$$
+- **लिटिल नियम सत्यापन:** 
+  $$L_s = \lambda \cdot W_s \implies 12 \times \frac{1}{3} = 4.0\text{ कार्य (सत्यापित)}$$
+  $$L_q = \lambda \cdot W_q \implies 12 \times 0.2667 = 3.2\text{ कार्य (सत्यापित)}$$
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी प्रश्न के उप-भागों ($W_s, W_q$) को अधूरा न छोड़ें, भले ही मुख्य गणना हो गई हो।
+  2. समय की इकाइयों (`घंटा` बनाम `मिनट`) को स्पष्ट रूप से बॉक्स में दर्शाएं।
+  3. लिटिल नियम ($L_s = \lambda W_s$) का उपयोग करके अपने उत्तरों की क्रॉस-जांच अवश्य करें।
+- **खाका:** $M/M/1$ मॉडल $\rightarrow$ $\rho$ व $P_0$ $\rightarrow$ $L_s, L_q$ $\rightarrow$ $W_s, W_q$ $\rightarrow$ लिटिल नियम सत्यापन।
+- **5-मिनट अभ्यास:** किसी अन्य $M/M/1$ समस्या के लिए ($\lambda = 20, \mu = 25$) सभी 5 प्राचलों की गणना 3 मिनट में अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00, सभी 6 `"rating"` = 2.00.
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.00},{"criterion":"accuracy","weight":20,"rating":2.00},{"criterion":"analysis","weight":25,"rating":2.00},{"criterion":"evidence","weight":15,"rating":2.00},{"criterion":"clarity","weight":10,"rating":2.00},{"criterion":"synthesis","weight":5,"rating":2.00}]}
+```

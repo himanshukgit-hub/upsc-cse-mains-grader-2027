@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate answer. (`Pass`)
+2. **Question Available:** Specific question provided. (`Pass`)
+3. **Complete Submission:** `3a: Yes`, `3b: Yes`. (`Pass`)
+4. **Topic Match & Fabrication Guard:** Asked=[Digital Communication - Linear Block Codes] | Answer=[Linear block code H-matrix, $d_{min}$, syndrome decoding] | `Match=Yes`. (`Pass`)
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** ELEC Paper II (Section B — Digital Communication & Error Control Coding)
+- **Topic:** Linear Block Codes, Parity Check Matrix $H$, Minimum Hamming Distance $d_{min}$, and Syndrome Decoding.
+- **Marks:** 15M
+- **Directive:** Construct $H$, determine $d_{min}$, $t$, and decode received vector $r$.
+- **Sub-Parts:** 4 parts (Construct $H$; Find $d_{min}$; Find $t$; Decode $r$).
+- **Audit:** Candidate correctly sets up $H = [P^T \mid I_3]$ and transposes $P$, evaluates $d_{min}=3$, $t=1$, but makes shortcuts in syndrome computation ($r H^T$) and provides a vague approximate correction without explicitly computing the syndrome vector $S$ and matching it to the columns of $H$.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15` *(Band: T4 Good / Minor Omission)*
+- **Breakdown:** 
+  - $H$ matrix construction: `3.5 / 4.0`
+  - $d_{min}$ and $t$ determination: `3.0 / 3.5`
+  - Syndrome calculation and error location for $r$: `4.0 / 7.5`
+- **Tags:** `[Surface Derivation / Incomplete Syndrome Match]`, `[Omitted Full Column Weight / Syndrome Verification]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Generator and Parity-Check Matrix Setup:** 
+   Given $G = [I_4 \mid P]$, where $P = \begin{bmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 0 & 1 \end{bmatrix}$ is a $4 \times 3$ matrix.
+   The parity-check matrix $H$ for a systematic code is given by $H = [P^T \mid I_3]$.
+   $P^T$ is a $3 \times 4$ matrix:
+   $$P^T = \begin{bmatrix} 1 & 0 & 1 & 1 \\ 1 & 1 & 1 & 0 \\ 0 & 1 & 1 & 1 \end{bmatrix}$$
+   Thus, $H = \begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\ 1 & 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 1 & 0 & 0 & 1 \end{bmatrix}$. (Candidate is correct).
+2. **Minimum Hamming Distance ($d_{min}$):** 
+   For a linear block code, $d_{min}$ equals the minimum number of columns of $H$ that sum to zero (are linearly dependent). Since no column is all-zero ($d_{min} \ge 1$), and checking column sums reveals no two identical columns ($d_{min} \ge 2$), but columns $1, 3, 4$ sum to $\begin{bmatrix} 1+1+1 \\ 1+1+0 \\ 0+1+1 \end{bmatrix} = \begin{bmatrix} 1 \\ 0 \\ 0 \end{bmatrix}$ (wait, let's check: Col 1 + Col 3 + Col 4 = $\begin{bmatrix}1\\1\\0\end{bmatrix} + \begin{bmatrix}1\\1\\1\end{bmatrix} + \begin{bmatrix}1\\0\\1\end{bmatrix} = \begin{bmatrix}3\\2\\2\end{bmatrix} \equiv \begin{bmatrix}1\\0\\0\n \end{bmatrix}$ mod 2 - not zero). Let's check Col 2 + Col 3 + Col 5: $\begin{bmatrix}0\\1\\1\end{bmatrix} + \begin{bmatrix}1\\1\\1\end{bmatrix} + \begin{bmatrix}1\\0\\0\end{bmatrix} = \begin{bmatrix}2\\2\\2\end{bmatrix} \equiv \begin{bmatrix}0\\0\\0\end{bmatrix}$ mod 2. Thus, 3 columns are linearly dependent, so $d_{min} = 3$. (Candidate's conclusion is correct).
+3. **Error-Correcting Capability ($t$):** 
+   $$t = \left\lfloor \frac{d_{min} - 1}{2} \right\rfloor = \left\lfloor \frac{3 - 1}{2} \right\rfloor = 1\text{ bit}.$$ (Correct).
+4. **Syndrome Decoding for $r = [1, 0, 1, 1, 0, 1, 1]$:**
+   Syndrome $S = r H^T$ (column vector) or $S^T = H r^T$.
+   Let's compute $S^T = H r^T$:
+   $$H r^T = \begin{bmatrix} 1 & 0 & 1 & 1 & 1 & 0 & 0 \\ 1 & 1 & 1 & 0 & 0 & 1 & 0 \\ 0 & 1 & 1 & 1 & 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} 1 \\ 0 \\ 1 \\ 1 \\ 0 \\ 1 \\ 1 \end{bmatrix}$$
+   Row 1: $(1)(1) + (0)(0) + (1)(1) + (1)(1) + (1)(0) + (0)(1) + (0)(1) = 1 + 0 + 1 + 1 + 0 + 0 + 0 = 3 \equiv 1 \pmod 2$.
+   Row 2: $(1)(1) + (1)(0) + (1)(1) + (0)(1) + (0)(0) + (1)(1) + (0)(1) = 1 + 0 + 1 + 0 + 0 + 1 + 0 = 3 \equiv 1 \pmod 2$.
+   Row 3: $(0)(1) + (1)(0) + (1)(1) + (1)(1) + (0)(0) + (0)(1) + (1)(1) = 0 + 0 + 1 + 1 + 0 + 0 + 1 = 3 \equiv 1 \pmod 2$.
+   So $S = [1, 1, 1]^T$.
+   Comparing $S = [1, 1, 1]^T$ with the columns of $H$:
+   Column 3 of $H$ is $\begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix}$!
+   Therefore, the error is at bit position 3 (from left).
+   Corrected codeword $c = r + e = [1, 0, 1, 1, 0, 1, 1] + [0, 0, 1, 0, 0, 0, 0] = [1, 0, 0, 1, 0, 1, 1]$.
+   *Candidate Answer flaw:* The candidate wrote $S \neq [0, 0, 0]$ and guessed the corrected codeword as approximately `[1, 0, 1, 1, 0, 1, 0]` without explicitly evaluating $S^T = [1, 1, 1]^T$ and matching it to Column 3 of $H$.
+
+---
+
+### 4. Exact Derivation & Topper Benchmark
+- **Construct $H$:** $H = [P^T \mid I_3]$ verified as a $3 \times 7$ matrix.
+- **$d_{min}$ & $t$:** $d_{min} = 3$ (minimum weight of codewords or minimum dependent columns), $t = 1$.
+- **Decoding:** Compute $S = H r^T = [1, 1, 1]^T$. Match syndrome to 3rd column of $H$, identifying an error at the 3rd bit. Flip $r_3$ from $1$ to $0$, yielding exact decoded codeword $c = [1, 0, 0, 1, 0, 1, 1]$ (or information vector $u = [1, 0, 0, 1]$).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Explicit Syndrome Vector Evaluation:** Always multiply $H r^T$ fully to obtain the exact binary column vector ($[1,1,1]^T$) rather than stopping at $S \neq 0$.
+2. **Column Matching for Error Location:** Explicitly match the syndrome to the corresponding column of $H$ to locate the exact error bit position.
+3. **Complete Codeword Output:** State both the corrected codeword $c$ and the extracted information bits $u$.
+
+```json
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+```
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

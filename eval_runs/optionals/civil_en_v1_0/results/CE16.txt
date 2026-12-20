@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`False` — text input is clear).
+- **2. Question Available (`unresolved - missing question`):** No (`False` — prompt provides full question and candidate answer).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: True` — explicitly noted as complete submission).
+- **4. Topic Match & Fabrication Guard (`off_topic`):** `Asked = [Surveying - Bowditch traverse adjustment and closed coordinates computation] | Answer = [Surveying - Bowditch traverse adjustment and closed coordinates computation] | Match = [Yes]`. (Gate 4 Fabrication Guard: Valid engineering response, no fabricated formulas).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Civil Engineering Paper II, Section B (Transportation Engineering & Surveying / Geomatics).
+- **Topic:** Theodolite/Compass Traverse Adjustment (Bowditch's Rule).
+- **Marks:** 20 Marks.
+- **Directive:** Compute closing error, relative precision, and adjusted coordinates.
+- **Audit:** The candidate provides a complete, well-structured solution including closing error calculations, relative precision, Bowditch corrections table, coordinate propagation from station A, and a closed-loop check. SI units and coordinate references are properly utilized.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **19.5 / 20** *(Tier 5: Topper / Complete Rigor)*
+- **Breakdown:** 
+  - Closing Error & Relative Precision: `5.0 / 5.0`
+  - Bowditch Corrections & Sign Convention: `7.5 / 7.5`
+  - Coordinate Computation & Loop Closure Check: `7.0 / 7.5`
+- **Tags:** `[]` (None — clean, rigorous execution).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Closing Error & Relative Precision:**
+   - Sum of Latitudes: $\sum L = +200.10 + 0.02 - 199.98 + 0.02 = +0.16\text{ m}$. Correct.
+   - Sum of Departures: $\sum D = 0.00 + 219.95 - 0.04 - 220.03 = -0.12\text{ m}$. Correct.
+   - Closing Error: $e = \sqrt{(+0.16)^2 + (-0.12)^2} = \sqrt{0.0256 + 0.0144} = \sqrt{0.040} = 0.20\text{ m}$. Correct.
+   - Relative Precision: $1 : (P/e) = 1 : (800 / 0.20) = 1 : 4000$. Correct.
+2. **Bowditch Corrections:**
+   - Rule formula: $\Delta L_i = -\sum L \times \frac{l_i}{P}$ and $\Delta D_i = -\sum D \times \frac{l_i}{P}$.
+   - For line AB ($l_1 = 200\text{ m}$): $\Delta L_{AB} = -0.16 \times \frac{200}{800} = -0.040\text{ m}$; $\Delta D_{AB} = -(-0.12) \times \frac{200}{800} = +0.030\text{ m}$. Correct.
+   - Balanced Latitudes and Departures sum exactly to zero ($\sum L' = 0.000, \sum D' = 0.000$). Correct.
+3. **Coordinate Propagation from $A(1000.00, 1000.00)$:**
+   - $B = (1000 + 200.060, 1000 + 0.030) = (1200.060, 1000.030)$. Correct.
+   - $C = (1200.060 - 0.024, 1000.030 + 219.983) = (1200.036, 1220.013)$. Correct.
+   - $D = (1200.036 - 200.016, 1220.013 - 0.013) = (1000.020, 1220.000)$. Correct.
+   - $A_{\text{calc}} = (1000.020 - 0.020, 1220.000 - 220.000) = (1000.000, 1000.000)$. Closes perfectly back to A.
+
+---
+
+### 4. Exact Correct Derivation / Missing Code Checks
+The candidate's solution adheres rigorously to standard surveying principles (Bowditch / Compass Rule):
+- **Assumption Note (Topper Addition):** Bowditch's rule assumes linear errors are proportional to $\sqrt{l}$ (equal angular and linear measurement precision) and that angular misclosure has already been adjusted or is negligible. Mentioning this assumption adds robust depth for a 20M prompt.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Present calculations in a structured tabular format (Line, Length, Observed Lat/Dep, Correction $\Delta L$/$\Delta D$, Adjusted Lat/Dep, Final Coordinates) for maximum exam readability.
+  2. Explicitly state the underlying assumption of Bowditch's rule (equal precision of linear and angular measurements).
+  3. Include a small schematic sketch of the closed traverse showing the closure vector $e$.
+- **Full-Marks Blueprint:**
+  - Step 1: Compute $\sum L$ and $\sum D$ $\rightarrow$ Linear error $e$ and relative precision.
+  - Step 2: Apply Bowditch corrections ($\Delta L_i = -\sum L \cdot \frac{l_i}{\sum l}$, $\Delta D_i = -\sum D \cdot \frac{l_i}{\sum l}$) in a clear table.
+  - Step 3: Sequentially compute adjusted station coordinates starting from $A(1000, 1000)$ and verify closure.
+- **5-Min Drill:** Practice the sign convention for Bowditch corrections ($\Delta$ has the opposite sign of the total closing error $\sum L$ and $\sum D$) to prevent arithmetic sign slips under exam pressure.
+
+---
+JSON Math Check: Final_Score=19.5, Max=20 -> target_r=(19.5/20)*4 = 3.90
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.9},{"criterion":"accuracy","weight":20,"rating":3.9},{"criterion":"analysis","weight":25,"rating":3.9},{"criterion":"evidence","weight":15,"rating":3.9},{"criterion":"clarity","weight":10,"rating":3.9},{"criterion":"synthesis","weight":5,"rating":3.9}]}
+```

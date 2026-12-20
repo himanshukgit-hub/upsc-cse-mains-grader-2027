@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`>30%` अपठनीय नहीं है; उम्मीदवार का पाठ स्पष्ट है)।
+- **Question Available (`unresolved - missing question`):** No (प्रश्न और उत्तर दोनों स्पष्ट रूप से उपलब्ध हैं)।
+- **Complete Submission (`pending - incomplete submission`):**
+  - `3a:` `"This is the complete submission."` (`Yes`)
+  - `3b:` स्वच्छ समापन (`Yes`)
+  - परिणाम: Gate Pass (मूल्यांकन जारी रहेगा)।
+- **Topic Match & Fabrication Guard (`off_topic`):**
+  - `Asked=[M/M/1 queuing model calculations: rho, L_s, L_q, W_s, W_q] | Answer=[M/M/1 queuing model calculations for rho, L_s, L_q with omitted W_s, W_q] | Match=[Yes]`
+  - कोई गढ़ा या झूठा सूत्र नहीं है; सही मानक संक्रिया विज्ञान सूत्र उपयोग किए गए हैं।
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I, खंड B (विनिर्माण प्रबंधन / संक्रिया विज्ञान - Queuing Theory).
+- **विषय:** $M/M/1$ एकल-सर्वर पंक्ति सिद्धांत मॉडल (`Poisson arrivals, Exponential service`).
+- **निर्धारित अंक:** 15 अंक।
+- **उम्मीदवार का प्रयास:** आगमन दर $\lambda = 12/\text{hr}$, सेवा दर $\mu = 15/\text{hr}$। उपयोगिता $\rho = 0.80$, $L_s = 4.0$, $L_q = 3.2$ की सही गणना की गई है। किंतु प्रश्न में पूछे गए औसत समय ($W_s, W_q$) और लिटिल नियम सत्यापन के उप-भाग स्पष्ट रूप से छोड़ दिए गए हैं (`[Omitted Sub-Part]` गार्डरेल ट्रिगर)।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** **7.0 / 15** (Tier 2 / Tier 3 सीमा पर; छूटे हुए उप-भागों के कारण गार्डरेल #2 कैप द्वारा सीमित)।
+- **Breakdown:** 
+  - बुनियादी मॉडल पहचान व उपयोगिता ($\rho, P_0$): `2.5 / 3.0`
+  - $L_s$ तथा $L_q$ गणना: `3.5 / 4.0`
+  - छूटे हुए उप-भाग ($W_s, W_q$ तथा लिटिल नियम सत्यापन): `1.0 / 8.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Skipped Step / Missing Sub-Check]`.
+
+---
+
+### 3. चरणबद्ध सत्यापन
+- **स्थापना / मॉडल पहचान:** उम्मीदवार ने सही $M/M/1$ मॉडल पहचाना है। $\lambda = 12$, $\mu = 15$। (अंक: 2.5/3)
+- **उपयोगिता एवं कतार लंबाई ($L_s, L_q$):** 
+  - $\rho = \frac{12}{15} = 0.80$ (सही)।
+  - $L_s = \frac{\rho}{1-rho} = \frac{0.80}{0.20} = 4.0$ कार्य (सही)।
+  - $L_q = \frac{\rho^2}{1-\rho} = \frac{0.64}{0.20} = 3.2$ कार्य (सही)। (अंक: 3.5/4)
+- **छूटे हुए उप-भाग ($W_s, W_q$):** प्रश्न में $W_s$ (प्रणाली में औसत समय) और $W_q$ (पंक्ति में औसत प्रतीक्षा समय) की गणना स्पष्ट रूप से पूछी गई थी, जिसे उम्मीदवार ने छोड़ दिया है। (अंक: 1.0/8)
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+चूँकि उम्मीदवार ने $W_s$ और $W_q$ की गणना छोड़ दी है, सही पूर्ण समाधान नीचे दिया गया है:
+1. **प्रणाली में औसत समय ($W_s$):**
+   $$W_s = \frac{L_s}{\lambda} = \frac{4.0}{12\text{ कार्य/घंटा}} = \frac{1}{3}\text{ घंटा} = 20\text{ मिनट}$$
+   *(वैकल्पिक सूत्र: $W_s = \frac{1}{\mu - \lambda} = \frac{1}{15 - 12} = \frac{1}{3}\text{ hr}$)*
+2. **पंक्ति में औसत प्रतीक्षा समय ($W_q$):**
+   $$W_q = \frac{L_q}{\lambda} = \frac{3.2}{12} = \frac{4}{15}\text{ घंटा} = 16\text{ मिनट}$$
+   *(वैकल्पिक सूत्र: $W_q = \frac{\lambda}{\mu(\mu - \lambda)} = \frac{12}{15(3)} = \frac{4}{15}\text{ hr}$)*
+3. **लिटिल नियम सत्यापन (Little's Law Verification):**
+   $$L_s = \lambda \cdot W_s \implies 12 \times \frac{1}{3} = 4.0 \text{ (सत्यापित)}$$
+   $$L_q = \lambda \cdot W_q \implies 12 \times \frac{4}{15} = 3.2 \text{ (सत्यापित)}$$
+
+---
+
+### 5. शीर्ष 3 सुधार, खाका व 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी उप-भागों ($W_s, W_q$) को अधूरा न छोड़ें; संपूर्ण प्वॉसों-घातांकी कतार संबंधों को हल करें।
+  2. समय की इकाइयों (`घंटा` से `मिनट`) को स्पष्ट रूप से बॉक्स में दर्शाएं।
+  3. लिटिल नियम ($L_s = \lambda W_s$) का उपयोग करके अपने परिणामों की क्रॉस-जांच (सत्यापन) अवश्य करें।
+- **खाका (Blueprint):** मॉडल पहचान $\rightarrow \rho, P_0$ $\rightarrow L_s, L_q$ $\rightarrow W_s, W_q$ $\rightarrow$ लिटिल नियम सत्यापन $\rightarrow$ बॉक्स अंतिम उत्तर।
+- **5-मिनट अभ्यास:** एक अन्य $M/M/1$ कतार समस्या हल करें जहाँ $\lambda = 20/\text{hr}$ और $\mu = 25/\text{hr}$ हो, तथा सभी पांचों प्राचलों ($\rho, L_s, L_q, W_s, W_q$) की गणना करें।
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.867
+
+```json
+{"status":"rated","paper":"MECH-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

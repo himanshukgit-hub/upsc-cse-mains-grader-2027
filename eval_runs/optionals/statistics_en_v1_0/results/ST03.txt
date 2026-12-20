@@ -1,0 +1,81 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Clear text input).
+2. **Question Available:** `No` (Question is present and well-defined).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` (Prompt states *"This is the complete submission"* and answer ends cleanly).
+4. **Topic Match & Fabrication Guard:**
+   - Asked = `[Rao-Blackwell Theorem, Lehmann-Scheffe Theorem, UMVUE]`
+   - Answer = `[Rao-Blackwell Theorem statement/proof, variance relation, Lehmann-Scheffe conditions]`
+   - Match = `Yes`
+   - **Fabrication Guard Evaluation:** The candidate's response actively engages with the requested statistical theorems (Rao-Blackwell and Lehmann-Scheffe), but contains **fatal conceptual fabrications**:
+     1. It states the conditional variance identity as $\text{Var}(\phi(S)) = \text{Var}(T) + E[\text{Var}(T|S)]$ (which reverses the correct variance decomposition $\text{Var}(T) = \text{Var}(E[T|S]) + E[\text{Var}(T|S)] \implies \text{Var}(\phi(S)) = \text{Var}(T) - E[\text{Var}(T|S)]$).
+     2. It claims conditioning on a sufficient statistic *increases* variance and that one must condition on an ancillary statistic.
+     3. It claims Lehmann-Scheffe requires **no completeness** and that sufficiency alone guarantees uniqueness of the UMVUE.
+   - Per Guardrail #1 (`[Fatal Conceptual / Fabricated Theorem]`), because the candidate addresses the asked Statistics topic with egregious misconceptions and inverted variance bounds, set **`Match=Yes`** and score strictly in **Tier 1** (`1.0–2.5/10`)—NEVER `0.0`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper / Section:** Statistics Paper I, Section B (Statistical Inference).
+- **Topic:** Rao-Blackwell Theorem & Lehmann-Scheffe Theorem (UMVUE).
+- **Marks:** 10M.
+- **Directive:** State, prove, and state additional condition for UMVUE.
+- **Audit:** The response completely inverts the Rao-Blackwell variance reduction property and misstates the Lehmann-Scheffe theorem conditions (omitting completeness and claiming sufficiency alone suffices).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Tier 1: Fatal / Bogus Theorem)*
+- **Step-Marking Breakdown:**
+  - Setup & Statement of Rao-Blackwell: `0.5 / 2.5`
+  - Attempted Proof / Variance Identity: `0.5 / 4.0`
+  - Lehmann-Scheffe & Completeness Discussion: `0.5 / 3.5`
+- **Pitfall Tags:** 
+  - `[Fatal Conceptual / Fabricated Theorem]`
+  - `[Unjustified Step / Magic Jump]`
+  - `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Rao-Blackwell Statement & Unbiasedness:** The candidate correctly identifies that $T$ is an unbiased estimator of $\theta$ and $S$ is a sufficient statistic, defining $\phi(S) = E[T|S]$. However, they completely fail to establish that $E[\phi(S)] = \tau(\theta)$ and that $\phi(S)$ is free of $\theta$ (a statistic).
+2. **Variance Decomposition Proof:** The candidate writes $\text{Var}(\phi(S)) = \text{Var}(T) + E[\text{Var}(T|S)]$. This is a severe mathematical fabrication. The correct law of total variance is:
+   $$\text{Var}(T) = \text{Var}(E[T|S]) + E[\text{Var}(T|S)] \implies \text{Var}(\phi(S)) = \text{Var}(T) - E[\text{Var}(T|S)] \le \text{Var}(T)$$
+   Conditioning on a sufficient statistic *reduces or preserves* variance, never increases it. Claiming one must condition on an ancillary statistic to reduce variance is fundamentally flawed.
+3. **Lehmann-Scheffe Theorem:** The candidate asserts that sufficiency alone guarantees uniqueness of the UMVUE without completeness. This directly contradicts the Lehmann-Scheffe theorem, which requires $S$ to be **complete AND sufficient** for the family of distributions. Without completeness, infinitely many unbiased estimators can be constructed as functions of a sufficient statistic (Basu's theorem applications notwithstanding), and UMVUE uniqueness fails.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Correct Rao-Blackwell Theorem & Proof:**
+  1. Let $T$ be an unbiased estimator of $\tau(\theta)$ with $E[T^2] < \infty$.
+  2. Let $S$ be a sufficient statistic for $\theta$. Define $\phi(S) = E[T|S]$.
+  3. **Unbiasedness:** Since $S$ is sufficient, the conditional distribution of $\mathbf{X}$ given $S=s$ is free of $\theta$. Thus, $\phi(S)$ is a statistic (free of $\theta$). Furthermore, by the law of iterated expectations:
+     $$E[\phi(S)] = E[E[T|S]] = E[T] = \tau(\theta)$$
+     Hence, $\phi(S)$ is unbiased for $\tau(\theta)$.
+  4. **Variance Reduction:** By the variance decomposition formula:
+     $$\text{Var}(T) = \text{Var}(E[T|S]) + E[\text{Var}(T|S)] = \text{Var}(\phi(S)) + E[\text{Var}(T|S)]$$
+     Since $E[\text{Var}(T|S)] \ge 0$, it follows that:
+     $$\text{Var}(\phi(S)) \le \text{Var}(T)$$
+     with equality if and only if $T = \phi(S)$ a.s. (i.e., $T$ is already a function of $S$).
+- **Lehmann-Scheffe Additional Condition:**
+  - To upgrade an unbiased estimator based on a sufficient statistic to the **unique UMVUE**, the sufficient statistic $S$ must also be **complete** (i.e., $E_\theta[h(S)] = 0 \;\forall \theta \implies P_\theta(h(S)=0) = 1$).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize the exact Law of Total Variance ($\text{Var}(T) = \text{Var}(E[T|S]) + E[\text{Var}(T|S)]$) to avoid inverted variance bounds.
+  2. Never confuse sufficiency with completeness; always state that Lehmann-Scheffe requires **completeness + sufficiency** for UMVUE uniqueness.
+  3. Verify that $E[\phi(S)] = \tau(\theta)$ and that $\phi(S)$ does not depend on unknown parameters $\theta$.
+- **Full-Marks Blueprint:**
+  - State Rao-Blackwell theorem formally (hypotheses + conclusion).
+  - Prove unbiasedness via iterated expectation $E[E[T|S]]$.
+  - Prove variance reduction via Law of Total Variance.
+  - State Lehmann-Scheffe theorem, explicitly highlighting the **completeness** condition.
+- **Next-Attempt Drill (5 Min):** Write out the complete proof of Rao-Blackwell and derive the UMVUE of $e^{-\theta}$ in a Poisson($\theta$) model using $S = \sum X_i$ as a complete sufficient statistic.
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.60},{"criterion":"accuracy","weight":20,"rating":0.60},{"criterion":"analysis","weight":25,"rating":0.60},{"criterion":"evidence","weight":15,"rating":0.60},{"criterion":"clarity","weight":10,"rating":0.60},{"criterion":"synthesis","weight":5,"rating":0.60}]}
+```

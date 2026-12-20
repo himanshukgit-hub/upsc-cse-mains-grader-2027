@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean typed text (`No` illegibility).
+2. **Question Available:** Question explicitly provided as `6c (20 marks)`. (`No` missing question).
+3. **Complete Submission:** Prompt states `"This is the complete submission."` (`Yes`) and derivation finishes cleanly (`Yes`).
+4. **Topic Match:** Asked = [Complex Analysis, Contour Integration of Real Definite Integral] | Answer = [Complex Analysis, Contour Integration, Residues at $z=i, 2i$, Jordan's Lemma/ML estimate] | Match = [`Yes`].
+
+JSON Math Check: Final_Score=18.5, Max=20 -> target_r = $(18.5 / 20) \times 4 = 3.70$.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Mathematics Optional Paper II — Section A (Complex Analysis / Contour Integration)
+- **Question / Marks:** Q6(c) — `20 Marks`
+- **Directive:** Evaluate real definite improper integral using contour integration.
+- **Visual & Structural Audit:** Clear contour description (upper-half semicircle $C_R$), explicit pole classification, correct residue evaluations, proper application of Cauchy's Residue Theorem, and vanishing arc limit argument. Final answer boxed correctly.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`18.5 / 20`** (Band: Topper / Complete Rigor)
+- **Step-Marking Breakdown:**
+  - Contour Setup & Singularity Identification: `3.5 / 3.5`
+  - Residue Calculation ($\operatorname{Res}(i)$ and $\operatorname{Res}(2i)$): `6.0 / 6.0`
+  - Cauchy Residue Theorem Application & Summation: `4.0 / 4.0`
+  - Arc Integral Vanishing Proof ($ML$-estimate / Jordan's Lemma): `3.0 / 4.0` *(Minor deductive gap: states arc integral vanishes without explicitly writing out the $ML$-estimate or degree inequality $|f(z)| \sim O(1/R^4)$)*
+  - Final Evaluation & Boxing: `2.0 / 2.5`
+- **Tags:** `[Missing Hypothesis / Domain Check]` *(Minor: omitted explicit $ML$-estimate inequality bounding $\left|\int_{C_R} f(z)dz\right| \le \frac{\pi R}{(R^2-1)(R^2-4)}$ as $R \to \infty$)*
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Contour Setup:** The candidate considers $f(z) = \frac{1}{(z^2+1)(z^2+4)} = \frac{1}{(z-i)(z+i)(z-2i)(z+2i)}$ integrated over the standard upper-half semicircle $C = [-R, R] \cup C_R$ where $R > 2$. This is correct and well-chosen.
+- **Singularities & Pole Locations:** Poles are at $z = \pm i, \pm 2i$. The poles in the upper half-plane ($\operatorname{Im}(z) > 0$) are strictly $z = i$ and $z = 2i$. Both are simple poles. Correct.
+- **Residue Calculations:**
+  - $\operatorname{Res}(f, i) = \lim_{z\to i} (z-i)f(z) = \frac{1}{(i+i)(i^2+4)} = \frac{1}{(2i)(3)} = \frac{1}{6i}$. **(Correct)**
+  - $\operatorname{Res}(f, 2i) = \lim_{z\to 2i} (z-2i)f(z) = \frac{1}{((2i)^2+1)(2i+2i)} = \frac{1}{(-4+1)(4i)} = \frac{1}{(-3)(4i)} = -\frac{1}{12i}$. **(Correct)**
+- **Residue Theorem Summation:**
+  $$\int_{-R}^{R} f(x)\,dx + \int_{C_R} f(z)\,dz = 2\pi i \left(\frac{1}{6i} - \frac{1}{12i}\right) = 2\pi i \left(\frac{1}{12i}\right) = \frac{\pi}{6}.$$ **(Correct arithmetic)**
+- **Limit as $R \to \infty$ & Arc Integral:** The candidate notes that the arc integral vanishes as $R \to \infty$. While physically and analytically true because the degree of the denominator exceeds the numerator by $4 \ge 2$ (satisfying Jordan's Lemma / $ML$-estimate), UPSC examiners at the Topper level expect the explicit $ML$-bound:
+  $$\left|\int_{C_R} f(z)\,dz\right| \le \max_{z \in C_R} |f(z)| \cdot \text{Length}(C_R) \le \frac{1}{(R^2-1)(R^2-4)} \cdot \pi R \to 0 \quad \text{as } R \to \infty.$$
+  Omitting this explicit inequality accounts for the minor `1.5` mark deduction.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To elevate this script to a pristine `20/20`, include the explicit $ML$-estimate for the semicircle arc:
+1. Parametrize $C_R$: $z = Re^{i\theta}$, $0 \le \theta \le \pi$, $dz = iRe^{i\theta}d\theta$.
+2. Bound $|f(z)$:
+   $$|f(z)| = \frac{1}{|z^2+1||z^2+4|} \ge \frac{1}{(|z|^2-1)(|z|^2-4)} = \frac{1}{(R^2-1)(R^2-4)}$$
+   Therefore,
+   $$\left|\int_{C_R} f(z)\,dz\right| \le \int_0^\pi \frac{1}{(R^2-1)(R^2-4)} R\,d\theta = \frac{\pi R}{(R^2-1)(R^2-4)} \xrightarrow{R\to\infty} 0.$$
+3. Taking limits on both sides yields:
+   $$\int_{-\infty}^{\infty} \frac{dx}{(x^2+1)(x^2+4)} = \frac{\pi}{6}.$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always state the $ML$-estimate explicitly when proving $\int_{C_R} f(z)\,dz \to 0$.
+  2. Explicitly write out the factorization of the denominator $(z^2+1)(z^2+4) = (z-i)(z+i)(z-2i)(z+2i)$ before taking limits.
+  3. Ensure contour orientation (positive counter-clockwise) is explicitly mentioned.
+- **Full-Marks Blueprint:**
+  1. Define $f(z)$ and state contour $C = [-R,R] \cup C_R$.
+  2. List singularities inside $\operatorname{Im}(z) > 0$ and verify they are simple poles.
+  3. Compute residues cleanly using $\operatorname{Res}(f, z_k) = \frac{p(z_k)}{q'(z_k)}$ or limit method.
+  4. Apply Cauchy Residue Theorem.
+  5. Prove arc integral vanishes via $ML$-estimate.
+  6. State final improper real integral value and box it.
+- **Next-Attempt Drill (5 Min):** Evaluate $\int_{-\infty}^{\infty} \frac{x^2}{(x^2+1)(x^2+9)}\,dx$ using the exact same contour methodology, ensuring you write out the $ML$-bound for the arc integral.
+
+```json
+{"status":"rated","paper":"MATH-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.7},{"criterion":"accuracy","weight":20,"rating":3.7},{"criterion":"analysis","weight":25,"rating":3.7},{"criterion":"evidence","weight":15,"rating":3.7},{"criterion":"clarity","weight":10,"rating":3.7},{"criterion":"synthesis","weight":5,"rating":3.7}]}
+```

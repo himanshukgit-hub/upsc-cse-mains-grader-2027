@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Plain text candidate response provided).
+2. **Question Available:** `No` (Question and passage are clearly provided).
+3. **Complete Submission:** `3a: Yes`, `3b: Yes` (Marked as complete submission).
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - Asked = `Monetary policy transmission, structural rigidities, banking constraints, and strengthening credit flows in developing economies.`
+   - Answer = `The Mansabdari system introduced by Emperor Akbar, zat and sawar ranks, jagirs, and the Mughal Empire administration.`
+   - Match = **`No`** (The candidate's answer discusses medieval Mughal history, completely unrelated to the economics passage provided).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (`75 Marks`, Target ~1/3rd = ~80 words)
+- **Max Marks:** `75.0 / 75`
+- **Candidate Word Count:** 53 words
+- **Topic Match Verdict:** `Off-Topic / Irrelevant Submission` (Triggers Guardrail 5: Off-Topic Submission -> `0 / Max`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[N] | VerbatimLifting=[N] | PervasiveGrammar=[N] | OmittedSubPart=[N] | Tier=[Poor]` -> **Active Cap:** `0 / 75` (`Match=No`).
+- **Final Score:** `0.0 / 75` (Off-Topic Submission)
+- **Breakdown:** 
+  - Core Idea Retention: `0.0 / 25.0`
+  - Word-Limit Compliance: `0.0 / 15.0`
+  - Own Words & 3rd-Person Voice: `0.0 / 20.0`
+  - Coherence & Grammar: `0.0 / 15.0`
+- **Tags (`02`):** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Severe Deviation:** The prompt explicitly requires a précis of a provided passage concerning **Monetary policy transmission and banking rigidities in developing economies**. 
+- **Irrelevant Content:** The candidate has submitted a rote-memorized GS History answer on the **Mughal Mansabdari system (Akbar, zat, sawar, jagirs)**. 
+- **Evaluation Rule:** In UPSC evaluation, writing an answer on an entirely different topic results in an immediate zero for that section, as it fails to engage with the text or the question demand.
+
+---
+
+### 4. Model Rewrite (Précis of Original Passage)
+*Target (~80 words):*
+> Central bank monetary policy transmission in developing economies is frequently impeded by structural rigidities, sticky deposit costs, and high non-performing assets that make commercial banks risk-averse. Additionally, supply-side food inflation often masks weak domestic demand. Enhancing transmission efficiency requires deeper financial inclusion, transparent benchmark lending rates, and robust insolvency frameworks to ensure smooth credit flows to productive sectors. *(60 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Read the Prompt Carefully:** Never write answers from memory (such as History GS notes) when an unseen passage and précis task are assigned.
+2. **Strictly Adhere to the Source Text:** A précis must exclusively summarize the provided passage, not introduce outside subject matter.
+3. **Manage Word Limits:** Ensure the condensation target (~1/3rd) is respected using your own words in the 3rd person.
+
+* **5-Min Drill:** [#1 Tag: Off-Topic Submission] Always verify that your written response directly addresses the specific passage and question before moving to the next section.
+
+---
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

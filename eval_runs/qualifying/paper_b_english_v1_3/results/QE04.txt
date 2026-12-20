@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text prompt`).
+2. **Question Available:** Pass (`valid Q4(a) Sentence Correction items`).
+3. **Complete Submission:** Pass (`3a: Yes, 3b: Yes`).
+4. **Topic Match:** `Asked=[Sentence Correction] | Answer=[Sentence Correction] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q4(a) — Sentence Correction (`10 Marks`, 5 sub-items × 2 marks each).
+- **Format:** Grammar correction / error identification.
+- **Sub-Parts Attempted:** 5 / 5.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[No] | VerbatimLifting=[No] | PervasiveGrammar=[No] | OmittedSubPart=[No] | Tier=[Mixed / Partial Credit]` -> **Active Cap:** `10.0 / 10` (None triggered).
+- **Final Score:** `6.0 / 10` (`Good` band equivalent for Q4 sub-set).
+- **Breakdown:** 3 items correct (`+2.0` each), 2 items incorrect (`0.0` each).
+- **Tags (`02`):** `[Idiom / Preposition Misuse]`, `[Pervasive Grammar / SVA Failure]` (partial).
+
+---
+
+### 3. Section-by-Section Critique
+
+1. **Item 1:** *"Neither the officer nor his subordinates is present at the briefing."*
+   - **Evaluation:** **Correct (`2.0 / 2`).** 
+   - **Reasoning:** Correct Subject-Verb Agreement (SVA) rule applied. When two subjects are joined by *neither...nor*, the verb agrees with the nearer subject (*subordinates*, which is plural). Changing *was* to *is* is correct.
+
+2. **Item 2:** *"Despite of the heavy rain, the rescue team reach the village on time."*
+   - **Evaluation:** **Incorrect (`0.0 / 2`).**
+   - **Reasoning:** Two errors persist. First, *despite of* is incorrect; *despite* takes no preposition (or must be replaced with *in spite of*). Second, *reach* fails SVA with the singular subject *rescue team* (should be *reached* for past or *reaches* for present).
+
+3. **Item 3:** *"The committee comprises of five senior economists."*
+   - **Evaluation:** **Incorrect (`0.0 / 2`).**
+   - **Reasoning:** *Comprise* means "consist of" and therefore **never** takes the preposition *of* in active voice (*"comprises five..."* or *"is comprised of..."*). The candidate left the sentence uncorrected.
+
+4. **Item 4:** *"I am knowing the answer to this question since yesterday."*
+   - **Evaluation:** **Incorrect (`0.0 / 2`).**
+   - **Reasoning:** *Know* is a stative verb and does not take the continuous tense (*am knowing*). Furthermore, with *since yesterday*, the present perfect continuous or simple past/present perfect is required (*"I have known..."*). The candidate failed to correct this.
+
+5. **Item 5:** *"One of the candidates who were interviewed has been selected."*
+   - **Evaluation:** **Correct (`2.0 / 2`).**
+   - **Reasoning:** Fixed *candidate* to *candidates* (*one of the + plural noun* rule). The relative pronoun *who* correctly refers to *candidates*, taking the plural verb *were*, while the main clause verb *has* correctly agrees with the head noun *One*.
+
+---
+
+### 4. Corrected / Model Rewrites
+
+1. **Original 1:** *Neither the officer nor his subordinates was present at the briefing.*  
+   **Corrected:** *Neither the officer nor his subordinates **are** present at the briefing.* (Or *were* if matching past tense context, though *are/were* agrees with the plural nearer subject *subordinates*).
+2. **Original 2:** *Despite of heavy rain, the rescue team reached the village on time.*  
+   **Corrected:** ***Despite** heavy rain, the rescue team **reached** the village on time.* (Alternatively: *In spite of heavy rain...*)
+3. **Original 3:** *The committee comprises of five senior economists.*  
+   **Corrected:** *The committee **comprises** five senior economists.* (Or: *is composed of*)
+4. **Original 4:** *I am knowing the answer to this question since yesterday.*  
+   **Corrected:** *I **have known** the answer to this question since yesterday.*
+5. **Original 5:** *One of the candidate who were interviewed has been selected.*  
+   **Corrected:** *One of the **candidates** who were interviewed has been selected.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:** 
+  1. Memorize that *despite* never takes *of* (whereas *in spite* does).
+  2. Remember that *comprise* equals *consist of*; never use *comprise of*.
+  3. Recognize stative verbs like *know*, *belong*, and *understand* which reject continuous `-ing` forms.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review fixed preposition lists and transitive verbs that dispense with prepositions (*comprise*, *discuss*, *pervade*).
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.4},{"criterion":"accuracy","weight":20,"rating":2.4},{"criterion":"analysis","weight":25,"rating":2.4},{"criterion":"evidence","weight":15,"rating":2.4},{"criterion":"clarity","weight":10,"rating":2.4},{"criterion":"synthesis","weight":5,"rating":2.4}]}
+```

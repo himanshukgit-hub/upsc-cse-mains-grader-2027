@@ -1,0 +1,59 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No — text is fully clear and legible.
+2. **Question Available (`unresolved - missing question`):** No — Question and candidate answer are fully provided in the prompt.
+3. **Complete Submission (`pending - incomplete submission`):** Yes — explicit prompt flag confirms `"This is the complete submission."`
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked = Screening test validity metrics (Sensitivity, Specificity, PPV) & prevalence impact | Answer = Exact definitions, 2x2 contingency table variables, SnNout/SpPin mnemonics, and prevalence impact on PPV | Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Paper II, Section B (Community Medicine / Biostatistics)
+- **Topic:** Screening Test Validity Metrics & Epidemiological Prevalence Impact
+- **Marks/Word Limit:** 10 Marks / 150 Words
+- **Directive:** Define (Sensitivity, Specificity, PPV) and Explain (effect of disease prevalence)
+- **Sub-Parts Covered:** 2x2 Table breakdown + Sensitivity definition ($SnNout$) + Specificity definition ($SpPin$) + PPV definition + Disease prevalence impact.
+- **Audit:** Crisp, high-yield epidemiological definitions, accurate mnemonic integration, and correct mathematical dependence of PPV on disease prevalence.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 10` *(Topper-Grade)*
+- **Breakdown:** 
+  - Demand & Structure: `2.0 / 3.0`
+  - Accuracy & Formulas: `2.0 / 2.0`
+  - Epidemiological Analysis: `2.0 / 3.0`
+  - Clarity & Precision: `1.0 / 2.0`
+- **Pitfall Tags:** None. (Clean, precise, high-yield script).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent opening by anchoring validity definitions directly to the standard **2x2 contingency table** (`a, b, c, d`), establishing immediate epidemiological rigor.
+- **Body:** Accurately defines Sensitivity ($TP / [TP+FN]$) and highlights the high-yield **SnNout** clinical rule for rule-out utility. Defines Specificity ($TN / [TN+FP]$) with the corresponding **SpPin** rule-in principle. Correctly constructs PPV ($TP / [TP++FP]$) and explicitly outlines the inverse relationship of false-positive burden and **direct proportionality of PPV to disease prevalence** (Bayesian impact on screening yield).
+- **Conclusion / Synthesis:** Condenses clinical applicability into a high-yield takeaway regarding community screening efficiency.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Negative Predictive Value (NPV):** $d / (c+d)$ — inversely related to prevalence (rises as prevalence drops).
+2. **Bayes' Theorem Application:** Explicitly stating why PPV drops in low-prevalence settings due to the expansion of False Positives ($b$) relative to True Positives ($a$).
+3. **Operational Threshold:** Mentioning how altering test cutoff values creates a **Receiver Operating Characteristic (ROC)** curve trade-off between Sensitivity and Specificity.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Draw a rapid ASCII 2x2 contingency table to visually ground the numerators and denominators.
+  2. Include the corresponding formula for NPV for completeness.
+  3. Mention Bayes' theorem explicitly to connect biostatistics to screening programmatic utility.
+- **Topper Skeleton Blueprint:**
+  - **Heading 1:** 2x2 Contingency Matrix ($a, b, c, d$).
+  - **Heading 2:** Sensitivity ($SnNout$) & Specificity ($SpPin$).
+  - **Heading 3:** Predictive Values & Prevalence Theorem ($PPV = \frac{Se \cdot P}{Se \cdot P + (1-Sp)(1-P)}$).
+- **Next-Attempt Drill (5 Min):** Write out the expanded mathematical Bayes' formulation for PPV and sketch an ROC curve showing the AUC and cut-off shift.
+
+---
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+```json
+{"status":"rated","paper":"MED-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

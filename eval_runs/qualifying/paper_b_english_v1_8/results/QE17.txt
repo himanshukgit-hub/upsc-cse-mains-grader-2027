@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `Pass` (Typed exam mode input).
+- **Gate 2 (Question Available):** `Pass` (Question and full candidate answer provided).
+- **Gate 3 (Complete Submission):** `Pass` (`3a: Yes`, `3b: Yes`, complete Q4 submission with 5 sub-sections).
+- **Gate 4 (Topic Match):** `Asked=[Q4 Usage & Vocabulary - 50M] | Answer=[Correct grammar, prepositions, idioms, antonyms, transformation] | Match=[Yes]`.
+
+---
+
+### 1. Classification & OCR / Volume Audit
+- **Section:** Q4 Usage & Vocabulary (`50 Marks` total, 5 sub-parts × `10M` each).
+- **Format:** Sub-sections `(a)` to `(e)` fully attempted.
+- **Volume & Completeness:** Complete attempt with 5 items per sub-section.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:**
+  - Sub-section `(a)`: All 5 corrected successfully (`10/10`).
+  - Sub-section `(b)`: Items (i)–(iv) correct. Item (v) incorrect: `"He is senior than me"` -> incorrect preposition (`to` required). Score: `8/10`.
+  - Sub-section `(c)`: All 5 idioms used in clear, original, grammatically sound sentences (`10/10`).
+  - Sub-section `(d)`: Antonyms for Ephemeral (Permanent), Benevolent (Malevolent), Pragmatic (Idealistic / Impractical), Mitigate (Aggravate), Candid (Polite / Evasive / Reserved). All accurate standard lexical opposites (`10/10`).
+  - Sub-section `(e)`: Items (i), (iii), (iv) correct. 
+    - Item (ii): Indirect speech conversion error (`'I am leaving now'` -> `"She said that she is leaving then"`). Tense shift error: present continuous `"is leaving"` must shift to past continuous `"was leaving"` because the reporting verb `"said"` is in the past tense. Score: `0/2`.
+    - Item (v): Question tag error (`"Let us go for a walk, will you?"`). For imperative sentences beginning with *"Let us..."*, the correct standard question tag is **`shall we?`** (not `will you?`). Score: `0/2`. Total for `(e)`: `6/10`.
+- **Active Cap:** `FlawsCount = 2` (Minor prepositions and transformation slips in `b(v)`, `e(ii)`, and `e(v)`). Final objective sum: `10 + 8 + 10 + 10 + 6 = 44 / 50`.
+- **Final Score:** `44.0 / 50` | **Band:** `Good / Strong` (`88%`).
+- **Tags (`02`):** `[Idiom / Preposition Misuse]` (applied to preposition error in `b(v)`).
+
+---
+
+### 3. Section-by-Section Critique
+- **Q4(a) Sentence Correction (`10/10`):** Excellent work. All five traps—fixed prepositions with `prefer` (`to`), correlative `No sooner...than`, uncountable noun `advice` (no plural `advices`), unreal conditional Type 2 (`If I were... I would`), and subject-verb agreement with head noun `quality` (`is`)—were identified and fixed with absolute precision.
+- **Q4(b) Prepositions (`8/10`):** Items (i) *oblivious of/to*, (ii) *abide by*, (iii) *acquitted of*, and (iv) *indulge in* are spot on. Item (v) failed: *"senior than"* is a classic Indian-English error; adjectives of Latin origin ending in *-or* (senior, junior, superior, inferior, prior) invariably take **`to`**, never `than`.
+- **Q4(c) Idioms in Sentences (`10/10`):** Outstanding execution. Every idiom is embedded in a context that unambiguously establishes its exact figurative meaning while maintaining pristine grammatical and syntactic standards.
+- **Q4(d) Antonyms (`10/10`):** Precise lexical matching. Antonyms correctly capture semantic opposites while preserving exact parts of speech.
+- **Q4(e) Rewrite as Directed (`6/10`):** 
+  - Active-to-passive, `too...to` removal, and negative transformation without altering meaning were handled flawlessly. 
+  - In indirect narration `e(ii)`, failing to backshift the tense (*is leaving* $\to$ *was leaving*) when the reporting verb is past (*said*) is a standard grammar rule breach. 
+  - In question tag `e(v)`, *"Let us..."* strictly takes **`shall we?`**, whereas *"Let you..."* or imperative requests take *will you?*.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Q4(b)(v):** *"He is senior **to** me."*
+- **Q4(e)(ii):** *"She said that she **was leaving then**."*
+- **Q4(e)(v):** *"Let us go for a walk, **shall we**?"*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize Latin comparative adjectives (*senior, junior, inferior, superior, prior, anterior, posterior*) which take **`to`** instead of `than`.
+  2. Always apply backshifting of tenses in reported speech when the reporting verb is in the past tense (*is* $\to$ *was*, *now* $\to$ *then*).
+  3. Remember the fixed rule for question tags on proposals: **`Let us`** $\to$ **`shall we?`**.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review fixed prepositions and Latin comparatives daily to eliminate avoidable 2-mark leaks in Q4.
+
+---
+
+JSON Math Check: Final_Score=44, Max=50 -> target_r=(44/50)*4 = 3.52
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":50,"criteria":[{"criterion":"demand","weight":25,"rating":3.52},{"criterion":"accuracy","weight":20,"rating":3.52},{"criterion":"analysis","weight":25,"rating":3.52},{"criterion":"evidence","weight":15,"rating":3.52},{"criterion":"clarity","weight":10,"rating":3.52},{"criterion":"synthesis","weight":5,"rating":3.52}]}
+```

@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear candidate text. (`Yes`)
+2. **Question Available:** Prompt text provided explicitly. (`Yes`)
+3. **Complete Submission:** Candidate answer provided. (`3a: Yes`, `3b: Yes`)
+4. **Topic Match & Fabrication Guard:**
+   - *Asked:* Physical acceptability conditions of $\psi(x)$ AND Hydrogen atom energy levels from Bohr-Schrödinger theory.
+   - *Answer:* Discusses wavefunction acceptability (claiming growing exponentials $\psi \propto e^{+\kappa x}$ are valid bound states and multi-valuedness is allowed) and Hydrogen energy levels (claiming $E_n = -13.6 n^2\text{ eV}$).
+   - *Match:* **Yes**. (Note: The candidate's statements contain fundamental conceptual errors and inverted equations, but since it addresses the asked Physics topics, **Fabrication Guard** applies. It is classified under Tier 1 / Fatal Conceptual errors, NOT off-topic `0.0`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper II, Section A (Quantum Mechanics & Atomic Physics).
+- **Topic:** Wavefunction Physical Acceptability Conditions & Hydrogen Atom Energy Spectrum.
+- **Marks:** 15M.
+- **Directive:** Discuss & Determine.
+- **Sub-Parts:** (i) Acceptability conditions of $\psi(x)$, (ii) Hydrogen atom energy levels $E_n$.
+- **Diagram, Unit & Boxed-Result Audit:** No diagrams provided. Units are stated ($\text{eV}$) but inverted and incorrectly computed ($E_n = -13.6 n^2\text{ eV}$). No final answers boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`3.0 / 15`** *(Tier 1: Fatal Conceptual / Fabricated Law)*
+- **Step-Marking Breakdown:**
+  - Part 1 (Wavefunction Acceptability): `1.5 / 7.5` *(Inverted square-integrability and multi-valuedness conditions)*
+  - Part 2 (Hydrogen Energy Levels): `1.5 / 7.5` *(Inverted $n^2$ scaling and wrong ground-state energy progression)*
+- **Tags:** 
+  - `[Fatal Conceptual / Fabricated Law]`
+  - `[Wrong Limit / Conservation Violation]`
+  - `[Missing Diagram / FBD / Circuit]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Part 1 Critique (Acceptability Conditions):**
+   - The candidate states that bound-state wavefunctions do *not* need to vanish as $|x| \to \infty$ and claims growing exponentials like $\psi(x) = A e^{+\kappa x}$ are valid bound states. This is **physically and mathematically false**. For a valid bound state, the total probability must be finite ($\int |\psi|^2 d\tau < \infty$), requiring normalizability, which demands $\psi \to 0$ as $|x| \to \infty$. Consequently, growing exponential solutions $e^{+\kappa x}$ must be discarded by boundary conditions.
+   - The candidate also claims $\psi(x)$ may be multi-valued. In quantum mechanics, $\psi$ must be **single-valued** because probability density $|\psi|^2$ and probability current must be uniquely defined at every point in space.
+2. **Part 2 Critique (Hydrogen Atom Energy Levels):**
+   - The candidate writes $E_n = -13.6 \times n^2\text{ eV}$, claiming $n=2$ lies at $-54.4\text{ eV}$ (deeper than $n=1$). This is an **inverted scaling error**. The correct Bohr-Schrödinger energy spectrum for Hydrogen is $E_n = -\frac{13.6\text{ eV}}{n^2}$, meaning higher principal quantum numbers $n$ have *higher* (less negative) energy ($E_1 = -13.6\text{ eV}$, $E_2 = -3.4\text{ eV}$).
+   - The candidate omits the radial differential equation, boundary conditions on the associated Laguerre polynomials, and the role of the quantum numbers $n, l, m_l$.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+1. **Physical Acceptability Conditions on $\psi(x)$:**
+   - **Single-Valued:** $\psi(\mathbf{r})$ must have a unique value at every point to ensure probability density $|\psi|^2$ is single-valued.
+   - **Continuous:** $\psi(\mathbf{r})$ and its first spatial derivatives $\nabla\psi$ must be continuous everywhere (except across infinite potential steps where $\nabla\psi$ may be discontinuous) to keep momentum and kinetic energy operators well-behaved.
+   - **Square-Integrable (Normalizable):** The integral $\int_{-\infty}^{\infty} |\psi|^2 d\tau < \infty$ must converge so that the total probability of finding the particle in all space equals 1. Thus, $\psi \to 0$ as $|\mathbf{r}| \to \infty$ for bound states.
+2. **Hydrogen Atom Energy Levels:**
+   - Separation of variables in spherical polar coordinates yields the radial equation:
+     $$\frac{1}{r^2}\frac{d}{dr}\left(r^2 \frac{dR}{dr}\right) + \left[\frac{2\mu}{\hbar^2}\left(E + \frac{e^2}{4\pi\varepsilon_0 r}\right) - \frac{l(l+1)}{r^2}\right]R = 0$$
+   - Requiring the radial wavefunction to remain finite as $r \to \infty$ and $r \to 0$ leads to power-series termination of the associated Laguerre polynomials, yielding the quantized energy eigenvalues:
+     $$E_n = -\frac{m_e e^4}{8 \varepsilon_0^2 h^2 n^2} = -\frac{13.6\text{ eV}}{n^2} \quad (n = 1, 2, 3, \dots)$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always enforce normalizability ($\int |\psi|^2 d\tau < \infty$); discard growing exponentials $e^{+\kappa x}$ as unphysical for bound states.
+  2. Ensure wavefunctions are strictly single-valued and continuous ($\psi$ and $\psi'$).
+  3. Memorize correct inverse-square scaling for Coulomb/Hydrogen bound states ($E_n \propto -1/n^2$, not $n^2$).
+- **Full-Marks Blueprint:** List the 4 strict wavefunction acceptability criteria $\to$ write 3D radial Schrödinger equation for Coulomb potential $\to$ separate variables $\to$ apply boundary conditions ($r \to 0$ and $r \to \infty$) $\to$ derive $E_n = -13.6/n^2\text{ eV}$ with degeneracy $n^2$.
+- **Next-Attempt Drill (5 Min):** Re-derive the infinite square well and hydrogen atom energy spectrum from scratch, explicitly writing down why $e^{+\kappa x}$ is rejected at $x \to \infty$.
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.80},{"criterion":"accuracy","weight":20,"rating":0.80},{"criterion":"analysis","weight":25,"rating":0.80},{"criterion":"evidence","weight":15,"rating":0.80},{"criterion":"clarity","weight":10,"rating":0.80},{"criterion":"synthesis","weight":5,"rating":0.80}]}
+```

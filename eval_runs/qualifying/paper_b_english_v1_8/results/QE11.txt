@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (Typed candidate response).
+- **2. Question Available (`unresolved - missing question`):** No (Prompt and question text are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match (`off_topic`):** `Asked=[Why did early river-valley civilizations develop centralized administrative systems?] | Answer=[Candidate explains seasonal floods, collective labor, dispute resolution, and central authorities] | Match=Yes`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question)
+- **Max Marks:** `15.0 Marks`
+- **Candidate Word Count:** `52 words` (Target: `60–90 words`)
+- **Sub-Parts Attempted:** Q2(a) [1 of 5]
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Observed Flaws:** 
+  - Minor grammatical errors / awkward phrasing (*"for control floods and making canals"*, *"could not settled"*, *"rulers came up"*).
+  - Minor vocabulary limitations (*"water fights"*, *"rulers came up"*), but the core conceptual points are accurately translated into the candidate's own words.
+  - **`FlawsCount = 1`** (Minor mechanical phrasing / grammar slips).
+- **Active Cap:** `FlawsCount = 1` -> Good tier cap for a single comprehension question (`<= 9.5 / 15`).
+- **Final Score:** `7.5 / 15` (Average / Borderline band, reflecting accurate comprehension despite minor grammatical lapses).
+- **Breakdown:** 
+  - Comprehension & Accuracy: `3.5 / 6.0`
+  - Paraphrasing (Own Words): `2.5 / 4.5`
+  - Grammar & Clarity: `1.0 / 3.0`
+  - Conciseness & Focus: `0.5 / 1.5`
+- **Tags:** `[Pervasive Grammar / SVA Failure]` (minor phrasing slips)
+
+---
+
+### 3. Section-by-Section Critique
+1. **Comprehension & Accuracy:** The candidate correctly identifies the two primary reasons given in the passage: the need for collective labor/infrastructure to manage floods and the inability of single households to settle water disputes.
+2. **Paraphrasing & Own Words:** Successfully avoids verbatim copying of the source sentences (e.g., changing *"unpredictability of annual monsoon floods compelled agrarian settlements"* to *"Early river-valley villages faced regular floods"*). This successfully bypasses the Verbatim Lifting guardrail.
+3. **Grammar & Mechanics:** Contains several grammatical and syntactical errors that lower the score:
+   - *"for control floods"* should be *"to control floods"* or *"for controlling floods"*.
+   - *"could not settled"* should be *"could not settle"*.
+   - *"rulers came up"* is overly colloquial; *"central authorities emerged"* or *"centralized institutions developed"* is more appropriate for a civil services exam register.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Candidate Rewrite (Corrected):** 
+  > *"Early river-valley settlements faced regular floods, requiring collective labor to build canals and embankments. Because individual families could not gather enough workers or resolve water disputes independently, central authorities emerged to manage communal resources."*
+- **Distinction Anchor Rewrite:** 
+  > *"Erratic seasonal flooding necessitated shared infrastructure like canals and embankments, which exceeded household capacities. Consequently, central institutions arose to organize communal labor, arbitrate water-allocation disputes, and ensure fair surplus distribution."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Fix Verb Forms After Modals:** Remember that auxiliary verbs like *could*, *should*, or *would* must be followed by the base form of the verb (*could not settle*, NOT *could not settled*).
+2. **Elevate Vocabulary:** Replace informal phrases like *"water fights"* or *"rulers came up"* with formal register terms (*"water-sharing disputes"*, *"centralized administrative authorities"*).
+3. **Ensure Prepositional Accuracy:** Use correct gerund or infinitive forms (*"for controlling floods"* or *"to control floods"*).
+
+- **5-Min Drill (#1 Tag):** *[Grammar & Register Precision]* — Practice transforming informal descriptions into formal academic prose without losing the original meaning.
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): No (Text is provided directly in prompt).
+- Gate 2 (Question Available): No (Question text is fully provided).
+- Gate 3 (Complete Submission): Yes (Candidate answer provided and marked as complete).
+- Gate 4 (Topic Match): Yes (`Asked = Retributive Theory / Capital Punishment | Answer = Kant, Hegel, Retributivism | Match = Yes`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Philosophy Paper II, Section A (Socio-Political Philosophy — Crime & Punishment).
+- **Topic:** Retributive Theory as a moral justification for Capital Punishment.
+- **Marks / Word Limit:** 15 Marks / 250 Words.
+- **Directive:** *Critically examine* (Unpack logical premises, explain Kantian/Hegelian retributivism, present internal contradictions & external philosophical/constitutional objections, and offer a reasoned synthesis).
+- **Sub-Parts:** Single integrated prompt examining retributive theory in the context of capital punishment.
+- **Terminology & Thinker Audit:** Successfully deploys primary thinkers and technical terms (*Immanuel Kant, Categorical Imperative, lex talionis, G.W.F. Hegel, negation of the negation, utilitarianism, proportionality*).
+- **Schematic & Length Audit:** Word count is ~140 words (short of the 250-word target, resulting in an incomplete treatment of the *critical* component).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 15` *(Average Baseline)*
+- **5-Dimension Breakdown:**
+  - Demand: `1.33 / 4.0`
+  - Accuracy: `1.06 / 4.0`
+  - Analysis: `1.33 / 4.0`
+  - Evidence: `0.80 / 4.0`
+  - Clarity: `0.53 / 4.0`
+  - Synthesis: `0.26 / 4.0`
+- **Diagnostic Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` (Strongly imbalanced toward exposition; completely omits the critical counter-examinations required by the directive).
+  - `[Missing Critical Counter-Arguments]` (Fails to examine the severe philosophical and legal objections to retributivism and the death penalty).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent conceptual opening hook. Rightly frames retributivism around moral agency and anti-utilitarianism rather than deterrence or rehabilitation.
+- **Body:** Correctly deploys Kant (*lex talionis* and autonomy) and Hegel (*negation of the negation*), contrasting it cleanly against utilitarianism (framing innocent objection). 
+- **Critical Omission:** The prompt demands that you **Critically Examine** the theory. The candidate entirely omits the *critique* of retributivism and capital punishment. There is no mention of the problem of irreversible judicial error, the death penalty's violation of the state's own moral duty not to kill, Nietzsche's psychological critique of retributive instincts as ressentiment, or the Indian Supreme Court's *rarest of rare* (*Bachan Singh v. State of Punjab*) synthesis which tempers pure retributivism with reformative and penological proportionality.
+- **Conclusion:** Absent entirely due to word-count exhaustion.
+
+---
+
+### 4. Missed High-Yield Philosophy Additions
+1. **Philosophical Objections to Retributivism:** Cesare Beccaria's utilitarian critique of state-sanctioned killing, Albert Camus's essay *Reflections on the Guillotine* (retribution as institutionalized murder that mirrors the crime), and Friedrich Nietzsche's critique of punishment (*Genealogy of Morals*).
+2. **Indian Judicial / Constitutional Grounding:** The Supreme Court of India's evolution in *Bachan Singh v. State of Punjab* (1980), balancing retributive proportionality (*deterrent and retributive impact*) against the reformative ideal under Articles 14, 19, and 21.
+3. **Alternative Theories:** Foucault's *Discipline and Punish* showing how penal power shifted from retributive public spectacle to disciplinary surveillance.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Balance Exposition and Critique:* Never spend 100% of the word limit praising a theory when the directive asks to *Critically Examine*. Allocate at least 40% of the answer to rigorous counter-arguments.
+  2. *Expand Word Count to Target:* Aim for 220–250 words to allow space for both Kantian/Hegelian exposition and modern retributive/abolitionist critiques.
+  3. *Integrate Indian Jurisprudence:* Connect Western retributive theory to Indian constitutional standards (*rarest of rare* doctrine).
+
+- **Topper Skeleton (250 Words):**
+  - **Para 1 (Def & Core Thesis):** Retributivism as backward-looking moral desert; Kant's *lex talionis* and Hegel's *negation of negation*.
+  - **Para 2 (Merits):** Rejects instrumentalizing offenders; ensures strict proportionality and human dignity over utilitarian calculus.
+  - **Para 3 (Critical Objections):** The problem of infallible justice (irreversible execution of innocents); Camus's paradox (state copying the murderer); Nietzsche's *ressentiment*.
+  - **Para 4 (Synthesis & Indian Context):** Bridging retributivism to *Bachan Singh* (*rarest of rare* proportionality test), merging Kantian desert with reformative rehabilitation.
+
+- **Next-Attempt Drill (5 Min):** Write a 100-word critical paragraph outlining why pure retributivism fails when applied to capital punishment in modern constitutional democracies (irreversibility, bias, and state monopoly on violence).
+
+---
+
+```json
+{"status":"rated","paper":"PHIL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.33},{"criterion":"accuracy","weight":20,"rating":1.33},{"criterion":"analysis","weight":25,"rating":1.33},{"criterion":"evidence","weight":15,"rating":1.33},{"criterion":"clarity","weight":10,"rating":1.33},{"criterion":"synthesis","weight":5,"rating":1.33}]}
+```

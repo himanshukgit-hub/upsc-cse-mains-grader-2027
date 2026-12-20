@@ -1,0 +1,13 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). The handwritten body sentences are clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes, the question text is explicitly provided in the user prompt and visible on the answer sheet.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? No (`Yes/No`)
+   - `3b.` Final handwritten line of last image (verbatim): `"Provides sustainable solution for development and 'phase down' of coal (₹2kw)"` (Note: Answer cuts off mid-way through the second sub-part on page 1).
+   - `3c.` If `3a=No` AND `3b=No` -> **STOP IMMEDIATELY**, emit `{"status":"pending - incomplete submission","paper":"GS-III","max_marks":15,"criteria":[]}`.
+   
+*(Stopping per Gate 3 because the submission ends abruptly after 1 page, missing the second half of the 15-marker on policies and the conclusion.)*
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-III","max_marks":15,"criteria":[]}
+```

@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text / readable transcription. (`Pass`)
+2. **Question Available:** Valid question text and candidate response present. (`Pass`)
+3. **Complete Submission:** Explicitly marked as complete. (`Pass`)
+4. **Topic Match & Fabrication Guard:** Asked = Construction Management PERT expected duration, path variance, and probability | Answer = PERT expected duration, variance, and probability | Match = **Yes**.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper II, Section A (Construction Technology & Management)
+- **Topic:** PERT Network Analysis (Expected Duration, Variance, Normal Probability)
+- **Marks:** 10M
+- **Directive:** Compute expected completion time, critical path variance, and probability of completing within 22 days.
+- **Diagram/OCR Audit:** Clear mathematical setup. Mentions PERT formulas correctly. However, a significant conceptual slip occurs in the $Z$-score calculation (dividing by variance instead of standard deviation).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` *(Tier 3: Average / Mid-Way Slip)*
+- **Breakdown:** 
+  - $t_e$ & individual variances: `2.0 / 3.0`
+  - Critical path expected duration & path variance sum: `2.0 / 3.0`
+  - $Z$-score calculation & probability lookup: `1.5 / 4.0`
+- **Tags:** `[Unit / Sign / Arithmetic Slip]`, `[Missing AOA / AON Network Sketch]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Expected Time ($t_e$) Calculation:** 
+   - Activity A: $(3 + 4(6) + 9)/6 = 6\text{ days}$. Correct.
+   - Activity B: $(2 + 4(5) + 8)/6 = 5\text{ days}$. Correct.
+   - Activity C: $(1 + 4(4) + 7)/6 = 4\text{ days}$. Correct.
+   - Activity D: $(2 + 4(5) + 8)/6 = 5\text{ days}$. Correct.
+2. **Path Variance ($\sigma^2$) Calculation:**
+   - $\sigma_i^2 = \left(\frac{t_p - t_o}{6}\right)^2$ for each activity = $1^2 = 1\text{ day}^2$. Correct.
+   - Total path variance $V_{cp} = \sum \sigma_i^2 = 1 + 1 + 1 + 1 = 4\text{ days}^2$. Correct.
+   - Expected path duration $T_e = 6 + 5 + 4 + 5 = 20\text{ days}$. Correct.
+3. **The Slip ($Z$-Score Computation):**
+   - The candidate divides by variance directly: $Z = \frac{T_s - T_e}{V_{cp}} = \frac{22 - 20}{4} = +0.50$.
+   - **Correct formula:** $Z = \frac{T_s - T_e}{\sigma_{\text{path}}}$, where $\sigma_{\text{path}} = \sqrt{V_{cp}} = \sqrt{4} = 2\text{ days}$.
+   - Correct $Z = \frac{22 - 20}{2} = +1.00$.
+   - Corresponding probability from standard normal tables: $P(Z \le 1.00) = 84.13\%$ (instead of $69.15\%$).
+
+---
+
+### 4. Exact Correct Derivation & Solution
+1. **PERT Statistics per Activity:**
+   - $t_e = \frac{t_o + 4t_m + t_p}{6}$
+   - $\sigma^2 = \left(\frac{t_p - t_o}{6}\right)^2$
+   - A: $t_e = 6, \sigma^2 = 1$
+   - B: $t_e = 5, \sigma^2 = 1$
+   - C: $t_e = 4, \sigma^2 = 1$
+   - D: $t_e = 5, \sigma^2 = 1$
+
+2. **Network Parameters:**
+   - Expected project duration $T_e = 6 + 5 + 4 + 5 = 20\text{ days}$.
+   - Critical path variance $\sigma_{\text{path}}^2 = 1 + 1 + 1 + 1 = 4\text{ days}^2$.
+   - Standard deviation of path $\sigma_{\text{path}} = \sqrt{4} = 2\text{ days}$.
+
+3. **Probability Calculation ($T_s = 22\text{ days}$):**
+   - Normal deviate: $Z = \frac{T_s - T_e}{\sigma_{\text{path}}} = \frac{22 - 20}{2} = +1.00$.
+   - From standard normal cumulative distribution table: $\Phi(1.00) = 0.8413 \implies \mathbf{84.13\%}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always distinguish between path variance ($\sigma_{\text{path}}^2$) and path standard deviation ($\sigma_{\text{path}}$) when computing the $Z$-score.
+  2. Take the square root of the summed variances ($\sigma = \sqrt{\sum \sigma_i^2}$) before dividing the time margin.
+  3. Include a small Activity-on-Arrow (AOA) or Activity-on-Node (AON) sketch showing the sequential series to secure presentation credit.
+- **Full-Marks Blueprint:** $t_e$ & variance table $\to$ Path sum $T_e$ & $\sigma_{\text{path}}^2 \to$ Square root for $\sigma_{\text{path}} \to$ Correct $Z = (22-20)/2 = 1.00 \to P = 84.13\%$ boxed with units.
+- **5-Min Drill:** Practice 3 PERT probability problems where variance summation is converted to standard deviation to eliminate denominator confusion under exam time pressure.
+
+```json
+{"status":"rated","paper":"CIVIL-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":1.6},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":0.9},{"criterion":"synthesis","weight":5,"rating":0.4}]}
+```

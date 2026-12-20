@@ -1,0 +1,67 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Clear text provided).
+- **Gate 2 (Question Available):** `No` (Question text provided).
+- **Gate 3 (Complete Submission):** `Yes` (Explicitly noted: *"This is the complete submission."*, but note: the candidate answer **entirely omits the second sub-part of the prompt** — *"discuss its major non-positivist critiques"*).
+- **Gate 4 (Topic Match):** Asked = `Explain Positivism in sociological research and discuss its major non-positivist critiques.` | Answer = `Explains Positivism (Comte, Durkheim, methods), but completely omits non-positivist critiques.` | Match = `Yes` (Partially addressed / Sub-part omitted).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Section:** Sociology Paper I, Section A (Unit 2 — Sociology as Science).
+- **Topic:** Positivism and Non-Positivist Methodologies.
+- **Marks & Word Count:** 10 Marks / 150 Words (~95 words written).
+- **Directive:** Explain & Discuss.
+- **Sub-Parts:** (1) Explain Positivism; (2) Discuss major non-positivist critiques. *(Critical Sub-Part 2 is completely missing!)*
+- **Visual/Density Audit:** Good initial theoretical hook (Comte, Durkheim, *Suicide*, social facts), but structurally incomplete due to missing the entire second half of the question.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Sub-Part Omitted)*
+- **5-Dimension Breakdown:**
+  - Demand: `0.7 / 2.5`
+  - Accuracy: `1.0 / 2.0`
+  - Analysis: `0.5 / 2.5`
+  - Evidence: `0.8 / 1.5`
+  - Clarity: `0.5 / 1.0`
+  - Synthesis: `0.0 / 0.5`
+- **Pitfall Tags:** `[Sub-Part Ignored / Imbalanced]`, `[Missing P1-P2 / Theory-Empirical Link]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Core Explanation:** The candidate accurately defines positivism, attributing it correctly to Auguste Comte (*Law of Three Stages*) and Émile Durkheim (*The Rules of Sociological Method*, treating social facts as things). The reference to quantitative rigor, reliability, and macro-generalizability is crisp and textbook-accurate.
+- **The Fatal Omission (Sub-Part 2):** The prompt explicitly demands a discussion of **major non-positivist critiques**. The candidate stops abruptly after explaining positivism, completely leaving out Interpretivism (Max Weber's *Verstehen*), Phenomenology (Alfred Schutz, Berger & Luckmann), Ethnomethodology (Harold Garfinkel), and Critical Theory (Frankfurt School critique of instrumental rationality). 
+- **Consequence:** Omitting an explicit sub-part of a 10M question severely penalizes the score, capping it well below average regardless of how well the first half was written.
+
+---
+
+### 4. Missed High-Yield Sociological Additions
+1. **Max Weber's *Verstehen*:** Emphasizing subjective meanings and motives rather than external objective measurement.
+2. **Interpretive & Phenomenological Critique:** Peter Berger & Thomas Luckmann (*The Social Construction of Reality*) arguing that social reality is socially constructed, not an external "thing".
+3. **Ethnomethodology (Harold Garfinkel):** Critiquing positivist survey methods for missing everyday, commonsense background understandings through breaching experiments.
+4. **Critical Theory (Habermas / Adorno):** Arguing that positivist science reduces human agency to technical control (*Zweckrationalität*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave sub-parts unanswered:* In a 10M question, split your word count evenly (e.g., 75 words on Positivism, 75 words on Non-Positivist critiques).
+  2. *Integrate Anti-Positivism:* Always pair Durkheimian *social facts* with Weberian *Verstehen*.
+  3. *Expand methodological vocabulary:* Use terms like *intersubjectivity*, *phenomenology*, and *value-neutrality vs. value-relevance*.
+
+- **Model Upgrade (Topper Skeleton for 10M):**
+  - **Def (30w):** Positivism (Comte/Durkheim) views social reality as objective, governed by invariant laws discoverable via empirical observation and quantitative methods.
+  - **Critique (90w):** 
+    - *Interpretivism (Weber):* Social action requires *Verstehen* (empathetic understanding); humans attach subjective meaning, unlike physical objects.
+    - *Phenomenology (Schutz / Berger-Luckmann):* Reality is a negotiated construct; statistical surveys reify abstractions.
+    - *Critical Theory:* Positivism masks ideology and serves technocratic power.
+  - **Synthesis (30w):** Modern sociology increasingly adopts *triangulation* (mixed methods), acknowledging both structural regularities and subjective meanings.
+
+- **Next-Attempt Drill (5 Min):** Write a 150-word response to *"Contrast Positivist and Interpretivist methodologies in sociological research"* without spending more than 40 words on defining positivism, dedicating the remainder to Weber, Schutz, and methodological synthesis.
+
+---
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"SOC-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

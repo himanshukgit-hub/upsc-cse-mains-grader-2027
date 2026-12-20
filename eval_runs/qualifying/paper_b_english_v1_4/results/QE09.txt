@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (Text is fully legible).
+2. **Question Available:** Pass (Passage and all 5 sub-questions are fully provided).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes` — explicitly noted as complete submission).
+4. **Topic Match:** Pass (`Asked=[Comprehension of philosophy of science text] | Answer=[Word-for-word copying of passage sentences] | Match=Yes`). *Note:* While the candidate answers the exact questions asked, they commit **complete verbatim lifting** for every single sub-question, triggering **Guardrail 2**.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` = 5 sub-questions × `15 Marks` each).
+- **Target Word Count:** ~60–90 words per answer.
+- **Candidate Submission Audit:** The candidate has completely copy-pasted sentences directly from the passage for every single sub-part without paraphrasing a single word in their own words.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=Yes | PervasiveGrammar=No | OmittedSubPart=No | Tier=Poor` -> **Active Cap:** **Guardrail 2 Enforcement (`<= 40%`, i.e., `<= 6.0 / 15` per question, `<= 30.0 / 75` total)**.
+- **Final Score:** `25.0 / 75` (`Poor` / `Disqualified Band` for Q2).
+- **Breakdown:** 
+  - (a) `5.0 / 15`
+  - (b) `5.0 / 15`
+  - (c) `5.0 / 15`
+  - (d) `5.0 / 15`
+  - (e) `5.0 / 15`
+- **Tags (`02`):** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **General Evaluation:** UPSC Paper B Reading Comprehension explicitly demands that candidates synthesize and answer questions **in their own words**. Copying sentences verbatim from the passage demonstrates zero capacity for linguistic paraphrasing or reading comprehension, even if the selected lines correspond to the correct answers. Consequently, every sub-question is severely penalized under **Guardrail 2**.
+- **Sub-part (a):** Copied the opening sentence verbatim. While factually accurate to the text, zero paraphrasing earns `5.0 / 15` (Capped by Verbatim Lifting rule).
+- **Sub-part (b):** Copied sentence 2 verbatim (`"Normal science operates within an accepted paradigm..."`). Capped at `5.0 / 15`.
+- **Sub-part (c):** Copied sentence 3 verbatim (`"When persistent anomalies accumulate..."`). Capped at `5.0 / 15`.
+- **Sub-part (d):** Copied sentence 4 verbatim (`"Out of this intellectual ferment emerges a new paradigm..."`). Capped at `5.0 / 15`.
+- **Sub-part (e):** Copied the final sentence verbatim (`"Generational turnover, institutional resistance..."`). Capped at `5.0 / 15`).
+
+---
+
+### 4. Model Rewrites (Own Words Paraphrase)
+- **(a)** Scientific advancement is non-linear, alternating between steady periods of solving specific puzzles and sudden, radical theoretical transformations.
+- **(b)** An established framework governs routine scientific inquiry by establishing boundaries for acceptable problems and testing methodologies.
+- **(c)** A crisis arises when unexplained contradictions pile up continuously until researchers lose faith in the existing theoretical model.
+- **(d)`** A fresh paradigm restructures established facts around entirely new foundational premises.
+- **(e)** Beyond pure logical deduction, factors like the retirement of older scientists, organizational pushback, and the elegant simplicity of competing hypotheses dictate scientific agreement.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never Copy-Paste:** Always rephrase source sentences using synonyms and altered sentence structures.
+2. **Master Paraphrasing:** Practice breaking complex sentences into independent clauses and rebuilding them in your own voice.
+3. **Respect Length Guidelines:** Ensure answers range between 60–90 words with complete grammatical structures.
+
+- **5-Min Drill:** *[Comprehension Verbatim Lifting]* — Take any paragraph from an editorial, underline key nouns, and force yourself to rewrite the core argument in three lines without using any identical consecutive 3-word sequences from the source.
+
+---
+
+### JSON Math Check & Output
+- **Final Score:** `25.0`, **Max:** `75` -> `target_r = (25.0 / 75) * 4 = 1.333` (rounded to `1.3`).
+- All 6 criteria weights sum to `100` (`25+20+25+15+10+5`).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.3},{"criterion":"accuracy","weight":20,"rating":1.3},{"criterion":"analysis","weight":25,"rating":1.3},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":1.3},{"criterion":"synthesis","weight":5,"rating":1.3}]}
+```

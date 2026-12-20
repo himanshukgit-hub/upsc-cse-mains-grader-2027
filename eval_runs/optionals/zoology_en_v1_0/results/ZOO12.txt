@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): Pass (`Yes`)
+- Gate 2 (Question Available): Pass (`Yes`)
+- Gate 3 (Complete Submission): Pass (`3a: Yes`, `3b: Yes`)
+- Gate 4 (Topic Match): Pass (`Asked = Trp operon structure and dual regulation | Answer = Trp operon structure, negative control, and attenuation | Match = Yes`)
+
+Asked = Trp operon structure and dual regulation | Answer = Trp operon structure, negative control, and attenuation | Match = Yes
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Zoology Optional Paper II, Section A (Molecular Genetics)
+- **Topic:** Tryptophan (*Trp*) Operon Structure, Repressible Control, and Attenuation in *<u>Escherichia coli</u>*
+- **Marks & Word Limit:** 15 Marks | 250 words
+- **Directive:** Explain (Structure, Negative Repressible Control, and Attenuation mechanism)
+- **Sub-Parts:** 
+  1. Structural organization and repressor-corepressor negative regulation.
+  2. Transcriptional attenuation mechanism (*trpL* leader sequence and stem-loop structures).
+- **Audit:** The candidate's response correctly identifies the structural operon (`trpEDCBA`), negative control via aporepressor and tryptophan corepressor, and introduces attenuation. However, it completely omits structural specifics of the genes, the exact molecular mechanism of attenuation (leader peptide, tandem Trp codons, and the mutually exclusive `1-2`, `2-3`, `3-4` stem-loop structures), and lacks any schematic diagram of the operon switch or attenuation hairpin loops.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.5 / 15` *(Average Baseline)*
+- **Breakdown:** 
+  - Demand & Structure: `2.0 / 4.0`
+  - Molecular Accuracy & Pathways: `2.5 / 5.0`
+  - Attenuation & Dual Regulation Detail: `1.5 / 4.0`
+  - Presentation & Diagram: `1.5 / 2.0`
+- **Tags (`03`):** 
+  - `[Missing Labelled Diagram]`
+  - `[Sub-Part Ignored]` (Superficial treatment of attenuation mechanics without leader peptide or stem-loops)
+
+---
+
+### 3. Section-by-Section Critique
+- **Intro:** Opens with a precise phylogenetic and functional definition of the *Trp* operon in *<u>Escherichia coli</u>*, correctly noting its role as a repressible anabolic operon synthesizing tryptophan from chorismate.
+- **Body:** Correctly outlines the negative repressible control system involving the *trpR* gene product (aporepressor) and tryptophan as a corepressor. However, the explanation is overly condensed. It mentions attenuation at the headline level ("secondary attenuation mechanism modulates transcription termination prematurely") but completely fails to explain *how* attenuation functions—omitting the leader peptide (*trpL*), the two tandem tryptophan codons (`UGG UGG`), and the structural competition between the `2-3` (antiterminator) and `3-4` (rho-independent terminator) hairpins.
+- **Conclusion:** Summarizes the physiological logic of dual control (preventing wasteful transcription when amino acid is abundant), but lacks a tie-in to Paper I metabolic economy or Paper II operon evolution.
+
+---
+
+### 4. Missed High-Yield Zoology Additions
+1. **Structural Gene Order:** Explicit gene array (*promoter `P`, operator `O`, leader `trpL`, `trpE, trtD, trpC, trpB, trpA`*).
+2. **Attenuation Mechanism (Leader Peptide):** *trpL* encodes a `14`-amino-acid leader peptide containing `2` consecutive tryptophan codons (`UGG UGG` at codons `10` and `11`). Under low Trp, ribosome stalls at codons `10-11`, forcing the `2-3` antiterminator hairpin to form, preventing the `3-4` terminator and allowing full transcription of structural genes.
+3. **Dual Regulation Synergy:** Repression reduces transcription ~70-fold, while attenuation provides an additional ~10-fold regulation, yielding a total ~700-fold dynamic range.
+4. **Paper I ↔ Paper II Synthesis:** Contrasting prokaryotic polycistronic operon regulation (*Lac/Trp*) with eukaryotic post-transcriptional silencing and alternative splicing (*P1/P2 Evo-Devo link*).
+
+---
+
+### 5. Top 3 Fixes, Diagram Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always detail both regulatory tiers of the *Trp* operon: transcriptional repression (*trpR* + corepressor) AND transcriptional attenuation (*trpL* leader peptide and hairpin loops).
+  2. Include a clean, labelled schematic of the operon (*P, O, trpL, trpE-A*) and the stem-loop configurations (`1-2`, `2-3`, `3-4`).
+  3. Specify exact molecular actors (aporepressor, corepressor, ribosomal stalling, rho-independent termination).
+- **Diagram & Pathway Blueprint:**
+  - *Box 1 (Operon Layout):* `[P] [O] [trpL (Leader)] [trpE] [trpD] [trpC] [trpB] [trpA]`
+  - *Box 2 (Attenuation Hairpins):* Draw the mRNA leader transcript showing Regions `1`, `2`, `3`, and `4`. Under low Trp: Ribosome stalls at `1` -> `2-3` loop forms (Antiterminator, Transcription proceeds). Under high Trp: Ribosome translates past `1` to `2` -> `3-4` loop forms (Terminator, Transcription aborts).
+- **5-Min Drill:** Draw the *Trp* operon gene order and the two alternative stem-loop conformations (`2-3` vs `3-4`) from memory in under 120 seconds.
+
+---
+JSON Math Check: Final_Score=7.5, Max=15 -> target_r=(7.5/15)*4 = 2.00
+```json
+{"status":"rated","paper":"ZOO-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

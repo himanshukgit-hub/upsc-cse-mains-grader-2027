@@ -1,0 +1,45 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `pending - illegible` = No (text provided).
+- **2. Question Available:** `unresolved - missing question` = No (question is fully available).
+- **3. Complete Submission:** `pending - incomplete submission` = 3a: Yes (`"This is the complete submission."`), 3b: Yes.
+- **4. Topic Match:** 
+  - Asked: Précis writing on a passage about *Monetary policy transmission, structural rigidities in developing economies, and credit flow*.
+  - Answer: A paragraph discussing the *Mansabdari system introduced by Emperor Akbar in the Mughal Empire*.
+  - **Match = No.** 
+  - **Result:** Off-Topic Submission -> `0 / Max` (`0.0 / 75`), ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing (`75 Marks`, Target ~80 words)
+- **Max Marks:** `75.0`
+- **Candidate Word Count:** 53 words
+- **Sub-Parts Attempted:** 1 / 1 (completely off-topic history essay instead of monetary policy précis)
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=N` | `Q3_Overflow>25%=N` (Failed on Gate 4 Off-Topic)
+- **Observed Flaws:** 
+  1. Complete mismatch with the source passage (History of Mansabdari system substituted for central bank monetary policy transmission).
+- **Final Score:** `0.0 / 75` | **Breakdown:** `Demand: 0/25, Accuracy: 0/20, Analysis: 0/25, Evidence: 0/15, Clarity: 0/10, Synthesis: 0/5` | **Tags:** `[Off-Topic Submission]`
+
+### 3. Section-by-Section Critique
+- **Relevance & Demand:** The candidate wrote a short historical note on the Mughal administrative system (Mansabdari, zat, sawar, jagirs) in response to a passage on modern central banking and monetary policy transmission. 
+- **Core Requirement:** Because the submission is entirely unrelated to the stimulus text, it receives zero marks under UPSC evaluation protocols for irrelevance and off-topic writing.
+
+### 4. Model Rewrite / Précis (Target ~80 Words)
+*Model Précis:* Monetary policy transmission in developing economies is hindered by structural flaws like shallow bond markets, sticky deposit rates, and high non-performing assets that make banks risk-averse. Supply shocks further obscure inflation trends. Effective transmission necessitates deeper financial inclusion, transparent benchmark rates, and robust insolvency frameworks to ensure smooth credit flow.
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Read the Prompt Carefully:** Ensure the answer directly addresses the provided passage rather than recalling memorized static notes (e.g., medieval Indian history).
+  2. **Strict Synthesis:** Summarize the core cause-and-effect arguments of the actual stimulus text in the third person.
+  3. **Avoid Memorized Dumps:** Do not paste unrelated GS content when asked to perform a specific English reading/précis task.
+- **5-Min Drill:** `#1 [Off-Topic Submission]` — Always cross-check the stimulus passage topic before drafting your response.
+
+---
+
+JSON Math Check: Final_Score=0, Max=75 -> target_r=(0/75)*4 = 0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

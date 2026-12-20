@@ -1,0 +1,51 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` = STOP). देवनागरी हस्तलेखन स्पष्ट और मुद्रित रूप में उपलब्ध है।
+2. **Question Available (`unresolved - missing question`):** No (`Yes` = STOP). प्रश्न और उत्तर दोनों स्पष्ट रूप से दिए गए हैं।
+3. **Complete Submission (`pending - incomplete submission`):**
+   - 3a: `"This is the complete submission."` -> Yes (`3a=Yes`).
+   - 3b: Conclusion present -> Yes (`3b=Yes`).
+   -> Proceed with evaluation.
+4. **Topic Match (`off_topic`):**
+   - Asked: अंग्रेज़ी से हिंदी अनुवाद — `"Inclusive growth cannot be achieved merely through fiscal transfers; it requires strengthening local institutions, building human capital, and ensuring last-mile accountability in public service delivery."`
+   - Answer: *"समावेशी विकास केवल राजकोषीय अंतरण के द्वारा हासिल नहीं किया जा सकता; इसके लिए स्थानीय संस्थाओं को मजबूत बनाना, मानव पूँजी का निर्माण करना और सार्वजनिक सेवा वितरण में अंतिम-मील की जवाबदेही सुनिश्चित करना आवश्यक है।"*
+   - Match: **Yes**.
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q4 (अंग्रेज़ी से हिंदी अनुवाद)
+- **पूर्णांक:** `20 अंक`
+- **अनुवाद का प्रकार:** प्रशासनिक एवं आर्थिक शब्दावलीयुक्त जटिल गद्यांश (`Inclusive growth`, `fiscal transfers`, `human capital`, `last-mile accountability`, `public service delivery`)।
+- **पठनीयता:** पूर्णतः स्पष्ट देवनागरी गद्य।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=N | Tier=Distinction` -> **Active Cap:** None (श्रेष्ठ श्रेणी का मौलिक और सटीक अनुवाद)।
+- **अंतिम अंक:** **`16.5 / 20`**
+- **दोष टैग:** कोई नहीं (`[None]`).
+- **मूल्यांकन टिप्पणी:** अभ्यर्थी ने मूल अंग्रेज़ी गद्यांश के प्रत्येक वैคมिक भाव को मानक और सहज प्रशासनिक हिंदी में रूपांतरित किया है। शब्दावली का चयन (`समावेशी विकास`, `राजकोषीय अंतरण`, `मानक पूँजी`, `सार्वजनिक सेवा वितरण`, `जवाबदेही`) अत्यंत उत्कृष्ट है।
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+- **अर्थ-सटीकता (Semantic Accuracy):** शत-प्रतिशत सटीक। *Fiscal transfers* का 'राजकोषीय अंतरण', *human capital* का 'मानक पूँजी' (या 'मानव पूँजी'), और *last-mile accountability* का 'अंतिम-मील की जवाबदेही' (या 'अंतिम छोर तक जवाबदेही') सटीक समतुल्य हैं।
+- **वाक्य-विन्यास (Syntax & Flow):** हिंदी की स्वाभाविक कर्ता-कर्म-क्रिया संरचना (`SOV`) का पूर्ण निर्वाह किया गया है।
+- **अशुद्धि सुधार (सुधार हेतु मामूली गुंजाइश):**
+  1. *अंतिम-मील* के स्थान पर मानक प्रशासनिक हिंदी में **'अंतिम छोर तक'** का प्रयोग अधिक स्वाभाविक माना जाता है।
+  2. *हासिल* के स्थान पर **'प्राप्त'** या **'संभव'** अधिक औपचारिक है, हालांकि 'हासिल' भी अस्वीकार्य नहीं है।
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+- **आदर्श मानक हिंदी रूप:**
+  > *"समावेशी संवृद्धि केवल राजकोषीय अंतरणों के माध्यम से प्राप्त नहीं की जा सकती; इसके लिए स्थानीय संस्थाओं को सुदृढ़ करने, मानव पूँजी का निर्माण करने और सार्वजनिक सेवा वितरण में अंतिम छोर तक जवाबदेही सुनिश्चित करने की आवश्यकता है।"*
+- **5-मिनट अभ्यास:** प्रशासनिक और आर्थिक गद्यांशों के अनुवाद में *Inclusive growth -> समावेशी संवृद्धि*, *Fiscal transfers -> राजकोषीय अंतरण*, और *Accountability -> जवाबदेही/उत्तरदायित्व* जैसे मानक शब्दों का अभ्यास करें।
+
+---
+
+JSON Math Check: Final_Score=16.5, Max=20 -> target_r=(16.5/20)*4 = 3.30
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.30},{"criterion":"accuracy","weight":20,"rating":3.30},{"criterion":"analysis","weight":25,"rating":3.30},{"criterion":"evidence","weight":15,"rating":3.30},{"criterion":"clarity","weight":10,"rating":3.30},{"criterion":"synthesis","weight":5,"rating":3.30}]}
+```

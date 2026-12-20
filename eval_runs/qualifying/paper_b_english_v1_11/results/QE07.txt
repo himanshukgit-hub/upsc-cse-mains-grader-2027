@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match:** Asked = [Précis of passage on public libraries] | Answer = [Précis of passage on public libraries] | Match = [Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q3 Précis Writing (Paper B)
+- **Max Marks:** 75 Marks
+- **Original Passage Length:** 240 words
+- **Target Précis Length (~1/3rd):** 80 words (Acceptable range: 72 to 88 words)
+- **Candidate Précis Length:** 75 words (excluding title; 75 words is within tolerance, representing exactly 31.25% of the source passage).
+- **Sub-Parts attempted:** Complete single précis.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Hard Check:** `Q3_CopyPaste=[Y]` (Candidate has copied almost 4 full consecutive sentences nearly verbatim from the original passage: *"Public libraries in the digital era are evolving from quiet repositories of printed books into vibrant community learning hubs. Modern municipal libraries bridge this divide by offering free Wi-Fi, digital literacy workshops, and access to scholarly databases alongside traditional lending collections. Beyond formal education, libraries serve as egalitarian civic spaces where seniors, job-seekers, and students interact without commercial pressure. However, chronic underfunding, outdated catalogues, and rigid operating hours threaten their relevance in rapidly growing towns."*)
+- **Q3_Overflow>25%=[N]`** (75 words is under the 80-word target).
+- **Hard Guardrail Triggered:** **Guardrail 1 / Précis Copy-Paste / Verbatim Lift.** The candidate did not synthesize or paraphrase the text in their own words; instead, they lifted consecutive sentences wholesale from the original passage. UPSC guidelines and Paper B rules mandate that a précis must be written in the candidate's *own words*. 
+- **Observed Flaws (`FlawsCount = 2`):**
+  1. Complete reliance on verbatim copying rather than original synthesis/paraphrasing.
+  2. Omission of the final concluding thesis/solution from the passage (the need for sustained public investment and partnerships).
+- **Final Score:** **`22.0 / 75`** (Hard capped under Guardrail 1 due to severe copy-pasting and lack of genuine paraphrasing).
+- **Pitfall Tags:** `[Precis Copy-Paste / 1st-Person]`, `[Sub-Part Omitted]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Core Idea Retention:** The candidate successfully identifies the main trajectory of the passage (libraries evolving into community hubs, bridging the digital divide, serving as egalitarian spaces, and facing funding/operational threats). However, they missed the concluding policy recommendation (public investment and partnerships).
+- **Paraphrasing & Own Words (Major Flaw):** This is the critical failure point. The candidate extracted 4 consecutive sentences almost word-for-word from the original passage with virtually zero lexical or structural transformation. In UPSC Paper B, copying chunks of the source text defeats the core purpose of a précis (testing condensation and paraphrasing skills) and incurs severe penalties.
+- **Word Limit & Grammar:** The length (75 words) is well-calibrated to the ~80-word target, and the grammar of the copied sentences is correct. However, grammar correctness cannot compensate for verbatim lifting.
+
+---
+
+### 4. Model Rewrite (For Reference)
+> **Model Précis (~75 words):**
+> Modern public libraries are transforming into vital community hubs that bridge digital divides by providing internet access, technological training, and egalitarian civic spaces. Despite their social value, these institutions face severe challenges from chronic underfunding and infrastructural neglect. To prevent obsolescence, municipal libraries require robust public investment, professional staffing, and strategic school partnerships, ensuring that knowledge remains universally accessible rather than commodified.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Never copy sentences verbatim:** Always read, digest, and rephrase the core ideas using entirely new sentence structures and synonyms.
+  2. **Retain the conclusion:** Do not stop abruptly at the problem statement; ensure the author's concluding solution or recommendation is captured.
+  3. **Maintain strict independent composition:** Treat the source passage as reference material only, put the source text away, and draft the précis entirely from memory and comprehension.
+- **5-Min Drill:** `#1 Tag: [Precis Copy-Paste / 1st-Person]` — Practice reading a 300-word editorial, listing 4 bullet points of its core arguments in your own words, and linking them into a 100-word paragraph without looking back at the source text.
+
+---
+
+JSON Math Check: Final_Score=22.0, Max=75 -> target_r=(22.0/75)*4 = 1.1733 (using weight factors)
+*Note on JSON Criteria Weights:* demand (25) * 1.1733 = 29.33 / 25; accuracy (20) * 1.1733 = 23.46 / 20; analysis (25) * 1.1733 = 29.33 / 25; evidence (15) * 1.1733 = 17.6 / 15; clarity (10) * 1.1733 = 11.73 / 10; synthesis (5) * 1.1733 = 5.86 / 5. (Total = 22.0 out of 75 max marks).
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.1733},{"criterion":"accuracy","weight":20,"rating":1.1733},{"criterion":"analysis","weight":25,"rating":1.1733},{"criterion":"evidence","weight":15,"rating":1.1733},{"criterion":"clarity","weight":10,"rating":1.1733},{"criterion":"synthesis","weight":5,"rating":1.1733}]}
+```

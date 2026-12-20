@@ -1,0 +1,86 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text / readable (`Yes`).
+2. **Question Available:** Question explicitly provided in prompt (`Yes`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked: SEMF derivation of most beta-stable isobar $Z_0$ for odd $A$ and numerical evaluation for $A = 125$.
+   - Answer: Derives $Z_0$ formula using SEMF, **completely omits the numerical evaluation for $A = 125$**.
+   - Match: `Yes` (Addresses the asked Physics derivation correctly).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper II, Section B (Nuclear & Particle Physics).
+- **Topic:** Semi-Empirical Mass Formula (SEMF / Weizsäcker Mass Formula) & Beta-Stability Line.
+- **Marks:** 15 Marks.
+- **Sub-Parts:** 
+  1. Derive $Z_0$ for odd $A$ using SEMF.
+  2. Calculate $Z_0$ for $A = 125$ with given constants ($a_c = 0.72\text{ MeV}$, $a_a = 23.2\text{ MeV}$).
+- **Audit:** Clean theoretical setup and differentiation. **Omission Audit:** Part 2 (numerical evaluation for $A = 125$) is completely missing from the candidate's answer.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`7.5 / 15`** (Tier 2 — Capped by Guardrail `#3`: Omitted Sub-Part).
+- **Step-Marking Breakdown:**
+  - SEMF Mass Equation & Odd-$A$ Condition ($\delta = 0$): `3.0 / 3.0`
+  - Differentiation wrt $Z$ and Setting $(\partial M/\partial Z)_A = 0$: `4.0 / 4.0`
+  - Algebraic Rearrangement to $Z_0$ Expression: `0.5 / 3.0` (Slight sign/term grouping shorthand)
+  - Numerical Evaluation for $A = 125$: `0.0 / 5.0` (Omitted entirely)
+- **Tags:** `[Omitted Sub-Part]`, `[Missing Boundary / Approximation Check]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & Physics Law:** Candidate correctly writes the Weizsäcker SEMF mass equation in terms of atomic masses $M(A,Z)$ and notes $\delta = 0$ for odd $A$ isobaric chains.
+2. **Derivation Steps:** Taking the derivative wrt $Z$ at constant $A$ and setting it to zero correctly yields the stationary condition. The candidate simplifies the Coulomb and symmetry derivative terms to arrive at the standard textbook expression for $Z_0$.
+3. **Guardrail `#3` (Omitted Sub-Part) Enforcement:** The question explicitly asked to **"hence calculate $Z_0$ for $A = 125$"**. The candidate stopped immediately after the derivation. Under UPSC Physics marking guidelines, solving Part 1 perfectly while omitting Part 2 caps the maximum allowable score at **`<= 50%` (`7.5 / 15`)**, as a major sub-part of the numerical requirement was completely neglected.
+
+---
+
+### 4. Exact Derivation / Missing Steps (Part 2 Completion)
+To complete the numerical evaluation for $A = 125$:
+Given constants:
+- $a_c = 0.72\text{ MeV}$
+- $a_a = 23.2\text{ MeV}$
+- $A = 125$
+
+Substitute into the derived formula:
+$$Z_0 = \frac{A}{2 + \left(\frac{a_c}{2a_a}\right) A^{2/3}}$$
+
+First, compute $A^{2/3}$:
+$$125^{2/3} = (5^3)^{2/3} = 5^2 = 25$$
+
+Next, compute the denominator correction term:
+$$\frac{a_c}{2a_a} = \frac{0.72}{2 \times 23.2} = \frac{0.72}{46.4} \approx 0.015517$$
+
+Multiply by $A^{2/3}$:
+$$0.015517 \times 25 \approx 0.3879$$
+
+Compute total $Z_0$:
+$$Z_0 = \frac{125}{2 + 0.3879} = \frac{125}{2.3879} \approx 52.348$$
+
+Rounding to the nearest integer for atomic number:
+$$\mathbf{Z_0 = 52}\quad (\text{Te-125})$$
+**Final Answer:** `Z_0 = 52`
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip numerical evaluations:* If a question asks *"and hence calculate..."*, finishing the arithmetic is mandatory to secure the final `5` marks.
+  2. *State mass definitions clearly:* Explicitly state that $M(A,Z)$ is expressed in atomic mass units where electron masses balance $M_H$, making the electron-mass cancellation transparent.
+  3. *Box final numerical results:* Always box the integer atomic number and corresponding stable nuclide.
+- **Full-Marks Blueprint:**
+  1. State SEMF $B(A,Z)$ and convert to atomic mass $M(A,Z)$.
+  2. Set $\delta = 0$ for odd $A$.
+  3. Differentiate $\frac{\partial M}{\partial Z} = 0$ and simplify.
+  4. Substitute numerical values step-by-step ($A^{2/3}$, correction ratio, denominator sum).
+  5. State final integer $Z_0 = 52$ and element symbol.
+- **Next-Attempt Drill (5 Min):** Re-derive $Z_0$ for odd $A$ and compute $Z_0$ for $A = 27$ ($a_c = 0.72$, $a_a = 23.2$) within 4 minutes.
+
+---
+
+```json
+{"status":"rated","paper":"PHY-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

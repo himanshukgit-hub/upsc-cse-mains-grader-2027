@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `No` (Text is fully legible).
+- **Gate 2 (Question Available):** `No` (Question is fully specified in the prompt).
+- **Gate 3 (Complete Submission):** `3a: Yes` (Prompt states complete submission), `3b: Yes` (Candidate answer provided).
+- **Gate 4 (Topic Match):** Asked = `Boundaries of Hesselbach's triangle and differentiation between Direct and Indirect Inguinal Hernias` | Answer = `Boundaries of Hesselbach's triangle and its floor` | Match = `Yes` (Partial candidate answer; covers boundaries thoroughly but omits the direct vs. indirect hernia differentiation sub-part).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Paper I, Section A (Human Anatomy)
+- **Topic:** Inguinal Region Applied Anatomy & Hernias
+- **Marks & Word Limit:** 10 Marks / 150 Words
+- **Directive:** Describe boundaries & differentiate
+- **Sub-Parts:** (1) Boundaries and floor of Hesselbach's triangle, (2) Differentiation between Direct and Indirect Inguinal Hernias.
+- **Audit:** The candidate provides a pristine, anatomically accurate description of Hesselbach's triangle boundaries (Medial: rectus abdominis lateral border; Lateral: inferior epigastric vessels; Inferior: inguinal ligament) and floor (transversalis fascia + conjoint tendon). However, **Sub-Part 2 (differentiation between Direct and Indirect Inguinal Hernias) is entirely omitted**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Capped)*
+- **Breakdown:** 
+  - Boundaries & Floor (Anatomical Accuracy): `3.0 / 5.0`
+  - Hernia Differentiation (Sub-Part 2): `0.5 / 5.0` (Omitted)
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` (Omitted the direct vs. indirect hernia differentiation entirely)
+  - `[Missing Diagram / Flowchart]` (No ASCII schematic of Hesselbach's triangle or internal/deep rings)
+  - `[Missing Differential / Required Diagram]` (Capped due to missing structural hernia comparison)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Boundaries (Accuracy):** Excellent anatomical precision. Naming linea semilunaris / lateral margin of rectus abdominis (medial), inferior epigastric vessels (lateral), and inguinal ligament (inferior base) reflects high-yield textbook standard.
+- **Omitted Sub-Part Analysis:** The prompt explicitly asks to "differentiate between Direct and Indirect Inguinal Hernias". The candidate stops abruptly after describing the triangle, missing:
+  - Direct hernia: Acquires its sac by herniating *through* Hesselbach's triangle (medial to inferior epigastric vessels, reducible, less prone to strangulation, older men).
+  - Indirect hernia: Herniates *lateral* to inferior epigastric vessels through the deep inguinal ring into the inguinal canal (congenital sac via processus vaginalis, common in young males, high risk of strangulation into scrotum).
+- **Hard Guardrail Applied:** Under Rule 2 (`[Omitted Sub-Part]`), skipping any explicit sub-part hard-caps the score at `≤ 4.0 / 10`. Even though the anatomical boundaries are written with textbook clarity, the missing second half prevents any score above `3.5`.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **The Hernia Relation:** Direct hernias push *forward* through the floor of Hesselbach's triangle; indirect hernias travel *obliquely* down the inguinal canal parallel to the spermatic cord.
+2. **Deep Ring Relation:** Indirect hernia exits deep inguinal ring lateral to inferior epigastric artery; direct hernia does not enter the deep ring.
+3. **Coverings:** Direct hernia coverings = external spermatic fascia, cremasteric fascia, fascia transversalis; Indirect hernia coverings = internal spermatic fascia, cremasteric fascia, external spermatic fascia (plus peritoneum & tunica vaginalis if congenital).
+4. **Labelled Schematic:** A simple ASCII box showing rectus abdominis, inferior epigastric vessels, and inguinal ligament with arrows for Direct (through floor) vs. Indirect (lateral to vessels) would instantly secure Topper-tier credit.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always scan the question for compound directives (*"Describe X AND Differentiate Y"*). Never leave a sub-part blank.
+  2. Add a quick 4-column comparison table for Direct vs. Indirect Hernias (Relation to epigastric vessels, age of onset, neck of sac, risk of strangulation).
+  3. Include a 30-second schematic of the anterior abdominal wall posterior view.
+- **Topper Skeleton:**
+  - *Heading 1: Hesselbach's Triangle Boundaries* (Medial, Lateral, Inferior, Floor).
+  - *Heading 2: Anatomical Relevance* (Site of direct hernia protrusion).
+  - *Heading 3: Comparative Differentiation Table* (Basis | Direct Hernia | Indirect Hernia).
+- **Next-Attempt Drill (5 Min):** Write out the boundaries of Hesselbach's triangle and draw a comparative matrix for inguinal hernias from memory without looking at notes.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+
+```json
+{"status":"rated","paper":"MED-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

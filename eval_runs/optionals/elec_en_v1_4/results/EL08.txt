@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text candidate response (`Pass`).
+2. **Question Available:** Prompt contains candidate answer and question details (`Pass`).
+3. **Complete Submission:** Prompt explicitly states: `"This is the complete submission."` (`3a: Yes`).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked: LCC-HVDC vs VSC-HVDC comparison (Reactive Power, Fault Ride-Through, SCR, Indian Applications).
+   - Answer: Discusses VSC-HVDC (IGBT, MMC, independent $P/Q$, black-start, offshore wind, harmonic filters/footprint, bidirectional power flow).
+   - `Asked=[LCC vs VSC HVDC Comparison] | Answer=[VSC-HVDC Advantages & Operating Principles] | Match=[Yes]`
+   - Guardrail Check: The candidate provides relevant engineering facts about VSC-HVDC but completely **omits LCC-HVDC** and several requested comparative dimensions (SCR/grid strength, specific fault ride-through mechanics, and explicit Indian grid LCC/VSC corridors). This triggers **Guardrail #2 (Omitted Sub-Part / Comparative Vector Missing)** and **Guardrail #4 (Directive Misread / One-Sided Comparison)**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** ELEC Paper II, Section B (`Power Systems: Analysis & Control / HVDC`).
+- **Topic:** High Voltage Direct Current (HVDC) Transmission — LCC vs VSC Technologies.
+- **Marks:** 15M.
+- **Directive:** Critically compare (LCC and VSC) across four specific parameters: reactive power, fault ride-through, grid strength (Short Circuit Ratio - SCR), and Indian grid applications.
+- **Sub-Parts / Dimensions Missing:** LCC operational mechanics (thyristor-based, reactive power consumption $Q \approx 0.5 P$, required filters/SVC, high SCR requirement $\ge 3.0$, commutation failure vulnerability) and Indian grid LCC vs VSC examples (e.g., Raigarh-Pugalur LCC vs Pugalur-Trichur VSC).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 15` (Tier 2: Major Step Gap / One-Sided Comparison).
+- **Breakdown:** 
+  - VSC-HVDC Principles & MMC Architecture: `3.0 / 5.0`
+  - Comparative Vectors (Reactive Power, Fault Ride-Through, SCR, Indian Grid): `3.5 / 10.0` (VSC side correctly detailed, but LCC side entirely omitted).
+- **Tags:** `[Omitted Sub-Part]`, `[Directive Misread / One-Sided Compare]`, `[Missing Comparative LCC Analysis]`.
+
+---
+
+### 3. Step-by-Step Verification
+- **VSC Principles:** Correctly identifies IGBT-based Modular Multilevel Converter (MMC), independent active/reactive ($P/Q$) control, black-start, and offshore wind integration.
+- **Omissions & Errors in Answer:** 
+  1. *One-Sided:* Completely ignores LCC (Line-Commutated Converter) thyristor technology, current-source converter (CSC) operation, and constant current control.
+  2. *Technical Slip:* Claims VSC-HVDC "eliminates harmonic filters"—while MMC topologies significantly reduce low-order harmonics, AC side filtering (and DC side smoothing/filtering) is still required, albeit much smaller than LCC.
+  3. *Missing Comparative Metrics:* No discussion of Short Circuit Ratio (SCR < 2 for weak grids where VSC excels vs SCR > 3 required for LCC), AC fault commutation failure (severe in LCC, absent in VSC), or reactive power consumption ($Q$ imported by LCC vs $Q$ independently generated/consumed by VSC).
+
+---
+
+### 4. Exact Derivation & Expected Structure (Topper Standard for 15M)
+To score `13.5–15.0 / 15`, a candidate must systematically contrast both technologies:
+1. **Converter Topology & Power Reversal:**
+   - **LCC:** Thyristor-based (6-pulse or 12-pulse bridges). Power reversal achieved by reversing DC voltage polarity while keeping current direction constant.
+   - **VSC:** IGBT/GTO-based (Two-level, Three-level, or MMC). Power reversal achieved by reversing current direction while keeping DC voltage polarity constant (ideal for multi-terminal DC grids).
+2. **Reactive Power & Filtering:**
+   - **LCC:** Consumes reactive power ($Q \approx 0.5 P$), requiring large capacitor banks, AC harmonic filters (5th, 7th, 11th, 13th), and static var compensators (SVC).
+   - **VSC:** Independent 4-quadrant $P-Q$ control; can act as a STATCOM supporting AC grid voltage independently; requires minimal high-frequency AC filters due to MMC staircase waveform.
+3. **Grid Strength (SCR) & Fault Ride-Through:**
+   - **LCC:** Requires a strong AC grid ($\text{SCR} \ge 3.0$); highly vulnerable to AC system faults causing commutation failure; requires recovery controls.
+   - **VSC:** Operates reliably in weak AC grids or isolated networks ($\text{SCR} < 2.0$ or even passive networks); offers superior low-voltage ride-through (LVRT) via reactive current injection.
+4. **Indian Grid Applications:**
+   - **LCC-HVDC:** Deployed for bulk, long-distance point-to-point power transfer (e.g., $\pm 800\text{ kV}$ UHVDC North-East to Agra, Raigarh-Pugalur).
+   - **VSC-HVDC:** Deployed for urban power injection, weak grid stabilization, and black-start / offshore integration (e.g., $\pm 320\text{ kV}$ Pugalur-Trichur VSC link).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never write a one-sided essay:* When a directive asks to "critically compare" A and B, structure the answer with a comparative table or alternating dual-column technical points covering both LCC and VSC.
+  2. *Correct absolute statements:* Avoid claiming VSC "completely eliminates" harmonic filters or older technologies (LCC remains cost-effective for multi-gigawatt point-to-point bulk power).
+  3. *Integrate Grid Metrics:* Explicitly reference SCR thresholds ($\text{SCR} \ge 3$ for LCC vs $\text{SCR} < 2$ for VSC) and commutation failure immunity.
+- **Blueprint for 15M HVDC Question:**
+  - *Introduction (2M):* Define LCC (CSC) vs VSC (MMC) fundamental principles.
+  - *Comparative Body (8M):* Systematic breakdown under Reactive Power, SCR, Fault Ride-Through, and Harmonics/Footprint.
+  - *Indian Grid Context (3M):* Cite Raigarh-Pugalur ($\pm 800\text{ kV}$ LCC) vs Pugalur-Trichur ($\pm 320\text{ kV}$ VSC).
+  - *Conclusion (2M):* Hybrid HVDC grid evolution summary.
+- **5-Min Drill:** Draw the schematic differences between a 12-pulse thyristor bridge (LCC) and a modular multilevel converter arm with submodules (VSC-MMC). List 4 key operational differences in a tabular format.
+
+---
+JSON Math Check: Final_Score=6.5, Max=15 -> target_r=(6.5/15)*4 = 1.733
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.73},{"criterion":"accuracy","weight":20,"rating":1.73},{"criterion":"analysis","weight":25,"rating":1.73},{"criterion":"evidence","weight":15,"rating":1.73},{"criterion":"clarity","weight":10,"rating":1.73},{"criterion":"synthesis","weight":5,"rating":1.73}]}
+```

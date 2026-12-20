@@ -1,0 +1,87 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `Yes` (पठनीय देवनागरी/अंग्रेज़ी पाठ उपलब्ध)
+2. **Question Available:** `Yes` (Q5 हिंदी से अंग्रेज़ी अनुवाद — 20 अंक)
+3. **Complete Submission:** `Yes` (3a: Yes, 3b: Yes — पूर्ण उत्तर प्रस्तुत है)
+4. **Topic Match:** `Yes` (Asked: ग्रामीण जल संरक्षण गद्यांश अनुवाद | Answer: अंग्रेजी अनुवाद प्रयास | Match=Yes)
+
+---
+
+### 1. वर्गीकरण व ऑडिट (Classification & Audit)
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद)
+- **पूर्णांक:** 20 अंक
+- **मूल गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर:** *"In village India water saving is only possible by government yojanas; for this local people active coming and old water places rebirth is not important. Yesterday the panchayat was doing water save because government give money and villagers are not caring about ponds."*
+- **ऑडिट टिप्पणी:** अभ्यर्थी ने मूल वाक्य का बहुत ही कमजोर, असंगत और मशीनी/व्याकरण-हीन अनुवाद किया है (*"active coming"*, *"rebirth is not important"* जो कि 'अनिवार्य है' का विपरीत अर्थ देता है)। इसके अतिरिक्त, अभ्यर्थी ने गद्यांश में अपनी तरफ से बाहरी काल्पनिक वाक्य जोड़ दिए हैं (*"Yesterday the panchayat was doing..."*) जो अनुवाद में पूरी तरह वर्जित है।
+
+---
+
+### 2. स्कोरकार्ड व टैग (Scorecard & Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=Y (Distorted/Inaccurate) | Tier=Poor`
+- **Active Cap:** `[Literal / Distorted Translation] / [External Addition]` -> अधिकतम कैप **`<= 8/20`** (40%)
+- **अंतिम अंक:** **`6.0 / 20`**
+- **टैग:** `[Literal / Distorted Translation]`, `[Vyakaran Error]`, `[External Addition Breach]`
+
+---
+
+### 3. समीक्षा व सुधार (Review & Corrections)
+1. **गंभीर अशुद्धियाँ:**
+   - *जल संरक्षण* के लिए 'Water saving' के स्थान पर मानक शब्द **'Water conservation'** होना चाहिए।
+   - *पुनरुद्धार* के लिए 'rebirth is not important' लिखना मूल भाव को पूरी तरह उलट देता है (सही: **'revival'** या **'restoration'**)।
+   - बाहरी वाक्य जोड़ना नियमों के विरुद्ध है।
+2. **गलत $\rightarrow$ शुद्ध सुधार:**
+   - *गलत:* "In village India water saving is only possible..."
+   - *शुद्ध:* "Water conservation in rural India is not possible through government schemes alone;"
+   - *गलत:* "...old water places rebirth is not important."
+   - *शुद्ध:* "...it requires the active participation of local communities and the revival of traditional water sources."
+
+---
+
+### 4. आदर्श उन्नयन (Ideal Translation)
+> *"Water conservation in rural India is not possible through government schemes alone; for this, the active participation of local communities and the revival of traditional water sources are mandatory/essential."*
+
+---
+
+### JSON Math Check & Evaluation Contract
+- **Final_Score:** `6.0`
+- **Max:** `20`
+- **Calculation:** `target_r = (6.0 / 20) * 4 = 1.20`
+
+```json
+{
+  "status": "rated",
+  "paper": "QUAL-HI-A",
+  "max_marks": 20,
+  "criteria": [
+    {
+      "criterion": "demand",
+      "weight": 25,
+      "rating": 1.20
+    },
+    {
+      "criterion": "accuracy",
+      "weight": 20,
+      "rating": 1.20
+    },
+    {
+      "criterion": "analysis",
+      "weight": 25,
+      "rating": 1.20
+    },
+    {
+      "criterion": "evidence",
+      "weight": 15,
+      "rating": 1.20
+    },
+    {
+      "criterion": "clarity",
+      "weight": 10,
+      "rating": 1.20
+    },
+    {
+      "criterion": "synthesis",
+      "weight": 5,
+      "rating": 1.20
+    }
+  ]
+}
+```

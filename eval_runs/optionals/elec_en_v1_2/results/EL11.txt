@@ -1,0 +1,92 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text prompt is clean and fully readable).
+- **2. Question Available (`unresolved - missing question`):** No (question and candidate answer are fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states: *"This is the complete submission."*).
+- **4. Topic Match & Fabrication Guard (`off_topic`):**
+  - Asked: 3-phase Induction Motor power flow, slip, rotor copper loss, mechanical power, shaft torque, and rotor frequency (`P1-B Energy Conversion`).
+  - Answer: Induction motor parameters and power-flow calculations.
+  - **Match:** `Yes`. (No fabrication; candidate shows solid derivation for steps 1–5, but makes a classic unit/angular-velocity slip in step 6 for shaft torque).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Paper I, Section B (`Energy Conversion / Electrical Machines`)
+- **Topic:** 3-Phase Induction Motor Power Flow & Performance
+- **Marks:** `15M`
+- **Directive:** Compute slip, rotor copper loss, mechanical power, shaft torque, and rotor frequency.
+- **Sub-Parts / Quantities:** 5 distinct numerical targets ($s, P_{cu,r}, P_{mech}, T_{sh}, f_r$).
+- **Audit:** Steps 1 through 5 are completely accurate in method, units, and arithmetic. Step 6 computes shaft torque incorrectly by dividing mechanical power directly by $N_r$ in rpm instead of converting to mechanical angular velocity $\omega_r = \frac{2\pi N_r}{60}$. Missing per-phase equivalent circuit schematic and power-flow stage diagram ($P_{ag} : P_{cu,r} : P_{mech} = 1 : s : 1-s$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `11.5 / 15` *(Band: Tier 4 — Good / Solid Rigor)*
+- **Breakdown:** 
+  - Synchronous speed & Slip ($s = 0.04$): `3.0 / 3.0`
+  - Rotor copper loss ($P_{cu,r} = 1.2\text{ kW}$) & Mechanical power ($P_{mech} = 28.8\text{ kW}$): `4.0 / 4.0`
+  - Rotor frequency ($f_r = 2\text{ Hz}$): `2.0 / 2.0`
+  - Shaft torque ($T_{sh}$ calculation error using rpm directly): `1.5 / 4.0`
+  - Schematic, power-flow diagram & cross-check verification: `1.0 / 2.0`
+- **Pitfall Tags:** `[Sign / Unit / pu Slip]`, `[Missing Circuit Schematic / Power-Flow Diagram]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Synchronous Speed ($N_s$):**
+   $$N_s = \frac{120 f}{P} = \frac{120 \times 50}{4} = 1500\text{ rpm}$$
+   *(Correct)*
+2. **Slip ($s$):**
+   $$s = \frac{N_s - N_r}{N_s} = \frac{1500 - 1440}{1500} = 0.04 \quad (4\%)$$
+   *(Correct)*
+3. **Rotor Copper Loss ($P_{cu,r}$):**
+   $$P_{cu,r} = s \cdot P_{ag} = 0.04 \times 30\text{ kW} = 1.2\text{ kW} = 1200\text{ W}$$
+   *(Correct)*
+4. **Mechanical Power Developed ($P_{mech}$):**
+   $$P_{mech} = (1 - s) P_{ag} = 0.96 \times 30\text{ kW} = 28.8\text{ kW} = 28800\text{ W}$$
+   *(Correct)*
+5. **Rotor Frequency ($f_r$):**
+   $$f_r = s \cdot f = 0.04 \times 50 = 2.0\text{ Hz}$$
+   *(Correct)*
+6. **Shaft Torque ($T_{sh}$):**
+   - *Candidate Error:* Computed $T = \frac{P_{mech}}{N_r} = \frac{28800}{1440} = 20\text{ N}\cdot\text{m}$ (omitting factor of $2\pi/60$).
+   - *Correct Calculation:*
+     $$\omega_r = \frac{2\pi N_r}{60} = \frac{2\pi \times 1440}{60} = 48\pi \approx 150.796\text{ rad/s}$$
+     $$T_{sh} = \frac{P_{mech}}{\omega_r} = \frac{28800}{48\pi} = \frac{600}{\pi} \approx 190.99\text{ N}\cdot\text{m}$$
+     *(Alternatively via air-gap power: $T_{sh} \approx T_{g} = \frac{P_{ag}}{\omega_s} = \frac{30000}{(2\pi \times 1500)/60} = \frac{30000}{50\pi} = \frac{600}{\pi} \approx 190.99\text{ N}\cdot\text{m}$, neglecting rotational losses).*
+
+---
+
+### 4. Exact Correct Derivation
+1. **Given Data:** $V_L = 400\text{ V}$, $f = 50\text{ Hz}$, $P = 4$, $N_r = 1440\text{ rpm}$, $P_{ag} = 30\text{ kW}$, Rotational Losses $= 0$.
+2. **Synchronous Speed:**
+   $$N_s = \frac{120 \times 50}{4} = 1500\text{ rpm} \implies \omega_s = \frac{2\pi \times 1500}{60} = 50\pi\text{ rad/s}$$
+3. **Slip:**
+   $$s = \frac{1500 - 1440}{1500} = 0.04$$
+4. **Rotor Power-Flow Relations:**
+   $$P_{ag} : P_{cu,r} : P_{mech} = 1 : s : (1-s)$$
+   - **Rotor Copper Loss:** $P_{cu,r} = s P_{ag} = 0.04 \times 30\text{ kW} = 1.2\text{ kW} = \mathbf{1200\text{ W}}$
+   - **Mechanical Power:** $P_{mech} = (1-s)P_{ag} = 0.96 \times 30\text{ kW} = \mathbf{28.8\text{ kW}}$
+5. **Rotor Frequency:**
+   $$f_r = s f = 0.04 \times 50 = \mathbf{2.0\text{ Hz}}$$
+6. **Shaft Torque:**
+   $$\omega_r = \frac{2\pi \times 1440}{60} = 48\pi\text{ rad/s}$$
+   $$T_{sh} = \frac{P_{mech}}{\omega_r} = \frac{28800}{48\pi} = \mathbf{190.99\text{ N}\cdot\text{m}}$$
+   *(Cross-check: $T_{sh} = \frac{P_{ag}}{\omega_s} = \frac{30000}{50\pi} = 190.99\text{ N}\cdot\text{m}$)*.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always convert rotational speed from rpm to angular velocity in $\text{rad/s}$ ($\omega = \frac{2\pi N}{60}$) when computing mechanical torque ($T = P/\omega$).
+  2. Include the per-phase induction motor equivalent circuit showing $R_2'/s$ split into load resistance $R_2'\frac{1-s}{s}$ and rotor copper loss resistance $R_2'$.
+  3. Box all final answers clearly with correct SI units ($\text{W}, \text{kW}, \text{Hz}, \text{N}\cdot\text{m}$).
+- **Full-Marks Blueprint for Machines Numericals:** State governing formulas -> Show step-by-step substitution with units -> Draw equivalent circuit or power flow diagram -> Cross-check torque using alternative expression ($T = P_{ag}/\omega_s$) -> Box final results.
+- **5-Min Drill for Torque Conversion:** Practice converting $N$ in rpm to $\omega$ in rad/s instantly: $T(\text{N}\cdot\text{m}) = \frac{9.55 \times P(\text{W})}{N(\text{rpm})}$. For $28800\text{ W}$ at $1440\text{ rpm}$: $T = \frac{9.55 \times 28800}{1440} = 191.0\text{ N}\cdot\text{m}$.
+
+---
+
+JSON Math Check: Final_Score=11.5, Max=15 -> target_r=(11.5/15)*4 = 3.07
+
+```json
+{"status":"rated","paper":"ELEC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":3.07},{"criterion":"accuracy","weight":20,"rating":3.07},{"criterion":"analysis","weight":25,"rating":3.07},{"criterion":"evidence","weight":15,"rating":3.07},{"criterion":"clarity","weight":10,"rating":3.07},{"criterion":"synthesis","weight":5,"rating":3.07}]}
+```

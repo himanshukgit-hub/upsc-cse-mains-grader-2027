@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness / Illegibility (`3a`):** `No` (Candidate answer is cleanly transcribed text).
+- **Question Available (`3b`):** `Yes` (Question and candidate answer are fully provided).
+- **Complete Submission:** `Yes` (Prompt explicitly states: *"This is the complete submission."*).
+- **Topic Match & Fabrication Guard (`Match=Yes`):** The candidate attempts an R134a VCRS performance and Carnot COP comparison (Paper II, Section B: RAC). Topic is a direct match (`Match=Yes`).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper II, Section B (Refrigeration & Air-Conditioning).
+- **Topic:** Vapour-Compression Refrigeration System (VCRS) Cycle Performance & Carnot Comparison.
+- **Marks:** `15M`
+- **Sub-Parts:** 
+  1. Sketch $p\text{--}h$ diagram.
+  2. Compute refrigerant mass flow rate ($\dot{m}$).
+  3. Compute compressor power ($W_c$).
+  4. Compute $COP_R$.
+  5. Compare against Carnot COP.
+- **Audit:** The candidate computes mass flow rate, compressor power, and $COP_R$ accurately, but **omits the requested $p\text{--}h$ diagram sketch** and **completely omits the Carnot COP comparison sub-part**.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 15` (Band: Tier 2 / Omitted Sub-Part & Missing Diagram Hard-Override Clamp: **CEILING `<=7.5/15`**).
+- **Breakdown:** 
+  - Setup & Flow Rate / Power Calculation: `4.0 / 6.0`
+  - $COP_R$ Computation: `2.0 / 3.0`
+  - $p\text{--}h$ Diagram & Carnot Comparison (Omitted): `1.0 / 6.0`
+- **Tags:** `[Omitted Sub-Part]`, `[Missing p-h Diagram]`
+
+---
+
+### 3. Step-by-Step Verification
+1. **Cooling Capacity Conversion:** $5\text{ TR} = 5 \times 3.5167 = 17.5835\text{ kW}$ (Correct).
+2. **Refrigerating Effect ($RE$):** $h_1 - h_4 = 392 - 242 = 150\text{ kJ/kg}$ (Correct).
+3. **Mass Flow Rate ($\dot{m}$):** $\dot{m} = \frac{17.5835}{150} = 0.1172\text{ kg/s}$ (Correct).
+4. **Compressor Power ($W_c$):** $W_c = 0.1172 \times (427 - 392) = 0.1172 \times 35 = 4.102\text{ kW}$ (Correct).
+5. **Coefficient of Performance ($COP_R$):** $COP_R = \frac{150}{35} = 4.286$ (Correct).
+6. **Missing Elements:**
+   - No $p\text{--}h$ diagram sketched with states `1-2-3-4`.
+   - No Carnot COP computation ($T_{\text{evap}} = -10^\circ\text{C} = 263.15\text{ K}$, $T_{\text{cond}} = 40^\circ\text{C} = 313.15\text{ K}$, $COP_{\text{Carnot}} = \frac{263.15}{313.15 - 263.15} = 5.263$) and comparison discussion.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full credit (`13.5–15/15`), the candidate must include:
+1. **$p\text{--}h$ Diagram:** A vapor-compression dome plot showing constant pressure lines ($p_{\text{cond}}, p_{\text{evap}}$), isentropic compression ($1 \rightarrow 2$), constant pressure condensation ($2 \rightarrow 3$), and isenthalpic expansion ($3 \rightarrow 4$, vertical line $h_3 = h_4$).
+2. **Carnot COP Comparison:**
+   $$T_L = -10^\circ\text{C} = 263.15\text{ K}, \quad T_H = 40^\circ\text{C} = 313.15\text{ K}$$
+   $$COP_{\text{Carnot}} = \frac{T_L}{T_H - T_L} = \frac{263.15}{313.15 - 263.15} = \frac{263.15}{50} = 5.263$$
+   *Comparison:* Actual VCRS $COP_R = 4.286$ is lower than Carnot $COP_{\text{Carnot}} = 5.263$ due to irreversibilities such as valve throttling (isenthalpic expansion loss), superheating/subcooling losses, and non-isentropic compressor efficiency.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always sketch requested cycles ($p\text{--}h$ or $T\text{--}s$) clearly labeling state points 1, 2, 3, 4.
+  2. Never skip comparative sub-parts (like Carnot COP vs Actual COP).
+  3. Include absolute temperature conversions (`K`) when calculating Carnot limits.
+- **Blueprint:** Cooling load conversion ($\text{TR} \rightarrow \text{kW}$) $\rightarrow$ State enthalpies $\rightarrow$ Mass flow $\rightarrow$ Work input $\rightarrow$ $COP$ $\rightarrow$ Carnot bound check.
+- **5-Min Drill:** Compute $COP_{\text{Carnot}}$ for $-20^\circ\nolinebreak\text{C}$ evaporation and $+50^\circ\nolinebreak\text{C}$ condensation, and sketch the corresponding $p\text{--}h$ loop showing the throttling flash loss area.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.867 (applied across all 6 criteria).
+
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.87},{"criterion":"accuracy","weight":20,"rating":1.87},{"criterion":"analysis","weight":25,"rating":1.87},{"criterion":"evidence","weight":15,"rating":1.87},{"criterion":"clarity","weight":10,"rating":1.87},{"criterion":"synthesis","weight":5,"rating":1.87}]}
+```

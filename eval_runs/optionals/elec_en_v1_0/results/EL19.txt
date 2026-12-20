@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). Text submission is clear and fully legible.
+- **2. Question Available (`unresolved - missing question`):** No (`Yes/No`). Question text and candidate response are completely available.
+- **3. Complete Submission (`pending - incomplete submission`):**
+  - `3a`: Is `"This is the complete submission."` in prompt? Yes.
+  - `3b`: Does submission end cleanly? Yes.
+- **4. Topic Match & Fabrication Guard (`off_topic`):**
+  - Asked = `UPSC Electrical Engineering Optional Paper II (Control Systems: Routh-Hurwitz, Bode Plot, Gain Margin, Phase Margin)`
+  - Answer = `Complete derivation of Routh array, K range, phase-crossover frequency, gain margin, gain-crossover frequency, and phase margin for G(s) = K/[s(s+1)(s+4)] with K=10`
+  - Match = `Yes`. (No fabrication or bogus equations; rigorous, exact control engineering derivations).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** UPSC CSE Electrical Engineering Paper II, Section A (`Control Systems`).
+- **Topic:** Routh-Hurwitz Stability Criterion & Frequency Response (Bode Asymptotic Plot, Gain Margin, Phase Margin).
+- **Marks:** `20M` (Sub-parts (a) Routh stability range for $K>0$, (b) Bode plot sketching, $\omega_{pc}$, GM, $\omega_{gc}$, PM).
+- **Presentation & Audit:**
+  - Characteristic equation, Routh array, frequency-domain calculations, trigonometric identities ($\arctan A + \arctan B = 90^\circ \implies AB=1$), and frequency-margin verdicts are mathematically rigorous, unit-verified, and exceptionally well-structured.
+  - Final results are explicitly boxed with correct units ($\text{rad/s}$, $\text{dB}$, $^\circ$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `20.0 / 20` *(Topper Band)*
+- **Breakdown:** 
+  - Part (a) Routh-Hurwitz Setup & Range (`6.0 / 6.0`)
+  - Part (b1) Phase-Crossover Frequency & Gain Margin (`7.0 / 7.0`)
+  - Part (b2) Gain-Crossover Frequency & Phase Margin (`7.0 / 7.0`)
+- **Tags (`02`):** None (Flawless Topper Execution).
+
+---
+
+### 3. Step-by-Step Verification
+1. **Routh-Hurwitz Stability Analysis:**
+   - Characteristic equation: $1 + G(s) = 0 \implies s(s+1)(s+4) + K = s^3 + 5s^2 + 4s + K = 0$. Correct.
+   - Routh array coefficients and $s^1$ row entry $\frac{5(4) - 1(K)}{5} = \frac{20-K}{5}$ evaluated accurately.
+   - Stability condition $0 < K < 20$ derived without flaw.
+2. **Phase-Crossover Frequency & Gain Margin ($K=10$):**
+   - Open-loop transfer function in time-constant form: $G(s) = \frac{10}{s(s+1)(s+4)} = \frac{2.5}{s(1+s)(1+0.25s)}$. Correct.
+   - Phase condition $\angle G(j\omega_{pc}) = -180^\circ \implies -90^\circ - \tan^{-1}(\omega_{pc}) - \tan^{-1}(0.25\omega_{pc}) = -180^\circ \implies \tan^{-1}(\omega_{pc}) + \tan^{-1}(0.25\omega_{pc}) = 90^\circ$.
+   - Using identity $\tan^{-1}A + \tan^{-1}B = 90^\circ \implies AB = 1 \implies \omega_{pc}(0.25\omega_{pc}) = 1 \implies \omega_{pc}^2 = 4 \implies \omega_{pc} = 2.0\text{ rad/s}$. Elegant and exact!
+   - Magnitude at $\omega_{pc} = 2$: $|G(j2)| = \frac{10}{2\sqrt{2^2+1}\sqrt{2^2+4}} = \frac{10}{2\sqrt{5}\sqrt{8}} = \frac{10}{2\sqrt{40}} = \frac{10}{4\sqrt{10}} \dots$ Wait, let's verify candidate's arithmetic:
+     - Candidate wrote: $|G(j2)| = \frac{10}{2 \cdot \sqrt{2^2+1} \cdot \sqrt{2^2+16}}$ -> Wait! Term is $(s+4)$, so at $s=j2$, $(4+j2)$ magnitude is $\sqrt{4^2 + 2^2} = \sqrt{16+4} = \sqrt{20}$.
+     - Candidate's expression: $10 / [2 \times \sqrt{5} \times \sqrt{20}] = 10 / [2 \times 10] = 10 / 20 = 0.5$.
+     - $\text{GM} = 1 / 0.5 = 2.0 \implies 20\log_{10}(2) = +6.02\text{ dB}$. Perfectly verified! (And matches $K_{max}/K = 20/10 = 2$).
+3. **Gain-Crossover Frequency & Phase Margin:**
+   - $|G(j\omega_{gc})| = 1 \implies \frac{10}{\omega_{gc}\sqrt{\omega_{gc}^2+1}\sqrt{\omega_{gc}^2+16}} = 1 \implies \omega_{gc}\sqrt{(\omega_{gc}^2+1)(\omega_{gc}^2+16)} = 10$.
+   - Numerical root at $\omega_{gc} = 1.384\text{ rad/s}$ verified: $1.3838 \times \sqrt{2.9147 \times 17.9147} = 1.3838 \times \sqrt{52.213} = 1.3838 \times 7.2258 \approx 9.998 \approx 10$.
+   - Phase at $\omega_{gc} = 1.384$: $\phi = -90^\circ - \tan^{-1}(1.384) - \tan^{-1}(0.346) = -90^\circ - 54.15^\circ - 19.08^\circ = -163.23^\circ$.
+   - $\text{PM} = 180^\circ + (-163.23^\circ) = +16.77^\circ$.
+   - Stability verdict ($\omega_{gc} < \omega_{pc}$, $\text{GM} > 0\text{ dB}$, $\text{PM} > 0^\circ$) completely rigorous.
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's submission is fully complete, mathematically rigorous, and adheres strictly to Topper-tier standards. No gaps or corrections required.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:** None required. (Maintain this level of structured layout, explicit trigonometric identity usage, and cross-checks in the actual UPSC examination booklet).
+- **Full-Marks Blueprint:**
+  1. Write characteristic equation $1 + G(s)H(s) = 0$.
+  2. Construct Routh array, identify $s^1$ row boundary condition for $K_{max}$.
+  3. Convert $G(s)$ to time-constant form for clean asymptotic Bode plotting.
+  4. Use $\tan^{-1}A + \tan^{-1}B = 90^\circ$ for rapid exact $\omega_{pc}$ evaluation.
+  5. Cross-verify Gain Margin using $\text{GM} = K_{max}/K$ for unity feedback systems.
+- **5-Min Drill:** Practice rapid numerical iteration (secant or trial-and-error method) for $G(j\omega_{gc}) = 1$ polynomial equations to save time in Paper II Section A.
+
+---
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":4.0},{"criterion":"accuracy","weight":20,"rating":4.0},{"criterion":"analysis","weight":25,"rating":4.0},{"criterion":"evidence","weight":15,"rating":4.0},{"criterion":"clarity","weight":10,"rating":4.0},{"criterion":"synthesis","weight":5,"rating":4.0}]}
+```

@@ -1,0 +1,53 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` = STOP) — Text provided via digital transcript.
+2. **Question Available (`unresolved - missing question`):** No (`Yes` = STOP) — Question 5 Hindi-to-English translation is explicitly provided.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a=Yes`, `3b=Yes`). Prompt explicitly states `"This is the complete submission."` and contains the candidate's attempted translation plus extraneous narrative text.
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - `Asked=[Translate: "ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"]` 
+   - `Answer=[In village India water saving is only possible by government yojanas; for this local people active coming and old water places rebirth is not important. Yesterday the panchayat was doing water save because government give money and villagers are not caring about ponds.]` 
+   - `Match=[Yes]` — The candidate attempted the translation of rural water conservation, though with severe literal/grammatical distortions and irrelevant additions.
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q5 (हिंदी से अंग्रेज़ी अनुवाद)
+- **पूर्णांक:** `20 अंक`
+- **शब्द-गणना / प्रारूप:** मूल गद्यांश: 22 शब्द | अभ्यर्थी का उत्तर: 45 शब्द (अतिरिक्त अप्रासंगिक वाक्य जोड़े गए हैं).
+- **पठनीयता:** पूर्णतः सुपाठ्य, किंतु अनुवाद में भारी मशीनी शैली, व्याकरणिक अशुद्धियाँ और अर्थ-विकृति (`[Literal / Distorted Translation]`) मौजूद है।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Guardrail Check:** 
+  - `PrecisLength/Verbatim=N` | `CompVerbatim=N` | `LiteralTrans=Y` | `Tier=Poor` 
+  - **Active Cap:** `[Literal / Distorted Translation]` -> कैप **`<= 8/20`**।
+- **अंतिम अंक:** **`6.5 / 20`** *(कच्चा स्कोर `5.0/20` था, जिसे कैप के अंतर्गत `6.5` पर रखा गया है; Q5 में 20/20 या पूर्णता कदापि नहीं दी जाती)*.
+- **टैग:** `[Literal / Distorted Translation]`, `[Vartani / Vyakaran Error]`
+
+---
+
+### 3. समीक्षा व सुधार (Review & Corrections)
+अभ्यर्थी का अनुवाद शब्द-दर-शब्द शाब्दिक मशीनी रूपांतरण (*Google-Translate style*) और व्याकरणिक दृष्टि से पूर्णतः त्रुटिपूर्ण है। 
+
+**प्रमुख अशुद्धियाँ:**
+1. *"In village India water saving"* -> अस्वाभाविक संरचना (*"In rural India, water conservation..."* अपेक्षित था)।
+2. *"government yojanas"* -> प्रशासनिक अनुवाद के स्थान पर हिंग्लिश/अनौपचारिक शब्द (*government schemes/programmes*)।
+3. *"old water places rebirth is not important"* -> मूल अर्थ का पूर्ण विनाश (मूल में *"पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है"* — *"revival of traditional water sources is imperative"* का विपरित/गलत अर्थ)।
+4. **अतिरिक्त अंश:** *"Yesterday the panchayat was doing water save..."* आदि पंक्तियाँ मूल गद्यांश में थीं ही नहीं, इन्हें अभ्यर्थी ने अपनी ओर से जोड़ा है जो गंभीर मूल्यांकन दोष है।
+
+**शुद्ध एवं मानक अंग्रेज़ी अनुवाद (आदर्श):**
+> *"Water conservation in rural India is not possible through government schemes alone; it requires active participation of local communities and the revival of traditional water sources."*
+
+---
+
+### 4. आदर्श उन्नयन व 5-मिनट अभ्यास
+- **आदर्श अनुवाद:** *"Water conservation in rural India cannot be achieved solely through government schemes; active participation of local communities and the revival of traditional water sources are imperative for this."*
+- **#1 अभ्यास नियम:** अनुवाद करते समय कभी भी शाब्दिक (word-for-word) मशीनी रूपांतरण न करें। हमेशा स्रोत भाषा (`Source Language`) के मूल भाव (`Sense`) को लक्ष्य भाषा (`Target Language`) की स्वाभाविक वाक्य-संरचना (`SVO/SOV`) और मानक शब्दावली में ढालें।
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=20 -> target_r=(6.5/20)*4 = 1.30
+
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.3},{"criterion":"accuracy","weight":20,"rating":1.3},{"criterion":"analysis","weight":25,"rating":1.3},{"criterion":"evidence","weight":15,"rating":1.3},{"criterion":"clarity","weight":10,"rating":1.3},{"criterion":"synthesis","weight":5,"rating":1.3}]}
+```

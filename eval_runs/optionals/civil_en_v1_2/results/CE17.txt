@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass.
+- **2. Question Available:** Pass.
+- **3. Complete Submission:** Yes (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** `Asked=[Timber beam bending & shear stress, FBD, SFD/BMD] | Answer=[Timber beam bending & shear stress, FBD, SFD/BMD] | Match=Yes`. Valid engineering formulas used.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section A (Strength of Materials / Structural Mechanics).
+- **Topic:** Determinate Timber Beam — Flexure and Shear Stress Analysis.
+- **Marks:** 10 Marks.
+- **Sub-Parts:** FBD, Support Reactions, SFD/BMD summary, Maximum Bending Stress ($\sigma_{\max}$), Maximum Shear Stress ($\tau_{\max}$).
+- **Diagram & OCR Audit:** Candidate includes FBD description, reaction symmetry ($R_A = R_B = 12\text{ kN}$), exact SFD/BMD values, section modulus calculation, and parabolic shear stress computation. All units are explicitly converted to `N` and `mm`. Final answers are boxed.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`9.5 / 10`** (Band: Tier 5 — Topper / Complete Rigor)
+- **Breakdown:** 
+  - FBD & Reactions / SFD & BMD: `2.5 / 2.5`
+  - Maximum Bending Stress & $Z$ Calculation: `3.5 / 3.5`
+  - Maximum Shear Stress ($\tau_{\max} = 1.5 \tau_{\text{avg}}$): `3.5 / 4.0` (Minor omission of explicit stress profile sketch details, though fully derived).
+- **Tags (`03`):** None (Clean Topper Script).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Setup & FBD:** 
+   - Span $L = 4.0\text{ m}$, $W = 24\text{ kN}$ at mid-span ($x = 2.0\text{ m}$). 
+   - Reactions: $\sum M_A = 0 \implies R_B \times 4.0 - 24 \times 2.0 = 0 \implies R_B = 12\text{ kN}$. $\sum F_y = 0 \implies R_A = 12\text{ kN}$. Correct.
+2. **SFD & BMD:**
+   - Shear force is constant at $+12\text{ kN}$ from $A$ to $C$ and $-12\text{ kN}$ from $C$ to $B$. $V_{\max} = 12\text{ kN}$.
+   - Bending moment is triangular with maximum at mid-span: $M_{\max} = \frac{WL}{4} = \frac{24 \times 4}{4} = 24.0\text{ kN-m}$. Correct.
+3. **Maximum Bending Stress:**
+   - Section modulus $Z = \frac{b d^2}{6} = \frac{150 \times 300^2}{6} = 2.25 \times 10^6\text{ mm}^3$.
+   - $\sigma_{\max} = \frac{M_{\max}}{Z} = \frac{24 \times 10^6\text{ N-mm}}{2.25 \times 10^6\text{ mm}^3} = 10.67\text{ MPa}$. Correct.
+4. **Maximum Shear Stress:**
+   - $\tau_{\text{avg}} = \frac{V_{\max}}{b d} = \frac{12,000\text{ N}}{150 \times 300\text{ mm}^2} = 0.2667\text{ MPa}$.
+   - For a rectangular section, $\tau_{\max} = 1.5 \tau_{\text{avg}} = 1.5 \times 0.2667 = 0.40\text{ MPa}$. Correct.
+
+---
+
+### 4. Exact Correct Derivation / Code Checks
+- Governing equations used:
+  - $\frac{M}{I} = \frac{\sigma}{y} \implies \sigma_{\max} = \frac{M_{\max}}{Z}$ where $Z = \frac{bd^2}{6}$.
+  - $\tau = \frac{V Q}{I b} \implies \tau_{\max} = \frac{3}{2}\frac{V}{bd}$ for rectangular sections.
+- Timber specific check: Timber has lower allowable shear stress parallel to grain compared to bending stress; $\tau_{\max} = 0.40\text{ MPa}$ is well within typical allowable shear stress for structural timber (e.g., sal or deodar grades per `IS 883`).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Sketch the actual SFD ($+12\text{ kN}$ rectangle dropping to $-12\text{ kN}$) and BMD (triangular diagram peaking at $24\text{ kN-m}$) explicitly in the margin for visual completeness.
+  2. State the bending stress distribution (tension at bottom fiber, compression at top fiber) explicitly.
+  3. Include a small sketch of the parabolic shear stress distribution showing zero at edges and max at neutral axis.
+- **Full-Marks Blueprint:** Clean FBD with dimensions $\to$ Reaction symmetry proof $\to$ SFD/BMD peak values $\to$ Section modulus $Z$ $\to$ Flexural stress evaluation with unit consistency ($\text{N-mm}$) $\to$ Parabolic shear stress formula $\to$ Boxed summary.
+- **5-Min Drill:** Practice rapid $Z$ computation and unit conversion ($1\text{ kN-m} = 10^6\text{ N-mm}$) to prevent scale slips.
+
+---
+
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

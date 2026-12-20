@@ -1,0 +1,72 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** Clean text submission (OCR/typed input). Subscripts ($T_1, T_2, T_3, T_4$, $r_p$) are distinct and correct.
+- **Question Available:** Yes, standard UPSC Mechanical Engineering Optional Paper II thermodynamics question on ideal Brayton cycle.
+- **Complete Submission:** `3a: Yes` (This is the complete submission), `3b: Yes` (Clean end with all calculated parameters and final boxed/listed answer).
+- **Topic Match & Fabrication Guard:** 
+  - `Asked = [Ideal Brayton gas turbine cycle: T-s and p-v diagrams, T2, T4, net specific work, work ratio, thermal efficiency]`
+  - `Answer = [State temperatures T2, T4, compressor/turbine work, net work, work ratio, thermal efficiency using isentropic air-standard relations]`
+  - `Match = Yes`
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper / Section:** Mechanical Engineering Paper II, Section A (Thermodynamics & Gas Power Cycles).
+- **Topic:** Ideal Air-Standard Brayton Gas Turbine Cycle.
+- **Marks:** 15 Marks.
+- **Directive:** Sketch ($p\text{–}v$ and $T\text{–}s$ diagrams) and Calculate ($T_2, T_4, w_{\text{net}}, \text{Work Ratio}, \eta_{\text{th}}$).
+- **Audit:** The candidate correctly computed all state temperatures ($T_2, T_4$), specific works, work ratio, and thermal efficiency with proper SI units. However, **the candidate completely omitted the explicitly requested $p\text{–}v$ and $T\text{–}s$ diagrams**. This triggers Guardrail #2 (Omitted Sub-Part / Requested Diagram).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`10.5 / 15`** *(Tier 4 Capped due to omitted diagrams)*
+- **Breakdown:** 
+  - Setup & Diagrams: `1.5 / 3.0` (Missing $p\text{–}v$ and $T\text{–}s$ cycle sketches)
+  - Governing Equations & Derivation: `5.5 / 6.0` (Exact isentropic relations & work equations)
+  - Numericals & Unit Consistency: `3.0 / 3.5` (Accurate arithmetic, proper use of $c_p$ and $\gamma$)
+  - Dimensionless & Sub-Part Check: `0.5 / 2.5` (Omitted diagram penalty; Carnot sanity check missing)
+- **Tags:** `[Omitted Sub-Part]`, `[Missing p-v / T-s Diagram]`, `[Dimensionless Omitted]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Isentropic Compression & Temperature $T_2$:**
+   - Governing relation: $\frac{T_2}{T_1} = r_p^{(\gamma-1)/\gamma} = 8^{0.285714} = 1.81145$.
+   - $T_2 = 300 \times 1.81145 = 543.43\text{ K}$. (Correct).
+   - $w_c = c_p(T_2 - T_1) = 1.005 \times (543.43 - 300) = 244.65\text{ kJ/kg}$. (Correct).
+2. **Isentropic Expansion & Temperature $T_4$:**
+   - Governing relation: $\frac{T_3}{T_4} = r_p^{(\gamma-1)/\gamma} \implies T_4 = \frac{T_3}{1.81145} = \frac{1200}{1.81145} = 662.45\text{ K}$. (Correct).
+   - $w_t = c_p(T_3 - T_4) = 1.005 \times (1200 - 662.45) = 540.23\text{ kJ/kg}$. (Correct).
+3. **Net Work, Work Ratio & Thermal Efficiency:**
+   - $w_{\text{net}} = w_t - w_c = 540.23 - 244.65 = 295.58\text{ kJ/kg}$. (Correct).
+   - $\text{Work Ratio} = \frac{w_{\text{net}}}{w_t} = \frac{295.58}{540.23} = 0.5471$. (Correct).
+   - $\eta_{\text{th}} = 1 - \frac{1}{r_p^{(\gamma-1)/\gamma}} = 1 - \frac{1}{8^{0.285714}} = 1 - \frac{1}{1.81145} = 0.44796 = 44.80\%$. (Correct).
+4. **Critical Omission:** The prompt explicitly asks to *"Sketch T-s and p-v diagrams"*. The candidate's response provides zero diagrams, resulting in a strict evaluation cap under Guardrail #2 / #4.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+To achieve Topper marks (`13.5–15.0 / 15`), the candidate must include:
+1. **$p\text{–}v$ and $T\text{–}s$ Diagrams:**
+   - **$p\text{–}v$ Diagram:** Two constant-pressure lines ($P_H$ and $P_L$) connected by two isentropic curves ($1 \to 2$ compression and $3 \to 4$ expansion).
+   - **$T\text{–}s$ Diagram:** Two constant-pressure lines diverging upwards to the right, with isentropic vertical lines from $1 \to 2$ and $3 \to 4$.
+2. **Thermodynamic Limit Check:**
+   - Carnot efficiency corresponding to the same temperature limits ($T_1 = 300\text{ K}, T_3 = 1200\text{ K}$):
+     $$\eta_{\text{Carnot}} = 1 - \frac{T_1}{T_3} = 1 - \frac{300}{1200} = 75\%$$
+     Since $\eta_{\text{Brayton}} (44.80\%) < \eta_{\text{Carnot}} (75\%)$, the result satisfies the Second Law of Thermodynamics.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always draw requested $p\text{–}v$ and $T\text{–}s$ diagrams for cycle-based questions; missing them deducts 2 to 3 marks instantly.
+  2. State thermodynamic assumptions upfront (steady flow, ideal gas with constant $c_p$, adiabatic reversible processes).
+  3. Include a quick Carnot efficiency sanity check to bound the thermal efficiency.
+- **Full-Marks Blueprint:** Schematic + Labeled $p\text{–}v$/$T\text{–}s$ plots $\rightarrow$ State equations $\rightarrow$ Substitution with SI units $\rightarrow$ Bounded dimensionless checks $\rightarrow$ Boxed final answers.
+- **5-Min Drill for #1 Tag (`[Omitted Sub-Part / Diagrams]`):** Practice sketching rapid, proportional $p\text{–}v$ and $T\text{–}s$ domes with state numbers ($1, 2, 3, 4$) in under 45 seconds at the start of every cycle numerical.
+
+---
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+```json
+{"status":"rated","paper":"MECH-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

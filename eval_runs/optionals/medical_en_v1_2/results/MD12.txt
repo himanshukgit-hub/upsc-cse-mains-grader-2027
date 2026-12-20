@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`No` — text is clear and readable).
+2. **Question Available:** No (`No` — question text is explicitly provided in the prompt).
+3. **Complete Submission:** Yes (`3a: Yes` — prompt states *"This is the complete submission."*).
+4. **Topic Match:** Yes (`Asked = [ATLS primary survey & Parkland fluid resuscitation protocol in major thermal burns] | Answer = [ATLS ABCDE survey & Parkland formula calculation for burn shock] | Match = [Yes]`).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Medical Science Optional Paper II (Section B: General Surgery)
+- **Topic:** ATLS Trauma Resuscitation & Burns Management
+- **Marks/Word Limit:** 15 Marks / 250 Words
+- **Directive:** Outline
+- **Sub-Parts:** (1) ATLS primary survey in major thermal burns; (2) Parkland fluid resuscitation protocol.
+- **Audit:** The candidate correctly mentions ABCDE assessment and the Parkland formula (`4 mL/kg/%TBSA`), but provides a thin, high-school level prose outline lacking physiological depth (Starling capillary leak mechanism, hourly fluid splitting rule, urine output targets, monitoring parameters, and surgical escalation/escharotomy).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 15` *(Average Baseline)*
+- **Breakdown:** 
+  - Demand Fulfillment: `1.8 / 4.5`
+  - Preclinical / Clinical Accuracy: `1.5 / 3.5`
+  - Structure & Presentation: `1.7 / 3.5`
+  - Clinical Protocol Depth: `1.5 / 3.5`
+- **Pitfall Tags:** 
+  - `[Monolithic / Superficial]` (Outlines basics without clinical monitoring parameters, urinary catheterization, or hourly breakdown)
+  - `[Missing Diagram / Flowchart]` (No schematic for Parkland fluid distribution or ATLS ABCDE airway/burn triage algorithm)
+  - `[Missing P1-P2 Bridge]` (Fails to explicitly link systemic inflammatory response syndrome (SIRS) and endothelial capillary leak to the loss of colloid osmotic pressure)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The opening statement correctly identifies hypovolemic burn shock and capillary leak, setting an appropriate clinical tone. However, it lacks quantitative criteria for major thermal burns (e.g., `>20% TBSA` in adults, involvement of special areas).
+- **Body & Clinical Protocol:** 
+  - *ATLS Survey:* The ABCDE mnemonic is correctly listed. For burns, Airway inspection must emphasize early intubation indicators (singed nasal hairs, stridor, carbonaceous sputum, hoarseness) due to rapid supraglottic edema. Circulation requires large-bore peripheral IV lines *avoiding* burned skin if possible, or intraosseous/central venous access. Exposure highlights removing smoldering clothing and initiating rapid warming to prevent lethal hypothermia.
+  - *Parkland Formula:* Correctly states the mathematical formula (`4 mL × kg × %TBSA`). However, it omits the critical **temporal distribution rule** (`50%` administered in the first `8 hours` from the *time of injury*, not hospital arrival; `50%` over the next `16 hours`), the choice of fluid (Balanced crystalloid / Ringer's Lactate), and clinical titration parameters (urine output target `0.5–1.0 mL/kg/hr` in adults).
+- **Conclusion:** The answer ends abruptly without mentioning wound care, tetanus prophylaxis, or monitoring endpoints (e.g., lactate clearance, mean arterial pressure).
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Rule of Nines & Lund-Browder Chart:** Precise surface area estimation for adults (head `9%`, each upper limb `9%`, anterior trunk `18%`, posterior trunk `18%`, each lower limb `18%`, perineum `1%`).
+2. **Hourly Fluid Administration Rule:** Explicitly stating the `50%` in first `8 hours` and `50%` in next `16 hours` split, adjusting based on hourly urinary catheter output.
+3. **Inhalation Injury Workup:** Fiberoptic bronchoscopy as the diagnostic gold standard for airway evaluation.
+4. **Escharotomy & Compartment Syndrome:** Recognizing circumferential full-thickness burns on limbs or chest wall restricting ventilation or causing distal ischemia, requiring urgent bedside escharotomy.
+5. **Paper I Pathophysiological Bridge:** Thermal injury induces massive complement activation, histamine release, and oxygen free radicals, causing endothelial retraction, increased capillary permeability, and third-space fluid shift.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always provide the temporal split for the Parkland formula (`50%` in `8 hrs`, `50%` in `16 hrs`).
+  2. Include clinical monitoring endpoints (urine output `0.5–1 mL/kg/hr`, MAP `>65 mmHg`).
+  3. Detail specific burn airway indicators (stridor, carbonaceous sputum) and surgical indications (escharotomy).
+- **Topper Skeleton (Flowchart/Blueprint):**
+  - **Box 1:** ATLS Primary Survey (`A`: Inhalation injury check / early intubation; `B`: High-flow $O_2$ / carbon monoxide check; `C`: 2 large-bore IVs + Ringer's Lactate; `D`: Neurologic status; `E`: Warmth & TBSA calculation via Rule of Nines).
+  - **Box 2:** Parkland Formula Calculation (`Vol = 4 mL × Wt(kg) × %TBSA`).
+  - **Box 3:** Temporal Delivery & Monitoring (`0–8h`: 50%; `8–24h`: 50%). Titrate to Urine Output (`0.5–1 mL/kg/hr`).
+- **5-Min Drill (Next-Attempt Practice):** Draw a 2-column comparative box detailing ATLS airway indications in facial burns versus Parkland fluid titration adjustments when oliguria occurs despite calculated fluid administration.
+
+---
+JSON Math Check: Final_Score=6.5, Max=15 -> target_r=(6.5/15)*4 = 1.733
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.73},{"criterion":"accuracy","weight":20,"rating":1.73},{"criterion":"analysis","weight":25,"rating":1.73},{"criterion":"evidence","weight":15,"rating":1.73},{"criterion":"clarity","weight":10,"rating":1.73},{"criterion":"synthesis","weight":5,"rating":1.73}]}
+```

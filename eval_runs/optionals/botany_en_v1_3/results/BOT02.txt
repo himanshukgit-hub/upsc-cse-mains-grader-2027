@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is fully legible).
+2. **Question Available:** `No` (Question text is explicitly provided in the prompt).
+3. **Complete Submission:** `Yes` (Prompt explicitly states: "This is the complete submission.").
+4. **Topic Match:** 
+   - Asked = `Hatch-Slack (C4) pathway and Kranz anatomy in suppressing photorespiration (Botany Paper II, Section B)`
+   - Answer = `Plate tectonics, continental drift, seafloor spreading, lithospheric plates, asthenosphere, mantle convection, divergent mid-oceanic ridges, convergent subduction zones, Himalayan orogeny`
+   - Match = `No` *(Completely unrelated academic subject — Geology/Geography)*
+
+**Result:** `off_topic` -> All scores `0`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Botany Optional Paper II, Section B (Plant Physiology & Biochemistry).
+- **Topic:** C4 Pathway (Hatch-Slack), Kranz Anatomy, and Suppression of Photorespiration.
+- **Marks / Word Limit:** `15 Marks` / `250 words`.
+- **Directive:** Explain.
+- **Sub-Parts:** (1) Hatch-Slack (C4) pathway, (2) Kranz anatomy, (3) Role in suppressing photorespiration.
+- **Content Status:** Completely off-topic (Candidate answer discusses geological plate tectonics instead of plant biochemistry and physiology).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15.0` *(Off-Topic / Zero)*
+- **Breakdown:** Demand: `0.0` | Accuracy: `0.0` | Analysis: `0.0` | Evidence: `0.0` | Clarity: `0.0` | Synthesis: `0.0`
+- **Pitfall Tags:** 
+  - `[Off-Topic / Zero Score]` (Answer is entirely about geology instead of plant physiology).
+  - `[Word-Limit / Time Breach]` (Severe mismatch in domain knowledge and subject requirement).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate completely misinterprets the botanical prompt on plant physiology and biochemistry, writing an irrelevant introductory paragraph on geological plate tectonics and lithospheric plates.
+- **Body:** Entirely devoid of botanical terms, biochemical enzymes, cellular compartments, or anatomical features. It discusses mid-oceanic ridges, subduction zones, and orogenic mountain belts instead of mesophyll and bundle-sheath chloroplasts, PEP carboxylase, malate transport, and RuBisCO oxygenase suppression.
+- **Conclusion:** Absent of any summary regarding carbon-fixation efficiency or water-use efficiency in C4 plants under high temperatures.
+
+---
+
+### 4. Missed High-Yield Additions
+- **Cellular Compartmentalization:** Mesophyll cells (`PEP carboxylase`, fixation into `4-C` oxaloacetate -> malate/aspartate) vs Kranz Bundle-Sheath cells (`NADP-ME`, `NAD-ME`, or `PEPCK` decarboxylation maintaining high local `[CO2]` around `RuBisCO`).
+- **Enzymatic Stoichiometry:** Energetic cost of **5 ATP + 2 NADPH / CO2** fixed compared to C3 Calvin cycle (**3 ATP + 2 NADPH**).
+- **Photorespiratory Suppression:** How spatial separation of PEPC and RuBisCO eliminates the oxygenase activity of RuBisCO, preventing the loss of fixed carbon and energy through the C2 oxidative photosynthetic carbon cycle (glycolate pathway in chloroplast-peroxisome-mitochondrion).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the question paper carefully before writing to avoid mixing up optional papers (e.g., Geology/Geography with Botany).
+  2. Structure biochemical answers with compartmentalized flowcharts comparing mesophyll and bundle-sheath cells.
+  3. Explicitly state enzyme names (`PEP carboxylase`, `RuBisCO`) and energy stoichiometries (`5 ATP`) to secure baseline optional marks.
+- **Model Upgrade / Diagram Blueprint:**
+  - *Diagram:* Cross-section of a C4 leaf (**Kranz Anatomy**) showing radiate bundle-sheath cells packed with chloroplasts surrounded by a ring of mesophyll cells, connected by numerous plasmodesmata, with arrows indicating the flux of malate inward and pyruvate outward.
+- **Next-Attempt Drill (5 Min):** Write a 100-word concise note on the enzymatic role of PEP carboxylase in C4 mesophyll cells and its high affinity for bicarbonate (`HCO3-`) compared to RuBisCO.
+
+---
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0.0
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

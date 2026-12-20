@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness:** `No` (Body text is clear and fully legible across all three uploaded pages).
+2. **Question Available:** `Yes` (Question text is explicitly provided in the user prompt: *"How would you explain the persistence of high malnutrition rates with declining poverty rates in India?"*).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"It is a pre-requisite that refugee's rights are protected."`? `Yes` (Note: The handwritten text corresponds to a different question about the UNHCR, but per Gate 5 instructions, Topic Match governs off-topic processing).
+   - `3c.` `3a=Yes` and `3b=Yes`.
+4. **Essay:** `No` (This is a 15-marker GS-II/III question).
+5. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked Prompt Topic = [Persistence of high malnutrition rates with declining poverty rates in India] 
+   - Image Answer Topic = [Role and effectiveness of UNHCR in addressing refugee challenges] 
+   - Match = [No]. 
+   - **CRITICAL OFFTOPIC ENFORCEMENT:** The candidate has uploaded an answer to a completely different question (UNHCR, IR) than the one assigned in the prompt (Malnutrition vs. Poverty, Indian Economy/Social Justice). Per instructions, **all marks are zero**, and an off-topic JSON block is emitted.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-II / GS-III (Intersection of Social Justice & Economy)
+- **Topic:** Malnutrition vs. Poverty Paradox in India
+- **Max Marks / Est. Words:** 15 Marks / ~250 words (Assigned Prompt) vs. Answered on UNHCR (15M / ~320 words)
+- **Directive:** Explain
+- **Sub-Parts:** 1. Core paradox (high malnutrition despite falling income poverty); 2. Underlying structural/dietary causes; 3. Remedial policy path.
+- **Visual & Presentation Audit:** The attached images contain a well-structured response to an entirely different question (Role & Effectiveness of UNHCR in addressing refugee challenges). It includes 6 sub-headings on UNHCR's role, 3 points on effectiveness, 3 shortcomings (African nations, Rohingya, Gaza corridors), a map sketch (*Fig: Refugee region*), and a way forward. However, because it is an **off-topic mismatch** against the prompt ("malnutrition vs. poverty"), the content cannot be credited for the requested question.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` (Off-Topic Submission — All Criteria Zeroed)
+- **5-Dimension Breakdown:**
+  - Demand & Directive Fulfillment: `0.0 / 3.75`
+  - Content Depth & Accuracy: `0.0 / 3.75`
+  - Structure, Flow & Balance: `0.0 / 3.0`
+  - Presentation & Micro-Visuals: `0.0 / 1.5`
+  - Word Discipline & Tone: `0.0 / 1.5`
+- **Pitfall Tags:** `[Off-Topic / Question Mismatch]`, `[Sub-Part Ignored / Imbalanced]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate wrote an introduction defining the UNHCR (*"UN High Commissioner for Refugees is a specialised organ..."*) instead of addressing the economic/nutritional paradox in India (multidimensional poverty index vs. hidden hunger/stunting/wasting).
+- **Body:** The body outlines UNHCR's mandate (principle of *non-refoulement*, global frameworks, aid to Palestine/Ukraine) and its shortcomings (Gaza corridors, Rohingya). None of this addresses the nutritional transition, dietary diversity deficits, protein-energy malnutrition, sanitation/stunting linkages (*sanitation-enteropathy*), or PDS leakage issues in India.
+- **Conclusion:** Concludes with refugee rights protection instead of a forward-looking nutritional strategy (POSHAN 2.0, fortified rice, millets, NFHS indicators).
+
+---
+
+### 4. Missed High-Yield Value Additions (For the Assigned Prompt)
+Had the candidate answered the correct question on the malnutrition-poverty paradox, high-yield inclusions would have featured:
+- **Data Anchors:** NFHS-5 data (stunting ~35.5%, wasting ~19.3%, anaemia in women ~57%) vs. NITI Aayog Multidimensional Poverty Index (MPI) showing decline in headcount poverty to <15%.
+- **Key Concepts:** "Hidden Hunger" (micronutrient deficiency), "Dietary Diversity Deficit" (cereal-heavy PDS diets lacking proteins/fats), and *environmental enteropathy* (open defecation affecting nutrient absorption).
+- **Schemes & Reports:** Mission Poshan 2.0, PM POSHAN, PMGKAY (fortified rice distribution), State of Food Security and Nutrition in the World (SOFI) report.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strict Question Verification:** Always verify that the question paper prompt matches the written answer before starting pagination.
+  2. **Conceptual Distinction:** Differentiate between *income poverty* (measured via consumption expenditure/MPI) and *nutritional security* (caloric and micronutrient adequacy).
+  3. **Multi-Causal Analysis:** Structure economic paradox questions around structural bottlenecks (dietary transition, sanitation, care economy for women) rather than single-factor explanations.
+- **Model Upgrade (Introduction Skeleton for Malnutrition Paradox):**
+  > *"While India’s rapid economic growth has successfully pulled over 415 million people out of multidimensional poverty (NITI Aayog MPI), the persistence of high stunting (~35%) and anaemia highlights a paradoxical 'hidden hunger'—where rising purchasing power has not automatically translated into dietary diversity or absorptive capacity."*
+- **Next-Attempt Drill (5 Min):** Write a 50-word micro-introduction explaining why income poverty decline does not automatically eradicate stunting, citing the role of micronutrient deficiency and sanitation.
+
+---
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=0
+```json
+{"status":"rated","paper":"GS-II","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

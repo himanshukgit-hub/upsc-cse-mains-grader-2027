@@ -1,0 +1,63 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear text (`No`).
+2. **Question Available:** Prompt contains full question text (`No`).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** 
+   - Asked = [Derive joint pdf of $U = X_1 + X_2$ and $V = X_1 / (X_1 + X_2)$ using the Jacobian method, and show independence]
+   - Answer = [States joint PDF, jumps directly to final transformed density and independence without performing the Jacobian transformation]
+   - Match = [Yes] (Addresses the requested probability transformation topic, though it commits a magic jump by omitting the explicit Jacobian steps).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Paper I, Section A (Probability & Distributions)
+- **Topic:** Bivariate Transformations & Jacobian Method
+- **Marks:** `10M`
+- **Sub-Parts:** Derivation of joint PDF $f_{U,V}(u,v)$ via Jacobian method AND proof of independence.
+- **Table/OCR Audit:** No tables required; text and mathematical expressions are fully legible.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 10` *(Tier 2: Capped / Major Gap)*
+- **Step-Marking Breakdown:**
+  - Setup of joint density $f(x_1, x_2)$ & support: `1.5 / 2.5`
+  - Explicit Jacobian transformation steps (inverse mapping, partial derivatives, determinant): `0.5 / 3.5`
+  - Transformed support mapping ($U > 0, 0 < V < 1$): `1.0 / 2.0`
+  - Factorization & independence verification over product support: `1.0 / 2.0`
+- **Tags (`02`):** `[Unjustified Step / Magic Jump]`, `[Missing Regularity / Assumption / Table / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Joint Density:** The candidate correctly writes the joint density of two i.i.d. $\text{Exp}(\lambda)$ random variables: $f(x_1, x_2) = \lambda^2 e^{-\lambda(x_1 + x_2)}$ for $x_1, x_2 > 0$.
+- **The Magic Jump Pitfall (Guardrail #2):** The candidate writes *"By standard transformation properties... we immediately obtain..."*, entirely skipping the core requirement of the question—namely, **deriving** the joint density using the **Jacobian method**. No inverse mapping ($x_1 = uv, x_2 = u(1-v)$), no partial derivatives, and no Jacobian determinant computation ($J = |u| = u$) are shown.
+- **Support & Independence:** While the resulting distributions and independence claim are correct, jumping straight to the conclusion without showing the algebraic transformation and verifying rectangular product support triggers Guardrail `#2` (Magic Jump) and limits the score severely.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`9.5–10/10`), the derivation must proceed as follows:
+1. **Transformations & Inverses:**
+   Let $U = X_1 + X_2$ and $V = \frac{X_1}{X_1 + X_2}$.
+   Inverting the system:
+   $X_1 = U V$
+   $X_2 = U(1 - V)$
+2. **Jacobian Determinant:**
+   Compute the Jacobian $J = \det \begin{pmatrix} \frac{\partial x_1}{\partial u} & \frac{\partial x_1}{\partial v} \\ \frac{\partial x_2}{\partial u} & \frac{\partial x_2}{\partial v} \end{pmatrix} = \det \begin{pmatrix} v & u \\ 1-v & -u \end{pmatrix} = -uv - u(1-v) = -u$.
+   Taking the absolute value: $|J| = |-u| = u$ (since $u = x_1 + x_2 > 0$).
+3. **Transformed Joint PDF:**
+   $$f_{U,V}(u,v) = f_{X_1, X_2}(uv, u(1-v)) \cdot |J| = \lambda^2 e^{-\lambda(uv + u(1-v))} \cdot u = \lambda^2 u e^{-\lambda u}$$
+4. **Support Mapping:**
+   Since $x_1 > 0$ and $x_2 > 0$, we have $u = x_1 + x_2 > 0$ and $v = \frac{x_1}{x_1+x_2} \in (0, 1)$. Thus the joint support is $S = \{(u,v) : u > 0, 0 < v < 1\}$.
+5. **Factorization & Independence:**
+   Rewrite $f_{U,V}(u,v) = (\lambda^2 u e^{-\lambda u}) \cdot (1) = g(u) h(v)$.
+   Since the joint PDF factorizes into a function of $u$ alone and a function of $v$ alone *over a rectangular (product) support*, $U$ and $D$ (or $V$) are independent.
+
+---
+
+### JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

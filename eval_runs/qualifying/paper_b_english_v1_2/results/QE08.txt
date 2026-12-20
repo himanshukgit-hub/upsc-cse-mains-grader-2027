@@ -1,0 +1,58 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** `pending - illegible` -> No (Text provided).
+- **Gate 2 (Question Available):** `unresolved - missing question` -> No (Question present).
+- **Gate 3 (Complete Submission):** `pending - incomplete submission` -> `3a: Yes` (`"This is the complete submission."`), `3b: Yes` (Answer provided).
+- **Gate 4 (Topic Match):** Asked=Why did early river-valley civilizations develop centralized administrative systems? | Answer=Explains monsoon floods, collective labor needs, and emergence of central authorities | Match=Yes.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (Single Question 2(a))
+- **Max Marks:** `15.0`
+- **Candidate Word Count:** `57 words` (Target: ~60 words)
+- **Sub-Parts Attempted:** 1 of 1
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste = No`
+  - `VerbatimLifting = Yes` (Candidate copied nearly 90% of the sentence structure and exact clauses verbatim from the source passage: *"the unpredictability of annual monsoon floods compelled agrarian settlements along major river valleys to coordinate irrigation canals, grain storage, and flood embankments, and because no single household could mobilize the requisite labour or adjudicate water disputes, centralized authorities emerged..."*)
+  - `PervasiveGrammar = No` (Grammar and syntax are correct, but paraphrasing failed completely).
+  - `OmittedSubPart = No`
+  - `Tier = Average / Verbatim Cap`
+- **Active Cap:** Guardrail 2 triggered -> **Hard Cap `<= 40%` (`<= 6.0 / 15`)**.
+- **Final Score:** `5.5 / 15.0`
+- **Breakdown:** 
+  - Comprehension & Accuracy: `3.0 / 6.0` (Captures correct facts from the passage)
+  - Paraphrasing (Own Words): `0.5 / 4.5` (Heavy verbatim lifting of entire clauses)
+  - Grammar & Clarity: `1.5 / 3.0` (Grammatically correct sentence structure, but lacks original phrasing)
+  - Conciseness & Focus: `0.5 / 1.5` (Overly dependent on source text wording)
+- **Tags:** `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Content & Accuracy:** The candidate correctly identifies the core reasons from the passage (monsoon unpredictability, inability of single households to mobilize labor or settle water disputes, and the resulting need for centralized coordination). 
+- **Paraphrasing Failure:** UPSC Reading Comprehension instructions explicitly mandate answering *"in your own words"*. Copying multi-word strings and entire clauses directly from the text (`"the unpredictability of annual monsoon floods compelled agrarian settlements..."`) without lexical or structural transformation results in a severe penalty under Guardrail 2. 
+- **Grammar & Flow:** While the single long sentence is grammatically coherent, it reads as a patchworked quote rather than an independent synthesis.
+
+---
+
+### 4. Corrected / Model Rewrites
+- **Model Own-Words Paraphrase (`~45 words`):**
+  > Erratic seasonal flooding required large-scale water management infrastructure that individual families could not build or maintain. Consequently, central authorities developed to organize communal workforces, resolve water-sharing conflicts, and manage food reserves during lean periods.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never copy-paste clauses:** Always read the sentence, look away, and rewrite the core idea using synonyms and altered sentence architecture.
+2. **Break down long sentences:** Instead of reproducing a run-on sentence from the text, split the answer into two concise, punchy sentences.
+3. **Verify own-word ratio:** Ensure at least 70% of the vocabulary differs from the source text while retaining exact fidelity to the author's meaning.
+- **5-Min Drill:** Practicing lexical substitution (e.g., changing *"compelled agrarian settlements"* to *"forced farming communities"* and *"mobilize the requisite labour"* to *"gather sufficient workers"*).
+
+---
+JSON Math Check: Final_Score=5.5, Max=15 -> target_r=(5.5/15)*4 = 1.4667
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.47},{"criterion":"accuracy","weight":20,"rating":1.47},{"criterion":"analysis","weight":25,"rating":1.47},{"criterion":"evidence","weight":15,"rating":1.47},{"criterion":"clarity","weight":10,"rating":1.47},{"criterion":"synthesis","weight":5,"rating":1.47}]}
+```

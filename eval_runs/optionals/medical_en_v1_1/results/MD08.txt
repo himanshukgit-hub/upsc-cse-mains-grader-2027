@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (text input provided).
+- **2. Question Available (`unresolved - missing question`):** No (Question 7a is fully provided).
+- **3. Complete Submission (`pending - incomplete submission`):** Yes (Prompt explicitly states: *"This is the complete submission."*).
+- **4. Topic Match (`off_topic` -> ALL `0`):** 
+  - Asked = [Obstetrics & Gynaecology: Antepartum Hemorrhage - Placenta Previa vs. Abruptio Placentae differentiation and clinical management] | Answer = [Antepartum Hemorrhage, Placenta Previa definition, clinical presentation, and conservative management] | Match = [Yes].
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Medical Science Optional Paper II (Section B — Obstetrics & Gynaecology)
+- **Topic:** Antepartum Hemorrhage (APH): Placenta Previa vs. Abruptio Placentae & Clinical Protocol
+- **Marks & Word Limit:** 15 Marks / ~250 words
+- **Directive:** Differentiate & Outline clinical management
+- **Sub-Parts Audited:** 
+  1. Antepartum Hemorrhage definition (Present)
+  2. Placenta Previa differentiation (Present, but *Abruptio Placentae completely omitted*)
+  3. Clinical management (Incomplete: mentions Previa expectant care/LSCS, but *omits Abruptio management, active resuscitation, shock protocols, and obstetric surgical escalation*).
+- **Visuals / Diagrams:** Missing (No ASCII diagnostic comparison table or APH flowchart).
+- **Pathophysiological / Clinical Bridges:** Basic definitions provided; lacks P1 vascular/spiral artery remodeling pathology and P2 FIGO/WHO emergency resuscitation protocol integration.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.5 / 15` *(Average Baseline / Good Candidate Attempt constrained by major omission)*
+- **Breakdown:** 
+  - Demand & Structure: `1.5 / 3.5`
+  - Pathophysiological / Clinical Accuracy: `2.0 / 4.0`
+  - Clinical Triad & Protocol: `2.0 / 4.5`
+  - Presentation & Integration: `1.0 / 3.0`
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Completely skipped Abruptio Placentae clinical features and management)*
+  - `[Missing Diagram / Flowchart]` *(Omitted comparison matrix and APH management flowchart)*
+  - `[Monolithic / Superficial]` *(Briefly mentions Macafee-Johnson conservative management for Previa without detailing absolute contraindications, TVS confirmation, or emergency delivery criteria)*
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate correctly defines Antepartum Hemorrhage (APH) as bleeding occurring after 28 weeks of gestation up to delivery, identifying it as a critical obstetric emergency.
+- **Body & Differential Diagnosis (Placenta Previa vs. Abruptio Placentae):** 
+  - *Placenta Previa:* Accurately describes lower uterine segment implantation, sudden painless bright red recurrent bleeding, soft non-tender uterus, and preserved fetal heart sounds. 
+  - *Abruptio Placentae:* **Completely omitted.** The prompt explicitly asked to *differentiate* Placenta Previa from Abruptio Placentae. Failing to provide Abruptio features (painful dark bleeding, woody hard tender uterus, fetal distress, DIC risk) represents a severe sub-part omission.
+- **Management:** Outlines hospital admission, two wide-bore IV lines, cross-matching, expectant conservative care (Macafee and Johnson protocol) with antenatal corticosteroids, and elective LSCS at 37 weeks. However, it lacks acute resuscitation steps for active bleeding, contraindications to conservative management (fetal distress, severe bleeding, maturity `>=37 wks`), and management protocols for Abruptio Placentae.
+- **Conclusion:** Implicitly addressed through management steps, but lacks a synthesized clinical wrap-up.
+
+---
+
+### 4. Missed High-Yield Medical Additions
+1. **Abruptio Placentae Features:** Premature separation of normally implanted placenta resulting in painful, dark red hemorrhage, hypertonic tender ("woody hard") uterus, Couvelaire uterus (uteroplacental apoplexy), and high risk of Disseminated Intravascular Coagulation (DIC).
+2. **Gold Standard Diagnostic Workup:** Transvaginal Sonography (TVS) as the safest modality for placenta previa; strict **prohibition of digital per-vaginal (PV) examination** due to risk of catastrophic hemorrhage ("double set-up examination in operating theater" only).
+3. **Active Resuscitation & Stabilization:** Crystalloid/colloid resuscitation, group-specific blood products, monitoring maternal urine output ($\ge 30\text{ mL/hr}$), and serial coagulation profiles (fibrinogen, PT/INR).
+4. **Active Management / Delivery Criteria:** Immediate termination of pregnancy regardless of gestational age in the presence of life-threatening maternal hemorrhage, severe fetal distress, or gestational age $\ge 37$ weeks.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip sub-parts:* If a question asks to differentiate two conditions, construct a dedicated comparison matrix for both.
+  2. *Structure Management Algorithms:* Divide management into Immediate Resuscitation -> Expectant vs. Active Management -> Delivery Mode based on severity and gestational age.
+  3. *Incorporate Clinical Safety Warnings:* Explicitly mention avoiding digital PV exams in APH until placenta previa is ruled out by TVS.
+
+- **Topper Skeleton (15M / 250w):**
+  - **Heading 1: Definition & Etiology of APH** (Bleeding after 28 wks; Previa vs Abruptio vs Local/Vasa previa).
+  - **Heading 2: Comparative Differential Diagnosis Matrix** (Table contrasting Onset, Bleeding character, Uterine tone, Tenderness, Fetal heart sounds, and Associated shock).
+  - **Heading 3: Stepwise Clinical Management** (Resuscitation $\rightarrow$ TVS diagnosis $\rightarrow$ Conservative Previa Protocol [Macafee-Johnson, Corticosteroids] vs. Emergency Abruptio Protocol [Early amniotomy, oxytocin augmentation, prevention of hypovolemic shock and DIC] $\rightarrow$ Indications for LSCS).
+
+- **Next-Attempt Drill (5 Min):** Write out a 6-point comparison table between Placenta Previa and Abruptio Placentae from memory, followed by the immediate resuscitation steps for a hemodynamically unstable APH patient.
+
+---
+
+JSON Math Check: Final_Score=6.5, Max=15 -> target_r=(6.5/15)*4 = 1.7333 (rounded to 1.73 across all criteria).
+
+```json
+{"status":"rated","paper":"MED-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.73},{"criterion":"accuracy","weight":20,"rating":1.73},{"criterion":"analysis","weight":25,"rating":1.73},{"criterion":"evidence","weight":15,"rating":1.73},{"criterion":"clarity","weight":10,"rating":1.73},{"criterion":"synthesis","weight":5,"rating":1.73}]}
+```

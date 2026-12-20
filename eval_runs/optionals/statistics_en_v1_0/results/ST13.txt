@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** `No` (Clear text submission).
+- **2. Question Available:** `No` (Question is fully specified).
+- **3. Complete Submission:** `3a: Yes`, `3b: Yes` (Complete submission).
+- **4. Topic Match & Fabrication Guard:** Asked = `[WLLN Chebychev form statement & proof for i.i.d. finite variance, Cauchy(0,1) exam]` | Answer = `[WLLN Chebychev proof & Cauchy failure examination]` | Match = `[Yes]`.
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Paper I, Section A (Probability & Limit Theorems)
+- **Topic:** Weak Law of Large Numbers (Chebychev form) & Cauchy counterexample
+- **Marks:** 10M
+- **Directive:** State, prove, and examine
+- **Sub-Parts:** 
+  1. Statement of WLLN (Chebychev form)
+  2. Proof using Chebychev's inequality
+  3. Examination of Cauchy(0, 1) failure
+- **Audit:** Clean mathematical derivation; exact Chebychev variance bound; correct Cauchy characteristic function / distribution invariance argument.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.5 / 10** *(Band: Topper / Complete Rigor)*
+- **Step-Marking Breakdown:**
+  - Statement & Hypothesis setup: `2.0 / 2.0`
+  - Chebychev variance bound derivation: `2.5 / 2.5`
+  - Limit evaluation ($n \to \infty$): `2.0 / 2.0`
+  - Cauchy counterexample & distribution invariance: `3.0 / 3.0`
+- **Tags:** None (Exemplary rigorous response).
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Regularity & Setup:** The candidate explicitly states the i.i.d. requirement, finite mean $\mu$, and finite variance $\sigma^2$. 
+- **Derivation / Moments:** Calculates $E[\bar{X}_n] = \mu$ and $\text{Var}(\bar{X}_n) = \frac{\sigma^2}{n}$ correctly using independence. Applies Chebychev's inequality:
+  $$P(|\bar{X}_n - \mu| \ge \epsilon) \le \frac{\text{Var}(\bar{X}_n)}{\epsilon^2} = \frac{\sigma^2}{n\epsilon^2}$$
+- **Limit & Cauchy Exam:** Evaluates the limit as $n \to \infty$ to obtain $0$. For Cauchy(0,1), correctly notes that $E[|X|] = \infty$, so Chebychev's inequality and WLLN hypotheses fail; invokes the reproductive property of the Cauchy distribution ($\bar{X}_n \sim \text{Cauchy}(0,1)$ for all $n$) to establish non-convergence.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Self-Contained Rigor:** The candidate's proof is fully self-contained. The Cauchy case is cleanly resolved using the characteristic function property $\phi_{\bar{X}_n}(t) = [\phi_X(t/n)]^n = (e^{-|t|/n})^n = e^{-|t|}$, confirming $\bar{X}_n \sim \text{Cauchy}(0,1)$, which prevents probability convergence to the constant mean (since mean does not exist).
+- **Final Answer Box:** `Final Answer: WLLN holds under finite variance $\sigma^2 < \infty$; fails for Cauchy(0,1) due to infinite mean/variance.`
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Mention the explicit characteristic function derivation for the Cauchy case to reinforce the distribution invariance argument.
+  2. State Chebychev's inequality explicitly before applying it to $\bar{X}_n$.
+  3. Box the final limit statement for maximum clarity.
+- **Full-Marks Blueprint:** 
+  1. State Chebychev form of WLLN.
+  2. Write $E[\bar{X}_n]$ and $\text{Var}(\bar{X}_n)$ step-by-step.
+  3. Apply Chebychev's inequality $P(|Y - E[Y]| \ge k) \le \text{Var}(Y)/k^2$.
+  4. Take $\lim_{n \to \infty}$ and invoke sandwich theorem.
+  5. Provide Cauchy distribution counterexample using characteristic functions.
+- **Next-Attempt Drill (5 Min):** Write out the Khinchin's WLLN proof using MGFs / characteristic functions for i.i.d. random variables with finite mean alone.
+
+---
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.8},{"criterion":"accuracy","weight":20,"rating":3.8},{"criterion":"analysis","weight":25,"rating":3.8},{"criterion":"evidence","weight":15,"rating":3.8},{"criterion":"clarity","weight":10,"rating":3.8},{"criterion":"synthesis","weight":5,"rating":3.8}]}
+```

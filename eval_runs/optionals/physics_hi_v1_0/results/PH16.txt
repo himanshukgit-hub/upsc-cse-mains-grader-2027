@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`Yes/No` -> स्पष्ट पाठ्य-सामग्री)।
+- **Question Available (`unresolved - missing question`):** No (`Yes/No` -> प्रश्न स्पष्ट रूप से उपलब्ध है)।
+- **Complete Submission (`pending - incomplete submission`):** 3a: Yes, 3b: Yes (`"This is the complete submission."` व पूर्ण हल)।
+- **Topic Match & Fabrication Guard (`off_topic`):** 
+  `Asked = [NPN BJT voltage-divider biasing circuit, Q-point, stability factor S, DC load line, circuit diagram] | Answer = [Thevenin equivalent, base current, collector current, collector-emitter voltage, stability factor calculation] | Match = Yes`
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** भौतिकी वैकल्पिक पेपर II, खंड B (इलेक्ट्रॉनिकी एवं ठोस अवस्था भौतिकी)।
+- **विषय:** BJT वोल्टता-विभाजक अभिनति (Voltage-Divider Biasing) परिपथ विश्लेषण, Q-बिंदु ($(I_{CQ}, V_{CEQ})$), DC लोड-लाइन और स्थायित्व गुणांक ($S$)।
+- **अंक:** 20 अंक।
+- **OCR ऑडिट:** अभ्यर्थी ने थेवेनिन विभव ($2.40\text{ V}$), प्रतिरोध ($8.0\text{ k}\Omega$), आधार धारा ($15.60\ \mu\text{A}$), संग्राहक धारा ($1.56\text{ mA}$), संग्राहक-उत्सर्जक वोल्टता ($7.30\text{ V}$) और स्थायित्व गुणांक ($8.34$) की गणना बिल्कुल सटीक की है। **कमियां:** परिपथ आरेख (Circuit Diagram) और DC लोड-लाइन ग्राफ़ उत्तर में नहीं बनाए गए हैं।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** `16.0 / 20` *(Tier 4: उत्तम / ठोस कठोरता — आरेख व लोड-लाइन अनुपस्थित होने के कारण गार्डरेल #6 लागू)*
+- **Step-Marking Breakdown:**
+  - थेवेनिन समतुल्य ($V_{TH}, R_{TH}$) स्थापना व गणना: `4.0 / 4.0`
+  - KVL समीकरण, आधार धारा व Q-बिंदु ($(I_{CQ}, V_{CEQ})$) निर्धारण: `7.0 / 8.0` (-1.0 अंक सक्रिय-क्षेत्र / $\beta R_E$ सत्यापन न लिखने हेतु)
+  - स्थायित्व गुणांक ($S$) की सही व्युत्पत्ति व गणना: `3.0 / 3.0`
+  - परिपथ आरेख एवं DC लोड-लाइन ग्राफ़: `2.0 / 5.0` (पूर्णतः गायब होने पर गार्डरेल #6 के तहत `-3.0` अंक काटे गए)
+- **Tags (`03`):**
+  - `[Missing Boundary / Approximation Check]` (सक्रिय-क्षेत्र जांच $V_{CEQ} > V_{CE,\text{sat}}$ व $\beta R_E \ge 10 R_2$ का स्पष्ट उल्लेख न होना)
+  - `[Missing Diagram / FBD / Circuit]` (परिपथ आरेख और DC लोड-लाइन ग्राफ़ का अनुपस्थित होना)
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+1. **थेवेनिन समतुल्य:**
+   $$V_{TH} = V_{CC} \frac{R_2}{R_1 + R_2} = 12 \times \frac{10}{40 + 10} = 2.40\text{ V}$$
+   $$R_{TH} = R_1 \parallel R_2 = \frac{40 \times 10}{40 + 10} = 8.0\text{ k}\Omega$$
+   *(सत्यापन: पूर्णतः सही)*
+2. **आधार-उत्सर्जक KVL एवं Q-बिंदु:**
+   $$V_{TH} - I_B R_{TH} - V_{BE} - (1 + \beta)I_B R_E = 0 \implies I_B = \frac{V_{TH} - V_{BE}}{R_{TH} + (1+\beta)R_E}$$
+   $$I_B = \frac{2.40 - 0.70}{8.0\text{ k}\Omega + 101 \times 1.0\text{ k}\Omega} = \frac{1.70\text{ V}}{109\text{ k}\Omega} \approx 15.596\ \mu\text{A}$$
+   $$I_{CQ} = \beta I_B = 100 \times 15.596\ \mu\text{A} = 1.56\text{ mA}$$
+   $$V_{CEQ} = V_{CC} - I_{CQ} R_C - I_{EQ} R_E = 12 - 1.56(2) - 1.575(1) = 12 - 3.12 - 1.575 = 7.305\text{ V} \approx 7.30\text{ V}$$
+   *(सत्यापन: गणना त्रुटिहीन है। केवल सक्रिय-क्षेत्र जांच $V_{CEQ} = 7.30\text{ V} > 0.2\text{ V}$ और अभिनति स्थिरता शर्त $\beta R_E (100 \times 1\text{ k}\Omega = 100\text{ k}\Omega) \ge 10 R_2 (100\text{ k}\Omega)$ का उल्लेख जोड़ा जाना चाहिए था।)*
+3. **स्थायित्व गुणांक ($S$):**
+   $$S = \frac{1 + \beta}{1 + \beta \frac{R_E}{R_E + R_{TH}}} = \frac{101}{1 + 100 \times \frac{1}{1 + 8}} = \frac{101}{1 + 11.11} = \frac{101}{12.111} \approx 8.34$$
+   *(सत्यापन: सूत्र व गणना पूर्णतः सही)*
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+- **परिपथ आरेख (Circuit Diagram):** $V_{CC}$ से जुड़े $R_1, R_C$, आधार पर जुड़ा $R_2$ (जमीन की ओर), उत्सर्जक पर जुड़ा $R_E$, और NPN BJT (कलेक्टर, बेस,Emitter) को दर्शाने वाला मानक आरेख आवश्यक है।
+- **DC लोड-लाइन:** 
+  - $I_C$-अक्ष पर अंतःखंड (जब $V_{CE} = 0$): $I_{C,\text{max}} = \frac{V_{CC}}{R_C + R_E} = \frac{12}{2 + 1} = 4\text{ mA}$।
+  - $V_{CE}$-अक्ष पर अंतःखंड (जब $I_C = 0$): $V_{CE,\text{max}} = V_{CC} = 12\text{ V}$।
+  - Q-बिंदु: $(7.30\text{ V}, 1.56\text{ mA})$ को इस रेखा पर अंकित करना चाहिए था।
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. इलेक्ट्रॉनिकी के प्रत्येक प्रश्न में **मानक परिपथ आरेख** अवश्य बनाएं (अंक नहीं कटेंगे)।
+  2. Q-बिंदु निकालते ही **सक्रिय-क्षेत्र की स्थिति** ($V_{CEQ} > V_{CE,\text{sat}}$) और वोल्टता-विभाजक स्थिरता शर्त ($\beta R_E \ge 10 R_2$) की एक पंक्ति की जांच लिखें।
+  3. अंत में **DC लोड-लाइन ग्राफ़** ($I_C$ बनाम $V_{CE}$) खींचकर Q-बिंदु को स्पष्ट दर्शाएं।
+- **पूर्णांक खाका (Topper Trajectory):** इस प्रकार के आंकिक प्रश्नों में सभी चरणों की संख्यात्मक सटीकता होने पर भी आरेख और लोड-लाइन के अभाव में अंक `16/20` पर सीमित हो जाते हैं; इन्हें शामिल करने से अंक सीधे `19–20/20` हो सकते हैं।
+- **अगला अभ्यास (5 Min):** एक समान NPN BJT परिपथ लें जिसमें $\beta = 150$, $V_{CC} = 15\text{ V}$ हो, और उसका पूर्ण लोड-लाइन विश्लेषण करें।
+
+---
+JSON Math Check: Final_Score=16.0, Max=20 -> target_r=(16.0/20)*4 = 3.20
+```json
+{"status":"rated","paper":"PHY-HI","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":3.2},{"criterion":"analysis","weight":25,"rating":3.2},{"criterion":"evidence","weight":15,"rating":3.2},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":3.2}]}
+```

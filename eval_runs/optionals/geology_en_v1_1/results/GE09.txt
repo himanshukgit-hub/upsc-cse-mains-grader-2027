@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Candidate Answer` provided as clean text).
+2. **Question Available (`unresolved - missing question`):** No (Prompt and Question 1c clearly provided).
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a:` Complete submission confirmed in prompt? Yes.
+   - `3b:` Conclusion present? Yes.
+   - Proceed to evaluation.
+4. **Topic Match (`off_topic` -> ALL `0`):**
+   - `Asked=[Stereographic projection, pi- and beta-diagrams in fold analysis] | Answer=[Stereographic projection principles, Wulff/Schmidt nets, great circles, poles, beta-diagram fold intersection, pi-diagram pole girdle normal] | Match=[Yes]`
+   - Proceed to standard evaluation.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Geology Optional Paper I, Section A (Structural Geology)
+- **Topic:** Stereographic Projection & Fold Analysis ($\pi$- and $\beta$-diagrams)
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Discuss
+- **Sub-Parts:** 
+  1. Principles of stereographic projection (Wulff vs. Schmidt nets, great circles, poles).
+  2. Use of $\beta$-diagrams (great-circle intersections for fold axis).
+  3. Use of $\pi$-diagrams (pole girdle and $\beta$-axis normal).
+- **Audit:** The candidate's answer is crisp, accurate, and directly targets all sub-parts. However, it lacks a labelled stereonet sketch and an explicit mention of cylindrical vs. conical folding or conical spread limitations.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `6.0 / 10`
+- **Breakdown:** 
+  - Demand Fulfillment: `1.5/2.5`
+  - Structural Accuracy: `1.5/2.0`
+  - Analytical Depth: `1.5/2.5`
+  - Geological Evidence: `1.0/1.5`
+  - Clarity & Organization: `0.5/1.0`
+  - Synthesis / P1-P2 Link: `0.0/0.5`
+- **Tags:** `[Missing Diagram]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Accurately introduces stereographic projection as a method for projecting 3D spherical coordinates onto 2D circular nets (equal-angle Wulff vs. equal-area Schmidt nets). Mentioning equal-area Schmidt net usage for statistical directional data in structural geology would have sharpened this.
+- **Body (`$\beta$- and $\pi$-diagrams`):** 
+  - Correctly defines $\beta$-diagrams as the intersection of great circles from multiple limbs/measurements of folded bedding to determine the fold axis ($\beta$-axis).
+  - Correctly defines $\pi$-diagrams as plotting poles to folded bedding planes, which distribute along a great-circle girdle whose pole ($\beta$-axis) represents the cylindrical fold axis. 
+  - *Critique:* Omitted a labelled stereonet illustration showing primitive circle, great circle, pole $\pi$, and $\beta$ intersection.
+- **Conclusion:** Implicitly covers the mechanical significance in cylindrical fold analysis but misses an applied link to regional structural mapping (e.g., Aravalli or Singhbhum fold belts).
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Net Selection:** Specifying that the **Schmidt equal-area net** is preferred over the Wulff net for structural statistical analysis because it preserves area ratios.
+2. **Cylindrical vs. Non-Cylindrical Folds:** Noting that in a $\pi$-diagram, if poles scatter into a broad cloud rather than a sharp great-circle girdle, the fold is conical or non-cylindrical.
+3. **Interlimb Angle & Axial Plane:** Mentioning how stereonets also determine interlimb angle ($180^\circ - 2\theta$) and the orientation of the axial plane.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Include a neat, labelled stereonet sketch showing primitive circle, great circles, pole $\pi$, and $\beta$-axis.
+  2. Distinguish clearly between equal-angle (Wulff) and equal-area (Schmidt) net applications.
+  3. Mention the diagnostic criterion for cylindrical folding (poles lying perfectly on a great circle girdle).
+- **Topper Skeleton:**
+  - *Heading 1: Principles:* Wulff (equal-angle, kinematic/crystallographic) vs Schmidt (equal-area, structural/statistical).
+  - *Heading 2: $\beta$-diagram Mechanics:* Intersections of limb planes yielding $\beta$ points; clustering test for cylindricity.
+  - *Heading 3: $\pi$-diagram Mechanics:* Pole girdle distribution; pole to girdle = fold axis.
+  - *Heading 4: Structural Significance:* Unraveling plunging, inclined, and overtuned folds in complex orogens.
+- **Next-Attempt Drill (5 Min):** Practice drawing a clean Schmidt net primitive circle with north/east/south/west markers, plotting two planes as great circles, and locating their pole-to-plane and $\beta$-intersection points.
+
+---
+JSON Math Check: Final_Score=6.0, Max=10 -> target_r=(6.0/10)*4 = 2.40
+```json
+{"status":"rated","paper":"GEOL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.40},{"criterion":"accuracy","weight":20,"rating":2.40},{"criterion":"analysis","weight":25,"rating":2.40},{"criterion":"evidence","weight":15,"rating":2.40},{"criterion":"clarity","weight":10,"rating":2.40},{"criterion":"synthesis","weight":5,"rating":2.40}]}
+```

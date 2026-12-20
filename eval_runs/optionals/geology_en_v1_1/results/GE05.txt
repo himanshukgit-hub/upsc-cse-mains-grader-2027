@@ -1,0 +1,62 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Yes (Readable typed candidate answer).
+2. **Question Available:** Yes (Valid prompt provided).
+3. **Complete Submission:** Yes (`3a: Yes`, `3b: Yes` via candidate answer and conclusion).
+4. **Topic Match:** Asked = [Geological genesis and Indian distribution of Lithium and REE] | Answer = [Genesis of Li/REE, Indian distribution (J&K, coastal beach sands, Chhattisgarh, Rajasthan, Gujarat), and policy/exploration context (KABIL, import dependence)] | Match = Yes. (Guardrail #3 not triggered; on-topic, though superficial and lacking detailed petrogenetic mechanisms and specific stratigraphic controls).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Geology Optional Paper II, Section B (Economic Geology & Mineral Exploration).
+- **Topic:** Genesis and Indian distribution of Critical Minerals (Lithium and REE).
+- **Marks / Word Limit:** 10 Marks / 150 Words.
+- **Directive:** Discuss (explain genetic processes and spatial distribution).
+- **Sub-Parts:** Two core demands: (1) Geological genesis (Lithium/REE); (2) Indian distribution and structural/stratigraphic loci.
+- **OCR / Content Audit:** Complete prose submission. Covers strategic importance and general locations (J&K, coastal beach sands, Chhattisgarh, Rajasthan, Gujarat) but completely omits genetic petrology (e.g., pegmatite-hosted vs. brine vs. clay-hosted lithium; carbonatite/alkaline-hosted vs. placer REE), P1 cratonic links (Dharwar, Bastar), and contemporary 2025–27 exploration frameworks (UNFC GSI G2–G4 blocks, NCMM).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` *(Average Baseline)*
+- **Score Breakdown:**
+  - Demand Fulfillment: `1.8 / 4`
+  - Technical Accuracy: `1.8 / 4`
+  - Structure & Synthesis: `0.9 / 2`
+- **Pitfall Tags:** 
+  - `[Lay-Geography / GS-I Trap]` — Answer reads like a general GS-III energy/economy essay without petrogenetic mechanisms, host rock mineralogy, or formal stratigraphic/cratonic localization.
+  - `[Descriptive / Zero Mechanism]` — Fails to explain *how* lithium and REE form geologically (pegmatite fractional crystallization, brine evaporites, carbonatite metasomatism, or placer concentration).
+  - `[Stale GSI / Mineral Data]` — Omits specific GSI G3/G4 block names (e.g., Salal-Haimana Reasi, Katghora Korba, Degana, Amba Dongar) and the National Critical Mineral Mission (NCMM) policy architecture.
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate correctly highlights the strategic importance of critical minerals for net-zero goals and EV manufacturing. However, it lacks a formal geological hook defining what constitutes a critical mineral under the MMDR Schedule.
+- **Body:** The discussion of Indian distribution mentions J&K and coastal sands (monazite), alongside policy actions (auctions in Chhattisgarh, Rajasthan, Gujarat; KABIL). **Major flaw:** It completely misses the geological genesis (pegmatitic spodumene/lepidolite, clay-hosted illite/smectite in Salal-Haimana, carbonatite-hosted pyrochlore/bastnäsite at Amba Dongar, and heavy mineral placers along coastal tracts).
+- **Conclusion:** Reasserts *Atmanirbhar Bharat* and clean energy security well, but remains a policy conclusion rather than a geological synthesis linking cratonic shields to metal concentration.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Petrogenetic Genesis:** Distinguishing pegmatite-hosted Li (residual volatile-rich melts of granitic magmatism like S-type granites) from brine/clay-hosted deposits (weathering/evaporite cycles in restricted basins) and carbonatite/alkaline-hosted REEs.
+2. **Formal Stratigraphic Loci (P1↔P2 Link):** Citing Dharwar/Bastar pegmatite belts, Sirban Limestone (Salal-Haimana bauxite-clay interface), and Amba Dongar carbonatites (Gujarat).
+3. **2025–27 GSI & MMDR Frameworks:** Explicit mention of MMDR Amendment Act (`24` notified critical minerals, Exploration Licence regime), GSI G2–G4 resource delineation, and the National Critical Mineral Mission (`~₹34,300 Cr`).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Add a dedicated genetic classification (Pegmatitic vs Carbonatitic vs Placer).
+  2. Map specific Indian deposits to their host cratons and geological formations rather than just state names.
+  3. Integrate contemporary GSI/MMDR critical mineral nomenclature (NCMM, UNFC G3/G2).
+- **Topper Skeleton (150w):**
+  - *Genesis (40w):* Pegmatitic crystallization (Li in spodumene/petalite via F-rich granitic melts); Carbonatite-alkaline metasomatism & placers (REE in bastnäsite/monazite).
+  - *Indian Distribution & Stratigraphy (70w):* Salal-Haimana (Reasi, J&K — clay-hosted in Sirban Limestone contact); Katghora (Korba, Chhattisgarh — pegmatite Li); Amba Dongar (Gujarat — carbonatite REE); Eastern/Kerala coastal placers (monazite).
+  - *Exploration & Policy (40w):* MMDR 24 Critical Minerals, GSI G2-G4 UNFC drilling, and NCMM ecosystem.
+- **Next-Attempt Drill (5 Min):** Write a 5-bullet structural flow chart separating Lithium genetic types and their exact Indian GSI exploration blocks.
+
+---
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

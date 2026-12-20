@@ -1,0 +1,56 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No (`unrelated`? No).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):** Asked=[Kuhn's model of scientific revolutions, paradigms, and consensus] | Answer=[Kuhn's model of scientific revolutions, paradigms, and consensus] | Match=[Yes].
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q2 Reading Comprehension (`75 Marks` total = 5 sub-questions × `15 Marks` each).
+- **Word Count vs Target:** Each sub-answer is concise (`~30–45 words`), well within the optimal `60–90 words` ceiling per `15M` question.
+- **Sub-Parts Attempted:** All 5 sub-questions ((a), (b), (c), (d), (e)) successfully attempted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[N] | VerbatimLifting=[N] (0-10% overlap, true paraphrase) | PervasiveGrammar=[N] | OmittedSubPart=[N] | Tier=[Distinction]`
+- **Active Cap:** None (Except Question Max `75.0 / 75.0`).
+- **Final Score:** **`60.0 / 75.0`** (`Distinction` / `Top Cap` for Q2 Comprehension: `12.0 / 15` per sub-question).
+- **Breakdown:**
+  - (a) Trajectory of scientific progress: `12.0 / 15`
+  - (b) Role of paradigm in normal science: `12.0 / 15`
+  - (c) Occurrence of scientific crisis: `12.0 / 15`
+  - (d) Accomplishment of new paradigm: `12.0 / 15`
+  - (e) Factors influencing scientific consensus: `12.0 / 15`
+- **Tags (`02`):** None. (Exemplary paraphrase and accuracy).
+
+---
+
+### 3. Section-by-Section Critique
+- **(a) Trajectory (`12.0/15`):** Excellent capture of non-linear progression ("alternating phases: long stretches of routine problem-solving interrupted by major conceptual breakthroughs"). Zero verbatim lifting; highly articulate syntax.
+- **(b) Paradigm Role (`12.0/15`):** Accurately conveys how normal science functions within a shared framework ("supplies the shared framework that determines which research questions are valid"). Clear and concise.
+- **(c) Scientific Crisis (`12.0/15`):** Captures the accumulation of anomalies and erosion of trust ("stubborn, unexplainable irregularities pile up, gradually undermining trust") without copying text directly.
+- **(d) New Paradigm (`12.0/15`):** Effectively translates the restructuring of observations ("reinterprets known evidence by resting on a radically altered set of foundational premises").
+- **(e) Consensus Factors (`12.0/15`):** Brilliantly maps generational turnover, institutional resistance/inertia, and aesthetic elegance ("relative elegance of competing explanations") into precise, elegant prose.
+
+---
+
+### 4. Model Paraphrase Exemplar
+- *All candidate sub-answers demonstrate publication-grade adherence to the "Own Words Mandate" (Q2 Rule), successfully avoiding the copy-paste trap while retaining 100% factual fidelity to the stimulus passage.*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Maintain Precision:* Continue using precise lexical equivalents (`generational turnover` -> `younger cohorts replacing older scholars`) to secure full paraphrase marks.
+  2. *Syntactic Variety:* Keep mixing simple, compound, and complex structures to ensure flow.
+  3. *Conciseness:* Avoid padding answers beyond 50 words; keep them tightly focused on the core prompt.
+- **5-Min Drill:** `#ComprehensionParaphrase` — Practice taking an unseen paragraph and rewriting every sentence using synonyms and structural inversion while preserving exact technical meaning.
+
+---
+
+JSON Math Check: Final_Score=60.0, Max=75 -> target_r=(60.0/75)*4 = 3.2
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":3.2},{"criterion":"accuracy","weight":20,"rating":3.2},{"criterion":"analysis","weight":25,"rating":3.2},{"criterion":"evidence","weight":15,"rating":3.2},{"criterion":"clarity","weight":10,"rating":3.2},{"criterion":"synthesis","weight":5,"rating":3.2}]}
+```

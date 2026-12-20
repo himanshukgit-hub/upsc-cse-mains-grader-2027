@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`1a` text provided).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic`):** 
+   - Asked = `Linear Algebra (Rank-Nullity Theorem for finite-dimensional vector spaces)`
+   - Answer = `Ashoka's Major Rock Edicts, Prakrit, Brahmi, Dhamma, welfare measures`
+   - Match = `No`
+
+**Result:** `off_topic` triggered. Stopping evaluation immediately.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** MATH P1-A (Linear Algebra)
+- **Topic:** Rank-Nullity Theorem (Linear Transformations)
+- **Marks:** 10M
+- **Directive:** State and Prove
+- **Audit:** Complete topic mismatch. The candidate has submitted a response concerning Ancient Indian History (Ashoka's Rock Edicts and Dhamma) instead of Mathematics Optional Linear Algebra.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Off-Topic)*
+- **Step-Marking Breakdown:**
+  - Statement & Hypothesis Setup: `0.0 / 3.0`
+  - Basis Construction & Dimension Argument: `0.0 / 4.0`
+  - Isomorphism / Kernel-Image Exactness: `0.0 / 3.0`
+- **Tags (`03`):** `[Fatal Conceptual / Circular Proof]` (Total Irrelevance / Off-Topic)
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** Zero mathematical content provided.
+- **Derivation & Sign Verification:** Entirely humanities-based essay content substituted into a pure mathematics paper. No linear algebra definitions, vector spaces, bases, or linear transformations are mentioned.
+- **Boundary/Final Check:** No valid mathematical steps exist to evaluate.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+**Statement:** Let $U$ and $V$ be vector spaces over a field $\mathbb{F}$, with $U$ finite-dimensional. If $T: U \to V$ is a linear transformation, then:
+$$\operatorname{rank}(T) + \operatorname{nullity}(T) = \dim(U)$$
+where $\operatorname{rank}(T) = \dim(\operatorname{Im}(T))$ and $\operatorname{nullity}(T) = \dim(\ker(T))$.
+
+**Proof Skeleton:**
+1. Let $\ker(T) = K$. Since $U$ is finite-dimensional, $K$ is also finite-dimensional. Let $\{\alpha_1, \alpha_2, \dots, \alpha_k\}$ be a basis of $K$, so $\dim(K) = k$.
+2. Extend this basis of $K$ to a basis of $U$: $\{\alpha_1, \dots, \alpha_k, \beta_1, \dots, \beta_m\}$, so $\dim(U) = k + m$.
+3. Consider the set of vectors $\{T(\beta_1), T(\beta_2), \dots, T(\beta_m)\} \subset \operatorname{Im}(T)$ and prove it spans $\operatorname{Im}(T)$ and is linearly independent, hence forming a basis of $\operatorname{Im}(T)$ with dimension $m$.
+4. Conclude that $\dim(U) = k + m = \operatorname{nullity}(T) + \operatorname{rank}(T)$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Carefully read the question paper and ensure absolute subject-matter alignment (Pure Mathematics vs. History/Humanities).
+  2. Memorize standard linear algebra definitions ($\ker T$, $\operatorname{Im} T$, basis extension theorem).
+  3. Structure proofs logically by defining bases, extending them, and establishing linear independence.
+- **Full-Marks Blueprint:** Statement ($\text{1M}$) + Basis setup for $\ker T$ ($\text{3M}$) + Extension to $U$ ($\text{3M}$) + Image span/independence proof ($\text{3M}$).
+- **Next-Attempt Drill (5 Min):** Write down the exact statement of the Rank-Nullity theorem and practice the 4-step basis extension proof without looking at notes.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.00
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

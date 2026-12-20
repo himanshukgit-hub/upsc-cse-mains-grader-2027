@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+- **Question Available (`unresolved - missing question`):** No (Question is provided).
+- **Complete Submission (`pending - incomplete submission`):**
+  - `3a: Yes` ("This is the complete submission.")
+  - `3b: Yes` (Clean ending with final boxed-style answer).
+- **Topic Match & Fabrication Guard (`off_topic`):**
+  - Asked = [Derive second-order integrated rate law and calculate half-life]
+  - Answer = [States final second-order half-life formula and substitutes values directly]
+  - Match = Yes (`Match=Yes`).
+  - *Evaluation Note:* The candidate jumped directly to the final half-life formula without performing the integration derivation. This triggers **Guardrail #1 (`[Magic Jump / Skipped Steps]`)**.
+
+---
+
+### 1. Classification & Chemical OCR Audit
+- **Paper / Section:** Chemistry Optional Paper I (Section B — Chemical Kinetics)
+- **Topic:** Second-Order Chemical Kinetics (Integrated Rate Law & Half-Life)
+- **Max Marks:** `10.0`
+- **Directive:** Derive integrated rate law and calculate $t_{1/2}$ with given numerical values.
+- **Sub-Parts:** Part 1: Derive integrated rate law (`5.0M`); Part 2: Calculate half-life numerical (`5.0M`).
+- **Audit:** Clean text output. The candidate correctly evaluates the numerical part but omits the foundational integration step (Guardrail #1) and splits the sub-part credit.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10.0` *(Tier 3 / Guardrail Capped)*
+- **Breakdown:** 
+  - Derivation of Integrated Rate Law: `0.0 / 5.0` *(Omitted via Magic Jump)*
+  - Half-Life Numerical & Substitution: `5.0 / 5.0` *(Correct formula & arithmetic)*
+- **Pitfall Tags:** `[Magic Jump / Skipped Steps]`, `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Differential Rate Law & Setup:** 
+   $$\frac{-d[\text{A}]}{dt} = k[\text{A}]^2$$
+2. **Integration Step (Omitted by Candidate):**
+   $$\int_{[\text{A}]_0}^{[\text{A}]_t} \frac{d[\text{A}]}{[\text{A}]^2} = -k \int_0^t dt \implies \left[-\frac{1}{[\text{A}]}\right]_{[\text{A}]_0}^{[\text{A}]_t} = -kt \implies \frac{1}{[\text{A}]_t} - \frac{1}{[\text{A}]_0} = kt$$
+3. **Half-Life Derivation ($t = t_{1/2}$ when $[\text{A}]_t = [\text{A}]_0 / 2$):**
+   $$\frac{1}{[\text{A}]_0/2} - \frac{1}{[\text{A}]_0} = k t_{1/2} \implies \frac{2}{[\text{A}]_0} - \frac{1}{[\text{A}]_0} = \frac{1}{[\text{A}]_0} = k t_{1/2} \implies t_{1/2} = \frac{1}{k[\text{A}]_0}$$
+4. **Numerical Substitution Audit:**
+   $$t_{1/2} = \frac{1}{0.40\text{ L mol}^{-1}\text{s}^{-1} \times 0.050\text{ mol L}^{-1}} = \frac{1}{0.020\text{ s}^{-1}} = 50.0\text{ s}$$
+   - *Unit Check:* $\text{L mol}^{-1}\text{s}^{-1} \times \text{mol L}^{-1} = \text{s}^{-1}$; taking the reciprocal yields $\text{s}$. The numerical calculation and units are entirely correct.
+
+---
+
+### 4. Exact Derivation & Missing Steps
+To secure full marks (`10/10`), the script must explicitly show the calculus integration step:
+1. State rate equation: $-\frac{d[\text{A}]}{dt} = k[\text{A}]^2$.
+2. Separate variables: $\frac{d[\text{A}]}{[\text{A}]^2} = -k\,dt$.
+3. Integrate between limits $t = 0$ ($[\text{A}] = [\text{A}]_0$) and $t = t$ ($[\text{A}] = [\text{A}]_t$):
+   $$\int_{[\text{A}]_0}^{[\text{A}]_t} [\text{A}]^{-2} d[\text{A}] = -k \int_0^t dt \implies -\left(\frac{1}{[\text{A}]_t} - \frac{1}{[\text{A}]_0}\right) = -kt \implies \frac{1}{[\text{A}]_t} - \frac{1}{[\text{A}]_0} = kt$$
+4. Substitute $[\text{A}]_{t_{1/2}} = \frac{[\text{A}]_0}{2}$ to obtain $t_{1/2} = \frac{1}{k[\text{A}]_0}$.
+5. Substitute numerical values: $t_{1/2} = \frac{1}{0.40 \times 0.050} = 50.0\text{ s}$.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never jump straight to final formulas:* Always show variable separation and definite integration for differential rate laws.
+  2. *State assumptions:* Mention that the reaction follows second-order kinetics with respect to reactant $\text{A}$.
+  3. *Box final answers with units:* Always include explicit SI/chemical units ($\text{s}$) in the final evaluated result.
+- **Full-Marks Blueprint:** Definition $\rightarrow$ Differential Rate Law $\rightarrow$ Variable Separation $\rightarrow$ Definite Integration $\rightarrow$ General Integrated Rate Law $\rightarrow$ Half-Life Condition ($[\text{A}]_t = [\text{A}]_0/2$) $\rightarrow$ Substitution with SI Units $\rightarrow$ Boxed Result.
+- **5-Min Drill (Magic Jump Prevention):** Practice writing out full integration steps for zero, first, second, and fractional order rate equations within 90 seconds without skipping steps.
+
+---
+
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

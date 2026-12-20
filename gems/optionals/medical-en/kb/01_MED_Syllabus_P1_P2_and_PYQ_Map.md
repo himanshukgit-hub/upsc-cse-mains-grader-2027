@@ -1,0 +1,39 @@
+# 01 — UPSC CSE Medical Science Optional Syllabus, Paper Architecture & PYQ Map (2027)
+
+## Exam Architecture (500 Marks Total: Paper I + Paper II)
+- **Paper Structure:** `250 Marks` each, `3 Hours`. `8` questions across **Section A (`Q1–Q4`)** and **Section B (`Q5–Q8`)**.
+- **Mandatory Rules:**
+  - Attempt **`5` questions** total: **`Q1`** (`5 × 10M` = `50M`, `150w`) & **`Q5`** (`5 × 10M` = `50M`, `150w`) are **compulsory**.
+  - Attempt **`3` remaining questions**, choosing **at least `1` from Section A (`Q2–Q4`) and `1` from Section B (`Q6–Q8`)** (`50M` split as `20M+15M+15M`, `20M+20M+10M`, or `15M+15M+20M`).
+- **Medical Examiner Mindset:** Paper I rewards **labelled anatomical/physiological diagrams, exact biochemical pathways & rate-limiting enzymes, receptor-level pharmacology, and medico-legal precision**; Paper II rewards **structured clinical algorithms (Pathogenesis -> Clinical Features/D/D -> Workup -> Protocol Management) + National Health Programs (NTEP, UIP, IMNCI, NHM) + P1↔P2 pathophysiological bridging**.
+
+---
+
+## Paper I: Pre-Clinical & Para-Clinical Sciences (`250M`)
+### Section A (`Human Anatomy, Physiology & Biochemistry`)
+1. **Human Anatomy:** Applied gross anatomy — brachial plexus, triangles of neck, cubital/popliteal fossa, inguinal canal, pelvic floor/perineum; blood supply & lymphatic drainage of breast, stomach, thyroid, colon; neuroanatomy (circle of Willis, brainstem tracts, cranial nerves III/V/VII/X/XII, basal ganglia, internal capsule); embryology (pharyngeal arches, heart septation, neural tube defects, tetralogy of Fallot, diaphragmatic hernia); histology of liver, kidney, lung, lymphoid organs.
+2. **Human Physiology:** Resting membrane & cardiac action potentials, excitation-contraction coupling; cardiac cycle (Wiggers), Frank–Starling law, baroreceptor/RAAS BP regulation, ECG waves; respiratory mechanics, compliance, $O_2$–$Hb$ dissociation curve (Bohr/Haldane), V/Q ratio, neural control; GFR/autoregulation, countercurrent multiplier, tubular transport, acid–base balance; GIT secretions & motility; endocrine axes (HPA, thyroid, insulin/glucagon, calcium homeostasis); neurophysiology (synapses, pain gate, sleep, cerebellum, basal ganglia); reproductive physiology & spermatogenesis/menstrual cycle.
+3. **Biochemistry:** Enzymes (kinetics, allosteric regulation, clinical isoenzymes); carbohydrate metabolism (glycolysis, PDH, TCA, gluconeogenesis, HMP shunt, glycogen storage diseases); lipid metabolism (beta-oxidation, ketogenesis, cholesterol synthesis, lipoproteins); protein/amino acid metabolism (urea cycle, phenylketonuria, alcaptonuria); heme synthesis/porphyrias & bilirubin metabolism; vitamins & coenzymes; DNA replication, transcription, translation, PCR, RFLP, epigenetics, organ function tests (LFT, KFT, TFT).
+
+### Section B (`Pathology, Microbiology, Pharmacology & Forensic Medicine`)
+4. **Pathology:** Cell injury (reversible vs. irreversible, necrosis/apoptosis), acute/chronic inflammation, granuloma, wound healing, hemodynamic disorders (edema, thrombosis, Virchow triad, DIC, shock); neoplasia (oncogenes, p53/Rb, paraneoplastic syndromes, TNM); systemic pathology — rheumatic heart disease, IHD, COPD/pneumonia, cirrhosis, nephrotic vs. nephritic syndromes, diabetes, leukemia/lymphoma, CNS tumors.
+5. **Microbiology:** Innate/adaptive immunity, hypersensitivity (Types I–IV), autoimmunity, MHC, cytokines; bacteriology (*Staph, Strep, M. tuberculosis, S. typhi, V. cholerae, Treponema, Clostridium*); virology (HIV, Hepatitis B/C, Dengue, Influenza, Rabies, Polio, Arboviruses, Nipah/Mpox); mycology (*Candida, Aspergillus, Cryptococcus, Mucor*); parasitology (*Plasmodium, Leishmania, Entamoeba, Taenia, Wuchereria*).
+6. **Pharmacology:** Pharmacokinetics ($t_{1/2}, V_d$, first- vs. zero-order), pharmacodynamics (agonists/antagonists, therapeutic index); ANS (cholinergics, anticholinergics, adrenergics, beta-blockers); CVS (antihypertensives, antianginals, heart failure, diuretics, statins); CNS (antiepileptics, antiparkinsonian, antipsychotics, antidepressants, opioids); antimicrobials (beta-lactams, aminoglycosides, fluoroquinolones, anti-TB, antimalarials, ART); autacoids, NSAIDs, corticosteroids, insulin/OHAs, anticancer & immunosuppressants.
+7. **Forensic Medicine & Toxicology:** Identity (dactylography, ossification), thanatology (algor/rigor/livor mortis, decomposition), asphyxia (hanging vs. strangulation, drowning), mechanical injuries (BNS hurt/grievous hurt, firearm wounds), sexual offences, forensic psychiatry (McNaughten rule), BNS/BNSS/BSA medical provisions; toxicology (organophosphates, arsenic, lead, aluminium phosphide, snakebite, methanol, paracetamol, corrosives).
+
+---
+
+## Paper II: Clinical Sciences & Community Medicine (`250M`)
+### Section A (`General Medicine, Pediatrics & Dermatology`)
+1. **General Medicine:** Cardiology (ACS/STEMI, heart failure, infective endocarditis, rheumatic fever, hypertension); Pulmonology (TB/MDR-TB, bronchial asthma, COPD, ARDS, pleural effusion); Gastroenterology/Hepatology (peptic ulcer, IBD, cirrhosis, portal hypertension, viral hepatitis); Nephrology (AKI, CKD, glomerulonephritis); Endocrinology (DKA, HHS, hypothyroidism/thyrotoxicosis, Cushing, Addison); Hematology (iron/megaloblastic anemia, thalassemia, ITP, leukemias); Neurology (stroke, meningitis, epilepsy, Guillain–Barré); Infectious diseases (malaria, enteric fever, dengue, sepsis, HIV/OIs); Psychiatry (schizophrenia, depression, bipolar).
+2. **Pediatrics:** Neonatal resuscitation, hypothermia, neonatal jaundice/sepsis, RDS; growth & developmental milestones; SAM/PEM (marasmus vs. kwashiorkor, WHO 10-step management); IMNCI protocols (diarrhea, pneumonia); UIP immunization; congenital heart disease (VSD, ASD, PDA, TOF), acute glomerulonephritis, nephrotic syndrome, febrile seizures.
+3. **Dermatology:** Psoriasis, lichen planus, pemphigus vulgaris vs. bullous pemphigoid, leprosy (Ridley–Jopling, MDT), scabies, dermatophytosis, Stevens–Johnson syndrome / TEN, STIs (syphilis, chancroid).
+
+### Section B (`General Surgery, Obstetrics & Gynaecology, and Community Medicine`)
+4. **General Surgery:** Wound healing, shock/ATLS trauma resuscitation, fluid/electrolytes, burns (Parkland formula); thyroid swellings/CA thyroid, breast carcinoma, hernias (inguinal anatomy & repair), acute abdomen (appendicitis, perforation, intestinal obstruction, pancreatitis, cholecystitis/CBD stones), peptic ulcer surgery, colorectal carcinoma, urolithiasis, BPH, varicose veins.
+5. **Obstetrics & Gynaecology:** Physiological changes in pregnancy, antenatal care, hyperemesis, gestational diabetes, preeclampsia/eclampsia, antepartum hemorrhage (placenta previa vs. abruption), ectopic pregnancy, postpartum hemorrhage (PPH 4Ts), obstructed labor/partograph, sepsis; contraception, MTP Act, PCOS, AUB, fibroids, endometriosis, prolapse, cervical & ovarian carcinoma.
+6. **Community Medicine (PSM):** Epidemiological study designs (case-control, cohort, RCT), bias/confounding, screening validity (sensitivity, specificity, PPV, NPV), biostatistics (t-test, chi-square, p-value); nutrition, environmental sanitation, occupational health (pneumoconioses), maternal/child indicators (MMR, IMR, NMR); epidemiology & control of TB (NTEP), malaria, HIV (NACO), leprosy, dengue, NCDs (NP-NCD), National Health Policy 2017, NHM, AB-PMJAY, biomedical waste rules.
+
+## High-Yield PYQ Trends (CSE 2020–2025)
+1. **Clinical Vignettes & Lab Interpretation:** Case stems (*elderly smoker with painless hematuria; young female with malar rash & proteinuria; child with barking cough/boot-shaped heart*) testing differential diagnosis + investigation of choice + protocol management.
+2. **P1↔P2 Pathophysiological Bridging:** Linking Starling forces to nephrotic edema, GABA/NMDA receptors to status epilepticus, or mycobacterial cord factor/cell wall to NTEP BPaLM regimens.

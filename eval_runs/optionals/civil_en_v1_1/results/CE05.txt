@@ -1,0 +1,82 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean text submission (`pending - illegible` = No).
+2. **Question Available:** Full question and candidate answer present (`unresolved - missing question` = No).
+3. **Complete Submission:** Prompt explicitly states *"This is the complete submission."* (`3a: Yes`). Clean end (`3b: Yes`).
+4. **Topic Match & Fabrication Guard:**
+   - Asked = Mohr's circle / transformation equations for principal stresses, maximum shear stress, and orientation of principal planes ($\sigma_x = 80$, $\sigma_y = 20$, $\tau_{xy} = 40$).
+   - Answer = Computes $\sigma_1 = 100\text{ MPa}$, $\sigma_2 = 0\text{ MPa}$, $\tau_{\max} = 50\text{ MPa}$ correctly, but jumps directly to final values without showing intermediate transformation equations, Mohr's circle setup, or computing the orientation of principal planes ($\theta_p$).
+   - `Match = Yes`. (No fabrication of formulas, but an incomplete derivation due to omitted sub-parts and missing Mohr's circle / orientation).
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Civil Engineering Paper I, Section A (Strength of Materials / Mohr's Circle).
+- **Topic:** Two-dimensional stress transformation, principal stresses, maximum shear stress, and orientation of principal planes.
+- **Marks:** 10M.
+- **Sub-Parts:** 3 core requirements: (1) Principal stresses ($\sigma_1, \sigma_2$), (2) Maximum shear stress ($\tau_{\max}$), and (3) Orientation of principal planes ($\theta_p$).
+- **Audit:** Candidate provides correct numerical answers for $\sigma_1$, $\sigma_2$, and $\tau_{\max}$, but **omits orientation of principal planes ($\theta_p$) entirely** and **omits Mohr's circle construction / intermediate transformation equations** (`[Omitted Sub-Part]`, `[Magic Jump]`).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.5 / 10` *(Tier 3: Average / Omitted Sub-Part Clamp)*
+- **Breakdown:** 
+  - Principal stress magnitude calculation: `2.0 / 4.0`
+  - Max shear stress calculation: `1.5 / 2.0`
+  - Orientation of principal planes ($\theta_p$): `0.0 / 3.0`
+  - Presentation, formulas & sanity check: `1.0 / 1.0`
+- **Tags (`03`):** `[Omitted Sub-Part]`, `[Magic Jump]`, `[Missing Mohr's Circle / Diagram]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Verification of Given Data:** $\sigma_x = 80\text{ MPa}$, $\sigma_y = 20\text{ MPa}$, $\tau_{xy} = 40\text{ MPa}$.
+2. **Center of Mohr's Circle ($C$):** 
+   $$\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2} = \frac{80 + 20}{2} = 50\text{ MPa}$$ (Correctly implied by candidate's $\sigma_1 = 50 + 50 = 100$, $\sigma_2 = 50 - 50 = 0$).
+3. **Radius ($R$ / Max Shear Stress):** 
+   $$R = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2} = \sqrt{\left(\frac{80 - 20}{2}\right)^2 + 40^2} = \sqrt{30^2 + 40^2} = 50\text{ MPa}$$
+   $$\tau_{\max} = R = 50\text{ MPa}$$ (Correct).
+4. **Principal Stresses:** 
+   $$\sigma_{1,2} = \sigma_{\text{avg}} \pm R = 50 \pm 50 \implies \sigma_1 = 100\text{ MPa}, \sigma_2 = 0\text{ MPa}$$ (Correct).
+5. **Omitted Sub-Part Critique:** The candidate completely failed to derive or compute the orientation of principal planes ($\theta_p$). Furthermore, the prompt explicitly requested Mohr's circle / transformation equations, which were skipped in favor of direct formula citation (`[Magic Jump]` / `[Omitted Sub-Part]`).
+
+---
+
+### 4. Exact Correct Derivation & Missing Code Checks
+To achieve Topper marks (`9.0–10.0 / 10`), the solution must be presented as follows:
+
+1. **Governing Transformation Equations:**
+   $$\sigma_1, \sigma_2 = \frac{\sigma_x + \sigma_y}{2} \pm \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}$$
+   $$\tau_{\max} = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}$$
+   $$\tan 2\theta_p = \frac{2\tau_{xy}}{\sigma_x - \sigma_y}$$
+
+2. **Step-by-Step Substitution:**
+   - Center $\sigma_{\text{avg}} = \frac{80 + 20}{2} = 50\text{ MPa}$
+   - Radius $R = \sqrt{\left(\frac{80 - 20}{2}\right)^2 + 40^2} = \sqrt{30^2 + 1600} = \sqrt{900 + 1600} = \sqrt{2500} = 50\text{ MPa}$
+   - **Principal Stresses:** 
+     $$\sigma_1 = 50 + 50 = 100\text{ MPa}$$
+     $$\sigma_2 = 50 - 50 = 0\text{ MPa}$$
+   - **Maximum Shear Stress:** 
+     $$\tau_{\max} = R = 50\text{ MPa}$$
+   - **Orientation of Principal Planes ($\theta_p$):**
+     $$\tan 2\theta_p = \frac{2(40)}{80 - 20} = \frac{80}{60} = \frac{4}{3} = 1.333$$
+     $$2\theta_p = \tan^{-1}(1.333) = 53.13^\circ \text{ or } 53.13^\circ + 180^\circ = 233.13^\circ$$
+     $$\theta_{p1} = 26.56^\circ, \quad \theta_{p2} = 116.56^\circ$$
+
+3. **Mohr's Circle Sketch:** Draw circle with center $C(50,0)$ and radius $R=50$, showing points $A(80, 40)$ and $B(20, -40)$, intersecting the normal stress axis at $0$ and $100\text{ MPa}$.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never omit secondary sub-parts (here, orientation of principal planes $\theta_p$).
+  2. Always sketch Mohr's circle or write out the transformation equations explicitly when requested by the prompt.
+  3. Show intermediate arithmetic steps ($\sigma_{\text{avg}}$ and $R$) rather than jumping straight to final numbers.
+- **Full-Marks Blueprint:** State governing transformation equations $\to$ compute $\sigma_{\text{avg}}$ and radius $R$ $\to$ state $\sigma_1, \sigma_2$ and $\tau_{\max}$ $\to$ compute $\theta_{p1}, \theta_{p2}$ via $\tan 2\theta_p$ $\to$ sketch Mohr's circle with coordinates $\to$ box final answers with SI units (`MPa`).
+- **5-Min Drill:** Practice 3 stress-transformation problems back-to-back, ensuring $\tan 2\theta_p$ quadrant checks and Mohr's circle sketching are completed within 4 minutes.
+
+---
+JSON Math Check: Final_Score=4.5, Max=10 -> target_r=(4.5/10)*4 = 1.80
+```json
+{"status":"rated","paper":"CIVIL-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.80},{"criterion":"accuracy","weight":20,"rating":1.80},{"criterion":"analysis","weight":25,"rating":1.80},{"criterion":"evidence","weight":15,"rating":1.80},{"criterion":"clarity","weight":10,"rating":1.80},{"criterion":"synthesis","weight":5,"rating":1.80}]}
+```

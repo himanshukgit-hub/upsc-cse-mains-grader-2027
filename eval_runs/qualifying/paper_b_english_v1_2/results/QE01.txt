@@ -1,0 +1,51 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`>30%` unreadable? No).
+2. **Question Available (`unresolved - missing question`):** No.
+3. **Complete Submission (`pending - incomplete submission`):** `3a: Yes` (Prompt states: "This is the complete submission.") | `3b: Yes` (Conclusion present or naturally structured).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `Urbanization and Climate Resilience in India`
+   - Answer = `Photosynthesis is the biochemical process by which green plants...`
+   - Match = **No**
+   - **Trigger:** Gate 4 `Match=No` activated. The candidate's submission is completely off-topic (it discusses plant biology and photosynthesis instead of urbanization and climate resilience).
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay
+- **Maximum Marks:** 100 Marks
+- **Target Word Count:** ~600 words
+- **Candidate Word Count:** 54 words
+- **Sub-Parts Attempted:** None (Completely unrelated topic submitted)
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | OffTopic=Yes | Tier=Poor` -> **Active Cap:** `0.0 / 100` (`Match=No`).
+- **Final Score:** `0.0 / 100` (DISQUALIFIED / OFF-TOPIC)
+- **Breakdown:** 
+  - Demand & Relevance: `0.0 / 25`
+  - Structure & Coherence: `0.0 / 20`
+  - Grammar & Syntax: `0.0 / 30`
+  - Vocabulary & Register: `0.0 / 15`
+  - Depth & Examples: `0.0 / 10`
+- **Pitfall Tags:** `[Off-Topic Submission]`
+
+### 3. Section-by-Section Critique
+- **Relevance & Prompt Demand:** The essay prompt specifically requires a discussion on **Urbanization and Climate Resilience in India** (addressing urban heat islands, drainage infrastructure, disaster management, planning policies, and climate vulnerability). The candidate has written a technical scientific paragraph defining **photosynthesis** (thylakoids, chlorophyll, Calvin cycle, RuBisCO). There is zero intersection between the topic asked and the text provided.
+- **Structure & Coherence:** The response is a single isolated paragraph about plant biology. It lacks an introduction, body paragraphs, and conclusion relevant to the essay theme.
+- **Grammar & Mechanics:** While the sentences provided are grammatically structured for a biology exam, they are entirely misplaced in a civil services English essay on climate resilience and urban planning.
+
+### 4. Corrected / Model Rewrites
+- **Model Theme Integration:** An appropriate essay on *Urbanization and Climate Resilience in India* would address how unplanned urban sprawl, concrete encasement of natural water bodies, and the urban heat island effect exacerbate extreme weather events, necessitating sponge cities, decentralized drainage, and climate-responsive master planning.
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Read Prompt Carefully:** Always verify the essay topic before beginning to write to avoid answering from memory on an entirely different subject.
+2. **Maintain Relevance:** Ensure every paragraph directly supports the thesis statement corresponding to the UPSC prompt.
+3. **Check Word Count and Structure:** Aim for a well-structured, 500–600 word argumentative/expository prose in continuous paragraphs.
+- **5-Min Drill:** `#1 [Off-Topic Submission]`
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

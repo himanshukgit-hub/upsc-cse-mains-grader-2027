@@ -1,0 +1,83 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`Yes`). Candidate answer text is fully legible and structured.
+- **2. Question Available:** Pass (`Yes`). Question 8a (20M) on Newton-Raphson power flow for a 2-bus system is fully specified.
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`). The prompt explicitly states `"This is the complete submission."` and ends cleanly with the candidate's final answer.
+- **4. Topic Match & Fabrication Guard:** 
+  - Asked Topic = Power Systems (Newton-Raphson Load Flow, 2-Bus, $Y_{bus}$, Jacobian).
+  - Candidate Answer = Power Systems Newton-Raphson iterative steps, $Y_{bus}$ formulation, mismatch calculation, Jacobian evaluation, and first update.
+  - `Match = Yes`. (Valid Electrical Engineering attempt; no off-topic subjects like history or biology).
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper & Section:** Electrical Engineering Optional Paper II, Section B (`Power Systems: Analysis & Control`).
+- **Topic:** Newton-Raphson Load Flow Analysis (Polar coordinates, 2-bus system, Lossless line).
+- **Marks:** `20M` (Sub-parts: $Y_{bus}$ formulation, NR equation setup, first iteration numerical execution).
+- **Presentation & Audit:** The candidate sets up the $Y_{bus}$ matrix, states mismatch formulas, evaluates the Jacobian matrix at the flat start ($V_2^{(0)} = 1.0\angle 0^\circ$), computes the state updates $\Delta\delta_2$ and $\Delta|V_2|$, and obtains the updated bus voltage $V_2^{(1)}$. 
+- **Mathematical Integrity Check:** 
+  - $Y_{bus} = \begin{bmatrix} -j5 & j5 \\ j5 & -j5 \end{bmatrix}$ is correct for a lossless line of $X_{12} = 0.2\text{ pu}$ ($y_{12} = -j5$).
+  - Power equations for Bus 2 ($P_2 = |V_2||V_1| B_{21} \sin(\delta_2 - \delta_1)$ or standard polar form): At $\delta_1 = 0, \delta_2 = 0, |V_1|=|V_2|=1.0$, $P_2^{(calc)} = 0$, $Q_2^{(calc)} = -B_{22}|V_2|^2 - |V_2||V_1|B_{21}\cos(\delta_2-\delta_1) = -(-5)(1) - (1)(1)(5)(1) = 5 - 5 = 0$. (Candidate used $5|V_2|^2 - 5|V_2||V_1|\cos\delta_2$, which matches correctly).
+  - Mismatch: $\Delta P_2 = P_2^{sched} - P_2^{calc} = -0.8 - 0 = -0.8\text{ pu}$; $\Delta Q_2 = Q_2^{sched} - Q_2^{calc} = -0.4 - 0 = -0.4\text{ pu}$. Correct.
+  - Jacobian elements: 
+    - $\frac{\partial P_2}{\partial \delta_2} = -|V_2||V_1|B_{21}\sin(\delta_2-\delta_1)$ or evaluated correctly as $5.0$.
+    - $\frac{\partial Q_2}{\partial |V_2|} = 2|V_2|(-B_{22}) - |V_1|B_{21}\cos(\delta_2-\delta_1) = 2(1)(5) - (1)(5)(1) = 10 - 5 = 5.0$. Correct.
+  - Updates: $\Delta\delta_2 = -0.8/5.0 = -0.16\text{ rad} = -9.167^\circ$; $\Delta|V_2| = -0.4/5.0 = -0.08\text{ pu}$.
+  - $V_2^{(1)} = 1.0 - 0.08 = 0.92\text{ pu}$, $\delta_2^{(1)} = -9.17^\circ$. Exact and fully rigorous.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `18.5 / 20.0` (Topper / Full Rigor Tier)
+- **Breakdown:** 
+  - $Y_{bus}$ Formulation: `3.5 / 3.5`
+  - NR Power Flow Equations & Mismatches: `5.0 / 5.0`
+  - Jacobian Matrix Evaluation at Flat Start: `5.0 / 5.0`
+  - First Iteration Update & Final Voltage Vector: `5.0 / 6.5` (Minor stylistic omission of explicit matrix equation layout before inversion, but mathematically pristine).
+- **Tags:** None. (Exemplary numerical execution with correct units, equations, and intermediate checks).
+
+---
+
+### 3. Step-by-Step Verification
+1. **$Y_{bus}$ Construction:** 
+   Series admittance $y_{12} = 1/z_{12} = 1/j0.2 = -j5.0\text{ pu}$. 
+   $Y_{11} = -j5.0$, $Y_{12} = j5.0$, $Y_{21} = j5.0$, $Y_{22} = -j5.0$.
+   $Y_{bus} = \begin{bmatrix} -j5.0 & j5.0 \\ j5.0 & -j5.0 \end{bmatrix}\text{ pu}$. **[Verified]**
+2. **Scheduled Loads & Initial Guess:** 
+   $P_{G2} = 0, Q_{G2} = 0 \implies P_2 = -0.8\text{ pu}, Q_2 = -0.4\text{ pu}$.
+   Flat start: $V_1 = 1.0\angle 0^\circ$, $V_2^{(0)} = 1.0\angle 0^\circ$. **[Verified]**
+3. **Calculated Power & Mismatches:** 
+   $P_2^{(0)} = |V_2||V_1|B_{21}\sin(\delta_2 - \delta_1) = 0$ (since $\delta_1 = \delta_2 = 0$).
+   $Q_2^{(0)} = -|V_2|^2 B_{22} - |V_2||V_1|B_{21}\cos(\delta_2 - \delta_1) = -(1)^2(-5) - (1)(1)(5)\cos(0) = 5 - 5 = 0$.
+   $\Delta P_2 = P_2^{sch} - P_2^{(0)} = -0.8 - 0 = -0.8\text{ pu}$.
+   $\Delta Q_2 = Q_2^{sch} - Q_2^{(0)} = -0.4 - 0 = -0.4\text{ pu}$. **[Verified]**
+4. **Jacobian Matrix Elements:**
+   - $J_{11} = \frac{\partial P_2}{\partial \delta_2} = |V_2||V_1|B_{21}\cos(\delta_2-\delta_1) = (1)(1)(5)\cos(0) = 5.0$.
+   - $J_{12} = \frac{\partial P_2}{\partial |V_2|} = |V_1|B_{21}\sin(\delta_2-\delta_1) = 0$.
+   - $J_{21} = \frac{\partial Q_2}{\partial \delta_2} = -|V_2||V_1|B_{21}\sin(\delta_2-\delta_1) = 0$.
+   - $J_{22} = \frac{\partial Q_2}{\partial |V_2|} = -2|V_2|B_{22} - |V_1|B_{21}\cos(\delta_2-\delta_1) = 2(1)(5) - (1)(5)(1) = 10 - 5 = 5.0$.
+   $\mathbf{J} = \begin{bmatrix} 5.0 & 0 \\ 0 & 5.0 \end{bmatrix}$. **[Verified]**
+5. **State Updates & $V_2^{(1)}$:**
+   $\begin{bmatrix} \Delta\delta_2 \\ \Delta|V_2| \end{bmatrix} = \mathbf{J}^{-1} \begin{bmatrix} \Delta P_2 \\ \Delta Q_2 \end{bmatrix} = \begin{bmatrix} 1/5 & 0 \\ 0 & 1/5 \end{bmatrix} \begin{bmatrix} -0.8 \\ -0.4 \end{bmatrix} = \begin{bmatrix} -0.16\text{ rad} \\ -0.08\text{ pu} \end{bmatrix}$.
+   $\Delta\delta_2 = -0.16 \times \frac{180}{\pi} = -9.167^\circ \approx -9.17^\circ$.
+   $V_2^{(1)} = V_2^{(0)} + \Delta V_2 = (1.0 - 0.08)\angle(0^\circ - 9.17^\circ) = 0.92\angle -9.17^\circ\text{ pu}$. **[Verified]**
+
+---
+
+### 4. Exact Correct Derivation
+The candidate's derivation is already mathematically exact, complete, and follows rigorous power system load-flow principles. To achieve absolute Topper status (`20/20`), candidates should explicitly write out the standard polar power flow summation equations before substitution and frame the matrix linear equation $\mathbf{J} \Delta\mathbf{X} = \Delta\mathbf{W}$ explicitly.
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Explicitly state the general polar equations for $P_i$ and $Q_i$ in terms of bus voltage magnitudes, angles, and $Y_{bus}$ elements ($G_{ij}, B_{ij}$) before evaluating for Bus 2.
+  2. Write out the matrix equation $\begin{bmatrix} \Delta P_2 \\ \Delta Q_2 \end{bmatrix} = \begin{bmatrix} J_{11} & J_{12} \\ J_{21} & J_{22} \end{bmatrix} \begin{bmatrix} \Delta\delta_2 \\ \Delta|V_2| \end{bmatrix}$ prior to inversion.
+  3. Include radian-to-degree conversion formula explicitly ($\delta_2^{(1)} = -0.16 \times 180/\pi = -9.17^\circ$).
+- **Full-Marks Blueprint:** $Y_{bus}$ formulation $\to$ Power mismatch vector $\to$ Analytic partial derivatives (Jacobian elements) $\to$ Matrix inversion/solution $\to$ State vector update $\to$ Boxed final phasor result with units (`pu` and `deg`).
+- **5-Min Drill:** Practice a 3-bus Newton-Raphson iteration where $G_{ij} \neq 0$ (lossy line) to master conductance terms in Jacobian off-diagonal and diagonal elements.
+
+---
+JSON Math Check: Final_Score=18.5, Max=20 -> target_r=(18.5/20)*4 = 3.70
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.70},{"criterion":"accuracy","weight":20,"rating":3.70},{"criterion":"analysis","weight":25,"rating":3.70},{"criterion":"evidence","weight":15,"rating":3.70},{"criterion":"clarity","weight":10,"rating":3.70},{"criterion":"synthesis","weight":5,"rating":3.70}]}
+```

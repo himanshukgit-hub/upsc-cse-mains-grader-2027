@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible` = No).
+- **2. Question Available:** Pass (`unresolved - missing question` = No).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:**
+  - Asked: Fisher information, CRLB for $\text{Poisson}(\theta)$, UMVUE of $e^{-\theta}$, and attainment check.
+  - Answer: Derived log-likelihood, first/second derivatives, Fisher Information $I_n(\theta) = n/\theta$, CRLB $= \theta/n$, and noted $\bar{X}$ attains it.
+  - **Match=Yes** (Addresses the asked topic). Note: The candidate *completely omitted* Part (b) (finding the UMVUE of $e^{-\theta}$ and examining CRLB attainment for the parametric function), which triggers Guardrail #3 (`[Omitted Sub-Part]`).
+
+---
+
+### 1. Classification & Table/OCR Audit
+- **Paper/Section:** Statistics Optional Paper I, Section B (Statistical Inference).
+- **Topic:** Fisher Information, CRLB, and UMVUE.
+- **Marks:** 15 Marks.
+- **Sub-Parts:** 
+  - Part (a): Derive Fisher Information and CRLB for $\theta$ (Answered).
+  - Part (b): Find UMVUE of $e^{-\theta}$ and examine CRLB attainment (Omitted).
+- **Audit:** Regularity conditions stated for Part (a); log-likelihood and Fisher Information correctly derived. Part (b) is entirely missing.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **7.0 / 15** *(Band: Tier 2 / Capped | Post-sum clamp due to Omitted Sub-Part)*
+- **Breakdown:** 
+  - Part (a) Derivation & CRLB: `6.5 / 7.5` (Flawless setup and derivation).
+  - Part (b) UMVUE of $e^{-\theta}$ & Attainment: `0.5 / 7.5` (Completely missing).
+- **Tags:** `[Omitted Sub-Part]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Regularity Conditions:** Candidate correctly noted that the support $\{0, 1, 2, \dots\}$ is independent of $\theta$ and that differentiation and summation commute.
+2. **Fisher Information:** 
+   $$\ln L(\theta) = \ln(\theta)\sum x_i - n\theta - \sum \ln(x_i!)$$
+   $$\frac{\partial \ln L}{\partial \theta} = \frac{\sum X_i}{\theta} - n, \qquad \frac{\partial^2 \ln L}{\partial \theta^2} = -\frac{\sum X_i}{\theta^2}$$
+   $$I_n(\theta) = -E\left[-\frac{\sum X_i}{\theta^2}\right] = \frac{n\theta}{\theta^2} = \frac{n}{\theta}$$
+   CRLB for $\theta$ ($\tau(\theta) = \theta \implies \tau'(\theta) = 1$) is $\frac{1}{I_n(\theta)} = \frac{\theta}{n}$. Correct.
+3. **Part (b) Omission:** The candidate provided zero work for finding the UMVUE of $e^{-\theta}$ (using Rao–Blackwell / Lehmann–Scheffe via the complete sufficient statistic $S = \sum X_i$) and checking whether it attains the CRLB for $\tau(\theta) = e^{-\theta}$ (where $\tau'(\theta) = -e^{-\theta}$ and CRLB is $\frac{e^{-2\theta}}{n/\theta}$). Due to the **Omitted Sub-Part Guardrail**, the score is clamped to `<= 7.5 / 15`.
+
+---
+
+### 4. Exact Derivation / Missing Steps (Part b)
+- **Complete Sufficient Statistic:** $S = \sum_{i=1}^n X_i \sim \text{Poisson}(n\theta)$ is complete and sufficient.
+- **Unbiased Estimator:** Consider $T = I(X_1 = 0)$. Then $E[T] = P(X_1 = 0) = e^{-\theta}$.
+- **Rao–Blackwellization:** 
+  $$\phi(S) = E[T \mid S = s] = P(X_1 = 0 \mid \sum_{i=1}^n X_i = s)$$
+  $$= \frac{P(X_1 = 0) P(\sum_{i=2}^n X_i = s)}{P(\sum_{i=1}^n X_i = s)} = \frac{e^{-\theta} \frac{((n-1)\theta)^s e^{-(n-1)\theta}}{s!}}{\frac{(n\theta)^s e^{-n\theta}}{s!}} = \left(1 - \frac{1}{n}\right)^s$$
+- **UMVUE:** By Lehmann–Scheffe, $\left(1 - \frac{1}{n}\right)^{\sum X_i}$ is the unique UMVUE of $e^{-\theta}$.
+- **CRLB Attainment for $\tau(\theta) = e^{-\theta}$:** 
+  $$\text{CRLB} = \frac{[\tau'(\theta)]^2}{I_n(\theta)} = \frac{(-e^{-\theta})^2}{n/\theta} = \frac{\theta e^{-2\theta}}{n}$$
+  The variance of the UMVUE is $\text{Var}\left(\left(1 - \frac{1}{n}\right)^{\sum X_i}\right) = e^{-2\theta}\left(e^{\theta/n} - 1\right) \neq \text{CRLB}$. Thus, the UMVUE does **not** attain the CRLB (which is expected since $\theta e^{-2\theta}/n$ cannot be achieved by any unbiased estimator for all $\theta$).
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always read all sub-parts of a question before starting to write. Leaving Part (b) blank caps a 15M question at `<= 7.5 / 15`.
+  2. Clearly distinguish between estimating the parameter $\theta$ ($\tau(\theta) = \theta$) and a function of the parameter ($\tau(\theta) = e^{-\theta}$).
+  3. Apply Rao–Blackwell theorem using an indicator function for complete sufficient statistics when finding UMVUEs for exponential family parameters.
+- **Full-Marks Blueprint:** State regularity conditions $\to$ derive $I_n(\theta) = n/\theta \to$ state CRLB for $\theta \to$ set up conditional expectation $E[I(X_1=0) | \sum X_i = s] \to$ derive UMVUE $\left(1-\frac{1}{n}\right)^{\sum X_i} \to$ compute its variance and compare with CRLB for $e^{-\theta}$.
+- **Next-Attempt Drill (5 Min):** Write out the complete Rao–Blackwell conditioning steps for finding the UMVUE of $P(X_1 = k)$ in a Poisson sample.
+
+```json
+{"status":"rated","paper":"STAT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

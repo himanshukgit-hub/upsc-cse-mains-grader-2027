@@ -1,0 +1,66 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed candidate answer (`Match=Yes`).
+2. **Question Available:** Valid question present (`Match=Yes`).
+3. **Complete Submission:** Confirmed complete submission (`Match=Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = Carnot efficiency, actual heat rejected, universe entropy change | Answer = Computes $\eta_{\text{carnot}}$, $Q_C$, and $\Delta S_{\text{univ}}$ with an arithmetic slip in $\Delta S_C$ | Match = Yes.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Optional Paper I, Section B (Thermal & Statistical Physics).
+- **Topic:** Thermodynamics — Second Law, Carnot Efficiency, Clausius Inequality & Entropy of the Universe.
+- **Marks:** 15M (divided into three sub-parts: Carnot efficiency, actual heat rejected $Q_C$, and net entropy change $\Delta S_{\text{univ}}$).
+- **Audit:** Clear thermodynamic sign conventions used for heat reservoirs, but contains a clear mid-way arithmetic slip in evaluating $\Delta S_C$ ($1500 / 300$ evaluated as $+3.0\text{ J/K}$ instead of $+5.0\text{ J/K}$), which physically violates the Second Law ($\Delta S_{\text{univ}} \ge 0$ for irreversible processes).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **9.5 / 15** (Tier 2/3 Capped — Sign / Arithmetic Slip & Second Law violation).
+- **Step-Marking Breakdown:**
+  - Part 1 (Maximum Carnot Efficiency & Actual Efficiency): `5.0 / 5.0`
+  - Part 2 (Actual Heat Rejected $Q_C$ via First Law): `4.0 / 4.0`
+  - Part 3 (Reservoir Entropy Changes & $\Delta S_{\text{univ}}$ calculation): `0.5 / 6.0` (Arithmetic slip $1500/300 = 3$ instead of $5$, leading to unphysical negative universe entropy change $-1.0\text{ J/K}$ which violates the Second Law of Thermodynamics).
+- **Tags:** `[Sign / Dimensional / Arithmetic Slip]`, `[Wrong Limit / Conservation Violation]`.
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Carnot Efficiency & First Law ($Q_C$):** 
+   - Candidate correctly computes $\eta_{\text{carnot}} = 1 - T_C/T_H = 1 - 300/600 = 0.50$ (50%).
+   - First law conservation $Q_C = Q_H - W = 2400 - 900 = 1500\text{ J}$ is correct.
+2. **Entropy Changes ($\Delta S$):**
+   - Hot reservoir: $\Delta S_H = -\frac{Q_H}{T_H} = -\frac{2400}{600} = -4.0\text{ J/K}$ (Correct).
+   - Cold reservoir: $\Delta S_C = +\frac{Q_C}{T_C} = +\frac{1500}{300} = +5.0\text{ J/K}$ (Candidate incorrectly writes $+3.0\text{ J/K}$).
+   - Universe entropy change: $\Delta S_{\text{univ}} = \Delta S_H + \Delta S_C = -4.0 + 5.0 = +1.0\text{ J/K}$ (For an irreversible engine, $\Delta S_{\text{univ}} > 0$).
+3. **Physical Sanity Check:** Candidate's final answer yielded $\Delta S_{\text{univ}} = -1.0\text{ J/K}$, which violates the Kelvin–Planck / Clausius statement and the Second Law of Thermodynamics ($\Delta S_{\text{univ}} \ge 0$). This triggered Guardrail `#4` and capped the final score at $\le 9.5/15$.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- **Carnot Efficiency:**
+  $$\eta_{\text{max}} = 1 - \frac{T_C}{T_H} = 1 - \frac{300\text{ K}}{600\text{ K}} = 0.50 \quad (50\%)$$
+- **Heat Rejected ($Q_C$):**
+  From conservation of energy ($\Delta U_{\text{cycle}} = 0$):
+  $$Q_H = W + Q_C \implies Q_C = 2400\text{ J} - 900\text{ J} = 1500\text{ J}$$
+- **Entropy Change of the Universe ($\Delta S_{\text{univ}}$):**
+  $$\Delta S_H = -\frac{Q_H}{T_H} = -\frac{2400\text{ J}}{600\text{ K}} = -4.0\text{ J/K}$$
+  $$\Delta S_C = +\frac{Q_C}{T_C} = +\frac{1500\text{ J}}{300\text{ K}} = +5.0\text{ J/K}$$
+  $$\Delta S_{\text{univ}} = \Delta S_H + \Delta S_C = -4.0 + 5.0 = +1.0\text{ J/K}$$
+- **Boxed Final Answer:**
+  $$\eta_{\text{max}} = 50\%, \quad Q_C = 1500\text{ J}, \quad \Delta S_{\text{univ}} = +1.0\text{ J/K}$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always perform basic arithmetic checks ($1500 / 300 = 5$, not $3$) before finalizing numerical answers.
+  2. Apply the Second Law sanity check: For any real/irreversible thermodynamic cycle, $\Delta S_{\text{univ}}$ **must** be strictly positive ($> 0$). A negative value is a red flag.
+  3. Clearly state the Clausius inequality ($\oint \frac{dQ}{T} \le 0$) when introducing entropy changes for reservoirs.
+- **Full-Marks Blueprint:** State definitions $\rightarrow$ compute $\eta_{\text{max}}$ and $Q_C \rightarrow$ compute $\Delta S_H$ and $\Delta S_C$ with units ($\text{J/K}$) $\rightarrow$ sum to find $\Delta S_{\text{univ}} > 0 \rightarrow$ box final results.
+- **Next-Attempt Drill (5 Min):** Re-solve a similar problem where $T_H = 900\text{ K}, T_C = 300\text{ K}, Q_H = 3000\text{ J}, W = 1200\text{ J}$, ensuring $\Delta S_{\text{univ}} > 0$.
+
+---
+JSON Math Check: Final_Score=9.5, Max=15 -> target_r=(9.5/15)*4 = 2.533
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.53},{"criterion":"accuracy","weight":20,"rating":2.53},{"criterion":"analysis","weight":25,"rating":2.53},{"criterion":"evidence","weight":15,"rating":2.53},{"criterion":"clarity","weight":10,"rating":2.53},{"criterion":"synthesis","weight":5,"rating":2.53}]}
+```

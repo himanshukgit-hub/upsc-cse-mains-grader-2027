@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean typed text (`Yes`)
+2. **Question Available:** Prompt clearly contains Question 2a on Friedman's Expectations-Augmented Phillips Curve (`Yes`)
+3. **Complete Submission:** Explicitly confirmed by user ("This is the complete submission" with full conclusion) (`Yes`)
+4. **Topic Match:** Asked = Friedman's Expectations-Augmented Phillips Curve & Natural Rate Hypothesis | Answer = Friedman, Phelps, expectations-augmented equation, LRPC, Lucas critique, hysteresis | Match = `Yes`
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Economics Paper I, Section A (Macroeconomics)
+- **Topic:** Advanced Macroeconomics — Inflation, Expectations, and Unemployment
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Critically Analyze
+- **Sub-Parts:** (1) Friedman's Expectations-Augmented Phillips Curve & Natural Rate Hypothesis mechanism; (2) Critical evaluation (New Classical rational expectations vs. New Keynesian hysteresis).
+- **Audit:** Clean theoretical formulation with explicit equation, named scholars (Friedman, Phelps, Lucas, Blanchard & Summers), and valid macroeconomic debate.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `10.5 / 15.0` (Good / Interview-Grade Tier)
+- **Breakdown:** 
+  - Demand/Prompt Fulfilment: `3.5 / 5.0`
+  - Theoretical Accuracy & Equations: `2.5 / 3.0`
+  - Critical Analysis & Schools: `2.5 / 4.0`
+  - Clarity, Structure & Diagram Blueprint: `2.0 / 3.0`
+- **Pitfall Tags:** `[Missing Diagram]` (Candidate omitted an explicit axis-labelled diagram showing short-run Phillips curves shifting upward with adaptive expectations to intersect the vertical LRPC at $u_n$).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent scholarly hook. Directly cites A.W. Phillips (1958), Samuelson–Solow, and Milton Friedman (1968) / Edmund Phelps, instantly establishing the historical and theoretical dialectic.
+- **Body / Mechanism:** Clean behavioural equation ($\pi_t = \pi_t^e - \alpha(u_t - u_n)$) with precise explanation of real wage bargaining ($W/P^e$), adaptive expectations, and the mechanism behind the vertical Long-Run Phillips Curve (LRPC) at the Natural Rate of Unemployment ($u_n$). 
+- **Critical Evaluation:** Efficiently covers both flanks—the **New Classical critique** (Lucas Critique and Policy Ineffectiveness Proposition under Rational Expectations) and the **New Keynesian counter-critique** (Blanchard & Summers on hysteresis). 
+- **Conclusion:** Implied through the synthesis of hysteresis and natural rate adjustments, though a formal summarizing sentence tying Friedman's contribution to modern inflation targeting (e.g., central bank credibility and anchoring $\pi^e$) would polish the script.
+
+---
+
+### 4. Missed High-Yield Economics Additions
+1. **Graphical Representation:** Explicitly sketching the family of short-run Phillips curves ($SRPC_0, SRPC_1$) shifting upward as $\pi^e$ adjusts to actual inflation, culminating in the vertical LRPC at $u_n$.
+2. **Lucas Critique Application:** Explicitly noting how econometric policy evaluation based on historical stable SRPC parameters fails when monetary policy changes expectations (Lucas Critique).
+3. **P1 ↔ P2 Indian Policy Bridge:** Noting how the expectations-augmented framework explains modern central banking (RBI's Flexible Inflation Targeting at `4% ± 2%` under Urjit Patel framework) to anchor inflation expectations ($\pi^e$) and prevent costly wage-price spirals.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always include a neatly labelled diagram of SRPC shifting to LRPC in macro questions on the Phillips curve.
+  2. Distinguish clearly between adaptive expectations (Friedman-Phelps) and rational expectations (Lucas-Sargent-Wallace).
+  3. Add a concise policy takeaway linking theoretical expectations management to real-world central bank credibility.
+- **Topper Skeleton:**
+  - *Heading 1:* Evolution of the Phillips Curve (Samuelson-Solow vs. Stagflation of the 1970s).
+  - *Heading 2:* Friedman-Phelps Hypothesis & Mathematical Derivation ($\pi_t = \pi_t^e - \alpha(u_t - u_n)$).
+  - *Heading 3:* Diagrammatic Blueprint (Axis: Inflation $\pi$ vs. Unemployment $u$; vertical LRPC at $u_n$).
+  - *Heading 4:* Critical Dialectic: Rational Expectations (Lucas) vs. Hysteresis (Blanchard-Summers).
+  - *Heading 5:* Conclusion: Central Bank Credibility & Inflation Anchoring.
+- **Next-Attempt Drill (5 Min):** Redraw from memory the 3-curve SRPC upward shift leading to the vertical LRPC, writing out Friedman's expectations-augmented equation and defining the NAIRU parameter $\alpha$.
+
+---
+
+JSON Math Check: Final_Score=10.5, Max=15 -> target_r=(10.5/15)*4 = 2.80
+
+```json
+{"status":"rated","paper":"ECON-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":2.8},{"criterion":"accuracy","weight":20,"rating":2.8},{"criterion":"analysis","weight":25,"rating":2.8},{"criterion":"evidence","weight":15,"rating":2.8},{"criterion":"clarity","weight":10,"rating":2.8},{"criterion":"synthesis","weight":5,"rating":2.8}]}
+```

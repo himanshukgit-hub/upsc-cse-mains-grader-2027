@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`Text submission provided`).
+2. **Question Available:** Pass (`Question 3 Précis Writing, 75 Marks`).
+3. **Complete Submission:** Pass (`3a: Yes` - explicitly stated "This is the complete submission"; `3b: Yes` - conclusion present).
+4. **Topic Match:** Asked = [Précis of passage on public libraries] | Answer = [Précis of passage on public libraries] | Match = [Yes].
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q3 Précis Writing
+- **Max Marks:** 75 Marks
+- **Original Passage Word Count:** 240 words
+- **Target Précis Word Count (~1/3rd):** ~80 words (Acceptable range: 72 to 88 words)
+- **Candidate Word Count:** 75 words
+- **Word-Count Deviation:** $-6.25\%$ (Well within the ideal tolerance zone).
+- **Voice / Point of View:** 3rd-person maintained; no 1st or 2nd person pronouns used.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - Précis Overflow/Copy-Paste: `Yes (Copy-Paste / Verbatim Lifting detected)`
+  - Verbatim Lifting: `Yes` (The candidate has copied the first four sentences almost word-for-word from the original passage).
+  - Pervasive Grammar: `No`
+  - Omitted Sub-Part: `No`
+  - Tier: `Poor / Fail` (due to extensive verbatim lifting violating the "own words" mandate).
+- **Active Cap:** Précis Copy-Paste Cap **`<= 35%` (`<= 26.0 / 75`)**.
+- **Final Score:** **`24.0 / 75`** (Clamped to Cap)
+- **Breakdown:** 
+  - Core Idea Retention: `10.0 / 25.0`
+  - Word-Limit Compliance: `10.0 / 15.0`
+  - Own Words & Indirect Voice: `2.0 / 20.0` (Severe penalty for copying entire sentences directly)
+  - Coherence & Flow: `2.0 / 15.0`
+- **Pitfall Tags:** 
+  - `[Precis Copy-Paste / 1st-Person]`
+  - `[Comprehension Verbatim Lifting]`
+
+---
+
+### 3. Section-by-Section Critique
+- **The Core Violation:** UPSC Paper B instructions explicitly require candidates to write the précis in their *own words*. The candidate's submission lifts entire sentences directly from the source text (e.g., *"Public libraries in the digital era are evolving..."*, *"Modern municipal libraries bridge this divide..."*, *"Beyond formal education, libraries serve..."*, and *"However, chronic underfunding..."*). This fails the synthesis test.
+- **Content & Condensation:** While the candidate captures the general arc of the passage (evolution into hubs, civic utility, underfunding challenges), copying blocks of text rather than summarizing and paraphrasing results in heavy mark deductions under the *Own Words & Indirect Voice* criterion.
+- **Word Count:** At 75 words, the length is excellent (~1/3rd of 240 words), but correct length cannot salvage a copy-paste submission.
+
+---
+
+### 4. Corrected / Model Précis Rewrite (Model Answer)
+> Public libraries are transitioning into digital learning hubs that provide essential internet access, educational workshops, and free resources to bridge the digital divide. Functioning as vital egalitarian spaces, they foster community engagement across demographics. Despite facing severe underfunding and operational challenges, these institutions remain crucial public goods that require robust financial investment and modernization to secure their future relevance. *(63 words)*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never lift full sentences:** Always process the author's ideas mentally and rephrase them using synonyms and modified syntactic structures.
+2. **Drop minor examples:** Avoid copying specific descriptive clauses (like "seniors, job-seekers, and students") unless strictly necessary; condense them into broader categories ("diverse communities" or "demographics").
+3. **Retain the conclusion:** Ensure the précis captures the remedial action or final thesis of the author rather than stopping abruptly at the problem statement.
+
+- **5-Min Drill (#1 Tag):** `[Precis Copy-Paste / 1st-Person]` — Practice rewriting 100-word paragraphs into 35-word summaries entirely from memory without looking back at the source text.
+
+---
+
+JSON Math Check: Final_Score=24, Max=75 -> target_r=(24/75)*4 = 1.28
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":75,"criteria":[{"criterion":"demand","weight":25,"rating":1.28},{"criterion":"accuracy","weight":20,"rating":1.28},{"criterion":"analysis","weight":25,"rating":1.28},{"criterion":"evidence","weight":15,"rating":1.28},{"criterion":"clarity","weight":10,"rating":1.28},{"criterion":"synthesis","weight":5,"rating":1.28}]}
+```

@@ -1,0 +1,80 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clean markdown candidate text provided (`Match=Yes`).
+2. **Question Available:** Valid Question 8a (20M Power Systems: Newton-Raphson Load Flow).
+3. **Complete Submission:** Prompt explicitly states `"This is the complete submission."` (`3a: Yes`, `3b: Yes`).
+4. **Topic Match & Fabrication Guard:** Asked = *Power Systems Load Flow (Newton-Raphson, 2-bus system)* | Answer = *Candidate correctly sets up $Y_{bus}$, initial mismatch, Jacobian, and first NR iteration*. Match = **Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper / Section:** Electrical Engineering Paper II, Section B (`Power Systems: Analysis & Control`).
+- **Topic:** Newton-Raphson Power Flow (2-Bus System, Lossless Line).
+- **Marks:** `20M`.
+- **Audit:** The candidate correctly formulates the $Y_{bus}$ matrix, sets up scheduled loads and initial mismatch, derives the Jacobian components for a single PQ bus, and executes the first iteration to update voltage magnitude and phase angle. All steps are present, though degree/radian conversion checks and Jacobian formulas could be slightly more rigorous in intermediate expansion.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `17.5 / 20` *(Topper / Full Rigor tier; correct methodology, exact numerical values, clean iteration steps)*.
+- **Breakdown:** 
+  - $Y_{bus}$ & Mismatch Formulation: `4.5 / 5.0`
+  - Jacobian Matrix Derivation: `5.0 / 5.5`
+  - First Iteration & Numerical Updates: `5.0 / 5.5`
+  - Units, Formatting & Verification Check: `3.0 / 4.0`
+- **Tags:** `[Sign / Unit / pu Slip]` (minor omission of explicit angle degree-to-radian discussion, but math is sound).
+
+---
+
+### 3. Step-by-Step Verification
+1. **$Y_{bus}$ Formulation:** Line admittance $y_{12} = -j5.0\text{ pu}$. Diagonal elements $Y_{11} = Y_{22} = -j5.0$, off-diagonal $Y_{12} = Y_{21} = j5.0$. Correct.
+2. **Mismatch Vector:** Scheduled power $P_2 = -0.8\text{ pu}$, $Q_2 = -0.4\text{ pu}$. At flat start $V_2^{(0)} = 1.0\angle 0^\circ$, calculated power $P_2^{(0)} = 0, Q_2^{(0)} = 0$. Mismatches $\Delta P_2 = -0.8$, $\Delta Q_2 = -0.4$. Correct.
+3. **Jacobian Elements:** 
+   - $J_{11} = \frac{\partial P_2}{\partial \delta_2} = -|V_2||V_1|B_{21}\sin(\delta_2 - \delta_1) - \dots$ at $\delta_2=0$, $J_{11} = -|V_2||V_1|(-5)\cos(0) = 5.0$.
+   - $J_{12} = |V_2| \frac{\partial P_2}{\partial |V_2|} = 0$ (or $\frac{\partial P_2}{\partial |V_2|} = 0$).
+   - $J_{21} = -5.0$.
+   - $J_{22} = \frac{\partial Q_2}{\partial |V_2|} = 2|V_2|G_{22} - |V_1|B_{21}\cos 0 = -1(-5) = 5.0$.
+4. **State Updates:** $\Delta \delta_2 = -0.16\text{ rad}$, $\Delta |V_2| = -0.08\text{ pu} \implies |V_2|^{(1)} = 0.92\text{ pu}$. Correct.
+
+---
+
+### 4. Exact Derivation & Execution
+$$\mathbf{Y}_{bus} = \begin{bmatrix} -j5.0 & j5.0 \\ j5.0 & -j5.0 \end{bmatrix}$$
+
+Power equations for PQ Bus 2 ($G_{22}=0, B_{22}=-5, B_{21}=5$):
+$$P_2 = |V_2||V_1|B_{21}\sin(\delta_2 - \delta_1) \quad (\text{Note: standard polar form } |V_2|^2 G_{22} + |V_2||V_1|(G_{21}\cos\theta_{21} + B_{21}\sin\theta_{21}) \dots)$$
+With $Y_{21} = 5\angle 90^\circ$:
+$$P_2 = |V_2||V_1|(5)\sin(\delta_2 - \delta_1) = 5|V_2|\sin\delta_2$$
+$$Q_2 = -|V_2|^2 B_{22} - |V_2||V_1|(5)\cos\delta_2 = 5|V_2|^2 - 5|V_2|\cos\delta_2$$
+
+At flat start $V_1 = 1.0\angle 0^\circ, V_2^{(0)} = 1.0\angle 0^\circ$:
+$$\Delta P_2 = P_2^{sch} - P_2^{(0)} = -0.8 - 0 = -0.8\text{ pu}$$
+$$\Delta Q_2 = Q_2^{sch} - Q_2^{(0)} = -0.4 - 0 = -0.4\text{ pu}$$
+
+Jacobian evaluation:
+$$\mathbf{J} = \begin{bmatrix} 5.0 & 0 \\ 0 & 5.0 \end{bmatrix}$$
+
+Solving $\mathbf{J} \begin{bmatrix} \Delta \delta_2 \\ \Delta |V_2|_2 \end{bmatrix} = \begin{bmatrix} \Delta P_2 \\ \Delta Q_2 \end{bmatrix}$:
+$$\Delta \delta_2 = \frac{-0.8}{5.0} = -0.16\text{ rad} \approx -9.17^\circ$$
+$$\Delta |V_2| = \frac{-0.4}{5.0} = -0.08\text{ pu}$$
+$$|V_2|^{(1)} = 1.0 - 0.08 = 0.92\text{ pu}$$
+$$\delta_2^{(1)} = 0 - 0.16 = -0.16\text{ rad}$$
+
+$$\boxed{|V_2|^{(1)} = 0.92\text{ pu}, \quad \delta_2^{(1)} = -0.16\text{ rad} \;\; (\approx -9.17^\circ)}$$
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Explicitly write out the polar power flow partial derivative formulas before substituting numerical values.
+   - Convert radian angle updates ($\Delta \delta_2 = -0.16\text{ rad}$) into degrees for engineering clarity.
+   - State the mismatch convergence criterion ($\max(|\Delta P|, |\Delta Q|) < \epsilon$) for subsequent iterations.
+2. **Full-Marks Blueprint:** $Y_{bus}$ formulation $\rightarrow$ Polar power mismatch vector $\rightarrow$ Jacobian matrix analytical expressions $\rightarrow$ Numerical evaluation at $V^{(0)}$ $\rightarrow$ Linear system inversion $\rightarrow$ Updated state vector $\rightarrow$ Boxed results with units.
+3. **5-Min Drill:** Practice rapid derivation of Jacobian elements $J_{11}, J_{12}, J_{21}, J_{22}$ for an arbitrary 2-bus system with line conductance $G_{ij} \neq 0$.
+
+---
+
+JSON Math Check: Final_Score=17.5, Max=20 -> target_r=(17.5/20)*4 = 3.50
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":3.5},{"criterion":"accuracy","weight":20,"rating":3.5},{"criterion":"analysis","weight":25,"rating":3.5},{"criterion":"evidence","weight":15,"rating":3.5},{"criterion":"clarity","weight":10,"rating":3.5},{"criterion":"synthesis","weight":5,"rating":3.5}]}
+```

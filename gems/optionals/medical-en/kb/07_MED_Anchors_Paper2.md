@@ -1,0 +1,19 @@
+# 07 — Anchored Calibration Examples: Paper II (Clinical Sciences & PSM)
+
+## Anchor 1 — Diabetic Ketoacidosis (DKA) Management (15M / 250w)
+- **Tier 1 (`3.0 / 15` — Fabrication):** Recommends immediate IV bicarbonate for pH `7.18`, fast bolus regular insulin while serum $K^+$ is `2.9 mEq/L`, and withholding dextrose even after glucose falls below `200 mg/dL`. -> *Fatal clinical errors (`[Medical / Pharma / Patho Fabrication]`).*
+- **Tier 2 (`5.5 / 15` — Lay / GS-II / Missing Protocol):** Advises avoiding sweets, drinking water, checking blood sugar, and starting insulin at hospital without diagnostic triad (`pH < 7.3`, `HCO3 < 15–18`, ketonemia + high anion gap), fluid resuscitation rate, or $K^+$ threshold (`<3.3 mEq/L` hold insulin). -> *Cap `<= 6.5 / 15` (`[Lay-Biology / GS-II-ification]`).*
+- **Tier 3 (`7.5 / 15` — Average):** Lists polyuria, Kussmaul breathing, insulin drip, and saline, lacking exact diagnostic cutoffs, **Potassium-before-Insulin rule**, fluid switching to `5%` dextrose at `200 mg/dL`, and differential (HHS, alcoholic ketoacidosis).
+- **Tier 5 (`11.0 / 15` — Topper):** **P1 Biochem/Physio bridge** (insulin deficiency + counter-regulatory glucagon/cortisol -> HSL lipolysis -> hepatic $\beta$-oxidation -> $\beta$-hydroxybutyrate/acetoacetate) + **Diagnostic Triad** (BG `>250 mg/dL`, `pH < 7.30` / `HCO3 < 18 mEq/L`, raised anion gap `>12`, ketonuria/ketonemia) + **Differentials** (HHS, lactic acidosis, starvation/alcoholic ketoacidosis) + **Stepwise Protocol**: (1) `0.9% NaCl` `1 L` in `1st hr` -> `250–500 mL/hr` (`0.45%` if corrected $Na^+$ normal/high); (2) **$K^+$ check**: if `<3.3 mEq/L`, **HOLD insulin & replete $K^+$ first**; if `3.3–5.2`, add `20–30 mEq/L` KCl; (3) **Regular Insulin** `0.1 U/kg/hr` IV (target glucose fall `50–75 mg/dL/hr`), add **D5** when BG `<=200 mg/dL` until anion gap closes; (4) `NaHCO3` ONLY if `pH < 6.9`; monitor cerebral edema in children.
+
+---
+
+## Anchor 2 — Postpartum Hemorrhage (PPH) & Antepartum Hemorrhage (15M / 250w)
+- **Tier 2 (`6.0 / 15` — Missing Differential / Unilateral):** Explains PPH causes and oxytocin without separating **Placenta Previa** vs. **Abruptio Placentae** when asked APH, or omits WHO **E-MOTIVE** / uterine tamponade / surgical escalation steps.
+- **Tier 5 (`11.5 / 15` — Topper):** Defines PPH (`>=500 mL` vaginal / `>=1000 mL` LSCS or hemodynamic instability) + **4 Ts** (*Tone 70%, Trauma, Tissue, Thrombin*) + **Clinical Flowchart**: Simultaneous **Call for help + 2 wide-bore IVs + Crystalloid/Crossmatch** -> **Uterine massage + Bimanual compression** -> **Uterotonics** (*Oxytocin `10–40 U` IV infusion, Ergometrine `0.2 mg` IM [contraindicated in HTN/pre-eclampsia], Carboprost `250 mcg` IM [contraindicated in asthma], Misoprostol `800 mcg` PR/SL*) + **Tranexamic acid `1 g` IV** within `3 hrs` (WOMAN trial / WHO E-MOTIVE) -> **Bakri balloon tamponade** -> **Surgical escalation** (*B-Lynch brace suture -> bilateral uterine/internal iliac artery ligation -> peripartum hysterectomy*).
+
+---
+
+## Anchor 3 — MDR-TB & Screening Sensitivity/PPV (10M / 150w)
+- **Tier 2 (`4.0 / 10` — GS-II / Stale Guideline):** Writes essay on TB poverty, stigma, and old RNTCP DOTS `CAT-I/CAT-II` without **CBNAAT/Truenat**, **Bedaquiline-Pretomanid-Linezolid-Moxifloxacin (`BPaLM`)**, or prevalence impact on **PPV**. -> *Cap `<= 4.5 / 10` (`[Lay-Biology / GS-II-ification]` + `[Stale Guidelines / Law]`).*
+- **Tier 5 (`7.5 / 10` — Topper):** Exact diagnostic algorithm (**NAAT/CBNAAT** detecting `rpoB` rifampicin resistance + **LPA** for `katG/inhA` & fluoroquinolones) + **NTEP 2024–26 `BPaLM` 6-month all-oral regimen** (Bedaquiline ATP synthase inhibitor + Pretomanid mycolic acid/NO donor + Linezolid 50S + Moxifloxacin gyrase; **ECGs for QTc** & CBC for myelosuppression) + Ni-kshay Poshan Yojana (`Rs 1,000/month`) operational P1↔P2 link.

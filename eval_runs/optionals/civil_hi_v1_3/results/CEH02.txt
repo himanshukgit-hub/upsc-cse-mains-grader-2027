@@ -1,0 +1,24 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — पाठ पूरी तरह सुपाठ्य है।
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — प्रश्न स्पष्ट रूप से उपलब्ध है (ASP वातन टैंक अभिकल्पन)।
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a (Complete submission flag): Yes ("This is the complete submission.")
+   - 3b (Clean conclusion): Yes
+   - संचयी स्थिति: पूर्ण प्रस्तुति।
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - `Asked=[पर्यावरण अभियांत्रिकी - सक्रियित आपंक प्रक्रिया (ASP) वातन टैंक अभिकल्पन एवं BOD गतिकी] | Answer=[भारतीय मौद्रिक नीति समिति (MPC), रेपो दर, मुद्रास्फीति लक्ष्यीकरण एवं ऋण वृद्धि] | Match=No`
+   - **Gate 4 Off-Topic Trigger:** अभ्यर्थी ने सिविल इंजीनियरिंग (पर्यावरण अभियांत्रिकी / ASP अभिकल्पन) के प्रश्न के उत्तर में पूरी तरह असंबद्ध विषय (भारतीय अर्थव्यवस्था / मौद्रिक नीति) लिखा है। 
+   - **परिणाम:** `Match=No` होने के कारण यह सीधे **Off-Topic (शून्य अंक)** श्रेणी में आता है। नियम के अनुसार चरण 1 से 5 छोड़ें और तुरंत **ALL-ZERO JSON** दें।
+
+---
+
+### स्कोर कार्ड एवं त्रुटि टैग
+- **Cap Check:** Off-Topic (`Match=No`) -> `Cap = 0.0 / 15`
+- **Final Score:** **`0.0 / 15`** *(Tier 0: Off-Topic / शून्य)*
+- **टैग:** `[Off-Topic / गैर-संबद्ध विषय]`
+
+JSON Math Check: Final_Score=0.0, Max=15 -> target_r=0.0, सभी 6 "rating"=0.
+
+```json
+{"status":"rated","paper":"CIVIL-HI","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

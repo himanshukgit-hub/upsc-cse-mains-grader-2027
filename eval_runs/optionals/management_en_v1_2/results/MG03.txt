@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+- **Gate 1 (Pixel Sharpness):** Pass (Text submission).
+- **Gate 2 (Question Available):** Pass.
+- **Gate 3 (Complete Submission):** Pass (`3a: Yes`, `3b: Yes`).
+- **Gate 4 (Topic Match):** Asked=CAPM and post-tax WACC computation | Answer=CAPM and WACC computation | Match=Yes.
+  - *Formula/Theory Fabrication check:* **Triggered!** The candidate committed major formula errors in both CAPM ($k_e = R_f + \beta R_m$ instead of $R_f + \beta(R_m - R_f)$) and after-tax debt ($k_d = r_d(1+t)$ instead of $r_d(1-t)$). This falls under **Guardrail #3 (`[Theory / Formula Fabrication]`, `Match=Yes`)**.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Paper I, Section B (Financial Management)
+- **Topic:** Cost of Capital — CAPM & Post-Tax WACC
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Compute / Determine
+- **Sub-Parts:** 2 explicit parts (Cost of Equity via CAPM, Post-Tax WACC calculation)
+- **Matrix / Quant Table Audit:** Missing required WACC working table and market risk premium adjustment.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.5 / 10` *(Band: Low / Fabricated; M=10)*
+- **Breakdown:** Formula Setup `0.5/2.5` | Intermediate Working `1.0/4.5` | Units/Sensitivity `0.5/1.5` | Managerial Insight `0.5/1.5`
+- **Pitfall Tags:** 
+  1. `[Theory / Formula Fabrication]` (Inverted/wrong CAPM and after-tax debt formulas)
+  2. `[No Interpretation]` (Missing managerial interpretation of hurdle rate vs ROIC / DuPont spread)
+  3. `[Missing Matrix / Quant Table]` (Lacks standard 5-column WACC schedule)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Setup:** The candidate attempts the numerical directly but immediately misstates the fundamental pricing equation of modern finance. 
+- **Body & Mathematical Mechanics:** 
+  - *Cost of Equity:* The candidate computes $k_e = 6\% + 1.2(13\%) = 21.60\%$. In standard finance theory (**Sharpe-Lintner CAPM**), the risk-free rate is the time value of money, and equity risk is compensated solely by the *Market Risk Premium* ($R_m - R_f$). By multiplying beta directly by total market return ($R_m$), the candidate fabricates a non-standard formula, inflating the cost of equity. The correct computation is $k_e = 6\% + 1.2(13\% - 6\%) = 6\% + 1.2(7\%) = 14.40\%$.
+  - *After-Tax Cost of Debt:* The candidate computes $k_d = 10\%(1 + 0.25) = 12.50\%$. Interest is a tax-deductible expense in corporate finance, which *reduces* the cost of debt to the firm via the tax shield ($1 - t$). Adding the tax rate penalizes the firm artificially. The correct computation is $k_d = 10\%(1 - 0.25) = 7.50\%$.
+  - *WACC:* Based on the flawed intermediate inputs, the weighted average is computed as $0.60(21.60\%) + 0.40(12.50\%) = 17.96\%$. Had correct inputs been used, $WACC = 0.60(14.40\%) + 0.40(7.50\%) = 8.64\% + 3.00\% = 11.64\%$.
+- **Conclusion & Insight:** Concludes with a bare percentage output without evaluating whether this hurdle rate supports value creation relative to the firm's ROIC (DuPont framework).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Market Risk Premium Principle:** Explicitly stating that $\beta$ measures systematic risk sensitivity relative to the excess market return $(R_m - R_f)$.
+2. **Corporate Tax Shield Mechanics:** Explaining Modigliani-Miller Proposition I/II tax-shield adjustment $(1-t)$ on debt.
+3. **Structured WACC Table:** Presenting a 5-column schedule (`Source | Market Value | Weight | Pre-tax Cost | After-tax Cost | Weighted Cost`).
+4. **Strategic Linkage:** Connecting WACC to the **DuPont ROE decomposition** ($ROIC > WACC$ as the primary condition for shareholder wealth maximization).
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Memorize standard finance identities: CAPM subtracts $R_f$ from $R_m$, and debt tax shields always use $(1-t)$.
+  2. Always structure financial calculations into a clean tabular layout to secure step-marks.
+  3. Conclude every FM numerical with a managerial decision rule (e.g., comparing WACC to project IRR or ROIC).
+- **Matrix / Quant Blueprint (WACC Table Schedule):**
+  $$\begin{array}{|l|c|c|c|c|c|}
+  \hline
+  \textbf{Source} & \textbf{Weight (w)} & \textbf{Pre-Tax Cost} & \textbf{Tax (1-t)} & \textbf{After-Tax Cost (k)} & \textbf{w} \times \textbf{k} \\ \hline
+  \text{Equity} & 0.60 & 14.40\% & - & 14.40\% & 8.64\% \\ \hline
+  \text{Debt} & 0.40 & 10.00\% & 0.75 & 7.50\% & 3.00\% \\ \hline
+  \textbf{WACC} & \mathbf{1.00} & & & & \mathbf{11.64\%} \\ \hline
+  \end{array}$$
+- **5-Min Drill:** `#1 Tag: [Theory / Formula Fabrication]` — Never invert tax adjustments or drop $R_f$ in CAPM under UPSC exam pressure.
+
+---
+
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

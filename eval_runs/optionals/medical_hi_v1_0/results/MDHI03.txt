@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`pending - illegible` = No).
+2. **Question Available:** No (`unresolved - missing question` = No).
+3. **Complete Submission:** Yes (`3a: Yes` / `3b: Yes` via prompt declaration).
+4. **Topic Match:** Asked = Glycolysis rate-limiting enzyme & regulation, Cholesterol synthesis rate-limiting enzyme & regulation, Statin mechanism | Answer = Mentions glycolysis, cholesterol, and statins, but contains severe biochemical/pharmacological inaccuracies (false compartmentalization, wrong rate-limiting enzymes, incorrect Statin MOA). `Match = Yes` (topic-related medical attempt, triggering Hard Guardrail #3 Fabrication & Hard Guardrail #1 Lay-Biology/Fabrication Cap, NEVER `0.0`!).
+
+---
+
+### 1. वर्गीकरण एवं OCR ऑडिट
+- **पेपर/खंड:** पेपर I, खंड A (मानव शरीर रचना विज्ञान, शरीर क्रिया विज्ञान एवं जैव रसायन)
+- **विषय:** जैव रसायन (Biochemistry) — ग्लाइकोलिसिस, कोलेस्ट्रॉल संश्लेषण और Statins की भेषज क्रियाविधि (MOA)
+- **अंक/शब्द:** 10 अंक / 150 शब्द
+- **निर्देश (Directive):** स्पष्ट कीजिए (Explain) / दर-नियंत्रक विनियमन एवं क्रियाविधि का वर्णन
+- **OCR / पाठ आलेख ऑडिट:** उम्मीदवार के उत्तर में प्रमुख जैव-रासायनिक और औषधीय तथ्य पूरी तरह से गलत (Fabricated) हैं, जैसे ग्लाइकोलिसिस को माइटोकॉन्ड्रियल मैट्रिक्स में बताना, Hexokinase को दर-नियंत्रक मानना, कोलेस्ट्रॉल संश्लेषण को ACC द्वारा नियंत्रित बताना, और Statins के लक्षित एंजाइम व ऊतक को गलत बताना।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Pillar Check:** `OmittedSubPart=N | P1_Pathophys/Clinical(2+)=N (ग्लाइकोलिसिस, कोलेस्ट्रॉल और Statins के सभी प्रमुख जैव-रासायनिक तंत्र और दर-नियंत्रक चरण गलत लिखे गए हैं) | P2_Diagram/Flowchart=N | P3_P1P2_Clinical=N | P4_2024_27=N` -> `MissingCount = 4`.
+- **Active Cap:** `MissingCount >= 2` कठोर कैप (`<= 5.0/10`) + `[Medical / Pharma / Patho Fabrication]` दंड (`-2.0`)।
+- **अंतिम अंक (Final Score):** **`2.5 / 10`** (निम्न / मनगढ़ंत बैंड)
+- **विभाजन:** मांग की पूर्णता: `0.5/2.5` | जैव-रासायनिक सटीकता: `0.5/2.5` | विश्लेषण एवं क्रियाविधि: `0.5/2.5` | स्पष्टता व प्रस्तुति: `1.0/2.5`
+- **त्रुटि टैग (`03`):** 
+  - `[Medical / Pharma / Patho Fabrication]` (माइटोकॉन्ड्रिया में ग्लाइकोलिसिस, Hexokinase, ACC कोलेस्ट्रॉल नियंत्रण, Statins द्वारा ACC सक्रियण)
+  - `[Lay-Biology / GS-II-ification]` (तथ्यात्मक रूप से भ्रामक और सतही जैव रसायन)
+  - `[Assertion Without Mechanism]` (गलत रिसेप्टर और लक्षित स्थल)
+
+---
+
+### 3. अनुभाग-वार समीक्षा
+- **प्रस्तावना:** उम्मीदवार ने ग्लाइकोलिसिस और कोलेस्ट्रॉल संश्लेषण के मूल स्थानों और नियंत्रण के बारे में लिखना शुरू किया, परंतु दोनों ही pre-clinical जैव-रासायनिक अवधारणाओं में गंभीर तथ्यात्मक त्रुटियां कीं।
+- **मुख्य भाग:**
+  - *ग्लाइकोलिसिस:* उत्तर में दावा किया गया है कि ग्लाइकोलिसिस "पूरी तरह से माइटोकॉन्ड्रियल मैट्रिक्स के भीतर होता है"—यह प्री-क्लिनिकल जैव रसायन (पेपर I) की मूलभूत भूल है (ग्लाइकोलिसिस साइटोसोल में होता है)। दर-नियंत्रक एंजाइम *Hexokinase* नहीं बल्कि **Phosphofructokinase-1 (PFK-1)** है। इसके अतिरिक्त, PFK-1 एटीपी और साइट्रेट द्वारा *अवरुद्ध* होता है न कि सक्रिय।
+  - *कोलेस्ट्रॉल संश्लेषण:* Acetyl-CoA carboxylase (ACC) वसा अम्लों के *संश्लेषण* (Lipogenesis) का दर-नियंत्रक एंजाइम है, न कि कोलेस्ट्रॉल का। कोलेस्ट्रॉल जैवसंश्लेषण का मुख्य दर-नियंत्रक एंजाइम **HMG-CoA Reductase** है।
+  - *Statins की क्रियाविधि:* Statins वसा ऊतक में ACC को सक्रिय नहीं करते, बल्कि वे यकृत में **HMG-CoA Reductase** का प्रतिस्पर्धी (competitive) अवरोध करते हैं, जिससे हेपैटोसाइट्स पर LDL रिसेप्टर्स की संख्या बढ़ती है और रक्त से LDL-C का क्लीयरेंस बढ़ता है।
+- **निष्कर्ष:** तथ्यात्मक रूप से पूरी तरह अशुद्ध और भ्रामक होने के कारण उत्तर चिकित्सीय मानकों पर शून्य के करीब है, किंतु वैकल्पिक के एक प्रयास के रूप में न्यूनतम अंक दिए गए हैं।
+
+---
+
+### 4. छूटे हुए उच्च-उपज बिंदु (`08`)
+1. **ग्लाइकोलिसिस:** साइटोसोल में स्थिति, PFK-1 (दर-नियंत्रक एंजाइम), F-2,6-BP और AMP द्वारा सकारात्मक नियमन (+) तथा ATP व साइट्रेट द्वारा ऋणात्मक नियमन (-)।
+2. **कोलेस्ट्रॉल संश्लेषण:** ER/साइटोसोल में HMG-CoA Reductase (दर-नियंत्रक), HMG-CoA से Mevalonate का निर्माण।
+3. **Statins MOA:** यकृत में HMG-CoA Reductase का reversibly competitive inhibition -> यकृत में कोलेस्ट्रॉल संश्लेषण कम होना -> SREBP-2 सक्रियण -> Hepatic LDL रिसेप्टर अप-रेगुलेशन -> सीरम LDL-C में कमी।
+
+---
+
+### 5. शीर्ष 3 सुधार, टॉपर रूपरेखा एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. कभी भी उप-कोशिकीय स्थानों (Compartmentalization) को न भूलें—ग्लाइकोलिसिस साइटोसोल में होता है, जबकि TCA चक्र और बीटा-ऑक्सीकरण माइटोकॉन्ड्रिया में होता है।
+  2. प्रमुख दर-नियंत्रक एंजाइमों (PFK-1, HMG-CoA Reductase, CPS-I) के नाम और उनके एलोस्टेरिक मॉड्यूलेटर रट लें।
+  3. औषधियों की क्रियाविधि (MOA) उनके सही रिसेप्टर या एंजाइम लक्ष्य (जैसे Statins द्वारा HMG-CoA Reductase अवरोध) के संदर्भ में लिखें।
+- **टॉपर रूपरेखा (Model Structure for 150w):**
+  - *परिचय (30w):* ग्लाइकोलिसिस साइटोसोल में ग्लूकोज का pyruvate में अपघटन; कोलेस्ट्रॉल यकृत में Acetyl-CoA से शुरू होने वाला मार्ग।
+  - *ग्लाइकोलिसिस विनियमन (45w):* दर-नियंत्रक एंजाइम **PFK-1**; सक्रियक: AMP, F-2,6-BP; अवरोधक: ATP, Citrate। प्रवाह-चार्ट: `[फ्लावर-चार्ट: Glucose -> F6P --[PFK-1]--> F1,6-BP]`।
+  - *कोलेस्ट्रॉल एवं Statins (75w):* दर-नियंत्रक एंजाइम **HMG-CoA Reductase** (Mevalonate pathway)। **Statins** (Atorvastatin, Rosuvastatin) इस एंजाइम का प्रतिस्पर्धात्मक संदमन (Competitive inhibition) करते हैं -> इंट्राहेपेटिक कोलेस्ट्रॉल घटता है -> LDL रिसेप्टर घनत्व बढ़ता है -> सीरम LDL-C कम होता है।
+- **5-मिनट अभ्यास:** HMG-CoA Reductase मार्ग और PFK-1 के एलोस्टेरिक नियंत्रण का 3-चरण प्रवाह-चार्ट बनाएं।
+
+---
+
+JSON Math Check: Final_Score=2.5, Max=10 -> target_r=(2.5/10)*4 = 1.00
+
+```json
+{"status":"rated","paper":"MED-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.00},{"criterion":"accuracy","weight":20,"rating":1.00},{"criterion":"analysis","weight":25,"rating":1.00},{"criterion":"evidence","weight":15,"rating":1.00},{"criterion":"clarity","weight":10,"rating":1.00},{"criterion":"synthesis","weight":5,"rating":1.00}]}
+```

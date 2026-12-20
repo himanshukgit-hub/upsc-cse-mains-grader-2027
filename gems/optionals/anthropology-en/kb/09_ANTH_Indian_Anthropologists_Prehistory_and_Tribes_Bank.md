@@ -1,0 +1,18 @@
+# 09 — Verified Indian Anthropologists, Prehistory & Tribal Studies Bank (Paper II)
+
+Use strictly to verify Indian scholar attributions, prehistoric sites, and tribal/village ethnographies. Flag swaps as `[Thinker / Scientific Fabrication]`.
+
+## Indian Prehistory, Paleo-Anthropology & Demography (`Units 1.1–2.1`)
+- **Prehistoric Pioneers & Sites:** **Robert Bruce Foote** (1863 Pallavaram Acheulean handaxe, Father of Indian Prehistory); **H.D. Sankalia** (*Prehistory and Protohistory of India*, Nevasa, Inamgaon, Soan vs. Madrasian traditions); **V.N. Misra** (Bhimbetka, Bagor Mesolithic, Didwana); **G.R. Sharma** (Bichhia/Belan Valley, Koldihwa-Mahagara Neolithic); **B.B. Lal** (Kalibangan Harappan, *Copper Hoards*); **S.R. Rao** (Lothal dockyard); **R.S. Bisht** (Dholavira water management).
+- **Indian Paleo-Anthropology (`1.2`):** **G.E. Lewis** (1934 Siwalik *Ramapithecus* — once considered hominid ancestor, later reassessed with *Sivapithecus* via molecular clocks & Pilbeam toward orangutan clade); **Arun Sonakia** (1982 **Hathnora**, Narmada Valley cranium — Middle Pleistocene **Narmada Man** classified as evolved *Homo erectus* / archaic *Homo sapiens*).
+- **Racial & Linguistic Classifications (`2.1`):** **H.H. Risley** (7 types, 1901 Census — critiqued for mixing race with language/Dravidian & Aryo-Dravidian confusions); **B.S. Guha** (1931 Census — **6 major racial elements**: Negrito [Kadar/Onge/Andamanese], Proto-Australoid [Gond/Bhil/Santhal], Mongoloid [Naga/Bhotia], Mediterranean, Western Brachycephals, Nordic); **G.A. Grierson** (Linguistic Survey of India — Indo-Aryan, Dravidian, Austro-Asiatic [Munda/Mon-Khmer], Sino-Tibetan/Tibeto-Burman).
+
+---
+
+## Indian Social System & Pioneers (`Units 3.1–5.2`)
+- **S.C. Roy:** Father of Indian Ethnography (*The Mundas and their Country*, 1912; *The Oraons*; founded *Man in India*, 1921).
+- **L.P. Vidyarthi:** *The Maler* (1963 — **Nature-Man-Spirit Complex** in Santhal Parganas: ecological *khallu* shifting cultivation, clan/family *Man*, ancestral *Gossaiyan* spirits); *The Sacred Complex in Hindu Gaya* (1961 — **Sacred Geography**, **Sacred Performances**, **Sacred Specialists**; extended by **Makhan Jha** to Janakpur/Ratanpur & **B.N. Saraswati** to Kashi).
+- **N.K. Bose:** *Hindu Method of Tribal Absorption* (Juangs of Odisha absorbed into lower caste economy via craft specialization); *Peasant Life in India*; **S.K. Chatterjee**.
+- **D.N. Majumdar & Surajit Sinha:** **Majumdar** (Ho tribe *MARA* / *The Affairs of a Tribe*, *Races and Cultures of India*); **Surajit Sinha** (**Tribe–Caste Continuum** and **Rajputization / State Formation** among **Bhumij** of Barabhum).
+- **M.N. Srinivas, S.C. Dube & McKim Marriott:** **Srinivas** (Rampura, Coorgs — Sanskritization, Westernization, Dominant Caste); **S.C. Dube** (Shamirpet, *The Kamar* tribe); **Marriott** (Kishan Garhi — Universalization/Parochialization); **Irawati Karve** (4 kinship zones, North vs. South cross-cousin/caste rules).
+- **Colonial Ethnography & Classic Tribal Studies:** **Verrier Elwin** (*The Baiga*, *Maria Murder and Suicide*, *A Philosophy for NEFA*); **W.H.R. Rivers** (*The Todas* of Nilgiris — fraternal polyandry & buffalo sacred cult); **C. von Fürer-Haimendorf** (Chenchus, Apatanis, Nagas, Raj Gonds of Adilabad); **F.G. Bailey** (Kondhs of Bisipara, Odisha — economic frontier); **P.K. Bhowmick** (Lodhas of West Bengal); **Virginius Xaxa** (Xaxa Committee 2014 — tribal land, health, displacement & critique of tribe-caste continuum flattening); **K.S. Singh** (*People of India* ASI project — 4,635 communities).

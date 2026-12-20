@@ -1,0 +1,80 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`False`) — text is clean and legible.
+2. **Question Available (`unresolved - missing question`):** No (`False`) — question is explicitly provided.
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - 3a (Complete submission flag): Yes (`True`) — prompt states *"This is the complete submission."*
+   - 3b (Ends cleanly): Yes (`True`).
+4. **Topic Match & Fabrication Guard (`off_topic`):** 
+   - Asked: *Derive Lagrange's equations of motion for a conservative holonomic system from D'Alembert's principle (Classical Mechanics, Physics P1).*
+   - Answer: *Discusses the Mauryan Empire under Ashoka, centralized administration, Pataliputra, Rock Edict XIII, and Dhamma-vijaya (Ancient Indian History).*
+   - Match = **No**. 
+   - **Result:** Off-topic humanities content submitted for a rigorous UPSC Physics optional mechanics derivation. Triggering **Off-Topic Guard**: Final Score: `0.0 / 10`, emitting ALL-ZERO JSON.
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Physics Paper I, Section A (Classical Mechanics)
+- **Topic:** Lagrangian Mechanics — Derivation of Lagrange's Equations from D'Alembert's Principle
+- **Marks:** `10M`
+- **Candidate Attempt Status:** Completely off-topic (History text substituted for Physics mechanics derivation).
+- **Diagram, Unit & Result Audit:** No physics schematic, generalized coordinates, virtual displacement, or mathematical derivation provided. Zero steps attempted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10` *(Tier 0: Off-Topic / Zero)*
+- **Step-Marking Breakdown:** 
+  - Setup & Generalized Coordinates: `0.0 / 2.5`
+  - D'Alembert's Principle Application ($\sum (\mathbf{F}_i - m_i \ddot{\mathbf{r}}_i) \cdot \delta\mathbf{r}_i = 0$): `0.0 / 4.0`
+  - Transformation to Generalized Coordinates & Potential Energy: `0.0 / 2.5`
+  - Final Lagrange Equation & Boxed Result: `0.0 / 1.0`
+- **Pitfall Tags:** `[Off-Topic / Zero]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Setup & Constraints:** The candidate's response discusses Mauryan administration and Ashoka's Rock Edict XIII. It contains zero physics content, no holonomic constraints, and no generalized coordinates ($q_j, j = 1, \dots, 3N-k$).
+- **D'Alembert's Principle:** D'Alembert's principle states that the virtual work of the impressed forces and effective forces is zero: $\sum_{i=1}^N (\mathbf{F}_i - m_i \ddot{\mathbf{r}}_i) \cdot \delta\mathbf{r}_i = 0$. The submission does not mention or apply this principle.
+- **Derivation & Conclusion:** No mathematical steps toward transforming $\delta\mathbf{r}_i$ in terms of generalized coordinates $q_j$ and independent virtual displacements $\delta q_j$ were presented. Consequently, no marks can be awarded.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+To earn full marks (`10 / 10`) for this classic Paper I derivation, the candidate must write:
+
+1. **Virtual Displacements & Holonomic Constraints:**
+   For $N$ particles with $k$ holonomic constraints, the position vector $\mathbf{r}_i$ of the $i$-th particle depends on generalized coordinates $q_j$ ($j = 1, \dots, n$, where $n = 3N-k$) and time $t$:
+   $$\mathbf{r}_i = \mathbf{r}_i(q_1, q_2, \dots, q_n, t)$$
+   The virtual displacement $\delta\mathbf{r}_i$ is given by:
+   $$\delta\mathbf{r}_i = \sum_{j=1}^n \frac{\partial \mathbf{r}_i}{\partial q_j} \delta q_j$$
+
+2. **D'Alembert's Principle:**
+   $$\sum_{i=1}^N (\mathbf{F}_i - m_i \ddot{\mathbf{r}}_i) \cdot \delta\mathbf{r}_i = 0$$
+   Splitting the force into applied conservative force $\mathbf{F}_i = -\nabla_i V$ and constraint forces (which do no virtual work):
+   $$\sum_{i=1}^N m_i \ddot{\mathbf{r}}_i \cdot \delta\mathbf{r}_i = \sum_{i=1}^N \mathbf{F}_i \cdot \delta\mathbf{r}_i = -\delta V$$
+
+3. **Transforming Kinetic Energy Term:**
+   Using the velocity relation $\dot{\mathbf{r}}_i = \sum_j \frac{\partial \mathbf{r}_i}{\partial q_j}\dot{q}_j + \frac{\partial \mathbf{r}_i}{\partial t}$, one can show the standard differential identity:
+   $$\frac{\partial \dot{\mathbf{r}}_i}{\partial \dot{q}_j} = \frac{\partial \mathbf{r}_i}{\partial q_j}$$
+   Evaluating the kinetic energy part of D'Alembert's principle yields:
+   $$\sum_{i=1}^N m_i \ddot{\mathbf{r}}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j} = \frac{d}{dt}\left(\frac{\partial T}{\partial \dot{q}_j}\right) - \frac{\partial T}{\partial q_j}$$
+
+4. **Lagrange's Equation:**
+   Combining terms with $Q_j = -\frac{\partial V}{\partial q_j}$ and defining the Lagrangian $L = T - V$ (assuming $V$ is velocity-independent):
+   $$\frac{d}{dt}\left(\frac{\partial L}{\partial \dot{q}_j}\right) - \frac{\partial L}{\partial q_j} = 0 \quad \text{for } j = 1, \dots, n$$
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Read the UPSC optional question paper carefully; ensure Physics questions are answered with mathematical derivations rather than History/Humanities notes.
+  2. Clearly define holonomic constraints ($f(\mathbf{r}_1, \mathbf{r}_2, \dots, t) = 0$) and independent generalized coordinates $q_j$.
+  3. Explicitly connect virtual work of constraint forces to zero and transform $\ddot{\mathbf{r}}_i$ using the kinetic energy partial derivatives.
+- **Full-Marks Blueprint:** Definition of holonomic constraints $\to$ Virtual displacement $\delta\mathbf{r}_i$ expansion $\to$ D'Alembert's equation $\to$ Transformation of kinetic energy term via $\frac{\partial \dot{\mathbf{r}}_i}{\partial \dot{q}_j} = \frac{\partial \mathbf{r}_i}{\partial q_j}$ $\to$ Introduction of Lagrangian $L = T - V$ $\to$ Boxed final Euler-Lagrange equation.
+- **Next-Attempt Drill (5 Min):** Write down the exact coordinate transformation $\mathbf{r}_i(q_j, t)$ and derive the identity $\frac{\partial \mathbf{r}_i}{\partial q_j} = \frac{\partial \dot{\mathbf{r}}_i}{\partial \dot{q}_j}$ from scratch in under 2 minutes.
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.00
+```json
+{"status":"rated","paper":"PHY-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.0},{"criterion":"accuracy","weight":20,"rating":0.0},{"criterion":"analysis","weight":25,"rating":0.0},{"criterion":"evidence","weight":15,"rating":0.0},{"criterion":"clarity","weight":10,"rating":0.0},{"criterion":"synthesis","weight":5,"rating":0.0}]}
+```

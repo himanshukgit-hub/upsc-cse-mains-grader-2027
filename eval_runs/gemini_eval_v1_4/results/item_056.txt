@@ -1,0 +1,21 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No (`Yes/No`). The text in image 02 is missing or not provided as a handwritten answer sheet (only two identical copies of the question paper image were provided). Since no candidate handwritten response is attached in image 02, evaluation cannot be performed on student writing.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`).
+3. **Complete Submission (`pending - incomplete submission`):** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `No`.
+   - `3b.` Final handwritten line of last image (verbatim): `"..."` (No candidate handwriting provided).
+   - `3c.` If `3a=No` AND `3b=No` -> **STOP IMMEDIATELY**, emit hold status.
+
+*(Note: The uploaded images contain only the printed question paper (identical images 01 and 02). No handwritten candidate response has been provided for grading. Therefore, this submission is treated as an incomplete/missing candidate script. Below is a formal evaluator note followed by the required JSON block.)*
+
+---
+
+### Evaluation Notice: Missing Candidate Response
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Case Study
+- **Question:** Q8 (20 Marks) — Scientific/Corporate Integrity vs. Commercial Urgency (Cervical cancer vaccine trials, lack of consent, deaths, bribery of media/celebrities, whistleblower dilemma).
+- **Status:** `pending - incomplete submission` / `unresolved - missing answer`
+- **Remark:** The uploaded attachments display only the printed question booklet page twice. No handwritten or typed student solution has been submitted for evaluation. Please upload the candidate's answer sheets to receive a comprehensive 6-point case study assessment, score breakdown, and model upgrade.
+
+```json
+{"status":"pending - incomplete submission","paper":"GS-IV Sec-B","max_marks":20,"criteria":[]}
+```

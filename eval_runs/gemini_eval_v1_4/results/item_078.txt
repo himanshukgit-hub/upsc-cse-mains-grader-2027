@@ -1,0 +1,75 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness (`pending - illegible`):** No. The handwriting is clear and legible.
+2. **Question Available (`unresolved - missing question`):** Yes. Question text is fully available.
+3. **Complete Submission (`pending - incomplete submission`):**
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? Yes.
+   - `3b.` Final handwritten line of last image (verbatim): `"Thus, the need is to focus on diversification to double farmers' income (Ashok Dalwai committee)."`? Yes.
+   - `3c.` `3a=Yes` and `3b=Yes` -> Proceed.
+4. **Essay (`qualitative_only`):** No (GS-III 10-marker).
+5. **Topic Match (`off_topic`):**
+   - Asked Prompt Topic = Horticulture contribution, challenges, and government measures for global market share.
+   - Image Answer Topic = Horticulture sector challenges and government measures.
+   - Match = Yes.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Subject:** GS-III (Economy & Agriculture)
+- **Topic:** Horticulture Sector – Challenges, Understated Contribution, and Government Measures
+- **Max Marks / Word Limit:** 10 Marks / 150 Words (~2 pages)
+- **Directive:** Evaluate / Discuss
+- **Sub-Parts:** (1) Evaluate why horticulture remains an understated contributor; (2) Discuss government measures to enhance global market share and address challenges.
+- **Visual Audit & Legibility:** Neat, clean cursive script with clear sub-headings and bullet points. Underlining is well-regulated (~15%). No maps or diagrams included.
+- **Sample Transcription Excerpt:** *"The horticulture sector focuses on fruits, vegetables, aromatic flowers and orchid plantations contributing 8% to the agri GDP... Excessive focus on the monoculture practices. Ex. Rice-wheat system."*
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **4.0 / 10** *(Average Band)*
+- **5-Dimension Breakdown:**
+  1. *Demand & Directive Fulfillment:* 3.5 / 5 (Addressed both sub-parts, but causes are generic rather than specific to horticulture).
+  2. *Content Depth, Accuracy & Value Addition:* 3.5 / 5 (Misses key structural bottlenecks like cold-chain deficits, post-harvest losses, and SPS/export barriers).
+  3. *Structure, Flow & Balance:* 4.5 / 5 (Good structural breakdown with clear headings and balanced distribution between parts).
+  4. *Presentation & Micro-Visuals:* 4.0 / 5 (Clean handwriting and layout; lacks a supply chain/flow diagram).
+  5. *Word Discipline & Administrative Temperament:* 4.0 / 5 (Concise within word limits, professional tone).
+- **Pitfall Tags:** 
+  - `[Assertion Without Evidence]` (Points like "lack of awareness among farmers" miss structural economic realities like price volatility and lack of processing infrastructure).
+  - `[Stale Data]` (Horticulture actually contributes ~33% to agriculture GVA and outproduces food grains, not 8% as stated).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Defines horticulture broadly, but cites an inaccurate GVA contribution (~8% is too low; horticulture contributes over 30% to India's agricultural GVA and accounts for more than food grain production).
+- **Body Part 1 (Understated Contributor / Challenges):** Identifies monoculture bias and APMC bottlenecks. However, points like "lack of awareness" and "need for high fertilizers" are generic crop-farming issues rather than core horticulture-specific structural bottlenecks (which include 25–30% post-harvest losses, absence of cold chains, sanitary and phytosanitary (SPS) barriers, and lack of processing clusters).
+- **Body Part 2 (Government Measures):** Mentions useful schemes (National Horticulture Mission / MIDH, KCC, PM Fasal Bima Yojana) and export branding (Kashmir apples, Bihar litchi). However, misses critical contemporary interventions like the *Operation Green (TOP to Total)* scheme, Agriculture Infrastructure Fund (AIF), and Agri-Export Zones (AEZs).
+- **Conclusion:** Links nicely to the Ashok Dalwai Committee on doubling farmers' income through crop diversification.
+
+---
+
+### 4. Missed High-Yield Value Additions
+- **Statistical Anchor:** Horticulture production (~350+ million tonnes) outstrips food grains; contributes **>30% to Agri GVA** on less than 15% of arable land.
+- **Supply-Chain & Infrastructure Schemes:** *Agriculture Infrastructure Fund (AIF)*, *PM Krishi Sinchayee Yojana (Per Drop More Crop)*, and *Operation Greens (Tomato, Onion, Potato to Total)*.
+- **Export & Quality Standards:** APEDA's *TraceNet* system for organic and horticulture traceability, addressing EU/Middle East SPS (Sanitary and Phytosanitary) barriers.
+- **Institutional Anchor:** Mission for Integrated Development of Horticulture (MIDH) and setting up *Mega Food Parks / Cold Chain Clusters*.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Correct Macro Facts:* Never underquote horticulture's GVA contribution (~33% is a crucial high-yield data point for GS-III).
+  2. *Deepen Structural Analysis:* Replace generic farming challenges (fertilizer awareness) with horticulture-specific pain points (cold chain deficits, post-harvest losses, price volatility).
+  3. *Upgrade Scheme Anchors:* Integrate dedicated horticulture export frameworks (APEDA, AIF, Operation Greens) instead of generic agricultural loans.
+- **Model Upgrade (Topper Skeleton):**
+  - *Intro:* Highlight India's position as the global second-largest producer of fruits and vegetables (>33% Agri GVA).
+  - *Why Understated:* Post-harvest losses (20–25%), lack of cold-chain infrastructure, price-crash cobweb phenomenon, and APMC rigidity.
+  - *Measures:* MIDH cluster development, AIF credit infusion, value addition via food processing, and traceability portals (*TraceNet*) for global market share.
+  - *Conclusion:* Transition from food security to nutritional and export-led security.
+- **Next-Attempt Drill (5 Min):** Rewrite the "Challenges" section of this exact question using three precise economic terms: *Perishability*, *Cobweb Phenomenon (Price Volatility)*, and *Cold-Chain Deficit*.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=10 -> target_r=(4.0/10)*4 = 1.60
+
+```json
+{"status":"rated","paper":"GS-III","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.6},{"criterion":"clarity","weight":10,"rating":1.8},{"criterion":"synthesis","weight":5,"rating":1.6}]}
+```

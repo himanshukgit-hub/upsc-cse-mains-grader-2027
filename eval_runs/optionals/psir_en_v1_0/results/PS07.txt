@@ -1,0 +1,68 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** `No` (Text is typed cleanly).
+2. **Question Available:** `No` (Question text is fully provided in prompt).
+3. **Complete Submission:** `Yes` (Prompt explicitly states: *"This is the complete submission."*, and the candidate answer concludes with a synthesis).
+4. **Topic Match:** `Yes` (Directly addresses Hannah Arendt's 'banality of evil', *Eichmann in Jerusalem*, and the distinction between power and violence).
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Section:** PSIR Paper I — Section A (Western Political Thought / Political Theory).
+- **Topic:** Hannah Arendt on the 'banality of evil', thoughtlessness, and power vs. violence.
+- **Marks & Word Limit:** `10 Marks` | `150 Words`.
+- **Directive:** Examine and distinguish.
+- **Sub-Parts:** (i) Examine the concept of the 'banality of evil'; (ii) Distinguish between power and violence.
+- **Visual / Scholar-Density Audit:** Accurate attribution to *Eichmann in Jerusalem (1963)* and Adolf Eichmann. However, the second explicit sub-part (*distinction between power and violence* from *On Violence*) is **completely omitted** in the candidate's answer.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `3.5 / 10` *(Below Average / Capped)*
+- **5-Dimension Breakdown:**
+  - Demand Fulfillment: `1.5 / 2.5` *(Failed to address the second sub-part on power vs. violence)*
+  - Theoretical Accuracy: `2.0 / 2.0` *(Correct primary work and definition of banality)*
+  - Critical Analysis: `1.0 / 2.5` *(Descriptive summary without deeper engagement with her broader theory)*
+  - Evidence & Vocabulary: `1.5 / 1.5` *(Properly cites Eichmann and thoughtlessness)*
+  - Structural Clarity: `1.0 / 1.0` *(Clean micro-headings)*
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` *(Triggers mandatory sub-part cap at `≤ 40%` or `4.0/10`)*
+  - `[Missing P1-P2 / Theory-Practice Link]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent direct opening identifying *Eichmann in Jerusalem (1963)* and the derivation of the 'banality of evil'.
+- **Body / Core Insight:** Accurately explains how bureaucratic routine, thoughtlessness, and the eclipse of critical reflection replace moral agency (*vita activa*). 
+- **Fatal Omission:** The prompt explicitly asks to *"distinguish between her notions of power and violence"* (drawn from *On Violence*, 1970, where power is collective, communicative, and institutional, whereas violence is instrumental, mute, and destroys power). The candidate completely omits this entire half of the question, triggering the strict sub-part omission cap (`≤ 4.0/10`).
+
+---
+
+### 4. Missed High-Yield Scholarly Additions
+1. **Power vs. Violence Distinction (*On Violence*, 1970):** Arendt defines *power* as the human ability not just to act, but to act in concert (communicative action, legitimate, non-instrumental). *Violence*, by contrast, is instrumental; where power is lost, violence steps in, but it can never generate true authority.
+2. **The Human Condition (1958):** Integrating her triad of *vita activa*—labour, work, and action—to show how modern bureaucratic society reduces citizens to mere laborers/bureaucrats incapable of political *action*.
+3. **Contemporary Relevance:** Applying the banality of evil to modern algorithmic/AI governance, digital bureaucracies, and administrative complicity in state violence (e.g., Zygmunt Bauman's *Modernity and the Holocaust*).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip sub-parts:* Divide your 150 words evenly when a 10M question has a dual prompt (e.g., 75 words on banality, 75 words on power vs. violence).
+  2. *Integrate primary texts:* Anchor the second part in *On Violence (1970)*.
+  3. *Conclude conceptually:* Connect Arendtian communicative power to modern democratic resistance.
+
+- **Topper Skeleton (Model Upgrade):**
+  - **Intro:** Arendt’s political phenomenology critiques 20th-century totalitarianism and bureaucratic depersonalization (*Eichmann in Jerusalem*, 1963; *On Violence*, 1970).
+  - **Part 1 (Banality of Evil):** Evil as structural thoughtlessness rather than demonic malice; routine replacing moral judgment.
+  - **Part 2 (Power vs. Violence):** 
+    - *Power:* Collective capability, communicative, derived from *vita activa* and acting in concert (*The Human Condition*).
+    - *Violence:* Instrumental, pre-political, destroys power when regimes face legitimacy crises (*"Power and violence are opposites"*).
+  - **Conclusion:** Arendt warns that administrative rationalization without ethical autonomy hollows out republican freedom.
+
+- **Next-Attempt Drill (5 Min):** Write a 75-word micro-note specifically contrasting Arendtian power (communicative, legitimate) and violence (instrumental, mute) using *On Violence*.
+
+---
+
+JSON Math Check: Final_Score=3.5, Max=10 -> target_r=(3.5/10)*4 = 1.40
+```json
+{"status":"rated","paper":"PSIR-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":1.4},{"criterion":"accuracy","weight":20,"rating":1.4},{"criterion":"analysis","weight":25,"rating":1.4},{"criterion":"evidence","weight":15,"rating":1.4},{"criterion":"clarity","weight":10,"rating":1.4},{"criterion":"synthesis","weight":5,"rating":1.4}]}
+```

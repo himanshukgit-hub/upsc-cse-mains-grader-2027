@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes/No`) — Clear text.
+2. **Question Available (`unresolved - missing question`):** No (`Yes/No`) — Question is clearly stated.
+3. **Complete Submission (`pending - incomplete submission`):** 3a = Yes (`"This is the complete submission."`), 3b = Yes.
+4. **Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+   - Asked = `[D'Alembert's principle, Lagrange's equations of motion for a conservative holonomic system]` | Answer = `[Mauryan administration under Ashoka, Kalinga war, Rock Edict XIII]` | Match = `[No]`
+   - **Result:** **Off-Topic Triggered (`Match=No`)** — Completely unrelated subject (History instead of Physics).
+
+---
+
+### 1. वर्गीकरण एवं आरेख/OCR ऑडिट
+- **पेपर/खंड:** प्रश्नपत्र I, खंड A (चिरसम्मत यांत्रिकी)
+- **विषय:** डी'एलेम्बर्ट सिद्धांत से लैग्रांज समीकरण की व्युत्पत्ति
+- **अंक:** 10M
+- **उप-भाग:** कोई उप-भाग नहीं।
+- **OCR एवं प्रस्तुति ऑडिट:** अभ्यर्थी ने भौतिकी के प्रश्न के उत्तर में मौर्य प्रशासन और इतिहास से संबंधित पाठ लिखा है। कोई भौतिकीय व्युत्पत्ति, लैग्रांजियन समीकरण ($L = T - V$), व्यापक निर्देशांक $q_i$, या डी'एलेम्बर्ट सिद्धांत (`$\sum_i (\mathbf{F}_i - \dot{\mathbf{p}}_i)\cdot \delta\mathbf{r}_i = 0$`) का उल्लेख नहीं है।
+
+---
+
+### 2. स्कोर कार्ड एवं त्रुटि टैग
+- **Final Score:** **0.0 / 10** *(Off-Topic / शून्य)*
+- **Step-Marking Breakdown:**
+  - भौतिकीय स्थापना व प्रतिबंध: `0.0`
+  - डी'एलेम्बर्ट सिद्धांत का अनुप्रयोग: `0.0`
+  - व्यापक निर्देशांकों में रूपांतरण: `0.0`
+  - अंतिम लैग्रांज समीकरण: `0.0`
+- **Tags:** `[Off-Topic / Unrelated Subject]`
+
+---
+
+### 3. चरणबद्ध सत्यापन एवं समीक्षा
+- **स्थापना व BCs:** पूर्णतः अनुपस्थित।
+- **व्युत्पत्ति/चिह्न/मात्रक:** उत्तर पूरी तरह से भारतीय इतिहास (मौर्य साम्राज्य और अशोक) पर आधारित है, जिसका भौतिकी वैकल्पिक पाठ्यक्रम से कोई संबंध नहीं है।
+- **सीमांत-स्थिति जांच:** लागू नहीं।
+
+---
+
+### 4. सटीक व्युत्पत्ति / छूटे हुए चरण
+डी'एलेम्बर्ट सिद्धांत से लैग्रांज समीकरण की सही व्युत्पत्ति इस प्रकार है:
+1. न्यूटन का गति का नियम: $\mathbf{F}_i - \dot{\mathbf{p}}_i = 0$, अतः आभासी कार्य $\sum_i (\mathbf{F}_i - \dot{\mathbf{p}}_i)\cdot \delta\mathbf{r}_i = 0$ (डी'एलेम्बर्ट सिद्धांत)।
+2. कुल बल को संरक्षी बल ($\mathbf{F}_i = -\nabla_i V$) और आबाध प्रतिक्रिया बलों में विभाजित करने पर, विस्थापन $\delta\mathbf{r}_i$ प्रयुक्त होने के कारण प्रतिक्रिया बल शून्य कार्य करते हैं: $\sum_i \left( \mathbf{F}_i^{(a)} - \dot{\mathbf{p}}_i \right) \cdot \delta\mathbf{r}_i = 0$।
+3. व्यापक निर्देशांकों $q_j$ में रूपांतरण करने पर: $\delta\mathbf{r}_i = \sum_j \frac{\partial \mathbf{r}_i}{\partial q_j} \delta q_j$।
+4. गतिज ऊर्जा $T$ और विभव $V$ के पदों में मान रखकर यूलर-लैग्रांज समीकरण प्राप्त होता है:
+   $$\frac{d}{dt}\left(\frac{\partial L}{\partial \dot{q}_j}\right) - \frac{\partial L}{\partial q_j} = 0 \quad (\text{जहाँ } L = T - V)$$
+
+---
+
+### 5. शीर्ष 3 सुधार, पूर्णांक खाका एवं 5-मिनट अभ्यास
+- **शीर्ष 3 सुधार:**
+  1. प्रश्न की मांग (भौतिकी वैकल्पिक - यांत्रिकी) को ध्यान से पढ़ें और इतिहास/मानविकी विषयों को भौतिकी के उत्तर में न लिखें।
+  2. होलोनोमिक प्रतिबंधों और व्यापक निर्देशांकों ($q_1, q_2, \dots, q_n$) की परिभाषा स्पष्ट करें।
+  3. डी'एलेम्बर्ट सिद्धांत के सदिश समीकरण से प्रारंभ कर यूलर-लैग्रांज समीकरण को बॉक्स में अंतिम उत्तर के रूप में प्रस्तुत करें।
+- **पूर्णांक खाका:** प्रश्न भौतिकी का है और उत्तर इतिहास का होने के कारण शून्य (`0/10`) अंक प्रदान किए गए हैं।
+- **अगला अभ्यास (5 Min):** डी'एलेम्बर्ट सिद्धांत की परिभाषा लिखिए और दर्शाइए कि किस प्रकार यह होलोनोमिक तंत्रों के लिए आभासी कार्य के सिद्धांत में परिवर्तित होता है।
+
+---
+JSON Math Check: Final_Score=0, Max=10 -> target_r=0.00
+```json
+{"status":"rated","paper":"PHY-HI","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

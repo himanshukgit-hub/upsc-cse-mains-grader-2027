@@ -1,0 +1,69 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Clear typed text — `No` (Scan is clean).
+2. **Question Available:** Question explicitly provided — `No`.
+3. **Complete Submission:** Prompt states `"This is the complete submission."` and proof finishes cleanly — `3a: Yes`.
+4. **Topic Match:** Asked = Real Analysis / Differentiability vs Continuity | Answer = Real Analysis / Differentiability vs Continuity — `Match: Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Mathematics Paper I, Section A (Calculus / Real Analysis).
+- **Topic:** Differentiability and Continuity of Functions of a Real Variable.
+- **Marks:** `10M`.
+- **Directive:** Examine, Prove Rigorously.
+- **OCR & Presentation Audit:** Candidate attempt is fully legible. However, it contains severe conceptual errors (asserting a false theorem converse, invoking bogus algebraic cancellations, and misapplying $f(x)=|x|$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `1.5 / 10` *(Tier 1: Fatal / Circular Proof)*
+- **Step-Marking Breakdown:**
+  - Hypothesis & Claim Setup: `0.5 / 2.0` (Recognizes the definitions of continuity and limits are involved, but states a categorically false claim).
+  - Rigorous Counter-Argument / Proof: `0.0 / 6.0` (Employs invalid algebraic cancellations, $0/0 = 1$, and misinterprets the limit for $|x|$).
+  - Final Conclusion: `1.0 / 2.0` (Attempts a definitive conclusion, but it is entirely incorrect).
+- **Diagnostic Tags:** `[Fatal Conceptual / Circular Proof]`, `[Notation / Dimensional Mismatch]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+- **Hypothesis & Setup Check:** The candidate correctly recalls that continuity of $f(x)$ at $x = a$ implies $\lim_{h \to 0} [f(a+h) - f(a)] = 0$. However, the subsequent claim that this directly implies differentiability is fundamentally false.
+- **Derivation & Sign Verification:** 
+  - The candidate writes $\frac{f(a+h) - f(a)}{h} = \frac{0}{0} = 1$ via *"L'Hopital cancellation"* — this is mathematically invalid. $0/0$ is an indeterminate form, not a constant, and algebraic division by $h$ cannot be evaluated by treating the numerator and denominator independently as constants.
+  - Furthermore, the candidate claims for $f(x) = |x|$ at $x = 0$ that $\frac{|h|}{h}$ simplifies to $1$ identically from both sides. This ignores the piecewise definition of the modulus function:
+    $$\lim_{h \to 0^+} \frac{|h|}{h} = \frac{h}{h} = +1 \quad \text{vs.} \quad \lim_{h \to 0^-} \frac{|h|}{h} = \frac{-h}{h} = -1$$
+    Since Left-Hand Derivative ($\text{LHD} = -1$) $\neq$ Right-Hand Derivative ($\text{RHD} = +1$), the limit as $h \to 0$ does not exist, proving $f(x) = |x|$ is **not** differentiable at $x = 0$.
+- **Boundary/Final Check:** The candidate's conclusion directly violates a foundational theorem of real analysis: **Differentiability $\implies$ Continuity, but Continuity $\not\implies$ Differentiability**.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+1. **Statement of Claim:** Continuity at $x = a$ **does not** imply differentiability at $x = a$.
+2. **True Implication Theorem:** State clearly that if $f$ is differentiable at $x = a$, then $f$ is continuous at $x = a$. The converse is false.
+3. **Rigorous Counterexample ($f(x) = |x|$ at $x = 0$):**
+   - **Continuity Check:** $\lim_{x \to 0} |x| = 0 = f(0)$. Thus, $f(x)$ is continuous at $x = 0$.
+   - **Differentiability Check:** Examine the limits of the differential quotient as $h \to 0$:
+     $$\text{RHD} = \lim_{h \to 0^+} \frac{|0+h| - |0|}{h} = \lim_{h \to 0^+} \frac{h}{h} = 1$$
+     $$\text{LHD} = \lim_{h \to 0^-} \frac{|0+h| - |0|}{h} = \lim_{h \to 0^-} \frac{-h}{h} = -1$$
+   - Since $\text{LHD} \neq \text{RHD}$, the limit defining the derivative $\lim_{h \to 0} \frac{|h|}{h}$ does not exist.
+   - Therefore, $f(x) = |x|$ is continuous at $x = 0$ but **not differentiable** at $x = 0$, disproving the candidate's claim.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Never assert false converses in real analysis (continuity $\not\implies$ differentiability).
+  2. Avoid treating indeterminate forms ($0/0$) as constants admitting arbitrary algebraic cancellation.
+  3. Always evaluate one-sided limits ($\text{LHD}$ vs $\text{RHD}$) separately for functions involving absolute values or piecewise definitions.
+- **Full-Marks Blueprint:** 
+  - State **False** clearly in the opening line (1 mark).
+  - State the correct implication (Differentiable $\implies$ Continuous) and its failure of converse (2 marks).
+  - Provide $f(x) = |x|$ at $x=0$ (or Weierstrass continuous nowhere-differentiable function) (3 marks).
+  - Prove continuity rigorously via $\varepsilon\text{–}\delta$ or limit definition (2 marks).
+  - Compute $\text{LHD} \neq \text{RHD}$ rigorously to prove non-differentiability (2 marks).
+- **Next-Attempt Drill (5 Min):** Prove that $f(x) = x^{1/3}$ is continuous at $x=0$ but has a vertical tangent ($\text{derivative} \to \infty$), further illustrating the distinction between continuity and differentiability.
+
+---
+JSON Math Check: Final_Score=1.5, Max=10 -> target_r=(1.5/10)*4 = 0.60
+```json
+{"status":"rated","paper":"MATH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0.6},{"criterion":"accuracy","weight":20,"rating":0.6},{"criterion":"analysis","weight":25,"rating":0.6},{"criterion":"evidence","weight":15,"rating":0.6},{"criterion":"clarity","weight":10,"rating":0.6},{"criterion":"synthesis","weight":5,"rating":0.6}]}
+```

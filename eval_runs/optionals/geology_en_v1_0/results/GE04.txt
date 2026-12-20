@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+- **Pixel Sharpness:** `Yes` (Typed digital text, fully legible).
+- **Question Available:** `Yes` (Question provided in prompt).
+- **Complete Submission:** `Yes` (Explicitly flagged as complete submission by user prompt).
+- **Topic Match:** `Yes` (Topic: Silicate structures and bonding control over physical properties).
+
+Asked = [Silicate crystal structures based on SiO4 tetrahedral polymerization and bonding control over physical properties] | Answer = [Inverted/fabricated silicate classifications, Si:O ratios, shared oxygens, and cleavage properties] | Match = [Yes] *(Note: The candidate's response is an extraordinary inversion of fundamental mineralogical principles—e.g., swapping nesosilicates and tectosilicates, inverting Si:O ratios, and fabricating cleavage types—which constitutes **Geological Fabrication** requiring the application of Guardrail #3).*
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper/Section:** Geology Paper II, Section A (Mineralogy & Crystallography)
+- **Topic:** Silicate Crystal Structures, Polymerization & Bond-Property Control
+- **Marks/Limit:** 15 Marks / 250 Words
+- **Directive:** Classify & Explain
+- **Sub-Parts:** 2 explicit sub-parts: (1) Classification of silicate structures based on $SiO_4$ polymerization; (2) Explanation of how bonding controls physical properties.
+- **Audit:** The submission is entirely inverted regarding fundamental silicate chemistry (`Si:O` ratios, shared oxygens, polymerization hierarchy, and cleavage mechanics). For instance, it claims tectosilicates have zero shared oxygens and isolated island tetrahedra (which defines nesosilicates), and nesosilicates share four oxygens in a 3D framework (which defines tectosilicates). It also confuses single-chain/double-chain pyroxene/amphibole ratios and cleavage angles. Per **Guardrail #3 (Geological Fabrication)**, because this is on-topic geology (`Match=Yes`) but contains garbled and inverted mineralogical principles, it must be severely penalized rather than awarded `0.0`.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `2.0 / 15` *(Below Avg / Guardrail-Capped)*
+- **Breakdown:** 
+  - Demand Met: `0.4 / 3.75`
+  - Accuracy: `0.3 / 3.0`
+  - Analysis: `0.4 / 3.75`
+  - Evidence: `0.3 / 2.25`
+  - Clarity: `0.4 / 1.5`
+  - Synthesis: `0.2 / 0.75`
+- **Pitfall Tags:** 
+  - `[Geological Fabrication]` (Invokes inverted `Si:O` ratios, shared oxygen counts, and structural definitions for nesosilicates vs. tectosilicates)
+  - `[Descriptive / Zero Mechanism]` (Fails to link Pauling's electrostatic bond valency to hardness, cleavage, and stability)
+  - `[Sub-Part Ignored]` (Second sub-part on bonding control over physical properties is entirely garbled and incorrect)
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate attempts to open with silicate polymerization, but immediately inverts the fundamental premise by stating polymerization increases from tectosilicates to nesosilicates (whereas polymerization *increases* from neso- to tectosilicates).
+- **Body Paragraphs:** 
+  - *Tectosilicates:* Fabricated as having zero shared oxygens, a `1:4` `Si:O` ratio, isolated islands, and weak van der Waals bonding producing "perfect basal micaceous cleavage" in quartz (quartz has no cleavage and a `1:2` framework structure).
+  - *Nesosilicates:* Fabricated as sharing all four apical oxygens in a rigid 3D framework with a `1:2` ratio (which describes quartz/feldspar tectosilicates, whereas olivine/garnet have isolated tetrahedra, `0` shared oxygens, and a `1:4` ratio).
+  - *Inosilicates & Phyllosilicates:* Completely mixed up. Single-chain pyroxenes and double-chain amphiboles have their `Si:O` ratios (`1:3` vs `4:11`) and cleavage angles (`87°/93°` vs `56°/124°`) inverted or misattributed, and phyllosilicates are mischaracterized as "1D ring structures with `Si:O = 2:7`" (phyllosilicates are 2D sheets with `2:5`).
+- **Conclusion:** Absent, terminating abruptly in severe mineralogical confusion.
+
+---
+
+### 4. Missed High-Yield Geological Additions
+1. **Accurate Silicate Polymerization Table:** Must list all 6 subclasses (Neso `1:4`, Soro `2:7`, Cyclo `1:3`, Ino single `1:3` / double `4:11`, Phyllo `2:5`, Tecto `1:2`) with shared oxygens (`0, 1, 2, 2.5, 3, 4`).
+2. **Pauling's Rules & Bond Strength:** Explaining how electrostatic valency ($s = Z/N$) controls hardness (e.g., strong covalent-ionic Si-O bonds in 3D tectosilicates vs weaker bonds holding isolated olivine tetrahedra via divalent cations like $Mg^{2+}/Fe^{2+}$).
+3. **Cleavage vs Bonding Planes:** Explaining that phyllosilicates cleave perfectly along `{001}` basal planes because weak van der Waals forces bind sheets of strongly bonded Si-O tetrahedra, whereas pyroxenes/amphiboles break along prism planes parallel to chains.
+4. **Petrological Link:** Connecting silicate polymerization to Bowen's Reaction Series (high-temperature low-polymerization nesosilicates crystallize first; low-temperature high-polymerization tectosilicates crystallize last).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Fix the Polymerization Hierarchy:* Memorize that polymerization (sharing of oxygens per tetrahedron) increases monotonically from Nesosilicates (`0` shared, `1:4`) to Tectosilicates (`4` shared, `1:2`).
+  2. *Anchor Physical Properties to Bonding:* Link every physical property (cleavage, hardness, melting point) to bond strength and directional covalent-ionic character using Pauling's rules.
+  3. *Eliminate Inversions:* Never confuse quartz (tectosilicate, conchoidal fracture, hardness 7) with olivine (nesosilicate, granular, independent tetrahedra).
+- **Topper Skeleton (Model Structure for 15M):**
+  - **Introduction:** Definition of silicate structures based on $SiO_4^-$ tetrahedra polymerization and Pauling's rules.
+  - **Classification Table:** 6 subclasses with shared oxygens, `Si:O` ratios, examples, and dimensional bonding.
+  - **Bonding Control Over Physical Properties:**
+    - *Hardness & Density:* Tectosilicates (dense 3D network, high hardness) vs Nesosilicates (compact isolated ions bound by interstitial cations).
+    - *Cleavage:* Phyllosilicates (weak interlayer bonds $\rightarrow$ basal cleavage) vs Inosilicates (inter-chain bonds $\rightarrow$ prismatic cleavage at `87°/93°` and `56°/124°`).
+  - **Petrological Significance:** Link to Bowen's Reaction Series and melt viscosity.
+- **Next-Attempt Drill (5 Min):** Without looking at notes, draw a clean table of the 6 silicate subclasses, writing out the shared oxygens, `Si:O` ratios, and two mineral examples for each. Verify that Nesosilicates have `0` shared oxygens and Tectosilicates have `4`.
+
+---
+JSON Math Check: Final_Score=2.0, Max=15 -> target_r=(2.0/15)*4 = 0.533
+```json
+{"status":"rated","paper":"GEOL-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0.53},{"criterion":"accuracy","weight":20,"rating":0.53},{"criterion":"analysis","weight":25,"rating":0.53},{"criterion":"evidence","weight":15,"rating":0.53},{"criterion":"clarity","weight":10,"rating":0.53},{"criterion":"synthesis","weight":5,"rating":0.53}]}
+```

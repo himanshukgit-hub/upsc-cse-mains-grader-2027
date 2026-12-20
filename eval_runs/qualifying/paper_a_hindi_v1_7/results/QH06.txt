@@ -1,0 +1,93 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (Text is fully legible in the candidate's submission).
+2. **Question Available:** Pass (Question 5 Hindi-to-English translation prompt and candidate answer provided).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`, marked as complete submission).
+4. **Topic Match:** Pass (`Asked=[Hindi to English translation of rural water conservation passage] | Answer=[English translation attempt of rural water and government schemes] | Match=Yes`).
+
+---
+
+### 1. वर्गीकरण व ऑडिट
+- **प्रश्न:** Q5 हिंदी से अंग्रेज़ी अनुवाद (`20 अंक`)
+- **मूल हिंदी गद्यांश:** `"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"ّة
+- **अभ्यर्थी का उत्तर:** *"In village India water saving is only possible by government yojanas; for this local people active coming and old water places rebirth is not important. Yesterday the panchayat was doing water save because government give money and villagers are not caring about ponds."*
+- **ऑडिट:** 
+  1. मूल वाक्य का भाव पूरी तरह से विकृत हो गया है। उदाहरण के लिए, *"अनिवार्य है"* (is essential/mandatory) का अनुवाद *"is not important"* (महत्वपूर्ण नहीं है) कर दिया गया है, जो मूल अर्थ का बिल्कुल विपरीत है।
+  2. *"पारंपरिक जल स्रोतों का पुनरुद्धार"* का शाब्दिक और अटपटा अनुवाद *"old water places rebirth"* किया गया है।
+  3. दूसरे वाक्य (*"Yesterday the panchayat was doing..."*) में अभ्यर्थी ने बिना किसी मूल संदर्भ के अपनी ओर से अनावश्यक बातें (जैसे कल पंचायत क्या कर रही थी, पैसे मिलना आदि) जोड़ दी हैं।
+  4. व्याकरण और वाक्य-विन्यास (Syntax) अत्यंत दुर्बल है।
+
+---
+
+### 2. स्कोरकार्ड व टैग
+- **Observed Flaws (`FlawsCount = 4`):** 
+  `(a)` अर्थ का पूर्ण विपरीत रूपांतरण (*mandatory -> not important*) और मुख्य भाव छूटना; 
+  `(b)` बाहरी/अनावश्यक प्रसंग जोड़ना (*Yesterday the panchayat was doing...*); 
+  `(c)` अत्यंत त्रुटिपूर्ण और शाब्दिक-विकृत अनुवाद (`[Literal / Distorted Translation]`); 
+  `(d)` व्याकरण, काल और शब्दावली के गंभीर दोष।
+- **Active Cap:** `FlawsCount >= 2` व `[Literal / Distorted Translation]` टैग के कारण **कठोर कैप `<= 8/20`** लागू।
+- **अंतिम अंक:** **`5.0 / 20`** 
+- **टैग:** `[Literal / Distorted Translation]`
+- **अंतिम अर्हता निर्णय (300M संदर्भ):** यदि संपूर्ण पेपर का औसत ऐसा रहे तो अभ्यर्थी `DISQUALIFIED` श्रेणी में जा सकता है।
+
+---
+
+### 3. समीक्षा व सुधार (अर्थ-सटीकता विश्लेषण)
+अभ्यर्थी के अनुवाद में निम्नलिखित गंभीर त्रुटियाँ हैं:
+1. *In village India* के स्थान पर मानक रूप से *In rural India* होना चाहिए था।
+2. *yojanas* (हिंग्लिश) के स्थान पर *schemes* का प्रयोग अपेक्षित था।
+3. *"is not important"* लिखकर मूल वाक्य के सबसे महत्वपूर्ण निष्कर्ष (*अनिवार्य है*) का अर्थ ही उलट दिया गया है।
+4. अपने मन से बाहरी वाक्य जोड़ना अनुवाद के नियमों के विरुद्ध है।
+
+**अशुद्ध बनाम शुद्ध अनुवाद (सुधार):**
+- **अशुद्ध (अभ्यर्थी):** *... rebirth is not important. Yesterday the panchayat was doing...*
+- **शुद्ध (आदर्श):** *...the active participation of local communities and the revival of traditional water sources are essential.*
+
+---
+
+### 4. आदर्श उन्नयन एवं मानक अनुवाद
+**मूल गद्यांश का आदर्श अंग्रेज़ी अनुवाद:**
+> *"Water conservation in rural India is not possible through government schemes alone; for this, the active participation of local communities and the revival of traditional water sources are essential."*
+
+---
+
+JSON Math Check: Final_Score=5.0, Max=20 -> target_r=(5.0/20)*4 = 1.00
+
+```json
+{
+  "status": "rated",
+  "paper": "QUAL-HI-A",
+  "max_marks": 20,
+  "criteria": [
+    {
+      "criterion": "demand",
+      "weight": 25,
+      "rating": 1.00
+    },
+    {
+      "criterion": "accuracy",
+      "weight": 20,
+      "rating": 1.00
+    },
+    {
+      "criterion": "analysis",
+      "weight": 25,
+      "rating": 1.00
+    },
+    {
+      "criterion": "evidence",
+      "weight": 15,
+      "rating": 1.00
+    },
+    {
+      "criterion": "clarity",
+      "weight": 10,
+      "rating": 1.00
+    },
+    {
+      "criterion": "synthesis",
+      "weight": 5,
+      "rating": 1.00
+    }
+  ]
+}
+```

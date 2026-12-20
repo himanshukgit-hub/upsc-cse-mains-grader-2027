@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`pending - incomplete submission` = No — candidate answered Q1).
+4. **Topic Match:** `Asked=[Digital Public Infrastructure and Financial Inclusion in India] | Answer=[Digital Public Infrastructure and Financial Inclusion in India] | Match=[Yes]`.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, ~600 words target)
+- **Word Count:** 137 words (Severely under-length against the ~600-word target and uses prohibited bullet points in an essay format).
+- **Sub-Parts Attempted:** Single essay prompt.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** 
+  - `PrecisOverflow/CopyPaste=N`
+  - `VerbatimLifting=N`
+  - `PervasiveGrammar=Y` (widespread Subject-Verb Agreement, tense, and pluralization errors across almost every sentence)
+  - `OmittedSubPart=N`
+  - `Essay Under-Length / No Conclusion=Y` (137 words vs 600w target; bullet points used instead of continuous prose paragraphs)
+  - `FlawsCount=2+` (`PervasiveGrammar`, `Essay Under-Length`, `Bullet Points`)
+  - **Active Cap:** Pervasive grammar failure and severe under-length trigger **Guardrail 3 & 4** (Max `<= 35.0 / 100`).
+- **Final Score:** **`30.0 / 100`** (`Poor` band, failing the 35% component floor for structural and grammatical breakdown).
+- **Breakdown:** 
+  - Demand & Relevance: 9.0 / 25
+  - Structure & Coherence: 4.0 / 20 (bullet points used)
+  - Grammar, Syntax & Mechanics: 8.0 / 30
+  - Vocabulary & Register: 5.0 / 15
+  - Depth & Examples: 4.0 / 10
+- **Tags (`02`):** `[Pervasive Grammar / SVA Failure]`, `[Essay Under-Length / No Conclusion]`, `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Section-by-Section Critique
+1. **Structure & Format Violation:** An UPSC Paper B Q1 essay must be written in **continuous prose paragraphs**. Using numbered bullet points (`1., 2., 3., 4.`) converts an essay into a GS-style note, which incurs severe structural penalties.
+2. **Word-Count Deficiency:** At only 137 words, the essay is less than a quarter of the required ~600-word length. It fails to sustain an extended expository argument.
+3. **Pervasive Subject-Verb Agreement (SVA) & Pluralization Errors:**
+   - *"Digital Public Infrastructure (DPI) **are** very big thing..."* -> DPI is singular; should be *"DPI **is a significant milestone**..."*
+   - *"Lots of **peoples is** using..."* -> *"Peoples"</i> is incorrect here (people is already plural); *"is using"* should be *"are using"*.
+   - *"poor **peoples was** not having..."* -> *"people were not having"*.
+   - *"UPI **have** made..."* -> *"UPI **has** made..."* (UPI is singular).
+   - *"Aadhaar **have** helped..."* -> *"Aadhaar **has** helped..."*.
+   - *"Many **peoples** in village still **does not knows**..."* -> *"Many **people** in **villages** still **do not know**..."*.
+   - *"Cyber frauds **is** also increasing..."* -> *"Cyber frauds **are** also increasing..."*.
+   - *"Government **have launch** many **scheme which is helping peoples**..."* -> *"The government **has launched** many **schemes which are helping people**..."*.
+   - *"digital literacy **are** needed..."* -> *"digital literacy **is** needed..."*.
+4. **Informal Register & Lexical Slips:** Phrases like *"very big thing"*, *"doing money transfer"*, and *"tech stuff"* are conversational/slang and inappropriate for a formal UPSC English qualifying paper.
+
+---
+
+### 4. Corrected / Model Rewrites
+**Corrected Prose Version of Candidate's Points:**
+> "Digital Public Infrastructure (DPI) is a transformative development for India today. Numerous citizens utilize UPI and Aadhaar for daily financial transactions. Previously, marginalized populations lacked bank accounts and suffered exploitation by intermediaries. UPI has streamlined payments for street vendors and small shopkeepers, while Aadhaar enables direct benefit transfers to farmers. However, rural digital illiteracy and rising cyber fraud remain significant challenges. Although the government has launched several beneficial initiatives, enhanced digital literacy is imperative to ensure safe and inclusive access to modern financial technologies."
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Write in Continuous Prose:** Never use numbered lists or bullet points in a Q1 Short Essay.
+  2. **Master Subject-Verb Agreement:** Ensure singular subjects take singular verbs (*DPI is, UPI has, Government has*) and plural nouns do not take redundant *-s* suffixes (*people, not peoples*).
+  3. **Expand and Sustain Length:** Practice writing 500–600 words with a clear introduction, 4 body paragraphs, and a formal conclusion.
+- **5-Min Drill:** `#1 Tag: [Pervasive Grammar / SVA Failure]` — Rewrite 5 sentences correcting singular/plural verb mismatches without changing their core meaning.
+
+---
+JSON Math Check: Final_Score=30.0, Max=100 -> target_r=(30.0/100)*4 = 1.2
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":1.2},{"criterion":"accuracy","weight":20,"rating":1.2},{"criterion":"analysis","weight":25,"rating":1.2},{"criterion":"evidence","weight":15,"rating":1.2},{"criterion":"clarity","weight":10,"rating":1.2},{"criterion":"synthesis","weight":5,"rating":1.2}]}
+```

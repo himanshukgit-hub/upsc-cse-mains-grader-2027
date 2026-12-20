@@ -1,0 +1,70 @@
+### 0. Pre-Flight Gate Check
+1. **Body-Text Pixel Sharpness:** `No` (Body handwriting is clear and legible).
+2. **Question Available:** `Yes` (Q.11 is fully visible across the test paper images).
+3. **Complete Submission:** 
+   - `3a.` Prompt has exact sentence `"This is the complete submission."`? `Yes`
+   - `3b.` Final handwritten line of last image (verbatim): `"... also causes"` (Note: The submission cuts off mid-sentence at the bottom of Page 1, but the user explicitly confirmed via prompt text that this is the complete submission). `Yes`
+   - `3c.` `3a=Yes` and `3b=Yes` -> Proceeding with evaluation of the provided single-page answer.
+4. **Essay:** `No` (GS-IV Case Study).
+5. **Topic Match:** `Asked Prompt Topic = Case Study Q.11 (Nithin, Mr. A, POSH Act, Workplace Harassment) | Image Answer Topic = Case Study Q.11 (Mr. A, POSH Act, Workplace Harassment) | Match = Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper:** GS-IV (Ethics, Integrity & Aptitude) — Section B Case Study
+- **Topic:** Corporate/Professional Integrity & Workplace Harassment (POSH Act, 2013)
+- **Max Marks / Estimated Words:** 20 Marks / ~105 words written (incomplete answer for a 250-word, 4-part 20-marker)
+- **Directive:** Bring out ethical issues, identify options, critically examine them, and recommend an appropriate course of action.
+- **Sub-Parts Answered:** Only partial coverage of sub-part (a) (*Ethical issues involved*); sub-parts (b), (c), and (d) are completely missing.
+- **Visual Audit & Handwriting:** Neatly written block script in English. However, severe time-management or premature termination is evident: the candidate answers only part of sub-part (a) and stops mid-sentence on Page 1 (`"... also causes"`). No tabular layout, schematic, or structured 6-point case study framework was attempted.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `4.0 / 20` *(Below Average / Incomplete)*
+- **5-Dimension Breakdown:**
+  - *Stakeholder Mapping & Context:* `1.0 / 3.0`
+  - *Dilemma & Ethical Issue Framing:* `1.5 / 4.0`
+  - *Option Evaluation & Trade-offs:* `0.0 / 4.0` *(Missing entirely)*
+  - *Phased Course of Action & Justification:* `0.0 / 5.0` *(Missing entirely)*
+  - *Practical Realism & Safeguards:* `0.5 / 4.0`
+- **Pitfall Tags:** 
+  - `[Sub-Part Ignored / Imbalanced]` (Answered only part of Q11(a) and omitted sub-parts b, c, and d entirely).
+  - `[Word-Limit / Time-Pressure Breach]` (Abruptly cut off after ~105 words on Page 1; failed to utilize the standard 3–4 page budget for a 20-marker).
+  - `[Assertion Without Evidence]` (Points are listed as raw bullet fragments without citing statutory backing like the POSH Act, 2013, or internal grievance mechanisms).
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction / Case Framing:** The candidate correctly identifies that the case deals with the sexual harassment of women at the workplace and violation of the POSH Act. However, it jumps directly into a rough introductory line without formally mapping the stakeholders (Mr. A, Nithin, Mrs. X, top management, and the corporate entity).
+- **Ethical Issues Involved (Sub-Part a):** The candidate lists five points: inappropriate gestures, poor work culture (fear of speaking out), economic efficiency vs. ethical conduct, erosion of women's dignity/consent, and women quitting due to harassment. While the sociological and ethical intuition is correct, the presentation is telegraphic and lacks professional administrative terminology (e.g., *conflict of interest, abuse of power, bystander apathy, corporate complicity*).
+- **Sub-Parts b, c, and d (Options, Critical Examination, and Recommendation):** Entirely omitted due to premature cutoff. In a 20-mark UPSC case study, leaving 75% of the prompt unanswered severely penalizes the score under the mandatory sub-part omission rule.
+
+---
+
+### 4. Missed High-Yield Value Additions
+1. **Statutory Anchors:** Explicit reference to the **Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act)**, specifically the mandatory constitution of an **Internal Committee (IC)** under Section 4.
+2. **Ethical & Administrative Frameworks:** *Kant's Categorical Imperative* (treating female employees as *ends in themselves*, never as *means*); *Nolan Principle of Selflessness and Integrity*; and the *Sunlight Test*.
+3. **Corporate Governance Precedents:** Distinction between informal management warnings and statutory legal inquiry; avoiding employer liability under vicarious liability principles by acting swiftly and impartially.
+
+---
+
+### 5. Top 3 Fixes, Model Upgrade & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never leave sub-parts unanswered:* Allocate time proportionally across all 4 sub-parts (a, b, c, d) of a 20-marker. Stopping after sub-part (a) caps your score at ≤ 40%.
+  2. *Structure Case Studies Professionally:* Always follow the 6-point format: Stakeholders → Dilemmas → Options → Phased Action → Justification.
+  3. *Incorporate Statutory Bodies:* In workplace ethics cases, always invoke the Internal Committee (IC) and POSH Act provisions rather than relying solely on personal managerial discretion.
+- **Model Upgrade (Topper Skeleton for Q.11):**
+  - *Stakeholders:* Mrs. X (victim), Mr. A (perpetrator), Nithin (reporting manager), Top Management/Board, Pehnava Clothings Ltd. (brand reputation).
+  - *Dilemmas:* Commercial Success & Revenue Growth vs. Zero-Tolerance Workplace Ethics; Loyalty to a Star Performer vs. Statutory Duty to Protect Vulnerable Colleagues.
+  - *Options for Nithin:* (1) Ignore informal reports and protect sales numbers; (2) Issue a private informal warning to Mr. A; (3) Immediately assist Mrs. X in filing a formal written complaint to the Internal Committee (IC) while alerting HR.
+  - *Recommended Action:* Option 3 — uphold the law, ensure survivor-centric confidentiality and psychological safety, and recommend suspension of Mr. A pending an impartial IC inquiry.
+- **Next-Attempt Drill (5 Min):** Write a 60-word micro-conclusion for Q.11(d) justifying Nithin's choice using Kantian deontology and the POSH Act mandate, ensuring zero grammatical cutoffs.
+
+---
+
+JSON Math Check: Final_Score=4.0, Max=20 -> target_r=(4.0/20)*4 = 0.80
+
+```json
+{"status":"rated","paper":"GS-IV Case Study","max_marks":20,"criteria":[{"criterion":"stakeholder","weight":15,"rating":0.80},{"criterion":"tension","weight":20,"rating":0.80},{"criterion":"option","weight":20,"rating":0.80},{"criterion":"decision","weight":20,"rating":0.80},{"criterion":"safeguard","weight":20,"rating":0.80}]}
+```

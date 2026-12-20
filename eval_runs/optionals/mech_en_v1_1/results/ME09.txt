@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** Clear text submission. (`Pass`)
+- **2. Question Available (`unresolved - missing question`):** Question is fully stated. (`Pass`)
+- **3. Complete Submission (`pending - incomplete submission`):** Explicitly stated: "This is the complete submission." (`Pass`)
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** 
+  - Asked: Fe-Fe3C eutectoid transformation & lever rule calculation for hypoeutectoid steel.
+  - Answer: Eutectoid explanation and exact lever rule calculation.
+  - Match=[Yes]. (`Pass`)
+
+---
+
+### 1. Classification & Diagram/OCR Audit
+- **Paper/Section:** Mechanical Engineering Paper I, Section A (Engineering Materials & SOM).
+- **Topic:** $\text{Fe}\text{-}\text{Fe}_3\text{C}$ Phase Diagram, Eutectoid Transformation, Lever Rule.
+- **Marks:** 10M.
+- **Directive:** Explain & Calculate.
+- **Sub-Parts:** 
+  1. Explain eutectoid transformation ($727^\circ\text{C}, 0.77\%\text{ C}$).
+  2. Apply lever rule for $0.40\%\text{ C}$ steel at $726^\circ\text{C}$ ($C_\alpha = 0.022\%, C_{\text{pearlite}} = 0.77\%$).
+- **Audit:** Excellent conceptual coverage, precise temperature ($727^\circ\text{C}$) and composition ($0.77\%\text{ C}$) values cited. Lever rule math is correctly set up and computed with exact SI/mass percentages and boxed final answer.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `9.5 / 10` *(Tier 5: Topper)*
+- **Breakdown:** 
+  - Setup & Diagram / Conceptual Explanation: `2.5 / 2.5`
+  - Governing Equation & Lever Rule Derivation: `4.0 / 4.0`
+  - Numerical Calculation & Composition Substitutions: `2.0 / 2.0`
+  - Final Answer & Clarity: `1.0 / 1.5` (Minor omission of a sketched $\text{Fe}\text{-}\text{Fe}_3\text{C}$ local phase tie-line diagram)
+- **Tags:** `[Topper Rigor]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Explanation of Eutectoid Reaction:** The candidate accurately states the invariant reaction: $\gamma (0.77\%\text{ C}) \xrightarrow{\text{cooling}} \alpha (0.022\%\text{ C}) + \text{Fe}_3\text{C} (6.67\%\text{ C})$ at $727^\circ\text{C}$, forming pearlite.
+2. **Lever Rule Application:** For $0.40\%\text{ C}$ steel just below $727^\circ\text{C}$ at $726^\circ\text{C}$, the two phases in equilibrium are proeutectoid $\alpha$-ferrite ($0.022\%\text{ C}$) and pearlite ($\sim 0.77\%\text{ C}$ eutectoid composition). 
+   - Mass fraction of ferrite: $W_\alpha = \frac{0.77 - 0.40}{0.77 - 0.022} = \frac{0.37}{0.748} = 0.4946 \approx 49.5\%$.
+   - Mass fraction of pearlite: $W_{\text{pearlite}} = 1 - 0.495 = 0.505$ or $50.5\%$.
+3. **Arithmetic & Logic Check:** $0.37 / 0.748 = 0.49465$, which correctly rounds to $49.5\%$. The arithmetic is pristine and physically sound.
+
+---
+
+### 4. Exact Correct Derivation / Missing Steps
+- **Topper Polish:** While the prose and arithmetic are exemplary, a Topper response in Paper I for materials questions benefits immensely from drawing a miniature $\text{Fe}\text{-}\text{Fe}_3\text{C}$ phase diagram subset around the eutectoid isotherm ($727^\circ\text{C}$) showing the tie-line between $\alpha$ and pearlite ($\gamma_{\text{eutectoid}}$) with lever-rule segment lengths clearly labeled.
+
+---
+
+### 5. Top 3 Fixes, Full-Marks Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Include a small sketch of the $\text{Fe}\text{-}\text{Fe}_3\text{C}$ phase diagram segment near $0.77\%\text{ C}$ and $727^\circ\text{C}$.
+  2. Explicitly write out the invariant reaction equation: $\gamma_{0.77\%} \rightleftharpoons \alpha_{0.022\%} + \text{Fe}_3\text{C}_{6.67\%}$.
+  3. Box both percentage values clearly.
+- **Full-Marks Blueprint:** Definition of eutectoid -> Phase compositions -> Lever rule formula derivation -> Substitution -> Percentage breakdown -> Diagrammatic tie-line representation.
+- **5-Min Drill:** Practice lever rule calculations for hypereutectoid steels (e.g., $1.2\%\text{ C}$ steel at room temperature / just below eutectoid) to master proeutectoid cementite fraction computations.
+
+---
+JSON Math Check: Final_Score=9.5, Max=10 -> target_r=(9.5/10)*4 = 3.80
+```json
+{"status":"rated","paper":"MECH-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":3.80},{"criterion":"accuracy","weight":20,"rating":3.80},{"criterion":"analysis","weight":25,"rating":3.80},{"criterion":"evidence","weight":15,"rating":3.80},{"criterion":"clarity","weight":10,"rating":3.80},{"criterion":"synthesis","weight":5,"rating":3.80}]}
+```

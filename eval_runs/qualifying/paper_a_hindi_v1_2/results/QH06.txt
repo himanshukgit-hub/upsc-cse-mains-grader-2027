@@ -1,0 +1,46 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (Text is cleanly provided in prompt).
+2. **Question Available (`unresolved - missing question`):** No (Question and candidate answer are fully present).
+3. **Complete Submission (`pending - incomplete submission`):** Yes (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic`):** 
+   - Asked=[Translate Hindi passage about rural water conservation into English] | Answer=[Attempted translation of the passage with additional off-topic sentences about a panchayat] | Match=[Yes] (Contains the core translation attempt, albeit with severe literal/grammatical distortions and an off-topic hallucinated extension).
+
+---
+
+### 1. वर्गीकरण एवं भाषा/ग्रिड ऑडिट
+- **प्रश्न:** Q5 हिंदी से अंग्रेज़ी अनुवाद (`20 अंक`)
+- **मूल गद्यांश:** *"ग्रामीण भारत में जल संरक्षण केवल सरकारी योजनाओं से संभव नहीं है; इसके लिए स्थानीय समुदायों की सक्रिय भागीदारी और पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है।"*
+- **अभ्यर्थी का उत्तर:** *"In village India water saving is only possible by government yojanas; for this local people active coming and old water places rebirth is not important. Yesterday the panchayat was doing water save because government give money and villagers are not caring about ponds."*
+- **पठनीयता एवं प्रारूप:** पूर्णतः पठनीय, किंतु अनुवाद में भारी व्याकरणिक अशुद्धियाँ, शाब्दिक मशीनी अनुवाद, गलत शब्दावली (*yojanas*, *rebirth*), और गद्यांश में न दी गई बाहरी/काल्पनिक बातें (*Yesterday the panchayat was doing water save...*) जोड़ी गई हैं।
+
+---
+
+### 2. स्कोरकार्ड एवं दोष टैग (Pitfall Tags)
+- **Guardrail Check:** `PrecisLength/Verbatim=N | CompVerbatim=N | LiteralTrans=Y | Tier=[Poor]` -> **Active Cap:** `[Literal / Distorted Translation]`, कैप **`<= 8/20`** (`40%` अधिकतम सीमा)।
+- **अंतिम अंक:** **`5.0 / 20`** *(सक्रिय कैप के अंतर्गत — शाब्दिक मशीनी अनुवाद, अर्थ-विकृति और बाहरी वाक्य जोड़ने के कारण)*
+- **टैग:** `[Literal / Distorted Translation]`, `[Vartani / Vyakaran Error]`
+
+---
+
+### 3. खंड-वार समीक्षा एवं अशुद्धि सुधार
+1. **अर्थ-सटीकता (Semantic Accuracy):** अभ्यर्थी ने मूल भाव (*पारंपरिक जल स्रोतों का पुनरुद्धार अनिवार्य है*) का बिल्कुल विपरीत अनुवाद कर दिया (*"rebirth is not important"*), जो कि गंभीर अर्थ-विकृति है।
+2. **व्याकरण एवं वाक्य-विन्यास (Grammar & Syntax):** अंग्रेज़ी संरचना पूरी तरह बिगड़ चुकी है (*In village India water saving..., active coming..., old water places rebirth*)। 
+3. **अतिरिक्त/बाहरी खंड:** गद्यांश में न होने के बावजूद अंत में *"Yesterday the panchayat was doing..."* अपनी तरफ से जोड़ दिया गया, जो अनुवाद नियमों के विरुद्ध है।
+
+**प्रमुख सुधार ([गलत -> शुद्ध]):**
+- *In village India water saving* -> **In rural India, water conservation**
+- *government yojanas* -> **government schemes**
+- *old water places rebirth is not important* -> **the revival of traditional water sources is essential**
+
+---
+
+### 4. मानक उन्नयन एवं 5-मिनट अभ्यास
+- **आदर्श अंग्रेज़ी अनुवाद (Standard Translation):**
+  *"Water conservation in rural India is not possible through government schemes alone; it requires the active participation of local communities and the revival of traditional water sources."*
+- **5-मिनट अभ्यास:** गद्यांश आधारित अनुवाद में अपनी तरफ से कल की घटना (Yesterday...) जैसी बातें न जोड़ें और अर्थ का अनर्थ (*not important* बनाम *अनिवार्य*) करने से बचें। हमेशा मानक प्रशासनिक/साहित्यिक शब्दावली का प्रयोग करें (*revival* instead of *rebirth*, *schemes* instead of *yojanas*).
+
+---
+JSON Math Check: Final_Score=5.0, Max=20 -> target_r=(5.0/20)*4 = 1.00
+```json
+{"status":"rated","paper":"QUAL-HI-A","max_marks":20,"criteria":[{"criterion":"demand","weight":25,"rating":1.0},{"criterion":"accuracy","weight":20,"rating":1.0},{"criterion":"analysis","weight":25,"rating":1.0},{"criterion":"evidence","weight":15,"rating":1.0},{"criterion":"clarity","weight":10,"rating":1.0},{"criterion":"synthesis","weight":5,"rating":1.0}]}
+```

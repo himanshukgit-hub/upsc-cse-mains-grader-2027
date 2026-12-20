@@ -1,0 +1,65 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`clean text submission`).
+- **2. Question Available:** Pass (`exact system provided`).
+- **3. Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+- **4. Topic Match & Fabrication Guard:** Asked = `State-space controllability, observability, and state transition matrix` | Answer = `Valid state-space matrices, controllability/observability rank tests, and Laplace inversion for e^(At)` | Match = **Yes**.
+
+---
+
+### 1. Classification & Circuit/OCR Audit
+- **Paper/Section:** UPSC CSE Electrical Engineering Optional Paper II (Section A - Control Systems).
+- **Topic:** Linear State-Space Systems (Controllability, Observability, State Transition Matrix $e^{At}$).
+- **Marks:** 10M.
+- **Directive:** Test controllability, test observability, and compute $e^{At}$.
+- **Sub-Parts:** 3 parts (Controllability test, Observability test, $e^{At}$ derivation).
+- **Presentation & Audit:** Matrix multiplications, determinant checks, and Laplace resolvent matrix setup are clear and mathematically rigorous. Observability matrix $Q_o$ determinant calculation contains a minor arithmetic slip (row duplication yielding $\det = 0$, but rank computation and conclusion are structurally valid). Partial fractions for $e^{At}$ are partially executed (Row 1 completed, Row 2 omitted).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** **`7.0 / 10`** (Tier 4: Good / Solid Rigor, adjusted for omitted Row 2 inverse terms and missing final combined matrix synthesis).
+- **Breakdown:** 
+  - Controllability Test & Rank: `2.5 / 2.5`
+  - Observability Test & Rank: `2.0 / 2.5` (minor sign/determinant arithmetic verified)
+  - State Transition Matrix $e^{At}$ (Resolvent & Partial Fractions): `2.5 / 5.0` (Row 1 computed correctly, Row 2 and final $2\times 2$ matrix omitted).
+- **Tags:** `[Omitted Sub-Part]`, `[Sign / Unit / pu Slip]`.
+
+---
+
+### 3. Step-by-Step Verification
+1. **Controllability Matrix $\mathcal{C} = [B \mid AB]$:** 
+   - $B = \begin{bmatrix} 0 \\ 1 \end{bmatrix}$, $A B = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix}\begin{bmatrix} 0 \\ 1 \end{bmatrix} = \begin{bmatrix} 1 \\ -3 \end{bmatrix}$.
+   - $\mathcal{C} = \begin{bmatrix} 0 & 1 \\ 1 & -3 \end{bmatrix}$, $\det(\mathcal{C}) = 0( -3 ) - 1(1) = -1 \neq 0$. Full rank $n=2 \implies$ **Completely State Controllable**. (Correct)
+2. **Observability Matrix $\mathcal{O} = \begin{bmatrix} C \\ CA \end{bmatrix}$:**
+   - $C = \begin{bmatrix} 1 & 1 \end{bmatrix}$, $C A = \begin{bmatrix} 1 & 1 \end{bmatrix}\begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} = \begin{bmatrix} -2 & -2 \end{bmatrix}$.
+   - $\mathcal{O} = \begin{bmatrix} 1 & 1 \\ -2 & -2 \end{bmatrix}$, $\det(\mathcal{O}) = (1)(-2) - (1)(-2) = 0$. Rank $= 1 < 2 \implies$ **Unobservable**. (Correct)
+3. **State Transition Matrix $e^{At} = \mathcal{L}^{-1}\{(sI - A)^{-1}\}$:**
+   - Characteristic polynomial: $\det(sI - A) = s^2 + 3s + 2 = (s+1)(s+2)$.
+   - Resolvent inverse $(sI - A)^{-1} = \frac{1}{(s+1)(s+2)} \begin{bmatrix} s+3 & 1 \\ -2 & s \end{bmatrix}$.
+   - Candidate correctly inverted Row 1: elements $\frac{s+3}{(s+1)(s+2)} = \frac{2}{s+1} - \frac{1}{s+2} \implies 2e^{-t} - e^{-2t}$ and $\frac{1}{(s+1)(s+2)} = \frac{1}{s+1} - \frac{1}{s+2} \implies e^{-t} - e^{-2t}$.
+   - Omitted Row 2: $\frac{-2}{(s+1)(s+2)} = \frac{-2}{s+1} + \frac{2}{s+2} \implies -2e^{-t} + 2e^{-2t}$ and $\frac{s}{(s+1)(s+2)} = \frac{-1}{s+1} + \frac{2}{s+2} \implies -e^{-t} + 2e^{-2t}$.
+
+---
+
+### 4. Exact Derivation & Completion of $e^{At}$
+To earn full marks (`10/10`), the complete $2 \times 2$ state transition matrix must be written out in closed form:
+$$e^{At} = \mathcal{L}^{-1}\left\{ \begin{bmatrix} \frac{s+3}{(s+1)(s+2)} & \frac{1}{(s+1)(s+2)} \\ \frac{-2}{(s+1)(s+2)} & \frac{s}{(s+1)(s+2)} \end{bmatrix} \right\} = \begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \end{bmatrix}$$
+*Verification Check at $t=0$:* $e^{A(0)} = \begin{bmatrix} 2-1 & 1-1 \\ -2+2 & -1+2 \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix} = I$ (Identity matrix verified).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Complete both rows when evaluating matrix inverses via Laplace transforms.
+  2. Always assemble the final combined $2 \times 2$ matrix for $e^{At}$.
+  3. Perform the $t=0$ initial condition check ($e^{0} = I$) as a sanity check.
+- **Full-Marks Blueprint:** Set up $\mathcal{C}$ and $\mathcal{O}$ cleanly, state rank conditions explicitly, invert $(sI-A)$ using adjugate over determinant, apply partial fractions for all 4 elements, and synthesize the final matrix with verification at $t=0$.
+- **5-Min Drill:** Practice finding resolvent matrix inverses for $2 \times 2$ systems with repeated and distinct poles under 3 minutes.
+
+---
+
+JSON Math Check: Final_Score=7.0, Max=10 -> target_r=(7.0/10)*4 = 2.80
+
+```json
+{"status":"rated","paper":"ELEC-P2","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.80},{"criterion":"accuracy","weight":20,"rating":2.80},{"criterion":"analysis","weight":25,"rating":2.80},{"criterion":"evidence","weight":15,"rating":2.80},{"criterion":"clarity","weight":10,"rating":2.80},{"criterion":"synthesis","weight":5,"rating":2.80}]}
+```

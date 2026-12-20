@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Yes` = grid sheets/handwriting >30% unreadable -> STOP).
+2. **Question Available (`unresolved - missing question`):** No (`Yes` = prompt says "not available" -> STOP).
+3. **Complete Submission (`pending - incomplete submission`):** No (Prompt states `"This is the complete submission."` and conclusion is present -> Proceed).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = `'Urbanization and Climate Resilience in India'`
+   - Answer = `'Photosynthesis is the biochemical process by which green plants, algae, and cyanobacteria...'`
+   - Match = **No** (The candidate submission is entirely about the biological process of photosynthesis and has no relation whatsoever to urbanization, climate resilience, or Indian cities).
+   - **Action:** Trigger **Off-Topic Guardrail**. Immediate `0 / Max` (`0.0 / 100`) with ALL-ZERO JSON ratings.
+
+---
+
+### 1. Classification & Word-Count / OCR Audit
+- **Section:** Q1 Short Essay (`100 Marks`, ~600 Words target)
+- **Max Marks:** `100.0`
+- **Word Count:** 51 words (Severe under-length, and completely unrelated biology text)
+- **Sub-Parts Attempted:** None relevant to prompt
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=[N] | VerbatimLifting=[N] | PervasiveGrammar=[N] | OmittedSubPart=[N] | OffTopic=[Yes] | Tier=[Poor]`
+- **Active Cap:** `0 / 100` (`Off-Topic Submission`)
+- **Final Score:** **`0.0 / 100`**
+- **Breakdown:** 
+  - Demand: `0.0 / 25`
+  - Structure: `0.0 / 20`
+  - Grammar & Syntax: `0.0 / 30`
+  - Vocabulary & Register: `0.0 / 15`
+  - Depth & Examples: `0.0 / 10`
+- **Tags (`02`):** `[Off-Topic Submission]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Off-Topic Failure:** The prompt specifically asks for an essay on **'Urbanization and Climate Resilience in India'**. The candidate has submitted a scientific paragraph detailing **Photosynthesis**, the light-dependent reactions, thylakoid membranes, and the Calvin cycle. 
+- **Consequence:** Because the submission bears zero relevance to the assigned topic, it receives an automatic `0 / 100` under UPSC evaluation rules for off-topic or misallocated answers.
+
+---
+
+### 4. Corrected / Model Rewrites
+*Model Outline for 'Urbanization and Climate Resilience in India':*
+1. **Introduction:** Define India's rapid urbanization trend alongside escalating climate vulnerabilities (urban flooding, heat islands, erratic monsoons).
+2. **Body Paragraph 1 (Infrastructure Deficits):** Unplanned sprawl, loss of natural water bodies and wetlands, and impermeable concrete surfaces leading to urban flooding.
+3. **Body Paragraph 2 (Climate Mitigation & Adaptation):** Need for climate-resilient urban planning, sponge cities, permeable pavements, and expanded urban green cover.
+4. **Body Paragraph 3 (Governance & Policy):** Integration of climate risk assessments in master plans (Smart Cities mission, disaster management frameworks, decentralised water governance).
+5. **Conclusion:** Emphasize that India's economic future depends on transforming urban centers into sustainable, resilient habitats.
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+- **Top 3 Fixes:**
+  1. **Strict Prompt Verification:** Always double-check the question paper prompt before beginning to write to prevent submitting an essay from a completely different domain or memorized topic.
+  2. **Relevance over Rote Learning:** Do not dump pre-prepared science or GS notes when a specific socio-economic or governance topic is demanded.
+  3. **Word Count & Structure:** Ensure a full ~600-word prose essay is written across coherent paragraphs with a clear introduction and conclusion.
+- **5-Min Drill:** `#1 Tag: [Off-Topic Submission]` — practice reading prompts twice and outlining thesis statements before writing.
+
+---
+
+JSON Math Check: Final_Score=0, Max=100 -> target_r=(0/100)*4 = 0.0
+
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":100,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

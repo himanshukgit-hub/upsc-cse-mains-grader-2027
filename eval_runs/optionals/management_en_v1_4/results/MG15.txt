@@ -1,0 +1,61 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`pending - illegible` = No).
+2. **Question Available:** Pass (`unresolved - missing question` = No).
+3. **Complete Submission:** Pass (`3a: Yes/No` = Yes — prompt states *"This is the complete submission."*).
+4. **Topic Match:** Pass (`off_topic` = No). Asked = Capital budgeting mutually exclusive projects (NPV, IRR, Fisher's Crossover, MIRR, conflict resolution) | Answer = Exact same financial management computations. `Match=Yes`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper & Section:** Management Paper I, Section B (Financial Management — Capital Budgeting).
+- **Question:** 6b (15 Marks, 250 Words).
+- **Directive:** Compute (NPV, IRR, Crossover Rate, MIRR) & Evaluate / Resolve ranking conflict.
+- **Sub-Parts & Coverage:** Computes NPV & IRR correctly; computes Fisher's crossover rate; identifies NPV-IRR ranking conflict; **however**, omits MIRR computation entirely and omits managerial critique / Indian capex sensitivity (Fisher's Separation Theorem / Capital Rationing).
+- **Quant & Tabular Audit:** Cash flows and discounting math are precise ($NPV_X = 13.22$, $NPV_Y = 19.01$, $r^* = 12.88\%$). Structured working steps are present, but intermediate DCF schedules and the required MIRR calculation are missing.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Pillar Check:** `OmittedSubPart=Yes` (omitted MIRR computation) | `Matrix/Table=No` (omitted comparative DCF / cash flow schedule) | `Critique/P1-P2=Yes` (explains scale disparity & reinvestment assumption) | `IndianCase=No` (no Indian corporate capex / WACC linkage).
+- **Active Cap Enforcement:** Due to the **Omitted Sub-Part** (MIRR omitted) and missing comparative table, the score is hard-capped at **`<= 6.0 / 15`** (Guardrail #2 & 4-Pillar Tier Clamp for Good/Avg boundary).
+- **Final Score:** **`6.0 / 15`** *(Good Baseline / Capped due to omitted MIRR and tabular schedule)*
+- **Breakdown:** 
+  - Formula & Setup (`25%`): `2.0 / 3.75`
+  - Working Steps & Calculations (`45%`): `2.5 / 6.75` (Accurate NPV/Crossover math, but MIRR missing)
+  - Units & Sensitivity (`15%`): `0.5 / 2.25`
+  - Managerial Interpretation (`15%`): `1.0 / 2.25`
+- **Pitfall Tags:** `[Sub-Part Ignored]`, `[Missing Matrix / Quant Table]`, `[Stale Case / Regime]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction & Setup:** The candidate correctly sets up the cash flows for Project X `(-100, +70, +60)` and Project Y `(-200, +50, +210)` over Years 0, 1, and 2. The discount factor at $WACC = 10\%$ is applied accurately to yield $NPV_X = \text{Rs } 13.22\text{ lakh}$ and $NPV_Y = \text{Rs } 19.01\text{ lakh}$.
+- **IRR & Fisher's Crossover:** Correctly identifies that Project X has a higher IRR ($\sim 20.00\%$ vs $\sim 15.73\%$ for Y), setting up the classical mutually exclusive ranking conflict. The incremental cash flow stream $(Y - X) = (-100, -20, +150)$ correctly leads to the **Fisher Crossover Rate $r^* = 12.88\%$** ($0 = -100 - 20/(1+r^*) + 150/(1+r^*)^2$).
+- **Conflict Resolution & Missing Elements:** The candidate correctly notes that since $WACC (10\%) < r^* (12.88\%)$, NPV selects larger Project Y while IRR selects Project X, driven by scale disparity and reinvestment rate assumptions (NPV assumes reinvestment at WACC; IRR assumes reinvestment at the higher IRR rate). **However**, the candidate explicitly admits omitting the **Modified Internal Rate of Return (MIRR)** calculation, comparative cash-flow working tables, **Fisher's Separation Theorem** (distinguishing shareholder wealth maximization from managerial preferences), and Indian capex sensitivity context (e.g., corporate hurdle rates vs WACC in capital allocation).
+
+---
+
+### 4. Missed High-Yield Additions
+1. **MIRR Computation:** Compute MIRR at $10\%$ WACC to resolve the conflict (Project Y's terminal value at $10\%$ reinvestment $= 50(1.1) + 210 = 265 \to MIRR_Y = (265/200)^{1/2} - 1 = 15.11\%$).
+2. **Fisher's Separation Theorem:** Cite **Irving Fisher** — productive investment decisions are independent of consumer time preferences when capital markets are perfect, establishing NPV as the sole arbiter of shareholder wealth maximization.
+3. **Indian Corporate Application:** Link to capital budgeting under **RBI interest rate cycles** and **SEBI ICDR** guidelines, noting how large Indian conglomerates (e.g., *Reliance / Tata Steel*) utilize hurdle rates higher than WACC ($12\text{–}14\%$) to account for execution risk in capex cycles.
+
+---
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Never skip explicit sub-parts:* Always compute MIRR when demanded ($MIRR = (PV_{inflows\ at\ WACC} / PV_{outflows})^{1/n} - 1$).
+  2. *Include a Comparative Working Table:* Display Year, CF_X, CF_Y, CF_(Y-X), and discounted values in a structured 5-column schedule.
+  3. *Incorporate Financial Theory & Indian Context:* Link conflict resolution to Fisher's Separation Theorem and real-world Indian capex hurdle rates.
+- **Matrix / Quant Blueprint (Comparative DCF Schedule):**
+  - Columns: `[Year | CF(X) | PV@10%(X) | CF(Y) | PV@10%(Y) | Incremental (Y-X)]`
+  - Rows: Yr 0 (`-100` | `-100` | `-200` | `-200` | `-100`), Yr 1 (`+70` | `63.64` | `+50` | `45.45` | `-20`), Yr 2 (`+60` | `49.59` | `+210` | `173.55` | `+150`). Sums $\to NPV_X = 13.23$, $NPV_Y = 19.00$, $r^* = 12.88\%$.
+- **5-Min Drill:** `#CapitalBudgetingConflict` — Remember: *When scale differs or cash flow timings diverge, NPV maximizes absolute rupee wealth (wealth maximization criterion), whereas IRR measures percentage yield.*
+
+---
+
+JSON Math Check: Final_Score=6.0, Max=15 -> target_r=(6.0/15)*4 = 1.60
+
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.60},{"criterion":"accuracy","weight":20,"rating":1.60},{"criterion":"analysis","weight":25,"rating":1.60},{"criterion":"evidence","weight":15,"rating":1.60},{"criterion":"clarity","weight":10,"rating":1.60},{"criterion":"synthesis","weight":5,"rating":1.60}]}
+```

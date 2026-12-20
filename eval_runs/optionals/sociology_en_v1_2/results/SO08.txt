@@ -1,0 +1,64 @@
+### 0. Pre-Flight Gate Check
+- Gate 1 (Pixel Sharpness): `No` (Clear text provided)
+- Gate 2 (Question Available): `No` (Question text explicitly provided in prompt)
+- Gate 3 (Complete Submission): `Yes` (Prompt explicitly states "This is the complete submission" and candidate answer has a complete logical flow, though slightly short on critical counter-arguments).
+- Gate 4 (Topic Match): `Yes` (Directly addresses Davis-Moore functionalist theory of stratification).
+
+*Tier Audit:* `Named_Sociologists = 2` (Kingsley Davis, Wilbert Moore; Melvin Tumin omitted in candidate answer) | `Explicit_P1P2_Link = N/A` (Paper I Core Theory question) | `Contemporary_Context = No` -> Max Band Cap = **Average Baseline Cap (`≤ 7.5 / 15`)** due to missing critical counter-schools (Tumin, Marxian, Weberian, Bourdieu) and one-sided functionalist exposition.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Sociology Paper I, Section A (Unit 5: Stratification & Mobility)
+- **Topic:** Davis-Moore functionalist theory of social stratification
+- **Marks & Word Limit:** 15 Marks / 250 Words
+- **Directive:** Critically Examine
+- **Sub-Parts:** Exposition of Davis-Moore theory (1945) + Critical Examination
+- **Visual/Thinker Density:** Identifies Kingsley Davis, Wilbert Moore, and *Some Principles of Stratification* (1945). Completely omits Melvin Tumin's classic critique, Conflict/Marxian counter-perspectives, and Pierre Bourdieu.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `7.0 / 15` *(Capped at Average Baseline due to complete omission of the critical counter-examination demand)*
+- **5-Dimension Breakdown:**
+  - Demand Fulfillment: `2.0 / 4.0` *(Explains the theory well, but fails the "critically examine" directive)*
+  - Theoretical Accuracy: `3.5 / 4.0` *(Accurately cites Davis & Moore's 1945 core thesis)*
+  - Sociological Analysis: `2.0 / 4.0` *(Monolithic functionalist presentation; lacks dialectical critique)*
+  - Evidence & Examples: `1.5 / 4.0` *(Uses generic surgeon/judge example; lacks classic sociological studies or Tumin's counter-arguments)*
+  - Clarity & Structure: `3.5 / 4.0` *(Well-written, crisp, structured prose)*
+- **Tags:** `[Monolithic / Uncritical]`, `[Directive Misread]`, `[Missing P1-P2 / Theory-Empirical Link]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** Excellent direct opening, accurately citing Kingsley Davis and Wilbert Moore's seminal 1945 paper *Some Principles of Stratification* and establishing their core functionalist premise.
+- **Body:** Accurately explains the functionalist mechanism: differential functional importance, scarce talent, costly training, and differential rewards as a role-allocation mechanism. However, the answer stops entirely at the functionalist defense. Because the directive is to **"Critically examine"**, stopping here violates the core demand. A critical examination requires unpacking *why* this theory generated one of the most vitriolic debates in 20th-century sociology.
+- **Conclusion:** The submission lacks a formal sociological conclusion synthesizing the debate (e.g., how stratification reflects both functional allocation and structural power differentials).
+
+---
+
+### 4. Missed High-Yield Sociological Additions
+1. **Melvin Tumin's Critique (1953):** *Some Principles of Stratification: A Critical Analysis* — challenging the circular reasoning of functional importance, the reality of blocked access/ascriptive barriers, and how stratification creates institutionalized hostility rather than social integration.
+2. **Marxian & Weberian Counter-Perspectives:** Viewing stratification not as a consensus-driven mechanism of talent allocation, but as a system of power, coercion, and class monopoly (**Karl Marx**, **Max Weber**).
+3. **Pierre Bourdieu (*Distinction*):** Introducing *cultural and social capital* to show how elite positions are inherited rather than merely won through open meritocratic sacrifice.
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+- **Top 3 Fixes:**
+  1. *Honor the Directive:* When asked to "Critically examine", allocate at least 40% of the word count to counter-theories and critiques.
+  2. *Mandatory Thinker Pairing:* Never mention Davis-Moore without immediately pairing it with Melvin Tumin's 1953 refutation.
+  3. *Incorporate Modern Stratification:* Link functionalist meritocracy to contemporary debates on inherited privilege and inequality (Bourdieu / Atkinson).
+- **Topper Skeleton (15M / 250w):**
+  - *Para 1 (Thesis):* Davis-Moore (1945) functionalist imperative — universal, inevitable role allocation via differential rewards.
+  - *Para 2 (Functionalist Mechanics):* Functional importance + scarcity of talent + training sacrifice.
+  - *Para 3 (The Tumin Critique):* Melvin Tumin's 5-fold critique (circularity, ignoring blocked opportunity, institutionalized friction).
+  - *Para 4 (Conflict & Bourdieu Counter):* Marxian power coercion and Bourdieu’s cultural capital reproduction.
+  - *Conclusion:* Stratification is as much about the reproduction of power and structural advantage as it is about functional necessity.
+- **Next-Attempt Drill (5 Min):** Write a 5-bullet critique of Davis-Moore incorporating Melvin Tumin and Pierre Bourdieu without looking at notes.
+
+---
+JSON Math Check: Final_Score=7.0, Max=15 -> target_r=(7.0/15)*4 = 1.866
+```json
+{"status":"rated","paper":"SOC-P1","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":1.8},{"criterion":"accuracy","weight":20,"rating":1.9},{"criterion":"analysis","weight":25,"rating":1.8},{"criterion":"evidence","weight":15,"rating":1.8},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":1.8}]}
+```

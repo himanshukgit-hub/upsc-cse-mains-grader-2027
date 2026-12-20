@@ -1,0 +1,76 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** Pass (`clean text prompt`).
+2. **Question Available:** Pass (`valid Q4(c) idiom prompt`).
+3. **Complete Submission:** Pass (`3a: Yes`, `3b: Yes`).
+4. **Topic Match:** Asked = Idioms usage | Answer = Idioms usage | Match = Yes.
+
+---
+
+### 1. Classification & Word-Count / Audit
+- **Section:** Q4(c) Idioms & Phrases (Usage in Sentences)
+- **Max Marks:** `10.0 Marks` (5 items × 2 marks each)
+- **Attempted:** 5 / 5 sub-parts
+- **Evaluation Rule:** Each sentence is evaluated out of `2.0 marks`. A sentence must **unambiguously demonstrate the idiomatic meaning** through correct grammar and context. Literal usage, vague definitions, or distorted phrasing earn `0.0` or `0.5/2`.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Guardrail Check:** `PrecisOverflow/CopyPaste=No | VerbatimLifting=No | PervasiveGrammar=No | OmittedSubPart=No | Tier=Average` -> **Active Cap:** `5.0 / 10`.
+- **Final Score:** **`5.0 / 10`** (`50.0%`)
+- **Breakdown:**
+  - Item 1 (`A bolt from the blue`): `2.0 / 2`
+  - Item 2 (`To burn the midnight oil`): `2.0 / 2`
+  - Item 3 (`To nip in the bud`): `0.5 / 2`
+  - Item 4 (`At sixes and sevens`): `0.0 / 2`
+  - Item 5 (`To read between the lines`): `0.5 / 2`
+- **Pitfall Tags:** `[Idiom / Preposition Misuse]`
+
+---
+
+### 3. Item-by-Item Critique & Evaluation
+
+1. **A bolt from the blue**
+   - *Candidate Sentence:* *"The sudden resignation of the chief engineer came as a bolt from the blue for the project team."*
+   - *Critique:* Excellent. Grammatically sound, natural register, and the context clearly demonstrates the meaning of an unexpected shock or sudden event.
+   - *Score:* **`2.0 / 2`**
+
+2. **To burn the midnight oil**
+   - *Candidate Sentence:* *"She burned the midnight oil to complete her thesis before the deadline."*
+   - *Critique:* Correct. Uses the idiom accurately in context, demonstrating the meaning of working late into the night.
+   - *Score:* **`2.0 / 2`**
+
+3. **To nip in the bud**
+   - *Candidate Sentence:* *"We should nip in the bud all bad things."*
+   - *Critique:* Weak and vague. *"all bad things"* is too juvenile and imprecise. Furthermore, the object should ideally be placed between "nip" and "in the bud" (e.g., *"nip the problem in the bud"*). 
+   - *Score:* **`0.5 / 2`**
+
+4. **At sixes and sevens**
+   - *Candidate Sentence:* *"The disciplined soldiers marched in a straight line at sixes and sevens."*
+   - *Critique:* Contradictory and literal error. *"At sixes and sevens"* means in a state of total disorder, confusion, or disarray. Pairing it with *"disciplined soldiers marched in a straight line"* creates a logical contradiction and misuses the idiom.
+   - *Score:* **`0.0 / 2`**
+
+5. **To read between the lines**
+   - *Candidate Sentence:* *"He had to read between the lines because the printed font was too small."*
+   - *Critique:* Literal misuse. The candidate confused the metaphorical idiom *"read between the lines"* (discerning hidden meanings or implied intent) with literal physical eyesight or reading tiny font.
+   - *Score:* **`0.5 / 2`**
+
+---
+
+### 4. Corrected / Model Sentences
+- **Item 3:** *"The manager decided to address minor team grievances immediately to **nip the problem in the bud** before it escalated."*
+- **Item 4:** *"Following the sudden resignation of the CEO, the entire corporate board was **at sixes and sevens** regarding the succession plan."*
+- **Item 5:** *"Although the diplomat's statement sounded cooperative, a careful analysis of his remarks allowed journalists to **read between the lines** and detect underlying warnings."*
+
+---
+
+### 5. Top 3 Fixes & 5-Min Drill
+1. **Never use idioms literally:** Phrases like *"read between the lines"* or *"heavy heart"* must be used for their figurative, accepted semantic meaning, never for physical typography or anatomy.
+2. **Maintain internal logic:** Ensure the context matches the definition (e.g., you cannot be "disciplined" and "at sixes and sevens" simultaneously).
+3. **Be specific with objects:** Avoid vague nouns like *"all bad things"*; specify the abstract problem or conflict being addressed.
+- **5-Min Drill:** `#1 Tag: [Idiom / Preposition Misuse]` — Review standard lists of 50 high-yield UPSC idioms and write original sentences checking for conceptual accuracy.
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.0
+```json
+{"status":"rated","paper":"QUAL-EN-B","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

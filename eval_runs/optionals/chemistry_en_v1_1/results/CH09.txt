@@ -1,0 +1,60 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness (`pending - illegible`):** No (`3a=No`, clean text input).
+- **2. Question Available (`unresolved - missing question`):** No (explicit prompt provided).
+- **3. Complete Submission (`pending - incomplete submission`):** `3a=No`, but `3b=Yes` (marked as complete submission). Proceed to grade.
+- **4. Topic Match & Fabrication Guard (`off_topic` -> ALL `0`):** `Asked=[Calculate buffer pH and 2-fold dilution effect for CH3COOH/CH3COONa] | Answer=[Henderson-Hasselbalch calculation with log ratio and dilution effect] | Match=[Yes]`.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Chemistry Paper I, Section A (Physical Chemistry — Electrochemistry & Buffer Equilibrium).
+- **Topic:** Acidic Buffer pH Calculation, Henderson-Hasselbalch Equation, and Dilution Effect.
+- **Marks:** `10M`
+- **Directive:** Calculate and explain.
+- **Sub-Parts:** 
+  1. Buffer pH calculation.
+  2. Explanation of 2-fold dilution effect on pH.
+- **OCR / Presentation Audit:** Clear step-by-step substitution, correct $pK_a$ calculation, but contains a classic ratio inversion error in the Henderson-Hasselbalch logarithmic term ($[\text{Salt}]/[\text{Acid}]$ vs $[\text{Acid}]/[\text{Salt}]$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.5 / 10` (Tier 3 / Guardrail #5)
+- **Breakdown:**
+  - $pK_a$ determination ($-\log K_a = 4.74$): `2.0 / 3.0`
+  - Henderson-Hasselbalch setup and dilution reasoning: `2.0 / 4.0`
+  - Calculation and final value: `1.5 / 3.0`
+- **Tags:** `[Sign / Unit / Arithmetic Slip]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **$pK_a$ Evaluation:** $K_a = 1.8 \times 10^{-5} \Rightarrow pK_a = -\log_{10}(1.8 \times 10^{-5}) = 4.74$. **(Correct)**
+2. **Henderson-Hasselbalch Formula & Ratio:** 
+   - Correct formula: $\text{pH} = pK_a + \log_{10}\left(\frac{[\text{A}^-]}{[\text{HA}]}\right) = pK_a + \log_{10}\left(\frac{[\text{Salt}]}{[\text{Acid}]}\right)$.
+   - Here, $[\text{Salt}] = 0.10\text{ M}$ ($\text{CH}_3\text{COONa}$) and $[\text{Acid}] = 0.20\text{ M}$ ($\text{CH}_3\text{COOH}$).
+   - **Candidate Slip:** The candidate inverted the ratio inside the logarithm, writing $\log(0.20 / 0.10) = +0.30$ instead of $\log(0.10 / 0.20) = -0.30$, leading to an incorrect pH of $5.04$ instead of $4.44$.
+3. **Dilution Effect:** The qualitative explanation that 2-fold dilution halves both salt and acid concentrations equally, maintaining their ratio and keeping the pH unchanged (ideal buffer approximation), is conceptually sound.
+
+---
+
+### 4. Exact Derivation / Missing Steps
+- Correct substitution:
+  $$\text{pH} = 4.74 + \log_{10}\left(\frac{0.10\text{ M}}{0.20\text{ M}}\right) = 4.74 + \log_{10}(0.50) = 4.74 - 0.30 = 4.44$$
+- **Correct Final pH:** **`4.44`** (Boxed).
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+- **Top 3 Fixes:**
+  1. Always verify the definition of the Henderson-Hasselbalch logarithmic term: base/salt over acid ($\log([\text{A}^-]/[\text{HA}])$).
+  2. Check whether the buffer is acid-rich or salt-rich to anticipate whether pH will be below or above $pK_a$ (since $[\text{Acid}] > [\text{Salt}]$, pH must be $< pK_a$).
+  3. Include activity coefficient / ionic strength note for Topper-tier rigor on dilution limits.
+- **Full-Marks Blueprint:** State $K_a \to pK_a$ conversion $\to$ write exact Henderson-Hasselbalch equation with species $\to$ substitute correct concentrations $\to$ calculate accurate pH ($4.44$) $\to$ state dilution effect with mathematical proof showing ratio $[\text{Salt}]/([\text{Salt}]/2) / ([\text{Acid}]/([\text{Acid}]/2)$ remains invariant.
+- **5-Min Drill:** Practice 3 buffer problems involving polyprotic buffers and salt-acid ratio variations under dilution.
+
+---
+
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.2},{"criterion":"accuracy","weight":20,"rating":2.2},{"criterion":"analysis","weight":25,"rating":2.2},{"criterion":"evidence","weight":15,"rating":2.2},{"criterion":"clarity","weight":10,"rating":2.2},{"criterion":"synthesis","weight":5,"rating":2.2}]}
+```

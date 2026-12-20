@@ -1,0 +1,73 @@
+### 0. Pre-Flight Gate Check
+- **1. Pixel Sharpness:** Pass (`pending - illegible`: No)
+- **2. Question Available:** Pass (`unresolved - missing question`: No)
+- **3. Complete Submission:** Pass (`pending - incomplete submission`: `3a: Yes`, `3b: Yes`)
+- **4. Topic Match & Fabrication Guard:** `Asked = [Derive Bragg's law, compute d_{111} and lattice parameter a for FCC Cu] | Answer = [Derived Bragg's law, computed d_{111} = 2.09 A, but omitted lattice parameter a for FCC] | Match = Yes`.
+
+---
+
+### 1. Classification & Chemical OCR Audit
+- **Paper / Section:** Chemistry Paper I, Section A (Solid State & X-ray Diffraction)
+- **Topic:** Bragg's Law derivation & FCC cubic crystal spacing numericals.
+- **Marks:** 10 Marks (`10M`)
+- **Directive:** Derive & Calculate (`10M` split: Derivation `4M` + Numerical Part 1 `3M` + Numerical Part 2 `3M`).
+- **Sub-Parts:** 
+  1. Derive $n\lambda = 2d\sin\theta$.
+  2. Calculate $d_{111}$ for FCC Cu.
+  3. Calculate lattice parameter $a$ for FCC Cu.
+- **Chemical OCR & Visual Audit:** Candidate correctly states Bragg's law and evaluates $d_{111}$ ($2.09\text{ \AA}$), but **omits the geometric derivation** and **omits the lattice parameter $a$ calculation** (Part 3: using $d_{hkl} = a/\sqrt{h^2+k^2+l^2}$ for FCC $hkl = 111 \Rightarrow d_{111} = a/\sqrt{3} \Rightarrow a = 2.09 \times \sqrt{3} = 3.62\text{ \AA}$).
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `5.0 / 10` (Tier 2 Guardrail-Capped)
+- **Breakdown:** 
+  - Derivation of Bragg's Law: `0.0 / 4.0` (Missing)
+  - Numerical $d_{111}$ calculation: `3.0 / 3.0` (Accurate)
+  - Lattice parameter $a$ calculation: `2.0 / 3.0` (Omitted Part 3 - Guardrail #2 cap invoked)
+- **Pitfall Tags:** `[Omitted Sub-Part]`, `[Magic Jump / Skipped Steps]`
+
+---
+
+### 3. Step-by-Step Verification & Critique
+1. **Derivation of Bragg's Law ($n\lambda = 2d\sin\theta$):**
+   - *Candidate Status:* Completely omitted. Skipped straight to the formula statement.
+   - *Topper Standard:* Should draw two parallel crystal planes separated by interplanar distance $d$, show incident X-ray rays striking at glancing angle $\theta$, trace path difference of reflected rays ($BC + CD = 2d\sin\theta$), and equate to $n\lambda$.
+2. **First Numerical ($d_{111}$ calculation):**
+   - *Candidate Status:* $d_{111} = \frac{1.54}{2 \times \sin(21.65^\circ)} = \frac{1.54}{2 \times 0.3689} = 2.087 \approx 2.09\text{ \AA}$.
+   - *Evaluation:* Perfectly accurate arithmetic and unit usage.
+3. **Second Numerical ($a$ calculation for FCC):**
+   - *Candidate Status:* Omitted. The candidate stopped after finding $d_{111}$.
+   - *Evaluation:* In an FCC lattice, planes $\{111\}$ have interplanar spacing given by $d_{hkl} = \frac{a}{\sqrt{h^2+k^2+l^2}}$. For $h=1, k=1, l=1$, $\sqrt{1^2+1^2+1^2} = \sqrt{3}$. Thus $a = d_{111} \times \sqrt{3} = 2.087 \times 1.732 = 3.62\text{ \AA}$. Omitting this sub-part triggers **Guardrail #2**, capping the score at `<= 5.0 / 10`.
+
+---
+
+### 4. Exact Derivation & Missing Steps
+- **Bragg's Law Derivation:**
+  $$\text{Path difference} = BC + CD = d\sin\theta + d\sin\theta = 2d\sin\theta$$
+  For constructive interference, path difference must equal an integral multiple of wavelength:
+  $$n\lambda = 2d\sin\theta$$
+- **Lattice Parameter ($a$) Calculation:**
+  $$d_{111} = \frac{a}{\sqrt{1^2 + 1^2 + 1^2}} = \frac{a}{\sqrt{3}}$$
+  $$a = d_{111} \times \sqrt{3} = 2.09\text{ \AA} \times 1.732 = 3.62\text{ \AA}$$
+  *(Boxed Final Answer: $a = 3.62\text{ \AA}$)*
+
+---
+
+### 5. Top 3 Fixes, Blueprint & 5-Min Drill
+1. **Top 3 Fixes:**
+   - Always include the geometric reflection diagram and path-difference derivation ($2d\sin\theta$) even if the law is stated.
+   - Read all sub-parts of the question carefully before answering to ensure lattice parameter $a$ is not missed.
+   - Memorize cubic interplanar spacing relations ($d_{hkl} = a/\sqrt{h^2+k^2+l^2}$).
+2. **Full-Marks Blueprint (`10M`):**
+   - **Step 1:** Diagram & Path difference derivation (`3.5M`)
+   - **Step 2:** $d_{111}$ calculation with $\sin\theta$ evaluation (`3.0M`)
+   - **Step 3:** Miller index spacing relation for cubic FCC ($hkl=111$) yielding $a = 3.62\text{ \AA}$ (`3.5M`)
+3. **5-Min Drill for `#2 [Omitted Sub-Part]`:**
+   Practice 10 solid state numericals ensuring every intermediate parameter ($d_{hkl}$, lattice constant $a$, atomic radius $r = \frac{\sqrt{2}a}{4}$ for FCC) is computed unless explicitly exempted.
+
+---
+JSON Math Check: Final_Score=5.0, Max=10 -> target_r=(5.0/10)*4 = 2.00
+```json
+{"status":"rated","paper":"CHEM-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":2.0},{"criterion":"accuracy","weight":20,"rating":2.0},{"criterion":"analysis","weight":25,"rating":2.0},{"criterion":"evidence","weight":15,"rating":2.0},{"criterion":"clarity","weight":10,"rating":2.0},{"criterion":"synthesis","weight":5,"rating":2.0}]}
+```

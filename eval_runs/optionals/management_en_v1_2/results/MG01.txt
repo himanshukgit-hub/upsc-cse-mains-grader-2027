@@ -1,0 +1,45 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness (`pending - illegible`):** No (`Pass`).
+2. **Question Available (`unresolved - missing question`):** No (`Pass`).
+3. **Complete Submission (`pending - incomplete submission`):** Yes, explicitly marked as complete submission (`3a: Yes`, `3b: Yes`).
+4. **Topic Match (`off_topic` -> ALL `0`):** 
+   - Asked = [Capital Asset Pricing Model (CAPM) and its role in estimating a firm's cost of equity - Financial Management, Paper I]
+   - Answer = [Plate tectonics, lithosphere, asthenosphere, oceanic-continental margins, subduction, Andes]
+   - Match = **No** (`off_topic`). The candidate's answer is entirely about geological plate tectonics, which belongs to Geography / GS-I, completely unrelated to Management Optional Paper I Financial Management.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Management Optional Paper I, Section B (Financial Management)
+- **Topic:** Capital Asset Pricing Model (CAPM) & Cost of Equity ($k_e$)
+- **Marks / Word Limit:** 10 Marks / 150 Words
+- **Directive:** Explain
+- **Sub-Parts:** 1. Explain CAPM; 2. Role in estimating a firm's cost of equity ($k_e$).
+- **Candidate Submission Audit:** Complete mismatch (`off_topic`). Candidate wrote an answer on geological plate tectonics.
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 10`
+- **Breakdown:** Demand: `0/2.5`, Accuracy: `0/2`, Analysis: `0/2.5`, Evidence: `0/1.5`, Clarity: `0/1`, Synthesis: `0/0.5`
+- **Tags:** `[Off-Topic / Zero]`, `[Sub-Part Ignored]`
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate completely misread or swapped the paper/question, discussing physical geography (plate tectonics, lithosphere, asthenosphere) instead of financial economics.
+- **Body & Mechanism:** Zero relevant concepts of financial management, systematic risk ($\beta$), risk-free rate ($R_f$), market risk premium ($R_m - R_f$), or the Security Market Line (SML) were mentioned.
+- **Conclusion:** Completely irrelevant to corporate finance, cost of capital, or investment appraisal.
+
+### 4. Missed High-Yield Additions
+- **Core CAPM Formula:** $k_e = R_f + \beta(R_m - R_f)$
+- **Assumptions & Components:** Risk-free rate (G-sec yield), Beta ($\beta$ as a measure of systematic risk relative to the market), Market Risk Premium ($R_m - R_f$).
+- **Managerial Role:** Used in WACC computation, capital budgeting (hurdle rate for NPV/IRR), and economic value added (EVA) analysis.
+
+### 5. Top 3 Fixes, Matrix/Quant Blueprint & 5-Min Drill
+1. **Strict Syllabus Alignment:** Ensure question numbers and subject optional paper codes match the prompt before writing.
+2. **Theoretical Precision:** Memorize the exact CAPM equation and parameters ($R_f$, $\beta$, $R_m$).
+3. **Managerial Application Link:** Connect $k_e$ directly to WACC and firm valuation.
+
+---
+
+JSON Math Check: Final_Score=0, Max=10 -> target_r=(0/10)*4 = 0.00
+```json
+{"status":"rated","paper":"MGMT-P1","max_marks":10,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```

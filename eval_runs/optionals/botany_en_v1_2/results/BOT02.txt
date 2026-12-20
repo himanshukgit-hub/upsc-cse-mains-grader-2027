@@ -1,0 +1,57 @@
+### 0. Pre-Flight Gate Check
+1. **Pixel Sharpness:** No (`False` - clear text).
+2. **Question Available:** No (`False` - question is clearly provided).
+3. **Complete Submission:** Yes (`True` - candidate submission is present).
+4. **Topic Match (`off_topic`):** 
+   - Asked = `Hatch-Slack (C4) pathway and Kranz anatomy in suppressing photorespiration (Botany Paper II, Section B)`
+   - Answer = `Plate tectonics, continental drift, lithospheric plates, asthenosphere, subduction zones, orogenic mountain belts (Geology / Geography)`
+   - Match = `No`
+
+**Result:** The submitted answer is completely off-topic (pertaining to Geology/Geography instead of Plant Physiology and Biochemistry). As mandated by the grading instructions, when `Match = No`, grading is terminated for the prose sections, and an all-zero JSON score contract is emitted.
+
+---
+
+### 1. Classification & OCR Audit
+- **Paper / Section:** Botany Optional Paper II, Section B (Plant Physiology & Biochemistry)
+- **Topic:** Hatch–Slack (`C4`) pathway and Kranz anatomy in suppressing photorespiration
+- **Marks / Word Limit:** 15 Marks / 250 Words
+- **Directive:** Explain
+- **Sub-Parts:** (i) Kranz anatomy, (ii) Hatch-Slack biochemical pathway, (iii) Suppression of photorespiration.
+- **Candidate Performance:** The candidate provided an essay on **Plate Tectonics and Continental Drift** (a topic from Geography/Geology), committing a complete off-topic mismatch. Zero botanical binomials, biochemical equations, or physiological compartments (*mesophyll vs. bundle sheath*) are present.
+
+---
+
+### 2. Score Card & Pitfall Tags
+- **Final Score:** `0.0 / 15` *(Off-Topic / Zero)*
+- **Breakdown:** Demand: `0` | Accuracy: `0` | Analysis: `0` | Evidence: `0` | Clarity: `0` | Synthesis: `0`
+- **Pitfall Tags:** 
+  - `[Off-Topic / Zero]`
+  - `[Lay-Biology / GS-III Trap]` (Misdirected into non-botanical earth sciences)
+  - `[Sub-Part Ignored / Imbalanced]`
+
+---
+
+### 3. Section-by-Section Critique
+- **Introduction:** The candidate completely missed the plant physiological context, writing instead about lithospheric plates and mantle convection currents.
+- **Body:** Zero mention of *RuBisCO*, *PEP carboxylase*, malate/aspartate shuttle, or Kranz anatomy. 
+- **Conclusion:** Completely irrelevant to Plant Science or photorespiratory carbon loss reduction in high-temperature/arid ecosystems.
+
+---
+
+### 4. Missed High-Yield Additions
+1. **Kranz Anatomy:** Ring of specialized bundle-sheath cells surrounding vascular bundles, encapsulated by radially arranged mesophyll cells, providing restricted intercellular diffusion of gases.
+2. **Biochemical Compartmentation:** Primary fixation in mesophyll via **PEP carboxylase** (`HCO3- + PEP -> Oxaloacetate -> Malate`) -> transport via plasmodesmata -> decarboxylation (**NADP-ME** or **NAD-ME**) in bundle-sheath cells to elevate local `[CO2]` around **RuBisCO**.
+3. **Suppression of Photorespiration:** High local `[CO2]:[O2]` ratio at the site of RuBisCO competitively inhibits its oxygenase activity, preventing the wasteful C2 cycle (glycolate pathway).
+
+---
+
+### 5. Top 3 Fixes, Topper Skeleton & 5-Min Drill
+1. **Strictly verify prompt requirements** before drafting answers to avoid catastrophic inter-disciplinary mix-ups (e.g., confusing plant physiology with physical geography).
+2. **Structure physiological answers compartmentally** (Subcellular locations: Mesophyll chloroplast vs. Bundle-sheath chloroplast).
+3. **Incorporate bioenergetic stoichiometries** (`5 ATP + 2 NADPH per CO2 fixed`) and key enzymatic steps.
+
+JSON Math Check: Final_Score=0, Max=15 -> target_r=(0/15)*4 = 0.0
+
+```json
+{"status":"rated","paper":"BOT-P2","max_marks":15,"criteria":[{"criterion":"demand","weight":25,"rating":0},{"criterion":"accuracy","weight":20,"rating":0},{"criterion":"analysis","weight":25,"rating":0},{"criterion":"evidence","weight":15,"rating":0},{"criterion":"clarity","weight":10,"rating":0},{"criterion":"synthesis","weight":5,"rating":0}]}
+```
